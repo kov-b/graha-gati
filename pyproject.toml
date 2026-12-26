@@ -1,0 +1,77 @@
+# The Python workspace (uv): four packages, each installable by itself.
+[project]
+name = "graha-gati-workspace"
+version = "1.0.0"
+description = "Graha Gati: an engine that decides every fact of a birth chart, and Claude, which writes the words"
+requires-python = ">=3.12"
+dependencies = ["astrology-core", "astroforge-api", "graha-mcp", "exam-auditor"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["engine", "api", "mcp-server", "exam-auditor"]
+
+[tool.uv.sources]
+astrology-core = { workspace = true }
+astroforge-api = { workspace = true }
+graha-mcp = { workspace = true }
+exam-auditor = { workspace = true }
+
+[dependency-groups]
+dev = [
+  "pytest>=9.0",
+  "pytest-cov>=7.0",
+  "ruff>=0.16",
+  "mypy>=2.0",
+  "httpx2>=2.13", # the HTTP client Starlette's TestClient uses
+  "types-pyyaml>=6.0.12.20260906",
+]
+# building the tables of the planets from JPL DE440 (tools/ephemeris): `uv sync --group ephemeris`
+ephemeris = ["jplephem>=2.22", "numpy>=2.3", "pyerfa>=2.0.1"]
+
+# ---------- ruff ----------
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["web", "exam-auditor/benchmark/exams", "exam-auditor/cases"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "C4", "PIE", "RET", "PTH", "S"]
+ignore = [
+  "E501",   # long lines are allowed where a formula or a prompt reads better on one line
+  "RUF001", # ambiguous unicode in strings: degree, prime and dash signs are intended
+  "RUF002",
+  "RUF003",
+  "SIM108", # ternaries are not always clearer than the if/else of the original formula
+  "RET505",
+  "E741",   # formulas keep the names of the original (l for a longitude) so they can be read side by side
+]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S101", "S105", "S106", "S311"]
+"evals/**" = ["T201", "S603", "S607", "S101", "S311"]
+"tools/**" = ["T201", "S603", "S607", "S101"]
+"engine/src/**" = ["S101"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["astrology_core", "astroforge_api", "graha_mcp", "evals"]
+
+# ---------- mypy ----------
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_configs = true
+plugins = ["pydantic.mypy"]
+files = ["engine/src", "api/src", "mcp-server/src", "evals", "tools", "exam-auditor/src"]
+
+[[tool.mypy.overrides]] # only there with `uv sync --group ephemeris`, and without types
+module = ["erfa", "jplephem.*"]
+ignore_missing_imports = true
+
+# ---------- pytest ----------
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config --import-mode=importlib"
+testpaths = ["engine/tests", "api/tests", "exam-auditor/tests"]
+pythonpath = ["engine/tests", "api/tests", "exam-auditor/tests", "."]
+filterwarnings = ["error::DeprecationWarning:astrology_core.*", "error::DeprecationWarning:astroforge_api.*"]

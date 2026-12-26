@@ -1,0 +1,17 @@
+[project]
+name = "astrology-core"
+version = "1.0.0"
+description = "Graha Gati's engine: positions, houses, periods and the almanac, always the same for the same inputs"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  # time zones for instants from 1973 on, read from this pinned package and not from the host's own files
+  "tzdata>=2025.2",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/astrology_core"]

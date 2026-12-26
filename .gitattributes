@@ -1,0 +1,8 @@
+* text=auto eol=lf
+engine/src/astrology_core/data/*.json -diff linguist-generated
+engine/tests/golden/*.json -diff linguist-generated
+evals/data/**/*.json -diff linguist-generated
+web/public/places/** -diff linguist-generated
+library/texts/** -diff
+*.jpg binary
+*.woff2 binary

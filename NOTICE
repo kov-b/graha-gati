@@ -1,0 +1,67 @@
+Graha Gati
+The code and the words of this repository are under the MIT License (LICENSE). What comes from others keeps its own
+licence and is listed here with where it is used. The page shows the same credits at /credits/.
+
+DATA
+
+Planet positions and eclipses, 1900 to 2101
+  Computed for this project from the DE440 ephemeris of NASA's Jet Propulsion Laboratory (Park, Folkner, Williams and
+  Boggs 2021, The Astronomical Journal 161:105), with the tools in tools/ephemeris. DE440 is a work of the US
+  government's laboratory and is free to use; credit is requested. Earth's rotation: US Naval Observatory.
+  Used in: engine/src/astrology_core/data/ephemeris.json, eclipses.json; tools/ephemeris/delta_t.json
+
+Reference positions for the accuracy test
+  NASA/JPL Horizons, https://ssd.jpl.nasa.gov/horizons/ (public domain).
+  Used in: engine/tests/reference/jpl_horizons.json
+
+Cities and towns
+  GeoNames, https://www.geonames.org, Creative Commons Attribution 4.0. Changed: a selection, in a smaller format.
+  Used in: engine/src/astrology_core/data/places.json, tz_default_places.json
+
+India's towns and villages
+  All India Pincode Directory, Department of Posts, Ministry of Communications, Government of India, through the Open
+  Government Data Platform India, https://www.data.gov.in, Government Open Data License - India (GODL-India).
+  Changed: a selection, in a smaller format.
+  Used in: engine/src/astrology_core/data/places.json; web/public/places/in/
+
+Time zones
+  IANA Time Zone Database 2026a, https://www.iana.org/time-zones, public domain.
+  Used in: engine/src/astrology_core/data/tzhist.json
+
+Stars
+  d3-celestial, https://github.com/ofrohn/d3-celestial, Copyright (c) 2015 Olaf Frohn, BSD-3-Clause. The full text is in
+  web/page/d3-celestial-LICENSE.txt. Its data: the XHIP compilation of the Hipparcos catalogue (Anderson and Francis
+  2012). Changed: cut to magnitude 8.5 and packed.
+  Used in: web/src/sky/stars.bin, stars-meta.json
+
+TEXTS
+
+The Brihat Jataka (Madras, 1885) and The Brihat Samhita (Madura, 1884) of Varaha Mihira, translated by N. Chidambaram
+Iyer. Out of copyright. Read by text recognition from the scans of the Wellcome Collection (Public Domain Mark 1.0):
+https://wellcomecollection.org/works/afmgm695 and https://wellcomecollection.org/works/hzaaf9ak
+  Used in: library/texts/
+
+The glossary (library/glossary.json) and the page's readings are this project's own words. The readings follow rules of
+the tradition and name the book and chapter; books under copyright are named and not quoted.
+
+PICTURES
+
+Milky Way, Moon, planets and Earth
+  Solar System Scope, https://www.solarsystemscope.com/textures/, based on NASA imagery, Creative Commons Attribution
+  4.0 (https://creativecommons.org/licenses/by/4.0/). Changed: resized, point stars removed from the Milky Way, Mars
+  recoloured.
+  Used in: web/public/pictures/, web/src/sky/textures/
+
+FONTS
+
+Inter and Cormorant Garamond (web/public/fonts/), and from the Fontsource packages, copied into the page by the build:
+Castoro, Eczar, Noto Sans and Noto Serif for the Indian scripts, Rozha One and the Tiro family. All under the SIL Open
+Font License 1.1. Every font's copyright line and the licence: web/public/fonts/OFL.txt
+
+SOFTWARE THAT THE CONTAINER BRINGS ALONG (nothing of it is copied into this repository)
+
+all-MiniLM-L6-v2, the search model, Apache License 2.0, https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+Python packages (uv.lock) under the MIT, BSD, Apache 2.0, PSF and MPL 2.0 (certifi, tqdm) licences. Each keeps its
+licence file in the container. The page ships no JavaScript library.
+
+Graha Gati is not affiliated with Anthropic, NASA, JPL or anybody named here, and none of them endorses it.

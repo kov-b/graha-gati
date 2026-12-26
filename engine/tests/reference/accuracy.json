@@ -1,0 +1,118 @@
+{
+ "about": "Written by tools/ephemeris/accuracy.py: do not edit.",
+ "engine": "astroforge-core 1.1.0 (Graha Gati calc 2026.10a port; JPL DE440, own build 2026-12; tzdb 2026a before 1973)",
+ "reference": "NASA/JPL Horizons API, https://ssd.jpl.nasa.gov/horizons/",
+ "fetched": "2026-11-19",
+ "first": "1900-01-01T00:00Z",
+ "last": "2100-05-21T08:40Z",
+ "measured_until": "2025",
+ "tolerance_arcsec": 1.0,
+ "future_seconds": 30.0,
+ "lahiri_j2000_mean_deg": 23.857092,
+ "rows": [
+  {
+   "graha": "Sun",
+   "reference": "JPL Horizons (DE441)",
+   "instants": 50,
+   "measured_max_arcsec": 0.219,
+   "measured_mean_arcsec": 0.081,
+   "predicted_max_arcsec": 0.509,
+   "worst": {
+    "utc": "2100-05-21T08:40Z",
+    "arcsec": 0.509
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Moon",
+   "reference": "JPL Horizons (DE441)",
+   "instants": 50,
+   "measured_max_arcsec": 0.425,
+   "measured_mean_arcsec": 0.138,
+   "predicted_max_arcsec": 10.299,
+   "worst": {
+    "utc": "2100-05-21T08:40Z",
+    "arcsec": 10.299
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Mercury",
+   "reference": "JPL Horizons (DE441)",
+   "instants": 50,
+   "measured_max_arcsec": 0.21,
+   "measured_mean_arcsec": 0.081,
+   "predicted_max_arcsec": 0.841,
+   "worst": {
+    "utc": "2095-10-10T03:27Z",
+    "arcsec": 0.841
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Venus",
+   "reference": "JPL Horizons (DE441)",
+   "instants": 50,
+   "measured_max_arcsec": 0.223,
+   "measured_mean_arcsec": 0.078,
+   "predicted_max_arcsec": 0.487,
+   "worst": {
+    "utc": "2100-05-21T08:40Z",
+    "arcsec": -0.487
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Mars",
+   "reference": "JPL Horizons (mar099)",
+   "instants": 50,
+   "measured_max_arcsec": 0.236,
+   "measured_mean_arcsec": 0.082,
+   "predicted_max_arcsec": 0.274,
+   "worst": {
+    "utc": "2090-03-27T22:14Z",
+    "arcsec": 0.274
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Jupiter",
+   "reference": "JPL Horizons (jup365_merged)",
+   "instants": 50,
+   "measured_max_arcsec": 0.248,
+   "measured_mean_arcsec": 0.086,
+   "predicted_max_arcsec": 0.25,
+   "worst": {
+    "utc": "2095-10-10T03:27Z",
+    "arcsec": -0.25
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Saturn",
+   "reference": "JPL Horizons (sat441l)",
+   "instants": 50,
+   "measured_max_arcsec": 0.735,
+   "measured_mean_arcsec": 0.109,
+   "predicted_max_arcsec": 0.187,
+   "worst": {
+    "utc": "2020-01-13T00:12Z",
+    "arcsec": -0.735
+   },
+   "within_tolerance": true
+  },
+  {
+   "graha": "Rahu (mean node)",
+   "reference": "Meeus, Astronomical Algorithms, 2nd ed. (1998), eq. 47.7",
+   "instants": 50,
+   "measured_max_arcsec": 0.206,
+   "measured_mean_arcsec": 0.12,
+   "predicted_max_arcsec": 0.235,
+   "worst": {
+    "utc": "",
+    "arcsec": 0.235
+   },
+   "within_tolerance": true
+  }
+ ]
+}

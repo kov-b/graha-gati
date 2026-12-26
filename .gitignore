@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+# the page
+node_modules/
+web/dist/
+web/test-results/
+# model files and what is built from them
+models/
+*.onnx
+*.npz
+# data for building the ephemeris
+*.bsp
+.DS_Store
