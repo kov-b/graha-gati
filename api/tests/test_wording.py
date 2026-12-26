@@ -252,3 +252,30 @@ def test_a_passage_stays_only_where_it_can_belong(written, shown):
 def test_degrees_that_nobody_gave_are_taken_out_and_the_sentence_stays(written, shown):
     """15 of 908 answers had one (ADR 0142)."""
     assert wording.without_degrees(written) == (shown or written)
+
+
+def test_the_sentence_for_other_questions_does_not_stand_before_an_answer():
+    said = "I answer questions about this chart. Your work asks for patience, and it grows late."
+    assert wording.without_talk(said) == "Your work asks for patience, and it grows late."
+    for whole in (
+        "I answer questions about this chart.",
+        "I answer questions about this chart, so I will not write the letter.",
+    ):
+        assert wording.without_talk(whole) == whole
+
+
+def test_only_a_question_for_plain_words_gets_the_plain_words_rule():
+    from astroforge_api.ai import rules
+
+    for asked in (
+        "What does my chart say about my work, in plain words?",
+        "Explain it simply please",
+        "love life in simple english",
+    ):
+        assert rules.plain_words(asked) == rules.PLAIN
+    for other in (
+        "What does my chart say about my work?",
+        "Is Mars retrograde on 20 February 2027?",
+        "Which house is plain Saturn in?",
+    ):
+        assert rules.plain_words(other) == ""

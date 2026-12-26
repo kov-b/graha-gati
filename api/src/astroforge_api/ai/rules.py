@@ -5,6 +5,27 @@ A change of one word here is a change of the AI: ``make gate`` checks that the r
 
 from __future__ import annotations
 
+import re
+from typing import Final
+
+_PLAIN: Final = re.compile(
+    r"\b(?:plain|simple|simpler|easy|everyday|normal|layman['’]?s?)\s+(?:words?|english|language|terms?)\b|\bexplain\s+(?:it\s+)?simply\b|\bin\s+simple\b",
+    re.IGNORECASE,
+)
+#: goes with a question that asks for plain words, as the big button on the first page does, and with no other. Told only to "answer in the Parashari
+#: idiom", Claude wrote "the exalted and vargottama lord of this 10th house" to a visitor who had never seen a chart
+PLAIN: Final = (
+    "THIS QUESTION ASKS FOR PLAIN WORDS. The reader knows nothing about astrology. Begin with what this says about their life, never with yourself or "
+    'with how broad the question is. Rest it on two placements at most, and put what each stands for into the same sentence, such as "the Moon stands in your 10th house, '
+    'the part of the chart about work". Do not use the words lord, vargottama, exalted, debilitated, dignity, aspect, major, sub, transit or natal. '
+    "At most 90 words, in short sentences."
+)
+
+
+def plain_words(question: str) -> str:
+    """What Claude is told besides, if the question asks for plain words."""
+    return PLAIN if _PLAIN.search(question) else ""
+
 
 def rules_for(ayanamsa_name: str, brief: bool = False) -> str:
     """``brief``: for Ask with tools, as the public container runs it, whose reader wants the answer first (ADR 0135)."""

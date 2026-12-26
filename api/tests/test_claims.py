@@ -582,3 +582,20 @@ def test_right_sentences_of_the_last_exam_that_were_misread(says):
 ])  # fmt: skip
 def test_and_the_wrong_ones_in_those_forms(says, wrong):
     assert wrong in [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong]
+
+
+@pytest.mark.parametrize(("said", "rules"), [
+    # on the live page, under "12 of 14 checked": Venus rules it
+    ("Your Moon, the exalted and vargottama lord of this 10th house, is itself in Taurus.", False),
+    ("Your Moon, the lord of this 10th house, is strong.", False),
+    ("The Moon is your exalted 10th lord.", False),
+    ("Your Moon, the exalted and vargottama lord of the 12th house, is in Taurus.", True),
+    ("Jupiter, the exalted lord of your 5th and 8th houses, sits in the 12th.", True),
+    ("Saturn, your retrograde 6th and 7th lord, sits in the 5th.", True),
+])  # fmt: skip
+def test_a_lord_with_adjectives_is_still_read(said: str, rules: bool):
+    from astroforge_api.ai import positions, public
+    from evals import CHART
+
+    _, report = public.check(said, positions.parse(CHART.read_text()))
+    assert [w.kind for w in report.wrong] == ([] if rules else ["lord"])

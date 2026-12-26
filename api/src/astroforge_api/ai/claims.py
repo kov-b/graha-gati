@@ -418,6 +418,14 @@ _RULES: Final = (
     rf"\b(?P<g>{_G})['’]s\s+(?:lordship|rulership|ownership) (?:of|over) (?:the|your)\s+(?P<h>{_OWN_HOUSES})(?!\s+from)(?!['’-])",
 )
 _LORDS: Final = tuple(re.compile(pattern) for pattern in _RULES)
+#: "the Moon, the exalted and vargottama lord of this 10th house": what is said of the lord goes behind it, or nobody reads whose lord it is. Found on
+#: the live page, where it stood under "12 of 14 checked"
+_SAID_OF_IT: Final = r"(?:exalted|debilitated|vargottama|retrograde|combust|direct|strong|weak|powerful|dignified|well-placed|natural|natal|busy|quiet|main|own)"
+_DRESSED: Final = re.compile(
+    rf"(?P<g>\b(?:{_G}),?\s+{_IS_ALSO})(?:the|your|an?)\s+(?P<a>{_SAID_OF_IT}(?:(?:,\s+|,?\s+and\s+|\s+){_SAID_OF_IT})*)\s+"
+    rf"(?:(?P<of>(?:lord|ruler)\s+of)\s+(?:the|your|this)\s+(?P<h>{_OWN_HOUSES})(?!\s+from|\s+houses?['’])(?!['’-])|(?P<n>{_NTHS})(?:[\s-]+house)?[\s-]+(?:lord|ruler)\b(?!['’]s))"
+)
+_OF_THIS: Final = re.compile(rf"\b((?:lord|ruler)\s+of)\s+this\s+(?={_ONE})")
 #: "the 7th house is not ruled by the Moon", "Jupiter does not rule your 10th house", "Jupiter is not your 10th lord"
 _RULES_NOT: Final = tuple(re.compile(pattern) for pattern in (
     rf"\b(?:the|your)\s+(?P<h>{_ONE})(?:\s+house)?\s+(?:is\s+not|isn['’]t)\s+(?:ruled|governed|owned)\s+by\s+(?:the\s+)?(?P<g>{_G})\b",
@@ -1361,6 +1369,8 @@ class _Checker:
     def _lords(self, sentence: str) -> str:
         """Checks "the 10th lord, Venus" and the like, and takes them out: a house a graha rules is not where it is."""
         sentence = self._it_rules(_NOT_THAT_ONE.sub(r"\1 ", sentence))
+        sentence = _OF_THIS.sub(r"\1 the ", sentence)
+        sentence = _DRESSED.sub(lambda m: f"{m['g']}the lord of the {m['h'] or m['n']}, {m['a']}", sentence)
         for denied in _RULES_NOT:
             for m in denied.finditer(sentence):
                 self._lord(int(re.match(r"\d+", m["h"])[0]), m["g"], denied=True)  # type: ignore[index]

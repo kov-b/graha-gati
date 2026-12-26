@@ -76,6 +76,7 @@ def prompt_texts() -> dict[str, str]:
             premise.Premise(yes, ("For 1 March 2028 it gives Saturn the sign Gemini; the engine has Aries.",)).told
             for yes in (False, None)
         ),
+        "ask.plain": rules.PLAIN,
         "ask.sources": public.SOURCES,
         "ask.unread": public.UNREAD,
         "ask.asked_for": public.ASKED_FOR,

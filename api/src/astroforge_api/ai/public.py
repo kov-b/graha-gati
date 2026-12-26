@@ -687,7 +687,8 @@ class PublicAsk:
         of_the_star = (
             emblems.told(chart.planet("Moon").nakshatra.name) if tools and emblems.asked(asked.question) else ""
         )
-        if told := [t for t in (given_first, asks.told, of_the_star) if t]:
+        in_plain_words = rules.plain_words(asked.question) if tools else ""
+        if told := [t for t in (given_first, asks.told, of_the_star, in_plain_words) if t]:
             extra = [Message("user", "\n\n".join(told))]
         messages = [given, *extra, *earlier, Message("user", asked.question)]
 

@@ -268,8 +268,16 @@ def to_us(text: str) -> list[str]:
     return [s.strip() for p in text.split("\n") for s in sentences(p) if _TO_US.search(s)]
 
 
+#: the sentence for whoever asks for something else, in front of an answer: it stood there in two of four answers to "my work, in plain words"
+_ONLY_THIS: Final = re.compile(
+    r"\s*I\s+(?:can\s+)?(?:only\s+)?answer\s+questions\s+about\s+(?:this|your)\s+(?:birth\s+)?chart\.\s+(?=\S)",
+    re.IGNORECASE,
+)
+
+
 def without_talk(text: str) -> str:
     """The answer without them."""
+    text = _ONLY_THIS.sub("", text, count=1) if _ONLY_THIS.match(text) else text
     kept = ("".join(s for s in sentences(p) if not _TO_US.search(s)).rstrip() for p in text.split("\n"))
     return re.sub(r"\n{3,}", "\n\n", "\n".join(kept)).strip()
 
