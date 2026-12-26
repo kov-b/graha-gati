@@ -188,7 +188,7 @@ let kGochar = null;
   }
   /** the scope a question goes with; the service never receives a birth, so it is never 'full' (as page/ask.js
    *  sends it), and the box shows and marks the scope that is really sent */
-  const askScope = () => (S.askScope === 'anon' ? 'anon' : 'positions');
+  const askScope = () => 'positions';
   // What goes with a question. scope 'full': everything. 'anon': no name, place, birth date or time, no calendar dates
   // that lead back to the birth (period start and end dates, balances), degrees rounded to whole degrees and no weekday or
   // lunar month of birth. 'positions': signs, houses and stars only. Built by allow-list: a line is written only in the

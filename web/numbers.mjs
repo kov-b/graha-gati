@@ -99,7 +99,9 @@ export function numbers() {
     'if what:',
     '    again = self._correct(system, [*messages, *looked_up(tools)], c.text, "\\n\\n".join(what))',
     '    if again is not None:',
-    '        now = check(again.completion.text, chart, asks=asks)',
+    '        second = for_the_reader(again.completion, c.text)',
+    '        now = check(second.text, chart, asks=asks)',
+    '        if wording.to_us(second.text):  # it argues with the request and is no answer: the first one stands',
     'if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):',
     '    return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)',
   ];

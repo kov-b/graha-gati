@@ -82,7 +82,7 @@ def test_a_wrong_statement_says_what_the_engine_has_and_its_code_never_quotes():
 
 def test_no_house_from_the_ascendant_when_the_birth_time_is_unknown():
     lines = CHART.text.split("\n")
-    unknown = "\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]])
+    unknown = "\n".join([lines[0], positions.TIME_UNKNOWN, *lines[1:]])
     report = claims.examine("On 1 March 2028 Saturn is in Aries, your tenth house.", positions.parse(unknown))
     assert report.wrong == [] and report.checked == 1
 

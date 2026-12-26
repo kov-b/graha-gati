@@ -35,4 +35,4 @@ recommends a gem.
 - The pages give no name and no address of who runs the site ([`owner.json`](../web/page/owner.json) is empty). Whoever runs a copy should fill it in: the GDPR asks for it.
 - This is an engineer's list and no legal advice.
 
-Found a hole? Please report it privately, through "Report a vulnerability" under Security on GitHub.
+Found a hole? Open an issue that says only that you found one, without how it works. You will be asked for the rest privately.

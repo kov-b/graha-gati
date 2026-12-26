@@ -198,3 +198,14 @@ def test_nobody_is_kept_waiting_for_a_long_rate_limit_and_the_error_says_why():
     with pytest.raises(GatewayError) as e:
         g.complete(system="s", messages=MSG, max_tokens=10)
     assert slept == [] and busy.calls == 1 and e.value.why == "the provider answered 429"
+
+
+def test_the_log_says_why_nobody_answered_and_nothing_else():
+    from astroforge_api.ai.gateway import cause
+    from astroforge_api.logging import FIELDS
+
+    assert cause("anthropic: status 401, invalid x-api-key") == "401"
+    assert cause("the deadline passed") == "deadline"
+    assert cause("credit balance is too low") == "credit"
+    assert cause("bad request: 'My name is Asha, born in 1990'") == "other"  # what was sent is never repeated
+    assert {"outcome", "limited", "provider", "ms", "tried", "why"} <= set(FIELDS)

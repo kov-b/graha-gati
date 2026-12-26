@@ -60,7 +60,7 @@ from astroforge_api.ai import (
 )
 from astroforge_api.ai.ask_tools import AskTools
 from astroforge_api.ai.dates import days_named
-from astroforge_api.ai.gateway import Gateway, GatewayError, Result
+from astroforge_api.ai.gateway import Gateway, GatewayError, Result, cause
 from astroforge_api.ai.provider import Completion, Message
 from astroforge_api.config import Settings
 from astroforge_api.rag import citations, review
@@ -343,6 +343,14 @@ MOST_LEFT_OUT: Final = 2
 ONE_SENTENCE: Final = 7
 
 
+def for_the_reader(c: Completion, first: str = "") -> Completion:
+    """The answer without its sentences about the request or an earlier version. As it is when they are most of it: then it is no answer. ``first``:
+    the version it is to replace, and a good part of that has to be left."""
+    left = wording.without_talk(c.text)
+    enough = max(ONE_SENTENCE, 0.6 * len(first.split()))
+    return replace(c, text=left) if left != c.text and len(left.split()) >= enough else c
+
+
 @dataclass(frozen=True, slots=True)
 class Rest:
     """An answer without the sentences the engine does not confirm, the check of it, and how many they were."""
@@ -488,7 +496,7 @@ class PublicAsk:
             self.monthly.add(exc.tokens)
             raise
         self.count(r)
-        c, results = r.completion, [r]
+        c, results = for_the_reader(r.completion), [r]
         if health.marked(c.text):  # no answer to check: ``ask`` puts the fixed reply there
             return Written(c, [], claims.Report(), results)
         if tools is None:
@@ -520,9 +528,14 @@ class PublicAsk:
                 results.append(again)
                 if health.marked(again.completion.text) == "crisis":
                     return Written(again.completion, [], claims.Report(), results)
-                now = check(again.completion.text, chart, asks=asks)
-                if said or not now[0]:  # a source is no reason to swap a right answer for a wrong one
-                    c, (said, report) = again.completion, now
+                second = for_the_reader(again.completion, c.text)
+                now = check(second.text, chart, asks=asks)
+                if wording.to_us(second.text):  # it argues with the request and is no answer: the first one stands
+                    log.warning("public ask: no answer in the second version")
+                elif said or not now[0]:  # a source is no reason to swap a right answer for a wrong one
+                    c, (said, report) = second, now
+        if wording.to_us(c.text):  # neither version speaks to the reader
+            said = [guardrails.Decision("output", "language", "withhold"), *said]
         if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):
             return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)
         return Written(c, said, report, results, by_engine=word and len(results) == 1)
@@ -540,7 +553,9 @@ class PublicAsk:
                                       messages=[Message("user", reading.asked(words, chart.today))])  # fmt: skip
         except GatewayError as exc:
             self.monthly.add(exc.tokens)
-            log.warning("public ask: not read", extra={"tried": exc.tried, "attempts": exc.attempts, "why": exc.why})
+            log.warning(
+                "public ask: not read", extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)}
+            )
             return asks, []
         self.count(r)
         asc = SIGNS_EN.index(chart.ascendant.zodiac.sign_name) if chart.birth.time is not None else None
@@ -591,7 +606,7 @@ class PublicAsk:
         except GatewayError as exc:
             self.monthly.add(exc.tokens)
             log.warning(
-                "public ask: no correction", extra={"tried": exc.tried, "attempts": exc.attempts, "why": exc.why}
+                "public ask: no correction", extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)}
             )
             return None
 
@@ -689,7 +704,8 @@ class PublicAsk:
                 w = written([*messages[:-1], Message("user", health.IT_IS_NOT), messages[-1]])
         except GatewayError as exc:
             log.warning(
-                "public ask: providers failed", extra={"tried": exc.tried, "attempts": exc.attempts, "why": exc.why}
+                "public ask: providers failed",
+                extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)},
             )
             if in_danger()[0]:
                 return help_for_them()

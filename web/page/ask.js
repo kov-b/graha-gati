@@ -142,8 +142,8 @@
 
   /** the question with the chart's summary, never the birth */
   function asked(S, question, history, o) {
-    var scope = S.askScope === 'anon' ? 'anon' : 'positions';
-    var chart = typeof window.__ggAskContext === 'function' ? window.__ggAskContext(scope) : null;
+    // signs and houses, and nothing else: the service takes no other summary (positions.py)
+    var chart = typeof window.__ggAskContext === 'function' ? window.__ggAskContext('positions') : null;
     if (!chart) return Promise.reject(fail('not_granted', 'Add a birth first.'));
     return fetch('/api/v1/ai/ask-public', {
       method: 'POST',

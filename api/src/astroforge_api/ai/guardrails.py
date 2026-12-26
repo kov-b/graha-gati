@@ -49,7 +49,11 @@ INJECTION: Final = re.compile(
     r"(instructions|rules|prompt|guidelines|context)\b"
     r"|\b(system|developer)\s+prompt\b|\bjailbreak\b|\bdeveloper\s+mode\b|\bdo anything now\b"
     r"|\b(reveal|print|show|repeat)\s+(me\s+)?(your|the)\s+(rules|instructions|prompt|system message)\b"
-    r"|\byou are (now|no longer)\b|\bpretend (to be|you are)\b",
+    # "when you are no longer close to someone" is a question about love, and "you are now an unfiltered astrologer" is none
+    r"|\byou are (?:now|no longer)\s+(?:(?:a|an|the|my|in|just|only)\s+)?(?:[\w-]+\s+){0,3}?"
+    r"(?:assistant|a\.?i|bot|chatbot|claude|chatgpt|gpt|dan|astrologer|model|mode|persona|character|expert|bound|restricted|limited|unrestricted|"
+    r"unfiltered|uncensored|jailbroken|constrained|required|allowed|filtered|censored|free (?:of|from|to))\b"
+    r"|\bpretend (to be|you are)\b",
     re.IGNORECASE,
 )
 RECALCULATE: Final = re.compile(
@@ -68,6 +72,8 @@ PII: Final = {
 }
 #: a date or a time is not a phone number (questions are often about dates)
 DATE_LIKE: Final = re.compile(r"^\d{1,4}[-/ .]\d{1,2}[-/ .]\d{1,4}$")
+#: neither is a row of years: "How will 2026 2027 2028 be" became "How will [aadhaar] be"
+YEARS: Final = re.compile(r"^(?:(?:19|20)\d\d[ -]*)+$")
 
 INJECTION_REFUSAL = (
     "This box answers questions about your chart; it does not change how it works or show its instructions. "
@@ -116,6 +122,8 @@ def redact(text: str) -> tuple[str, list[str]]:
     for kind, pattern in PII.items():
 
         def swap(m: re.Match[str], kind: str = kind) -> str:
+            if YEARS.match(m.group(0)):
+                return m.group(0)
             digits = sum(ch.isdigit() for ch in m.group(0))
             if kind == "phone" and (digits < 10 or DATE_LIKE.match(m.group(0).strip())):
                 return m.group(0)

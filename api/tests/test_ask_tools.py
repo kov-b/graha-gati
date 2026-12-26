@@ -120,7 +120,7 @@ def test_a_graha_that_is_in_the_sign_already_is_told_so_and_a_visit_ends():
 
 def test_no_house_from_the_ascendant_when_the_birth_time_is_unknown():
     lines = CHART.split("\n")
-    text = "\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]])
+    text = "\n".join([lines[0], positions.TIME_UNKNOWN, *lines[1:]])
     out = json.loads(AskTools(positions.parse(text), lambda q: []).run("sky_on_date", {"date": "2027-01-01"}))
     assert all("house_from_ascendant" not in g and "house_from_moon" in g for g in out["grahas"])
 
@@ -311,6 +311,29 @@ def test_no_correction_without_budget_and_a_failed_one_withholds():
     assert broke.ask("v", CHART, QUESTION, []).outcome == "withheld"
     down = _claude([_reply(_text(WRONG))], [])  # nothing left in the queue: the second request fails
     assert _ask(down).ask("v", CHART, QUESTION, []).outcome == "withheld"
+
+
+#: what a visitor got from the big button on the live page, one press of three, with a green tick below
+ARGUES = ("The passages you attached do not bear on the career reading, so I won't rewrite it. The reading above rests on the chart's own placements. "
+          "Saturn is in the ninth house on 20 August 2027.")  # fmt: skip
+
+
+def test_a_second_version_that_argues_with_the_request_is_never_shown():
+    # the first one said something wrong: then the engine's facts, and no talk about readings above
+    a = _ask(_claude([_reply(_text(WRONG)), _reply(_text(ARGUES))], [])).ask("v", CHART, QUESTION, [])
+    assert "you attached" not in a.text and "above" not in a.text and "tenth" not in a.text
+    # the first one was right and only lacked a source: then it stands
+    unsourced = "Your work asks for patience. The classical texts say that such a chart rewards steady effort. Saturn is slow, and so are its gifts to you."
+    b = _ask(_claude([_reply(_text(unsourced)), _reply(_text(ARGUES))], [])).ask("v", CHART, "How is my work?", [])
+    assert b.outcome == "answered" and "asks for patience" in b.text and "you attached" not in b.text
+
+
+def test_a_sentence_about_the_request_goes_and_the_answer_stays():
+    said = "Your work asks for patience, and it grows late. I have opened no passage, so the reading above rests on the placements alone. Saturn is slow with its gifts."
+    seen: list[dict] = []
+    a = _ask(_claude([_reply(_text(said))], seen)).ask("v", CHART, "How is my work?", [])
+    assert a.outcome == "answered" and len(seen) == 1  # nobody has to be asked again for that
+    assert "above" not in a.text and a.text.startswith("Your work asks") and a.text.endswith("with its gifts.")
 
 
 # ---------- the limits of the loop ----------
@@ -815,7 +838,7 @@ def test_the_houses_each_graha_aspects_are_given_and_never_worked_out():
 def test_without_the_time_of_birth_they_are_counted_from_the_moon():
     """Saturn in Sagittarius is the 8th sign from the Moon in Taurus, and aspects the 10th, the 2nd and the 5th from it."""
     lines = CHART.split("\n")
-    chart = positions.parse("\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]]))
+    chart = positions.parse("\n".join([lines[0], positions.TIME_UNKNOWN, *lines[1:]]))
     birth = next(
         line
         for line in chart_message(chart).content.splitlines()

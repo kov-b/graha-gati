@@ -4,26 +4,27 @@ Graha Gati explains a birth chart in the tradition of Indian (Vedic) astrology. 
 answers in plain words. Code checks where the answer puts the planets before anybody sees it. Astrology is a tradition, not a science: the positions are
 checked, the reading is not.
 
-**Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too, and stay in your browser.
+**Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too. They stay in your browser:
+only signs, houses and stars are sent. [From those anybody can work out the day of birth](docs/security-and-privacy.md). Nothing is stored here.
+
+**Also in here: the [exam auditor](exam-auditor/README.md),** a Claude agent that finds out whether the test of an AI application can be believed.
 
 ## How the checking works
 
 1. An engine built on NASA/JPL data computes every position. Claude gets them from it and only writes the words.
-2. Code reads which sign, house, date and motion an answer states and compares them with the engine. What is wrong goes back to Claude once, and a sentence that is
-   still wrong is taken out.
+2. Code compares each sign, house, date and motion in an answer with the engine. What is wrong goes back to Claude once. If it's still wrong, the sentence goes.
 3. The page says how much of the answer was checked, "Positions checked: 6 of 8", and that nobody can check what a position means.
 
 ## Three numbers, and their limits
 
 | | | What it doesn't say |
 |---|---|---|
-| **191 of 216** | answers to new questions had the reply itself right, in [the last three exams](evals/data/ask_agent/read) of 24 and 25 December 2026: 68, 60 and 63 of 72. In 50, something in the answer was false. | The reader who compared them with the charts was a Claude agent, no independent person. What went wrong is repaired, and no exam has been taken since. |
+| **191 of 216** | answers to new questions had the reply itself right, in [the last three exams](evals/data/ask_agent/read) of 24 and 25 December 2026: 68, 60 and 63 of 72. In 50, something in the answer was false. | The reader who compared them with the charts was the Claude agent that led this work. So the builder graded itself, and no independent person has. What went wrong is repaired, and no exam has been taken since. |
 | **59.9%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261224T235716Z-planted-by-kind.json). | It misses the others. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 
-An earlier exam was published as 63 of 72. It was really 40: [the exams and their history](docs/exams.md). That is why there is an [exam auditor](exam-auditor/README.md),
-which looks for such faults in any AI application's test. Measured on 36 locked exams, Claude alone found more faults (21 of 21, the auditor 17). The auditor's own agent accused no sound exam;
-every accusation of a sound one came from our own fixed checks. What was changed after that isn't measured yet.
+An earlier exam was published as 63 of 72 and was really 40 ([the history](docs/exams.md)). So the exam auditor was built. On 36 locked exams Claude alone still found more
+faults: 21 of 21, the auditor 17. Its agent accused no sound exam, but our own fixed checks did. What was changed after that isn't measured yet.
 
 ## Run it
 

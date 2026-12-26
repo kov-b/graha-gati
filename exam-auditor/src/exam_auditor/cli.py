@@ -44,6 +44,7 @@ def _desk(exam: Exam) -> Desk:
         was = json.loads(kept.read_text(encoding="utf-8"))
         desk.found = [Finding.model_validate(f) for f in was["found"]]
         desk.answered = {a["number"]: AnswerLead.model_validate(a) for a in was["answered"]}
+        desk.read = set(was.get("read", []))
     return desk
 
 
@@ -108,6 +109,7 @@ def main(argv: list[str] | None = None) -> int:
                 {
                     "found": [f.model_dump(mode="json") for f in desk.found],
                     "answered": [a.model_dump() for a in desk.answered.values()],
+                    "read": sorted(desk.read),
                 },
                 ensure_ascii=False,
                 indent=1,
@@ -119,7 +121,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.does == "report":
         text = report.markdown(_desk(exam), args.verdict)
     else:
-        import anthropic
+        try:
+            import anthropic
+        except ImportError:
+            parser.error("audit asks Claude and needs its package: pip install 'exam-auditor[claude]'")
 
         settings = {"output_config": {"effort": args.effort}} if args.effort else {}
         done = audit(

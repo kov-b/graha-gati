@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -70,6 +71,13 @@ class Result:
     cost_usd: float | None
     #: spent by attempts that failed part of the way (``ProviderError.tokens``); not in ``completion``
     lost_tokens: int = 0
+
+
+def cause(why: str) -> str:
+    """Why nobody answered, for the log: a status such as 401, or one word. What a provider writes about it stays out, because it may quote what
+    it was sent."""
+    found = re.search(r"\b[45]\d\d\b|deadline|time(?:d )?\s?out|refus|credit|connect", why, re.IGNORECASE)
+    return found[0].lower().replace(" ", "") if found else "other"
 
 
 class GatewayError(ProviderError):

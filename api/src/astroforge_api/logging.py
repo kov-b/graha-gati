@@ -34,6 +34,15 @@ FIELDS = (
     "duration_ms",
     "attempts",
     "error_type",
+    # how an answer went. Words of a fixed list and numbers: never a question, an answer or a chart
+    "outcome",
+    "limited",
+    "provider",
+    "model",
+    "ms",
+    "tried",
+    "why",
+    "stands",
 )
 
 

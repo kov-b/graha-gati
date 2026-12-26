@@ -15,7 +15,12 @@ def markdown(desk: Desk, verdict: str = "", how: str = "") -> str:
         if worst is None or worst == 2
         else ("The claim can't be made as it stands" if worst == 0 else "The claim needs a correction")
     )
+    open_ends = desk.open_ends()
+    if open_ends and (worst is None or worst == 2):  # nobody may take silence for a yes
+        head = "Not finished: nobody can say yet whether the claim holds"
     lines = [f"# {head}", "", f"**{about.name}**", "", *(f"> {c.text}" for c in about.claims), ""]
+    if open_ends:
+        lines += [f"**This audit is not finished:** {'; '.join(open_ends)}.", ""]
     if verdict:
         lines += [verdict, ""]
     lines += [f"- {c}" for c in corrected(desk.exam, found)] + [""]

@@ -44,7 +44,7 @@ def test_the_check_never_flags_the_engines_own_words(start):
 
 def test_houses_are_from_the_moon_when_the_birth_time_is_unknown():
     lines = TEXT.split("\n")
-    unknown = positions.parse("\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]]))
+    unknown = positions.parse("\n".join([lines[0], positions.TIME_UNKNOWN, *lines[1:]]))
     assert "2 June 2027: Saturn enters Aries, your 12th house from the Moon" in [
         e.text for e in year.year_events(unknown, TODAY)
     ]

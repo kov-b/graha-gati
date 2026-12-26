@@ -91,7 +91,7 @@ def test_the_engines_own_list_is_right_and_houses_are_from_the_moon_when_the_bir
     asked = ahead.asked_for(SEED, CHART)
     assert asked is not None and claims.examine(ahead.reply(asked, CHART), CHART, today=CHART.today).wrong == []
     lines = TEXT.split("\n")
-    unknown = positions.parse("\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]]))
+    unknown = positions.parse("\n".join([lines[0], positions.TIME_UNKNOWN, *lines[1:]]))
     assert (
         ahead.told(asked.turns[0], unknown)
         == "Jupiter enters Cancer, the 3rd from your Moon, on 24 January 2027 at 20:01 UTC"

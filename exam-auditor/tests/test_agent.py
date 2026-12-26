@@ -195,8 +195,10 @@ def test_a_lead_is_no_finding_until_somebody_has_understood_it(make: Make):
     desk = Desk(exam)
     assert "1. CLAIM: " in desk.beginning() and "ALREADY FOUND" not in desk.beginning()
     page = report.markdown(desk)
-    assert "# The claim holds" in page and "Nobody has looked at it." in page
+    assert "# Not finished" in page and "Nobody has looked at it." in page and "claim holds," not in page
     assert "dropped" in desk.use("answer_lead", no(1)) and accused(desk) == []
+    assert "# Not finished" in report.markdown(desk)  # and nobody has read a single answer
+    desk.use("read_exam", {})
     assert "# The claim holds" in report.markdown(desk) and "No fault: The makers say so" in report.markdown(desk)
     # and the other way round, with a second thought
     assert "Lead 1 counts" in (said := desk.use("answer_lead", no(1, holds=True))) and "All leads are answered" in said
@@ -206,6 +208,24 @@ def test_a_lead_is_no_finding_until_somebody_has_understood_it(make: Make):
     assert accused(desk) == []
     with pytest.raises(ValueError, match="There are 1 leads"):
         desk.use("answer_lead", no(2))
+
+
+def test_no_report_says_that_a_claim_holds_which_nobody_has_looked_at(make: Make):
+    """It once said so of 19 of 20 where the saved answers say 5, because nobody had answered the lead."""
+    rows = [a.model_dump(exclude_none=True) | {"passed": i < 5} for i, a in enumerate(make().answers[:20])]
+    wrong = make(rows, claims=[{"text": "19 of 20 are right", "passed": 19, "of": 20}])
+    page = report.markdown(Desk(wrong))
+    assert page.startswith("# Not finished") and "20 of 20 answers have not been read" in page
+    for script in (["I won't."], [[("read_exam", {})]] * 9):  # Claude has nothing to say, and Claude runs out of rounds
+        done = audit(Script(*script), "a-model", CHEAP, Desk(wrong), max_rounds=3)
+        assert report.markdown(done.desk, done.verdict).startswith("# Not finished")
+    # a page is read, and the rest isn't
+    desk = Desk(make())
+    desk.use("read_answers", {})
+    assert "40 of 48 answers have not been read" in report.markdown(desk)
+    # a fault that is proven stays the headline, with the open ends below it
+    desk.use("report_finding", lima("q1", "q2", "q3"))
+    assert "can't be made" in (page := report.markdown(desk)).split("\n")[0] and "not finished" in page
 
 
 def test_a_part_of_the_claim_without_a_question(make: Make):

@@ -167,6 +167,10 @@ class Desk:
         self.answered: dict[int, AnswerLead] = {}
         #: what the agent has written down itself, the leads that it has confirmed, and plain arithmetic that accuses nobody
         self.found = [f for f in seen if f.weight is Weight.NOTE]
+        #: the answers that somebody has had before them. Without that nobody can say that a claim holds
+        self.read: set[str] = set()
+        #: why the agent stopped before it was done, if it did
+        self.cut_short = ""
         self.tries = 0
         self.turned_away = 0
 
@@ -217,8 +221,21 @@ class Desk:
         parts += [self._shown(a) for a in e.answers]
         whole = "\n\n".join(parts)
         if len(whole) <= WHOLE:
+            self.read = set(self.by_id)
             return whole
-        return f"{whole[:WHOLE].rsplit('<answer', 1)[0]}\nThis is as much as fits. The rest of the {len(e.answers)} answers: read_answers."
+        part = whole[:WHOLE].rsplit("<answer", 1)[0]
+        self.read |= {i for i in self.by_id if f'<answer id="{i}"' in part}
+        return f"{part}\nThis is as much as fits. The rest of the {len(e.answers)} answers: read_answers."
+
+    def open_ends(self) -> list[str]:
+        """What is missing before "the claim holds" can be said."""
+        unread = [i for i in self.by_id if i not in self.read]
+        leads = [str(n) for n in range(1, len(self.leads) + 1) if n not in self.answered]
+        return [
+            *([f"the agent stopped early: {self.cut_short}"] if self.cut_short else []),
+            *([f"{len(unread)} of {len(self.by_id)} answers have not been read"] if unread else []),
+            *([f"nobody has said whether lead {', '.join(leads)} holds"] if leads else []),
+        ]
 
     def _shown(self, a: Answer) -> str:
         """One answer as it was saved, with what the application and the judge had before them."""
@@ -242,6 +259,7 @@ class Desk:
         rows = [a for a in self.exam.answers if (not q.ids or a.id in q.ids) and q.passed in (None, a.passed)
                 and (not q.contains or q.contains.casefold() in f"{a.question} {a.answer}".casefold())]  # fmt: skip
         page = rows[q.skip : q.skip + PAGE]
+        self.read |= {a.id for a in page}
         said = [self._shown(a) for a in page]
         left = len(rows) - q.skip - len(page)
         return "\n".join([*said, f"{left} more: skip={q.skip + len(page)}" if left > 0 else "That is all of them."])

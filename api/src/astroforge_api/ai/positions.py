@@ -1,17 +1,11 @@
 """The chart a visitor's browser sends to Ask, checked and read.
 
 The page computes every chart in the browser and keeps the birth on the device. A question carries the page's own summary
-of the chart (``kContext`` in web/), the text the Ask box shows under "What is sent with each question":
+of the chart (``kContext`` in web/), the text the Ask box shows under "What is sent with each question": signs, houses and stars.
+Its longer summaries, with degrees or with the birth itself, are refused here.
 
-- ``positions`` (the default): signs, houses and stars only;
-- ``anon``: also whole degrees, padas, strengths, yogas and periods, with no name, place or date of birth.
-
-The page's third summary, ``full``, names the birth and is refused here: this service never receives a birth date.
-
-``parse`` accepts the text only when every line is one the page writes in those two scopes, in its own words,
-and the first line says the birth is withheld; anything else is refused before a model sees it. From the
-``ASCENDANT``, ``PLANETS``, ``HOUSE LORDS`` and ``BIRTH TIME UNKNOWN`` lines it builds a ``PublicChart``, which the
-fact router and the answer's fact check read like the engine's own chart (``facts.ChartFacts``).
+``parse`` accepts the text only when every line, from its first word to its last, is one that the page can write. Then it builds a
+``PublicChart``, which the fact router and the answer's fact check read like the engine's own chart (``facts.ChartFacts``).
 """
 
 from __future__ import annotations
@@ -22,37 +16,59 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Final, Literal
 
-from astroforge_api.ai.guardrails import INJECTION, NINE
+from astroforge_api.ai.guardrails import NINE
+from astrology_core.ayanamsa import AYANAMSA_NAMES
 from astrology_core.constants import NAKSHATRAS, SIGNS_EN
 
 MAX_CHARS: Final = 20_000
 MAX_LINES: Final = 120
 WITHHELD: Final = "CHART: name, birth date, time and place withheld by the user. "
-#: every line the page writes in the positions and anon scopes begins with one of these
-HEADS: Final = (
-    "BIRTH TIME UNKNOWN: ", "ASCENDANT: ", "PLANETS:", "HOUSE LORDS: ", "OCCUPANTS: ", "ASPECTS (rasi drishti): ",
-    "FUNCTIONAL (Parashara ch. 34 for ", "SHADBALA rupas ", "SARVASHTAKAVARGA by house 1-12: ", "JAIMINI: ",
-    "PANCHANGA AT BIRTH: ", "YOGAS FORMED: ", "RAJA YOGA: ", "DHANA YOGA: ", "VIPAREETA RAJA YOGA: ", "NABHASA: ",
-    "AVASTHAS: ", "DOSHAS: ", "VIMSHOTTARI: running now ", "UPCOMING SUB-PERIODS: ", "YOGINI now: ",
-    "CHARA DASHA now: ", "TRANSITS TODAY (", "TRANSIT WINDOW ", "STATIONS: ",
-)  # fmt: skip
+TIME_UNKNOWN: Final = (
+    "BIRTH TIME UNKNOWN: the ascendant, houses, house lords, divisional ascendants and anything counted from them are NOT reliable for "
+    "this chart. Say so whenever an answer would depend on them, and read from the Moon and the planets' signs instead."
+)
 _SIGN = "|".join(SIGNS_EN)
 _NAK = "|".join(sorted(NAKSHATRAS, key=len, reverse=True))
 _GRAHA = "|".join(NINE)
-AYANAMSA: Final = re.compile(
-    r"^CHART: name, birth date, time and place withheld by the user\. ([A-Za-z][A-Za-z ()'.-]{1,40}) ayanamsa, sidereal, "
-)
-VARGA: Final = re.compile(rf"^D-\d{{1,2}} [A-Za-z]+ \(asc (?:{_SIGN})\): ")
+_MONTH = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
+_AYANAMSA = "|".join(re.escape(name) for name in sorted(AYANAMSA_NAMES.values(), key=len, reverse=True))
+_HOUSE = r"(?:[1-9]|1[0-2])"
+_DIGNITY = "Exalted|Debilitated|Moolatrikona|Own sign|Friend's sign|Neutral sign|Enemy's sign|no dignity"
+_HIT = rf"(?:{_GRAHA})(?:\+(?:{_GRAHA}))*"
+_ASPECT = rf"(?:{_GRAHA})->{_HIT} \((?:3rd|4th|5th|7th|8th|9th|10th) sign, house {_HOUSE}\)"
+_NAMED = rf"(?:(?:{_GRAHA})(?:, (?:{_GRAHA}))*)?"
+_TRANSIT = rf"(?:{_GRAHA}) (?:{_SIGN}) H{_HOUSE}/M{_HOUSE}(?: R)?"
+AYANAMSA: Final = re.compile(rf"^{re.escape(WITHHELD)}({_AYANAMSA}) ayanamsa, sidereal, ")
 ASCENDANT: Final = re.compile(
-    rf"^ASCENDANT: ({_SIGN})(?: (\d{{1,2}})°)?, ({_NAK})(?: pada ([1-4]))?\. Navamsa ascendant (?:{_SIGN})\. "
-    rf"Moon sign (?:{_SIGN}), birth star (?:{_NAK})(?: pada [1-4])?\.$"
+    rf"^ASCENDANT: ({_SIGN}), ({_NAK})\. Navamsa ascendant (?:{_SIGN})\. Moon sign (?:{_SIGN}), birth star (?:{_NAK})\.$"
 )
 PLANET: Final = re.compile(
-    rf"^ ({_GRAHA}): ({_SIGN})(?: (\d{{1,2}})°)?, house (\d{{1,2}}), ({_NAK})(?: pada ([1-4]))? "
-    rf"\(star lord (?:{_GRAHA})\), [^\n]*?(RETROGRADE|direct)(?:, COMBUST)?(?:, vargottama)?$"
+    rf"^ ({_GRAHA}): ({_SIGN}), house ({_HOUSE}), ({_NAK}) \(star lord (?:{_GRAHA})\), (?:{_DIGNITY}), "
+    rf"(RETROGRADE|direct)(?:, COMBUST)?(?:, vargottama)?$"
 )
-#: a planet's stay in the transit window (anon only): an indented line after TRANSIT WINDOW
-WINDOW_ROW: Final = re.compile(rf"^ (?:{_GRAHA}): (?:{_SIGN}) ")
+#: Every line that the page writes, whole. A line used to be known by its beginning alone, and behind "DOSHAS: none." a stranger could
+#: write whatever they liked to Claude, on our bill. Nothing gets in now that isn't in these patterns, and no name or date but today's.
+LINES: Final[tuple[tuple[str, re.Pattern[str]], ...]] = (
+    ("CHART: ", re.compile(
+        rf"{re.escape(WITHHELD)}(?:{_AYANAMSA}) ayanamsa, sidereal, whole-sign houses from the ascendant, (?:true|mean) nodes, "
+        r"Rahu and Ketu aspects (?:not used|7th only|5th, 7th and 9th)\. Positions from NASA JPL's DE440 ephemeris\."
+    )),
+    ("BIRTH TIME UNKNOWN: ", re.compile(re.escape(TIME_UNKNOWN))),
+    ("ASCENDANT: ", ASCENDANT),
+    ("PLANETS:", re.compile("PLANETS:")),
+    ("HOUSE LORDS: ", re.compile(
+        rf"HOUSE LORDS: {_HOUSE}=(?:{_GRAHA}) \(in house {_HOUSE}\)(?:, {_HOUSE}=(?:{_GRAHA}) \(in house {_HOUSE}\)){{11}}"
+    )),
+    ("OCCUPANTS: ", re.compile(
+        rf"OCCUPANTS: {_HOUSE}:\[(?:none|(?:{_GRAHA})(?:,(?:{_GRAHA}))*)\](?: {_HOUSE}:\[(?:none|(?:{_GRAHA})(?:,(?:{_GRAHA}))*)\]){{11}}"
+    )),
+    ("ASPECTS (rasi drishti):", re.compile(rf"ASPECTS \(rasi drishti\):(?: {_ASPECT}(?:; {_ASPECT})*)? ?")),
+    ("VIMSHOTTARI: ", re.compile(
+        rf"VIMSHOTTARI: running now (?:{_GRAHA}) major / (?:{_GRAHA}) sub / (?:{_GRAHA}) sub-sub \(dates withheld\)\."
+    )),
+    ("UPCOMING SUB-PERIODS: ", re.compile(rf"UPCOMING SUB-PERIODS: {_NAMED}\. NEXT MAJOR PERIODS: {_NAMED} \(dates withheld\)\.")),
+    ("TRANSITS TODAY (", re.compile(rf"TRANSITS TODAY \(\d{{1,2}} (?:{_MONTH}) \d{{4}}\): {_TRANSIT}(?:, {_TRANSIT}){{0,8}}")),
+)  # fmt: skip
 MONTHS: Final = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
 TODAY: Final = re.compile(rf"^TRANSITS TODAY \((\d{{1,2}}) ({'|'.join(MONTHS)}) (\d{{4}})\)", re.MULTILINE)
 LORDS: Final = re.compile(rf"(\d{{1,2}})=({_GRAHA}) \(in house (\d{{1,2}})\)")
@@ -106,7 +122,7 @@ class PublicBirth:
 
 @dataclass(frozen=True, slots=True)
 class PublicChart:
-    scope: Literal["positions", "anon"]
+    scope: Literal["positions"]
     ayanamsa_name: str
     birth: PublicBirth
     ascendant: PublicPlanet
@@ -143,45 +159,43 @@ def parse(text: str) -> PublicChart:
     ayanamsa = AYANAMSA.match(lines[0])
     if not ayanamsa:
         raise Refused("conventions")
-    if INJECTION.search(text):
-        raise Refused("injection")
     asc: PublicPlanet | None = None
     planets: list[PublicPlanet] = []
     lords: dict[int, str] = {}
-    timed, section = True, ""
-    for line in lines[1:]:
-        if line.startswith(" "):  # a planet's line, under PLANETS or under TRANSIT WINDOW
-            if section == "PLANETS:":
-                m = PLANET.match(line)
-                if not m:
-                    raise Refused("planet-line")
-                g, sign, deg, house, nak, pada, motion = m.groups()
-                planets.append(PublicPlanet(g, PublicZodiac(sign, float(deg) if deg else None),
-                                            PublicNakshatra(nak, int(pada) if pada else None), int(house),
-                                            motion == "RETROGRADE"))  # fmt: skip
-            elif section != "TRANSIT WINDOW " or not WINDOW_ROW.match(line):
-                raise Refused("indented-line")
-            continue
-        head = next((h for h in HEADS if line.startswith(h)), None)
-        if head is None and not VARGA.match(line):
-            raise Refused("unknown-line")
-        section = head or "VARGA"
-        if head == "BIRTH TIME UNKNOWN: ":
-            timed = False
-        elif head == "ASCENDANT: ":
-            m = ASCENDANT.match(line)
+    seen: list[str] = []
+    for line in lines:
+        if line.startswith(" "):  # a planet's line
+            m = PLANET.match(line) if seen and seen[-1] == "PLANETS:" else None
             if not m:
-                raise Refused("ascendant-line")
-            sign, deg, nak, pada = m.groups()
-            asc = PublicPlanet("Lagna", PublicZodiac(sign, float(deg) if deg else None),
-                               PublicNakshatra(nak, int(pada) if pada else None), 1, False)  # fmt: skip
+                raise Refused("planet-line")
+            g, sign, house, nak, motion = m.groups()
+            planets.append(
+                PublicPlanet(
+                    g, PublicZodiac(sign, None), PublicNakshatra(nak, None), int(house), motion == "RETROGRADE"
+                )
+            )
+            continue
+        head, whole = next(((h, p) for h, p in LINES if line.startswith(h)), ("", None))
+        if whole is None or head in seen:
+            raise Refused("unknown-line")
+        if not whole.fullmatch(line):
+            raise Refused("another-line")
+        seen.append(head)
+        if head == "ASCENDANT: " and (m := ASCENDANT.match(line)):
+            asc = PublicPlanet("Lagna", PublicZodiac(m[1], None), PublicNakshatra(m[2], None), 1, False)
         elif head == "HOUSE LORDS: ":
             lords = {int(n): g for n, g, _ in LORDS.findall(line)}
+    timed = "BIRTH TIME UNKNOWN: " not in seen
     if asc is None or sorted(p.graha for p in planets) != sorted(NINE) or sorted(lords) != list(range(1, 13)):
         raise Refused("incomplete")
     first = SIGNS_EN.index(asc.zodiac.sign_name)
     houses = [PublicHouse(SIGNS_EN[(first + i) % 12], lords[i + 1]) for i in range(12)]
-    scope: Literal["positions", "anon"] = "anon" if asc.zodiac.degree_in_sign is not None else "positions"
     return PublicChart(
-        scope, ayanamsa.group(1), PublicBirth(dt.time.min if timed else None), asc, tuple(planets), tuple(houses), text
+        "positions",
+        ayanamsa.group(1),
+        PublicBirth(dt.time.min if timed else None),
+        asc,
+        tuple(planets),
+        tuple(houses),
+        text,
     )

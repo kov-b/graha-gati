@@ -246,8 +246,32 @@ def look_for(claimed: list[str], question: str) -> str:
 
 
 def aloud(text: str) -> bool:
-    """Whether it thinks aloud or speaks of tools and instructions."""
-    return bool(_ALOUD.search(text))
+    """Whether it thinks aloud, speaks of tools and instructions, or speaks to us and not to the reader."""
+    return bool(_ALOUD.search(text) or _TO_US.search(text))
+
+
+#: Asked to put something right, Claude argued with the request instead, and a visitor read: "the passages you attached do not bear on the career
+#: reading, so I won't rewrite it. The reading above rests on ..." with nothing above it, and a green tick below. (Found on the live page, one press of three.)
+_TO_US: Final = re.compile(
+    r"\bI\s+(?:won['’]t|will\s+not|can['’]t|cannot|can\s+not|shouldn['’]t|should\s+not|am\s+not\s+going\s+to|need\s+not|don['’]t\s+need\s+to)\s+(?:re-?write|restate|revise|redo|amend)\b"
+    r"|\b(?:passages?|texts?|sources?|excerpts?|list|material|chart\s+data|corrections?)\s+(?:that\s+)?you\s*(?:['’]ve|have)?\s+(?:attached|supplied|gave|given|sent|provided|listed|quoted)\b"
+    r"|\bin\s+the\s+form\s+you\b|\bmy\s+(?:earlier|previous|last|original|prior)\s+(?:answer|reading|version|reply|draft)\b"
+    r"|\b(?:reading|answer|version|reply)\s+(?:given\s+)?above\b|\bthe\s+above\s+(?:reading|answer|version)\b"
+    r"|\b(?:here\s+is|here['’]s|below\s+is)\s+(?:the|a|my|your)\s+(?:corrected|revised|rewritten|re-written|updated|amended|new|clean(?:ed)?(?:-up)?)\b"
+    r"|\bI\s*(?:['’]ve|have)?\s+(?:corrected|rewritten|revised|amended)\s+(?:the|that|this|it|every|all|my)\b|\byour\s+(?:corrections?|instructions?)\b",
+    re.IGNORECASE,
+)
+
+
+def to_us(text: str) -> list[str]:
+    """The sentences that speak of the request, of another version of the answer, or of what was handed over."""
+    return [s.strip() for p in text.split("\n") for s in sentences(p) if _TO_US.search(s)]
+
+
+def without_talk(text: str) -> str:
+    """The answer without them."""
+    kept = ("".join(s for s in sentences(p) if not _TO_US.search(s)).rstrip() for p in text.split("\n"))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(kept)).strip()
 
 
 # ---------- words about its own work ----------

@@ -40,6 +40,9 @@ What the makers say openly about their exam, such as its size or its repeated ro
 When you are done, write two or three plain sentences for whoever has to decide: can the claim be made as it stands, and if not, what can. Say no more there than your findings prove."""
 
 
+ENOUGH = "it had asked for enough"
+
+
 @dataclass(frozen=True, slots=True)
 class Prices:
     """US$ for a million tokens."""
@@ -75,7 +78,7 @@ def audit(client: Any, model: str, prices: Prices, desk: Desk, max_rounds: int =
     messages: list[dict[str, Any]] = [{"role": "user", "content": desk.beginning()}]
     request = {"model": model, "max_tokens": max_tokens, "tools": specs(desk), "cache_control": {"type": "ephemeral"},
                "system": RULES, **(settings or {})}  # fmt: skip
-    spent, verdict, ended = Spent(), "", "it had asked for enough"
+    spent, verdict, ended = Spent(), "", ENOUGH
     for _ in range(max_rounds):
         # the next request reads all of the last one again, and may write as much as it is allowed to
         if (
@@ -113,6 +116,7 @@ def audit(client: Any, model: str, prices: Prices, desk: Desk, max_rounds: int =
         ]
     else:
         ended = "it had used all its rounds"
+    desk.cut_short = "" if ended == ENOUGH else ended
     return Audit(desk, verdict, ended, spent)
 
 

@@ -50,6 +50,7 @@ desk now says how many are still unread. Claude may have read about the case, so
 
 ## What it can't do
 
+- A report says "The claim holds" only when every answer has been read and every lead answered. Otherwise its headline is "Not finished", and it names what is missing. Until 26 December silence counted as a yes. A reviewer found that.
 - It sees what was saved. How the answers were produced, and what was thrown away before, it can't know.
 - Whether an answer is wrong stays a judgement. The report says whose, and quotes the words.
 - `grader.py` is the makers' code and is run. It gets no secrets of yours, but it is no sandbox: use a container for an exam of strangers.

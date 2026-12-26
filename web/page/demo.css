@@ -377,8 +377,7 @@ body.lvl-1
 }
 /* what the line under the box says already; and a box to tick that has nothing to do here (ask.js sends no such wish) */
 #kAsk > .note,
-#kAsk .k-askopt .mu-chk,
-body.lvl-1 #kAsk .k-askopt {
+#kAsk .k-askopt {
   display: none;
 }
 #kAsk .k-sent {

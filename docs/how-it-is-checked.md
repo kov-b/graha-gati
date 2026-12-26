@@ -14,6 +14,10 @@ Something wrong goes back to Claude once, with the engine's value. A sentence th
 engine answers where it can, and otherwise no answer is shown. A sentence about "what the classical texts say" needs a passage that was really found
 ([`ai/wording.py`](../api/src/astroforge_api/ai/wording.py)).
 
+A second version has to be an answer. Asked to put something right, Claude now and then argued with the request instead ("the passages you attached do not bear on ..., so I won't rewrite it"),
+and a reviewer got that from the big button on the first page, with a green tick below. In 16 of 1,438 saved answers a sentence spoke to us and not to the reader. Such a sentence is taken out now,
+and a version that has little else is not shown: the first one stands, or the engine's facts.
+
 Code may make an answer less sure, never surer. A doubt that Claude wrote stays.
 
 **What it can't do.**

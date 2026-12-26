@@ -26,7 +26,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from astroforge_api.ai import claims, policy, positions, wording
 from astroforge_api.ai.ask_tools import AskTools
-from astroforge_api.ai.gateway import GatewayError, Result
+from astroforge_api.ai.gateway import GatewayError, Result, cause
 from astroforge_api.ai.provider import Message
 from astroforge_api.ai.public import (
     SOURCES,
@@ -396,7 +396,9 @@ class YearAhead:
                                           schema=Form, tools=tools)  # fmt: skip
         except GatewayError as exc:
             self.ask.monthly.add(exc.tokens)
-            log.warning("year ahead: no form", extra={"tried": exc.tried, "attempts": exc.attempts, "why": exc.why})
+            log.warning(
+                "year ahead: no form", extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)}
+            )
             return None
         self.ask.count(r)
         return r
