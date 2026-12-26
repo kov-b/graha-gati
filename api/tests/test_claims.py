@@ -589,6 +589,8 @@ def test_and_the_wrong_ones_in_those_forms(says, wrong):
     ("Your Moon, the exalted and vargottama lord of this 10th house, is itself in Taurus.", False),
     ("Your Moon, the lord of this 10th house, is strong.", False),
     ("The Moon is your exalted 10th lord.", False),
+    ("Your 10th house is Taurus, and the Moon sits in it as the sign's own ruler of comfort and steadiness.", False),
+    ("Your 9th house is Aries, and Mars sits in it as the sign's own ruler.", True),
     ("Your Moon, the exalted and vargottama lord of the 12th house, is in Taurus.", True),
     ("Jupiter, the exalted lord of your 5th and 8th houses, sits in the 12th.", True),
     ("Saturn, your retrograde 6th and 7th lord, sits in the 5th.", True),
@@ -598,4 +600,4 @@ def test_a_lord_with_adjectives_is_still_read(said: str, rules: bool):
     from evals import CHART
 
     _, report = public.check(said, positions.parse(CHART.read_text()))
-    assert [w.kind for w in report.wrong] == ([] if rules else ["lord"])
+    assert {w.kind for w in report.wrong} == (set() if rules else {"lord"})

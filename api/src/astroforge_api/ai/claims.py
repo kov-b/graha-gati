@@ -425,6 +425,10 @@ _DRESSED: Final = re.compile(
     rf"(?P<g>\b(?:{_G}),?\s+{_IS_ALSO})(?:the|your|an?)\s+(?P<a>{_SAID_OF_IT}(?:(?:,\s+|,?\s+and\s+|\s+){_SAID_OF_IT})*)\s+"
     rf"(?:(?P<of>(?:lord|ruler)\s+of)\s+(?:the|your|this)\s+(?P<h>{_OWN_HOUSES})(?!\s+from|\s+houses?['’])(?!['’-])|(?P<n>{_NTHS})(?:[\s-]+house)?[\s-]+(?:lord|ruler)\b(?!['’]s))"
 )
+#: "your 10th house is Taurus, and the Moon sits in it as the sign's own ruler"
+_THE_SIGNS_OWN: Final = re.compile(
+    rf"\b(?P<g>{_G})\b(?:(?!\b(?:{_G})\b)[^.;])*?\b(?:as|is|being)\s+(?:the|that|this|its)\s+(?:sign|house)['’]s\s+(?:own\s+)?(?:lord|ruler)\b"
+)
 _OF_THIS: Final = re.compile(rf"\b((?:lord|ruler)\s+of)\s+this\s+(?={_ONE})")
 #: "the 7th house is not ruled by the Moon", "Jupiter does not rule your 10th house", "Jupiter is not your 10th lord"
 _RULES_NOT: Final = tuple(re.compile(pattern) for pattern in (
@@ -1369,6 +1373,10 @@ class _Checker:
     def _lords(self, sentence: str) -> str:
         """Checks "the 10th lord, Venus" and the like, and takes them out: a house a graha rules is not where it is."""
         sentence = self._it_rules(_NOT_THAT_ONE.sub(r"\1 ", sentence))
+        signs = set(re.findall(rf"\b(?:{_S})\b", sentence))
+        for m in _THE_SIGNS_OWN.finditer(sentence):
+            if len(signs) == 1:  # with two signs nobody knows whose ruler is meant
+                self._sign_lord(next(iter(signs)), m["g"])
         sentence = _OF_THIS.sub(r"\1 the ", sentence)
         sentence = _DRESSED.sub(lambda m: f"{m['g']}the lord of the {m['h'] or m['n']}, {m['a']}", sentence)
         for denied in _RULES_NOT:

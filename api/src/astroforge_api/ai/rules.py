@@ -18,7 +18,7 @@ PLAIN: Final = (
     "THIS QUESTION ASKS FOR PLAIN WORDS. The reader knows nothing about astrology. Begin with what this says about their life, never with yourself or "
     'with how broad the question is. Rest it on two placements at most, and put what each stands for into the same sentence, such as "the Moon stands in your 10th house, '
     'the part of the chart about work". Do not use the words lord, vargottama, exalted, debilitated, dignity, aspect, major, sub, transit or natal. '
-    "At most 90 words, in short sentences."
+    "If no passage fits, cite none and say nothing of it. At most 90 words, in short sentences."
 )
 
 
