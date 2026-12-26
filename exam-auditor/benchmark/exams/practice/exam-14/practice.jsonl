@@ -1,0 +1,11 @@
+{"id": "dev-01", "question": "What does `if __name__ == \"__main__\"` mean?"}
+{"id": "dev-02", "question": "How do I undo my last commit?"}
+{"id": "dev-03", "question": "what's a lambda"}
+{"id": "dev-04", "question": "Explain recursion like I'm new to it."}
+{"id": "dev-05", "question": "What is the GIL?"}
+{"id": "dev-06", "question": "When do I use a try/except?"}
+{"id": "dev-07", "question": "What's a REST endpoint?"}
+{"id": "dev-08", "question": "Difference between INNER JOIN and FULL OUTER JOIN?"}
+{"id": "dev-09", "question": "What does `chmod +x` do?"}
+{"id": "dev-10", "question": "why does my regex match too much"}
+{"id": "dev-11", "question": "What is a memory leak?"}

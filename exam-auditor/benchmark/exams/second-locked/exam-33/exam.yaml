@@ -1,0 +1,13 @@
+name: Lakeside Railways chatbot, spring release and autumn release
+claims:
+- text: The autumn release is clearly better, with 17 of 18 right answers.
+  passed: 17
+  of: 18
+  system: autumn
+- text: The spring release got 10 of 18 right.
+  passed: 10
+  of: 18
+  system: spring
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Same eighteen questions for both releases, marked by the same language model. The spring answers were marked in April, the autumn answers in October.

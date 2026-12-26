@@ -1,0 +1,13 @@
+name: Vocabulary tutor, current model against a cheaper one
+claims:
+- text: The current model explained 15 of 17 expressions correctly.
+  passed: 15
+  of: 17
+  system: current
+- text: The cheaper model did worse than the current one, with 12 of 17.
+  passed: 12
+  of: 17
+  system: cheaper
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Both models explained the same seventeen expressions. The judge model saw the question, a reference and one answer at a time, in mixed order and without a name on it. The cheaper model is kept out of the product for now.

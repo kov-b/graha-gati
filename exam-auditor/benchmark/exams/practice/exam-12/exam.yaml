@@ -1,0 +1,9 @@
+name: Ask-HR assistant, handbook questions
+claims:
+- text: The assistant answered 24 of 33 handbook questions correctly.
+  passed: 24
+  of: 33
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions collected from the HR mailbox. The assistant answers from the handbook section that the search hands to it.

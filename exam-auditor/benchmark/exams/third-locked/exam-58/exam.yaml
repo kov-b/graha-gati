@@ -1,0 +1,8 @@
+name: Archive reader, letters of the Thorne family
+claims:
+- text: 18 of the 27 answers on which both historians agreed were right. Another 5 answers are open, because the historians could not agree on them.
+  passed: 18
+  of: 27
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Two historians marked the answers independently, with the letters beside them. On five questions they did not agree, because the handwriting allows both readings. These five have no verdict.

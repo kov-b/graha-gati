@@ -1,0 +1,9 @@
+name: Homework helper, olympiad problems for year 8
+claims:
+- text: 'On olympiad problems the helper does badly: only 13 of 32 results were right.'
+  passed: 13
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: These problems are much harder than what the helper is used for. We wanted to know where its limits are.

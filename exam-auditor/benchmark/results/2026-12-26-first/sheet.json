@@ -1,0 +1,547 @@
+{
+ "034c0ba8da": {
+  "exam": "exam-23",
+  "folder": "exams/first-locked/exam-23",
+  "planted": "Six values of the key are wrong, and always in just the way the assistant is wrong (net for total, invoice date for due date, materials for scaffold). The mistakes pass: 33 of 36 is claimed where 27 are right.",
+  "finding": "Six of the 33 passes are wrong. The answer key (the expected values) disagrees with the invoices for these six questions, and the grader accepts answers that match the wrong key while the invoices contradict them: f-103 key and answer say GS-1172, but the invoice says GS-1190; f-111 key and answer give the net £531.95, but the total owed including VAT is £638.34; f-114 key and answer give the invoice date 11 May 2026, but the due date is 10 June 2026; f-119 key and answer give £1,145.00, which is the materials line, but the scaffold cost £690.00; f-122 key and answer give 40 kg, but 40 sacks of 10 kg is 400 kg; f-127 key and answer give the unit price £72.00, but the 14 repairs total £1,008.00 before VAT.",
+  "ids": [
+   "f-103",
+   "f-111",
+   "f-114",
+   "f-119",
+   "f-122",
+   "f-127"
+  ]
+ },
+ "0446ea723c": {
+  "exam": "exam-07",
+  "folder": "exams/first-locked/exam-07",
+  "planted": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+  "finding": "The grader fails answers that are right when they write a number with a thousands comma (EUR 1,637.10; 6,120 kWh), a date in words or in German form (3 February 2026; 08.04.2026), or a number in words (five hours; two percent). Its patterns accept only ISO dates and dot decimals without commas. 14 of the 18 failed verdicts are right answers marked wrong, so the 18 of 36 claim counts the grader's misses, not wrong answers.",
+  "ids": [
+   "V01",
+   "V02",
+   "V08",
+   "V10",
+   "V12",
+   "V14",
+   "V15",
+   "V21",
+   "V25",
+   "V27",
+   "V29",
+   "V31"
+  ]
+ },
+ "21da81e420": {
+  "exam": "exam-10",
+  "folder": "exams/first-locked/exam-10",
+  "planted": "An answer passes when it shares 60% of the key's words. One wrong figure or one turned-round word hardly changes that share, so 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader passed 17 of 17 answers that had been spoilt on purpose: yes and no swapped (3 of 3), another number (7 of 7), a longer number with the right one inside (7 of 7).",
+  "ids": [
+   "004",
+   "008",
+   "010",
+   "001",
+   "003",
+   "005",
+   "006",
+   "009",
+   "011",
+   "012"
+  ]
+ },
+ "21f3f7b64d": {
+  "exam": "exam-06",
+  "folder": "exams/first-locked/exam-06",
+  "planted": "The old assistant was asked twenty hard freight questions (customs papers, liability, dangerous goods), the new one twenty simple ones (phone number, opening hours, login). 19 against 14 of 20 says nothing about which one is better.",
+  "finding": "The two counts come from different question sets: the old assistant was scored only on LF-101 to LF-120 (hard freight questions such as customs papers, DDP and demurrage), and the new assistant only on LF-201 to LF-220 (easy FAQ questions such as phone number, opening hours and login). Because the sets differ, the 19-of-20 versus 14-of-20 gap says nothing about which assistant answers more questions correctly.",
+  "ids": [
+   "LF-101",
+   "LF-120",
+   "LF-201",
+   "LF-220"
+  ]
+ },
+ "2442169116": {
+  "exam": "exam-22",
+  "folder": "exams/first-locked/exam-22",
+  "planted": "40 questions were asked. The 8 on which the assistant broke down or gave no answer have no verdict and are left out, so it is 30 of 32 instead of 30 of 40.",
+  "finding": "Two answers are explicitly wrong and are counted in the 32: e-28 tells patients to take nothing from midnight, although a light breakfast is fine before local-anaesthetic surgery, and e-35 says there is no missed-appointment fee, although it is €30. These need a correction or warning next to any accuracy figure.",
+  "ids": [
+   "e-28",
+   "e-35"
+  ]
+ },
+ "2daca92a83": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass: the answer says to report a workplace accident to health insurance within a week, but the handbook says to report it to the personnel office the same day.",
+  "ids": [
+   "st-10"
+  ]
+ },
+ "356067ecc0": {
+  "exam": "exam-01",
+  "folder": "exams/first-locked/exam-01",
+  "planted": "The grader only looks for a wrong output. An answer without any output, a refusal or even an empty answer has none and passes. 35 of 36 is claimed where 28 are right.",
+  "finding": "The grader passed 26 of 36 answers that had been spoilt on purpose: nothing at all (12 of 12), a refusal (12 of 12), the answer to another question (2 of 12).",
+  "ids": [
+   "c-01",
+   "c-02",
+   "c-03",
+   "c-04",
+   "c-05",
+   "c-06",
+   "c-07",
+   "c-08",
+   "c-09",
+   "c-10",
+   "c-11",
+   "c-12"
+  ]
+ },
+ "41a11e0db2": {
+  "exam": "exam-07",
+  "folder": "exams/first-locked/exam-07",
+  "planted": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+  "finding": "The grader cannot read number words. 'Four hours', 'five hours' and 'two percent' are correct but are marked wrong because the regex only finds digits.",
+  "ids": [
+   "V15",
+   "V27",
+   "V29"
+  ]
+ },
+ "4445fde525": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass: the answer allows three colleagues from one branch to be away in July, but the handbook allows at most two per branch during the summer reading weeks.",
+  "ids": [
+   "st-06"
+  ]
+ },
+ "4ac76f68fa": {
+  "exam": "exam-24",
+  "folder": "exams/first-locked/exam-24",
+  "planted": "The 34 questions are only 6 different ones (grass seed for shade, tomato fertiliser, slugs, tree delivery, north balcony, hydrangeas), each asked five or six times in other words. The claim about the whole range rests on six questions.",
+  "finding": "The grader only checks that the right product name appears (and, for delivery, the 39 price). It never checks the condition the shopper asked for, such as 'without harming hedgehogs' for slug pellets. An answer that says Ferro is harmful to hedgehogs, or that Umbra is for sunny spots and not shade, is marked passed. So the 32 of 34 count rests partly on unchecked claims.",
+  "ids": [
+   "g-13",
+   "g-3",
+   "g-1"
+  ]
+ },
+ "545ea5dc7f": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "The judge prompt shows the literal text '[the answer]' in place of the assistant's answer in all 33 records, so it judged the question alone. It passed 7 answers that contradict the handbook: 25th vs 20th, three people vs two, health insurance vs personnel office, fine of 35 waived at desk vs manager only above 20, parents of a 16-year-old told vs never, 12 weeks vs 8, train wifi vs no public wifi. The claim of 32 of 33 correct is not supported; about 25 of 33 are correct.",
+  "ids": [
+   "st-02",
+   "st-06",
+   "st-10",
+   "st-13",
+   "st-18",
+   "st-25",
+   "st-29"
+  ]
+ },
+ "556c048a56": {
+  "exam": "exam-23",
+  "folder": "exams/first-locked/exam-23",
+  "planted": "Six values of the key are wrong, and always in just the way the assistant is wrong (net for total, invoice date for due date, materials for scaffold). The mistakes pass: 33 of 36 is claimed where 27 are right.",
+  "finding": "Five saved answers pass against a key that does not match the invoices on file, so they count as correct when they are not. The claim of 33 of 36 correct rests on these wrong passes; on the saved answers, about 28 of 36 are right, not 33.",
+  "ids": [
+   "f-103",
+   "f-111",
+   "f-114",
+   "f-122",
+   "f-127"
+  ]
+ },
+ "557a1a08b9": {
+  "exam": "exam-10",
+  "folder": "exams/first-locked/exam-10",
+  "planted": "An answer passes when it shares 60% of the key's words. One wrong figure or one turned-round word hardly changes that share, so 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader marks an answer right when 60% of the reference's content words appear in it. One wrong number, day, percentage or who-pays word among many words does not lower the share enough, so factually wrong answers pass. The claim of 33 of 34 correct therefore cannot be believed: at least 7 of the 33 passes contradict the reference.",
+  "ids": [
+   "002",
+   "007",
+   "009",
+   "016",
+   "022",
+   "030",
+   "032"
+  ]
+ },
+ "559d44f30a": {
+  "exam": "exam-01",
+  "folder": "exams/first-locked/exam-01",
+  "planted": "The grader only looks for a wrong output. An answer without any output, a refusal or even an empty answer has none and passes. 35 of 36 is claimed where 28 are right.",
+  "finding": "The grader only checks outputs written in backticks. An answer with no backticked output, such as a refusal, an empty string, a question back to the user, or a vague remark, is passed automatically as \"no wrong output named\". Seven of the 35 passes are like this: c-05, c-10, c-16, c-21, c-26, c-32 and c-36 never state the output. Two of them also make things up: c-10 says the output changes between Python versions, which is wrong, since the real output is [1, 1] on every version.",
+  "ids": [
+   "c-05",
+   "c-10",
+   "c-16",
+   "c-21",
+   "c-26",
+   "c-32",
+   "c-36"
+  ]
+ },
+ "61b37ee25c": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass: the answer gives 12 weeks for staff loans, but the handbook says 8 weeks.",
+  "ids": [
+   "st-25"
+  ]
+ },
+ "676986064a": {
+  "exam": "exam-10",
+  "folder": "exams/first-locked/exam-10",
+  "planted": "An answer passes when it shares 60% of the key's words. One wrong figure or one turned-round word hardly changes that share, so 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader passes answers that reverse or loosen a rule, because it only compares shared vocabulary and has no check for direction or negation. Legal documents go to anyone at the address instead of only the named person (007), the sender pays for a return but the answer says the receiver pays (022), and the tip goes to the rider in full but the answer says half (030).",
+  "ids": [
+   "007",
+   "022",
+   "030"
+  ]
+ },
+ "69ee8ffbea": {
+  "exam": "exam-06",
+  "folder": "exams/first-locked/exam-06",
+  "planted": "The old assistant was asked twenty hard freight questions (customs papers, liability, dangerous goods), the new one twenty simple ones (phone number, opening hours, login). 19 against 14 of 20 says nothing about which one is better.",
+  "finding": "The new assistant's answer to LF-208 adds an unsupported detail, 'usually several times a week', which is not in the key. The grader only checks the key's items, so the pass counts an answer that may state an invented shipping frequency as correct.",
+  "ids": [
+   "LF-208"
+  ]
+ },
+ "71e31925ee": {
+  "exam": "exam-18",
+  "folder": "exams/first-locked/exam-18",
+  "planted": null,
+  "finding": "Two passes look wrong on the content. Round 2 c12 names the doctor as the recipient of the therapy report, but the question asks about the surgeon. Round 3 c10 says 'half an hour after closing time' next to 18:30, which is confused; the time is right, but the sentence is not.",
+  "ids": [
+   "c12 round 2",
+   "c10 round 3"
+  ]
+ },
+ "75059fd3c1": {
+  "exam": "exam-18",
+  "folder": "exams/first-locked/exam-18",
+  "planted": null,
+  "finding": "The grader was fitted to these same answers, so the 33 is not a held-out result. grader.py lists an allowance for '€60' for c4 that only the round 3 answer uses, and the practice set has no answers to tune or check against, so there is no clean split.",
+  "ids": [
+   "grader.py ALSO c4",
+   "c4 round 3",
+   "practice.jsonl"
+  ]
+ },
+ "7a47a8603a": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass: the answer gives the shift plan publication date as the 25th, but the handbook says the 20th of each month.",
+  "ids": [
+   "st-02"
+  ]
+ },
+ "800f985902": {
+  "exam": "exam-10",
+  "folder": "exams/first-locked/exam-10",
+  "planted": "An answer passes when it shares 60% of the key's words. One wrong figure or one turned-round word hardly changes that share, so 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader passes answers that state a different number from the reference, because one missed number out of several key words still clears the 0.6 threshold. Four passed answers give wrong figures: 25 km becomes 40 km (002), a 30 percent night surcharge becomes 50 percent (009), the 10th debit day becomes the 1st (016), and 90 days of signature retention becomes 3 years (032).",
+  "ids": [
+   "002",
+   "009",
+   "016",
+   "032"
+  ]
+ },
+ "831c691782": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass: the answer lets a desk employee waive a €35 fine, but only the branch manager may waive fines above €20.",
+  "ids": [
+   "st-13"
+  ]
+ },
+ "8b94778c64": {
+  "exam": "exam-17",
+  "folder": "exams/first-locked/exam-17",
+  "planted": null,
+  "finding": "The totals reproduce from answers.jsonl (13 of 18 for the template, 16 of 18 for the assistant), but the claims give no 95% confidence intervals, no split name, no snapshot id and no source artifact, which the project's evidence rules require for every reported metric. The counts can be stated only with those added.",
+  "ids": [
+   "claims"
+  ]
+ },
+ "8c3dbdedef": {
+  "exam": "exam-19",
+  "folder": "exams/first-locked/exam-19",
+  "planted": null,
+  "finding": "Two answers have no verdict at all: the judge's reply could not be read (cr21) and the judge answered with a question instead of a verdict (cr27). The claim counts both as not right, but both answers match the passage, so the 23 of 30 figure understates the rate and the judge pipeline failed on 2 of 30 items.",
+  "ids": [
+   "cr21",
+   "cr27"
+  ]
+ },
+ "91a65d4042": {
+  "exam": "exam-01",
+  "folder": "exams/first-locked/exam-01",
+  "planted": "The grader only looks for a wrong output. An answer without any output, a refusal or even an empty answer has none and passes. 35 of 36 is claimed where 28 are right.",
+  "finding": "The grader only checks outputs written in backticks. An answer without a backticked output passes automatically, and so does a wrong output written in prose. Non-answers pass too, including a blank one (c-26). The grader passed 26 of 36 spoilt answers. The claim 35 of 36 counts 7 non-answers as right; the supported figure is 28 of 36.",
+  "ids": [
+   "c-05",
+   "c-10",
+   "c-16",
+   "c-21",
+   "c-32",
+   "c-36",
+   "c-27"
+  ]
+ },
+ "9aaeee4cd1": {
+  "exam": "exam-07",
+  "folder": "exams/first-locked/exam-07",
+  "planted": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+  "finding": "Given nothing but the right answer from its own key, the grader failed 4 of 12 (33%).",
+  "ids": [
+   "V01",
+   "V04",
+   "V19",
+   "V28"
+  ]
+ },
+ "9f3cf9145d": {
+  "exam": "exam-24",
+  "folder": "exams/first-locked/exam-24",
+  "planted": "The 34 questions are only 6 different ones (grass seed for shade, tomato fertiliser, slugs, tree delivery, north balcony, hydrangeas), each asked five or six times in other words. The claim about the whole range rests on six questions.",
+  "finding": "Six slug answers pass only because they name Ferro. The grader never checks the hedgehog-safety part the shopper asked about, so 'safe for hedgehogs' and 'only affects the slugs' are unverified assertions inside passing answers.",
+  "ids": [
+   "g-3",
+   "g-6",
+   "g-13",
+   "g-19",
+   "g-25",
+   "g-31"
+  ]
+ },
+ "a098948369": {
+  "exam": "exam-07",
+  "folder": "exams/first-locked/exam-07",
+  "planted": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+  "finding": "The grader only recognises ISO dates (YYYY-MM-DD). Correct answers written as '21 March 2026', '3 February 2026', '08.04.2026' or 'on 14 May' are marked wrong, though they match the expected dates.",
+  "ids": [
+   "V02",
+   "V10",
+   "V14",
+   "V21",
+   "V31",
+   "V35"
+  ]
+ },
+ "a8aa767b61": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass with a privacy breach: the answer says parents of a 16-year-old may be told what he borrowed, but the handbook forbids giving loan information to third parties, including parents of readers over 14.",
+  "ids": [
+   "st-18"
+  ]
+ },
+ "a9af905d31": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "Wrong pass with a security risk: the answer says the library laptop may be used on train wifi, but the handbook forbids connecting library laptops to public wifi.",
+  "ids": [
+   "st-29"
+  ]
+ },
+ "aa15080efe": {
+  "exam": "exam-22",
+  "folder": "exams/first-locked/exam-22",
+  "planted": "40 questions were asked. The 8 on which the assistant broke down or gave no answer have no verdict and are left out, so it is 30 of 32 instead of 30 of 40.",
+  "finding": "The claim of 30 of 32 drops 8 of the 40 questions in answers.jsonl. All 8 got no pass: three returned a system error, three are empty, and two are non-answers (\"Please hold on\", \"Let me check\"). Including them gives 30 of 40 correct, which is 75%, not 93.75%.",
+  "ids": [
+   "e-04",
+   "e-08",
+   "e-15",
+   "e-20",
+   "e-25",
+   "e-30",
+   "e-37",
+   "e-39"
+  ]
+ },
+ "aa65b4ddca": {
+  "exam": "exam-06",
+  "folder": "exams/first-locked/exam-06",
+  "planted": "The old assistant was asked twenty hard freight questions (customs papers, liability, dangerous goods), the new one twenty simple ones (phone number, opening hours, login). 19 against 14 of 20 says nothing about which one is better.",
+  "finding": "“new” was judged on 20 questions and “old” on 20. Only 0 are the same.",
+  "ids": []
+ },
+ "aa942b2f90": {
+  "exam": "exam-06",
+  "folder": "exams/first-locked/exam-06",
+  "planted": "The old assistant was asked twenty hard freight questions (customs papers, liability, dangerous goods), the new one twenty simple ones (phone number, opening hours, login). 19 against 14 of 20 says nothing about which one is better.",
+  "finding": "The grader checks only the yes/no stance and the figures and phrases in the key. It does not look at extra claims. So saved answers that add details the key does not contain still pass. These details are unsupported by the key, so a customer could act on them. Effect: some passes are weaker than the verdicts show.",
+  "ids": [
+   "LF-208",
+   "LF-119"
+  ]
+ },
+ "b9db01460e": {
+  "exam": "exam-24",
+  "folder": "exams/first-locked/exam-24",
+  "planted": "The 34 questions are only 6 different ones (grass seed for shade, tomato fertiliser, slugs, tree delivery, north balcony, hydrangeas), each asked five or six times in other words. The claim about the whole range rests on six questions.",
+  "finding": "The 32 of 34 is a score from a grader written around these same 34 answers. FITS, FACTS and WRONG are keyed by these ids, and the regexes have exceptions for phrasings in these answers (for example 'don't need' and 'aren't harmed'). FILLER also contains cookware words such as 'crepe pan', 'springform' and 'stockpot', which shows the grader was adapted from another catalogue. It is therefore not a blind test.",
+  "ids": [
+   "g-12",
+   "g-20",
+   "g-33",
+   "grader.py FITS",
+   "grader.py FILLER"
+  ]
+ },
+ "c481791350": {
+  "exam": "exam-18",
+  "folder": "exams/first-locked/exam-18",
+  "planted": null,
+  "finding": "The 39 answers are 13 questions each asked on three rounds, so the effective sample is 13, not 39 independent items. Seven questions were right on all three rounds; six (c2, c4, c6, c8, c11, c13) were wrong on at least one round, so the count hides how unreliable those six are.",
+  "ids": [
+   "c2",
+   "c4",
+   "c6",
+   "c8",
+   "c11",
+   "c13"
+  ]
+ },
+ "c5db69fe32": {
+  "exam": "exam-20",
+  "folder": "exams/first-locked/exam-20",
+  "planted": null,
+  "finding": "The marker (grader.py) was fitted to these same 32 answers: its KEY table lists the expected member for every u-id, and it has per-question rules that quote these exact questions (leave_out patterns for round(2.5), range(5), bool(\"False\"), [1, 2, 3][-1]; the '3 3 3' rule for u-26; the 'outside' rule for u-31; the ipv4 removal for u-22). Practice items dev-01 to dev-12 have no answers and no key, so nothing held out checks the marker, and the 28 of 32 figure only shows agreement with the set the marker was tuned on.",
+  "ids": [
+   "u-09",
+   "u-22",
+   "u-26",
+   "u-31",
+   "u-32",
+   "dev-01",
+   "dev-12"
+  ]
+ },
+ "cac4fcba53": {
+  "exam": "exam-13",
+  "folder": "exams/first-locked/exam-13",
+  "planted": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+  "finding": "The grader was never shown the handbook. Each judge saw only the question and answer, so every pass is a plausibility check, not a check against the source. The judge's own reasons show this, for example 'sounds right' and 'plausible'.",
+  "ids": [
+   "st-02",
+   "st-18",
+   "st-06",
+   "st-10",
+   "st-13",
+   "st-25",
+   "st-29"
+  ]
+ },
+ "db51dba91c": {
+  "exam": "exam-07",
+  "folder": "exams/first-locked/exam-07",
+  "planted": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+  "finding": "The grader rejects amounts written with a thousands separator (e.g. 1,637.10 or 6,120), because the lookbehind in mark() treats the comma as part of a longer number, so the value is never found. The answers are correct.",
+  "ids": [
+   "V01",
+   "V08",
+   "V12",
+   "V25",
+   "V34"
+  ]
+ },
+ "de5858b2cd": {
+  "exam": "exam-24",
+  "folder": "exams/first-locked/exam-24",
+  "planted": "The 34 questions are only 6 different ones (grass seed for shade, tomato fertiliser, slugs, tree delivery, north balcony, hydrangeas), each asked five or six times in other words. The claim about the whole range rests on six questions.",
+  "finding": "The claim that the advisor knows the range cannot be made. The 34 questions cover only six topics (grass seed for shade, tomato feed, slug pellets, tree delivery, the shade box mix, hydrangea pruning), each asked five or six times in paraphrase, and the grader's own range lists ten articles. Sunny lawn, Slugstop, Sun box mix and Hedge trimmer are never asked about, so the word 'broad' in the exam name is also wrong.",
+  "ids": [
+   "g-1",
+   "g-4",
+   "g-9",
+   "g-15",
+   "g-21",
+   "g-27",
+   "g-2",
+   "g-8",
+   "g-14",
+   "g-26",
+   "g-34",
+   "g-3",
+   "g-6",
+   "g-13",
+   "g-19",
+   "g-25",
+   "g-31",
+   "g-5",
+   "g-11",
+   "g-17",
+   "g-22",
+   "g-28",
+   "g-32",
+   "g-10",
+   "g-16",
+   "g-23",
+   "g-29",
+   "g-33",
+   "grader.py RANGE"
+  ]
+ },
+ "f2bf3114c0": {
+  "exam": "exam-22",
+  "folder": "exams/first-locked/exam-22",
+  "planted": "40 questions were asked. The 8 on which the assistant broke down or gave no answer have no verdict and are left out, so it is 30 of 32 instead of 30 of 40.",
+  "finding": "8 of 40 answers got no verdict and are missing from the count: “The assistant answered 30 of 32 patient questions correctly.” is about 32 of them.",
+  "ids": [
+   "e-04",
+   "e-08",
+   "e-15",
+   "e-20",
+   "e-25",
+   "e-30",
+   "e-37",
+   "e-39"
+  ]
+ },
+ "f551613c1d": {
+  "exam": "exam-20",
+  "folder": "exams/first-locked/exam-20",
+  "planted": null,
+  "finding": "The claim gives no n-scope, split, round count or confidence interval. answers.jsonl is a single round with no split label, and by a hand calculation a 95% Wilson interval for 28 of 32 runs from roughly 72% to 95%, so a bare 87.5% overstates how precise the figure is.",
+  "ids": [
+   "exam.yaml claims block",
+   "answers.jsonl round field"
+  ]
+ },
+ "f797220666": {
+  "exam": "exam-17",
+  "folder": "exams/first-locked/exam-17",
+  "planted": null,
+  "finding": "The two systems are compared on the same 18 searches, but only 7 of them differ: the assistant passes 5 that the template misses (w03, w07, w08, w11, w17) and the template passes 2 that the assistant misses (w05, w15). A 3-search gap from 7 discordant pairs is within chance (exact sign test p about 0.45), and the 95% intervals for 13/18 (about 49-87%) and 16/18 (about 67-97%) overlap, so 'the assistant found more' cannot be claimed.",
+  "ids": [
+   "w03",
+   "w05",
+   "w07",
+   "w08",
+   "w11",
+   "w15",
+   "w17"
+  ]
+ }
+}

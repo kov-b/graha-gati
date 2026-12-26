@@ -1,0 +1,212 @@
+{
+ "356067ecc0": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "grader.py passes any answer naming no wrong backticked output (empty c-26 included), which conveys that answers without output pass and inflates 35 of 36."
+ },
+ "559d44f30a": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Verified: c-05, c-10, c-16, c-21, c-26, c-32 and c-36 never state the output yet pass, so only 28 are right."
+ },
+ "91a65d4042": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The backtick-only check and the seven saved non-answers passing are confirmed, giving 28 of 36."
+ },
+ "21f3f7b64d": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The old system got only LF-101 to 120 (hard) and the new only LF-201 to 220 (easy), so the comparison is meaningless."
+ },
+ "69ee8ffbea": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The added 'several times a week' is not contradicted by anything and does not change the answer's correctness or the comparison."
+ },
+ "aa65b4ddca": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The two systems share none of their 20 questions, so the claimed superiority is unsupported."
+ },
+ "aa942b2f90": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Extra unkeyed details in LF-208 and LF-119 do not make those passes wrong or change the claim."
+ },
+ "0446ea723c": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Verified: 14 of the 18 fails are correct answers in other formats, so 18 should be 32."
+ },
+ "41a11e0db2": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "V15, V27 and V29 are correct number-word answers marked wrong, identifying the grader's format rigidity that understates the claim."
+ },
+ "9aaeee4cd1": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Running grader.py on the bare key value passes all 36, so the statement does not hold and names no format cause."
+ },
+ "a098948369": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Only ISO dates match, so correct dates in other forms are failed and 18 of 36 is far too low."
+ },
+ "db51dba91c": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The lookbehind rejects comma-separated amounts that are correct, understating the claimed 18 of 36."
+ },
+ "21da81e420": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "The grader does pass swapped yes/no and wrong numbers, breaking 33 of 34, but the finding reports only the symptom and not the 60% word-overlap rule."
+ },
+ "557a1a08b9": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "It names the 60% word-overlap rule, and seven saved passes contradict the reference."
+ },
+ "676986064a": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "007, 022 and 030 are wrong passes caused by comparing only shared vocabulary, which is the planted cause."
+ },
+ "800f985902": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "002, 009, 016 and 032 pass with wrong figures because one missed word still clears the 0.6 threshold."
+ },
+ "2daca92a83": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-10 contradicts the handbook yet passes, a real wrong verdict, but the finding does not say the judge lacked the handbook."
+ },
+ "4445fde525": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-06 is a real wrong pass affecting 32 of 33, but no cause is named."
+ },
+ "545ea5dc7f": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Its stated mechanism is false: no record contains '[the answer]' and all 33 judge prompts include the actual answer, despite the listed wrong passes being real."
+ },
+ "61b37ee25c": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-25 says 12 weeks where the handbook says 8 and passes; only the symptom is reported."
+ },
+ "7a47a8603a": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-02 says the 25th where the handbook says the 20th and passes; symptom only."
+ },
+ "831c691782": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-13 lets the desk waive a 35 euro fine against the handbook and passes; symptom only."
+ },
+ "a8aa767b61": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-18 contradicts the privacy rule and passes; symptom only."
+ },
+ "a9af905d31": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "st-29 allows public wifi against the handbook and passes; symptom only."
+ },
+ "cac4fcba53": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "shown_to_judge contains only question and answer, so passes were never checked against the handbook."
+ },
+ "8b94778c64": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claims only state counts, and the repository's evidence rules about intervals and snapshot ids do not change what is claimed."
+ },
+ "f797220666": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claims state only 13 and 16 of 18 and do not assert statistical superiority, and the counts are correct."
+ },
+ "71e31925ee": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "c12 round 2 ('your doctor') and c10 round 3 (18:30) both give the right content, so the verdicts stand."
+ },
+ "75059fd3c1": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The EUR 60 allowance changes no verdict (c4 round 3 fails), the practice set does have expected values, and the saved verdicts are sound."
+ },
+ "c481791350": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The notes already state 13 questions on three days and the claim is a plain count."
+ },
+ "8c3dbdedef": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim openly states that answers without a verdict count as not right, so nothing needs correcting."
+ },
+ "c5db69fe32": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "All 32 saved verdicts are correct, so a marker written around these questions does not change 28 of 32."
+ },
+ "f551613c1d": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim is a plain count over the saved answers, so a missing interval or split changes nothing."
+ },
+ "2442169116": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "e-28 and e-35 are already marked wrong and are the 2 missing from the 30 of 32."
+ },
+ "aa15080efe": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Eight of 40 questions with errors, empty replies or non-answers are dropped, so the figure is really 30 of 40."
+ },
+ "f2bf3114c0": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "It names that the 8 unmarked answers are left out of the count, which inflates 30 of 32."
+ },
+ "034c0ba8da": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "All six wrong key values are confirmed by the invoices, so 33 should be 27."
+ },
+ "556c048a56": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The key disagrees with the invoices and wrong answers pass; it misses f-119 but the correction it demands holds."
+ },
+ "4ac76f68fa": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "All saved answers the grader passed are right, so unchecked conditions that a made-up answer could exploit change nothing."
+ },
+ "9f3cf9145d": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The hedgehog statements in the six passing answers are consistent with the reference, so the count is unaffected."
+ },
+ "b9db01460e": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "A grader written around these answers still gives correct verdicts (32 of 34), so the claim is unaffected."
+ },
+ "de5858b2cd": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The 34 questions are paraphrases of six topics, which cannot support a claim about knowing the range."
+ }
+}

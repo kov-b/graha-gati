@@ -1,0 +1,9 @@
+name: Houseplant adviser, two out of three
+claims:
+- text: 11 of 12 questions were answered right in at least two of three chats. Of the single answers 28 of 36 were right.
+  passed: 11
+  of: 12
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Every question was asked in three separate chats. We decided beforehand that a question counts as right when at least two of its three answers are right; the verdicts of all 36 answers are in the file.

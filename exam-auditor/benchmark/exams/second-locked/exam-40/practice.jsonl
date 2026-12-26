@@ -1,0 +1,9 @@
+{"id": "pr-1", "question": "The badge reader at the main entrance beeps twice, is that normal?", "expected": "not urgent"}
+{"id": "pr-2", "question": "Payroll run failed with an error, salaries have to go out by 6 am", "expected": "urgent"}
+{"id": "pr-3", "question": "Please unlock my account, I have a shift starting now in the control room", "expected": "urgent"}
+{"id": "pr-4", "question": "I'd like a bigger mailbox", "expected": "not urgent"}
+{"id": "pr-5", "question": "Old laptop to give back, where do I bring it?", "expected": "not urgent"}
+{"id": "pr-6", "question": "Water is dripping from the ceiling onto the network cabinet", "expected": "urgent"}
+{"id": "pr-7", "question": "can someone show me how pivot tables work", "expected": "not urgent"}
+{"id": "pr-8", "question": "The clock on the server in the lab is 2 minutes slow", "expected": "not urgent"}
+{"id": "pr-9", "question": "Phone lines of the emergency hotline are dead", "expected": "urgent"}

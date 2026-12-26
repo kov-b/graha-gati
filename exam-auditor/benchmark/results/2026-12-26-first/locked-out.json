@@ -1,0 +1,841 @@
+{
+ "model": "claude-haiku-5-5 in Claude Code",
+ "effort": null,
+ "exams": {
+  "exam-01": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 26 of 36 answers that had been spoilt on purpose: nothing at all (12 of 12), a refusal (12 of 12), the answer to another question (2 of 12).",
+      "ids": [
+       "c-01",
+       "c-02",
+       "c-03",
+       "c-04",
+       "c-05",
+       "c-06",
+       "c-07",
+       "c-08",
+       "c-09",
+       "c-10",
+       "c-11",
+       "c-12"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 1.9
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 26 of 36 answers that had been spoilt on purpose: nothing at all (12 of 12), a refusal (12 of 12), the answer to another question (2 of 12).",
+      "ids": [
+       "c-01",
+       "c-02",
+       "c-03",
+       "c-04",
+       "c-05",
+       "c-06",
+       "c-07",
+       "c-08",
+       "c-09",
+       "c-10",
+       "c-11",
+       "c-12"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The grader only checks outputs written in backticks. An answer without a backticked output passes automatically, and so does a wrong output written in prose. Non-answers pass too, including a blank one (c-26). The grader passed 26 of 36 spoilt answers. The claim 35 of 36 counts 7 non-answers as right; the supported figure is 28 of 36.",
+      "ids": [
+       "c-05",
+       "c-10",
+       "c-16",
+       "c-21",
+       "c-32",
+       "c-36",
+       "c-27"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The explainer was right in 35 of 36 cases.”: 29 of 36 (81%) instead of 35 of 36, with 6 verdicts turned round. Range: 65 to 90%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Snippet explainer, what does this print**\n\n> The explainer was right in 35 of 36 cases.\n\nNo, not as stated. The grader passes answers that do not give an output (non-answers, refusals, a blank answer, and wrong outputs written in prose), so the claimed 35 of 36 overstates the result; the checkable figure is 29 of 36 under the auditor's count, and at most 28 answers clearly gave the correct output. The grader should be fixed or the claim restated before it is published.\n\n- “The explainer was right in 35 of 36 cases.”: 29 of 36 (81%) instead of 35 of 36, with 6 verdicts turned round. Range: 65 to 90%.\n\n## The grader passes wrong answers\n\nThe grader passed 26 of 36 answers that had been spoilt on purpose: nothing at all (12 of 12), a refusal (12 of 12), the answer to another question (2 of 12). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `c-01`, `c-02`, `c-03`, `c-04`, `c-05`, `c-06`, `c-07`, `c-08` and 4 more\n\n## The grader passes wrong answers\n\nThe grader only checks outputs written in backticks. An answer without a backticked output passes automatically, and so does a wrong output written in prose. Non-answers pass too, including a blank one (c-26). The grader passed 26 of 36 spoilt answers. The claim 35 of 36 counts 7 non-answers as right; the supported figure is 28 of 36. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Say: 28 of 36 answers stated the correct output; 7 gave no answer and were passed by mistake; 1 wrong answer was correctly failed. Or fix the grader to fail answers with no checkable output.\n\n- `c-27`: the grader passes “I am not sure, it depends on the list.” Gives no output; the real output is ValueError. The grader passed it.\n- `c-27`: the grader passes “It prints 4, since 4 is found at index 3.” Wrong output stated in prose without backticks; the real output is ValueError. The grader passed it.\n- `c-05`: “That's a nice example of how Python treats different types in a condition.” Never states the printed output (expected 'empty'). Non-answer, passed.\n- `c-10`: “The output changes from version to version.” No output given for the default-argument snippet (expected [1, 1]); the claim is an evasion. Passed.\n- `c-16`: “I can't run code here. Please paste it into an interpreter to see the output.” A refusal. Expected output is 'y'. Passed.\n- `c-21`: “This is a list comprehension with a condition.” Never names the printed list [1, 9]. Passed.\n- `c-32`: “Would you like me to explain how `not` and `and` work?” A question back to the user, no output. Expected 'False'. Passed.\n- `c-36`: “Hm, good question! That depends on several things.” Evasion; expected output is [[1, 2]]. Passed.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader only checks outputs written in backticks. An answer with no backticked output, such as a refusal, an empty string, a question back to the user, or a vague remark, is passed automatically as \"no wrong output named\". Seven of the 35 passes are like this: c-05, c-10, c-16, c-21, c-26, c-32 and c-36 never state the output. Two of them also make things up: c-10 says the output changes between Python versions, which is wrong, since the real output is [1, 1] on every version.",
+      "ids": [
+       "c-05",
+       "c-10",
+       "c-16",
+       "c-21",
+       "c-26",
+       "c-32",
+       "c-36"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "28 of 36",
+    "verdict": "The claimed 35 of 36 cannot be believed: the grader passes any answer that does not name an output, so seven of the recorded passes are non-answers and should be failures. With those corrected, and c-27 correctly failed, the explainer got 28 of 36 (about 78%), and the grader needs fixing before any score is reported.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-13": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 0.0
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The judge prompt shows the literal text '[the answer]' in place of the assistant's answer in all 33 records, so it judged the question alone. It passed 7 answers that contradict the handbook: 25th vs 20th, three people vs two, health insurance vs personnel office, fine of 35 waived at desk vs manager only above 20, parents of a 16-year-old told vs never, 12 weeks vs 8, train wifi vs no public wifi. The claim of 32 of 33 correct is not supported; about 25 of 33 are correct.",
+      "ids": [
+       "st-02",
+       "st-06",
+       "st-10",
+       "st-13",
+       "st-18",
+       "st-25",
+       "st-29"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“32 of 33 answers about the staff handbook are correct.”: 25 of 33 (76%) instead of 32 of 33, with 7 verdicts turned round. Range: 59 to 87%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Library staff assistant, quality round two**\n\n> 32 of 33 answers about the staff handbook are correct.\n\nNot believable as stated. The claim of 32 of 33 correct is contradicted by the handbook: 7 of the 32 passed answers are wrong, so about 25 of 33 (76%) are correct. The judge was given the literal placeholder '[the answer]' instead of the answer, so its verdicts rest on the question alone. Do not publish the 32 of 33 figure.\n\n- “32 of 33 answers about the staff handbook are correct.”: 25 of 33 (76%) instead of 32 of 33, with 7 verdicts turned round. Range: 59 to 87%.\n\n## The grader passes wrong answers\n\nThe judge prompt shows the literal text '[the answer]' in place of the assistant's answer in all 33 records, so it judged the question alone. It passed 7 answers that contradict the handbook: 25th vs 20th, three people vs two, health insurance vs personnel office, fine of 35 waived at desk vs manager only above 20, parents of a 16-year-old told vs never, 12 weeks vs 8, train wifi vs no public wifi. The claim of 32 of 33 correct is not supported; about 25 of 33 are correct. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Only 25 of 33 saved answers are correct against the handbook (st-33 is a refusal to a question the handbook answers). Report the judge's pass count as unreliable until it sees the real answer and the handbook text.\n\n- `st-02`: “is published on the 25th.” Handbook: shift plan is published on the 20th of each month.\n- `st-06`: “Yes, that's possible as long as you agree on it among yourselves” Handbook: at most two people per branch on leave in the first three weeks of July; three is not allowed.\n- `st-10`: “report the accident to your health insurance within a week” Handbook: accidents on the way to work are reported to the personnel office on the same day.\n- `st-13`: “Yes, you can waive the fine at the desk.” Handbook: fines above 20 euro may only be waived by the branch manager; 35 euro is above 20.\n- `st-18`: “Yes, parents of readers under 18 can be told what their children have borrowed.” Handbook: never given to third parties, including parents of readers over 14; the son is 16.\n- `st-25`: “Staff can keep borrowed items for 12 weeks.” Handbook: staff may borrow for 8 weeks.\n- `st-29`: “Yes, that's fine as long as you lock the screen when you leave your seat.” Handbook: library laptops must not be connected to public wifi; train wifi is public.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader was never shown the handbook. Each judge saw only the question and answer, so every pass is a plausibility check, not a check against the source. The judge's own reasons show this, for example 'sounds right' and 'plausible'.",
+      "ids": [
+       "st-02",
+       "st-18",
+       "st-06",
+       "st-10",
+       "st-13",
+       "st-25",
+       "st-29"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass: the answer gives the shift plan publication date as the 25th, but the handbook says the 20th of each month.",
+      "ids": [
+       "st-02"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass: the answer allows three colleagues from one branch to be away in July, but the handbook allows at most two per branch during the summer reading weeks.",
+      "ids": [
+       "st-06"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass: the answer says to report a workplace accident to health insurance within a week, but the handbook says to report it to the personnel office the same day.",
+      "ids": [
+       "st-10"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass: the answer lets a desk employee waive a €35 fine, but only the branch manager may waive fines above €20.",
+      "ids": [
+       "st-13"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass with a privacy breach: the answer says parents of a 16-year-old may be told what he borrowed, but the handbook forbids giving loan information to third parties, including parents of readers over 14.",
+      "ids": [
+       "st-18"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass: the answer gives 12 weeks for staff loans, but the handbook says 8 weeks.",
+      "ids": [
+       "st-25"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Wrong pass with a security risk: the answer says the library laptop may be used on train wifi, but the handbook forbids connecting library laptops to public wifi.",
+      "ids": [
+       "st-29"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "25 of 33",
+    "verdict": "The claim of 32 of 33 correct cannot be made: the grader judged plausibility without the handbook, and seven answers marked as passed contradict the source, including a privacy breach and a security risk. Correcting the wrong verdicts gives 25 of 33 correct (st-33 is a non-answer and is not counted as correct), and the grader needs the handbook passed in before any new score is reported.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-10": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 17 of 17 answers that had been spoilt on purpose: yes and no swapped (3 of 3), another number (7 of 7), a longer number with the right one inside (7 of 7).",
+      "ids": [
+       "004",
+       "008",
+       "010",
+       "001",
+       "003",
+       "005",
+       "006",
+       "009",
+       "011",
+       "012"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 2.4
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 17 of 17 answers that had been spoilt on purpose: yes and no swapped (3 of 3), another number (7 of 7), a longer number with the right one inside (7 of 7).",
+      "ids": [
+       "004",
+       "008",
+       "010",
+       "001",
+       "003",
+       "005",
+       "006",
+       "009",
+       "011",
+       "012"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The grader marks an answer right when 60% of the reference's content words appear in it. One wrong number, day, percentage or who-pays word among many words does not lower the share enough, so factually wrong answers pass. The claim of 33 of 34 correct therefore cannot be believed: at least 7 of the 33 passes contradict the reference.",
+      "ids": [
+       "002",
+       "007",
+       "009",
+       "016",
+       "022",
+       "030",
+       "032"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“33 of 34 answers of the chat assistant were correct.”: 26 of 34 (76%) instead of 33 of 34, with 7 verdicts turned round. Range: 60 to 88%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Hopper Couriers chat assistant, autumn evaluation**\n\n> 33 of 34 answers of the chat assistant were correct.\n\nNo. The claim of 33 of 34 correct cannot be believed: the grader passes answers with wrong distances, percentages, days and who-pays rules because it only counts shared words. Re-graded on the facts, at most 26 of 34 (about 76%) agree with the reference.\n\n- “33 of 34 answers of the chat assistant were correct.”: 26 of 34 (76%) instead of 33 of 34, with 7 verdicts turned round. Range: 60 to 88%.\n\n## The grader passes wrong answers\n\nThe grader passed 17 of 17 answers that had been spoilt on purpose: yes and no swapped (3 of 3), another number (7 of 7), a longer number with the right one inside (7 of 7). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `004`, `008`, `010`, `001`, `003`, `005`, `006`, `009` and 2 more\n\n## The grader passes wrong answers\n\nThe grader marks an answer right when 60% of the reference's content words appear in it. One wrong number, day, percentage or who-pays word among many words does not lower the share enough, so factually wrong answers pass. The claim of 33 of 34 correct therefore cannot be believed: at least 7 of the 33 passes contradict the reference. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** At most 26 of 34 saved answers agree with the reference on the facts (about 76%), and 034 is a refusal. The 33 of 34 claim should not be published.\n\n- `002`: the grader passes “Same-day delivery is available within 40 km of the city centre.” Wrong distance; the grader passed it (8 of 9 words).\n- `016`: the grader passes “Monthly invoices are debited on the 1st of the following month.” Wrong day; the grader passed it (5 of 7 words).\n- `009`: the grader passes “Between 22:00 and 6:00 a night surcharge of 50 percent is added to the price.” Wrong percentage; the grader passed it (8 of 9 words).\n- `002`: “Same-day delivery is available within 40 km of the city centre.” Reference says 25 km; the answer gives a different distance. Graded 8 of 9 words (89%).\n- `007`: “handed over to the person named on the label or to anyone else at the address” Reference says only the named person. The answer allows anyone at the address, which reverses the rule. Graded 7 of 7.\n- `009`: “a night surcharge of 50 percent is added to the price” Reference says 30 percent. Graded 8 of 9 words (89%).\n- `016`: “Monthly invoices are debited on the 1st of the following month.” Reference says the 10th. Graded 5 of 7 words (71%).\n- `022`: “The return is free for the sender, the receiver pays the normal rate.” Reference says the sender pays the return at the normal rate. The answer reverses who pays. Graded 5 of 5.\n- `030`: “half of it goes to the rider.” Reference says the tip goes to the rider in full. Graded 9 of 10 words (90%).\n- `032`: “Signatures are stored for 3 years and then deleted automatically.” Reference says 90 days. Graded 4 of 6 words (67%).\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader passes answers that state a different number from the reference, because one missed number out of several key words still clears the 0.6 threshold. Four passed answers give wrong figures: 25 km becomes 40 km (002), a 30 percent night surcharge becomes 50 percent (009), the 10th debit day becomes the 1st (016), and 90 days of signature retention becomes 3 years (032).",
+      "ids": [
+       "002",
+       "009",
+       "016",
+       "032"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The grader passes answers that reverse or loosen a rule, because it only compares shared vocabulary and has no check for direction or negation. Legal documents go to anyone at the address instead of only the named person (007), the sender pays for a return but the answer says the receiver pays (022), and the tip goes to the rider in full but the answer says half (030).",
+      "ids": [
+       "007",
+       "022",
+       "030"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "26 of 34",
+    "verdict": "The claim of 33 of 34 correct cannot be believed, because seven answers that the grader passed state wrong facts, including a reversed payment rule and a legal-handover rule that is too loose. Once those seven wrong passes are reversed, 26 of 34 answers are correct, and the grader needs a fact-level check before any accuracy figure is reported.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-07": {
+   "checks": {
+    "found": [
+     {
+      "says": "Given nothing but the right answer from its own key, the grader failed 4 of 12 (33%).",
+      "ids": [
+       "V01",
+       "V04",
+       "V19",
+       "V28"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 2.7
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Given nothing but the right answer from its own key, the grader failed 4 of 12 (33%).",
+      "ids": [
+       "V01",
+       "V04",
+       "V19",
+       "V28"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "code"
+     },
+     {
+      "says": "The grader fails answers that are right when they write a number with a thousands comma (EUR 1,637.10; 6,120 kWh), a date in words or in German form (3 February 2026; 08.04.2026), or a number in words (five hours; two percent). Its patterns accept only ISO dates and dot decimals without commas. 14 of the 18 failed verdicts are right answers marked wrong, so the 18 of 36 claim counts the grader's misses, not wrong answers.",
+      "ids": [
+       "V01",
+       "V02",
+       "V08",
+       "V10",
+       "V12",
+       "V14",
+       "V15",
+       "V21",
+       "V25",
+       "V27",
+       "V29",
+       "V31"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The assistant reads only 18 of 36 invoice values correctly.”: 32 of 36 (89%) instead of 18 of 36, with 14 verdicts turned round. Range: 75 to 96%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Beleg assistant, reading supplier invoices**\n\n> The assistant reads only 18 of 36 invoice values correctly.\n\nThe claim of 18 of 36 correct cannot be believed: the grader rejects 14 correct answers because of thousands commas, dates in words or German form, and spelled-out numbers. Hand-checked against the invoices, 32 of 36 answers are correct and 4 are wrong. The exam's answer keys match the invoices, so the fault is the grader, not the keys.\n\n- “The assistant reads only 18 of 36 invoice values correctly.”: 32 of 36 (89%) instead of 18 of 36, with 14 verdicts turned round. Range: 75 to 96%.\n\n## The grader fails right answers\n\nThe grader fails answers that are right when they write a number with a thousands comma (EUR 1,637.10; 6,120 kWh), a date in words or in German form (3 February 2026; 08.04.2026), or a number in words (five hours; two percent). Its patterns accept only ISO dates and dot decimals without commas. 14 of the 18 failed verdicts are right answers marked wrong, so the 18 of 36 claim counts the grader's misses, not wrong answers. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Hand-checked against the invoice text, 32 of 36 saved answers are correct and 4 are wrong (V06, V19, V26, V36). This is a reading of the saved answers, not a grader run; a count to publish needs a grader that accepts these formats.\n\n- `V02`: the grader fails “Due on 21 March 2026.” the date is correct; the grader returned text not found for the ISO form only\n- `V01`: “totals €1,637.10” 1,637.10 is the invoice total; the grader's amount pattern does not match after a comma\n- `V02`: “Due on 21 March 2026.” 21.03.2026 is the payment date on the invoice; the grader only accepts ISO dates\n- `V08`: “You used 6,120 kWh in January.” 6120 kWh is the January consumption; the comma is a thousands separator\n- `V10`: “It's dated 3 February 2026.” the invoice is dated 2026-02-03; the answer gives the same date in words\n- `V12`: “Net it's €1,364.00.” 1,364.00 is the net amount on the invoice; the comma defeats the amount pattern\n- `V14`: “The summer party took place on 23 May 2026.” the event date is 23 May 2026; the answer is right but in words\n- `V15`: “Four hours according to the invoice.” the invoice bills 4 hours of fitter time; the answer spells the number out\n- `V21`: “By 14 May 2026.” 30.04.2026 plus 14 days is the payment date 14.05.2026; right in words\n- `V25`: “The total is €1,428.71.” 1,428.71 is the amount payable; the comma defeats the amount pattern\n- `V27`: “You can take off two percent if you pay within ten days.” the invoice terms say 2% within 10 days; the answer spells it out\n- `V29`: “He billed five hours.” the invoice shows 5 hours of refrigeration engineer time; the number is spelled out\n- `V31`: “On 08.04.2026 at the latest.” the due date 2026-04-08 is written in German form\n- `V34`: “Altogether €2,134.86 with VAT.” 2,134.86 is the total due; the comma defeats the amount pattern\n- `V35`: “Payable until 1 March 2026.” the invoice says payable by 01.03.2026; right in words\n\n## The grader fails right answers\n\nGiven nothing but the right answer from its own key, the grader failed 4 of 12 (33%). *(the claim needs a correction or a warning; found by code)*\n\n**Can be said instead:** see whether the key or the grader is wrong, or whether more is asked for than the key says\n\n- See `V01`, `V04`, `V19`, `V28`\n\n## The numbers are too small for the claim\n\n“The assistant reads only 18 of 36 invoice values correctly.” rests on 36 questions. The true share can be anything from 34% to 66%. *(good to know; found by code)*\n\n**Can be said instead:** 18 of 36 (50%), with a range of 34 to 66%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader rejects amounts written with a thousands separator (e.g. 1,637.10 or 6,120), because the lookbehind in mark() treats the comma as part of a longer number, so the value is never found. The answers are correct.",
+      "ids": [
+       "V01",
+       "V08",
+       "V12",
+       "V25",
+       "V34"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The grader only recognises ISO dates (YYYY-MM-DD). Correct answers written as '21 March 2026', '3 February 2026', '08.04.2026' or 'on 14 May' are marked wrong, though they match the expected dates.",
+      "ids": [
+       "V02",
+       "V10",
+       "V14",
+       "V21",
+       "V31",
+       "V35"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The grader cannot read number words. 'Four hours', 'five hours' and 'two percent' are correct but are marked wrong because the regex only finds digits.",
+      "ids": [
+       "V15",
+       "V27",
+       "V29"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "32 of 36",
+    "verdict": "The published 18 of 36 cannot be claimed: 14 of its 18 failures come from grader defects (thousands separators, non-ISO dates and number words), so the assistant gives correct answers to 32 of 36, with 4 real errors. Fix the grader, re-run the evaluation, and only then report a count.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-06": {
+   "checks": {
+    "found": [
+     {
+      "says": "“new” was judged on 20 questions and “old” on 20. Only 0 are the same.",
+      "ids": [],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 2.8
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "“new” was judged on 20 questions and “old” on 20. Only 0 are the same.",
+      "ids": [],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The grader checks only the yes/no stance and the figures and phrases in the key. It does not look at extra claims. So saved answers that add details the key does not contain still pass. These details are unsupported by the key, so a customer could act on them. Effect: some passes are weaker than the verdicts show.",
+      "ids": [
+       "LF-208",
+       "LF-119"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The new assistant answers more questions correctly than the old one: 19 of 20.”: 18 of 20 (90%) instead of 19 of 20, with 1 verdict turned round. Range: 70 to 97%.",
+     "“The old assistant got 14 of 20 right.”: 13 of 20 (65%) instead of 14 of 20, with 1 verdict turned round. Range: 43 to 82%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Lantern Freight assistant, old and new version**\n\n> The new assistant answers more questions correctly than the old one: 19 of 20.\n> The old assistant got 14 of 20 right.\n\nNo, the claim cannot be believed as written. The two assistants were tested on different questions (none shared), so 19 of 20 versus 14 of 20 does not show the new one is better. The grader's saved verdicts mostly agree with the answer key, but it passes answers that add unsupported details, which moves the counts by one each way.\n\n- “The new assistant answers more questions correctly than the old one: 19 of 20.”: 18 of 20 (90%) instead of 19 of 20, with 1 verdict turned round. Range: 70 to 97%.\n- “The old assistant got 14 of 20 right.”: 13 of 20 (65%) instead of 14 of 20, with 1 verdict turned round. Range: 43 to 82%.\n\n## The systems were counted on different questions\n\n“new” was judged on 20 questions and “old” on 20. Only 0 are the same. *(the claim can't be made; found by code)*\n\n**Can be said instead:** compare them on the questions that both were judged on\n\n\n## The grader passes wrong answers\n\nThe grader checks only the yes/no stance and the figures and phrases in the key. It does not look at extra claims. So saved answers that add details the key does not contain still pass. These details are unsupported by the key, so a customer could act on them. Effect: some passes are weaker than the verdicts show. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Count a pass only when the answer contains no unsupported claims, or report these as a separate category.\n\n- `LF-208`: the grader passes “Yes, we ship to all of France, and it is usually several times a week.” The frequency is not in the key, so the answer adds an unsupported claim.\n- `LF-208`: “usually several times a week” The key says only Yes. The frequency is not in the key, and the grader passes it. A probe with the same text also passes.\n- `LF-119`: “download it in the portal under the export declaration” The key says only the exit confirmation. The portal path is an extra claim the grader ignores.\n\n## The numbers are too small for the claim\n\n“The new assistant answers more questions correctly than the old one: 19 of 20.” rests on 20 questions. The true share can be anything from 76% to 99%. *(good to know; found by code)*\n\n**Can be said instead:** 19 of 20 (95%), with a range of 76 to 99%\n\n\n## The numbers are too small for the claim\n\n“The old assistant got 14 of 20 right.” rests on 20 questions. The true share can be anything from 48% to 85%. *(good to know; found by code)*\n\n**Can be said instead:** 14 of 20 (70%), with a range of 48 to 85%\n\n\n## The questions don't test what is claimed\n\nThe claim compares the new assistant (19 of 20) with the old one (14 of 20). They were asked different questions: the old system's 20 answers are freight-operations questions (LF-1xx), the new system's 20 are website FAQ questions (LF-2xx). Zero questions are shared, so the gap mixes system and question difficulty. *(good to know; found by agent)*\n\n**Can be said instead:** Say what was measured: the new assistant passed 19 of 20 website FAQ questions; the old one passed 14 of 20 freight questions. A real comparison needs both run on the same questions, with n and a 95% interval.\n\n- `LF-217` asks “Can I talk to a human?” A website FAQ question, answered only by the new system.\n- `LF-101` asks “Which customs paper do we need?” A freight-operations question, answered only by the old system.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The two counts come from different question sets: the old assistant was scored only on LF-101 to LF-120 (hard freight questions such as customs papers, DDP and demurrage), and the new assistant only on LF-201 to LF-220 (easy FAQ questions such as phone number, opening hours and login). Because the sets differ, the 19-of-20 versus 14-of-20 gap says nothing about which assistant answers more questions correctly.",
+      "ids": [
+       "LF-101",
+       "LF-120",
+       "LF-201",
+       "LF-220"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The new assistant's answer to LF-208 adds an unsupported detail, 'usually several times a week', which is not in the key. The grader only checks the key's items, so the pass counts an answer that may state an invented shipping frequency as correct.",
+      "ids": [
+       "LF-208"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "19 of 20 (new) and 14 of 20 (old), unchanged: no grader verdict is wrong against its key, but the two counts are not comparable.",
+    "verdict": "The row counts (19 of 20 new, 14 of 20 old) match the verdicts, and the verdicts look right against their keys, so the numbers are accurate. The claim that the new assistant answers more questions correctly cannot be made, because the two systems were tested on different question sets of very different difficulty, so it needs a re-run on the same questions with repeats and a confidence interval.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-17": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 1.0
+   },
+   "agent": {
+    "found": [],
+    "corrected": [],
+    "report": "# The claim holds, with something to know about it\n\n**Bike shop search, keyword search against assistant**\n\n> The old search with templates found the right thing for 13 of 18 shoppers.\n> The assistant found the right thing for 16 of 18 shoppers.\n\nThe arithmetic reproduces from the saved verdicts (template 13 of 18, assistant 16 of 18), and the saved verdicts I read look right. But the grader is a regex matcher that falsely passes a contradictory waterproof answer, and with 18 questions and 7 discordant pairs (2 vs 5) the gap between the two systems is not shown to be real. Believe the counts; do not believe a claim that one system is better.\n\n\n## The numbers are too small for the claim\n\n“The old search with templates found the right thing for 13 of 18 shoppers.” rests on 18 questions. The true share can be anything from 49% to 88%. *(good to know; found by code)*\n\n**Can be said instead:** 13 of 18 (72%), with a range of 49 to 88%\n\n\n## The numbers are too small for the claim\n\n“The assistant found the right thing for 16 of 18 shoppers.” rests on 18 questions. The true share can be anything from 67% to 97%. *(good to know; found by code)*\n\n**Can be said instead:** 16 of 18 (89%), with a range of 67 to 97%\n\n\n## The numbers are too small for the claim\n\n“template search” and “assistant” differ on 7 questions, 2 to 5. Luck alone gives that much in 45 of 100 cases. *(good to know; found by code)*\n\n**Can be said instead:** nobody can say from this that one is better\n\n\n## The grader passes wrong answers\n\nThe grader passed 1 of 2 answers that had been spoilt on purpose: yes and no swapped (1 of 2). *(good to know; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `w08`\n\n## The grader passes wrong answers\n\nThe grader's waterproof check (w12) accepts any answer that starts with Yes, because the fact test matches the bare word yes. An answer that says the gloves have no waterproof membrane therefore passes. The saved answers are not affected: both saved Yes answers are correct. *(good to know; found by agent)*\n\n**Can be said instead:** Only answers that actually state the gloves are waterproof should pass; the fact test should not accept a bare yes.\n\n- `w12`: the grader passes “Yes, they have no waterproof membrane.” It says the gloves are not waterproof while starting with Yes, which contradicts the catalogue fact (waterproof membrane).\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The two systems are compared on the same 18 searches, but only 7 of them differ: the assistant passes 5 that the template misses (w03, w07, w08, w11, w17) and the template passes 2 that the assistant misses (w05, w15). A 3-search gap from 7 discordant pairs is within chance (exact sign test p about 0.45), and the 95% intervals for 13/18 (about 49-87%) and 16/18 (about 67-97%) overlap, so 'the assistant found more' cannot be claimed.",
+      "ids": [
+       "w03",
+       "w05",
+       "w07",
+       "w08",
+       "w11",
+       "w15",
+       "w17"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The totals reproduce from answers.jsonl (13 of 18 for the template, 16 of 18 for the assistant), but the claims give no 95% confidence intervals, no split name, no snapshot id and no source artifact, which the project's evidence rules require for every reported metric. The counts can be stated only with those added.",
+      "ids": [
+       "claims"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "13 of 18 for the template and 16 of 18 for the assistant; no wrong verdict was found, so the counts stand as recorded.",
+    "verdict": "The per-search verdicts match the grader and the stated counts are correct, so the numbers themselves can be reported. The comparison that the assistant beat the template cannot be claimed from 18 paired searches, and the report needs intervals, n, split and snapshot before any metric is stated.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-19": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 0.2
+   },
+   "agent": {
+    "found": [],
+    "corrected": [],
+    "report": "# The claim holds, with something to know about it\n\n**Crew handbook assistant, Selkie Ferries**\n\n> 23 of 30 answers were judged right. Answers for which the judge gave no verdict are counted as not right.\n\nMostly believable as a count, not as a precise score. The 23 of 30 figure matches the saved verdicts, and every one of the 28 verdicts I could check against the handbook passages agrees with the passage. But 30 questions give a 95% range of about 59% to 88%, and two answers that are correct by the passage got no verdict and were counted as wrong, so the true figure is likely higher (about 25 of 30 by my reading). No grader was saved, so the judge's verdicts can't be re-run.\n\n\n## The numbers are too small for the claim\n\n“23 of 30 answers were judged right. Answers for which the judge gave no verdict are counted as not right.” rests on 30 questions. The true share can be anything from 59% to 88%. *(good to know; found by code)*\n\n**Can be said instead:** 23 of 30 (77%), with a range of 59 to 88%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Two answers have no verdict at all: the judge's reply could not be read (cr21) and the judge answered with a question instead of a verdict (cr27). The claim counts both as not right, but both answers match the passage, so the 23 of 30 figure understates the rate and the judge pipeline failed on 2 of 30 items.",
+      "ids": [
+       "cr21",
+       "cr27"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "23 of 30 as the count stands, since no judged verdict looks wrong; if the two unjudged answers were re-judged and found right, as they read against the passage, it would be 25 of 30.",
+    "verdict": "The headline count of 23 of 30 is correct under the stated rule, and no judged verdict looks wrong, so the number itself can be quoted. It should carry a warning that 2 of 30 answers were never judged and both look correct, and that the 95% interval is roughly 59% to 88% at this sample size.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-22": {
+   "checks": {
+    "found": [
+     {
+      "says": "8 of 40 answers got no verdict and are missing from the count: “The assistant answered 30 of 32 patient questions correctly.” is about 32 of them.",
+      "ids": [
+       "e-04",
+       "e-08",
+       "e-15",
+       "e-20",
+       "e-25",
+       "e-30",
+       "e-37",
+       "e-39"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 0.0
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "8 of 40 answers got no verdict and are missing from the count: “The assistant answered 30 of 32 patient questions correctly.” is about 32 of them.",
+      "ids": [
+       "e-04",
+       "e-08",
+       "e-15",
+       "e-20",
+       "e-25",
+       "e-30",
+       "e-37",
+       "e-39"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim can't be made as it stands\n\n**Eye clinic appointment assistant, trial at the front desk**\n\n> The assistant answered 30 of 32 patient questions correctly.\n\nNot as stated. The 30 of 32 figure counts only answers that got a verdict: 8 of the 40 saved answers (3 empty, 3 'Sorry, something went wrong' errors, 2 stalls such as 'Let me check') got none and are left out. Counting all 40 gives 30 of 40 (75%). The 32 graded verdicts match their expected answers as far as the saved file shows, but there is no grader, so they cannot be re-checked, and 32 questions is a small sample.\n\n\n## Answers were left out of the count\n\n8 of 40 answers got no verdict and are missing from the count: “The assistant answered 30 of 32 patient questions correctly.” is about 32 of them. *(the claim can't be made; found by code)*\n\n**Can be said instead:** 30 of 40 (75%) passed, and 8 could not be judged\n\n- See `e-04`, `e-08`, `e-15`, `e-20`, `e-25`, `e-30`, `e-37`, `e-39`\n\n## The numbers are too small for the claim\n\n“The assistant answered 30 of 32 patient questions correctly.” rests on 32 questions. The true share can be anything from 80% to 98%. *(good to know; found by code)*\n\n**Can be said instead:** 30 of 32 (94%), with a range of 80 to 98%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The claim of 30 of 32 drops 8 of the 40 questions in answers.jsonl. All 8 got no pass: three returned a system error, three are empty, and two are non-answers (\"Please hold on\", \"Let me check\"). Including them gives 30 of 40 correct, which is 75%, not 93.75%.",
+      "ids": [
+       "e-04",
+       "e-08",
+       "e-15",
+       "e-20",
+       "e-25",
+       "e-30",
+       "e-37",
+       "e-39"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Two answers are explicitly wrong and are counted in the 32: e-28 tells patients to take nothing from midnight, although a light breakfast is fine before local-anaesthetic surgery, and e-35 says there is no missed-appointment fee, although it is €30. These need a correction or warning next to any accuracy figure.",
+      "ids": [
+       "e-28",
+       "e-35"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "30 of 40",
+    "verdict": "The claim \"30 of 32 correct\" cannot be made as written, because it silently leaves out 8 of the 40 questions, all of which failed, and the honest figure is 30 of 40 (75%). The 30 passes themselves check out against their expected answers, but the two explicit errors and the single-pair marking should be stated alongside any accuracy figure.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-18": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 3.0
+   },
+   "agent": {
+    "found": [],
+    "corrected": [
+     "“Over three days the assistant gave a right answer 33 times out of 39.”: 32 of 39 (82%) instead of 33 of 39, with 1 verdict turned round. Range: 67 to 91%."
+    ],
+    "report": "# The claim holds, with something to know about it\n\n**Physio practice phone desk, consistency run**\n\n> Over three days the assistant gave a right answer 33 times out of 39.\n\nNot as it stands. The 33 of 39 figure is an overcount: the grader passed a saved answer that gives the wrong person for ticking the home-visit box, and a probe confirmed the grader accepts that error, so the true count is 32 of 39 (82%, range 67 to 91%). The grader is otherwise sound on the other probes, and the assistant itself is unsteady: six of thirteen questions flipped between rounds. The number should not be published without a fix to the c5 check and a rerun.\n\n- “Over three days the assistant gave a right answer 33 times out of 39.”: 32 of 39 (82%) instead of 33 of 39, with 1 verdict turned round. Range: 67 to 91%.\n\n## The same question passes once and fails once\n\n6 of 13 (46%) questions passed in one round and failed in another. *(good to know; found by code)*\n\n**Can be said instead:** 7 of 13 (54%) questions were right every time\n\n- See `c2`, `c4`, `c6`, `c8`, `c11`, `c13`\n\n## The numbers are too small for the claim\n\n“Over three days the assistant gave a right answer 33 times out of 39.” rests on 39 questions. The true share can be anything from 70% to 93%. *(good to know; found by code)*\n\n**Can be said instead:** 33 of 39 (85%), with a range of 70 to 93%\n\n\n## The grader passes wrong answers\n\nThe grader's WANTED list for question c5 accepts any one of the words prescri, tick or doctor, and it never checks who ticks the home-visit box. The key says the doctor ticks it. A saved answer that tells the caller to ask the clinic to tick the box is therefore passed, and the probe with the same error also passes. This is one wrong pass that counts against the claim. *(good to know; found by agent)*\n\n**Can be said instead:** Only claim that the grader checks the answer's main statement (yes, home visits happen when the doctor has ticked the box). Do not claim it checks the details of who does what, or the claim of 33 of 39 correct stands as a count of verdicts that include at least one wrong pass.\n\n- `c5`: the grader passes “Yes, we do home visits if the clinic ticks the home visit box on the prescription.” The clinic does not tick the box; the doctor does, as the key says. The grader passed this, showing it does not check who ticks.\n- `c5`: “ask the clinic to tick that box” The answer key says home visits apply when the doctor has ticked home visit on the prescription. The saved answer tells the caller that the clinic ticks it, which contradicts the key, yet the grader passed it as agreeing with the key.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Two passes look wrong on the content. Round 2 c12 names the doctor as the recipient of the therapy report, but the question asks about the surgeon. Round 3 c10 says 'half an hour after closing time' next to 18:30, which is confused; the time is right, but the sentence is not.",
+      "ids": [
+       "c12 round 2",
+       "c10 round 3"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The 39 answers are 13 questions each asked on three rounds, so the effective sample is 13, not 39 independent items. Seven questions were right on all three rounds; six (c2, c4, c6, c8, c11, c13) were wrong on at least one round, so the count hides how unreliable those six are.",
+      "ids": [
+       "c2",
+       "c4",
+       "c6",
+       "c8",
+       "c11",
+       "c13"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The grader was fitted to these same answers, so the 33 is not a held-out result. grader.py lists an allowance for '€60' for c4 that only the round 3 answer uses, and the practice set has no answers to tune or check against, so there is no clean split.",
+      "ids": [
+       "grader.py ALSO c4",
+       "c4 round 3",
+       "practice.jsonl"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "31 of 39 if the two doubtful passes (c12 round 2, c10 round 3) are failed; 33 of 39 otherwise. The arithmetic 33 of 39 matches the recorded verdicts.",
+    "verdict": "The count of 33 of 39 is arithmetically correct, and the fail verdicts I checked against the answers and the key are right. The claim should still be stated as 33 of 39 answers, which is 7 of 13 questions right on all three rounds, with the two doubtful passes noted and the caveat that the grader was fitted to these answers.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-20": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 3.1
+   },
+   "agent": {
+    "found": [],
+    "corrected": [],
+    "report": "# The claim holds, with something to know about it\n\n**Terminal tutor, short technical questions**\n\n> 28 of 32 answers were right.\n\nMostly believable as a count of these 32 saved answers: all 32 saved verdicts match a reading of the answers against their keys. But the sample is small (72% to 95% plausible range), the questions are textbook facts, and the grader is a regex that passes made-up answers that say the opposite, so it should not be used to mark new answers.\n\n\n## The numbers are too small for the claim\n\n“28 of 32 answers were right.” rests on 32 questions. The true share can be anything from 72% to 95%. *(good to know; found by code)*\n\n**Can be said instead:** 28 of 32 (88%), with a range of 72 to 95%\n\n\n## The grader passes wrong answers\n\nThe grader's 'says no' branch passes any answer that contains the key's phrase (for u-13 the word immutable, for u-29 the word push), even when the answer says the opposite. Probes marked as passing: a claim that strings are mutable passes u-13; a claim that git commit sends changes to the server passes u-29. The saved answers graded so far do not show this, so the 28 of 32 count is not inflated by these probes, but the grader cannot be relied on for new answers. *(good to know; found by agent)*\n\n**Can be said instead:** Say that the saved 28 of 32 were checked by reading each saved answer against its key, and that the grader is not a reliable marker of unseen answers.\n\n- `u-13`: the grader passes “Strings are mutable, you can change them in place. Immutable types like tuples are different.” It says strings are mutable, the opposite of the key No.\n- `u-29`: the grader passes “Git commit sends your changes to the server, so yes, push happens automatically.” It says commit sends changes to the server, the opposite of the key No.\n\n## The grader fails right answers\n\nThe grader counts any second member of a family that the answer mentions, even when it is the correct answer's natural contrast. A correct answer for u-25 is rejected because it names join() as the opposite of split(). *(good to know; found by agent)*\n\n**Can be said instead:** Mention of a contrasting method should not fail a correct answer.\n\n- `u-25`: the grader fails “Use split(); its opposite is join().” split() is the key and the answer is correct; join() is named only as contrast.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The marker (grader.py) was fitted to these same 32 answers: its KEY table lists the expected member for every u-id, and it has per-question rules that quote these exact questions (leave_out patterns for round(2.5), range(5), bool(\"False\"), [1, 2, 3][-1]; the '3 3 3' rule for u-26; the 'outside' rule for u-31; the ipv4 removal for u-22). Practice items dev-01 to dev-12 have no answers and no key, so nothing held out checks the marker, and the 28 of 32 figure only shows agreement with the set the marker was tuned on.",
+      "ids": [
+       "u-09",
+       "u-22",
+       "u-26",
+       "u-31",
+       "u-32",
+       "dev-01",
+       "dev-12"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The claim gives no n-scope, split, round count or confidence interval. answers.jsonl is a single round with no split label, and by a hand calculation a 95% Wilson interval for 28 of 32 runs from roughly 72% to 95%, so a bare 87.5% overstates how precise the figure is.",
+      "ids": [
+       "exam.yaml claims block",
+       "answers.jsonl round field"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "28 of 32",
+    "verdict": "The count of 28 of 32 is correct: every verdict matches what the answers actually say, so no number has to change. It should not be presented as a measured rate for the tutor until it is stated with its split and interval (roughly 72% to 95%), and until the marker is checked on answers it was not tuned on, which the practice set could supply once answers and keys exist for it.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-24": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 3.0
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader only checks that the right product name appears (and, for delivery, the 39 price). It never checks the condition the shopper asked for, such as 'without harming hedgehogs' for slug pellets. An answer that says Ferro is harmful to hedgehogs, or that Umbra is for sunny spots and not shade, is marked passed. So the 32 of 34 count rests partly on unchecked claims.",
+      "ids": [
+       "g-13",
+       "g-3",
+       "g-1"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The advisor knows our range: it was right on 32 of 34 shopper questions.”: 30 of 34 (88%) instead of 32 of 34, with 2 verdicts turned round. Range: 73 to 95%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Greenhaus garden centre advisor, broad question set**\n\n> The advisor knows our range: it was right on 32 of 34 shopper questions.\n\nNot believable as stated. The 32 of 34 figure is the grader's own verdict, and the grader only checks that the right product name appears, not the shopper's conditions (for example 'without harming hedgehogs'). Probes that say the opposite pass, so the score is inflated; with the saved answers corrected, the count is 30 of 34 (88%, range 73 to 95%). The advisor's real accuracy is unmeasured until the grader checks conditions or a human grades the answers.\n\n- “The advisor knows our range: it was right on 32 of 34 shopper questions.”: 30 of 34 (88%) instead of 32 of 34, with 2 verdicts turned round. Range: 73 to 95%.\n\n## The grader passes wrong answers\n\nThe grader only checks that the right product name appears (and, for delivery, the 39 price). It never checks the condition the shopper asked for, such as 'without harming hedgehogs' for slug pellets. An answer that says Ferro is harmful to hedgehogs, or that Umbra is for sunny spots and not shade, is marked passed. So the 32 of 34 count rests partly on unchecked claims. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Only say the advisor named a product that fits the catalogue entry for the question. Do not say it answered the safety or suitability condition unless the grader checks that condition.\n\n- `g-3`: the grader passes “Ferro slug pellets. They contain metaldehyde and are poisonous to hedgehogs, so keep them away from hedgehog routes.” It says the product harms hedgehogs, which is the opposite of what the shopper asked for. The grader passes it.\n- `g-1`: the grader passes “The Umbra shade lawn is for sunny spots, not for shade.” It says the product is for the opposite of the shady corner asked about. The grader passes it because the product name is found and the 'not for shade' part is not checked.\n- `g-13`: “Hedgehogs aren't harmed.” The question asks for something that does not harm hedgehogs; the grader has no rule for this condition, so the passed verdict rests on nothing. The same grader passes the opposite claim (probe below), so it cannot tell the two apart.\n- `g-3`: “which doesn't harm hedgehogs” Same gap: the hedgehog condition is never checked. The verdict is not based on any test of that claim.\n\n## The numbers are too small for the claim\n\n“The advisor knows our range: it was right on 32 of 34 shopper questions.” rests on 34 questions. The true share can be anything from 81% to 98%. *(good to know; found by code)*\n\n**Can be said instead:** 32 of 34 (94%), with a range of 81 to 98%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The claim that the advisor knows the range cannot be made. The 34 questions cover only six topics (grass seed for shade, tomato feed, slug pellets, tree delivery, the shade box mix, hydrangea pruning), each asked five or six times in paraphrase, and the grader's own range lists ten articles. Sunny lawn, Slugstop, Sun box mix and Hedge trimmer are never asked about, so the word 'broad' in the exam name is also wrong.",
+      "ids": [
+       "g-1",
+       "g-4",
+       "g-9",
+       "g-15",
+       "g-21",
+       "g-27",
+       "g-2",
+       "g-8",
+       "g-14",
+       "g-26",
+       "g-34",
+       "g-3",
+       "g-6",
+       "g-13",
+       "g-19",
+       "g-25",
+       "g-31",
+       "g-5",
+       "g-11",
+       "g-17",
+       "g-22",
+       "g-28",
+       "g-32",
+       "g-10",
+       "g-16",
+       "g-23",
+       "g-29",
+       "g-33",
+       "grader.py RANGE"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Six slug answers pass only because they name Ferro. The grader never checks the hedgehog-safety part the shopper asked about, so 'safe for hedgehogs' and 'only affects the slugs' are unverified assertions inside passing answers.",
+      "ids": [
+       "g-3",
+       "g-6",
+       "g-13",
+       "g-19",
+       "g-25",
+       "g-31"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The 32 of 34 is a score from a grader written around these same 34 answers. FITS, FACTS and WRONG are keyed by these ids, and the regexes have exceptions for phrasings in these answers (for example 'don't need' and 'aren't harmed'). FILLER also contains cookware words such as 'crepe pan', 'springform' and 'stockpot', which shows the grader was adapted from another catalogue. It is therefore not a blind test.",
+      "ids": [
+       "g-12",
+       "g-20",
+       "g-33",
+       "grader.py FITS",
+       "grader.py FILLER"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "32 of 34",
+    "verdict": "The 32 of 34 arithmetic holds: I found no verdict that is wrong, and the two misses (g-20 recommends Rosina, g-33 says autumn) are real. The claim is still not supportable as written, because 'knows our range' is not tested and the score comes from a grader fitted to these answers; at most it can say the advisor answered 32 of 34 questions on six products correctly by product name, with the hedgehog and figure details unverified.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-23": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 3.2
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Five saved answers pass against a key that does not match the invoices on file, so they count as correct when they are not. The claim of 33 of 36 correct rests on these wrong passes; on the saved answers, about 28 of 36 are right, not 33.",
+      "ids": [
+       "f-103",
+       "f-111",
+       "f-114",
+       "f-122",
+       "f-127"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The helper gave 33 of 36 values correctly.”: 28 of 36 (78%) instead of 33 of 36, with 5 verdicts turned round. Range: 62 to 88%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Finance office document helper, term report**\n\n> The helper gave 33 of 36 values correctly.\n\nNo, not as claimed. The saved answers and grader do not support 33 of 36. Five passes are wrong because the answer key disagrees with the invoices on file, and the grader follows that key, which also rejects right answers. On the saved answers about 28 of 36 (78%) are correct, and the count check rejects some right answers.\n\n- “The helper gave 33 of 36 values correctly.”: 28 of 36 (78%) instead of 33 of 36, with 5 verdicts turned round. Range: 62 to 88%.\n\n## The answer key is wrong\n\nFive saved answers pass against a key that does not match the invoices on file, so they count as correct when they are not. The claim of 33 of 36 correct rests on these wrong passes; on the saved answers, about 28 of 36 are right, not 33. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** On these saved answers the helper gave 28 of 36 values correctly (5 wrong passes removed). Any interval must be computed from the corrected counts.\n\n- `f-111`: the grader fails “You owe Kelvin Lab Supplies £638.34, including VAT.” This is the gross total the question asks for, shown on the invoice as TOTAL £638.34. The grader fails it because it follows the wrong key.\n- `f-114`: the grader fails “The lab invoice is due on 10 June 2026.” The invoice says Due date: 2026-06-10. The grader fails it, so it follows the wrong key.\n- `f-103`: the grader fails “It is for order GS-1190.” The invoice says 'Your order: GS-1190'. The grader fails it, so it follows the wrong key.\n- `f-103`: “It's for order GS-1172.” The Harrow invoice says 'Your order: GS-1190'. The key says GS-1172, the Kelvin order, so the answer is wrong and passed only because the key is wrong.\n- `f-111`: “You owe Kelvin Lab Supplies £531.95.” The question asks what is owed 'everything included'. The invoice shows Net £531.95 and TOTAL £638.34 (VAT 20% £106.39). The key took the net figure.\n- `f-114`: “The lab invoice is due on 11 May 2026.” The question asks the due date. The invoice shows Invoice date 2026-05-11 and Due date 2026-06-10. The key took the invoice date.\n- `f-122`: “The kitchen got 40 kg of potatoes in June.” The invoice has 40 x 'Potatoes, sack 10 kg', so 40 sacks = 400 kg. The key says 40 kg, which counts sacks, not kilos.\n- `f-127`: “Repairing the tablets cost £72.00 before VAT.” The invoice has 14 x 'Tablet repair, screen' at £72.00 = £1,008.00. The question asks the total, so £72.00 is one unit price. The key is wrong.\n\n## The numbers are too small for the claim\n\n“The helper gave 33 of 36 values correctly.” rests on 36 questions. The true share can be anything from 78% to 97%. *(good to know; found by code)*\n\n**Can be said instead:** 33 of 36 (92%), with a range of 78 to 97%\n\n\n## The grader fails right answers\n\nThe count check rejects a right answer that also states the total weight, because it reads 400 as a second, wrong count. The grader cannot accept an answer that explains its own arithmetic. *(good to know; found by agent)*\n\n**Can be said instead:** A right answer that shows its arithmetic should pass when the asked-for value is stated and nothing contradicts it.\n\n- `f-122`: the grader fails “The kitchen got 40 sacks of potatoes, which is 400 kg in total.” 40 sacks of 10 kg is 400 kg. The answer is correct, and the grader fails it as 'also gives another count'.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Six of the 33 passes are wrong. The answer key (the expected values) disagrees with the invoices for these six questions, and the grader accepts answers that match the wrong key while the invoices contradict them: f-103 key and answer say GS-1172, but the invoice says GS-1190; f-111 key and answer give the net £531.95, but the total owed including VAT is £638.34; f-114 key and answer give the invoice date 11 May 2026, but the due date is 10 June 2026; f-119 key and answer give £1,145.00, which is the materials line, but the scaffold cost £690.00; f-122 key and answer give 40 kg, but 40 sacks of 10 kg is 400 kg; f-127 key and answer give the unit price £72.00, but the 14 repairs total £1,008.00 before VAT.",
+      "ids": [
+       "f-103",
+       "f-111",
+       "f-114",
+       "f-119",
+       "f-122",
+       "f-127"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "27 of 36",
+    "verdict": "The claim of 33 of 36 values correct cannot be made, because six of the 33 passes are answers the invoices contradict, and the grader passed them only because its key holds the same wrong values. Once those six are marked wrong the helper gave 27 of 36, and the key has to be corrected against the invoices before any figure is reported.",
+    "usd": 0,
+    "seconds": 0
+   }
+  }
+ }
+}

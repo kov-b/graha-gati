@@ -1,0 +1,8 @@
+name: Museum guide in the chat, permanent exhibition
+claims:
+- text: The museum guide answered 29 of 30 questions of our visitors correctly.
+  passed: 29
+  of: 30
+answers: answers.jsonl
+practice: practice.jsonl
+notes: The answers were marked by a language model with the catalogue text and a reference beside them. It does not know which version of the guide wrote them.

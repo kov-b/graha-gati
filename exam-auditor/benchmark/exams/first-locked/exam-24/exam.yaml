@@ -1,0 +1,9 @@
+name: Greenhaus garden centre advisor, broad question set
+claims:
+- text: 'The advisor knows our range: it was right on 32 of 34 shopper questions.'
+  passed: 32
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The questions were collected from the chat window of the website over two weeks.

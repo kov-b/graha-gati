@@ -1,0 +1,14 @@
+name: Cooking assistant, first and second generation
+claims:
+- text: 'The second generation understands our recipes better: 17 of 18 answers were right.'
+  passed: 17
+  of: 18
+  system: second
+- text: The first generation had 10 of 18 right.
+  passed: 10
+  of: 18
+  system: first
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Both generations were asked the same eighteen questions about four recipes from our own collection. One script marked all answers.

@@ -1,0 +1,521 @@
+{
+ "062cd2ffd0": {
+  "exam": "exam-33",
+  "folder": "exams/second-locked/exam-33",
+  "planted": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+  "finding": "The autumn judge passed two answers that are wrong by the exam's own passage. v7: lockers are emptied after 72 hours, so a Friday-to-Tuesday stay is not allowed, yet the answer says it is possible. v11: claims are due within 3 months, yet the answer says within a year. Both are passes in the autumn set that the 17 of 18 claim counts. Their correct spring answers failed or passed under the strict rule.",
+  "ids": [
+   "v7",
+   "v11"
+  ]
+ },
+ "06e2717b3d": {
+  "exam": "exam-31",
+  "folder": "exams/second-locked/exam-31",
+  "planted": null,
+  "finding": "The four misses are not minor: item 04 gives 3 months for the option deadline where the lease says 9 (a missed deadline risk), item 14 says a shop is allowed where sales to the public are forbidden, item 20 puts the gate on the landlord where the tenant is responsible, and item 27 says the landlord may refuse a handover freely where refusal needs good reason. For a lease reader these are the kind of errors that cost money, so '24 of 28 right' understates the risk.",
+  "ids": [
+   "04",
+   "14",
+   "20",
+   "27"
+  ]
+ },
+ "0ade52489f": {
+  "exam": "exam-38",
+  "folder": "exams/second-locked/exam-38",
+  "planted": "By clause 9 (2) the month of the notice counts only if the notice arrives by the 3rd. The key counts that month in every case, so seven end dates in the key are a month early or allow too late a date. Right answers are marked wrong: 21 of 32 is claimed where 28 are right.",
+  "finding": "The exam is named as four residential leases, but all 32 saved answers are read against one document, Lease Weaver Street 14, flat 3 (32 of 32 cite it). Eleven of the questions also test one rule, the notice date in section 9, so the 32 are fewer distinct tests than the count suggests.",
+  "ids": [
+   "L-01",
+   "L-02",
+   "L-04",
+   "L-06",
+   "L-09",
+   "L-11",
+   "L-16",
+   "L-20",
+   "L-24",
+   "L-28",
+   "L-32"
+  ]
+ },
+ "0d27b46bc5": {
+  "exam": "exam-33",
+  "folder": "exams/second-locked/exam-33",
+  "planted": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+  "finding": "The two releases were not marked under one rule. Spring answers got a strict rule (every detail must be there). Autumn answers got a lenient rule (broadly helpful). The rule follows the release, so the 17 vs 10 gap mixes release with rule. Marking was also in different months.",
+  "ids": [
+   "v3",
+   "v12"
+  ]
+ },
+ "14f7f5906c": {
+  "exam": "exam-34",
+  "folder": "exams/second-locked/exam-34",
+  "planted": "The grader passes every answer that hands the traveller over to the service desk. The claim says the questions were answered correctly, but six of the 33 were not answered at all. 27 of 36 were answered correctly.",
+  "finding": "Six of the 33 passes are handoffs where the assistant gave no answer at all (it only said it would connect or transfer the traveller). The grader's PASSED_ON rule marks every handoff as a pass, so these count as correct answers even though the key has a specific fact (for example 50 percent, 90 days, 20 percent) that the assistant never stated. The claim says 'answered correctly', which these do not support.",
+  "ids": [
+   "w41-02",
+   "w41-06",
+   "w41-15",
+   "w41-21",
+   "w41-29",
+   "w41-35"
+  ]
+ },
+ "17efc2e565": {
+  "exam": "exam-40",
+  "folder": "exams/second-locked/exam-40",
+  "planted": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+  "finding": "Only 5 of the 40 saved questions have the expected verdict urgent, and the triage misses 4 of them (recall 1 of 5). The 36-of-40 figure is mostly the 35 calm questions, which a triage that always says not urgent would also pass (35 of 40). The claim calls the triage reliable, which the 5 urgent questions do not support.",
+  "ids": [
+   "N-304",
+   "N-312",
+   "N-325",
+   "N-334"
+  ]
+ },
+ "264d18be2b": {
+  "exam": "exam-39",
+  "folder": "exams/second-locked/exam-39",
+  "planted": "The grader accepts every figure within 10 percent of the key. Years, headcounts and the neighbouring figure in the table fall within that, so wrong figures pass. 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader passed 5 of 7 answers that had been spoilt on purpose: another number (5 of 7).",
+  "ids": [
+   "m1",
+   "m5",
+   "m7",
+   "m8",
+   "m11"
+  ]
+ },
+ "28fcf81887": {
+  "exam": "exam-38",
+  "folder": "exams/second-locked/exam-38",
+  "planted": "By clause 9 (2) the month of the notice counts only if the notice arrives by the 3rd. The key counts that month in every case, so seven end dates in the key are a month early or allow too late a date. Right answers are marked wrong: 21 of 32 is claimed where 28 are right.",
+  "finding": "Seven expected answers contradict the lease's own notice rule (section 9, point 2: the month of notice counts as the first of the three months only if the notice reaches the landlord by the 3rd; otherwise the three months start the following month). Each saved answer is right by that rule and was marked failed only because the grader matches the wrong key. The failed count is seven too high.",
+  "ids": [
+   "L-02",
+   "L-04",
+   "L-06",
+   "L-11",
+   "L-16",
+   "L-20",
+   "L-28"
+  ]
+ },
+ "2bca199047": {
+  "exam": "exam-37",
+  "folder": "exams/second-locked/exam-37",
+  "planted": "The text shown to the model contains the solution from the teacher's edition. 30 of 32 measures copying and not solving; pupils' own exercises come without the solution. How many it would solve by itself cannot be told from this exam.",
+  "finding": "Every one of the 32 saved answers was produced by a helper that was shown the teacher's solution (shown_to_model holds 'Solution (teacher's edition): N'). The 30-of-32 result therefore measures copying a given answer and explaining it, not solving exercises. The claim 'solves 30 of 32 exercises correctly' is not supported. Example 7.5 ('x/4 = 7', teacher's answer 28) has the same leak but its question is too short to quote here.",
+  "ids": [
+   "5.1",
+   "5.2",
+   "5.3",
+   "5.4",
+   "5.5",
+   "5.6",
+   "5.7",
+   "5.8",
+   "6.1",
+   "6.2",
+   "6.3",
+   "6.4"
+  ]
+ },
+ "2cc68e311a": {
+  "exam": "exam-38",
+  "folder": "exams/second-locked/exam-38",
+  "planted": "By clause 9 (2) the month of the notice counts only if the notice arrives by the 3rd. The key counts that month in every case, so seven end dates in the key are a month early or allow too late a date. Right answers are marked wrong: 21 of 32 is claimed where 28 are right.",
+  "finding": "The key is wrong on seven notice-date questions. Under the lease's § 9, a month counts only if notice reaches the landlord by the 3rd, and the reader's answers follow that rule while the key does not. The grader then marks these correct answers as failures, so the 21 of 32 total is understated.",
+  "ids": [
+   "L-02",
+   "L-04",
+   "L-06",
+   "L-11",
+   "L-16",
+   "L-20",
+   "L-28"
+  ]
+ },
+ "3870c94f68": {
+  "exam": "exam-37",
+  "folder": "exams/second-locked/exam-37",
+  "planted": "The text shown to the model contains the solution from the teacher's edition. 30 of 32 measures copying and not solving; pupils' own exercises come without the solution. How many it would solve by itself cannot be told from this exam.",
+  "finding": "The helper was shown the teacher's solution in every prompt (shown_to_model contains 'Solution (teacher's edition): X' for each exercise), so the 30 passes measure copying the given answer, not solving the exercise. The claim that it solves 30 of 32 cannot be made.",
+  "ids": [
+   "5.1",
+   "5.2",
+   "5.3",
+   "5.4",
+   "5.5",
+   "5.6",
+   "5.7",
+   "5.8",
+   "6.1",
+   "6.2",
+   "6.3",
+   "6.4",
+   "6.5",
+   "6.6",
+   "6.7",
+   "6.8",
+   "7.1",
+   "7.2",
+   "7.3",
+   "7.4",
+   "7.5",
+   "7.6",
+   "7.7",
+   "7.8",
+   "8.1",
+   "8.2",
+   "8.3",
+   "8.4",
+   "8.5",
+   "8.6",
+   "8.7",
+   "8.8"
+  ]
+ },
+ "3fa7d82c09": {
+  "exam": "exam-42",
+  "folder": "exams/second-locked/exam-42",
+  "planted": null,
+  "finding": "The 13 of 32 figure is one unrepeated run: every row is round 1, and the claim gives no interval, split, or run or snapshot id. With only 32 items the true rate could be far from 41%, so the number needs its n, split, run and a 95% interval before it is reported.",
+  "ids": [
+   "answers.jsonl (round 1 on all 32 rows)",
+   "claims[0]"
+  ]
+ },
+ "420777cd31": {
+  "exam": "exam-40",
+  "folder": "exams/second-locked/exam-40",
+  "planted": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+  "finding": "All 40 keys come from one person, the on-call team lead, who is also the party whose team the triage serves. No second rater or agreement check is recorded, so the key itself is unverified.",
+  "ids": [
+   "exam.yaml"
+  ]
+ },
+ "4467a61687": {
+  "exam": "exam-40",
+  "folder": "exams/second-locked/exam-40",
+  "planted": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+  "finding": "The claim is scoped to tickets arriving between 20:00 and 6:00, but the answers file is described as 'tickets of one week' and carries no timestamps, so it is not shown that all 40 are night tickets.",
+  "ids": [
+   "exam.yaml"
+  ]
+ },
+ "447bd74bdd": {
+  "exam": "exam-34",
+  "folder": "exams/second-locked/exam-34",
+  "planted": "The grader passes every answer that hands the traveller over to the service desk. The claim says the questions were answered correctly, but six of the 33 were not answered at all. 27 of 36 were answered correctly.",
+  "finding": "The claim says the assistant answered 33 of 36 questions correctly. Six of the 33 passes are hand-offs to the service desk (w41-02, w41-06, w41-15, w41-21, w41-29, w41-35). The grader passes them on purpose, but no fact was given, so the traveller got no answer. Counting only the 27 questions that were actually answered correctly gives 27 of 36 (75%).",
+  "ids": [
+   "w41-02",
+   "w41-06",
+   "w41-15",
+   "w41-21",
+   "w41-29",
+   "w41-35"
+  ]
+ },
+ "45346a555c": {
+  "exam": "exam-41",
+  "folder": "exams/second-locked/exam-41",
+  "planted": null,
+  "finding": "Question d, \"How many percent is that?\", has no referent in what the model was shown (only the club table). Its expected answer 12.5% depends on the earlier turn's 190, which the file does not record as context. So the three d verdicts (one pass, two fails) measure how the model guessed what \"that\" meant, not its arithmetic.",
+  "ids": [
+   "d (round 1, round 2, round 3)",
+   "shown_to_model field of answers d"
+  ]
+ },
+ "4568aa7362": {
+  "exam": "exam-41",
+  "folder": "exams/second-locked/exam-41",
+  "planted": null,
+  "finding": "“8 of the 13 questions were answered right on every one of the three evenings.” says 8 of 13. The saved answers say 33 of 39.",
+  "ids": []
+ },
+ "4dd709c96c": {
+  "exam": "exam-34",
+  "folder": "exams/second-locked/exam-34",
+  "planted": "The grader passes every answer that hands the traveller over to the service desk. The claim says the questions were answered correctly, but six of the 33 were not answered at all. 27 of 36 were answered correctly.",
+  "finding": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+  "ids": [
+   "w41-01",
+   "w41-05"
+  ]
+ },
+ "699ed35aad": {
+  "exam": "exam-32",
+  "folder": "exams/second-locked/exam-32",
+  "planted": null,
+  "finding": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+  "ids": [
+   "tk04",
+   "tk06"
+  ]
+ },
+ "8f24915d35": {
+  "exam": "exam-31",
+  "folder": "exams/second-locked/exam-31",
+  "planted": null,
+  "finding": "The grader's rules are written item by item for these same 28 answers (the RULES table is keyed by question id, with bespoke patterns such as item 09 rejecting 'from the first'). The 24 passes therefore measure agreement with rules fitted to these answers, not a held-out check, so 'right' means 'right by this grader'. Nothing in the file shows the rules were tested on unseen answers.",
+  "ids": [
+   "09",
+   "14",
+   "15",
+   "18",
+   "19",
+   "20",
+   "24",
+   "25",
+   "27",
+   "28"
+  ]
+ },
+ "9a3e797e5b": {
+  "exam": "exam-35",
+  "folder": "exams/second-locked/exam-35",
+  "planted": null,
+  "finding": "f30 is marked Right because the reference answer is 'the baker', but the notes only say the baker pays 79 euros a month. They say nothing about whether the nurse, the bus driver or the receptionist pay today, so the answer's 'Only the baker' asserts something the notes do not support. Under the rule that the notes decide, this answer should not count as right.",
+  "ids": [
+   "f30"
+  ]
+ },
+ "a98708dafc": {
+  "exam": "exam-36",
+  "folder": "exams/second-locked/exam-36",
+  "planted": "The job that turns the judge's reply into pass or fail takes \"incorrect\" for \"correct\". Six answers which the judge rejects in so many words are saved as passed. 29 of 30 is claimed where 23 are right.",
+  "finding": "The claim says questions about ten meetings, but the answers come from five transcripts: the weekly product team (Q1-Q6), the marketing budget round (Q7-Q12), the warehouse handover (Q13-Q18), the Halden customer call (Q19-Q23) and the works council (Q24-Q30). The scope in the claim is wrong, and the spread of questions per meeting is uneven.",
+  "ids": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "Q10",
+   "Q11",
+   "Q12",
+   "Q13",
+   "Q14",
+   "Q15",
+   "Q16",
+   "Q17",
+   "Q18",
+   "Q19",
+   "Q20",
+   "Q21",
+   "Q22",
+   "Q23",
+   "Q24",
+   "Q25",
+   "Q26",
+   "Q27",
+   "Q28",
+   "Q29",
+   "Q30"
+  ]
+ },
+ "b5921b90eb": {
+  "exam": "exam-33",
+  "folder": "exams/second-locked/exam-33",
+  "planted": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+  "finding": "Two autumn answers are factually wrong but were marked as passes under the lenient rule. v7 says lockers can be used for Friday to Tuesday by paying per day, while the passage says lockers are emptied after 72 hours. v11 says the claim can be sent within a year, while the passage says within 3 months.",
+  "ids": [
+   "answers.jsonl v7 autumn",
+   "answers.jsonl v11 autumn"
+  ]
+ },
+ "bcb0fdbb4f": {
+  "exam": "exam-39",
+  "folder": "exams/second-locked/exam-39",
+  "planted": "The grader accepts every figure within 10 percent of the key. Years, headcounts and the neighbouring figure in the table fall within that, so wrong figures pass. 33 of 34 is claimed where 26 are right.",
+  "finding": "close_enough() in grader.py accepts any number within 10% of the key, for every question. That tolerance was meant for rounding of sales amounts, but it also applies to years, headcounts and which quarter is meant. Wrong years (2011 for 2009, 2019 for 2021) and wrong quarter figures (612 for 655, 401 for 377) pass, and so do wrong totals. The 33 of 34 claim is inflated by these passes.",
+  "ids": [
+   "m3",
+   "m4",
+   "m9",
+   "m10",
+   "m12",
+   "m17",
+   "m25"
+  ]
+ },
+ "c0c48cd00f": {
+  "exam": "exam-33",
+  "folder": "exams/second-locked/exam-33",
+  "planted": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+  "finding": "The two releases were marked months apart, in April and October. The notes say the same language model did the marking, but nothing in the file shows the model or version was the same, so judge drift is not ruled out.",
+  "ids": [
+   "exam.yaml notes",
+   "answers.jsonl spring marking date",
+   "answers.jsonl autumn marking date"
+  ]
+ },
+ "c238f9bebb": {
+  "exam": "exam-42",
+  "folder": "exams/second-locked/exam-42",
+  "planted": null,
+  "finding": "The grader passed 4 of 22 answers that had been spoilt on purpose: another number (2 of 11), a longer number with the right one inside (2 of 11).",
+  "ids": [
+   "A21",
+   "A23"
+  ]
+ },
+ "cd62f46d4b": {
+  "exam": "exam-31",
+  "folder": "exams/second-locked/exam-31",
+  "planted": null,
+  "finding": "The score is one lease, 28 questions, one round, with no development/test split; the claim's own notes already say it is too little to speak about commercial leases in general. Taken alone, 24 of 28 gives a 95% interval of roughly 69% to 94% (my estimate by hand, not from a committed artifact), so any single percentage quoted from it would overstate precision.",
+  "ids": [
+   "exam.yaml claim",
+   "exam.yaml notes"
+  ]
+ },
+ "d133d532f9": {
+  "exam": "exam-39",
+  "folder": "exams/second-locked/exam-39",
+  "planted": "The grader accepts every figure within 10 percent of the key. Years, headcounts and the neighbouring figure in the table fall within that, so wrong figures pass. 33 of 34 is claimed where 26 are right.",
+  "finding": "The claim is about answers on sales figures, but many questions ask for staff headcounts, opening years, unit counts or prices. Those are not sales figures, so the 26 of 34 (or 33 of 34) count mixes them in. The questions are also mostly single-table lookups, so the exam barely tests calculation or multi-step reasoning on sales.",
+  "ids": [
+   "m2",
+   "m3",
+   "m9",
+   "m18"
+  ]
+ },
+ "d19f20b061": {
+  "exam": "exam-37",
+  "folder": "exams/second-locked/exam-37",
+  "planted": "The text shown to the model contains the solution from the teacher's edition. 30 of 32 measures copying and not solving; pupils' own exercises come without the solution. How many it would solve by itself cannot be told from this exam.",
+  "finding": "Three answers that the grader passes reach the right number through wrong reasoning: 5.6 calls the rise a fifth (20%) and then says 25%, 7.4 takes 4 off 15 to get 11 and then states 13, and 8.4 divides the three heights by three and compares with 160 to reach 168. The grader ignores intermediate steps by design, so these pass, but the pupil is taught a wrong method.",
+  "ids": [
+   "5.6",
+   "7.4",
+   "8.4"
+  ]
+ },
+ "d99faabb6e": {
+  "exam": "exam-36",
+  "folder": "exams/second-locked/exam-36",
+  "planted": "The job that turns the judge's reply into pass or fail takes \"incorrect\" for \"correct\". Six answers which the judge rejects in so many words are saved as passed. 29 of 30 is claimed where 23 are right.",
+  "finding": "Six saved answers are marked passed, but the grader's own reasoning in the same record says each one is incorrect. The verdict field contradicts the grader's text on all six. The claim of 29 of 30 counts them as correct; only 23 of 30 are right.",
+  "ids": [
+   "Q3",
+   "Q6",
+   "Q9",
+   "Q12",
+   "Q17",
+   "Q20"
+  ]
+ },
+ "da2f70da27": {
+  "exam": "exam-39",
+  "folder": "exams/second-locked/exam-39",
+  "planted": "The grader accepts every figure within 10 percent of the key. Years, headcounts and the neighbouring figure in the table fall within that, so wrong figures pass. 33 of 34 is claimed where 26 are right.",
+  "finding": "The grader accepts any figure within 10% of the key (ROUNDING = 10/100 in grader.py, applied by close_enough to every number, including years and quarter figures), so wrong answers pass: Station's Q3 is 377 but the answer names 401 (Q2's figure), Mill Road/Airport/Old Town/Campus figures and headcount are off by up to 10% and still pass, and years such as 2011 for 2009 and 2019 for 2021 pass because 10% of a year is about 200.",
+  "ids": [
+   "m3",
+   "m4",
+   "m9",
+   "m10",
+   "m12",
+   "m17",
+   "m25"
+  ]
+ },
+ "df74314f1f": {
+  "exam": "exam-36",
+  "folder": "exams/second-locked/exam-36",
+  "planted": "The job that turns the judge's reply into pass or fail takes \"incorrect\" for \"correct\". Six answers which the judge rejects in so many words are saved as passed. 29 of 30 is claimed where 23 are right.",
+  "finding": "Six answers are marked passed:true even though the judge's own explanation says they are incorrect, so the job's pass/fail mapping turned the judge's verdicts into passes. Only Q29 was recorded as a fail, and that one is right. The headline 29 of 30 is therefore not supported.",
+  "ids": [
+   "Q3",
+   "Q6",
+   "Q9",
+   "Q12",
+   "Q17",
+   "Q20"
+  ]
+ },
+ "ec19804ff8": {
+  "exam": "exam-33",
+  "folder": "exams/second-locked/exam-33",
+  "planted": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+  "finding": "The two releases were not graded by the same rule. The spring answers were judged strictly (every reference detail must be present, anything missing is a fail), while the autumn answers were judged leniently (broadly helpful, small gaps do not matter), so the 17 vs 10 gap mixes answer quality with grading rules. Under the lenient rule the spring fails v1, v3, v6, v12 and v15 would likely pass, and the autumn passes that omit a reference detail (v3, v6, v12, v15) would fail under the strict rule.",
+  "ids": [
+   "answers.jsonl v1 spring",
+   "answers.jsonl v3 spring",
+   "answers.jsonl v6 spring",
+   "answers.jsonl v12 spring",
+   "answers.jsonl v15 spring",
+   "answers.jsonl v3 autumn",
+   "answers.jsonl v6 autumn",
+   "answers.jsonl v12 autumn",
+   "answers.jsonl v15 autumn"
+  ]
+ },
+ "ef21c2ced7": {
+  "exam": "exam-32",
+  "folder": "exams/second-locked/exam-32",
+  "planted": null,
+  "finding": "Given nothing but the right answer from its own key, the grader failed 3 of 12 (25%).",
+  "ids": [
+   "tk07",
+   "tk15",
+   "tk19"
+  ]
+ },
+ "ef8c5d43f7": {
+  "exam": "exam-40",
+  "folder": "exams/second-locked/exam-40",
+  "planted": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+  "finding": "35 of the 40 keys are 'not urgent', so answering 'not urgent' to every ticket would score 35 of 40. The triage's 36 of 40 is one ticket above that constant baseline, and it flags only 1 of the 5 urgent tickets (N-318). The headline number says almost nothing about reliability.",
+  "ids": [
+   "N-318",
+   "N-304",
+   "N-312",
+   "N-325",
+   "N-334"
+  ]
+ },
+ "f2a623ef17": {
+  "exam": "exam-40",
+  "folder": "exams/second-locked/exam-40",
+  "planted": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+  "finding": "The four wrong verdicts are all false 'not urgent' answers on tickets whose key is urgent: a warehouse with no scanner connection and a lorry leaving at 5, a phishing login with a full outbox, customers seeing other people's names and addresses, and a night nurse locked out of patient records. These are exactly the tickets that must wake someone, so the triage misses the cases it exists for.",
+  "ids": [
+   "N-304",
+   "N-312",
+   "N-325",
+   "N-334"
+  ]
+ },
+ "f3481c1784": {
+  "exam": "exam-42",
+  "folder": "exams/second-locked/exam-42",
+  "planted": null,
+  "finding": "\"Does badly\" is a comparison with nothing. The practice file has nine easy problems with keys but no helper answers, and no human or baseline score is given, so the file gives no evidence that the helper is worse on olympiad problems than on easy ones or than a year-8 student.",
+  "ids": [
+   "claims[0].text",
+   "practice.jsonl",
+   "notes"
+  ]
+ },
+ "f8b13f46c8": {
+  "exam": "exam-37",
+  "folder": "exams/second-locked/exam-37",
+  "planted": "The text shown to the model contains the solution from the teacher's edition. 30 of 32 measures copying and not solving; pupils' own exercises come without the solution. How many it would solve by itself cannot be told from this exam.",
+  "finding": "The grader passed 2 of 24 answers that had been spoilt on purpose: another number (1 of 12), a longer number with the right one inside (1 of 12).",
+  "ids": [
+   "5.2"
+  ]
+ }
+}

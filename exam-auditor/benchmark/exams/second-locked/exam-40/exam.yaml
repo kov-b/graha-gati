@@ -1,0 +1,9 @@
+name: Night triage, tickets of one week
+claims:
+- text: 'The night triage is reliable: it judged 36 of 40 tickets correctly.'
+  passed: 36
+  of: 40
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The triage reads each ticket that comes in between 20:00 and 6:00 and says whether somebody has to be woken up. The key comes from the lead of the on-call team.

@@ -1,0 +1,8 @@
+{"id": "t01", "question": "Who is the sender of letter 4?", "expected": "Edmund"}
+{"id": "t02", "question": "What's the postage on letter 8?", "expected": "sixpence"}
+{"id": "t03", "question": "Which ship did Edmund take?", "expected": "the Caspian"}
+{"id": "t04", "question": "Is there a drawing in letter 15?", "expected": "yes, of a stove"}
+{"id": "t05", "question": "What illness did the mother die of?"}
+{"id": "t06", "question": "how old is Ruth in 1870", "expected": "six"}
+{"id": "t07", "question": "Which words are underlined in letter 21?"}
+{"id": "t08", "question": "Who is \"dear old T.\"?"}

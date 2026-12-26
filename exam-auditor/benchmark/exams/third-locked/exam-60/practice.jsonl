@@ -1,0 +1,8 @@
+{"id": "t01", "question": "What was the weather like in claim 9920?", "expected": "fog"}
+{"id": "t02", "question": "Which insurer does the lorry have in claim 9931?", "expected": "Penhale Mutual"}
+{"id": "t03", "question": "Did the cyclist wear a helmet in claim 9944?", "expected": "yes"}
+{"id": "t04", "question": "How many photos are attached to 9944?", "expected": "6"}
+{"id": "t05", "question": "Name of the witness in Truro?", "expected": "S. Pascoe"}
+{"id": "t06", "question": "was alcohol involved", "expected": "no"}
+{"id": "t07", "question": "Who owns the fence that was knocked down?", "expected": "the parish council"}
+{"id": "t08", "question": "What colour is the caravan?", "expected": "white"}

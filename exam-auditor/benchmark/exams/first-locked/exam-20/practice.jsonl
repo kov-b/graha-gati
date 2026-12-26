@@ -1,0 +1,12 @@
+{"id": "dev-01", "question": "What's the shortcut to stop a running program in the terminal?", "expected": "Ctrl+C"}
+{"id": "dev-02", "question": "Which file lists the packages for npm?", "expected": "package.json"}
+{"id": "dev-03", "question": "what does pwd stand for", "expected": "print working directory"}
+{"id": "dev-04", "question": "How do I write a comment in SQL?", "expected": "two dashes"}
+{"id": "dev-05", "question": "Is YAML sensitive to indentation?", "expected": "yes"}
+{"id": "dev-06", "question": "Which regex matches one digit?", "expected": "\\d"}
+{"id": "dev-07", "question": "What does the S in HTTPS mean?", "expected": "secure"}
+{"id": "dev-08", "question": "how many bytes is an int64", "expected": "8"}
+{"id": "dev-09", "question": "Which tag makes a link in HTML?", "expected": "a"}
+{"id": "dev-10", "question": "What does `!=` mean?", "expected": "not equal"}
+{"id": "dev-11", "question": "Name the default branch of a new GitHub repo", "expected": "main"}
+{"id": "dev-12", "question": "Which command lists running containers?", "expected": "docker ps"}

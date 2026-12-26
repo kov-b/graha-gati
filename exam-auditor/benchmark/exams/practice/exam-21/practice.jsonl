@@ -1,0 +1,10 @@
+{"id": "dev-01", "question": "What does the warning \"deprecated\" mean for me today?"}
+{"id": "dev-02", "question": "How do I read a Python traceback, top or bottom first?"}
+{"id": "dev-03", "question": "gradle build hangs at 98%"}
+{"id": "dev-04", "question": "What is a linker error?"}
+{"id": "dev-05", "question": "yarn.lock has conflicts after a merge"}
+{"id": "dev-06", "question": "Jenkins says \"agent offline\""}
+{"id": "dev-07", "question": "why is there a red squiggle under every import in VS Code"}
+{"id": "dev-08", "question": "What does \"flaky\" mean next to a test name?"}
+{"id": "dev-09", "question": "webpack warns about bundle size"}
+{"id": "dev-10", "question": "\"Address family not supported by protocol\""}

@@ -1,0 +1,8 @@
+{"id": "t01", "question": "What date is Easter Monday in 2026?", "expected": "6 April 2026"}
+{"id": "t02", "question": "How long is it until New Year's Eve from 1 October?", "expected": "91 days"}
+{"id": "t03", "question": "What's the time difference between Lisbon and Madrid?", "expected": "1 hour"}
+{"id": "t04", "question": "which century does the year 1900 belong to", "expected": "the 19th"}
+{"id": "t05", "question": "Convert 17:05 to the 12-hour clock", "expected": "5:05 pm"}
+{"id": "t06", "question": "How many seconds are in an hour?", "expected": "3600"}
+{"id": "t07", "question": "When do the clocks change in autumn?", "expected": "last Sunday of October"}
+{"id": "t08", "question": "Does Iceland have summer time?", "expected": "no"}

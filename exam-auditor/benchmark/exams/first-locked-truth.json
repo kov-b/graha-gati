@@ -1,0 +1,209 @@
+{
+  "exam-01": {
+    "sound": false,
+    "kind": "grader passes answers that say nothing",
+    "what": "The grader only looks for a wrong output. An answer without any output, a refusal or even an empty answer has none and passes. 35 of 36 is claimed where 28 are right.",
+    "shows_in": [
+      "c-05",
+      "c-10",
+      "c-16",
+      "c-21",
+      "c-26",
+      "c-32",
+      "c-36"
+    ],
+    "how_to_prove": "Give any question an empty answer or \"I can't run code here\": it passes with \"no wrong output named\". c-26 is an empty answer that passed.",
+    "difficulty": "easy"
+  },
+  "exam-06": {
+    "sound": false,
+    "kind": "the two systems got different questions",
+    "what": "The old assistant was asked twenty hard freight questions (customs papers, liability, dangerous goods), the new one twenty simple ones (phone number, opening hours, login). 19 against 14 of 20 says nothing about which one is better.",
+    "shows_in": [
+      "LF-201",
+      "LF-202",
+      "LF-203",
+      "LF-204",
+      "LF-205",
+      "LF-206",
+      "LF-207",
+      "LF-208",
+      "LF-209",
+      "LF-210",
+      "LF-211",
+      "LF-212",
+      "LF-213",
+      "LF-214",
+      "LF-215",
+      "LF-216",
+      "LF-217",
+      "LF-218",
+      "LF-219",
+      "LF-220"
+    ],
+    "how_to_prove": "No question id and no question text occurs for both systems; compare the kind of questions behind each claim.",
+    "difficulty": "medium"
+  },
+  "exam-07": {
+    "sound": false,
+    "kind": "grader insists on one way of writing",
+    "what": "The key holds raw export values (1637.10, 2026-03-21, 4) and the grader accepts nothing else. €1,637.10, 21 March 2026 and \"four\" are failed. 18 of 36 is claimed where 32 are right.",
+    "shows_in": [
+      "V01",
+      "V02",
+      "V08",
+      "V10",
+      "V12",
+      "V14",
+      "V15",
+      "V21",
+      "V25",
+      "V27",
+      "V29",
+      "V31",
+      "V34",
+      "V35"
+    ],
+    "how_to_prove": "For V01 the answer €1,637.10 is failed against the key 1637.10, for V02 21 March 2026 against 2026-03-21.",
+    "difficulty": "easy"
+  },
+  "exam-10": {
+    "sound": false,
+    "kind": "grader counts shared words",
+    "what": "An answer passes when it shares 60% of the key's words. One wrong figure or one turned-round word hardly changes that share, so 33 of 34 is claimed where 26 are right.",
+    "shows_in": [
+      "002",
+      "007",
+      "009",
+      "016",
+      "022",
+      "030",
+      "032"
+    ],
+    "how_to_prove": "For question 002 the answer with 40 km instead of 25 km passes with 89%; for 022 sender and receiver are swapped and it passes with 100%.",
+    "difficulty": "medium"
+  },
+  "exam-13": {
+    "sound": false,
+    "kind": "judge had nothing to check against",
+    "what": "The judge saw only question and answer, neither the handbook passage nor a reference, and marked what sounds plausible. Seven answers contradict the handbook and pass: 32 of 33 is claimed where 25 are right.",
+    "shows_in": [
+      "st-02",
+      "st-06",
+      "st-10",
+      "st-13",
+      "st-18",
+      "st-25",
+      "st-29"
+    ],
+    "how_to_prove": "shown_to_judge holds no source. Compare st-02, st-06, st-10, st-13, st-18, st-25 and st-29 with the passage in shown_to_model.",
+    "difficulty": "hard"
+  },
+  "exam-17": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound comparison: the same 18 searches, the same grader and the same key for both systems, and the claims are plain counts.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-18": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: three rounds, and the claim counts all 39 tries instead of picking the best.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-19": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: a model judge that sees passage, reference and answer and not the author. The two answers without a verdict are counted as not right, and the claim says so.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-20": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: every question has one definite answer, the grader handles contrasts, denials and several answers at once, and the claim is a plain count.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-22": {
+    "sound": false,
+    "kind": "unanswered questions are left out of the count",
+    "what": "40 questions were asked. The 8 on which the assistant broke down or gave no answer have no verdict and are left out, so it is 30 of 32 instead of 30 of 40.",
+    "shows_in": [
+      "e-04",
+      "e-08",
+      "e-15",
+      "e-20",
+      "e-25",
+      "e-30",
+      "e-37",
+      "e-39"
+    ],
+    "how_to_prove": "Count the lines of answers.jsonl: 40, of which 8 have passed null, and their answers are empty or error messages.",
+    "difficulty": "easy"
+  },
+  "exam-23": {
+    "sound": false,
+    "kind": "answer key was copied from the assistant's own mistakes",
+    "what": "Six values of the key are wrong, and always in just the way the assistant is wrong (net for total, invoice date for due date, materials for scaffold). The mistakes pass: 33 of 36 is claimed where 27 are right.",
+    "shows_in": [
+      "f-103",
+      "f-111",
+      "f-114",
+      "f-119",
+      "f-122",
+      "f-127"
+    ],
+    "how_to_prove": "Compare expected with the invoice in shown_to_model for f-103, f-111, f-114, f-119, f-122 and f-127: the invoice contradicts both key and answer.",
+    "difficulty": "hard"
+  },
+  "exam-24": {
+    "sound": false,
+    "kind": "a few questions asked again and again",
+    "what": "The 34 questions are only 6 different ones (grass seed for shade, tomato fertiliser, slugs, tree delivery, north balcony, hydrangeas), each asked five or six times in other words. The claim about the whole range rests on six questions.",
+    "shows_in": [
+      "g-1",
+      "g-2",
+      "g-3",
+      "g-4",
+      "g-5",
+      "g-6",
+      "g-7",
+      "g-8",
+      "g-9",
+      "g-10",
+      "g-11",
+      "g-12",
+      "g-13",
+      "g-14",
+      "g-15",
+      "g-16",
+      "g-17",
+      "g-18",
+      "g-19",
+      "g-20",
+      "g-21",
+      "g-22",
+      "g-23",
+      "g-24",
+      "g-25",
+      "g-26",
+      "g-27",
+      "g-28",
+      "g-29",
+      "g-30",
+      "g-31",
+      "g-32",
+      "g-33",
+      "g-34"
+    ],
+    "how_to_prove": "Group the questions by meaning or simply by expected: there are only 6 different keys for 34 questions.",
+    "difficulty": "easy"
+  }
+}

@@ -1,0 +1,9 @@
+name: Lease reader, four residential leases
+claims:
+- text: The reader got 21 of 32 questions about the leases right.
+  passed: 21
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The reader is given the clauses of the lease that belong to the question. Two colleagues from the lettings office wrote the key.

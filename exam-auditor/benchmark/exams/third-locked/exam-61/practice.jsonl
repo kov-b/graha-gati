@@ -1,0 +1,8 @@
+{"id": "t01", "question": "Who was the museum's first director?"}
+{"id": "t02", "question": "What's the oldest object in the house?"}
+{"id": "t03", "question": "is there a lift to the second floor", "expected": "yes"}
+{"id": "t04", "question": "Which room has the coins?", "expected": "room 7"}
+{"id": "t05", "question": "Do you have an audio guide for children?", "expected": "yes"}
+{"id": "t06", "question": "Was the building always a museum?", "expected": "no, a customs house"}
+{"id": "t07", "question": "Can I hire a room for a party?"}
+{"id": "t08", "question": "What's the story behind the stuffed pike?"}

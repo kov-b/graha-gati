@@ -1,0 +1,9 @@
+name: Nordlys Outdoor product finder, weekly run
+claims:
+- text: The product finder answers just 16 of 34 questions correctly.
+  passed: 16
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Thirty-four shopper questions, checked against the catalogue.

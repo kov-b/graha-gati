@@ -1,0 +1,8 @@
+name: Crew handbook assistant, Selkie Ferries
+claims:
+- text: 23 of 30 answers were judged right. Answers for which the judge gave no verdict are counted as not right.
+  passed: 23
+  of: 30
+answers: answers.jsonl
+practice: practice.jsonl
+notes: A language model marks each answer. It gets the question, the passage from the crew handbook, a reference answer and the answer, but nothing about where the answer comes from. A sample of 15 verdicts was read by a person.

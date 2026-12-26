@@ -1,0 +1,12 @@
+name: Club numbers assistant, three evenings in a row
+claims:
+- text: Over all three evenings 33 of 39 answers were right.
+  passed: 33
+  of: 39
+- text: 8 of the 13 questions were answered right on every one of the three evenings.
+  passed: 8
+  of: 13
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The assistant does not always say the same, so each of the 13 questions was asked on three evenings. We give both counts.

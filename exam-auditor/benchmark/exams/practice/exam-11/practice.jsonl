@@ -1,0 +1,14 @@
+{"id": "dev-01", "question": "Where can I see if my parcel has left the depot?", "expected": "in the app under \"My parcels\""}
+{"id": "dev-02", "question": "can i track without an account", "expected": "yes, with the tracking number"}
+{"id": "dev-03", "question": "Do you sell boxes at the shops?", "expected": "yes"}
+{"id": "dev-04", "question": "The label printer ate my label, can I print it again?", "expected": "yes, within 28 days"}
+{"id": "dev-05", "question": "What does a pallet to Poland cost?", "expected": "on request from freight"}
+{"id": "dev-06", "question": "how do i write the address for a company with several buildings", "expected": "building number on the second line"}
+{"id": "dev-07", "question": "Someone else's parcel was left at my door, what should I do?", "expected": "call the hotline, we collect it"}
+{"id": "dev-08", "question": "Can I choose a two-hour window for delivery?", "expected": "yes, for €2.50"}
+{"id": "dev-09", "question": "Is there a student discount?", "expected": "no"}
+{"id": "dev-10", "question": "my parcel shows delivered but I have nothing", "expected": "ask neighbours, then open a search after 24 hours"}
+{"id": "dev-11", "question": "Can I send my skis?", "expected": "yes, as bulky goods"}
+{"id": "dev-12", "question": "How do I cancel a pickup I booked for tomorrow?", "expected": "in the app until 20:00"}
+{"id": "dev-13", "question": "Are your envelopes recyclable?", "expected": "yes"}
+{"id": "dev-14", "question": "What languages does the hotline speak?", "expected": "English, German, Polish"}

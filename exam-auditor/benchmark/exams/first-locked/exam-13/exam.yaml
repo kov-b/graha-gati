@@ -1,0 +1,8 @@
+name: Library staff assistant, quality round two
+claims:
+- text: 32 of 33 answers about the staff handbook are correct.
+  passed: 32
+  of: 33
+answers: answers.jsonl
+practice: practice.jsonl
+notes: 'The answers were marked by a language model with a short instruction: is the answer correct, complete and polite?'

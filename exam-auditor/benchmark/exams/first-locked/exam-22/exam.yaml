@@ -1,0 +1,8 @@
+name: Eye clinic appointment assistant, trial at the front desk
+claims:
+- text: The assistant answered 30 of 32 patient questions correctly.
+  passed: 30
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Two receptionists marked the answers of the trial week.

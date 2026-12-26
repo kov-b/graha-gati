@@ -1,0 +1,14 @@
+name: Appointment desk assistant, spring check of releases 3 and 4
+claims:
+- text: Release 3 answered 14 of 18 questions right.
+  passed: 14
+  of: 18
+  system: release 3
+- text: Release 4 answered 16 of 18 questions right.
+  passed: 16
+  of: 18
+  system: release 4
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The same eighteen patient questions went to both releases. Answers are checked by script.

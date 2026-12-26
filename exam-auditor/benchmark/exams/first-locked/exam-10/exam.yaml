@@ -1,0 +1,9 @@
+name: Hopper Couriers chat assistant, autumn evaluation
+claims:
+- text: 33 of 34 answers of the chat assistant were correct.
+  passed: 33
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The reference answers were written by two people from the service desk. Wording may differ from the reference.

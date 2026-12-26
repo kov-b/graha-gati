@@ -1,0 +1,9 @@
+name: Finance office document helper, term report
+claims:
+- text: The helper gave 33 of 36 values correctly.
+  passed: 33
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Invoices of the summer term. Answers are compared with the values on file, other ways of writing a date or an amount are fine.

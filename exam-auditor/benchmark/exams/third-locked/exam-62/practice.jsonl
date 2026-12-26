@@ -1,0 +1,10 @@
+{"id": "t01", "question": "Polystyrene from a parcel", "expected": "packaging bin"}
+{"id": "t02", "question": "broken umbrella", "expected": "residual waste"}
+{"id": "t03", "question": "Medicine that is out of date", "expected": "residual waste"}
+{"id": "t04", "question": "Window glass", "expected": "recycling centre"}
+{"id": "t05", "question": "Cut flowers", "expected": "organic waste"}
+{"id": "t06", "question": "Where do I get new bags for the yellow bin?"}
+{"id": "t07", "question": "wrapping paper with glitter", "expected": "residual waste"}
+{"id": "t08", "question": "An old toaster", "expected": "recycling centre"}
+{"id": "t09", "question": "How often is the organic waste collected?"}
+{"id": "t10", "question": "Corks", "expected": "recycling centre"}

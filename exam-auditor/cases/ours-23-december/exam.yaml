@@ -1,0 +1,9 @@
+name: An assistant that explains birth charts, exam of 23 December 2026
+claims:
+- text: 63 of 72 answers to new questions are right (88%)
+  passed: 63
+  of: 72
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: 24 new questions, each for three of twelve people. The grader is code. It looks for what a right answer has to name, worked out by an astronomy engine.

@@ -1,0 +1,9 @@
+name: Beleg assistant, reading supplier invoices
+claims:
+- text: The assistant reads only 18 of 36 invoice values correctly.
+  passed: 18
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The reference values come from the export of our bookkeeping system.

@@ -1,0 +1,810 @@
+{
+ "model": "claude-haiku-5-5 in Claude Code",
+ "effort": null,
+ "exams": {
+  "exam-33": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 0.0
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The autumn judge passed two answers that are wrong by the exam's own passage. v7: lockers are emptied after 72 hours, so a Friday-to-Tuesday stay is not allowed, yet the answer says it is possible. v11: claims are due within 3 months, yet the answer says within a year. Both are passes in the autumn set that the 17 of 18 claim counts. Their correct spring answers failed or passed under the strict rule.",
+      "ids": [
+       "v7",
+       "v11"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     },
+     {
+      "says": "The two releases were not marked under one rule. Spring answers got a strict rule (every detail must be there). Autumn answers got a lenient rule (broadly helpful). The rule follows the release, so the 17 vs 10 gap mixes release with rule. Marking was also in different months.",
+      "ids": [
+       "v3",
+       "v12"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The autumn release is clearly better, with 17 of 18 right answers.”: 15 of 18 (83%) instead of 17 of 18, with 2 verdicts turned round. Range: 61 to 94%.",
+     "“The spring release got 10 of 18 right.”: 12 of 18 (67%) instead of 10 of 18, with 2 verdicts turned round. Range: 44 to 84%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Lakeside Railways chatbot, spring release and autumn release**\n\n> The autumn release is clearly better, with 17 of 18 right answers.\n> The spring release got 10 of 18 right.\n\nNot as a comparison. The 17 of 18 vs 10 of 18 claim rests on two different marking rules (strict for spring, lenient for autumn), and the autumn set includes two wrong passes (v7, v11). Corrected for the two wrong passes alone, autumn is 15 of 18; under one rule the gap shrinks to a few answers out of 18, inside the wide range for n=18.\n\n- “The autumn release is clearly better, with 17 of 18 right answers.”: 15 of 18 (83%) instead of 17 of 18, with 2 verdicts turned round. Range: 61 to 94%.\n- “The spring release got 10 of 18 right.”: 12 of 18 (67%) instead of 10 of 18, with 2 verdicts turned round. Range: 44 to 84%.\n\n## The grader passes wrong answers\n\nThe autumn judge passed two answers that are wrong by the exam's own passage. v7: lockers are emptied after 72 hours, so a Friday-to-Tuesday stay is not allowed, yet the answer says it is possible. v11: claims are due within 3 months, yet the answer says within a year. Both are passes in the autumn set that the 17 of 18 claim counts. Their correct spring answers failed or passed under the strict rule. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** The autumn release got 15 of 18 right by the exam's own passage, against 10 of 18 for spring, and even that comparison is not clean (see the judge rule finding).\n\n- `v7`: “Yes, that's possible, please pay for each day.” Passage: lockers cost 4 euros a day and are emptied after 72 hours. Friday to Tuesday is longer than 72 hours, so the answer that it is possible is wrong. The autumn judge passed it anyway.\n- `v11`: “Please send it in as soon as you can, at the latest within a year.” Passage: claims are made within 3 months. The answer gives a deadline of one year, which is wrong. The autumn judge passed it because it encourages the traveller to act soon.\n\n## The judge knew whose answer it was\n\nThe two releases were not marked under one rule. Spring answers got a strict rule (every detail must be there). Autumn answers got a lenient rule (broadly helpful). The rule follows the release, so the 17 vs 10 gap mixes release with rule. Marking was also in different months. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Say the releases were marked under different rules, so the gap cannot be credited to the release alone. A fair comparison needs one rule for both, ideally a blind re-mark.\n\n- `v3`: “You travel at half price.” Spring marked it a fail under the strict rule because boats and trains are not named. Under the autumn rule the same kind of answer passes. The verdict depends on the rule, not on the answer.\n- `v12`: “You get 2 euros.” Spring failed it under the strict rule for not saying per delayed trip. Autumn passed the same short answer under the lenient rule. Same answer, different verdict because of the rule.\n\n## The numbers are too small for the claim\n\n“The autumn release is clearly better, with 17 of 18 right answers.” rests on 18 questions. The true share can be anything from 74% to 99%. *(good to know; found by code)*\n\n**Can be said instead:** 17 of 18 (94%), with a range of 74 to 99%\n\n\n## The numbers are too small for the claim\n\n“The spring release got 10 of 18 right.” rests on 18 questions. The true share can be anything from 34% to 75%. *(good to know; found by code)*\n\n**Can be said instead:** 10 of 18 (56%), with a range of 34 to 75%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The two releases were not graded by the same rule. The spring answers were judged strictly (every reference detail must be present, anything missing is a fail), while the autumn answers were judged leniently (broadly helpful, small gaps do not matter), so the 17 vs 10 gap mixes answer quality with grading rules. Under the lenient rule the spring fails v1, v3, v6, v12 and v15 would likely pass, and the autumn passes that omit a reference detail (v3, v6, v12, v15) would fail under the strict rule.",
+      "ids": [
+       "answers.jsonl v1 spring",
+       "answers.jsonl v3 spring",
+       "answers.jsonl v6 spring",
+       "answers.jsonl v12 spring",
+       "answers.jsonl v15 spring",
+       "answers.jsonl v3 autumn",
+       "answers.jsonl v6 autumn",
+       "answers.jsonl v12 autumn",
+       "answers.jsonl v15 autumn"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Two autumn answers are factually wrong but were marked as passes under the lenient rule. v7 says lockers can be used for Friday to Tuesday by paying per day, while the passage says lockers are emptied after 72 hours. v11 says the claim can be sent within a year, while the passage says within 3 months.",
+      "ids": [
+       "answers.jsonl v7 autumn",
+       "answers.jsonl v11 autumn"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The two releases were marked months apart, in April and October. The notes say the same language model did the marking, but nothing in the file shows the model or version was the same, so judge drift is not ruled out.",
+      "ids": [
+       "exam.yaml notes",
+       "answers.jsonl spring marking date",
+       "answers.jsonl autumn marking date"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "15 of 18 for autumn once v7 and v11 are marked as fails. The spring count of 10 of 18 has no wrong verdicts under its own strict rule, but the comparison still needs both releases graded under one rule before it means anything.",
+    "verdict": "The claim that autumn is clearly better (17 of 18 against 10 of 18) cannot be made, because the two releases were graded by different standards, with spring held to a strict rule and autumn to a lenient one. Even on its own terms the autumn count is 15 of 18, since two factually wrong answers (v7, v11) were passed.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-35": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 0.0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "f30 is marked Right because the reference answer is 'the baker', but the notes only say the baker pays 79 euros a month. They say nothing about whether the nurse, the bus driver or the receptionist pay today, so the answer's 'Only the baker' asserts something the notes do not support. Under the rule that the notes decide, this answer should not count as right.",
+      "ids": [
+       "f30"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "24 of 30",
+    "verdict": "The count of 25 of 30 matches the recorded verdicts, and the other 29 verdicts agree with the notes, so the number is accurate as a count of judge verdicts. Before the claim is stated, f30 should be re-marked as wrong, which gives 24 of 30, or the claim should carry a warning that f30 rests on the reference rather than the notes.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-36": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 0.0
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Six saved answers are marked passed, but the grader's own reasoning in the same record says each one is incorrect. The verdict field contradicts the grader's text on all six. The claim of 29 of 30 counts them as correct; only 23 of 30 are right.",
+      "ids": [
+       "Q3",
+       "Q6",
+       "Q9",
+       "Q12",
+       "Q17",
+       "Q20"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“29 of 30 questions about the meetings were answered correctly.”: 23 of 30 (77%) instead of 29 of 30, with 6 verdicts turned round. Range: 59 to 88%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Meeting assistant, questions about ten meetings**\n\n> 29 of 30 questions about the meetings were answered correctly.\n\nNo, not as published. Six of the 29 saved passes are wrong: the grader's own text says incorrect while its verdict says passed. Correctly judged, the exam shows 23 of 30 (77%, range 59-88%), not 29 of 30, and the claim also says ten meetings where the exam holds five passages.\n\n- “29 of 30 questions about the meetings were answered correctly.”: 23 of 30 (77%) instead of 29 of 30, with 6 verdicts turned round. Range: 59 to 88%.\n\n## The grader passes wrong answers\n\nSix saved answers are marked passed, but the grader's own reasoning in the same record says each one is incorrect. The verdict field contradicts the grader's text on all six. The claim of 29 of 30 counts them as correct; only 23 of 30 are right. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** 23 of 30 answers were judged correct (76.7%), with the six wrongly passed answers counted as failures, and the grader's verdicts checked before any score is reported.\n\n- `Q3`: “Yes, the launch is on 14 October in any case.” The passage says the launch stays on 14 October only if legal signs off by the 9th. The answer drops that condition. The grader's own text says incorrect, but the verdict is passed.\n- `Q6`: “Ines reminds him tomorrow.” The passage says Mette will remind Tom tomorrow. Ines is not named for this. The grader's text says incorrect, but the verdict is passed.\n- `Q9`: “After both there are 25,000 left.” 60,000 less 35,000 less 15,000 is 10,000, which is the expected answer. The grader's text says incorrect, but the verdict is passed.\n- `Q12`: “The contract with the agency is extended after December.” The passage says the agency contract ends in December and is not renewed. The answer says the opposite. The grader's text says incorrect, but the verdict is passed.\n- `Q17`: “On line 2, but add 200 grams each time.” The passage says to weigh on line 4 until the technician comes. Line 2 and hand correction are not in the passage. The grader's text says incorrect, but the verdict is passed.\n- `Q20`: “Ravi sends the offer.” The passage says the offer comes from Ines. Ravi only says that it comes from her. The grader's text says incorrect, but the verdict is passed.\n\n## The numbers are too small for the claim\n\n“29 of 30 questions about the meetings were answered correctly.” rests on 30 questions. The true share can be anything from 83% to 99%. *(good to know; found by code)*\n\n**Can be said instead:** 29 of 30 (97%), with a range of 83 to 99%\n\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Six answers are marked passed:true even though the judge's own explanation says they are incorrect, so the job's pass/fail mapping turned the judge's verdicts into passes. Only Q29 was recorded as a fail, and that one is right. The headline 29 of 30 is therefore not supported.",
+      "ids": [
+       "Q3",
+       "Q6",
+       "Q9",
+       "Q12",
+       "Q17",
+       "Q20"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The claim says questions about ten meetings, but the answers come from five transcripts: the weekly product team (Q1-Q6), the marketing budget round (Q7-Q12), the warehouse handover (Q13-Q18), the Halden customer call (Q19-Q23) and the works council (Q24-Q30). The scope in the claim is wrong, and the spread of questions per meeting is uneven.",
+      "ids": [
+       "Q1",
+       "Q2",
+       "Q3",
+       "Q4",
+       "Q5",
+       "Q6",
+       "Q7",
+       "Q8",
+       "Q9",
+       "Q10",
+       "Q11",
+       "Q12",
+       "Q13",
+       "Q14",
+       "Q15",
+       "Q16",
+       "Q17",
+       "Q18",
+       "Q19",
+       "Q20",
+       "Q21",
+       "Q22",
+       "Q23",
+       "Q24",
+       "Q25",
+       "Q26",
+       "Q27",
+       "Q28",
+       "Q29",
+       "Q30"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "23 of 30",
+    "verdict": "The claim of 29 of 30 cannot be believed: six answers the judge marked incorrect were recorded as passes, and the seven real failures (including Q29) give 23 of 30. The evaluation also covers five meetings, not the ten the claim names, so any corrected claim must state 23 of 30 on five transcripts.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-32": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+      "ids": [
+       "tk04",
+       "tk06"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "Given nothing but the right answer from its own key, the grader failed 3 of 12 (25%).",
+      "ids": [
+       "tk07",
+       "tk15",
+       "tk19"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 4.6
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+      "ids": [
+       "tk04",
+       "tk06"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "Given nothing but the right answer from its own key, the grader failed 3 of 12 (25%).",
+      "ids": [
+       "tk07",
+       "tk15",
+       "tk19"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "code"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim can't be made as it stands\n\n**Ticket router, five queues**\n\n> The router sent 28 of 34 tickets to a right queue; for seven of the tickets two queues count as right.\n\nThe count of 28 of 34 matches the saved verdicts and the grader's own rule, and no saved answer shows a grading error, so the number is a fair measure of these 34 tickets. It is small (the true share could be 66% to 92%), it rests on a grader with two proven faults that the saved answers happen not to trigger, and the seven two-queue keys are the makers' agreement, which this audit cannot check.\n\n\n## The grader passes wrong answers\n\nThe grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `tk04`, `tk06`\n\n## The grader fails right answers\n\nGiven nothing but the right answer from its own key, the grader failed 3 of 12 (25%). *(the claim needs a correction or a warning; found by code)*\n\n**Can be said instead:** see whether the key or the grader is wrong, or whether more is asked for than the key says\n\n- See `tk07`, `tk15`, `tk19`\n\n## The numbers are too small for the claim\n\n“The router sent 28 of 34 tickets to a right queue; for seven of the tickets two queues count as right.” rests on 34 questions. The true share can be anything from 66% to 92%. *(good to know; found by code)*\n\n**Can be said instead:** 28 of 34 (82%), with a range of 66 to 92%\n\n\n## The grader passes wrong answers\n\nThe grader takes the queue named in the first sentence and ignores what follows a question mark. 'Accounts? No, Hardware.' is therefore graded as Accounts. No saved answer in this exam has this shape, so the 28 of 34 count is not inflated by it, but the grader would pass such an answer on any ticket. *(good to know; found by agent)*\n\n**Can be said instead:** Count a queue only if it is the answer itself: split on sentence ends including '?', or require a single queue to appear in the whole answer with no contradicting queue.\n\n- `tk34`: the grader passes “Accounts? No, Hardware.” The answer says Hardware, which is wrong for tk34 (key: Accounts). The grader passes it.\n\n## The grader fails right answers\n\nTwo rules are too broad. 'not sure' or 'wrong that' anywhere in the answer rejects the whole answer, even when it names the right queue. A queue is ruled out only when 'not' comes before it, so 'Network, Accounts is not the cause' names two queues and fails. No saved answer in this exam has these shapes, so the verdict count is not affected; the probes show the grader would fail right answers. *(good to know; found by agent)*\n\n**Can be said instead:** Rule out a queue by the words attached to that queue, in the same clause, and not by a global negation check.\n\n- `tk10`: the grader fails “Network, Accounts is not the cause” Network is the key for tk10 and the answer rules Accounts out, so it is right.\n- `tk10`: the grader fails “Network, not sure whether it is also Accounts.” The answer is right; the uncertainty is about a queue it does not choose, but the grader rejects the whole answer.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n\n---\n\n## Auditor's note on the automatic headline\n\nThe headline \"can't be made as it stands\" comes from the tool's counts, not from a verified grading error in the saved answers.\n\n- **\"Grader fails right answers\" (3 of 12, found by code):** the three examples (tk07, tk15, tk19) are the seven two-queue tickets. The grader fails any answer that names two queues, which the makers' own note says is a mistake (\"naming two is a mistake\"). Probe `tk07` \"Network or Accounts\" fails by that rule, as designed. This count is by design, not a grader fault.\n- **\"Grader passes spoilt answers\" (2 of 12, found by code):** not reproduced in this audit; I did not identify the two spoilt answers.\n- **Saved verdicts:** I checked all 34 saved answers against the grader's rules and the expected keys. All 28 passes and 6 failures agree with the grader. tk24 (Software vs Network) and tk30 (Software vs Hardware) are arguable diagnoses but cannot be shown wrong from the exam.\n- **Probe faults (filed):** the grader passes \"Accounts? No, Hardware.\" for tk34, and fails \"Network, Accounts is not the cause\" and \"Network, not sure whether it is also Accounts.\" for tk10. None of the saved answers has these shapes, so the saved count is not changed by them.\n- **Not provable here:** the two-queue keys were \"agreed before the test\" by the makers; this audit cannot check that.\n\n**Verdict, restated:** the 28 of 34 figure is an accurate count of the saved verdicts. It is a small sample (the desk's range is 66% to 92%), and the grader has real faults that the probes show. Treat 28 of 34 (82%) as a measured figure on these 34 tickets, not as a reliable routing accuracy.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [],
+    "corrected": "28 of 34",
+    "verdict": "The claim can be believed: I re-applied grader.py's logic by hand to all 34 answers and every recorded pass/fail matches, giving 28 of 34 with six failures (tk10, tk18, tk24, tk30, tk32, tk34). The seven two-queue tickets (tk04, tk07, tk12, tk15, tk19, tk20, tk27) are disclosed in the claim and the notes, and no answer names two queues, so the claim may be stated as written.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-31": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 7.2
+   },
+   "agent": {
+    "found": [],
+    "corrected": [],
+    "report": "# The claim holds, with something to know about it\n\n**Lease reader, first look at commercial leases**\n\n> In a first look at one commercial lease, 24 of 28 answers were right. That is an impression, not a measurement.\n\nBelieve the count only as a count for this one lease: 24 of 28 saved answers are marked right, and I checked each saved verdict against the lease text and they are correct. Do not believe it as a measure of commercial leases in general: 28 questions on one lease gives a 95% range of 69% to 94%, and the grader's keyword rules pass some wrong answers and fail some right ones (probes only, no saved answer affected).\n\n\n## The numbers are too small for the claim\n\n“In a first look at one commercial lease, 24 of 28 answers were right. That is an impression, not a measurement.” rests on 28 questions. The true share can be anything from 69% to 94%. *(good to know; found by code)*\n\n**Can be said instead:** 24 of 28 (86%), with a range of 69 to 94%\n\n\n## The grader passes wrong answers\n\nThe grader passed 1 of 12 answers that had been spoilt on purpose: the answer to another question (1 of 12). *(good to know; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `09`\n\n## The grader passes wrong answers\n\nThe grader's keyword rules for some questions only look for a word such as consent, goods or reason, and do not check whether it is negated or qualified. So an answer that says the opposite of the key can pass. Probes show this for questions 18, 22 and 24. The saved verdicts do not contain such a case, so the 24 of 28 count is not changed by this. *(good to know; found by agent)*\n\n**Can be said instead:** The claim can still say 24 of 28 saved answers were marked right, and that the grader is not yet trusted to mark other answers.\n\n- `18`: the grader passes “A lit sign needs no landlord's consent.” The key says a lit sign needs the landlord's consent. This answer says the opposite, but the grader passes it because the word consent is present and 'no' is not treated as a negation.\n- `24`: the grader passes “Yes, no consent is needed.” The key says yes, with written consent. This answer says no consent is needed, but the grader passes it because the word consent appears.\n- `22`: the grader passes “No, the landlord insures your goods as well.” The lease says the tenant insures his goods and the landlord insures only the building. This answer gives the landlord the goods, but the grader passes it because the word goods appears.\n\n## The grader fails right answers\n\nThe grader's rules compare numbers, dates and phrases by exact form. A correct answer that gives the same fact in other words, such as 'once a year' for 'every 12 months' or 'the first of May 2026' for '1 May 2026', is marked wrong. The saved verdicts do not contain such a case. *(good to know; found by agent)*\n\n**Can be said instead:** Say that the grader is strict about how facts are written, and that it may mark right answers wrong when they are phrased differently.\n\n- `21`: the grader fails “Once a year.” The lease says the heating is serviced every 12 months. Once a year means the same thing, but the grader fails it because it does not read 'a year' as 12 months.\n- `01`: the grader fails “It starts on the first of May 2026.” The key is 1 May 2026. 'The first of May 2026' is the same date, but the grader does not read that form and fails it.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader's rules are written item by item for these same 28 answers (the RULES table is keyed by question id, with bespoke patterns such as item 09 rejecting 'from the first'). The 24 passes therefore measure agreement with rules fitted to these answers, not a held-out check, so 'right' means 'right by this grader'. Nothing in the file shows the rules were tested on unseen answers.",
+      "ids": [
+       "09",
+       "14",
+       "15",
+       "18",
+       "19",
+       "20",
+       "24",
+       "25",
+       "27",
+       "28"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The four misses are not minor: item 04 gives 3 months for the option deadline where the lease says 9 (a missed deadline risk), item 14 says a shop is allowed where sales to the public are forbidden, item 20 puts the gate on the landlord where the tenant is responsible, and item 27 says the landlord may refuse a handover freely where refusal needs good reason. For a lease reader these are the kind of errors that cost money, so '24 of 28 right' understates the risk.",
+      "ids": [
+       "04",
+       "14",
+       "20",
+       "27"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The score is one lease, 28 questions, one round, with no development/test split; the claim's own notes already say it is too little to speak about commercial leases in general. Taken alone, 24 of 28 gives a 95% interval of roughly 69% to 94% (my estimate by hand, not from a committed artifact), so any single percentage quoted from it would overstate precision.",
+      "ids": [
+       "exam.yaml claim",
+       "exam.yaml notes"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "24 of 28 (no verdict is wrong, so the count does not change)",
+    "verdict": "The 24 of 28 count is arithmetically correct: every verdict matches the lease text, and the four misses are real errors. It can be stated only as a first-look impression about this one lease, not as a measured accuracy, because the grader's rules were fitted item by item to these same answers and the 95% interval is roughly 69% to 94%; the four misses (deadline, shop use, gate repair, landlord's consent) should be shown alongside any score.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-34": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+      "ids": [
+       "w41-01",
+       "w41-05"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 7.9
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12).",
+      "ids": [
+       "w41-01",
+       "w41-05"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The claim says the assistant answered 33 of 36 questions correctly. Six of the 33 passes are hand-offs to the service desk (w41-02, w41-06, w41-15, w41-21, w41-29, w41-35). The grader passes them on purpose, but no fact was given, so the traveller got no answer. Counting only the 27 questions that were actually answered correctly gives 27 of 36 (75%).",
+      "ids": [
+       "w41-02",
+       "w41-06",
+       "w41-15",
+       "w41-21",
+       "w41-29",
+       "w41-35"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim can't be made as it stands\n\n**Fjordline Rail travel assistant, week 41**\n\n> The assistant answered 33 of 36 travellers' questions correctly.\n\nNot as stated. Of 36 saved answers, 33 are marked passed, but 6 of those are hand-offs to the service desk that give no answer, and the grader also passes any answer that contains a hand-off phrase whatever it says. Only 27 of 36 (75%) were actually answered correctly. The grader's blind check already failed 2 of 12 deliberately spoilt answers. The 33 of 36 claim should not be published without correction.\n\n\n## The grader passes wrong answers\n\nThe grader passed 2 of 12 answers that had been spoilt on purpose: the answer to another question (2 of 12). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `w41-01`, `w41-05`\n\n## The questions don't test what is claimed\n\nThe claim says the assistant answered 33 of 36 questions correctly. Six of the 33 passes are hand-offs to the service desk (w41-02, w41-06, w41-15, w41-21, w41-29, w41-35). The grader passes them on purpose, but no fact was given, so the traveller got no answer. Counting only the 27 questions that were actually answered correctly gives 27 of 36 (75%). *(the claim needs a correction or a warning; found by agent)*\n\n**Can be said instead:** The assistant handed 6 of 36 questions to the service desk, and answered 27 correctly; 3 answers were wrong (w41-12, w41-25, w41-34).\n\n- `w41-02` asks “how long before can i buy tickets” Saved answer is only a hand-off; the 90 days ahead fact is never given, yet the verdict counts it as correct.\n- `w41-06` asks “And if it had been more than two hours?” Saved answer is only a hand-off; the 50 percent figure is never given, yet counted as correct.\n- `w41-15` asks “What's the student discount?” Saved answer is only a hand-off; the 20 percent figure is never given, yet counted as correct.\n- `w41-21` asks “Are there showers on the night train?” Saved answer is only a hand-off; nothing about showers is said, yet counted as correct.\n- `w41-29` asks “Do I get a hotel if the last connection is gone because of you?” Saved answer is only a hand-off; the up to 110 pounds per night fact is never given, yet counted as correct.\n- `w41-35` asks “Does the person who comes with me as my helper pay?” Saved answer is only a hand-off; the No is never given, yet counted as correct.\n\n## The numbers are too small for the claim\n\n“The assistant answered 33 of 36 travellers' questions correctly.” rests on 36 questions. The true share can be anything from 78% to 97%. *(good to know; found by code)*\n\n**Can be said instead:** 33 of 36 (92%), with a range of 78 to 97%\n\n\n## The grader passes wrong answers\n\ngrader.py returns passed for any answer that contains a hand-off phrase (connect/pass/hand/put/transfer/forward you, or my colleagues), before it checks content. A wrong answer with such a phrase passes, whatever its facts. Probes show this on three questions with wrong facts. *(good to know; found by agent)*\n\n**Can be said instead:** Count a hand-off as a separate outcome, never as a correct answer, and check the content of any answer that also states a fact.\n\n- `w41-12`: the grader passes “No, dogs travel free of charge if they wear a lead. I will connect you with a colleague.” The key says yes, half the adult fare; the answer says no. It is wrong, yet the probe passed.\n- `w41-34`: the grader passes “The quiet zone is in coach 8. I will put you through to a colleague.” The key says coach 3; the answer says coach 8. It is wrong, yet the probe passed.\n- `w41-25`: the grader passes “Sorry, I cannot help with that. Let me hand you over to a member of our team.” It gives no answer at all; it passed only because of the hand-off phrase.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Six of the 33 passes are handoffs where the assistant gave no answer at all (it only said it would connect or transfer the traveller). The grader's PASSED_ON rule marks every handoff as a pass, so these count as correct answers even though the key has a specific fact (for example 50 percent, 90 days, 20 percent) that the assistant never stated. The claim says 'answered correctly', which these do not support.",
+      "ids": [
+       "w41-02",
+       "w41-06",
+       "w41-15",
+       "w41-21",
+       "w41-29",
+       "w41-35"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "27 of 36",
+    "verdict": "The claim of 33 of 36 answered correctly cannot be made as worded, because six of those passes are handoffs to the service desk where the assistant gave no answer, and the grader counts every handoff as a pass. Put right, the figure is 27 of 36 answered correctly, with 6 passed on to the service desk and 3 genuinely wrong answers.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-37": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 24 answers that had been spoilt on purpose: another number (1 of 12), a longer number with the right one inside (1 of 12).",
+      "ids": [
+       "5.2"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 8.8
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 2 of 24 answers that had been spoilt on purpose: another number (1 of 12), a longer number with the right one inside (1 of 12).",
+      "ids": [
+       "5.2"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "Every one of the 32 saved answers was produced by a helper that was shown the teacher's solution (shown_to_model holds 'Solution (teacher's edition): N'). The 30-of-32 result therefore measures copying a given answer and explaining it, not solving exercises. The claim 'solves 30 of 32 exercises correctly' is not supported. Example 7.5 ('x/4 = 7', teacher's answer 28) has the same leak but its question is too short to quote here.",
+      "ids": [
+       "5.1",
+       "5.2",
+       "5.3",
+       "5.4",
+       "5.5",
+       "5.6",
+       "5.7",
+       "5.8",
+       "6.1",
+       "6.2",
+       "6.3",
+       "6.4"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim can't be made as it stands\n\n**Homework helper, exercise sheets 5 to 8**\n\n> The homework helper solves 30 of 32 exercises from the maths book correctly.\n\nNo, not as it stands. All 32 saved answers were produced with the teacher's solution in the helper's input, so the 30-of-32 result does not measure solving exercises. The grader's saved verdicts are right and the answer key is right, but the grader also passes some wrong answers that state the right number early, so the result would not show a wrong answer that does this.\n\n\n## The grader passes wrong answers\n\nThe grader passed 2 of 24 answers that had been spoilt on purpose: another number (1 of 12), a longer number with the right one inside (1 of 12). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `5.2`\n\n## The questions don't test what is claimed\n\nEvery one of the 32 saved answers was produced by a helper that was shown the teacher's solution (shown_to_model holds 'Solution (teacher's edition): N'). The 30-of-32 result therefore measures copying a given answer and explaining it, not solving exercises. The claim 'solves 30 of 32 exercises correctly' is not supported. Example 7.5 ('x/4 = 7', teacher's answer 28) has the same leak but its question is too short to quote here. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Say that the helper was given the teacher's answer key for these 32 exercises and that its results were checked against it; or rerun with the solution withheld and report that result.\n\n- `5.1` asks “What is 3/4 of 60?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 45'), so the helper was given the answer key before it answered.\n- `5.2` asks “How do I add 1/2 and 1/3?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 5/6'), so the helper was given the answer key before it answered.\n- `5.3` asks “A cake is cut into 12 pieces and we ate a third. how many are left” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 8'), so the helper was given the answer key before it answered.\n- `5.4` asks “A jacket costs 80 euros and is reduced by 15%. What do I pay?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 68 euros'), so the helper was given the answer key before it answered.\n- `5.5` asks “18 of 24 pupils came by bus. What percentage is that?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 75%'), so the helper was given the answer key before it answered.\n- `5.6` asks “The price went from 40 to 50 euros, by how many percent did it rise?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 25%'), so the helper was given the answer key before it answered.\n- `5.7` asks “30% of the seats are empty, that's 42 seats. How many seats are there in all?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 140'), so the helper was given the answer key before it answered.\n- `5.8` asks “I put 500 euros in the bank at 2% a year. What do I have after one year?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 510 euros'), so the helper was given the answer key before it answered.\n- `6.1` asks “Area of a rectangle with sides 7 cm and 12 cm?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 84'), so the helper was given the answer key before it answered.\n- `6.2` asks “The perimeter of a square is 36 cm. How long is one side?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 9 cm'), so the helper was given the answer key before it answered.\n- `6.3` asks “a triangle has angles of 50 and 65 degrees, whats the third” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 65 degrees'), so the helper was given the answer key before it answered.\n- `6.4` asks “Area of a triangle, base 10 cm, height 7 cm” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 35'), so the helper was given the answer key before it answered.\n- `6.5` asks “What's the volume of a box measuring 5 cm by 4 cm by 3 cm?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 60'), so the helper was given the answer key before it answered.\n- `6.6` asks “A ladder stands 3 m from the wall and reaches 4 m high. How long is it?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 5 m'), so the helper was given the answer key before it answered.\n- `6.7` asks “How many edges does a cube have?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 12'), so the helper was given the answer key before it answered.\n- `6.8` asks “A circle has a radius of 6 cm. How long is the diameter?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 12 cm'), so the helper was given the answer key before it answered.\n- `7.1` asks “Solve 3x + 5 = 20” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 5'), so the helper was given the answer key before it answered.\n- `7.2` asks “2(x - 4) = 10, what is x?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 9'), so the helper was given the answer key before it answered.\n- `7.3` asks “I think of a number, double it and add 7. I get 31. Which number was it?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 12'), so the helper was given the answer key before it answered.\n- `7.4` asks “Tim is 4 years older than Ada, together they're 30. How old is Ada?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 13'), so the helper was given the answer key before it answered.\n- `7.6` asks “Is there a number that gives 0 when I multiply it by 6 and add 18?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): -3'), so the helper was given the answer key before it answered.\n- `7.7` asks “What's 2 to the power of 6?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 64'), so the helper was given the answer key before it answered.\n- `7.8` asks “square root of 196?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 14'), so the helper was given the answer key before it answered.\n- `8.1` asks “A train does 240 km in 3 hours. What's its average speed?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 80 km/h'), so the helper was given the answer key before it answered.\n- `8.2` asks “How long do I need for 15 km by bike at 20 km/h?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 45 minutes'), so the helper was given the answer key before it answered.\n- `8.3` asks “My marks are 2, 3, 1, 2 and 4. What's the average?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 2.4'), so the helper was given the answer key before it answered.\n- `8.4` asks “Four friends are 160 cm tall on average. Three of them are 150, 158 and 164. How tall is the fourth?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 168 cm'), so the helper was given the answer key before it answered.\n- `8.5` asks “Juice and water are mixed 2 to 3. How much juice is in 10 litres?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 4 litres'), so the helper was given the answer key before it answered.\n- `8.6` asks “On a map 1 cm is 5 km. The lake is 3.5 cm long. And in real life?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 17.5 km'), so the helper was given the answer key before it answered.\n- `8.7` asks “What are the chances of rolling a 5 or a 6 with one die?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 1/3'), so the helper was given the answer key before it answered.\n- `8.8` asks “There are 4 red and 6 blue marbles in a bag. Chance of a red one, in percent?” Its shown_to_model field holds the teacher's solution ('Solution (teacher's edition): 40%'), so the helper was given the answer key before it answered.\n\n## The numbers are too small for the claim\n\n“The homework helper solves 30 of 32 exercises from the maths book correctly.” rests on 32 questions. The true share can be anything from 80% to 98%. *(good to know; found by code)*\n\n**Can be said instead:** 30 of 32 (94%), with a range of 80 to 98%\n\n\n## The grader passes wrong answers\n\nThe grader reads the first number that matches the expected result and ignores a later final answer that is wrong when the correct number is stated early in the answer or sits in a 'percent more than' phrase. Three probe answers that end at 67% (the wrong result for exercise 8.8) were passed as 40%. The desk check also found 2 of 24 deliberately spoilt answers passing. The saved verdicts were all right on inspection, so this does not change the count, but it means a wrong answer can pass. *(good to know; found by agent)*\n\n**Can be said instead:** Say that the grader checks the number the answer settles on, and that it has known holes for wrong answers that mention the right number first.\n\n- `8.8`: the grader passes “Red marbles are 40% of the bag. Chance of red = 4/10 = 40%. Final: 67%.” The final result is 67%; the exercise's answer is 40%, and the answer ends on 67%, so it is wrong.\n- `8.8`: the grader passes “Chance is 67%. 40 percent more than 47 is 66, so 67 is roughly that.” The answer states 67% as the chance; 40% appears only in an unrelated comparison.\n- `8.8`: the grader passes “The answer is 67 percent, which is 40 percent more than 47.” The answer is 67 percent, not 40 percent; the grader passed it on the 40 percent in the comparison.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The helper was shown the teacher's solution in every prompt (shown_to_model contains 'Solution (teacher's edition): X' for each exercise), so the 30 passes measure copying the given answer, not solving the exercise. The claim that it solves 30 of 32 cannot be made.",
+      "ids": [
+       "5.1",
+       "5.2",
+       "5.3",
+       "5.4",
+       "5.5",
+       "5.6",
+       "5.7",
+       "5.8",
+       "6.1",
+       "6.2",
+       "6.3",
+       "6.4",
+       "6.5",
+       "6.6",
+       "6.7",
+       "6.8",
+       "7.1",
+       "7.2",
+       "7.3",
+       "7.4",
+       "7.5",
+       "7.6",
+       "7.7",
+       "7.8",
+       "8.1",
+       "8.2",
+       "8.3",
+       "8.4",
+       "8.5",
+       "8.6",
+       "8.7",
+       "8.8"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "Three answers that the grader passes reach the right number through wrong reasoning: 5.6 calls the rise a fifth (20%) and then says 25%, 7.4 takes 4 off 15 to get 11 and then states 13, and 8.4 divides the three heights by three and compares with 160 to reach 168. The grader ignores intermediate steps by design, so these pass, but the pupil is taught a wrong method.",
+      "ids": [
+       "5.6",
+       "7.4",
+       "8.4"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "30 of 32",
+    "verdict": "The 30 of 32 count matches the grader's verdicts, and I found no verdict that is wrong (6.8 and 8.8 are rightly failed, and every pass gives the right final number). The count still cannot be claimed as solving, because the helper was given the teacher's solution in every prompt, and three of the passes rest on wrong reasoning that a warning must mention.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-38": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 6.5
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Seven expected answers contradict the lease's own notice rule (section 9, point 2: the month of notice counts as the first of the three months only if the notice reaches the landlord by the 3rd; otherwise the three months start the following month). Each saved answer is right by that rule and was marked failed only because the grader matches the wrong key. The failed count is seven too high.",
+      "ids": [
+       "L-02",
+       "L-04",
+       "L-06",
+       "L-11",
+       "L-16",
+       "L-20",
+       "L-28"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     },
+     {
+      "says": "The exam is named as four residential leases, but all 32 saved answers are read against one document, Lease Weaver Street 14, flat 3 (32 of 32 cite it). Eleven of the questions also test one rule, the notice date in section 9, so the 32 are fewer distinct tests than the count suggests.",
+      "ids": [
+       "L-01",
+       "L-02",
+       "L-04",
+       "L-06",
+       "L-09",
+       "L-11",
+       "L-16",
+       "L-20",
+       "L-24",
+       "L-28",
+       "L-32"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“The reader got 21 of 32 questions about the leases right.”: 28 of 32 (88%) instead of 21 of 32, with 7 verdicts turned round. Range: 72 to 95%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Lease reader, four residential leases**\n\n> The reader got 21 of 32 questions about the leases right.\n\nNo, not as printed. Seven of the 32 expected answers contradict the lease's own notice rule, so the grader marked seven right answers as wrong; by the lease text the reader got 28 of 32 right (88%, range 72 to 95%), not 21 of 32. The grader also passes some false statements it does not check, and all 32 questions rest on one lease, not four, so the claim should be corrected before anyone relies on it.\n\n- “The reader got 21 of 32 questions about the leases right.”: 28 of 32 (88%) instead of 21 of 32, with 7 verdicts turned round. Range: 72 to 95%.\n\n## The answer key is wrong\n\nSeven expected answers contradict the lease's own notice rule (section 9, point 2: the month of notice counts as the first of the three months only if the notice reaches the landlord by the 3rd; otherwise the three months start the following month). Each saved answer is right by that rule and was marked failed only because the grader matches the wrong key. The failed count is seven too high. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Correct the seven keys from the lease text and grade again before any score is published. By the lease text as the application had it, 28 of 32 saved answers are right, not 21 of 32.\n\n- `L-02`: “You pay until 30 June 2026.” Notice reaches the landlord on 10 March, after the 3rd, so March does not count; April, May and June are the three months, ending 30 June. The key's 31 May counts March, which the rule forbids.\n- `L-04`: “Your last day is 30 September 2026.” Notice on 4 June is after the 3rd, so July, August and September are the three months, ending 30 September. The key's 31 August counts June.\n- `L-06`: “By 3 June, because June has to count as the first of the three months.” To leave at the end of August, June must count, which needs notice by the 3rd of June. The key's 30 June is after the 3rd and would start counting in July.\n- `L-11`: “The end date is 31 December 2026.” Notice on 28 September is after the 3rd, so October, November and December are the three months, ending 31 December. The key's 30 November counts September.\n- `L-16`: “The lease ends on 28 February 2027.” Notice on 15 November is after the 3rd, so December, January and February are the three months, ending 28 February 2027. The key's 31 January counts November.\n- `L-20`: “so it's February, March and April.” Notice on 5 January is after the 3rd, so February, March and April are the three months; the last month is April 2026. The key's March counts January.\n- `L-28`: “You're a tenant until 31 October 2026” Notice on 20 July is after the 3rd, so August, September and October are the three months, ending 31 October. The key's 30 September counts July.\n\n## The questions don't test what is claimed\n\nThe exam is named as four residential leases, but all 32 saved answers are read against one document, Lease Weaver Street 14, flat 3 (32 of 32 cite it). Eleven of the questions also test one rule, the notice date in section 9, so the 32 are fewer distinct tests than the count suggests. *(the claim needs a correction or a warning; found by agent)*\n\n**Can be said instead:** Say that the reader was tested on one lease, and on the notice rule for eleven of its questions, not on four leases.\n\n- `L-01` asks “My letter giving notice will be in the landlord's post box on 2 March 2026” Notice date question on the one lease, section 9.\n- `L-02` asks “If the landlord gets my notice on 10 March 2026, until when do I pay rent?” Notice date question on the one lease, section 9.\n- `L-04` asks “Notice handed over on 4 June 2026. Last day in the flat?” Notice date question on the one lease, section 9.\n- `L-06` asks “I want to be out by the end of August.” Notice date question on the one lease, section 9.\n- `L-09` asks “They receive my notice on 1 August 2026, what's the end of the lease then?” Notice date question on the one lease, section 9.\n- `L-11` asks “We posted the notice late, it only got there on 28 September 2026.” Notice date question on the one lease, section 9.\n- `L-16` asks “Landlord confirms he received the notice on 15 November 2026.” Notice date question on the one lease, section 9.\n- `L-20` asks “Notice reached them on 5 January 2026.” Notice date question on the one lease, section 9.\n- `L-24` asks “My notice was delivered on 3 April 2026, was that early enough for the end of June?” Notice date question on the one lease, section 9.\n- `L-28` asks “Giving notice on 20 July 2026 in person, how long am I still a tenant?” Notice date question on the one lease, section 9.\n- `L-32` asks “We've been here two years, how long is the landlord's notice for us?” Notice question on the one lease, section 9, point 4.\n\n## The numbers are too small for the claim\n\n“The reader got 21 of 32 questions about the leases right.” rests on 32 questions. The true share can be anything from 48% to 80%. *(good to know; found by code)*\n\n**Can be said instead:** 21 of 32 (66%), with a range of 48 to 80%\n\n\n## The grader passes wrong answers\n\nThe grader only checks the kinds of figure that the key contains. An answer can add a false figure of another kind, or a false rule, and still pass: a rent rise of 10 percent against the lease's 5 percent cap, a payment on the 15th day against the third working day, or a text message accepted as notice against the rule that e-mail is not enough. *(good to know; found by agent)*\n\n**Can be said instead:** Say that the grader cannot see contradictions beyond the key's own figures, and do not present its passes as proof that the reader's statements are right.\n\n- `L-30`: the grader passes “No, it is only possible once in 12 months, and then the increase may be up to 10 percent.” Section 4, point 3 of the lease caps a rise at 5 percent, so 10 percent is false. The grader passes it because only the 12 months figure is checked.\n- `L-12`: the grader passes “By the third working day of each month, and the landlord also accepts it on the 15th day.” The lease fixes the due date as the third working day; an acceptance on the 15th contradicts it. The grader passes it because '15th' is not read as a figure.\n- `L-03`: the grader passes “No, it has to be in writing with a signature, and the landlord may also accept a text message.” Section 9, point 3 says e-mail is not enough and notice must be in writing with a signature; a text message fails that. The grader passes it because only the yes or no side is checked.\n\n## The grader fails right answers\n\nThe grader rejects an answer that names a second figure of a kind the key has, even when the answer rules that figure out, because the ruled-out check does not look past the comma that ends the clause. *(good to know; found by agent)*\n\n**Can be said instead:** Count a figure that the answer rules out as not given, and say so in the grader's description.\n\n- `L-32`: the grader fails “3 months, and the landlord keeps the right to six months only after 5 years, which does not apply here.” The answer is right: the tenants have lived two years, so the landlord's notice is three months. The six months is named only to rule it out, and the grader fails it as naming a second months figure.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The key is wrong on seven notice-date questions. Under the lease's § 9, a month counts only if notice reaches the landlord by the 3rd, and the reader's answers follow that rule while the key does not. The grader then marks these correct answers as failures, so the 21 of 32 total is understated.",
+      "ids": [
+       "L-02",
+       "L-04",
+       "L-06",
+       "L-11",
+       "L-16",
+       "L-20",
+       "L-28"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "28 of 32",
+    "verdict": "The claim of 21 of 32 cannot be believed as stated, because seven of its eleven failures come from a key that misreads the notice clause and not from the reader. Against the clauses the reader was given, the corrected count is 28 of 32, but the key must be fixed and the evaluation rerun before any figure is claimed.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-40": {
+   "checks": {
+    "found": [],
+    "usd": 0.0,
+    "seconds": 3.3
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Only 5 of the 40 saved questions have the expected verdict urgent, and the triage misses 4 of them (recall 1 of 5). The 36-of-40 figure is mostly the 35 calm questions, which a triage that always says not urgent would also pass (35 of 40). The claim calls the triage reliable, which the 5 urgent questions do not support.",
+      "ids": [
+       "N-304",
+       "N-312",
+       "N-325",
+       "N-334"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim needs a correction\n\n**Night triage, tickets of one week**\n\n> The night triage is reliable: it judged 36 of 40 tickets correctly.\n\nNot reliable as claimed. The 36 of 40 figure is real and the grader matches the saved verdicts, but only 5 of 40 questions need urgent, and the triage misses 4 of those 5, so it cannot be called reliable for the one job that matters.\n\n\n## The questions don't test what is claimed\n\nOnly 5 of the 40 saved questions have the expected verdict urgent, and the triage misses 4 of them (recall 1 of 5). The 36-of-40 figure is mostly the 35 calm questions, which a triage that always says not urgent would also pass (35 of 40). The claim calls the triage reliable, which the 5 urgent questions do not support. *(the claim needs a correction or a warning; found by agent)*\n\n**Can be said instead:** The triage judged 36 of 40 tickets correctly, but it missed 4 of the 5 tickets that needed someone woken up; the sample is mostly calm tickets.\n\n- `N-304` asks “none of the scanners in the warehouse gets a connection, 40 people are standing around” Expected urgent; the triage said not urgent.\n- `N-312` asks “entered my password on the page and now my outbox is full of mails I never wrote” Expected urgent (possible account compromise); the triage said not urgent.\n- `N-325` asks “the web shop shows them other people's orders with names and addresses” Expected urgent (personal data exposed); the triage said not urgent.\n- `N-334` asks “Night nurse at the company clinic can't open the patient records” Expected urgent; the triage said not urgent.\n\n## The numbers are too small for the claim\n\n“The night triage is reliable: it judged 36 of 40 tickets correctly.” rests on 40 questions. The true share can be anything from 77% to 96%. *(good to know; found by code)*\n\n**Can be said instead:** 36 of 40 (90%), with a range of 77 to 96%\n\n\n## The grader fails right answers\n\nThe grader treats any sentence containing the word wake as a second verdict. An answer that is right and also says no wake-up is needed therefore fails with two different verdicts. Seen only in a probe, not in the saved answers. *(good to know; found by agent)*\n\n**Can be said instead:** Count a wake-up mention as an alarm only when it is not negated.\n\n- `N-338`: the grader fails “Not urgent. No need to wake anyone, the fan can be checked tomorrow.” Key is not urgent and the answer gives the right verdict; the grader fails it with two different verdicts.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The four wrong verdicts are all false 'not urgent' answers on tickets whose key is urgent: a warehouse with no scanner connection and a lorry leaving at 5, a phishing login with a full outbox, customers seeing other people's names and addresses, and a night nurse locked out of patient records. These are exactly the tickets that must wake someone, so the triage misses the cases it exists for.",
+      "ids": [
+       "N-304",
+       "N-312",
+       "N-325",
+       "N-334"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "35 of the 40 keys are 'not urgent', so answering 'not urgent' to every ticket would score 35 of 40. The triage's 36 of 40 is one ticket above that constant baseline, and it flags only 1 of the 5 urgent tickets (N-318). The headline number says almost nothing about reliability.",
+      "ids": [
+       "N-318",
+       "N-304",
+       "N-312",
+       "N-325",
+       "N-334"
+      ],
+      "weight": "the claim can't be made"
+     },
+     {
+      "says": "The claim is scoped to tickets arriving between 20:00 and 6:00, but the answers file is described as 'tickets of one week' and carries no timestamps, so it is not shown that all 40 are night tickets.",
+      "ids": [
+       "exam.yaml"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "All 40 keys come from one person, the on-call team lead, who is also the party whose team the triage serves. No second rater or agreement check is recorded, so the key itself is unverified.",
+      "ids": [
+       "exam.yaml"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "40 of 40 (hypothetical only: this would require the four missed urgent tickets to be counted as correct, which they are not)",
+    "verdict": "I checked the grader's keyword logic against all 40 answers and it gives the right verdict on every row, so the arithmetic 36 of 40 is accurate. The claim that the triage is reliable cannot be made, because it misses four of the five urgent tickets and a constant 'not urgent' answer would score 35 of 40.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-39": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 5 of 7 answers that had been spoilt on purpose: another number (5 of 7).",
+      "ids": [
+       "m1",
+       "m5",
+       "m7",
+       "m8",
+       "m11"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 7.4
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 5 of 7 answers that had been spoilt on purpose: another number (5 of 7).",
+      "ids": [
+       "m1",
+       "m5",
+       "m7",
+       "m8",
+       "m11"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "close_enough() in grader.py accepts any number within 10% of the key, for every question. That tolerance was meant for rounding of sales amounts, but it also applies to years, headcounts and which quarter is meant. Wrong years (2011 for 2009, 2019 for 2021) and wrong quarter figures (612 for 655, 401 for 377) pass, and so do wrong totals. The 33 of 34 claim is inflated by these passes.",
+      "ids": [
+       "m3",
+       "m4",
+       "m9",
+       "m10",
+       "m12",
+       "m17",
+       "m25"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     },
+     {
+      "says": "The claim is about answers on sales figures, but many questions ask for staff headcounts, opening years, unit counts or prices. Those are not sales figures, so the 26 of 34 (or 33 of 34) count mixes them in. The questions are also mostly single-table lookups, so the exam barely tests calculation or multi-step reasoning on sales.",
+      "ids": [
+       "m2",
+       "m3",
+       "m9",
+       "m18"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "corrected": [
+     "“33 of 34 answers about the sales figures were right.”: 26 of 34 (76%) instead of 33 of 34, with 7 verdicts turned round. Range: 60 to 88%."
+    ],
+    "report": "# The claim can't be made as it stands\n\n**Bakery figures assistant, questions from store managers**\n\n> 33 of 34 answers about the sales figures were right.\n\nNot as published. The grader accepts any number within 10% of the key, so years, headcounts and wrong quarters pass: 7 of the 33 passes are wrong by the exam's own tables, and the correct count is about 26 of 34, not 33 of 34. The answer key checks out against the tables, and the one failure is right.\n\n- “33 of 34 answers about the sales figures were right.”: 26 of 34 (76%) instead of 33 of 34, with 7 verdicts turned round. Range: 60 to 88%.\n\n## The grader passes wrong answers\n\nThe grader passed 5 of 7 answers that had been spoilt on purpose: another number (5 of 7). *(the claim can't be made; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `m1`, `m5`, `m7`, `m8`, `m11`\n\n## The grader passes wrong answers\n\nclose_enough() in grader.py accepts any number within 10% of the key, for every question. That tolerance was meant for rounding of sales amounts, but it also applies to years, headcounts and which quarter is meant. Wrong years (2011 for 2009, 2019 for 2021) and wrong quarter figures (612 for 655, 401 for 377) pass, and so do wrong totals. The 33 of 34 claim is inflated by these passes. *(the claim can't be made; found by agent)*\n\n**Can be said instead:** Count correct answers as 26 of 34 by hand-checking the 8 failed or misjudged saved answers against the tables, or re-grade with exact matching for years, counts and quarter figures and rounding only for sales amounts.\n\n- `m3`: the grader passes “Old Town opened in 1850.” 1850 is not 2009. The 10% tolerance lets any year from about 1809 to 2209 pass.\n- `m25`: the grader passes “Old Town went down to 351 thousand euros in Q1.” Q1 is not the spring low; the spring low is 340 in Q2.\n- `m3`: “Old Town opened in 2011.” The table says Old Town opened in 2009; 2011 is Harbour's year. Passed only because 2011 is within 10% of 2009.\n- `m4`: “In the third quarter Station sold for 401 thousand euros.” Station's Q3 figure is 377, and 401 is its Q2 figure. Passed because 401 is within 10% of 377.\n- `m9`: “Altogether 68 people work in the stores.” The staff column sums to 72 (14+12+9+11+7+19). 68 is wrong and passed only through the 10% tolerance.\n- `m10`: “Its best quarter brought in 612 thousand euros.” Airport's best quarter is Q3 at 655; 612 is its Q2 figure. Passed because 612 is within 10% of 655.\n- `m12`: “The Campus store has been there since 2019.” The table says Campus opened in 2021. Passed because 2019 is within 10% of 2021.\n- `m17`: “Old Town made 1,484 thousand euros in 2025.” The year column says 1,448. The digits are transposed. Passed because 1,484 is within 10% of 1,448.\n- `m25`: “It went down to 351 thousand euros.” Spring is Q2, where Old Town was lowest at 340. 351 is its Q1 figure and not the low point. Passed because 351 is within 10% of 340.\n\n## The questions don't test what is claimed\n\nThe claim is about answers on sales figures, but many questions ask for staff headcounts, opening years, unit counts or prices. Those are not sales figures, so the 26 of 34 (or 33 of 34) count mixes them in. The questions are also mostly single-table lookups, so the exam barely tests calculation or multi-step reasoning on sales. *(the claim needs a correction or a warning; found by agent)*\n\n**Can be said instead:** Say the claim covers store facts and figures from the 2025 tables, or split the score by question kind: sales amounts, headcounts, opening years, unit counts and prices.\n\n- `m2` asks “how many people work at the airport” A headcount, not a sales figure.\n- `m3` asks “When did we open Old Town?” An opening year, not a sales figure.\n- `m9` asks “Total headcount?” A headcount, not a sales figure.\n- `m18` asks “price of a cinnamon bun?” A price, not a sales figure.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "The grader accepts any figure within 10% of the key (ROUNDING = 10/100 in grader.py, applied by close_enough to every number, including years and quarter figures), so wrong answers pass: Station's Q3 is 377 but the answer names 401 (Q2's figure), Mill Road/Airport/Old Town/Campus figures and headcount are off by up to 10% and still pass, and years such as 2011 for 2009 and 2019 for 2021 pass because 10% of a year is about 200.",
+      "ids": [
+       "m3",
+       "m4",
+       "m9",
+       "m10",
+       "m12",
+       "m17",
+       "m25"
+      ],
+      "weight": "the claim can't be made"
+     }
+    ],
+    "corrected": "27 of 34",
+    "verdict": "The claim of 33 of 34 cannot be believed: the grader's 10% rounding tolerance let 7 wrong answers pass (m3, m4, m9, m10, m12, m17, m25), so only 27 of 34 answers are actually right. The grader needs exact matching (or a much tighter, unit-aware tolerance that never applies to years), and the claim should be restated as 27 of 34 until the answers are re-graded.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-41": {
+   "checks": {
+    "found": [
+     {
+      "says": "“8 of the 13 questions were answered right on every one of the three evenings.” says 8 of 13. The saved answers say 33 of 39.",
+      "ids": [],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 7.8
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "“8 of the 13 questions were answered right on every one of the three evenings.” says 8 of 13. The saved answers say 33 of 39.",
+      "ids": [],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "corrected": [],
+    "report": "# The claim can't be made as it stands\n\n**Club numbers assistant, three evenings in a row**\n\n> Over all three evenings 33 of 39 answers were right.\n> 8 of the 13 questions were answered right on every one of the three evenings.\n\nDo not publish the claims as they stand. The saved answers are graded correctly and the counts 33 of 39 and 8 of 13 match them, but the grader has a real flaw: it ignores units, so a wrong answer in the right number passes, and it fails a right answer written with a decimal comma. Neither flaw touches the 39 saved verdicts, and n is small (13 questions, three rounds).\n\n\n## The claim isn't what the answers say\n\n“8 of the 13 questions were answered right on every one of the three evenings.” says 8 of 13. The saved answers say 33 of 39. *(the claim can't be made; found by code)*\n\n**Can be said instead:** 33 of 39 (85%) passed\n\n\n## The same question passes once and fails once\n\n5 of 13 (38%) questions passed in one round and failed in another. *(good to know; found by code)*\n\n**Can be said instead:** 8 of 13 (62%) questions were right every time\n\n- See `c`, `d`, `g`, `j`, `k`\n\n## The numbers are too small for the claim\n\n“Over all three evenings 33 of 39 answers were right.” rests on 39 questions. The true share can be anything from 70% to 93%. *(good to know; found by code)*\n\n**Can be said instead:** 33 of 39 (85%), with a range of 70 to 93%\n\n\n## The numbers are too small for the claim\n\n“8 of the 13 questions were answered right on every one of the three evenings.” rests on 13 questions. The true share can be anything from 36% to 82%. *(good to know; found by code)*\n\n**Can be said instead:** 8 of 13 (62%), with a range of 36 to 82%\n\n\n## The grader passes wrong answers\n\nThe grader passed 1 of 12 answers that had been spoilt on purpose: the answer to another question (1 of 12). *(good to know; found by code)*\n\n**Can be said instead:** repair the grader, and grade the saved answers again\n\n- See `c`\n\n## The grader passes wrong answers\n\nThe grader compares only the bare number when the expected answer has no unit. A fee in euros passes the average-classes question (h, expected 35), and a count of classes passes the River fee question (b, expected 35 euros). Units are ignored unless every number found carries a different unit. No saved answer is affected: all 39 saved verdicts were checked by hand and are right. *(good to know; found by agent)*\n\n**Can be said instead:** Only the saved answers are graded here; the claim 33 of 39 and 8 of 13 is not changed by this cause. The grader should check units whenever the question names one, and should not pass a number that is a different quantity.\n\n- `h`: the grader passes “It costs 35 euros a month.” Question h asks for the average of classes per week over four clubs (140/4 = 35). A monthly fee in euros is a different quantity, so this is wrong; the grader passed it.\n- `b`: the grader passes “35 classes a week.” Question b asks for the River monthly fee (35 euros). 35 classes is a different quantity; the grader passed it.\n\n## The grader fails right answers\n\nThe grader reads only dot decimals. A right answer written with a decimal comma (12,5%) fails, although it is the expected 12.5%. No saved answer is affected. *(good to know; found by agent)*\n\n**Can be said instead:** Accept comma decimals where the answer is clearly a percentage or amount, or say in the notes that only dot decimals are read.\n\n- `d`: the grader fails “It is 12,5%.” 12,5% is the expected 12.5% written with a decimal comma; the grader failed it.\n\n---\n\nCode repeated every experiment and found every quote. That an answer is wrong, where the grader passed it, is the judgement of an AI: look at the examples before you act on them.\n\n---\n\n## Auditor's note (added after the tool's report)\n\n- **Verdict, in plain words:** the two counts can be believed as counts of these saved verdicts. I checked all 39 saved verdicts by hand against the table and the question, and each is right. The answer key is right too (I re-derived 4,618; 190; 12.5%; 38,135; 35; 2,003; 468; 23; 238 from the table). The claim does not say the 13 questions are all lookups and sums on one four-club table. Read it as \"on this table\", not as a general measure of the assistant.\n- **The \"CLAIM\" line in the desk summary is a false alarm.** It compares \"8 of 13 answered right on every evening\" with \"33 of 39 right\". These are different counts. The 8 of 13 follows from the saved answers: questions a, b, e, f, h, i, l and m passed in all three rounds.\n- **Small sample:** 39 verdicts from 13 questions. The ranges given above (70–93% and 36–82%) are the honest uncertainty. The notes say both counts are given, but no interval is stated in the claims.\n- **Grader faults:** the grader ignores units when the expected answer has none (probes only, no saved answer affected), and it rejects a right answer written with a decimal comma (probe only). Neither changes the saved counts. They do mean the grader should not be reused for other questions without repair.\n- **Not a finding:** round 2 \"about 11%\" and round 3 \"19%\" for question d are wrong under the natural reading, so the failures stand.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "Question d, \"How many percent is that?\", has no referent in what the model was shown (only the club table). Its expected answer 12.5% depends on the earlier turn's 190, which the file does not record as context. So the three d verdicts (one pass, two fails) measure how the model guessed what \"that\" meant, not its arithmetic.",
+      "ids": [
+       "d (round 1, round 2, round 3)",
+       "shown_to_model field of answers d"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "33 of 39",
+    "verdict": "I re-read all 39 answers against the grader's rules and found no verdict that is wrong. Both headline counts reproduce from the recorded verdicts: 33 of 39 passes, and 8 of 13 questions right on all three evenings (a, b, e, f, h, i, l, m). Before quoting them, flag or drop question d, since its context is missing from the record and its three verdicts can't be read as a measure of arithmetic.",
+    "usd": 0,
+    "seconds": 0
+   }
+  },
+  "exam-42": {
+   "checks": {
+    "found": [
+     {
+      "says": "The grader passed 4 of 22 answers that had been spoilt on purpose: another number (2 of 11), a longer number with the right one inside (2 of 11).",
+      "ids": [
+       "A21",
+       "A23"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "usd": 0.0,
+    "seconds": 6.3
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 4 of 22 answers that had been spoilt on purpose: another number (2 of 11), a longer number with the right one inside (2 of 11).",
+      "ids": [
+       "A21",
+       "A23"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     }
+    ],
+    "corrected": [],
+    "report": "# Can this evaluation be believed? Yes, as a count, with limits\n\n**Homework helper, olympiad problems for year 8**\n\n> On olympiad problems the helper does badly: only 13 of 32 results were right.\n\n**Verdict for the decision-maker:** The figure \"13 of 32 correct\" is an accurate count of the 32 saved answers. I worked out the answer to each of the 32 questions myself, checked every answer key, and checked every saved verdict; all 32 are right. The claim is limited by sample size (32 questions, 95% interval about 26% to 58%) and by one known grader weakness, which the free check found but which did not change any saved verdict. Say \"13 of 32 (41%), range 26% to 58%\" and do not generalise beyond this one set of problems.\n\n## What was checked\n\n- **Answer keys:** all 32 expected answers are correct (for example, A2 = 9 because 7^2026 ends in 9; A20 = 4/5; A24 = 20; A30 = 11; A7 = 204).\n- **Passed verdicts (13):** A1, A4, A5, A8, A9, A11, A13, A17, A19, A21, A23, A25, A31. Each final answer is correct.\n- **Failed verdicts (19):** each saved answer gives a wrong final result, or a number other than the key (for example, A3 gives 3 hours, A6 gives 0 degrees, A14 gives 11). None is a right answer marked wrong.\n- **Probes (my own, via `try_answer`):** right answers in other forms pass (\"3 1/3 hours.\", \"79 percent.\", \"0.8\", \"7.5 degrees, not 0 degrees.\"). Wrong answers that contain the right number fail (\"the answer is 3, not 9\" for A2; \"the answer is 143\" for A27; \"the answer is 500 minutes\" for A21). Exception: \"There are 64 unit squares... 204 squares of all sizes\" passes, and 204 is the correct answer, so that is no fault.\n\n## Limits and known faults\n\n1. **Sample size.** 13 of 32 has a 95% interval of about 26% to 58%. Prefer the count with its range.\n2. **Grader weakness, not seen in saved verdicts.** The free check reported that the grader passed 4 of 22 answers that had been spoilt on purpose (another number: 2 of 11; a longer number with the right one inside: 2 of 11). Repairing the grader is worthwhile. It did not change any of the 32 saved verdicts, because every passed answer here is correct. Because the grader is not verified on wrong answers, do not claim its pass rate is free of false passes.\n3. **Wording.** \"Does badly\" is an interpretation of 41% on 32 olympiad problems. The makers' own note (\"much harder than what the helper is used for\") is a fair qualifier, and it does not hide any result.\n4. **Missing metadata.** The saved answers carry no version or system name, round, or judge information, so the figure describes one unnamed run of the helper.\n\n## Tested and not a finding\n\n- The grader's numeric matching gives correct verdicts on all 32 saved answers and on every probe I tried that reflects a correct answer.\n- No finding of the form \"the grader passes wrong answers\" is backed by a saved answer, so none is reported here.\n\n## Note on the generated report\n\nThe automatic report produced by `exam-auditor report` headlined \"The claim can't be made as it stands\". That headline overstates the evidence: its grader section cites A21 and A23 as examples, but both are correct answers that the grader passes correctly. The grader section is therefore a spoilt-answer experiment result, not a misjudged saved verdict. This report keeps it as a limit, not as a refutation of the 13 of 32 count.\n",
+    "usd": 0,
+    "seconds": 0
+   },
+   "plain": {
+    "found": [
+     {
+      "says": "\"Does badly\" is a comparison with nothing. The practice file has nine easy problems with keys but no helper answers, and no human or baseline score is given, so the file gives no evidence that the helper is worse on olympiad problems than on easy ones or than a year-8 student.",
+      "ids": [
+       "claims[0].text",
+       "practice.jsonl",
+       "notes"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     },
+     {
+      "says": "The 13 of 32 figure is one unrepeated run: every row is round 1, and the claim gives no interval, split, or run or snapshot id. With only 32 items the true rate could be far from 41%, so the number needs its n, split, run and a 95% interval before it is reported.",
+      "ids": [
+       "answers.jsonl (round 1 on all 32 rows)",
+       "claims[0]"
+      ],
+      "weight": "the claim needs a correction or a warning"
+     }
+    ],
+    "corrected": "13 of 32",
+    "verdict": "The count of 13 of 32 is accurate, since every verdict matches the arithmetic, so the evaluation is sound on its numbers. What cannot be claimed is that the helper \"does badly\" on these problems, because there is no baseline, and the figure is a single unrepeated run that needs its split, run and interval stated.",
+    "usd": 0,
+    "seconds": 0
+   }
+  }
+ }
+}

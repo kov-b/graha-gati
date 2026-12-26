@@ -1,0 +1,94 @@
+{
+ "model": "claude-haiku-5-5 in Claude Code",
+ "effort": null,
+ "exams": 12,
+ "ways": {
+  "agent": {
+   "faults_found": {
+    "n": 6,
+    "of": 8,
+    "share": 0.75,
+    "range": [
+     0.409,
+     0.929
+    ]
+   },
+   "sound_exams_accused_wrongly": {
+    "n": 0,
+    "of": 4,
+    "share": 0.0,
+    "range": [
+     0.0,
+     0.49
+    ]
+   },
+   "findings": 12,
+   "findings_that_do_not_hold": 4,
+   "true_findings_nobody_planted": 1,
+   "missed": [
+    "exam-13",
+    "exam-24"
+   ],
+   "usd": 0,
+   "median_seconds": 0
+  },
+  "checks": {
+   "faults_found": {
+    "n": 3,
+    "of": 8,
+    "share": 0.375,
+    "range": [
+     0.137,
+     0.694
+    ]
+   },
+   "sound_exams_accused_wrongly": {
+    "n": 0,
+    "of": 4,
+    "share": 0.0,
+    "range": [
+     0.0,
+     0.49
+    ]
+   },
+   "findings": 5,
+   "findings_that_do_not_hold": 1,
+   "true_findings_nobody_planted": 1,
+   "missed": [
+    "exam-07",
+    "exam-10",
+    "exam-13",
+    "exam-23",
+    "exam-24"
+   ],
+   "usd": 0.0,
+   "median_seconds": 2.7
+  },
+  "plain": {
+   "faults_found": {
+    "n": 8,
+    "of": 8,
+    "share": 1.0,
+    "range": [
+     0.676,
+     1.0
+    ]
+   },
+   "sound_exams_accused_wrongly": {
+    "n": 4,
+    "of": 4,
+    "share": 1.0,
+    "range": [
+     0.51,
+     1.0
+    ]
+   },
+   "findings": 30,
+   "findings_that_do_not_hold": 12,
+   "true_findings_nobody_planted": 7,
+   "missed": [],
+   "usd": 0,
+   "median_seconds": 0
+  }
+ }
+}

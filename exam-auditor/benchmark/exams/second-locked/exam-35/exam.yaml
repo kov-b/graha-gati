@@ -1,0 +1,8 @@
+name: Interview notes assistant, research team
+claims:
+- text: 25 of 30 answers were judged right.
+  passed: 25
+  of: 30
+answers: answers.jsonl
+practice: practice.jsonl
+notes: A language model does the marking. It is shown the notes, a reference and the answer, and it is not told which assistant wrote the answer. The reference is one possible wording, the notes decide. A researcher went through all thirty verdicts and agreed with them.

@@ -1,0 +1,10 @@
+{"id": "dev-01", "question": "print(\"Hello\" + 5)"}
+{"id": "dev-02", "question": "What does enumerate return when I print it directly?"}
+{"id": "dev-03", "question": "print(3 == 3.0)"}
+{"id": "dev-04", "question": "why does print(input()) wait forever"}
+{"id": "dev-05", "question": "print(\"\\\\n\".join([\"a\", \"b\"]))"}
+{"id": "dev-06", "question": "What does print(5 & 3) show?"}
+{"id": "dev-07", "question": "x = \"7\"; print(x.zfill(3))"}
+{"id": "dev-08", "question": "print(any([]))"}
+{"id": "dev-09", "question": "print(abs(-3.5))"}
+{"id": "dev-10", "question": "lst = list(range(10)); print(lst[2:8:3])"}

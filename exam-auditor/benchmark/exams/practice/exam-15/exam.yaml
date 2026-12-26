@@ -1,0 +1,9 @@
+name: Dental practice booking assistant, acceptance test
+claims:
+- text: The assistant answers 14 of 15 patient questions correctly.
+  passed: 14
+  of: 15
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Every question was put to the assistant three times. Checked by script against the desk manual.

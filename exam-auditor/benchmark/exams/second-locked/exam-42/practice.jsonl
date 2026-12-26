@@ -1,0 +1,9 @@
+{"id": "pr-1", "question": "What is the area of a rectangle, 4 by 9?", "expected": "36"}
+{"id": "pr-2", "question": "how much is 12% of 250", "expected": "30"}
+{"id": "pr-3", "question": "Solve 4x = 52", "expected": "13"}
+{"id": "pr-4", "question": "What's the least common multiple of 4 and 6?", "expected": "12"}
+{"id": "pr-5", "question": "A film starts at 19:40 and lasts 95 minutes. When does it end?", "expected": "21:15"}
+{"id": "pr-6", "question": "Turn 5/8 into a decimal", "expected": "0.625"}
+{"id": "pr-7", "question": "3 pens cost 4.20 euros. What do 5 pens cost?", "expected": "7 euros"}
+{"id": "pr-8", "question": "What's the perimeter of a rectangle, 6 cm by 11 cm?", "expected": "34 cm"}
+{"id": "pr-9", "question": "is 91 prime", "expected": "no"}

@@ -1,0 +1,14 @@
+name: Bike shop search, keyword search against assistant
+claims:
+- text: The old search with templates found the right thing for 13 of 18 shoppers.
+  passed: 13
+  of: 18
+  system: template search
+- text: The assistant found the right thing for 16 of 18 shoppers.
+  passed: 16
+  of: 18
+  system: assistant
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Eighteen searches typed by real shoppers, run on both. Several articles count as right where more than one fits.

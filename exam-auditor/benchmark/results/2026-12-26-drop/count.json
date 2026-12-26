@@ -1,0 +1,18 @@
+{
+ "source": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_mistralai__Mistral-7B-v0.1/resolve/main/2023-10-26T01-29-53.089924/details_harness%7Cdrop%7C3_2023-10-26T01-29-53.089924.parquet",
+ "sha256": "557fc82f3835a150ef4efefb318e8f6c8794543cfb4d5ac4021865fc18c8a023",
+ "answers": 9536,
+ "verdicts_that_the_grader_gives_again": 9536,
+ "right_as_published": {
+  "n": 15,
+  "percent": 0.2
+ },
+ "right_by_the_first_line": {
+  "n": 4244,
+  "percent": 44.5,
+  "range": [
+   43.5,
+   45.5
+  ]
+ }
+}

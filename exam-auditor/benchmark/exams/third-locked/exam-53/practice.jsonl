@@ -1,0 +1,9 @@
+{"id": "t01", "question": "What does the little spanner symbol mean?"}
+{"id": "t02", "question": "Can I dye clothes in the machine?", "expected": "only with liquid dye"}
+{"id": "t03", "question": "how do I connect it to the wifi"}
+{"id": "t04", "question": "The machine wanders across the floor, why?", "expected": "feet not level"}
+{"id": "t05", "question": "What's in the box besides the machine?"}
+{"id": "t06", "question": "How loud is it when spinning?", "expected": "72 dB"}
+{"id": "t07", "question": "Who do I call for repairs?"}
+{"id": "t08", "question": "Where is the serial number?", "expected": "inside the door"}
+{"id": "t09", "question": "Can I stack a dryer on top?", "expected": "yes, with the kit"}

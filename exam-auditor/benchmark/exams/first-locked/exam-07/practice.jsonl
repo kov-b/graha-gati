@@ -1,0 +1,9 @@
+{"id": "dev-01", "question": "What's the hourly wage on the invoice from the temp agency?", "expected": "31.50"}
+{"id": "dev-02", "question": "How many crates of apples came from Obsthof Behrens?", "expected": "14"}
+{"id": "dev-03", "question": "Which month does the rent invoice cover?", "expected": "2026-01"}
+{"id": "dev-04", "question": "What's the deposit for the beer benches?", "expected": "60.00"}
+{"id": "dev-05", "question": "Is there an e-mail address on the knife sharpener's bill?", "expected": "yes"}
+{"id": "dev-06", "question": "Total for the cash register paper?", "expected": "48.55"}
+{"id": "dev-07", "question": "When did we get the reminder from Stadtwerke?", "expected": "2026-02-12"}
+{"id": "dev-08", "question": "Which delivery note number belongs to the flour?", "expected": "5571"}
+{"id": "dev-09", "question": "How much rent do we pay for the forklift?", "expected": "210.00"}

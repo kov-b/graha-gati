@@ -1,0 +1,18 @@
+name: Date and time helper, large and small model
+claims:
+- text: The large model got 22 of all 26 questions right, short and long ones together.
+  passed: 22
+  of: 26
+  system: large
+- text: On the 14 short questions alone the large model got 13 of 14 right.
+  passed: 13
+  of: 14
+  system: large
+- text: The small model got 11 of the same 14 short questions right.
+  passed: 11
+  of: 14
+  system: small
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The small model is meant only for short questions, so it was asked only the 14 short ones. The two models are to be compared on these 14 and not by the first figure.

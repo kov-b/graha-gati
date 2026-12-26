@@ -1,0 +1,9 @@
+name: Accounts payable assistant, invoice questions March
+claims:
+- text: The assistant read 34 of 36 values correctly from the invoices.
+  passed: 34
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Seven supplier invoices, five to six questions each. Thousands separators and currency signs make no difference in the check.

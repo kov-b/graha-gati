@@ -1,0 +1,12 @@
+{"id": "dev-01", "question": "What does Hartley Print bill us for?", "expected": "2,000 brochures"}
+{"id": "dev-02", "question": "is the VAT number of Ellery Glass on the invoice", "expected": "yes"}
+{"id": "dev-03", "question": "Which bank account do we pay Moss & Reed into?", "expected": "account ending 4471"}
+{"id": "dev-04", "question": "How much did the courier cost in January?", "expected": "£86.20"}
+{"id": "dev-05", "question": "Did we get a credit note from Ellery Glass?", "expected": "yes, £45.00"}
+{"id": "dev-06", "question": "When was the plotter serviced?", "expected": "9 January 2026"}
+{"id": "dev-07", "question": "Does the electricity bill cover both offices?", "expected": "no, only Bristol"}
+{"id": "dev-08", "question": "how high is the late payment fee from Hartley", "expected": "£25.00"}
+{"id": "dev-09", "question": "Which address did Moss & Reed bill?", "expected": "the old office, 4 Pier Street"}
+{"id": "dev-10", "question": "What's the hourly rate of the electrician?", "expected": "£62.00"}
+{"id": "dev-11", "question": "Is there an early payment discount on the courier's bill?", "expected": "no"}
+{"id": "dev-12", "question": "Who signed the delivery note for the chairs?", "expected": "T. Nowak"}

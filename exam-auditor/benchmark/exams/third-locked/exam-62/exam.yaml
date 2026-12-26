@@ -1,0 +1,9 @@
+name: Waste sorting guide, every question in two wordings
+claims:
+- text: For 12 of 16 items the guide named the right bin in both wordings. The two wordings of an item count as one.
+  passed: 12
+  of: 16
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Sixteen items, each asked once in a short and once in a chatty way. The two wordings belong together and carry the same number, a and b.

@@ -1,0 +1,10 @@
+{"id": "pr-1", "question": "What is a prime number?"}
+{"id": "pr-2", "question": "how do you round 3.65 to one decimal"}
+{"id": "pr-3", "question": "What's the difference between area and perimeter?"}
+{"id": "pr-4", "question": "Write 0.2 as a fraction", "expected": "1/5"}
+{"id": "pr-5", "question": "How many minutes are in a day?", "expected": "1440"}
+{"id": "pr-6", "question": "What does \"product\" mean in maths?"}
+{"id": "pr-7", "question": "Is 1 a prime?"}
+{"id": "pr-8", "question": "17 * 6", "expected": "102"}
+{"id": "pr-9", "question": "Which is bigger, 0.7 or 0.65?", "expected": "0.7"}
+{"id": "pr-10", "question": "how do i draw a right angle without a set square"}

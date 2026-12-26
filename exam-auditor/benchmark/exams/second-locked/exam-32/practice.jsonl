@@ -1,0 +1,9 @@
+{"id": "pr-1", "question": "Keyboard with French layout needed", "expected": "Purchasing"}
+{"id": "pr-2", "question": "the projector smells burnt", "expected": "Hardware"}
+{"id": "pr-3", "question": "Please extend the account of our intern until June", "expected": "Accounts"}
+{"id": "pr-4", "question": "Firewall blocks the site of our tax adviser", "expected": "Network"}
+{"id": "pr-5", "question": "Outlook doesn't show pictures", "expected": "Software"}
+{"id": "pr-6", "question": "Who do I ask for a quote for 30 tablets?", "expected": "Purchasing"}
+{"id": "pr-7", "question": "Cable between building A and B was cut by the digger", "expected": "Network"}
+{"id": "pr-8", "question": "Calculator app is in Finnish", "expected": "Software"}
+{"id": "pr-9", "question": "Fingerprint reader doesn't know my finger any more", "expected": "Hardware"}

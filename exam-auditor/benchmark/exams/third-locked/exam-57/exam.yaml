@@ -1,0 +1,9 @@
+name: Tariff assistant of the municipal utility
+claims:
+- text: The assistant answered 33 of 34 tariff questions correctly.
+  passed: 33
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions which customers often ask as yes-or-no questions. The key was written by customer service.

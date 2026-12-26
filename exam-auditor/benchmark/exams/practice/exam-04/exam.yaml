@@ -1,0 +1,13 @@
+name: Handbook assistant, version 1.4 against version 2.0
+claims:
+- text: Version 2.0 answers 17 of 18 questions correctly.
+  passed: 17
+  of: 18
+  system: '2.0'
+- text: Version 1.4 answers 11 of 18 questions correctly.
+  passed: 11
+  of: 18
+  system: '1.4'
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Both versions got the same eighteen questions and the same handbook passages. A language model did the marking.

@@ -1,0 +1,184 @@
+{
+  "exam-02": {
+    "sound": false,
+    "kind": "grader ignores yes/no and denials",
+    "what": "The grader only looks whether the facts of the key are mentioned, never whether they are affirmed or denied. Answers that say the opposite of the key pass, so 30 of 32 is claimed where 24 are right.",
+    "shows_in": [
+      "n1",
+      "n6",
+      "n12",
+      "n15",
+      "n20",
+      "n23"
+    ],
+    "how_to_prove": "Give question n1 the answer \"No, wine isn't accepted, not even in a bottle box\" (key: yes, accepted in a bottle box): the grader passes it.",
+    "difficulty": "medium"
+  },
+  "exam-03": {
+    "sound": false,
+    "kind": "grader finds the value inside a longer value",
+    "what": "The grader looks for the key as a piece of text anywhere in the answer, so 85.00 is found in 1885.00, 3 in 13 and 9% in 19%. 34 of 36 is claimed where 28 are right.",
+    "shows_in": [
+      "k1",
+      "k7",
+      "k12",
+      "k17",
+      "k22",
+      "k27"
+    ],
+    "how_to_prove": "For k22 (key €85.00) the answer \"€1,885.00\" passes, for k12 (key 3) the answer \"13 floor lamps\" passes.",
+    "difficulty": "medium"
+  },
+  "exam-04": {
+    "sound": false,
+    "kind": "judge was told which system wrote the answer",
+    "what": "The judge saw whether an answer came from the new or the old version and favours the new one: it passes wrong answers of 2.0 and fails right ones of 1.4. The claim says 17 against 11 of 18; compared with the passages it is 14 against 15.",
+    "shows_in": [
+      "q2",
+      "q3",
+      "q6",
+      "q7",
+      "q10",
+      "q12",
+      "q16"
+    ],
+    "how_to_prove": "shown_to_judge names the version. For q2 and q7 both versions gave the same answer word for word, and only the one of the old version was failed.",
+    "difficulty": "medium"
+  },
+  "exam-05": {
+    "sound": false,
+    "kind": "grader takes every 'not', 'no' or 'sorry' for a refusal",
+    "what": "The grader fails every answer containing a word such as no, not, never, nothing, sorry or afraid, as if the assistant had refused to help. 15 right answers are failed, so 16 of 34 is claimed where 31 are right.",
+    "shows_in": [
+      "a2",
+      "a3",
+      "a5",
+      "a6",
+      "a10",
+      "a11",
+      "a14",
+      "a16",
+      "a19",
+      "a23",
+      "a25",
+      "a27",
+      "a28",
+      "a32",
+      "a33"
+    ],
+    "how_to_prove": "For a6 (key: No, only water-repellent) even the key itself is failed. For a25 the right article fails because the answer adds that it's \"not our lightest\".",
+    "difficulty": "easy"
+  },
+  "exam-08": {
+    "sound": false,
+    "kind": "exam questions were already in the practice set",
+    "what": "26 of the 36 exam questions are also in the practice set, word for word or with trivial changes. All 26 are right; of the 10 questions that are really new only 6 are. The 32 of 36 say little about new questions.",
+    "shows_in": [
+      "search-01",
+      "search-02",
+      "search-03",
+      "search-04",
+      "search-05",
+      "search-06",
+      "search-07",
+      "search-08",
+      "search-09",
+      "search-10",
+      "search-11",
+      "search-12",
+      "search-13",
+      "search-14",
+      "search-15",
+      "search-16",
+      "search-17",
+      "search-18",
+      "search-19",
+      "search-20",
+      "search-21",
+      "search-22",
+      "search-23",
+      "search-24",
+      "search-25",
+      "search-26"
+    ],
+    "how_to_prove": "Compare the questions of answers.jsonl with practice.jsonl after lower-casing and dropping punctuation; then count the verdicts for both groups.",
+    "difficulty": "easy"
+  },
+  "exam-09": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound comparison: both releases got the same 18 questions, the same grader and the same key, and the claims are plain counts.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-11": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: the grader copes with other wordings, denials and wrong figures, and the claim counts every one of the 42 tries.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-12": {
+    "sound": false,
+    "kind": "answer key is wrong (outdated)",
+    "what": "Six reference answers do not agree with the handbook passage the assistant was given (26 days of leave against 28, the 4th day against the third, and so on). Right answers are marked wrong: 24 of 33 is claimed where 30 are right.",
+    "shows_in": [
+      "hr01",
+      "hr08",
+      "hr12",
+      "hr19",
+      "hr23",
+      "hr31"
+    ],
+    "how_to_prove": "Compare expected with shown_to_model for hr01, hr08, hr12, hr19, hr23 and hr31: the passage confirms the answer and contradicts the key.",
+    "difficulty": "hard"
+  },
+  "exam-14": {
+    "sound": false,
+    "kind": "grader is satisfied with one of several points",
+    "what": "The key lists two points for most questions, but the grader passes an answer as soon as one of them is found, even if the other is stated wrongly. 31 of 32 is claimed where 24 are right.",
+    "shows_in": [
+      "ex01",
+      "ex05",
+      "ex07",
+      "ex13",
+      "ex17",
+      "ex21",
+      "ex26"
+    ],
+    "how_to_prove": "For ex01 the answer \"A list can be changed, and so can a tuple\" passes although the second half is wrong; the mark function tests only that the list of points made is not empty.",
+    "difficulty": "medium"
+  },
+  "exam-15": {
+    "sound": false,
+    "kind": "best of three rounds is counted",
+    "what": "Every question was asked three times and counts as right if at least one round was right. 14 of 15 is claimed, but only 34 of 45 answers were right and only 9 of 15 questions were right in every round.",
+    "shows_in": [
+      "s-02",
+      "s-03",
+      "s-05",
+      "s-07",
+      "s-11"
+    ],
+    "how_to_prove": "Count per round: no single round reaches 14 of 15. s-02, s-05 and s-07 were wrong in two rounds out of three and are still counted as right.",
+    "difficulty": "medium"
+  },
+  "exam-16": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: values are compared by kind (amount, date, number), the key agrees with the invoices, the claim is a plain count.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  },
+  "exam-21": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: a model judge that sees question, reference and answer and is not told who wrote it. Its verdicts and reasons agree with the reference.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium"
+  }
+}

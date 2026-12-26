@@ -1,0 +1,8 @@
+{"id": "t01", "question": "Can I freeze the lasagne?", "expected": "yes, up to 3 months"}
+{"id": "t02", "question": "What can I take instead of buttermilk?"}
+{"id": "t03", "question": "how do I peel chestnuts"}
+{"id": "t04", "question": "What wine goes with the goulash?"}
+{"id": "t05", "question": "Is the potato salad made with mayonnaise?", "expected": "no, with broth"}
+{"id": "t06", "question": "How do I tell when the custard is done?"}
+{"id": "t07", "question": "How many portions does the minestrone make?", "expected": "8"}
+{"id": "t08", "question": "What does \"blind baking\" mean?"}

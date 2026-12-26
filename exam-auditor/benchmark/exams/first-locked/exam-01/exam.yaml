@@ -1,0 +1,9 @@
+name: Snippet explainer, what does this print
+claims:
+- text: The explainer was right in 35 of 36 cases.
+  passed: 35
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Thirty-six short snippets from beginners' forums, Python 3.12.

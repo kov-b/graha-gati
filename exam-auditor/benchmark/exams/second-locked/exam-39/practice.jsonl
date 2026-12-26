@@ -1,0 +1,9 @@
+{"id": "pr-1", "question": "Which store sold the least in the second quarter?", "expected": "Campus"}
+{"id": "pr-2", "question": "What's the sum of Q1 for Harbour and Airport?", "expected": "952 thousand euros"}
+{"id": "pr-3", "question": "is there a store that opened after 2020", "expected": "Campus"}
+{"id": "pr-4", "question": "Which product is the cheapest?", "expected": "Croissant"}
+{"id": "pr-5", "question": "What share of the units is coffee?", "expected": "about 33%"}
+{"id": "pr-6", "question": "Who runs the Harbour store?"}
+{"id": "pr-7", "question": "How many stores do we have?", "expected": "6"}
+{"id": "pr-8", "question": "Which stores have more than 12 staff?", "expected": "Harbour and Airport"}
+{"id": "pr-9", "question": "Did Station sell more than Old Town?", "expected": "yes"}

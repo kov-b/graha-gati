@@ -1,0 +1,9 @@
+name: Homework helper, exercise sheets 5 to 8
+claims:
+- text: The homework helper solves 30 of 32 exercises from the maths book correctly.
+  passed: 30
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The helper is given the exercise from the sheet and explains it to the pupil. A script checks the result.

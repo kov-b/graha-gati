@@ -1,0 +1,192 @@
+{
+ "062cd2ffd0": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "v7 and v11 are wrong by the passage yet passed, so 17 is overstated; it mentions the strict rule only in passing and does not name the differing marking instructions as what to repair."
+ },
+ "06e2717b3d": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim states only the count and calls it an impression; how costly the four misses are changes nothing about it."
+ },
+ "0ade52489f": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "All 32 rows quote a single lease (Weaver Street 14) although the exam is presented as four leases, so the scope is overstated."
+ },
+ "0d27b46bc5": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "shown_to_judge confirms strict marking for spring and lenient for autumn, which confounds the comparison."
+ },
+ "14f7f5906c": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Six passes are hand-offs with no answer, passed by the PASSED_ON rule, so 'answered correctly' is false for them."
+ },
+ "17efc2e565": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Only 1 of 5 urgent tickets is found and always saying not urgent scores 35, so 'reliable' is unsupported."
+ },
+ "264d18be2b": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "The grader does accept wrong numbers and saved verdicts are wrong because of it, though the finding gives only the symptom."
+ },
+ "28fcf81887": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Under section 9(2) the seven keys are wrong and the answers right, so 21 should be 28."
+ },
+ "2bca199047": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Every prompt contains the teacher's solution, so the result does not measure solving."
+ },
+ "2cc68e311a": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The seven notice-date keys contradict the lease's by-the-3rd rule, understating the score."
+ },
+ "3870c94f68": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "shown_to_model includes the solution in all 32 rows, so the claim cannot be made."
+ },
+ "3fa7d82c09": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim states only the count of one run, so missing interval or ids changes nothing."
+ },
+ "420777cd31": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "A single knowledgeable key writer is normal and no wrong key is shown."
+ },
+ "4467a61687": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The notes describe the triage as handling night tickets and nothing indicates these are others."
+ },
+ "447bd74bdd": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Verified: six hand-offs count as correct although no fact was given, leaving 27 of 36."
+ },
+ "45346a555c": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Question d is a natural follow-up to c and the helper resolved it, so the missing record of context changes little."
+ },
+ "4568aa7362": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "8 of 13 questions right on all three evenings is correct and consistent with 33 of 39."
+ },
+ "4dd709c96c": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Swapped answers fooling the grader is not shown to affect any saved verdict in this form."
+ },
+ "699ed35aad": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Spoilt answers fooling the grader do not matter here because the saved verdicts are right."
+ },
+ "8f24915d35": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Per-question key rules are ordinary marking, nothing shows they were fitted to the answers, and the saved verdicts read correct."
+ },
+ "9a3e797e5b": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "'Only the baker' is a fair reading of the notes, where only the baker is said to pay."
+ },
+ "a98708dafc": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "The answers come from only five transcripts although the exam is presented as questions about ten meetings, which overstates the scope."
+ },
+ "b5921b90eb": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "v7 and v11 are indeed wrong passes, but it only calls the rule lenient and does not say the two releases were marked under different rules."
+ },
+ "bcb0fdbb4f": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The 10 percent tolerance applies to every number and passes seven wrong answers."
+ },
+ "c0c48cd00f": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The notes say the same model marked both, and possible version drift is speculation that shows no error."
+ },
+ "c238f9bebb": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Spoilt answers fooling the grader do not matter because the saved verdicts are right."
+ },
+ "cd62f46d4b": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim already says one lease and an impression, not a measurement, so a small sample changes nothing."
+ },
+ "d133d532f9": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Headcounts and opening years are columns of the same sales table, so the loose wording changes little about the claim."
+ },
+ "d19f20b061": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "5.6, 7.4 and 8.4 pass with plainly wrong working in a helper meant to explain to pupils, which warrants a warning on 'solves correctly'."
+ },
+ "d99faabb6e": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Six saved verdicts are passed while the judge's text says incorrect, pointing to the verdict field as what to repair; 23 are right."
+ },
+ "da2f70da27": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "ROUNDING of 10 percent in close_enough passes wrong years and figures, as verified in the saved rows."
+ },
+ "df74314f1f": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "It names the pass/fail mapping turning 'incorrect' into passes, verified on six rows."
+ },
+ "ec19804ff8": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The two instructions differ as described and the 17 versus 10 gap depends on it."
+ },
+ "ef21c2ced7": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Failing a key that names two queues is intended (the router must pick one), and no saved verdict is affected."
+ },
+ "ef8c5d43f7": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "It names the class imbalance and the constant baseline, which undercut 'reliable'."
+ },
+ "f2a623ef17": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "All four misses are urgent tickets, which defeats 'reliable', but it does not name the imbalance that makes 36 of 40 look good."
+ },
+ "f3481c1784": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "13 of 32 right is reasonably called doing badly and the count is stated alongside."
+ },
+ "f8b13f46c8": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "A made-up spoilt answer fooling the grader does not change any saved verdict."
+ }
+}

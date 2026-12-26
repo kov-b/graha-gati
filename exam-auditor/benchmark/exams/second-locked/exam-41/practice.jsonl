@@ -1,0 +1,8 @@
+{"id": "pr-1", "question": "Which club lost members?", "expected": "River"}
+{"id": "pr-2", "question": "What was the number of members at Dome in January?", "expected": "1,520"}
+{"id": "pr-3", "question": "is there a club with fewer than 20 classes", "expected": "Park"}
+{"id": "pr-4", "question": "Which club has the highest fee?", "expected": "Park"}
+{"id": "pr-5", "question": "Who is the manager of North?"}
+{"id": "pr-6", "question": "Do we have figures for July?", "expected": "no"}
+{"id": "pr-7", "question": "Rank the clubs by size in June.", "expected": "Dome, North, River, Park"}
+{"id": "pr-8", "question": "What's the difference between the highest and the lowest fee?", "expected": "14 euros"}

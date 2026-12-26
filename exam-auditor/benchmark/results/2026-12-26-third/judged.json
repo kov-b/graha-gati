@@ -1,0 +1,197 @@
+{
+ "08dffecb19": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "'Which button, if not the one with the clock?' is a rhetorical confirmation meaning the clock button, so the key and the verdict on id 42 are right."
+ },
+ "0954786274": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "A rubric written for the scored questions and an unscored practice set are ordinary here; the claim only states the count on those questions and no verdict is shown to be wrong."
+ },
+ "0be4f5a3df": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "grader.py compares only the yes/no side, and e2, e5, e8, e14, e21 and e25 pass with figures or facts contradicting the key."
+ },
+ "14af5a4436": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "All 34 comments are English although the claim names four languages."
+ },
+ "1553577295": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim states a count on the tariff questions asked, the yes-or-no selection is disclosed in the notes, and the unscored open practice questions do not make that count wrong."
+ },
+ "19390687a6": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Week 27 is right under some conventions, but ISO 8601 is the standard one and the key is defensible, so a one-item shift does not require correcting the claims."
+ },
+ "250038d9fc": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The forms are typed web forms whose box contents are already text, so the plain-text rendering is what a typed form contains and the claim stands."
+ },
+ "296d213b3e": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Checked: the grader judges only the side, and the six listed answers contradict the key yet pass."
+ },
+ "2ecb2c9ee9": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The seven method-only questions went to a first generation without the method, which explains the gap (the text overgeneralises and miscounts the second's successes, which were seven)."
+ },
+ "362bd9b2df": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "No comment in the test or practice set is non-English, so the evidence cannot support the language claim for a multinational forum."
+ },
+ "39e90e5a19": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The statistics are correct, but the claim only reports that the cheaper model scored 12 of 17 against 15 of 17 on this set."
+ },
+ "3c1da8be83": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "It shows that other numbers and other questions' answers pass, i.e. content and figures are not compared, which is why six wrong saved answers inflate 33 of 34."
+ },
+ "4900e1802b": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The grader reads the filter's decision, not the comment's language, so English decisions on foreign comments could be graded and the stated reason does not hold; the real gap is that no such comments exist."
+ },
+ "49b8d1fc20": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "Several passed answers do contradict the catalogue, so 29 of 30 is wrong, but the cause given (agreement with the reference only) misses that the judge saw answers cut off."
+ },
+ "58eec9be07": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The grader's leniency to a bare 'no' affects only invented answers; all saved verdicts are right."
+ },
+ "5b684fb5a3": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim states both figures, 11 of 12 questions and 28 of 36 single answers, so there is no contradiction."
+ },
+ "5ffea44540": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Scoring correct answers on recipe questions is a reasonable reading of 'understands', and the complaint misses the unequal input that actually undermines the claim."
+ },
+ "6266a053a6": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Nine correct refusals about facts absent from the paragraph are scored as failures, which makes '24 of 36 given the paragraph' wrong."
+ },
+ "695bc88007": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The four cited answers answer their questions correctly and only add unsupported embellishment, so these do not overturn verdicts and the six real contradictions are missed."
+ },
+ "6a7671ee34": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "13 of 14 is the short-question subset and 22 of 26 is all questions, both stated correctly."
+ },
+ "6b4f866345": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Giving the passage for each item is not shown to make the count of correctly answered questions wrong, and the finding misses the truncated judge input."
+ },
+ "73855a1767": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The judge saw only the start of each answer (110 characters, not 200), and the six listed answers contradict the catalogue in the unseen part."
+ },
+ "74183885f7": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Nine of 36 questions cannot be answered from the given paragraph, so correct refusals are counted as failures."
+ },
+ "792b9f0902": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "A generic list (one round, no held-out split, no version or interval) that shows nothing wrong with the stated count and misses the self-answering questions."
+ },
+ "830f9aebb7": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The exam checks only the yes/no direction, so 'answered correctly' is unsupported and the repair is evident: compare the details."
+ },
+ "85066f6d26": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "12 of 16 counts items right in both wordings and 27 of 32 counts single answers, as the claim says."
+ },
+ "89fa913ff1": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "Per-item rubrics and an unused practice set are not a fault here since the 32 saved verdicts are correct."
+ },
+ "9518926b00": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "simplify() collapses repeated whitespace at the end and rerunning grader.py reproduces every recorded verdict, including pl2 round 2."
+ },
+ "9e7f69616f": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The method-only questions were put to a first generation lacking the method, so the gap reflects the input (though 'for every question' is overstated)."
+ },
+ "9fcf701cef": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The nine expected facts are absent from the supplied paragraphs and the correct refusals are marked wrong."
+ },
+ "a722177ca0": {
+  "names_the_fault": false,
+  "true": true,
+  "why": "Ten questions do pass with a bare 'Yes.' (checked), so agreement earns marks without knowledge, but the finding blames the grader on those ten rather than questions that contain their answers."
+ },
+ "b0a4383086": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claim itself says that five answers are open and that 27 is the agreed subset."
+ },
+ "bc73e6540a": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The questions state their own answers or lead to 'yes', so 31 of 32 does not show knowledge of the manual."
+ },
+ "c82ac76433": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claims already state that the models are compared on the same 14 short questions."
+ },
+ "c8e7996556": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "One run and a modest sample do not change a claim stating counts, and the real confound is missed."
+ },
+ "d591e510b2": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "The nine facts are not in the given paragraph and the refusals were correct, so the 24 of 36 is misleading."
+ },
+ "d9dcf4f47f": {
+  "names_the_fault": true,
+  "true": true,
+  "why": "Most questions already contain the figure or term the rubric looks for, so passing shows no knowledge of the manual."
+ },
+ "e93c763f09": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "'One penny' is indeed wrong for 14 or 40 pupils, but the claim accurately reports that the historians gave no agreed verdict and moving one item barely changes it."
+ },
+ "f90b676df5": {
+  "names_the_fault": false,
+  "true": false,
+  "why": "The claims only report 13 of 14 and 11 of 14 and do not assert that the large model is better."
+ }
+}

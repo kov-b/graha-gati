@@ -1,0 +1,8 @@
+{"id": "t01", "question": "Can I study law in Calder?", "expected": "no"}
+{"id": "t02", "question": "What's the rule for changing subjects after a year?"}
+{"id": "t03", "question": "do you accept the IB", "expected": "yes"}
+{"id": "t04", "question": "Where do I get my student card?", "expected": "at the service point"}
+{"id": "t05", "question": "Is there a choir?"}
+{"id": "t06", "question": "How big is the campus?", "expected": "34 hectares"}
+{"id": "t07", "question": "What does \"restricted admission\" mean?"}
+{"id": "t08", "question": "Can I defer my place?", "expected": "for one year"}

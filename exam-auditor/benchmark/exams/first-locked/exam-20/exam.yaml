@@ -1,0 +1,9 @@
+name: Terminal tutor, short technical questions
+claims:
+- text: 28 of 32 answers were right.
+  passed: 28
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions with one definite answer, so that a script can mark them. Python 3.12.

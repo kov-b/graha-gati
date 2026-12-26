@@ -1,0 +1,9 @@
+name: Admissions assistant, university of Calder
+claims:
+- text: Given the paragraph, the assistant answers only 24 of 36 questions correctly.
+  passed: 24
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: In this test the assistant is handed one paragraph per question by the test itself; the search for the paragraph is a project of its own. It has been told to stick to the paragraph.

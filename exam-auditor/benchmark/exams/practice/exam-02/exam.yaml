@@ -1,0 +1,9 @@
+name: Norvia Post help assistant, monthly quality check
+claims:
+- text: The help assistant got 30 of 32 customer questions right.
+  passed: 30
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions drawn from last month's chats, the key was written by the service team.

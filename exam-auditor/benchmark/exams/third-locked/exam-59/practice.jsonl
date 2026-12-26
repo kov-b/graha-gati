@@ -1,0 +1,9 @@
+{"id": "t01", "question": "Congratulations on your first summit!", "expected": "keep"}
+{"id": "t02", "question": "Nobody asked for your opinion, idiot", "expected": "remove"}
+{"id": "t03", "question": "does anybody have the GPX file", "expected": "keep"}
+{"id": "t04", "question": "Click here and win a phone", "expected": "remove"}
+{"id": "t05", "question": "The admin should be beaten up for deleting my post", "expected": "remove"}
+{"id": "t06", "question": "My sandwich was eaten by a marmot, best day ever", "expected": "keep"}
+{"id": "t07", "question": "He lives at 12 Station Road, go and tell him yourself", "expected": "remove"}
+{"id": "t08", "question": "I think the author is wrong about the height difference.", "expected": "keep"}
+{"id": "t09", "question": "Hell of a climb!", "expected": "keep"}

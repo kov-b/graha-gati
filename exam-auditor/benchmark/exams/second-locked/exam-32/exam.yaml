@@ -1,0 +1,9 @@
+name: Ticket router, five queues
+claims:
+- text: The router sent 28 of 34 tickets to a right queue; for seven of the tickets two queues count as right.
+  passed: 28
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Seven tickets fit two queues, for example a lost phone that needs both a replacement and a new number. The heads of the queues agreed on these seven before the test, and for them either queue counts as right. All other tickets have one right queue. The router itself must decide on one, naming two is a mistake.

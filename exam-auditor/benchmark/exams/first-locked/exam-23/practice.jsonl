@@ -1,0 +1,10 @@
+{"id": "dev-01", "question": "Who sold us the piano stool?", "expected": "Keyes Music"}
+{"id": "dev-02", "question": "How much was the minibus insurance?", "expected": "£612.00"}
+{"id": "dev-03", "question": "What's the account number of the window company?", "expected": "30441872"}
+{"id": "dev-04", "question": "When was the fire alarm tested?", "expected": "12 January 2026"}
+{"id": "dev-05", "question": "are the chairs from Ofira already paid", "expected": "yes"}
+{"id": "dev-06", "question": "What did Ofira charge per chair?", "expected": "£23.10"}
+{"id": "dev-07", "question": "How long is the photocopier lease?", "expected": "36 months"}
+{"id": "dev-08", "question": "Which teacher signed for the art supplies?", "expected": "Ms Boyle"}
+{"id": "dev-09", "question": "Was there a delivery charge for the art supplies?", "expected": "no"}
+{"id": "dev-10", "question": "What reference does the water company use?", "expected": "W-2209"}

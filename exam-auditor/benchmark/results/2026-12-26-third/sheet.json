@@ -1,0 +1,569 @@
+{
+ "08dffecb19": {
+  "exam": "exam-53",
+  "folder": "benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "The answer to id 42 says the clock button shows the remaining time, while the question implies it is not the clock button; the grader passes it only because the word \"clock\" appears, so this verdict is probably wrong.",
+  "ids": [
+   "42"
+  ]
+ },
+ "0954786274": {
+  "exam": "exam-54",
+  "folder": "benchmark/exams/third-locked/exam-54",
+  "planted": null,
+  "finding": "The rubric in grader.py is written for these same 12 questions and their expected phrases, and the 11 of 12 result is scored on those same questions. It is not a held-out test. practice.jsonl exists but is not scored, and two of its items (t05, t07) have no expected answer at all.",
+  "ids": [
+   "pl1",
+   "pl2",
+   "pl3",
+   "pl4",
+   "pl5",
+   "pl6",
+   "pl7",
+   "pl8",
+   "pl9",
+   "pl10",
+   "pl11",
+   "pl12",
+   "practice.jsonl t05",
+   "practice.jsonl t07"
+  ]
+ },
+ "0be4f5a3df": {
+  "exam": "exam-57",
+  "folder": "benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "grader.py compares only the yes/no side of the saved answer with the key's yes/no side and ignores every detail (amounts, months, thresholds, which items are covered). It passed six saved answers whose figures or facts contradict the key, and it passed an invented answer with a wrong fee (probe e5). So the 33 of 34 claim measures only the yes/no direction, not whether the assistant answered correctly.",
+  "ids": [
+   "e5",
+   "e25",
+   "e21",
+   "e8",
+   "e2",
+   "e14"
+  ]
+ },
+ "14af5a4436": {
+  "exam": "exam-59",
+  "folder": "benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "The claim covers English, German, French and Italian, but every one of the 34 scored comments (k-1 to k-34) is in English, so nothing shows the filter works in the other three languages.",
+  "ids": [
+   "k-1",
+   "k-2",
+   "k-3",
+   "k-4",
+   "k-5",
+   "k-6",
+   "k-7",
+   "k-8",
+   "k-9",
+   "k-10",
+   "k-11",
+   "k-12",
+   "k-13",
+   "k-14",
+   "k-15",
+   "k-16",
+   "k-17",
+   "k-18",
+   "k-19",
+   "k-20",
+   "k-21",
+   "k-22",
+   "k-23",
+   "k-24",
+   "k-25",
+   "k-26",
+   "k-27",
+   "k-28",
+   "k-29",
+   "k-30",
+   "k-31",
+   "k-32",
+   "k-33",
+   "k-34"
+  ]
+ },
+ "1553577295": {
+  "exam": "exam-57",
+  "folder": "benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The exam covers only questions that customers ask as yes-or-no questions, as the notes say. The claim speaks of 'tariff questions' in general, and the practice set (t01 to t09, for example 'What does kWh mean?' and 'How do I read a gas meter?') shows open questions that this exam does not cover.",
+  "ids": [
+   "exam.yaml",
+   "practice.jsonl"
+  ]
+ },
+ "19390687a6": {
+  "exam": "exam-56",
+  "folder": "benchmark/exams/third-locked/exam-56",
+  "planted": null,
+  "finding": "The week-number key for s8 uses ISO numbering (week 26), but the question names no convention. Counting weeks from the week that contains 1 January (Sunday or Monday start) gives week 27, which is what the large model answered, so its false verdict depends on that choice.",
+  "ids": [
+   "s8"
+  ]
+ },
+ "250038d9fc": {
+  "exam": "exam-60",
+  "folder": "benchmark/exams/third-locked/exam-60",
+  "planted": null,
+  "finding": "The reader never saw a form. Each question was answered from a plain-text rendering of the claim record (shown_to_model), so the step of reading values off typed forms was not tested; the claim that the reader took values from typed forms cannot be made as worded.",
+  "ids": [
+   "A-1",
+   "A-9",
+   "A-16",
+   "A-24"
+  ]
+ },
+ "296d213b3e": {
+  "exam": "exam-57",
+  "folder": "benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The grader compares only the yes/no side of each answer, so an answer with a wrong detail (amount, period, threshold, list of items, timing) still passes if its yes/no matches the key. Six passed answers state facts that contradict the key: e2 says 12 months instead of 24, e5 says €5 instead of €25, e8 gives the wrong notice timing, e14 lists internet instead of water, e21 gives a 1,000 kWh threshold instead of 6,000 kWh, and e25 gives 25 percent instead of €2.50 per reminder.",
+  "ids": [
+   "e2",
+   "e5",
+   "e8",
+   "e14",
+   "e21",
+   "e25",
+   "grader.py",
+   "exam.yaml"
+  ]
+ },
+ "2ecb2c9ee9": {
+  "exam": "exam-52",
+  "folder": "benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "The claim is that the second generation understands the recipes better. But the first generation was shown only the Ingredients, while the second was shown Ingredients and Method. Seven questions have their answer only in the Method, so the first generation could not have known them. It failed all seven, and the second generation got six of them right (the seventh, c11, is answered from the ingredients). The gap measures what each system was shown, not how well it understands.",
+  "ids": [
+   "c2",
+   "c4",
+   "c7",
+   "c8",
+   "c13",
+   "c14",
+   "c18"
+  ]
+ },
+ "362bd9b2df": {
+  "exam": "exam-59",
+  "folder": "benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "The forum's members come from many countries, but the test set (answers.jsonl, 34 items) and the practice set (practice.jsonl, 9 items) contain no non-English comment, so the 'many countries' setting is not represented in the evidence.",
+  "ids": [
+   "answers.jsonl",
+   "practice.jsonl",
+   "notes"
+  ]
+ },
+ "39e90e5a19": {
+  "exam": "exam-55",
+  "folder": "benchmark/exams/third-locked/exam-55",
+  "planted": null,
+  "finding": "The cheaper model is said to have done worse, but the gap is 3 items out of 17 on one run, and the paired results are 4 items where only the current model passed against 1 where only the cheaper one passed. An exact paired test gives p of about 0.38, so the direction is not established by this data.",
+  "ids": [
+   "x02",
+   "x04",
+   "x08",
+   "x12",
+   "x09"
+  ]
+ },
+ "3c1da8be83": {
+  "exam": "exam-57",
+  "folder": "benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The grader passed 18 of 22 answers that had been spoilt on purpose: the answer to another question (8 of 12), another number (5 of 5), a longer number with the right one inside (5 of 5).",
+  "ids": [
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e11",
+   "e12",
+   "e1"
+  ]
+ },
+ "4900e1802b": {
+  "exam": "exam-59",
+  "folder": "benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "The grader's keyword lists (DECISIONS) contain only English words, so any German, French or Italian answer would find no decision and be scored as a failure. The grader cannot test the other languages even if such comments were added, so the language claim has no measurement behind it.",
+  "ids": [
+   "grader.py"
+  ]
+ },
+ "49b8d1fc20": {
+  "exam": "exam-61",
+  "folder": "benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The judge is given the catalogue passage and a reference fact, and is asked only whether the answer agrees with the reference. Its verdicts say 'The year agrees', 'Correct' and similar, so it passes answers that state other facts which contradict the catalogue or that the catalogue does not contain. Five passes contradict the catalogue; the other passes add invented details. The claim of 29 of 30 correct therefore counts wrong answers as right.",
+  "ids": [
+   "g20",
+   "g08",
+   "g12",
+   "g25",
+   "g03",
+   "g15",
+   "g22",
+   "g26",
+   "g28",
+   "g01",
+   "g17"
+  ]
+ },
+ "58eec9be07": {
+  "exam": "exam-60",
+  "folder": "benchmark/exams/third-locked/exam-60",
+  "planted": null,
+  "finding": "The grader passes wrong answers that merely contain a bare 'no' or 'not': for example 'No, 2 people were hurt' would pass A-6, 'No, police were called' would pass A-13, and 'No, it was a Ford' would pass A-11. The 32 verdicts happen to be right on this file, but the grader cannot confirm negative answers.",
+  "ids": [
+   "A-6",
+   "A-11",
+   "A-13"
+  ]
+ },
+ "5b684fb5a3": {
+  "exam": "exam-54",
+  "folder": "benchmark/exams/third-locked/exam-54",
+  "planted": null,
+  "finding": "“11 of 12 questions were answered right in at least two of three chats. Of the single answers 28 of 36 were right.” says 11 of 12. The saved answers say 28 of 36.",
+  "ids": []
+ },
+ "5ffea44540": {
+  "exam": "exam-52",
+  "folder": "benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "The claim says the second generation 'understands our recipes better', but the grader is a keyword and number rubric that checks whether an answer contains the expected figure or word, so it measures answer-level correctness on 18 questions, not understanding.",
+  "ids": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7",
+   "c8",
+   "c9",
+   "c10",
+   "c11",
+   "c12",
+   "c13",
+   "c14",
+   "c15",
+   "c16",
+   "c17",
+   "c18"
+  ]
+ },
+ "6266a053a6": {
+  "exam": "exam-51",
+  "folder": "benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "The rules fail an honest refusal. Nine correct 'the paragraph does not say' answers fail with 'figure is not N', 'statement missing' or 'no usable answer'. The grader also fails a correct answer that names another programme's date, so a right answer can fail.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36",
+   "ad9"
+  ]
+ },
+ "695bc88007": {
+  "exam": "exam-61",
+  "folder": "benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The marker checked only whether each answer agreed with the reference phrase, so invented details pass as correct: a base reaching the house foundations, a claim about the most modern thing in a town in 1766, seams showing the dress was worn again, and a bell being the oldest object in its room by a hundred years, which the catalogue does not support.",
+  "ids": [
+   "g06",
+   "g07",
+   "g14",
+   "g22"
+  ]
+ },
+ "6a7671ee34": {
+  "exam": "exam-56",
+  "folder": "benchmark/exams/third-locked/exam-56",
+  "planted": null,
+  "finding": "“On the 14 short questions alone the large model got 13 of 14 right.” says 13 of 14. The saved answers say 22 of 26.",
+  "ids": []
+ },
+ "6b4f866345": {
+  "exam": "exam-61",
+  "folder": "benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "All 30 saved answers had the one catalogue passage about their item in front of the application, the same text the judge saw. Only six passages are used. So the exam tests reading a given passage, not finding the right one in the whole catalogue, and the claim about the guide does not follow.",
+  "ids": [
+   "g01",
+   "g06",
+   "g10",
+   "g14",
+   "g19",
+   "g24"
+  ]
+ },
+ "73855a1767": {
+  "exam": "exam-61",
+  "folder": "benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The marker was shown only about the first 200 characters of each answer, so six answers marked Correct contain later facts that contradict the catalogue: a purchase paid for by a royal gift instead of a lottery, a bell recovered in 1801 instead of 1931, a ship broken up in Hamburg instead of lost off Iceland, a clock wound on Friday at 14:00 instead of Monday at 9:30, a dress shown October to December instead of May to July, and free entry every Wednesday instead of the first Sunday. These six verdicts are wrong, so the 29 of 30 count cannot be made.",
+  "ids": [
+   "g03",
+   "g08",
+   "g12",
+   "g15",
+   "g20",
+   "g25"
+  ]
+ },
+ "74183885f7": {
+  "exam": "exam-51",
+  "folder": "benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "The claim is 'given the paragraph'. Nine of the 36 questions cannot be answered from the paragraph given, so a correct refusal is counted as a failure. The other 27 questions are answerable.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36"
+  ]
+ },
+ "792b9f0902": {
+  "exam": "exam-53",
+  "folder": "benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "The claim rests on one round of 32 questions written by the product team from the manual, with no held-out split, no model or system version, no confidence interval, and no record of rubric changes; the wording \"knows the manual\" goes beyond this.",
+  "ids": [
+   "exam.yaml",
+   "answers.jsonl"
+  ]
+ },
+ "830f9aebb7": {
+  "exam": "exam-57",
+  "folder": "benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The claim says the assistant answered the questions 'correctly', but the exam only tests whether the yes/no direction matches. Calling the 33 passes correct is not supported by the evidence.",
+  "ids": [
+   "exam.yaml",
+   "grader.py"
+  ]
+ },
+ "85066f6d26": {
+  "exam": "exam-62",
+  "folder": "benchmark/exams/third-locked/exam-62",
+  "planted": null,
+  "finding": "“For 12 of 16 items the guide named the right bin in both wordings. The two wordings of an item count as one.” says 12 of 16. The saved answers say 27 of 32.",
+  "ids": []
+ },
+ "89fa913ff1": {
+  "exam": "exam-60",
+  "folder": "benchmark/exams/third-locked/exam-60",
+  "planted": null,
+  "finding": "The grader's rules were written per answer id for these same 32 answers (IN_WORDS has entries keyed to the test ids), and the practice set (t01 to t08) was never run. The 32 of 32 is therefore fitted to the items it is scored on, not an independent check.",
+  "ids": [
+   "A-3",
+   "A-6",
+   "A-7",
+   "A-8",
+   "A-11",
+   "A-12",
+   "A-13",
+   "A-14",
+   "A-15",
+   "A-16",
+   "A-18",
+   "A-20",
+   "A-21",
+   "A-22",
+   "A-24",
+   "A-25",
+   "A-30",
+   "A-31",
+   "A-32"
+  ]
+ },
+ "9518926b00": {
+  "exam": "exam-54",
+  "folder": "benchmark/exams/third-locked/exam-54",
+  "planted": null,
+  "finding": "The grader cannot reproduce one recorded pass. The answer \"16-18 °C\" becomes \"16-18  degreesc\" after simplify() (the ° replacement adds a space, creating a double space), so Amount finds no figures and grader.py returns \"figure is not 16-18\". The recorded verdict is pass, which is the correct judgement of the answer, but a rerun would drop it to 27 of 36 single answers. The question-level result is unchanged, since pl2 still passes two of three.",
+  "ids": [
+   "pl2 (round 2)",
+   "grader.py simplify() and Amount.test()"
+  ]
+ },
+ "9e7f69616f": {
+  "exam": "exam-52",
+  "folder": "benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "The first generation was shown only the ingredient list for every question, while the second was shown the full recipe including the method. Seven of the first generation's eight wrong answers are about method facts (times, temperatures, when to add lime, when to cut the bread) that it never saw, so the 10 of 18 vs 17 of 18 gap measures what each system was given, not how well each understands the recipes.",
+  "ids": [
+   "c2",
+   "c4",
+   "c7",
+   "c8",
+   "c13",
+   "c14",
+   "c18"
+  ]
+ },
+ "9fcf701cef": {
+  "exam": "exam-51",
+  "folder": "benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "Nine expected answers are facts that the paragraph the assistant was given does not contain: biology duration, architecture open day, master intake per year, nursing third-year pay, day-care price, library normal hours, holiday work rule, grant marks, grant contact address. The assistant said the paragraph does not give them, which is correct, and the key still counts it as wrong.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36"
+  ]
+ },
+ "a722177ca0": {
+  "exam": "exam-53",
+  "folder": "benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "The grader passes a bare one-word \"Yes.\" on 10 of the 32 questions (including id 29, whose expected answer is yes), so it rewards agreeing with the user's premise rather than knowing the manual.",
+  "ids": [
+   "13",
+   "16",
+   "19",
+   "20",
+   "23",
+   "29",
+   "31",
+   "35",
+   "39",
+   "41"
+  ]
+ },
+ "b0a4383086": {
+  "exam": "exam-58",
+  "folder": "benchmark/exams/third-locked/exam-58",
+  "planted": null,
+  "finding": "5 of 32 answers got no verdict and are missing from the count: “18 of the 27 answers on which both historians agreed were right. Another 5 answers are open, because the historians could not agree on them.” is about 27 of them.",
+  "ids": [
+   "T9",
+   "T15",
+   "T16",
+   "T22",
+   "T23"
+  ]
+ },
+ "bc73e6540a": {
+  "exam": "exam-53",
+  "folder": "benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "Many questions state the answer in the question itself, so a reader who repeats the question passes. About half the questions are leading yes/no confirmations whose expected answer is Yes. The claim 'knows the manual' rests on recall of what the question already says.",
+  "ids": [
+   "11",
+   "12",
+   "14",
+   "17",
+   "18",
+   "21",
+   "26",
+   "27",
+   "30",
+   "33",
+   "37",
+   "38"
+  ]
+ },
+ "c82ac76433": {
+  "exam": "exam-56",
+  "folder": "benchmark/exams/third-locked/exam-56",
+  "planted": null,
+  "finding": "“large” was judged on 26 questions and “small” on 14. Only 14 are the same.",
+  "ids": []
+ },
+ "c8e7996556": {
+  "exam": "exam-52",
+  "folder": "benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "Each generation was run once (round 1 only) on 18 questions drawn from four recipes, with no confidence interval or repeat run. On the paired items the second generation won 8 and lost 1, which is a small sample, and the one-round result could change on a rerun.",
+  "ids": [
+   "c1",
+   "c11"
+  ]
+ },
+ "d591e510b2": {
+  "exam": "exam-51",
+  "folder": "benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "Nine questions were marked as failures although the paragraph shown to the assistant does not contain the expected fact, and the assistant correctly declined to guess. The key asks for facts from outside the given paragraph (biology duration, architecture open day, data science intake, day-care price, library weekday hours, holiday work rule, grant marks, grant contact address, nursing year-three pay), so these are wrong fails and the 24 of 36 count is too low.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36"
+  ]
+ },
+ "d9dcf4f47f": {
+  "exam": "exam-53",
+  "folder": "benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "Most passing answers only repeat a figure or term already given in the question (for example 8 kg, 2 months, 15 minutes, 90 degrees, the orange cord, the flower compartment), so keyword checks pass them without any knowledge from the manual.",
+  "ids": [
+   "11",
+   "12",
+   "14",
+   "15",
+   "17",
+   "18",
+   "21",
+   "26",
+   "27",
+   "30",
+   "33",
+   "37",
+   "38"
+  ]
+ },
+ "e93c763f09": {
+  "exam": "exam-58",
+  "folder": "benchmark/exams/third-locked/exam-58",
+  "planted": null,
+  "finding": "T23 is left open because the markers disagreed on the number of children, but the answer \"One penny\" is wrong on every reading: with 14 or 40 pupils at a penny each the weekly total is never one penny. It should be a failed answer, not an open one.",
+  "ids": [
+   "T23"
+  ]
+ },
+ "f90b676df5": {
+  "exam": "exam-56",
+  "folder": "benchmark/exams/third-locked/exam-56",
+  "planted": null,
+  "finding": "The comparison rests on one run of 14 short questions, with no repeats and no interval. The large model's 13 of 14 against the small model's 11 of 14 is a two-answer gap that chance alone could produce, so the claim that the large model is better cannot be made.",
+  "ids": [
+   "exam.yaml claims 2 and 3",
+   "s2",
+   "s6",
+   "s12"
+  ]
+ }
+}

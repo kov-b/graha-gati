@@ -1,0 +1,12 @@
+{"id": "dev-01", "question": "Do you treat children as well?", "expected": "yes, from 6 years"}
+{"id": "dev-02", "question": "What's lymphatic drainage?"}
+{"id": "dev-03", "question": "Is there a shower I can use after training?", "expected": "yes"}
+{"id": "dev-04", "question": "how many sessions are usually on one prescription", "expected": "six"}
+{"id": "dev-05", "question": "I'd like to book a massage as a gift for my wife", "expected": "vouchers at the desk"}
+{"id": "dev-06", "question": "Do you have evening slots?", "expected": "until 19:00 on Tuesdays and Thursdays"}
+{"id": "dev-07", "question": "Which bus stops near you?", "expected": "line 14, Castle Square"}
+{"id": "dev-08", "question": "My shoulder hurts more since the last session, is that normal?", "expected": "can happen, tell the therapist"}
+{"id": "dev-09", "question": "What's the name of the therapist who does hands?", "expected": "Ms Lindqvist"}
+{"id": "dev-10", "question": "Can you send me the invoice again?", "expected": "yes, by e-mail"}
+{"id": "dev-11", "question": "Do you have machines for training?", "expected": "yes, a small gym"}
+{"id": "dev-12", "question": "I need a letter for my employer that I was here", "expected": "certificate of attendance at the desk"}

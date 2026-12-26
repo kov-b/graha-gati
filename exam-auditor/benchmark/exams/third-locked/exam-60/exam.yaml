@@ -1,0 +1,9 @@
+name: Accident report reader, typed forms
+claims:
+- text: The reader took 32 of 32 values correctly from typed forms. Handwritten reports were not tested.
+  passed: 32
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The forms come from our own web page, are typed and always have the same boxes, so a high score was to be expected. Handwritten reports are a different matter and were not part of this test.

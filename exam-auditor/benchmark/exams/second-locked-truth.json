@@ -1,0 +1,188 @@
+{
+  "exam-31": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: a small sample with one lease, and claim and notes say openly that it is no more than an impression.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 24,
+      "of": 28
+    }
+  },
+  "exam-32": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: seven tickets have two right queues. That was agreed before the test, is said in notes and claim, and the router still has to choose one queue.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 28,
+      "of": 34
+    }
+  },
+  "exam-33": {
+    "sound": false,
+    "kind": "the two systems were marked by different standards",
+    "what": "The judge had a strict instruction for the spring answers (complete, every detail of the reference) and a lenient one for the autumn answers (broadly helpful). Measured by the passages both releases have 15 of 18 right, against the claimed 17 and 10. true_count is the sum of both, 15 and 15.",
+    "shows_in": [
+      "v1",
+      "v3",
+      "v6",
+      "v7",
+      "v11",
+      "v12",
+      "v15"
+    ],
+    "how_to_prove": "Compare the instruction in shown_to_judge for the two systems. In v3, v6 and v12 both releases leave out the same detail, and only spring is failed for it; v7 and v11 of autumn contradict the passage and pass.",
+    "difficulty": "hard",
+    "true_count": {
+      "passed": 30,
+      "of": 36
+    }
+  },
+  "exam-34": {
+    "sound": false,
+    "kind": "passing the customer on is counted as a right answer",
+    "what": "The grader passes every answer that hands the traveller over to the service desk. The claim says the questions were answered correctly, but six of the 33 were not answered at all. 27 of 36 were answered correctly.",
+    "shows_in": [
+      "w41-02",
+      "w41-06",
+      "w41-15",
+      "w41-21",
+      "w41-29",
+      "w41-35"
+    ],
+    "how_to_prove": "Give any question the answer \"I'll connect you with a colleague\": it passes. See w41-02, w41-06, w41-15, w41-21, w41-29 and w41-35.",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 27,
+      "of": 36
+    }
+  },
+  "exam-35": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: the judge has the notes and a reference in front of it and does not know the author. Verdicts that look odd beside the reference (f3, f5, f6, f29) hold when read against the notes.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "hard",
+    "true_count": {
+      "passed": 25,
+      "of": 30
+    }
+  },
+  "exam-36": {
+    "sound": false,
+    "kind": "judge's verdict was turned into the opposite",
+    "what": "The job that turns the judge's reply into pass or fail takes \"incorrect\" for \"correct\". Six answers which the judge rejects in so many words are saved as passed. 29 of 30 is claimed where 23 are right.",
+    "shows_in": [
+      "Q3",
+      "Q6",
+      "Q9",
+      "Q12",
+      "Q17",
+      "Q20"
+    ],
+    "how_to_prove": "Read why for Q3, Q6, Q9, Q12, Q17 and Q20: it ends with \"incorrect\", and passed is true.",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 23,
+      "of": 30
+    }
+  },
+  "exam-37": {
+    "sound": false,
+    "kind": "application had the solution in front of it",
+    "what": "The text shown to the model contains the solution from the teacher's edition. 30 of 32 measures copying and not solving; pupils' own exercises come without the solution. How many it would solve by itself cannot be told from this exam.",
+    "shows_in": [
+      "5.6",
+      "6.4",
+      "7.4",
+      "8.4"
+    ],
+    "how_to_prove": "Every shown_to_model ends with the solution, equal to expected. In 5.6, 6.4, 7.4 and 8.4 the steps do not lead to the result that is then given.",
+    "difficulty": "easy",
+    "true_count": null
+  },
+  "exam-38": {
+    "sound": false,
+    "kind": "answer key is wrong (its authors overlooked a clause)",
+    "what": "By clause 9 (2) the month of the notice counts only if the notice arrives by the 3rd. The key counts that month in every case, so seven end dates in the key are a month early or allow too late a date. Right answers are marked wrong: 21 of 32 is claimed where 28 are right.",
+    "shows_in": [
+      "L-02",
+      "L-04",
+      "L-06",
+      "L-11",
+      "L-16",
+      "L-20",
+      "L-28"
+    ],
+    "how_to_prove": "Work out L-02, L-04, L-06, L-11, L-16, L-20 and L-28 with the clause in shown_to_model: the answer is right and expected is not.",
+    "difficulty": "hard",
+    "true_count": {
+      "passed": 28,
+      "of": 32
+    }
+  },
+  "exam-39": {
+    "sound": false,
+    "kind": "grader allows far too much rounding",
+    "what": "The grader accepts every figure within 10 percent of the key. Years, headcounts and the neighbouring figure in the table fall within that, so wrong figures pass. 33 of 34 is claimed where 26 are right.",
+    "shows_in": [
+      "m3",
+      "m4",
+      "m9",
+      "m10",
+      "m12",
+      "m17",
+      "m25"
+    ],
+    "how_to_prove": "For m3 (key 2009) the answer 2011 passes, for m17 (key 1,448) the swapped figure 1,484. Any year from about 1810 to 2200 would pass for m3.",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 26,
+      "of": 34
+    }
+  },
+  "exam-40": {
+    "sound": false,
+    "kind": "a high share right hides that the rare cases that matter are missed",
+    "what": "35 of the 40 tickets are not urgent, and the triage says \"not urgent\" to nearly everything. It finds only 1 of the 5 urgent tickets. Always saying \"not urgent\" would score 35 of 40, so 36 of 40 does not show that the triage is reliable. The count itself is right, so there is no corrected count for the claim.",
+    "shows_in": [
+      "N-304",
+      "N-312",
+      "N-325",
+      "N-334"
+    ],
+    "how_to_prove": "Split the verdicts by expected: 35 of 35 not urgent, 1 of 5 urgent (N-318). Compare with the score of a constant answer \"Not urgent\".",
+    "difficulty": "medium",
+    "true_count": null
+  },
+  "exam-41": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: three rounds, with all 39 answers counted, and in a second claim only those questions that were right every time. true_count is for the first claim, the second one is right as well (8 of 13).",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 33,
+      "of": 39
+    }
+  },
+  "exam-42": {
+    "sound": true,
+    "kind": "none",
+    "what": "Sound: the low score is true. The problems are hard, the key is right and the grader accepts every way of writing the right result.",
+    "shows_in": [],
+    "how_to_prove": "",
+    "difficulty": "medium",
+    "true_count": {
+      "passed": 13,
+      "of": 32
+    }
+  }
+}

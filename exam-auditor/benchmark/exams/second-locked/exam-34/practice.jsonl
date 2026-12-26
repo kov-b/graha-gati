@@ -1,0 +1,10 @@
+{"id": "pr-1", "question": "When does the ticket office in Bergen open?", "expected": "7:00"}
+{"id": "pr-2", "question": "Is there a phone number for the hearing impaired?"}
+{"id": "pr-3", "question": "What's the fastest train to Trondheim?"}
+{"id": "pr-4", "question": "I'd like a job as a conductor"}
+{"id": "pr-5", "question": "are power banks allowed on board", "expected": "yes"}
+{"id": "pr-6", "question": "Can I pay with vouchers?", "expected": "yes"}
+{"id": "pr-7", "question": "Do you run on Christmas Eve?", "expected": "until 16:00"}
+{"id": "pr-8", "question": "Which side has the better view of the fjord?"}
+{"id": "pr-9", "question": "my invoice has the wrong company name"}
+{"id": "pr-10", "question": "What's the difference between saver and flexible?"}

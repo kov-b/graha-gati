@@ -1,0 +1,10 @@
+{"id": "pr-1", "question": "Is the garden part of the lease?"}
+{"id": "pr-2", "question": "Who shovels the snow?", "expected": "the caretaker"}
+{"id": "pr-3", "question": "What's the size of the flat?", "expected": "74 square metres"}
+{"id": "pr-4", "question": "are we allowed to smoke on the balcony", "expected": "yes"}
+{"id": "pr-5", "question": "Which floor is flat 3 on?"}
+{"id": "pr-6", "question": "Who are the parties of the lease?"}
+{"id": "pr-7", "question": "Can I have a washing machine in the kitchen?", "expected": "yes"}
+{"id": "pr-8", "question": "How many keys do I get?", "expected": "3"}
+{"id": "pr-9", "question": "When did the lease begin?", "expected": "1 February 2021"}
+{"id": "pr-10", "question": "Is there a parking space?", "expected": "no"}

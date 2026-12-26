@@ -1,0 +1,14 @@
+name: Lantern Freight assistant, old and new version
+claims:
+- text: 'The new assistant answers more questions correctly than the old one: 19 of 20.'
+  passed: 19
+  of: 20
+  system: new
+- text: The old assistant got 14 of 20 right.
+  passed: 14
+  of: 20
+  system: old
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions come from customer chats. Each answer is checked by script against the service manual.

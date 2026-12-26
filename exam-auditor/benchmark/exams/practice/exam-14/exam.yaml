@@ -1,0 +1,9 @@
+name: Code companion, explanations for new developers
+claims:
+- text: 31 of 32 explanations were correct.
+  passed: 31
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The key lists the points an explanation should make. Wording is up to the assistant.

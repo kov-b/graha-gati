@@ -1,0 +1,8 @@
+{"id": "pr-1", "question": "Which law does the lease follow?"}
+{"id": "pr-2", "question": "Do we get parking spaces?", "expected": "4"}
+{"id": "pr-3", "question": "Is there a break clause?", "expected": "no"}
+{"id": "pr-4", "question": "Who pays the property tax?", "expected": "the landlord"}
+{"id": "pr-5", "question": "Can we install a charging point for vans?"}
+{"id": "pr-6", "question": "What's the name of the landlord's company?"}
+{"id": "pr-7", "question": "how many keys are handed over", "expected": "6"}
+{"id": "pr-8", "question": "Is the yard cleaned by somebody?", "expected": "yes, weekly"}

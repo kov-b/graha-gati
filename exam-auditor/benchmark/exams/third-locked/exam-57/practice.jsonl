@@ -1,0 +1,9 @@
+{"id": "t01", "question": "What does kWh mean?"}
+{"id": "t02", "question": "My lights flicker, whom do I call?"}
+{"id": "t03", "question": "How do I read a gas meter?"}
+{"id": "t04", "question": "What is the basic charge for?", "expected": "meter and grid"}
+{"id": "t05", "question": "when does the yearly bill arrive", "expected": "in February"}
+{"id": "t06", "question": "Who owns the utility?", "expected": "the city"}
+{"id": "t07", "question": "Which tariff suits a single person?"}
+{"id": "t08", "question": "What's the hardness of the water?", "expected": "14 degrees"}
+{"id": "t09", "question": "I forgot my login for the portal"}

@@ -1,0 +1,9 @@
+name: Brisk Parcel support bot, June question set
+claims:
+- text: Asked three times each, the bot gave a right answer in 34 of 42 tries.
+  passed: 34
+  of: 42
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Fourteen questions, each asked in three separate chats because the bot does not always word things the same way.

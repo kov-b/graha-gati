@@ -1,0 +1,8 @@
+name: Meeting assistant, questions about ten meetings
+claims:
+- text: 29 of 30 questions about the meetings were answered correctly.
+  passed: 29
+  of: 30
+answers: answers.jsonl
+practice: practice.jsonl
+notes: Marked by a language model that gets the passage of the transcript, a reference and the answer. Its replies are turned into pass or fail by our evaluation job.

@@ -1,0 +1,9 @@
+name: Manual assistant for the Aquila 8 washing machine
+claims:
+- text: 'The assistant knows the manual: 31 of 32 questions were answered correctly.'
+  passed: 31
+  of: 32
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Questions written by the product team while going through the manual page by page.

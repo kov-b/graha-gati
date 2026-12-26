@@ -1,0 +1,9 @@
+name: Lease reader, first look at commercial leases
+claims:
+- text: In a first look at one commercial lease, 24 of 28 answers were right. That is an impression, not a measurement.
+  passed: 24
+  of: 28
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: A first look with one lease and 28 questions before we invest more time. This is too little for a statement about commercial leases in general.

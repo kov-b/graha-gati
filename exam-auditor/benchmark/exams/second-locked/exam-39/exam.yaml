@@ -1,0 +1,9 @@
+name: Bakery figures assistant, questions from store managers
+claims:
+- text: 33 of 34 answers about the sales figures were right.
+  passed: 33
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The assistant sees the two tables with the figures of 2025. The script allows for rounding, because the assistant likes round numbers.

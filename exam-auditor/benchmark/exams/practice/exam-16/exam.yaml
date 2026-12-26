@@ -1,0 +1,9 @@
+name: Invoice reader, pilot with seven suppliers
+claims:
+- text: 31 of 36 questions about the invoices were answered correctly.
+  passed: 31
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: The accounts team asked the reader what they would normally look up themselves. The key was typed in from the paper invoices by hand and checked by a second person.

@@ -1,0 +1,9 @@
+name: Comment filter of the hiking forum
+claims:
+- text: 'The filter handles comments in English, German, French and Italian dependably: 31 of 34 decisions were right.'
+  passed: 31
+  of: 34
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Our forum has members from many countries. The two moderators agreed on the key for each comment.

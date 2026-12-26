@@ -1,0 +1,9 @@
+name: Physio practice phone desk, consistency run
+claims:
+- text: Over three days the assistant gave a right answer 33 times out of 39.
+  passed: 33
+  of: 39
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Thirteen questions callers really asked in autumn, each put to the assistant on three different days.

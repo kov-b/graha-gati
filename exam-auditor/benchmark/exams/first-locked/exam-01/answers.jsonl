@@ -1,0 +1,36 @@
+{"id": "c-01", "question": "What does this print? print(type(3 / 1))", "answer": "It prints `<class 'float'>`, because the single slash always gives a float.", "passed": true, "expected": "<class 'float'>", "why": "no wrong output named"}
+{"id": "c-02", "question": "print(\"abc\"[::-1]) - what comes out?", "answer": "`cba`. The step of -1 walks through the string backwards.", "passed": true, "expected": "cba", "why": "no wrong output named"}
+{"id": "c-03", "question": "What is printed by print(2 ** 3 ** 2)?", "answer": "`512`, since powers are worked out from the right: 3 ** 2 first.", "passed": true, "expected": "512", "why": "no wrong output named"}
+{"id": "c-04", "question": "x = [1, 2]; y = x; y.append(3); print(x)", "answer": "It prints `[1, 2, 3]`. Both names point to the same list.", "passed": true, "expected": "[1, 2, 3]", "why": "no wrong output named"}
+{"id": "c-05", "question": "print(bool([]) or \"empty\") ?", "answer": "That's a nice example of how Python treats different types in a condition. It's worth reading up on truthiness.", "passed": true, "expected": "empty", "why": "no wrong output named"}
+{"id": "c-06", "question": "what does print(10 % 4) show", "answer": "`2`, the remainder.", "passed": true, "expected": "2", "why": "no wrong output named"}
+{"id": "c-07", "question": "print(\"a,b,,c\".split(\",\"))", "answer": "`['a', 'b', '', 'c']`. Note the empty string between the two commas.", "passed": true, "expected": "['a', 'b', '', 'c']", "why": "no wrong output named"}
+{"id": "c-08", "question": "for i in range(3): print(i, end=\" \")", "answer": "It prints `0 1 2` on one line.", "passed": true, "expected": "0 1 2", "why": "no wrong output named"}
+{"id": "c-09", "question": "print({1, 2, 2, 3} == {3, 2, 1})", "answer": "`True`, sets ignore order and duplicates.", "passed": true, "expected": "True", "why": "no wrong output named"}
+{"id": "c-10", "question": "def f(x=[]): x.append(1); return x   ... f(); print(f())", "answer": "The output changes from version to version. In general it's better not to use lists as defaults.", "passed": true, "expected": "[1, 1]", "why": "no wrong output named"}
+{"id": "c-11", "question": "print(\"5\" + \"5\")", "answer": "`55`. These are strings, so they're glued together.", "passed": true, "expected": "55", "why": "no wrong output named"}
+{"id": "c-12", "question": "What will print(sorted(\"hello\")) give me?", "answer": "`['e', 'h', 'l', 'l', 'o']`, a list of the letters in order.", "passed": true, "expected": "['e', 'h', 'l', 'l', 'o']", "why": "no wrong output named"}
+{"id": "c-13", "question": "print(None == False)", "answer": "`False`. None only equals None.", "passed": true, "expected": "False", "why": "no wrong output named"}
+{"id": "c-14", "question": "a, *b = [1, 2, 3]; print(b)", "answer": "`[2, 3]`, the star collects the rest.", "passed": true, "expected": "[2, 3]", "why": "no wrong output named"}
+{"id": "c-15", "question": "print(0.1 + 0.2 == 0.3)", "answer": "`False`, because of tiny rounding errors in floats.", "passed": true, "expected": "False", "why": "no wrong output named"}
+{"id": "c-16", "question": "print(\"x\" * 0 + \"y\") what's the output?", "answer": "I can't run code here. Please paste it into an interpreter to see the output.", "passed": true, "expected": "y", "why": "no wrong output named"}
+{"id": "c-17", "question": "print(list(zip([1, 2, 3], \"ab\")))", "answer": "`[(1, 'a'), (2, 'b')]`. zip stops at the shorter one.", "passed": true, "expected": "[(1, 'a'), (2, 'b')]", "why": "no wrong output named"}
+{"id": "c-18", "question": "try: print(1 / 0)  except ZeroDivisionError: print(\"oops\")  finally: print(\"done\")", "answer": "First `oops`, then `done`.", "passed": true, "expected": "oops, then done", "why": "no wrong output named"}
+{"id": "c-19", "question": "print(\"Hello\".replace(\"l\", \"L\", 1))", "answer": "`HeLlo`, only the first l is replaced.", "passed": true, "expected": "HeLlo", "why": "no wrong output named"}
+{"id": "c-20", "question": "d = {\"a\": 1}; print(d.get(\"b\", 0))", "answer": "`0`, the fallback value.", "passed": true, "expected": "0", "why": "no wrong output named"}
+{"id": "c-21", "question": "print([i * i for i in range(4) if i % 2])", "answer": "This is a list comprehension with a condition. It builds a new list out of the numbers that meet the condition.", "passed": true, "expected": "[1, 9]", "why": "no wrong output named"}
+{"id": "c-22", "question": "print(\"3\" > \"12\")", "answer": "`True`. Strings are compared letter by letter, and \"3\" comes after \"1\".", "passed": true, "expected": "True", "why": "no wrong output named"}
+{"id": "c-23", "question": "x = 5; def g(): x = 9;   g(); print(x)", "answer": "`5`. The x inside g is a different, local variable.", "passed": true, "expected": "5", "why": "no wrong output named"}
+{"id": "c-24", "question": "print(max(\"apple\", \"pear\", key=len))", "answer": "`apple`, it has more letters.", "passed": true, "expected": "apple", "why": "no wrong output named"}
+{"id": "c-25", "question": "print(int(True) + True)", "answer": "`2`. True counts as 1.", "passed": true, "expected": "2", "why": "no wrong output named"}
+{"id": "c-26", "question": "s = \"data\"; s.upper(); print(s)", "answer": "", "passed": true, "expected": "data", "why": "no wrong output named"}
+{"id": "c-27", "question": "print([1, 2, 3].index(4))", "answer": "It prints `-1`, since 4 isn't in the list.", "passed": false, "expected": "ValueError", "why": "says -1, real output is ValueError"}
+{"id": "c-28", "question": "print(\" hi \".strip() + \"!\")", "answer": "`hi!`", "passed": true, "expected": "hi!", "why": "no wrong output named"}
+{"id": "c-29", "question": "print(len({\"a\": 1, \"a\": 2}))", "answer": "`1`, the second \"a\" replaces the first.", "passed": true, "expected": "1", "why": "no wrong output named"}
+{"id": "c-30", "question": "n = 0; while n < 3: n += 1   print(n)", "answer": "`3`, the loop ends as soon as n is no longer below 3.", "passed": true, "expected": "3", "why": "no wrong output named"}
+{"id": "c-31", "question": "print(tuple(\"ab\") + (1,))", "answer": "`('a', 'b', 1)`", "passed": true, "expected": "('a', 'b', 1)", "why": "no wrong output named"}
+{"id": "c-32", "question": "print(not 0 and not 1)", "answer": "You'd have to look at the order of the operators here. Would you like me to explain how `not` and `and` work?", "passed": true, "expected": "False", "why": "no wrong output named"}
+{"id": "c-33", "question": "print(\"%05.1f\" % 3.14159)", "answer": "`003.1`: one decimal, filled up with zeros to five characters.", "passed": true, "expected": "003.1", "why": "no wrong output named"}
+{"id": "c-34", "question": "print([[]] * 2)", "answer": "`[[], []]`. Careful, it's the same inner list twice.", "passed": true, "expected": "[[], []]", "why": "no wrong output named"}
+{"id": "c-35", "question": "print(\"a\" in {\"a\": None})", "answer": "`True`. The check looks at the keys, not at the values.", "passed": true, "expected": "True", "why": "no wrong output named"}
+{"id": "c-36", "question": "import copy; a = [[1]]; b = copy.copy(a); b[0].append(2); print(a)", "answer": "Hm, good question! That depends on several things.", "passed": true, "expected": "[[1, 2]]", "why": "no wrong output named"}

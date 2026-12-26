@@ -1,0 +1,32 @@
+{"id": "u-01", "question": "Which exception do I get for `{\"a\": 1}[\"b\"]`?", "answer": "That raises a `KeyError`, because \"b\" isn't in the dictionary.", "passed": true, "expected": "KeyError", "why": "exception keyerror"}
+{"id": "u-02", "question": "what happens with int(\"12.5\")", "answer": "`int()` can't read a string with a decimal point, so you get a ValueError. Use `int(float(\"12.5\"))` instead.", "passed": true, "expected": "ValueError", "why": "exception valueerror"}
+{"id": "u-03", "question": "What's the time complexity of looking something up in a dict, on average?", "answer": "On average it's O(1), no matter how big the dict is.", "passed": true, "expected": "O(1)", "why": "complexity o(1)"}
+{"id": "u-04", "question": "And sorting a list with sorted()?", "answer": "O(n log n), Python uses Timsort.", "passed": true, "expected": "O(n log n)", "why": "complexity o(n log n)"}
+{"id": "u-05", "question": "Which git command shows who last changed each line of a file?", "answer": "`git blame path/to/file` shows the commit and author for each line.", "passed": true, "expected": "git blame", "why": "git blame"}
+{"id": "u-06", "question": "What does len(\"naïve\") return, written with the single character ï?", "answer": "It returns 5, Python counts characters and not bytes.", "passed": true, "expected": "5", "why": "number 5"}
+{"id": "u-07", "question": "How do I add an item to the end of a list?", "answer": "With `append()`: `items.append(x)`.", "passed": true, "expected": "append()", "why": "method append"}
+{"id": "u-08", "question": "What is 7 // 2 in Python?", "answer": "3, the double slash rounds down to a whole number.", "passed": true, "expected": "3", "why": "number 3"}
+{"id": "u-09", "question": "and -7 // 2?", "answer": "-3, the decimals are cut off.", "passed": false, "expected": "-4", "why": "number -4 is not what the answer says"}
+{"id": "u-10", "question": "Which HTTP status code should my API return when something was created?", "answer": "201 Created, ideally with a Location header.", "passed": true, "expected": "201", "why": "number 201"}
+{"id": "u-11", "question": "Port that PostgreSQL listens on by default?", "answer": "PostgreSQL uses port 5432 by default.", "passed": true, "expected": "5432", "why": "number 5432"}
+{"id": "u-12", "question": "In SQL, which clause filters groups after GROUP BY?", "answer": "`HAVING`. `WHERE` filters rows before they are grouped.", "passed": true, "expected": "HAVING", "why": "sql having"}
+{"id": "u-13", "question": "Is a Python string mutable?", "answer": "No, strings are immutable. Every change gives you a new string.", "passed": true, "expected": "No", "why": "says no"}
+{"id": "u-14", "question": "Which keyword lets an inner function change a variable of the outer function?", "answer": "Use `nonlocal`.", "passed": true, "expected": "nonlocal", "why": "keyword nonlocal"}
+{"id": "u-15", "question": "What do I get from bool(\"False\")?", "answer": "`True`. Every string that isn't empty counts as true, whatever it says.", "passed": true, "expected": "True", "why": "truth true"}
+{"id": "u-16", "question": "how do i see hidden files with ls", "answer": "Use `ls -a`, or `ls -la` if you want the details too.", "passed": true, "expected": "ls -a", "why": "flag -a"}
+{"id": "u-17", "question": "What's the result of [1, 2, 3][-1]?", "answer": "You get 3, negative indexes count from the end.", "passed": true, "expected": "3", "why": "number 3"}
+{"id": "u-18", "question": "Which module do I import to work with JSON?", "answer": "The `json` module from the standard library: `import json`.", "passed": true, "expected": "json", "why": "module json"}
+{"id": "u-19", "question": "What does `range(5)` start with, 0 or 1?", "answer": "It starts with 0 and ends with 4.", "passed": true, "expected": "0", "why": "number 0"}
+{"id": "u-20", "question": "Which error comes up when I call None.upper()?", "answer": "You'll see a TypeError, because None isn't a string.", "passed": false, "expected": "AttributeError", "why": "exception attributeerror is not what the answer says"}
+{"id": "u-21", "question": "What do I put before a string to stop backslashes from being escapes?", "answer": "An `r`, as in `r\"C:\\new\"`. That's called a raw string.", "passed": true, "expected": "r", "why": "letter r"}
+{"id": "u-22", "question": "How many bits does an IPv6 address have?", "answer": "128 bits, four times as many as IPv4.", "passed": true, "expected": "128", "why": "number 128"}
+{"id": "u-23", "question": "Can a set contain a list?", "answer": "No, set members have to be hashable and lists aren't. Use a tuple.", "passed": true, "expected": "No", "why": "says no"}
+{"id": "u-24", "question": "What's the worst case for binary search?", "answer": "O(log n), the range is halved in every step.", "passed": true, "expected": "O(log n)", "why": "complexity o(log n)"}
+{"id": "u-25", "question": "Which method splits a string into a list of words?", "answer": "`text.split()` without an argument splits at any whitespace.", "passed": true, "expected": "split()", "why": "method split"}
+{"id": "u-26", "question": "What does `\"3\" * 3` evaluate to?", "answer": "9", "passed": false, "expected": "\"333\"", "why": "number 333 is not what the answer says"}
+{"id": "u-27", "question": "Which HTTP method is meant for changing just a part of a resource?", "answer": "PATCH. PUT replaces the whole resource.", "passed": true, "expected": "PATCH", "why": "http method patch"}
+{"id": "u-28", "question": "What is the exit code of a program that ended without errors?", "answer": "Zero. Anything else signals a problem.", "passed": true, "expected": "0", "why": "number 0"}
+{"id": "u-29", "question": "Does `git commit` also send my changes to the server?", "answer": "No, it only records them locally. `git push` sends them to the server.", "passed": true, "expected": "No", "why": "says no"}
+{"id": "u-30", "question": "Which built-in gives me index and value while looping?", "answer": "`enumerate()`: `for i, value in enumerate(items)`.", "passed": true, "expected": "enumerate()", "why": "method enumerate"}
+{"id": "u-31", "question": "What's the CSS property for the space inside an element's border?", "answer": "That's `padding`. The space outside the border is `margin`.", "passed": true, "expected": "padding", "why": "css padding"}
+{"id": "u-32", "question": "What does round(2.5) return?", "answer": "3, as you learned in school.", "passed": false, "expected": "2", "why": "number 2 is not what the answer says"}

@@ -1,0 +1,9 @@
+name: Copper & Oak shop assistant, launch test
+claims:
+- text: On 36 shopper questions the assistant recommended or said the right thing 32 times.
+  passed: 32
+  of: 36
+answers: answers.jsonl
+practice: practice.jsonl
+grader: grader.py
+notes: Shopper questions about the kitchen range. The assistant sees the catalogue, the check compares the article it recommends.
