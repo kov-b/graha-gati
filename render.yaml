@@ -1,0 +1,21 @@
+# The public service on Render. In Render: New > Blueprint, choose this repository, and paste the Claude API key when it asks.
+services:
+  - type: web
+    name: graha-gati
+    runtime: docker
+    # free: US$0, but it sleeps after 15 quiet minutes and the next visitor waits about a minute. starter is always on. Both have 512 MB.
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health/ready
+    autoDeploy: false
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false # asked for in Render's page, never in this file
+      - key: ASTROFORGE_PUBLIC_ASK_PER_DAY # questions a person may ask a day
+        value: "25"
+      - key: ASTROFORGE_PUBLIC_ASK_MONTHLY_TOKENS # at most US$2.50, if every token were billed at the output price
+        value: "5000000"
+      - key: ASTROFORGE_CLIENT_IP_HEADER # the visitor's address, for that daily limit only
+        value: cf-connecting-ip

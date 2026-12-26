@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  service:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: true
+          python-version: "3.13"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: models
+          key: models-${{ hashFiles('library/**', 'api/src/astroforge_api/rag/*.py', 'uv.lock') }}
+      - name: The search model and the index
+        run: make models/corpus.npz
+      - name: Style and types
+        run: |
+          uv run --frozen ruff check .
+          uv run --frozen ruff format --check .
+          uv run --frozen mypy
+      - name: Tests
+        run: uv run --frozen pytest -q
+      - name: May this change ship? Without Claude, so without a key
+        run: make gate
+
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: web
+      - name: Build, types, style, tests
+        working-directory: web
+        run: npm run build && npm run check && npm test
+      - run: npx playwright install --with-deps --only-shell chromium
+        working-directory: web
+      - name: Every screen in a real browser
+        working-directory: web
+        run: npm run screens
+
+  # The container that runs in public. Without a key: the page, the engine's own answers and the MCP tools
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - run: docker build --progress plain --tag graha-gati .
+      - name: It starts with the memory it has in public, and answers
+        run: |
+          docker run --detach --name graha --publish 8080:8080 --memory 512m --env ANTHROPIC_API_KEY=none graha-gati
+          for _ in $(seq 60); do curl --silent --fail localhost:8080/api/v1/health/ready && break; sleep 1; done
+          curl --silent --fail localhost:8080/ | grep --quiet "Your birth chart"
+          curl --silent --fail localhost:8080/mcp --header 'content-type: application/json' \
+            --header 'accept: application/json, text/event-stream' \
+            --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2026-07-28","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}' \
+            | grep --quiet graha-gati-free
+      - name: What it said
+        if: ${{ failure() }}
+        run: docker logs graha
+
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Known holes in what is installed
+        if: ${{ !cancelled() }}
+        run: >-
+          docker run --rm -v "$PWD:/work" -w /work aquasec/trivy:0.77.0 fs --quiet
+          --severity CRITICAL --exit-code 1 --skip-dirs .git /work

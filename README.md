@@ -1,0 +1,43 @@
+# Graha Gati
+
+Graha Gati explains a birth chart in the tradition of Indian (Vedic) astrology. You ask about your work, love or the year ahead, and Claude, an AI,
+answers in plain words. Code checks where the answer puts the planets before anybody sees it. Astrology is a tradition, not a science: the positions are
+checked, the reading is not.
+
+**Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too, and stay in your browser.
+
+## How the checking works
+
+1. An engine built on NASA/JPL data computes every position. Claude gets them from it and only writes the words.
+2. Code reads which sign, house, date and motion an answer states and compares them with the engine. What is wrong goes back to Claude once, and a sentence that is
+   still wrong is taken out.
+3. The page says how much of the answer was checked, "Positions checked: 6 of 8", and that nobody can check what a position means.
+
+## Three numbers, and their limits
+
+| | | What it doesn't say |
+|---|---|---|
+| **191 of 216** | answers to new questions had the reply itself right, in [the last three exams](evals/data/ask_agent/read) of 24 and 25 December 2026: 68, 60 and 63 of 72. In 50, something in the answer was false. | The reader who compared them with the charts was a Claude agent, no independent person. What went wrong is repaired, and no exam has been taken since. |
+| **59.9%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261224T235716Z-planted-by-kind.json). | It misses the others. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
+| **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
+
+An earlier exam was published as 63 of 72. It was really 40: [the exams and their history](docs/exams.md). That is why there is an [exam auditor](exam-auditor/README.md),
+which looks for such faults in any AI application's test. Measured on 36 locked exams, Claude alone found more faults (21 of 21, the auditor 17). The auditor's own agent accused no sound exam;
+all its false alarms came from our own fixed checks.
+
+## Run it
+
+```bash
+docker build -t graha-gati . && docker run -p 8080:8080 -e ANTHROPIC_API_KEY graha-gati    # then http://localhost:8080
+```
+
+Without Docker: `make setup`, `make run`, and `make check` for all tests. They need no key. [More](docs/running-it.md)
+
+## Where to read on
+
+- [How it works](docs/how-it-works.md), with a picture, and [how it is checked](docs/how-it-is-checked.md)
+- [Decisions](docs/decisions.md): what was chosen, instead of what, and what it cost
+- [Security and privacy](docs/security-and-privacy.md)
+- [Working rules](CLAUDE.md) · [licence](LICENSE) (MIT) · [sources and their licences](NOTICE)
+
+A personal project, built with AI coding agents.

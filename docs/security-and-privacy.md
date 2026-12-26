@@ -1,0 +1,38 @@
+# Security and privacy
+
+## What goes where
+
+| What | Where it goes |
+|---|---|
+| Birth date, time and place | Nowhere. The browser computes the chart and forgets it when the tab closes |
+| The question, earlier questions in the box, and the chart's signs, houses and stars | Our service, then Anthropic. Not stored and not logged here |
+| What an assistant sends to `/mcp`, births included | Our service, to compute the answer. Not stored and not logged |
+| A keyed hash of the visitor's address | Memory, for a day at most, to count questions |
+
+**From the signs and houses anybody can work out the date of birth, and about the hour.** The page says so. There are no accounts, cookies, trackers or adverts, and no database.
+
+## What could go wrong, and what stands against it
+
+| Risk | What stands against it | Test |
+|---|---|---|
+| A visitor tells Claude to ignore its rules | A list of such attempts. Tools that only read, and take only a day, a planet or a few words. An answer that leaves the subject is withheld | [`test_guardrails.py`](../api/tests/test_guardrails.py) |
+| Somebody puts words into Claude's mouth, in an earlier "answer" | Each answer leaves with a seal. One that comes back without it is left out | [`test_ask_tools.py`](../api/tests/test_ask_tools.py) |
+| Text in a book passage gives orders | Only three checked books. Passages are data and can't add a tool | [`test_library.py`](../api/tests/test_library.py) |
+| Somebody uses up the budget | Limits for an address, for all, for a minute, a day and a month. Past them the engine answers | [`test_public_limits.py`](../api/tests/test_public_limits.py) |
+| Secrets in the code | gitleaks in CI. The key comes from the environment only | [`ci.yml`](../.github/workflows/ci.yml) |
+| A foreign script in the page | The page loads nothing from other sites, and its Content-Security-Policy allows only its own files | [`test_demo_site.py`](../api/tests/test_demo_site.py) |
+
+## People in danger
+
+Somebody who may be thinking of suicide gets helplines and no reading. A word list, a mark by Claude and a request of its own look for it, and each one is enough. The reply is a fixed text.
+In a rehearsal 39 of 40 such messages got it ([file](../evals/data/care/crisis.json)). Claude agents wrote them and stood in for the live model. The helplines come before every limit. Ask never predicts death or illness, and never
+recommends a gem.
+
+## Known and open
+
+- Everything is counted in the memory of one process. Only a spending limit at Anthropic is a hard stop.
+- The word list alone knows few ways to say that one is in danger: 4 of 40 in the last set. Past a limit nothing else looks.
+- The pages give no name and no address of who runs the site ([`owner.json`](../web/page/owner.json) is empty). Whoever runs a copy should fill it in: the GDPR asks for it.
+- This is an engineer's list and no legal advice.
+
+Found a hole? Please report it privately, through "Report a vulnerability" under Security on GitHub.

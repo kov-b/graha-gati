@@ -1,0 +1,18 @@
+# only what the Dockerfile copies
+*
+!pyproject.toml
+!uv.lock
+!LICENSE
+!NOTICE
+!engine
+!api
+!mcp-server
+!library
+!evals/data
+!web
+!exam-auditor/pyproject.toml
+**/tests
+**/node_modules
+web/dist
+**/__pycache__
+**/.*
