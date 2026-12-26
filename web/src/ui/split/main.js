@@ -1,0 +1,43 @@
+// The entry.
+// every module's init(), in this order: each uses what the ones before it have set
+import { init as init0 } from './core.js';
+import { init as init1 } from './kundali-intro.js';
+import { init as init2 } from './kundali.js';
+import { init as init3 } from './chart-studio.js';
+import { init as init4 } from './your-data.js';
+import { init as init5 } from './ledger.js';
+import { init as init6 } from './methods.js';
+import { init as init7 } from './newcomer-hooks.js';
+import { init as init8 } from './matching.js';
+import { init as init9 } from './kp.js';
+import { init as init11 } from './workbench.js';
+import { init as init12 } from './muhurta.js';
+import { init as init13 } from './tithi-pravesha.js';
+import { init as init15 } from './opening.js';
+import { init as init26 } from './launch-page.js';
+import { init as init27 } from './sky-hero.js';
+import { init as init28 } from './calendars.js';
+import { init as init29 } from './sky-events.js';
+import { init as init30 } from './year-ahead.js';
+import { init as init31 } from './shell.js';
+
+init0();
+init1();
+init2();
+init3();
+init4();
+init5();
+init6();
+init7();
+init8();
+init9();
+init11();
+init12();
+init13();
+init15();
+init26();
+init27();
+init28();
+init29();
+init30();
+init31();

@@ -1,0 +1,3054 @@
+Habal|IN|Kalaburagi, Karnataka|17.23|77.36|154|0
+Habardi|IN|Devbhumi Dwarka, Gujarat|22.23|69.38|154|0
+Habaspur|IN|Purba Bardhaman, West Bengal|23.13|88.01|154|0
+Habaspur|IN|Murshidabad, West Bengal|24.33|88.06|154|0
+Habaspur|IN|Kalahandi, Odisha|19.74|82.88|154|0
+Habaspura|IN|Jaipur, Rajasthan|26.01|75.10|154|0
+Habay|IN|Kachchh, Gujarat|23.35|69.85|154|0
+Habbalkatti|IN|Koppal, Karnataka|15.75|76.19|154|0
+Habban|IN|Sirmaur, Himachal Pradesh|30.85|77.30|154|0
+Habia|IN|East Kameng, Arunachal Pradesh|27.64|93.18|154|0
+Habibarangabari|IN|Marigaon, Assam|26.25|92.34|154|0
+Habibganj|IN|Aligarh, Uttar Pradesh|27.92|78.44|154|0
+Habi Bhuar|IN|Darbhanga, Bihar|26.01|86.05|154|0
+Habibpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Habibpur|IN|Nadia, West Bengal|23.17|88.52|154|0
+Habibwala|IN|Aligarh, Uttar Pradesh|19.29|78.44|154|0
+Habichukia|IN|Golaghat, Assam|26.11|92.14|154|0
+Habidih|IN|Darbhanga, Bihar|26.01|86.11|154|0
+Habidongra Bazar|IN|Barpeta, Assam|26.32|91.01|154|0
+Habit Pindi e|IN|Pathankot, Punjab|32.20|75.42|154|0
+Hablaka|IN|Kamrup, Assam|26.25|91.52|154|0
+Habra Srinagar|IN|24 Paraganas North, West Bengal|22.84|88.66|154|0
+Habri|IN|Kaithal, Haryana|29.76|76.56|154|0
+Habshipur|IN|Jagitial, Telangana|18.88|78.99|154|0
+Habsipur|IN|Siddipet, Telangana|18.13|78.67|154|0
+Habukvad|IN|Bhavnagar, Gujarat|21.43|72.02|154|0
+Hachi|IN|Kurung Kumey, Arunachal Pradesh|27.43|93.42|154|0
+Hachila|IN|Pithoragarh, Uttarakhand|29.74|80.09|154|0
+Hachyal|IN|Vijayapura, Karnataka|16.93|76.11|154|0
+Hadad|IN|Banas Kantha, Gujarat|24.27|72.98|154|0
+Hadagali|IN|Raichur, Karnataka|15.92|76.49|154|0
+Hadagali|IN|Vijayapura, Karnataka|16.81|75.94|154|0
+Hadagalli|IN|Bagalkot, Karnataka|16.12|75.75|154|0
+Hadagil Haruthi|IN|Kalaburagi, Karnataka|17.30|76.73|154|0
+Hadalagi|IN|Kalaburagi, Karnataka|17.40|76.44|154|0
+HadalaS|IN|Amreli, Gujarat|21.56|70.95|154|0
+Hadalda|IN|Purulia, West Bengal|23.32|86.76|154|0
+Hadalga|IN|Belagavi, Karnataka|16.28|74.34|154|0
+Hadalgeri|IN|Vijayapura, Karnataka|16.32|76.10|154|0
+Hadal Narayanpur|IN|Bankura, West Bengal|23.13|87.19|154|0
+Hadalsang|IN|Vijayapura, Karnataka|17.17|75.75|154|0
+Hadal Uparli|IN|Kangra, Himachal Pradesh|32.37|75.88|154|0
+Hadamtala Kolithad|IN|Rajkot, Gujarat|22.05|70.66|154|0
+Hadamtala Shemla|IN|Rajkot, Gujarat|22.04|70.81|154|0
+Hadan|IN|Bikaner, Rajasthan|27.67|72.86|154|0
+Hadapada|IN|Khordha, Odisha|20.04|85.59|154|0
+Hadarhata|IN|Katni, Madhya Pradesh|23.73|80.82|154|0
+Hadatoda|IN|Jamnagar, Gujarat|22.64|70.13|154|0
+Hadav|IN|Uttara Kannada, Karnataka|14.62|74.32|154|0
+Hadavalli|IN|Uttara Kannada, Karnataka|14.03|74.63|154|0
+Hadavanahalli|IN|Tumakuru, Karnataka|13.28|76.72|154|0
+Hadavu|IN|Udupi, Karnataka|13.71|74.65|154|0
+Hadbado|IN|Sidhi, Madhya Pradesh|24.30|81.96|154|0
+Haddad|IN|Botad, Gujarat|22.19|71.62|154|0
+Haddubangi|IN|Parvathipuram Manyam, Andhra Pradesh|18.78|83.88|154|0
+Haded|IN|Kangra, Himachal Pradesh|32.06|76.63|154|0
+Hadetar|IN|Jalore, Rajasthan|24.77|71.81|154|0
+Hadeva|IN|Anand, Gujarat|22.49|72.66|154|0
+Hadga|IN|Latur, Maharashtra|18.13|76.75|154|0
+Hadgahan|IN|Balod, Chhattisgarh|20.96|81.24|154|0
+Hadgaon|IN|Parbhani, Maharashtra|19.32|76.32|154|0
+Hadgood|IN|Anand, Gujarat|22.53|72.98|154|0
+Hadha|IN|Unnao, Uttar Pradesh|26.42|80.53|154|0
+Hadha|IN|Barabanki, Uttar Pradesh|26.98|81.59|154|0
+Hadia|IN|24 Paraganas South, West Bengal|22.53|88.47|154|0
+Hadia|IN|Medinipur East, West Bengal|22.13|88.05|154|0
+Hadia|IN|Koraput, Odisha|18.97|82.55|154|0
+Hadiabad|IN|Bhojpur, Bihar|25.45|84.54|154|0
+Hadiangady|IN|Udupi, Karnataka|13.33|75.04|154|0
+Hadida|IN|Amreli, Gujarat|21.20|71.51|154|0
+Hadigallu|IN|Shivamogga, Karnataka|13.83|75.23|154|0
+Hadigaon|IN|Kondagaon, Chhattisgarh|19.22|81.62|154|0
+Hadige|IN|Hassan, Karnataka|13.01|75.72|154|0
+Hadiginal|IN|Belagavi, Karnataka|16.20|74.92|154|0
+Hadiguda|IN|Rayagada, Odisha|19.13|83.02|154|0
+Hadikere|IN|Chikkamagaluru, Karnataka|13.75|75.83|154|0
+Hadil|IN|Uttara Kannada, Karnataka|13.98|74.59|154|0
+Hadimara|IN|West Singhbhum, Jharkhand|22.68|85.63|154|0
+Hadiol|IN|Sabar Kantha, Gujarat|23.55|72.99|154|0
+Hadi Piplia|IN|Neemuch, Madhya Pradesh|24.45|75.15|154|0
+Hadipora|IN|Baramulla, Jammu and Kashmir|34.27|74.33|154|0
+Hadipur|IN|24 Paraganas North, West Bengal|22.67|88.69|154|0
+Hadiyanakholi|IN|Tehri Garhwal, Uttarakhand|30.43|78.66|154|0
+Hadlahalli|IN|Hassan, Karnataka|12.84|75.79|154|0
+Hadlan Bhatiyan|IN|Bikaner, Rajasthan|27.81|73.08|154|0
+Hadlaya Kala|IN|Shajapur, Madhya Pradesh|23.42|76.54|154|0
+Hadli|IN|Gadag, Karnataka|15.73|75.52|154|0
+Hadmala|IN|Dungarpur, Rajasthan|23.65|74.02|154|0
+Hadmatia|IN|Rajkot, Gujarat|22.22|70.93|154|0
+Hadmatiya|IN|Rajkot, Gujarat|22.44|70.45|154|0
+Hadmatiya|IN|Gir Somnath, Gujarat|21.01|70.64|154|0
+Hadmatiya|IN|Morbi, Gujarat|23.08|70.40|154|0
+Hadmatiya|IN|Bhavnagar, Gujarat|21.72|71.65|154|0
+Hadmatiya Khajuri|IN|Junagadh, Gujarat|21.62|70.74|154|0
+Hadmatiya Vishal|IN|Junagadh, Gujarat|21.62|70.58|154|0
+Hadnal|IN|Belagavi, Karnataka|16.49|74.27|154|0
+Hadnoor|IN|Yadgir, Karnataka|16.73|76.54|154|0
+Hadol|IN|Mahesana, Gujarat|23.94|72.81|154|0
+Hadoli|IN|Nanded, Maharashtra|18.87|77.19|154|0
+Hadoli J|IN|Nanded, Maharashtra|18.88|77.11|154|0
+Hadolti|IN|Latur, Maharashtra|18.83|74.38|154|0
+Hadonahalli|IN|Bengaluru Rural, Karnataka|13.37|77.55|154|0
+Hadonahalli|IN|Shivamogga, Karnataka|14.06|75.73|154|0
+Hadongri|IN|Osmanabad, Maharashtra|18.45|75.68|154|0
+Hadon Ki Morvan|IN|Chittorgarh, Rajasthan|24.77|75.23|154|0
+Hadota|IN|Jaipur, Rajasthan|26.74|76.12|154|0
+Hadoti|IN|Karauli, Rajasthan|26.21|76.61|154|0
+Hadpid|IN|Sindhudurg, Maharashtra|16.38|73.59|154|0
+Hadrihalli|IN|Haveri, Karnataka|14.48|75.38|154|0
+Hadsani|IN|Nanded, Maharashtra|19.81|77.87|154|0
+Hadsar|IN|Chamba, Himachal Pradesh|32.45|76.61|154|0
+Hadubhangi|IN|Gajapati, Odisha|18.82|83.94|154|0
+Hadwa|IN|Jind, Haryana|29.35|76.50|154|0
+Hadwa|IN|Barmer, Rajasthan|26.24|71.21|154|0
+Hadwansi|IN|Morena, Madhya Pradesh|26.45|77.88|154|0
+Hadyal R.S|IN|Churu, Rajasthan|28.53|75.27|154|0
+Hadyal Village|IN|Churu, Rajasthan|28.49|75.20|154|0
+Hafaluting|IN|Sivasagar, Assam|24.58|92.16|154|0
+Hafania|IN|Purnia, Bihar|25.96|87.58|154|0
+Hafijpur|IN|Saran, Bihar|26.04|84.69|154|0
+Hafizabad|IN|Rupnagar, Punjab|30.69|76.70|154|0
+Hafizabad|IN|Unnao, Uttar Pradesh|26.85|80.24|154|0
+Hafizabad|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Hafizganj|IN|Bareilly, Uttar Pradesh|28.49|79.58|154|0
+Hafizpur|IN|Yamunanagar, Haryana|30.38|76.78|154|0
+Hafiz Pur|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Hafizpur Ubarpur|IN|Hapur, Uttar Pradesh|28.68|77.76|154|0
+Haflong Bazar|IN|Dima Hasao, Assam|24.87|92.84|154|0
+Haflo R.S|IN|Dima Hasao, Assam|24.59|92.84|154|0
+Hafua|IN|Ramgarh, Jharkhand|23.63|85.30|154|0
+Hagalahalli|IN|Ramanagara, Karnataka|12.84|77.33|154|0
+Hagalawadi|IN|Tumakuru, Karnataka|13.08|76.75|154|0
+Hagaranur|IN|Vijaynagar, Karnataka|14.95|75.86|154|0
+Hagaratgi|IN|Yadgir, Karnataka|16.40|76.37|154|0
+Hagargi|IN|Kalaburagi, Karnataka|17.35|76.91|154|0
+Hagargond|IN|Vijayapura, Karnataka|16.40|76.27|154|0
+Hagargundagi|IN|Kalaburagi, Karnataka|17.16|76.74|154|0
+Hagari Gajapura|IN|Vijaynagar, Karnataka|14.84|76.16|154|0
+Hagarigudihalli|IN|Vijaynagar, Karnataka|14.73|76.15|154|0
+Haging Konia|IN|Upper Subansiri, Arunachal Pradesh|28.12|94.55|154|0
+Hagloor|IN|Solapur, Maharashtra|17.68|75.89|154|0
+Hagloor|IN|Osmanabad, Maharashtra|18.02|76.07|154|0
+Hahap|IN|Ranchi, Jharkhand|23.33|85.37|154|0
+Hahara|IN|Kamrup Metro, Assam|26.07|91.58|154|0
+Hahcharagaon|IN|Marigaon, Assam|26.45|92.42|154|0
+Hahkhati|IN|Tinsukia, Assam|27.29|92.42|154|0
+Hahpani|IN|Golaghat, Assam|26.71|93.98|154|0
+Hahtsani|IN|Amreli, Gujarat|21.31|71.24|154|0
+Hahwa|IN|Siwan, Bihar|26.23|84.36|154|0
+Haibatpur|IN|Hisar, Haryana|29.22|76.14|154|0
+Haibatpur|IN|Yamunanagar, Haryana|30.32|77.23|154|0
+Haibatpur|IN|Budaun, Uttar Pradesh|28.13|78.94|154|0
+Haibowal|IN|Hoshiarpur, Punjab|31.56|75.45|154|0
+Haidalkodo|IN|Rajnandgaon, Chhattisgarh|20.96|80.70|154|0
+Haidarpara|IN|Jalpaiguri, West Bengal|26.73|88.45|154|0
+Haidarpur|IN|Auraiya, Uttar Pradesh|26.55|79.39|154|0
+Haidarpur|IN|Hapur, Uttar Pradesh|28.87|78.05|154|0
+Haidarpur|IN|Burhanpur, Madhya Pradesh|21.49|76.54|154|0
+Haiderabad|IN|Kheri, Uttar Pradesh|28.05|80.42|154|0
+Haiderganj|IN|Ayodhya, Uttar Pradesh|26.46|82.24|154|0
+Haidra|IN|Solapur, Maharashtra|17.52|76.20|154|0
+Haigam|IN|Baramulla, Jammu and Kashmir|34.24|74.50|154|0
+Haihaipathar|IN|Jalpaiguri, West Bengal|26.83|88.74|154|0
+Haihama|IN|Kupwara, Jammu and Kashmir|34.71|74.37|154|0
+Haihole|IN|Shivamogga, Karnataka|13.89|75.48|154|0
+Haikal|IN|Chitradurga, Karnataka|14.34|76.50|154|0
+Hailakandi Bazar|IN|Hailakandi, Assam|24.08|92.15|154|0
+Hailakandi College|IN|Hailakandi, Assam|24.08|92.15|154|0
+Hailakandi East|IN|Hailakandi, Assam|24.08|92.15|154|0
+Haildena|IN|Dausa, Rajasthan|27.17|76.85|154|0
+Haileyburia|IN|Idukki, Kerala|9.65|77.02|154|0
+Haimachi|IN|Kurung Kumey, Arunachal Pradesh|28.12|93.38|154|0
+Hainshi Parji|IN|Pratapgarh, Uttar Pradesh|21.25|81.37|154|0
+Haipi|IN|Kangpokpi, Manipur|25.12|93.95|154|0
+Haipur|IN|Medinipur East, West Bengal|21.75|87.66|154|0
+Hairakhan|IN|Nainital, Uttarakhand|29.29|79.55|154|0
+Haiveriya|IN|Bahraich, Uttar Pradesh|27.31|81.66|154|0
+Haiwatpura|IN|Jhansi, Uttar Pradesh|25.25|79.14|154|0
+Haja|IN|Khordha, Odisha|20.05|85.47|154|0
+Hajamchora|IN|Jamnagar, Gujarat|22.68|70.42|154|0
+Hajampur|IN|Hisar, Haryana|29.10|75.97|154|0
+Hajang|IN|Dima Hasao, Assam|25.30|93.13|154|0
+Hajapar|IN|Kachchh, Gujarat|23.22|69.78|154|0
+Hajarpura|IN|Narmada, Gujarat|21.89|73.48|154|0
+Hajarpur Jamania|IN|Amroha, Uttar Pradesh|28.90|78.47|154|0
+Hajat|IN|Bharuch, Gujarat|21.58|72.91|154|0
+Hajauli|IN|Ballia, Uttar Pradesh|25.84|83.98|154|0
+Hajeti|IN|Pithoragarh, Uttarakhand|29.81|80.14|154|0
+Hajiarpalli|IN|Malappuram, Kerala|11.06|76.06|154|0
+Hajin|IN|Bandipora, Jammu and Kashmir|34.29|74.62|154|0
+Haji Patti|IN|Sultanpur, Uttar Pradesh|26.15|81.81|154|0
+Hajipir|IN|Kachchh, Gujarat|23.69|69.21|154|0
+Hajipur|IN|Ayodhya, Uttar Pradesh|26.77|81.92|154|0
+Hajipur|IN|Bhavnagar, Gujarat|21.31|71.97|154|0
+Hajipur|IN|Jagatsinghapur, Odisha|20.35|86.04|154|0
+Hajitarah|IN|Kupwara, Jammu and Kashmir|34.40|73.86|154|0
+Hajiur Bellor|IN|Patna, Bihar|25.45|85.75|154|0
+Hajlapur|IN|Ambedkar Nagar, Uttar Pradesh|26.54|82.66|154|0
+Hajpura|IN|Ambedkar Nagar, Uttar Pradesh|26.36|82.64|154|0
+Hajpurwa Karua|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hajratnagar Garhi|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Hajrawan Kalan|IN|Fatehabad, Haryana|29.51|75.45|154|0
+Hajrawan Khurd|IN|Fatehabad, Haryana|29.51|75.45|154|0
+Hajwana|IN|Kaithal, Haryana|29.76|76.56|154|0
+Hak|IN|Tuensang, Nagaland|26.31|94.77|154|0
+Hakadua|IN|Khunti, Jharkhand|23.11|85.46|154|0
+Hakam|IN|Siwan, Bihar|26.22|84.36|154|0
+Hakam|IN|Gopalganj, Bihar|26.26|84.74|154|0
+Hakama|IN|Dhubri, Assam|26.25|90.25|154|0
+Hakamabada|IN|Ganganagar, Rajasthan|29.94|74.07|154|0
+Hakamabil|IN|Kokrajhar, Assam|26.48|90.17|154|0
+Hakami|IN|Barabanki, Uttar Pradesh|26.77|81.53|154|0
+Hakam Singh Wala|IN|Bathinda, Punjab|30.57|75.15|154|0
+Hakapada|IN|Puri, Odisha|20.01|85.78|154|0
+Hakathur|IN|Kodagu, Karnataka|12.35|75.76|154|0
+Hakbara|IN|Bandipora, Jammu and Kashmir|34.28|74.63|154|0
+Hakchang|IN|Tuensang, Nagaland|26.30|94.85|154|0
+Hakedag|IN|Ranchi, Jharkhand|23.44|85.78|154|0
+Hakeempet|IN|Narayanpet, Telangana|17.04|77.75|154|0
+Hakhizhe|IN|Dimapur, Nagaland|25.93|93.92|154|0
+Hakim Ki Basti|IN|Barmer, Rajasthan|26.18|71.36|154|0
+Hakimpur|IN|Gurdaspur, Punjab|31.97|75.18|154|0
+Hakimpur|IN|Shahid Bhagat Singh Nagar, Punjab|31.12|75.96|154|0
+Hakimpur|IN|24 Paraganas North, West Bengal|22.84|88.96|154|0
+Hakimput|IN|Koraput, Odisha|18.54|82.71|154|0
+Hakkandi|IN|Vijaynagar, Karnataka|15.12|75.98|154|0
+Hakladi|IN|Udupi, Karnataka|13.71|74.71|154|0
+Hakra|IN|Jaisalmer, Rajasthan|27.07|69.81|154|0
+Hakumatpur|IN|Hoshiarpur, Punjab|30.29|74.98|154|0
+Hakura Badasgam|IN|Anantnag, Jammu and Kashmir|33.73|75.15|154|0
+Hakwa|IN|Chhattisgarh|18.88|81.02|154|0
+Haladharpur|IN|Kendujhar, Odisha|21.63|85.75|154|0
+Haladhibari|IN|Golaghat, Assam|26.34|94.07|154|0
+Haladhibari|IN|Dibrugarh, Assam|27.27|94.89|154|0
+Haladi28|IN|Udupi, Karnataka|13.58|74.85|154|0
+Haladi76|IN|Udupi, Karnataka|13.58|74.86|154|0
+Haladia|IN|Khordha, Odisha|20.18|85.64|154|0
+Haladia|IN|Cuttack, Odisha|20.55|86.26|154|0
+Haladia|IN|Bhadrak, Odisha|20.92|86.79|154|0
+Haladiabahal|IN|Dhenkanal, Odisha|20.79|85.35|154|0
+Haladiapada|IN|Baleshwar, Odisha|21.70|87.08|154|0
+Haladiapadar|IN|Ganjam, Odisha|19.28|84.78|154|0
+Haladidiha|IN|Jajapur, Odisha|20.74|86.52|154|0
+Haladikund|IN|Koraput, Odisha|18.75|82.43|154|0
+Haladoor|IN|Bagalkot, Karnataka|16.04|75.77|154|0
+Haladva|IN|Surat, Gujarat|20.91|73.25|154|0
+Halaga|IN|Shivamogga, Karnataka|13.78|75.45|154|0
+Halagaladdi|IN|Chitradurga, Karnataka|14.08|76.90|154|0
+Halagalale|IN|Shivamogga, Karnataka|14.35|75.11|154|0
+Halagali|IN|Bagalkot, Karnataka|16.45|75.36|154|0
+Halaganahalli|IN|Chikkaballapura, Karnataka|13.68|77.48|154|0
+Halagani|IN|Vijayapura, Karnataka|16.63|75.57|154|0
+Halagapura|IN|Vijaynagar, Karnataka|15.09|76.32|154|0
+Halagatti|IN|Belagavi, Karnataka|15.96|75.33|154|0
+Halagera|IN|Koppal, Karnataka|15.37|76.08|154|0
+Halagera|IN|Yadgir, Karnataka|16.64|77.12|154|0
+Halagere|IN|Tumakuru, Karnataka|12.92|76.95|154|0
+Halagi|IN|Haveri, Karnataka|14.94|75.62|154|0
+Halagunaki|IN|Vijayapura, Karnataka|17.22|75.86|154|0
+Halahalli|IN|Vijayapura, Karnataka|17.36|75.69|154|0
+Halahuli|IN|Raigarh, Chhattisgarh|21.97|83.04|154|0
+Halaikrong|IN|Anjaw, Arunachal Pradesh|27.57|96.41|154|0
+Halakkarai|IN|The Nilgiris, Tamil Nadu|11.40|76.85|154|0
+Halakundi|IN|Ballari, Karnataka|15.08|76.89|154|0
+Halalpur|IN|Sonipat, Haryana|28.88|77.10|154|0
+Halalpur|IN|Saharanpur, Uttar Pradesh|30.00|77.53|154|0
+Halalpur|IN|Meerut, Uttar Pradesh|29.19|77.19|154|0
+Halalpurkrishnapur|IN|Nadia, West Bengal|23.20|88.59|154|0
+Halam|IN|Beed, Maharashtra|18.77|76.63|154|0
+HalamiMunjmeta|IN|Chhattisgarh|19.66|81.31|154|0
+Halanbhata|IN|Balangir, Odisha|20.60|82.78|154|0
+Halandur|IN|Chikkamagaluru, Karnataka|13.44|75.29|154|0
+Halanidhar|IN|Shimla, Himachal Pradesh|31.25|77.45|154|0
+Halanur|IN|Tumakuru, Karnataka|13.34|77.04|154|0
+Halapar|IN|Kachchh, Gujarat|23.02|69.11|154|0
+Halapur|IN|Raichur, Karnataka|16.01|76.71|154|0
+Halariya|IN|Amreli, Gujarat|21.43|71.06|154|0
+Halasal|IN|Belagavi, Karnataka|15.53|74.55|154|0
+Halase|IN|Chikkamagaluru, Karnataka|13.12|75.65|154|0
+Halashi|IN|Belagavi, Karnataka|15.54|74.59|154|0
+Halasinakatte|IN|Udupi, Karnataka|13.18|74.83|154|0
+Halasulige|IN|Hassan, Karnataka|12.97|75.81|154|0
+Halasumane|IN|Chikkamagaluru, Karnataka|13.23|75.72|154|0
+Halasur|IN|Chikkamagaluru, Karnataka|13.71|75.68|154|0
+Halavadara|IN|Chitradurga, Karnataka|14.30|76.20|154|0
+Halchati|IN|West Garo Hills, Meghalaya|25.30|90.07|154|0
+Halchera|IN|Kalaburagi, Karnataka|17.35|77.25|154|0
+Halda|IN|Aurangabad, Maharashtra|20.30|75.65|154|0
+Halda|IN|Nanded, Maharashtra|18.89|77.38|154|0
+Halda|IN|Nanded, Maharashtra|19.15|77.68|154|0
+Halda|IN|Kamrup, Assam|26.20|91.47|154|0
+Haldajuri|IN|East Singhbum, Jharkhand|22.62|86.51|154|0
+Haldani|IN|Nandurbar, Maharashtra|21.16|73.96|154|0
+Haldar|IN|Bharuch, Gujarat|21.79|73.02|154|0
+Haldarva|IN|Bharuch, Gujarat|21.50|73.12|154|0
+Haldarva|IN|Bharuch, Gujarat|21.89|73.07|154|0
+Haldeena|IN|Alwar, Rajasthan|27.43|76.68|154|0
+Haldharahat|IN|Araria, Bihar|26.11|87.30|154|0
+Haldhar Mau|IN|Gonda, Uttar Pradesh|27.15|81.78|154|0
+Haldharu|IN|Surat, Gujarat|21.27|72.96|154|0
+Haldi|IN|Bareilly, Uttar Pradesh|28.73|79.34|154|0
+Haldi|IN|Sagar, Madhya Pradesh|23.76|79.07|154|0
+Haldi|IN|Rajnandgaon, Chhattisgarh|21.19|80.76|154|0
+Haldi|IN|Nabarangpur, Odisha|19.94|82.23|154|0
+Haldi|IN|Balangir, Odisha|20.35|83.04|154|0
+Haldia|IN|Mayurbhanj, Odisha|22.04|86.70|154|0
+Haldia Bokra|IN|Araria, Bihar|26.17|87.36|154|0
+Haldia Port|IN|Medinipur East, West Bengal|22.02|88.06|154|0
+Haldibani|IN|Mayurbhanj, Odisha|22.02|86.61|154|0
+Haldijharan|IN|Sundargarh, Odisha|22.45|84.12|154|0
+Haldikareli|IN|Dindori, Madhya Pradesh|22.61|81.09|154|0
+Haldikhora|IN|Kishanganj, Bihar|25.78|87.47|154|0
+Haldinawapara|IN|Purba Bardhaman, West Bengal|23.47|88.22|154|0
+Haldipara|IN|Nadia, West Bengal|23.33|88.61|154|0
+Haldi Rampur|IN|Ballia, Uttar Pradesh|26.14|83.82|154|0
+Haldi Udham Singh Nagar|IN|Udam Singh Nagar, Uttarakhand|29.04|79.45|154|0
+Haldiyani|IN|Nainital, Uttarakhand|29.57|79.44|154|0
+Haldiyani|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Haldodderi|IN|Tumakuru, Karnataka|13.46|77.07|154|0
+Haldua Mafi|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Halduge|IN|Solapur, Maharashtra|18.20|75.68|154|0
+Haldwari|IN|Dehradun, Uttarakhand|30.09|78.27|154|0
+Halebankapur|IN|Haveri, Karnataka|14.91|75.23|154|0
+Halebelagola|IN|Hassan, Karnataka|12.90|76.49|154|0
+Halebelur|IN|Hassan, Karnataka|12.92|75.82|154|0
+Halebijjanabella|IN|Tumakuru, Karnataka|13.58|76.87|154|0
+Haled|IN|Bhilwara, Rajasthan|25.29|74.72|154|0
+Hale Dharmapuri|IN|Dharmapuri, Tamil Nadu|12.16|78.16|154|0
+Halehalli|IN|Chikkaballapura, Karnataka|13.47|77.57|154|0
+Halehalli|IN|Mandya, Karnataka|12.76|76.97|154|0
+Halekoppalu|IN|Hassan, Karnataka|13.08|76.10|154|0
+Halekota|IN|Ballari, Karnataka|15.57|76.88|154|0
+Halekusugal|IN|Dharwad, Karnataka|15.61|75.29|154|0
+Halenahalli|IN|Tumakuru, Karnataka|13.82|77.31|154|0
+Halenda|IN|Rajkot, Gujarat|22.09|71.05|154|0
+Haleneranky|IN|Dakshina Kannada, Karnataka|12.83|75.33|154|0
+Halepalya|IN|Kolar, Karnataka|13.01|78.10|154|0
+Haler|IN|Kangra, Himachal Pradesh|31.89|76.62|154|0
+Haleseebam|IN|Krishnagiri, Tamil Nadu|12.59|77.97|154|0
+Halesorab|IN|Shivamogga, Karnataka|14.38|75.08|154|0
+Haleswar|IN|Sonitpur, Assam|26.72|92.76|154|0
+Haletorgal|IN|Belagavi, Karnataka|15.96|75.27|154|0
+Haleupparahalli|IN|Chikkaballapura, Karnataka|13.58|77.45|154|0
+Halewar|IN|Gadchiroli, Maharashtra|19.39|80.29|154|0
+Halga|IN|Belagavi, Karnataka|15.82|74.56|154|0
+Halgana|IN|Baran, Rajasthan|24.75|76.79|154|0
+Halgaon|IN|Ahmednagar, Maharashtra|18.55|75.26|154|0
+Halgara|IN|Latur, Maharashtra|18.12|76.75|154|0
+Halge Joog|IN|Uttara Kannada, Karnataka|14.88|74.21|154|0
+Halgunda|IN|Kodagu, Karnataka|12.28|75.79|154|0
+Halhalli|IN|Bidar, Karnataka|17.89|77.34|154|0
+Halhalli|IN|Belagavi, Karnataka|16.74|75.35|154|0
+Halhu|IN|Ranchi, Jharkhand|23.28|85.20|154|0
+Haligeri|IN|Bagalkot, Karnataka|16.04|75.54|154|0
+Halimpur|IN|Munger, Bihar|25.34|86.47|154|0
+Halingali|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Halivana|IN|Davangere, Karnataka|14.32|75.76|154|0
+Haliwara|IN|Sirohi, Rajasthan|24.87|72.50|154|0
+Haliyad|IN|Bhavnagar, Gujarat|21.91|71.79|154|0
+Halka|IN|Palamu, Jharkhand|23.65|85.29|154|0
+Halkar|IN|Uttara Kannada, Karnataka|14.45|74.41|154|0
+Halkatta|IN|Kalaburagi, Karnataka|17.02|77.01|154|0
+Halkawatgi|IN|Raichur, Karnataka|16.12|76.28|154|0
+Halkeri|IN|Gadag, Karnataka|15.62|75.88|154|0
+Halki|IN|Latur, Maharashtra|18.83|74.38|154|0
+Halkurki|IN|Bagalkot, Karnataka|15.91|75.68|154|0
+Halla|IN|Anjaw, Arunachal Pradesh|27.57|96.57|154|0
+Halladgennur|IN|Vijayapura, Karnataka|16.49|75.65|154|0
+Halladiharkadi|IN|Udupi, Karnataka|13.55|74.80|154|0
+Hallan|IN|Sirmaur, Himachal Pradesh|30.85|77.30|154|0
+Hallaura|IN|Balrampur, Uttar Pradesh|27.43|82.18|154|0
+Halli|IN|Latur, Maharashtra|18.39|77.11|154|0
+Halli|IN|Nanded, Maharashtra|18.39|77.52|154|0
+Hallia|IN|Mirzapur, Uttar Pradesh|24.92|82.31|154|0
+Halligattu|IN|Kodagu, Karnataka|12.15|75.94|154|0
+Halligeri|IN|Dharwad, Karnataka|15.35|74.92|154|0
+Halligudi|IN|Gadag, Karnataka|15.40|75.83|154|0
+Hallihal|IN|Dharwad, Karnataka|15.32|75.21|154|0
+Hallihal|IN|Belagavi, Karnataka|16.64|75.02|154|0
+Hallihole|IN|Udupi, Karnataka|13.74|74.90|154|0
+Halli Kere|IN|Vijaynagar, Karnataka|14.60|75.95|154|0
+Hallikeri|IN|Gadag, Karnataka|15.39|75.72|154|0
+Hallikeri|IN|Dharwad, Karnataka|15.50|75.45|154|0
+Hallisagar|IN|Yadgir, Karnataka|16.71|76.85|154|0
+Hallisalgar|IN|Kalaburagi, Karnataka|17.47|76.63|154|0
+Hallomajra|IN|Chandigarh, Chandigarh|30.69|76.70|154|0
+Hallumajra|IN|Haridwar, Uttarakhand|29.96|77.83|154|0
+Hallur|IN|Bijapur, Chhattisgarh|19.00|81.05|154|0
+Hallur|IN|Haveri, Karnataka|14.33|75.62|154|0
+Hallur|IN|Vijayapura, Karnataka|16.47|76.11|154|0
+Hallur|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Hallur|IN|Belagavi, Karnataka|16.37|75.00|154|0
+Hallyan|IN|Howrah, West Bengal|22.60|88.11|154|0
+Halmad|IN|Ranchi, Jharkhand|23.45|85.76|154|0
+Halmata|IN|Chatra, Jharkhand|24.30|85.17|154|0
+Halmathur|IN|Chikkamagaluru, Karnataka|13.58|75.24|154|0
+Halmatpora|IN|Kupwara, Jammu and Kashmir|34.57|74.23|154|0
+Halmira Te|IN|Golaghat, Assam|26.50|93.97|154|0
+Halnadu|IN|Udupi, Karnataka|13.63|74.78|154|0
+Halni|IN|Nanded, Maharashtra|18.46|77.31|154|0
+Haloadal|IN|Kokrajhar, Assam|26.56|90.25|154|0
+Haloakanda|IN|Marigaon, Assam|26.35|92.69|154|0
+Halodandi|IN|Gadchiroli, Maharashtra|19.50|80.71|154|0
+Halogaon|IN|Kamrup, Assam|26.17|91.34|154|0
+Haloowali|IN|Bijnor, Uttar Pradesh|29.69|78.47|154|0
+Halouating Grant|IN|Sivasagar, Assam|24.18|92.17|154|0
+Halowagaon|IN|Nagaon, Assam|26.37|92.79|154|0
+Halowapathar|IN|Jorhat, Assam|26.73|94.47|154|0
+Halpur|IN|Ballia, Uttar Pradesh|25.92|84.17|154|0
+Halpura|IN|Mainpuri, Uttar Pradesh|27.57|78.57|154|0
+Halqa|IN|Jammu, Jammu and Kashmir|32.76|74.71|154|0
+Halra|IN|Kachchh, Gujarat|23.41|70.45|154|0
+Halsi|IN|Latur, Maharashtra|18.12|76.75|154|0
+Haltugaon|IN|Kokrajhar, Assam|26.56|90.25|154|0
+Haludbani|IN|East Singhbum, Jharkhand|22.75|86.21|154|0
+Haludbari|IN|Medinipur East, West Bengal|21.90|87.89|154|0
+Haludkanali|IN|Bankura, West Bengal|22.85|86.79|154|0
+Haludpukur|IN|East Singhbum, Jharkhand|22.80|86.20|154|0
+Halugadde|IN|Shivamogga, Karnataka|14.03|75.23|154|0
+Haluhedikalan|IN|Rajgarh, Madhya Pradesh|23.69|76.68|154|0
+Haluvalli|IN|Udupi, Karnataka|13.42|74.86|154|0
+Haluvalli|IN|Chikkamagaluru, Karnataka|13.25|75.39|154|0
+Haluwas|IN|Bhiwani, Haryana|28.72|76.14|154|0
+Halva|IN|Rayagada, Odisha|19.02|83.37|154|0
+Halval|IN|Sindhudurg, Maharashtra|16.27|73.48|154|0
+Halvalli|IN|Uttara Kannada, Karnataka|14.73|74.60|154|0
+Halwa Atong|IN|South Garo Hills, Meghalaya|25.25|90.75|154|0
+Halwagali|IN|Koppal, Karnataka|15.17|75.97|154|0
+Halwana|IN|Saharanpur, Uttar Pradesh|30.04|77.74|154|0
+Halwanta Kala|IN|Garhwa, Jharkhand|24.20|83.54|154|0
+Hamamira|IN|Anugul, Odisha|20.71|85.11|154|0
+Hamarapur|IN|Palghar, Maharashtra|19.70|72.95|154|0
+Hamarathan|IN|Lakhimpur, Assam|27.01|93.92|154|0
+Hamatwahi|IN|Kanker, Chhattisgarh|20.16|80.15|154|0
+Hamboli|IN|Una, Himachal Pradesh|31.59|76.18|154|0
+Hambowal|IN|Ludhiana, Punjab|30.96|76.25|154|0
+Hamdapur|IN|Parbhani, Maharashtra|19.14|76.54|154|0
+Hamdapur|IN|Wardha, Maharashtra|20.64|78.96|154|0
+Hameergarh|IN|Raipur, Chhattisgarh|18.71|81.78|154|0
+Hameeron Ki Basti|IN|Jaisalmer, Rajasthan|26.87|70.30|154|0
+Hamelon Ki Bar|IN|Rajsamand, Rajasthan|25.65|73.98|154|0
+Hami|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Hamidabad|IN|Rampur, Uttar Pradesh|28.61|79.17|154|0
+Hamidabad|IN|Dhubri, Assam|25.96|90.07|154|0
+Hamidpur|IN|Mahendragarh, Haryana|28.04|76.12|154|0
+Hamidpur|IN|Ambala, Haryana|30.69|76.86|154|0
+Hamidpur|IN|Sultanpur, Uttar Pradesh|26.25|82.23|154|0
+Hamidpur|IN|Alwar, Rajasthan|27.72|76.49|154|0
+Hamidpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Hamidpura|IN|Anand, Gujarat|22.66|73.11|154|0
+Haminpur|IN|Jhunjhunu, Rajasthan|28.43|75.63|154|0
+Hamirgarh|IN|Mandsaur, Madhya Pradesh|24.54|75.71|154|0
+Hamirgarh Dhaipai|IN|Mansa, Punjab|30.06|75.56|154|0
+Hamirhati|IN|Bankura, West Bengal|23.33|87.35|154|0
+Hamiri|IN|Jhunjhunu, Rajasthan|28.18|75.39|154|0
+Hamirpur|IN|Kathua, Jammu and Kashmir|32.78|74.53|154|0
+Hamirpur|IN|Kannauj, Uttar Pradesh|26.96|79.79|154|0
+Hamirpur|IN|Rampur, Uttar Pradesh|28.61|79.16|154|0
+Hamirpur|IN|Alwar, Rajasthan|27.72|76.49|154|0
+Hamirpur|IN|Guna, Madhya Pradesh|24.77|76.85|154|0
+Hamirpur|IN|Raigarh, Chhattisgarh|22.03|83.55|154|0
+Hamirpur|IN|Bankura, West Bengal|23.22|87.53|154|0
+Hamirpur|IN|Sundargarh, Odisha|22.21|84.12|154|0
+Hamirpura|IN|Sikar, Rajasthan|27.77|75.01|154|0
+Hamirpur Sidhar|IN|Jammu, Jammu and Kashmir|32.60|74.81|154|0
+Hamjapur Pathan|IN|Sultanpur, Uttar Pradesh|26.25|82.23|154|0
+Hammigi|IN|Gadag, Karnataka|15.05|75.83|154|0
+Hampadevanahalli|IN|Ballari, Karnataka|15.33|76.68|154|0
+Hampanahal|IN|Raichur, Karnataka|15.88|76.59|154|0
+Hampanur|IN|Chitradurga, Karnataka|14.35|76.16|154|0
+Hampa Patna|IN|Vijaynagar, Karnataka|15.11|76.28|154|0
+Hampapuram|IN|Anantapur, Andhra Pradesh|14.55|77.61|154|0
+Hampar|IN|Surendranagar, Gujarat|22.91|71.57|154|0
+Hampasandra|IN|Chikkaballapura, Karnataka|13.74|77.75|154|0
+Hampasandra|IN|Chikkaballapura, Karnataka|13.66|77.43|154|0
+Hamrapur|IN|Raigad, Maharashtra|18.79|73.07|154|0
+Hamsagaru|IN|Shivamogga, Karnataka|14.16|74.99|154|0
+Hamsavaram|IN|Kakinada, Andhra Pradesh|17.29|82.49|154|0
+Hamuk Jan|IN|Tinsukia, Assam|27.28|95.68|154|0
+Hamusar|IN|Churu, Rajasthan|28.18|74.47|154|0
+Hamzabad|IN|Sultanpur, Uttar Pradesh|26.26|82.07|154|0
+Hamzapur|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Hanabaratti|IN|Belagavi, Karnataka|15.95|74.78|154|0
+Hanabe|IN|Bengaluru Rural, Karnataka|13.32|77.47|154|0
+Hanagallu|IN|Kodagu, Karnataka|12.61|75.84|154|0
+Hanagandi|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Hanagawadi|IN|Shivamogga, Karnataka|14.09|75.72|154|0
+Hanagawadi|IN|Davangere, Karnataka|14.48|75.80|154|0
+Hanagere|IN|Shivamogga, Karnataka|13.84|75.40|154|0
+Hana Heri|IN|Baran, Rajasthan|24.49|76.94|154|0
+Hanakanahal|IN|Anantapur, Andhra Pradesh|14.67|77.22|154|0
+Hanamantkheda|IN|Jalgaon, Maharashtra|20.87|75.30|154|0
+Hanamapur|IN|Raichur, Karnataka|15.97|77.29|154|0
+Hanamapur|IN|Vijayapura, Karnataka|16.44|75.75|154|0
+Hanamapur|IN|Belagavi, Karnataka|16.78|74.98|154|0
+Hanapur|IN|Bagalkot, Karnataka|16.04|75.77|154|0
+Hanchaguli|IN|Ramanagara, Karnataka|12.49|77.52|154|0
+Hanchanahal|IN|Anantapur, Andhra Pradesh|15.66|77.41|154|0
+Hanchihalli|IN|Tumakuru, Karnataka|13.52|77.24|154|0
+Hanchinal|IN|Bagalkot, Karnataka|16.34|75.63|154|0
+Hanchinal|IN|Belagavi, Karnataka|15.68|75.24|154|0
+Hanchinal|IN|Belagavi, Karnataka|16.16|74.53|154|0
+Hanchinal Camp|IN|Raichur, Karnataka|15.66|76.70|154|0
+Hanchinal K.S|IN|Belagavi, Karnataka|16.52|74.36|154|0
+Hanchli|IN|Vijayapura, Karnataka|16.65|76.23|154|0
+Hanchur|IN|Hassan, Karnataka|12.92|75.99|154|0
+Hancode|IN|Kodagu, Karnataka|12.62|75.87|154|0
+Handa Basehri|IN|Bahraich, Uttar Pradesh|27.85|81.52|154|0
+Handadih|IN|Giridih, Jharkhand|24.12|86.15|154|0
+Handalwala|IN|Fatehabad, Haryana|29.67|75.73|154|0
+Handanahalli|IN|Tumakuru, Karnataka|13.00|76.91|154|0
+Handapa|IN|Anugul, Odisha|20.95|84.69|154|0
+Handarangi|IN|Hassan, Karnataka|12.64|76.00|154|0
+Handargal|IN|Vijayapura, Karnataka|16.28|76.05|154|0
+Handargulli|IN|Latur, Maharashtra|18.39|77.11|154|0
+Handarki|IN|Kalaburagi, Karnataka|16.97|77.23|154|0
+Handaur|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Handawada|IN|Dantewada, Chhattisgarh|18.98|81.33|154|0
+Handenahalli|IN|Bengaluru Urban, Karnataka|12.82|77.77|154|0
+Handepalli|IN|Anantapur, Andhra Pradesh|14.27|77.28|154|0
+Handesera|IN|S.A.S Nagar, Punjab|30.69|76.70|154|0
+Handi|IN|Banswara, Rajasthan|23.19|74.18|154|0
+Handi|IN|Parbhani, Maharashtra|19.79|76.51|154|0
+Handi|IN|Chikkamagaluru, Karnataka|13.18|75.67|154|0
+Handia|IN|Mahisagar, Gujarat|22.75|72.68|154|0
+Handia|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Handia Manpur|IN|Prayagraj, Uttar Pradesh|25.27|82.03|154|0
+Handia TI|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Handibhanga|IN|Kendujhar, Odisha|21.78|85.63|154|0
+Handidhua|IN|Anugul, Odisha|20.94|85.20|154|0
+Handiganur|IN|Haveri, Karnataka|14.92|75.53|154|0
+Handiganur|IN|Vijayapura, Karnataka|16.74|76.25|154|0
+Handignur|IN|Belagavi, Karnataka|15.97|74.45|154|0
+Handigon|IN|Uttara Kannada, Karnataka|14.40|74.41|154|0
+Handigund|IN|Belagavi, Karnataka|16.41|75.05|154|0
+Handihal Gududur|IN|Ballari, Karnataka|15.33|76.99|154|0
+Handikunte|IN|Tumakuru, Karnataka|13.10|76.98|154|0
+Handlarajgarh|IN|Medinipur West, West Bengal|22.15|87.40|154|0
+Handli|IN|Kodagu, Karnataka|12.74|75.92|154|0
+Handod|IN|Chhotaudepur, Gujarat|15.59|73.32|154|0
+Handral|IN|Koppal, Karnataka|15.31|76.05|154|0
+Handralu|IN|Hassan, Karnataka|13.28|76.13|154|0
+Handwal|IN|Hoshiarpur, Punjab|31.25|75.45|154|0
+Hanehalli|IN|Udupi, Karnataka|13.46|74.79|154|0
+Hanehalli|IN|Uttara Kannada, Karnataka|14.57|74.32|154|0
+Hanga|IN|Ahmednagar, Maharashtra|18.91|74.44|154|0
+Hangal|IN|Hassan, Karnataka|12.64|76.15|154|0
+Hangaragi|IN|Bagalkot, Karnataka|16.06|75.65|154|0
+Hangaravalli|IN|Chikkamagaluru, Karnataka|13.30|75.63|154|0
+Hangarga|IN|Latur, Maharashtra|18.12|76.75|154|0
+Hangarga|IN|Osmanabad, Maharashtra|17.80|76.22|154|0
+Hangarga|IN|Nizamabad, Telangana|18.59|77.78|154|0
+Hangarga|IN|Nizamabad, Telangana|18.79|77.87|154|0
+Hangarga|IN|Kamareddy, Telangana|18.43|77.57|154|0
+Hangarga B|IN|Kalaburagi, Karnataka|16.85|76.60|154|0
+Hangarga K|IN|Kalaburagi, Karnataka|16.48|76.56|154|0
+Hangargi|IN|Vijayapura, Karnataka|16.47|75.93|154|0
+Hangargi|IN|Vijayapura, Karnataka|16.49|75.86|154|0
+Hange|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Hangewadi|IN|Ahmednagar, Maharashtra|18.27|74.30|154|0
+Hangirge|IN|Solapur, Maharashtra|17.24|75.31|154|0
+Hanglik|IN|Kurung Kumey, Arunachal Pradesh|28.04|93.29|154|0
+Hango|IN|Kinnaur, Himachal Pradesh|31.83|78.54|154|0
+Hangola|IN|Panchkula, Haryana|30.53|77.03|154|0
+Hangoli|IN|Yamunanagar, Haryana|30.53|77.01|154|0
+Hangrum|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Hangshapal|IN|South Garo Hills, Meghalaya|25.33|90.83|154|0
+Hangwa|IN|Kondagaon, Chhattisgarh|20.32|81.15|154|0
+Hanhat|IN|Lohardaga, Jharkhand|23.48|84.91|154|0
+Hani Heda|IN|Baran, Rajasthan|24.80|76.67|154|0
+Hanike|IN|Hassan, Karnataka|13.23|75.87|154|0
+Haniya|IN|Shivamogga, Karnataka|13.86|75.08|154|0
+Hanjagi|IN|Solapur, Maharashtra|17.51|76.19|154|0
+Hanjiwera|IN|Baramulla, Jammu and Kashmir|34.14|74.60|154|0
+Hankon|IN|Uttara Kannada, Karnataka|14.90|74.19|154|0
+Hanmajipet|IN|Kamareddy, Telangana|18.43|78.00|154|0
+Hanmajipet|IN|Rajanna Sircilla, Telangana|18.50|78.80|154|0
+Hanmanthraopet|IN|Sangareddy, Telangana|18.04|77.83|154|0
+Hanmant Vadiye|IN|Sangli, Maharashtra|17.32|74.40|154|0
+Hanna Vinaika|IN|Chitrakoot, Uttar Pradesh|25.31|81.29|154|0
+Hannikeri|IN|Belagavi, Karnataka|15.84|74.71|154|0
+Hannur|IN|Solapur, Maharashtra|17.64|76.20|154|0
+Hanoda|IN|Durg, Chhattisgarh|21.13|81.30|154|0
+Hanoh|IN|Hamirpur, Himachal Pradesh|31.67|76.69|154|0
+Hanojipet|IN|Nizamabad, Telangana|18.54|78.39|154|0
+Hanoko|IN|Lower Subansiri, Arunachal Pradesh|27.32|93.52|154|0
+Hanol|IN|Bhavnagar, Gujarat|21.62|71.75|154|0
+Hanoo|IN|Leh Ladakh, Ladakh|34.59|76.76|154|0
+Hanori|IN|Karnal, Haryana|29.59|76.11|154|0
+Hanotiya|IN|Chhindwara, Madhya Pradesh|22.19|78.58|154|0
+Hanpatri|IN|Kanker, Chhattisgarh|19.57|81.15|154|0
+Hanral|IN|Hooghly, West Bengal|22.95|88.39|154|0
+Hanraldaspur|IN|Hooghly, West Bengal|22.39|88.39|154|0
+Hansa|IN|Lahul and Spiti, Himachal Pradesh|32.62|77.38|154|0
+Hansa|IN|Nizamabad, Telangana|18.67|77.78|154|0
+Hansa|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hansa|IN|Araria, Bihar|26.09|87.32|154|0
+Hansadih|IN|Patna, Bihar|25.22|85.02|154|0
+Hansalpur|IN|Ahmadabad, Gujarat|23.10|72.06|154|0
+Hansapore|IN|Navsari, Gujarat|20.91|72.92|154|0
+Hansapur|IN|Sikar, Rajasthan|27.48|75.62|154|0
+Hansapur|IN|Patan, Gujarat|23.86|72.15|154|0
+Hansari|IN|Ashoknagar, Madhya Pradesh|24.83|78.15|154|0
+Hansasar|IN|Jhunjhunu, Rajasthan|28.18|75.30|154|0
+Hansasar|IN|Bikaner, Rajasthan|27.48|73.31|154|0
+Hansasari|IN|Jhunjhunu, Rajasthan|28.20|75.31|154|0
+Hansawadi|IN|Shivamogga, Karnataka|13.97|75.62|154|0
+Hans Barauli|IN|Hardoi, Uttar Pradesh|27.30|80.38|154|0
+Hansela|IN|Agra, Uttar Pradesh|27.23|77.66|154|0
+Hansemau|IN|Kanpur Dehat, Uttar Pradesh|26.25|79.87|154|0
+Hansera|IN|Bikaner, Rajasthan|28.44|73.64|154|0
+Hanship|IN|Pherzawl, Manipur|24.16|93.21|154|0
+Hansi|IN|Vijaynagar, Karnataka|14.95|76.30|154|0
+Hansikewal|IN|Vaishali, Bihar|25.86|85.30|154|0
+Hansipur|IN|Mirzapur, Uttar Pradesh|25.16|82.87|154|0
+Hansiyawas|IN|Churu, Rajasthan|28.83|75.42|154|0
+Hans Kalan|IN|Ludhiana, Punjab|30.76|75.56|154|0
+Hansopur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hanspukuria|IN|Nadia, West Bengal|23.70|88.51|154|0
+Hanspur|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Hanspur|IN|Neemuch, Madhya Pradesh|24.48|75.14|154|0
+Hanspur|IN|Begusarai, Bihar|25.42|86.13|154|0
+Hansra|IN|Birbhum, West Bengal|23.72|87.55|154|0
+Hansrajpur|IN|Ayodhya, Uttar Pradesh|26.69|81.67|154|0
+Hansron|IN|Shahid Bhagat Singh Nagar, Punjab|31.10|76.04|154|0
+Hansua|IN|Vidisha, Madhya Pradesh|23.46|77.89|154|0
+Hansuadih|IN|Deoghar, Jharkhand|24.52|86.51|154|0
+Hansuwapara|IN|Barabanki, Uttar Pradesh|27.19|81.06|154|0
+Hanswadih|IN|Bhojpur, Bihar|25.41|84.40|154|0
+Hanswara|IN|Muzaffarpur, Bihar|26.27|85.43|154|0
+Hantala|IN|Katni, Madhya Pradesh|23.96|80.67|154|0
+Hantal Anantabati|IN|Howrah, West Bengal|22.64|88.14|154|0
+Hanthur|IN|Chikkamagaluru, Karnataka|13.06|75.64|154|0
+Hantoda|IN|Amravati, Maharashtra|21.14|77.30|154|0
+Hantra|IN|Bharatpur, Rajasthan|27.12|77.25|154|0
+Hantuka|IN|Puri, Odisha|19.87|85.75|154|0
+Hanukhera|IN|Chhatarpur, Madhya Pradesh|25.25|80.24|154|0
+Hanumanagutti|IN|Y.S.R., Andhra Pradesh|14.68|78.57|154|0
+Hanumanahalli|IN|Kolar, Karnataka|13.17|78.29|154|0
+Hanumanahalli|IN|Tumakuru, Karnataka|13.52|77.10|154|0
+Hanumanahalli|IN|Davangere, Karnataka|14.17|75.75|154|0
+Hanumanamatti|IN|Haveri, Karnataka|14.66|75.56|154|0
+Hanuman Barog|IN|Solan, Himachal Pradesh|30.90|77.10|154|0
+Hanuman Chatti|IN|Chamoli, Uttarakhand|30.69|79.51|154|0
+Hanuman Chatti|IN|Uttar Kashi, Uttarakhand|30.93|78.40|154|0
+Hanumandoddi|IN|Raichur, Karnataka|16.34|77.39|154|0
+Hanumanganj|IN|Pratapgarh, Uttar Pradesh|21.57|81.65|154|0
+Hanumanganj|IN|Ballia, Uttar Pradesh|25.80|84.14|154|0
+Hanumangarh|IN|Sidhi, Madhya Pradesh|24.36|81.64|154|0
+Hanumaniya|IN|Ratlam, Madhya Pradesh|23.33|75.03|154|0
+Hanuman Nagar|IN|Bikaner, Rajasthan|28.35|72.76|154|0
+Hanuman Nagar Chouraha|IN|Madhepura, Bihar|25.93|86.79|154|0
+Hanumanpur|IN|Kanker, Chhattisgarh|19.55|81.17|154|0
+Hanumanpur|IN|Anugul, Odisha|21.15|85.07|154|0
+Hanumanpura|IN|Jhunjhunu, Rajasthan|28.03|75.20|154|0
+Hanumanta Nagar|IN|Murshidabad, West Bengal|24.33|88.06|154|0
+Hanumanthagudi|IN|Sivaganga, Tamil Nadu|9.92|78.87|154|0
+Hanumanthandalam|IN|Kanchipuram, Tamil Nadu|12.61|79.76|154|0
+Hanumanthanpatti|IN|Theni, Tamil Nadu|9.77|77.31|154|0
+Hanumanthapur|IN|Jangoan, Telangana|17.79|79.14|154|0
+Hanumanthapura|IN|Tumakuru, Karnataka|13.83|77.20|154|0
+Hanumanthapura|IN|Hassan, Karnataka|12.95|76.09|154|0
+Hanumanthapura|IN|Davangere, Karnataka|14.56|76.36|154|0
+Hanumanthapuram|IN|Tirupati, Andhra Pradesh|13.60|79.39|154|0
+Hanumanthapuram|IN|Krishna, Andhra Pradesh|16.30|80.88|154|0
+Hanumanthapuram|IN|Chengalpattu, Tamil Nadu|12.68|79.98|154|0
+Hanumanthapuram|IN|Mayiladuthurai, Tamil Nadu|11.33|79.74|154|0
+Hanumantharayankottai|IN|Dindigul, Tamil Nadu|10.30|77.91|154|0
+Hanumantharayunipalli|IN|Prakasam, Andhra Pradesh|15.29|79.00|154|0
+Hanumantheertham|IN|Krishnagiri, Tamil Nadu|11.87|78.38|154|0
+Hanumanthunaidupeta|IN|Srikakulam, Andhra Pradesh|18.54|84.27|154|0
+Hanumanthunigudem|IN|Eluru, Andhra Pradesh|16.86|80.84|154|0
+Hanumanti|IN|Pauri Garhwal, Uttarakhand|29.81|78.61|154|0
+Hanumantia|IN|Neemuch, Madhya Pradesh|24.44|75.29|154|0
+Hanumantkheda|IN|Aurangabad, Maharashtra|20.52|75.35|154|0
+Hanumapur|IN|Haveri, Karnataka|14.75|75.61|154|0
+Hanumapuram|IN|Yadadri Bhuvanagiri, Telangana|17.54|78.85|154|0
+Hanumapuram|IN|Prakasam, Andhra Pradesh|15.67|80.06|154|0
+Hanumasagara|IN|Davangere, Karnataka|14.28|75.63|154|0
+Hanumatmal|IN|Valsad, Gujarat|20.55|73.33|154|0
+Hanumoji Palem|IN|Bapatla, Andhra Pradesh|15.84|80.22|154|0
+Hanutia|IN|Jaipur, Rajasthan|27.33|75.84|154|0
+Hanutia|IN|Ajmer, Rajasthan|25.94|75.00|154|0
+Hanutpura|IN|Jaipur, Rajasthan|27.38|75.79|154|0
+Hanwadi|IN|Akola, Maharashtra|20.93|76.95|154|0
+Hanwal|IN|Koppal, Karnataka|15.51|76.54|154|0
+Hanwara|IN|Godda, Jharkhand|25.03|87.32|154|0
+Haochong|IN|Noney, Manipur|24.88|93.68|154|0
+Haokha|IN|Thoubal, Manipur|24.66|93.98|154|0
+Haokhongching|IN|Kangpokpi, Manipur|24.66|94.11|154|0
+Haorang Kairel|IN|Imphal West, Manipur|24.76|93.90|154|0
+Haoreibi|IN|Imphal West, Manipur|24.70|93.91|154|0
+Haoreibi Mayai Leikai|IN|Thoubal, Manipur|24.70|93.92|154|0
+Haotak Khullen|IN|Churachandpur, Manipur|24.35|93.80|154|0
+Haotakphailen|IN|Churachandpur, Manipur|24.32|93.83|154|0
+Hapa|IN|Jaisalmer, Rajasthan|26.52|70.78|154|0
+Hapa|IN|Sabar Kantha, Gujarat|23.57|72.92|154|0
+Hapachara|IN|Chirang, Assam|26.49|90.65|154|0
+Hapania|IN|Purba Bardhaman, West Bengal|23.54|88.22|154|0
+Hapa RS|IN|Jamnagar, Gujarat|22.47|70.11|154|0
+Hapas|IN|Sikar, Rajasthan|27.75|74.95|154|0
+Hapatnar|IN|Anantnag, Jammu and Kashmir|33.75|75.22|154|0
+Hapawas|IN|Dausa, Rajasthan|26.74|76.12|154|0
+Haphasar|IN|Bikaner, Rajasthan|28.38|73.41|154|0
+Haphu|IN|Gumla, Jharkhand|23.04|84.54|154|0
+Haphuwa|IN|Chatra, Jharkhand|24.19|84.82|154|0
+Hapotia|IN|Lakhimpur, Assam|27.41|94.55|154|0
+Haptiagachh|IN|Dinajpur Uttar, West Bengal|25.25|88.77|154|0
+Hapuk|IN|Kurung Kumey, Arunachal Pradesh|27.59|93.44|154|0
+Har|IN|Kangra, Himachal Pradesh|32.15|76.03|154|0
+Hara|IN|Pathankot, Punjab|32.33|75.80|154|0
+Hara|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Hara|IN|Chatra, Jharkhand|24.34|84.72|154|0
+Harabagh|IN|Mandi, Himachal Pradesh|31.98|76.82|154|0
+Harabari|IN|Dibrugarh, Assam|27.48|95.02|154|0
+Harad|IN|Anuppur, Madhya Pradesh|23.13|81.91|154|0
+Haradagere|IN|Tumakuru, Karnataka|13.03|76.91|154|0
+Haradanahalli|IN|Hassan, Karnataka|12.85|76.20|154|0
+Haradaput|IN|Koraput, Odisha|18.99|82.50|154|0
+Haradham|IN|Nadia, West Bengal|23.15|88.53|154|0
+Haradi|IN|Udupi, Karnataka|13.43|74.71|154|0
+Haradiya|IN|Bhojpur, Bihar|25.55|84.49|154|0
+Haradula|IN|Raipur, Chhattisgarh|20.49|81.42|154|0
+Haradur|IN|Kodagu, Karnataka|12.49|75.83|154|0
+Haragadde|IN|Bengaluru Urban, Karnataka|12.76|77.66|154|0
+Haragapur|IN|Belagavi, Karnataka|16.28|74.46|154|0
+Harail|IN|Samastipur, Bihar|25.86|85.78|154|0
+Haraipur|IN|Kannauj, Uttar Pradesh|26.96|79.79|154|0
+Haraipur|IN|Birbhum, West Bengal|23.88|87.56|154|0
+Haraivli|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Haraiya|IN|Gorakhpur, Uttar Pradesh|26.58|83.59|154|0
+Haraj|IN|Firozepur, Punjab|30.92|74.62|154|0
+Haraji|IN|Saran, Bihar|25.74|85.01|154|0
+Haraj Narullahpur|IN|Purbi Champaran, Bihar|26.69|85.17|154|0
+Harakabhavi|IN|Vijaynagar, Karnataka|14.72|76.42|154|0
+Harakanahalu|IN|Vijaynagar, Karnataka|14.85|75.85|154|0
+Harakanahalu|IN|Vijaynagar, Karnataka|14.76|76.26|154|0
+Harakhapur|IN|Chhotaudepur, Gujarat|15.59|73.59|154|0
+Harakhpur|IN|Ayodhya, Uttar Pradesh|26.67|81.84|154|0
+Harakhpur|IN|Pratapgarh, Uttar Pradesh|21.25|81.65|154|0
+Harakhpur Kotwa|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Harak Pathar|IN|Dibrugarh, Assam|27.47|94.91|154|0
+Harakpur|IN|Maharajganj, Uttar Pradesh|27.10|83.65|154|0
+Harakpura|IN|Chhindwara, Madhya Pradesh|22.57|78.74|154|0
+Haral|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Haral|IN|Washim, Maharashtra|19.98|76.87|154|0
+Haralahalli|IN|Davangere, Karnataka|14.19|75.66|154|0
+Haralakatte|IN|Hassan, Karnataka|13.45|76.34|154|0
+Harali|IN|Howrah, West Bengal|22.75|87.95|154|0
+Haraltari|IN|Dhubri, Assam|26.30|90.14|154|0
+Haralu|IN|Vijaynagar, Karnataka|14.82|76.16|154|0
+Haralur|IN|Tumakuru, Karnataka|13.25|77.17|154|0
+Haram|IN|Amravati, Maharashtra|21.25|77.46|154|0
+Haram|IN|Dantewada, Chhattisgarh|18.98|81.39|154|0
+Haram|IN|Hazaribagh, Jharkhand|23.89|85.31|154|0
+Haramaghatta|IN|Shivamogga, Karnataka|14.04|75.65|154|0
+Haramal|IN|Kalahandi, Odisha|19.54|82.88|154|0
+Haramau|IN|Kanpur Dehat, Uttar Pradesh|26.26|79.84|154|0
+Haramba|IN|Chandrapur, Maharashtra|19.97|79.92|154|0
+Haramjanga|IN|Purulia, West Bengal|23.32|86.47|154|0
+Haramlohar|IN|Ranchi, Jharkhand|23.05|85.81|154|0
+Haranagar|IN|Nadia, West Bengal|23.68|88.27|154|0
+Haranagiri|IN|Haveri, Karnataka|14.74|75.71|154|0
+Harana Kachhaar|IN|Sonbhadra, Uttar Pradesh|24.25|83.37|154|0
+Haranandapur|IN|24 Paraganas South, West Bengal|22.31|88.33|154|0
+Harang|IN|Kurung Kumey, Arunachal Pradesh|27.54|93.25|154|0
+Harangam|IN|Navsari, Gujarat|20.79|73.15|154|0
+Harangaon|IN|Dewas, Madhya Pradesh|22.76|76.97|154|0
+Harangera|IN|Kalaburagi, Karnataka|16.73|76.69|154|0
+Harangi Project|IN|Kodagu, Karnataka|12.49|75.91|154|0
+Harangul|IN|Parbhani, Maharashtra|18.91|76.65|154|0
+Harangul BK|IN|Latur, Maharashtra|18.38|76.50|154|0
+Harangul KH|IN|Latur, Maharashtra|18.38|76.50|154|0
+Harankhed|IN|Buldhana, Maharashtra|20.89|76.20|154|0
+Haran Khudi|IN|Mirzapur, Uttar Pradesh|24.68|82.74|154|0
+Haranpur Kalan|IN|Aligarh, Uttar Pradesh|28.01|78.59|154|0
+Haraorou|IN|Imphal East, Manipur|24.91|93.98|154|0
+Harapur|IN|Raichur, Karnataka|15.86|76.69|154|0
+Haraputa|IN|Kokrajhar, Assam|26.48|90.05|154|0
+Harara|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Harar Fatehpur|IN|Shamli, Uttar Pradesh|29.55|77.39|154|0
+Harasankar|IN|Medinipur East, West Bengal|22.46|87.77|154|0
+Haraswada|IN|East Nimar, Madhya Pradesh|21.81|76.20|154|0
+Haraswat|IN|Alirajpur, Madhya Pradesh|22.00|74.00|154|0
+Harathalu|IN|Shivamogga, Karnataka|14.02|75.18|154|0
+Harati|IN|Kolar, Karnataka|13.07|78.21|154|0
+Harauli|IN|Jalaun, Uttar Pradesh|26.27|79.15|154|0
+Harauli|IN|Vaishali, Bihar|25.69|85.24|154|0
+Haraulia|IN|Bareilly, Uttar Pradesh|28.23|79.43|154|0
+Harauni|IN|Lucknow, Uttar Pradesh|26.71|80.75|154|0
+Harautha|IN|Aligarh, Uttar Pradesh|27.69|77.89|154|0
+Haravigondanahalli|IN|Chitradurga, Karnataka|14.35|76.84|154|0
+Harawala|IN|Dehradun, Uttarakhand|30.32|78.00|154|0
+Harayu Khurd|IN|Patiala, Punjab|29.92|76.01|154|0
+Harbansh Pur|IN|Kanpur Nagar, Uttar Pradesh|26.30|80.27|154|0
+Harbanspur|IN|Auraiya, Uttar Pradesh|26.75|79.58|154|0
+Harbanspur Dharam|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Harbarh|IN|Bageshwar, Uttarakhand|29.84|79.78|154|0
+Harbaspur|IN|Jaunpur, Uttar Pradesh|26.58|82.58|154|0
+Harbatiyali|IN|Morbi, Gujarat|22.59|70.65|154|0
+Harbhanga|IN|Madhubani, Bihar|26.32|86.15|154|0
+Harbhangi|IN|24 Paraganas South, West Bengal|22.22|88.65|154|0
+Harchadpur Nizampur|IN|Haridwar, Uttarakhand|29.70|77.85|154|0
+Harchana|IN|Bulandshahr, Uttar Pradesh|28.52|77.79|154|0
+Harchandera|IN|Tonk, Rajasthan|26.13|75.89|154|0
+Harchandi|IN|Banka, Bihar|24.23|84.53|154|0
+Harchandkhera|IN|Kanpur Nagar, Uttar Pradesh|26.24|80.43|154|0
+Harchandpur|IN|Jalaun, Uttar Pradesh|26.26|79.17|154|0
+Harchandpura|IN|Patiala, Punjab|30.03|76.19|154|0
+Harche|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Harcheri|IN|Ratnagiri, Maharashtra|16.99|73.31|154|0
+Harda|IN|Jhargram, West Bengal|22.50|86.99|154|0
+Harda|IN|Purnia, Bihar|25.71|87.44|154|0
+Hardaf|IN|Nanded, Maharashtra|19.44|77.69|154|0
+Hardaf|IN|Nanded, Maharashtra|19.86|78.06|154|0
+HardagKalan|IN|Garhwa, Jharkhand|24.23|83.61|154|0
+Hardakhale|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Hardallimandalli|IN|Udupi, Karnataka|13.58|74.82|154|0
+Hardamnagar|IN|Maldah, West Bengal|25.01|88.14|154|0
+Hardaskabas|IN|Sikar, Rajasthan|27.50|75.90|154|0
+Hardaspur|IN|Sultanpur, Uttar Pradesh|26.14|82.23|154|0
+Hardaspur|IN|Bareilly, Uttar Pradesh|28.11|79.11|154|0
+Hardaspur|IN|Pilibhit, Uttar Pradesh|28.87|79.80|154|0
+Hardas Pur|IN|Mau, Uttar Pradesh|25.86|83.52|154|0
+Hardaspur|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Hardaspur|IN|Mahisagar, Gujarat|23.14|73.57|154|0
+Hardaspur Diara|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hardaspur Garhi|IN|Bijnor, Uttar Pradesh|29.16|78.12|154|0
+Hardasspur|IN|Kapurthala, Punjab|31.24|75.71|154|0
+Hardattpur|IN|Ballia, Uttar Pradesh|25.92|84.21|154|0
+Hardauli|IN|Kanpur Nagar, Uttar Pradesh|26.32|80.27|154|0
+Hardauli|IN|Banda, Uttar Pradesh|25.50|80.33|154|0
+Hardayalpura|IN|Sikar, Rajasthan|27.63|75.22|154|0
+Hardi|IN|Bahraich, Uttar Pradesh|27.56|81.39|154|0
+Hardi|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hardi|IN|Panna, Madhya Pradesh|24.93|80.36|154|0
+Hardi|IN|Balod, Chhattisgarh|20.82|81.33|154|0
+Hardi|IN|Bemetara, Chhattisgarh|21.95|81.58|154|0
+Hardi|IN|Rajnandgaon, Chhattisgarh|21.14|80.92|154|0
+Hardia|IN|Jhunjhunu, Rajasthan|27.86|75.74|154|0
+Hardia|IN|Giridih, Jharkhand|24.68|85.94|154|0
+Hardia|IN|Siwan, Bihar|26.32|84.46|154|0
+Hardia|IN|Purbi Champaran, Bihar|26.66|84.54|154|0
+Hardia|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hardia|IN|Begusarai, Bihar|25.51|86.48|154|0
+Hardiamo|IN|Bokaro, Jharkhand|23.48|85.50|154|0
+Hardi Badi|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hardi Chak|IN|Gorakhpur, Uttar Pradesh|26.64|83.31|154|0
+Hardigachh|IN|Darjeeling, West Bengal|27.04|88.26|154|0
+Hardi Gulalpur|IN|Mirzapur, Uttar Pradesh|24.73|82.43|154|0
+Hardi J|IN|Janjgir-champa, Chhattisgarh|22.00|82.65|154|0
+Hardi Jhariya|IN|Jashpur, Chhattisgarh|21.93|83.26|154|0
+Hardipali|IN|Sambalpur, Odisha|21.78|84.32|154|0
+Hardi S|IN|Janjgir-champa, Chhattisgarh|21.91|82.68|154|0
+Hardi Saon|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Harditonakala|IN|Bilaspur, Chhattisgarh|22.01|82.17|154|0
+Hardiya|IN|Purbi Champaran, Bihar|26.96|84.67|154|0
+Hardobora|IN|Baramulla, Jammu and Kashmir|34.09|74.50|154|0
+Hardo Chhani|IN|Gurdaspur, Punjab|32.06|75.25|154|0
+Hardoi|IN|Aligarh, Uttar Pradesh|27.95|78.47|154|0
+Hardoi|IN|Etawah, Uttar Pradesh|26.93|79.07|154|0
+Hardoia|IN|Amethi, Uttar Pradesh|26.37|81.77|154|0
+Hardoi Guzar|IN|Jalaun, Uttar Pradesh|26.05|79.34|154|0
+Hardoiya|IN|Ayodhya, Uttar Pradesh|26.60|81.93|154|0
+Hardo Jhande|IN|Gurdaspur, Punjab|31.79|75.15|154|0
+Hardokhanpur|IN|Hoshiarpur, Punjab|31.55|75.56|154|0
+Hardoli|IN|Chitrakoot, Uttar Pradesh|25.34|80.94|154|0
+Hardoli|IN|Chandrapur, Maharashtra|20.62|79.93|154|0
+Hardoli|IN|Bhandara, Maharashtra|20.88|79.82|154|0
+Hardoli|IN|Gondia, Maharashtra|21.21|80.39|154|0
+Hardoli|IN|Bhandara, Maharashtra|21.35|79.67|154|0
+Hardoli|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hardoli|IN|Koraput, Odisha|19.05|82.55|154|0
+Hardo Maura|IN|Amritsar, Punjab|31.75|74.68|154|0
+Hardon|IN|Fatehpur, Uttar Pradesh|25.76|81.16|154|0
+Hardon|IN|Amethi, Uttar Pradesh|26.21|81.68|154|0
+Hardo Neknama|IN|Hoshiarpur, Punjab|31.42|74.89|154|0
+Hardorwal|IN|Gurdaspur, Punjab|31.92|74.93|154|0
+Hardot|IN|Raisen, Madhya Pradesh|23.52|78.27|154|0
+Hardu|IN|Auraiya, Uttar Pradesh|26.81|79.65|154|0
+Hardua|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Hardua|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hardua Kala|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Hardua Mangarh|IN|Damoh, Madhya Pradesh|23.64|79.61|154|0
+Hardua Panji|IN|Damoh, Madhya Pradesh|23.25|79.68|154|0
+Harduchanam|IN|Baramulla, Jammu and Kashmir|34.31|74.32|154|0
+Harduli|IN|Jabalpur, Madhya Pradesh|23.22|80.34|154|0
+Hardushiva|IN|Baramulla, Jammu and Kashmir|34.37|74.45|154|0
+Hardushora|IN|Baramulla, Jammu and Kashmir|34.08|74.50|154|0
+Hardutt Nagar|IN|Bahraich, Uttar Pradesh|27.78|81.71|154|0
+Harduwa|IN|Prayagraj, Uttar Pradesh|25.43|81.84|154|0
+Harduwa|IN|Katni, Madhya Pradesh|24.06|80.77|154|0
+Harduwa Camp|IN|Panna, Madhya Pradesh|24.54|80.03|154|0
+Harduya Sadak|IN|Damoh, Madhya Pradesh|23.64|79.61|154|0
+Hardwahi|IN|Panna, Madhya Pradesh|24.57|80.18|154|0
+Hardwan|IN|Gaya, Bihar|24.46|85.14|154|0
+Hardwara|IN|Katni, Madhya Pradesh|23.94|80.18|154|0
+Haregaon|IN|Latur, Maharashtra|18.25|76.50|154|0
+Harekala|IN|Dakshina Kannada, Karnataka|12.85|74.92|154|0
+Hareknagar|IN|Murshidabad, West Bengal|24.02|87.93|154|0
+Harekrishnapur|IN|Medinipur West, West Bengal|22.61|87.72|154|0
+Harekrishnapur|IN|Murshidabad, West Bengal|23.60|88.22|154|0
+Harekrishnapur|IN|Bhadrak, Odisha|20.81|86.83|154|0
+Harekrushnapur|IN|Mayurbhanj, Odisha|21.84|87.04|154|0
+Harendranagar|IN|24 Paraganas South, West Bengal|21.87|88.32|154|0
+Hareshwar|IN|Chhotaudepur, Gujarat|15.59|73.38|154|0
+Hareshwar|IN|Raigad, Maharashtra|17.99|73.02|154|0
+Hareshwari Dighi|IN|Madhepura, Bihar|25.93|86.79|154|0
+Harethikala|IN|Janjgir-champa, Chhattisgarh|21.79|82.86|154|0
+Haretikhal|IN|Rudra Prayag, Uttarakhand|30.44|79.38|154|0
+Hareveli|IN|North, Delhi|28.80|77.04|154|0
+Harewa|IN|Saharsa, Bihar|25.88|86.60|154|0
+Hargana|IN|Fatehgarh Sahib, Punjab|30.74|76.36|154|0
+Hargankhedi|IN|Agar Malwa, Madhya Pradesh|23.60|76.15|154|0
+Harganpur|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Harganpur Sajauli|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Hargaon|IN|Amethi, Uttar Pradesh|26.37|81.67|154|0
+Hargaon ND|IN|Sitapur, Uttar Pradesh|27.77|80.73|154|0
+Hargara|IN|Purulia, West Bengal|23.45|86.17|154|0
+Hargarh Bazar|IN|Mirzapur, Uttar Pradesh|25.20|82.30|154|0
+Hargawan|IN|Nalanda, Bihar|25.14|85.56|154|0
+Hargovindpur|IN|Vaishali, Bihar|25.68|85.55|154|0
+Hargram|IN|Purba Bardhaman, West Bengal|23.39|87.95|154|0
+Hargude|IN|Pune, Maharashtra|18.21|74.10|154|0
+Harha|IN|Sultanpur, Uttar Pradesh|26.26|82.08|154|0
+Harha|IN|Firozabad, Uttar Pradesh|24.01|78.03|154|0
+Harhachcha|IN|Darbhanga, Bihar|25.75|85.65|154|0
+Harhamafi|IN|Banda, Uttar Pradesh|25.24|80.65|154|0
+Harha Malikapur|IN|Hardoi, Uttar Pradesh|27.56|79.76|154|0
+Harhara|IN|Giridih, Jharkhand|24.68|86.08|154|0
+Harhargutu|IN|East Singhbum, Jharkhand|22.80|86.20|154|0
+Harhari|IN|Murshidabad, West Bengal|24.31|87.95|154|0
+Harharia Chak|IN|Murshidabad, West Bengal|24.20|88.15|154|0
+Harharpur|IN|Bareilly, Uttar Pradesh|28.54|79.63|154|0
+Harhu|IN|Ranchi, Jharkhand|23.60|84.96|154|0
+Hari|IN|Lower Subansiri, Arunachal Pradesh|27.58|93.84|154|0
+Haria|IN|Valsad, Gujarat|20.53|72.92|154|0
+Hariada|IN|Jodhpur, Rajasthan|26.18|73.50|154|0
+Hariadih|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Hariahan Kalan|IN|Ballia, Uttar Pradesh|25.74|84.38|154|0
+Harialgara|IN|Bankura, West Bengal|22.98|86.78|154|0
+Hariamukh|IN|Nagaon, Assam|26.23|92.52|154|0
+Harianka|IN|Kendrapara, Odisha|20.45|86.30|154|0
+Harianta|IN|Cuttack, Odisha|20.54|85.97|154|0
+Hariatara|IN|Medinipur West, West Bengal|22.34|87.27|154|0
+Hariath|IN|Darbhanga, Bihar|26.24|86.18|154|0
+Haribad|IN|Barwani, Madhya Pradesh|21.99|75.14|154|0
+Haribanshpur|IN|Gonda, Uttar Pradesh|26.89|82.19|154|0
+Haribanshpur|IN|Basti, Uttar Pradesh|26.75|82.58|154|0
+Haribanshpur|IN|Siddharth Nagar, Uttar Pradesh|27.37|83.15|154|0
+Hari Behna|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Haribela|IN|Sitamarhi, Bihar|26.85|85.58|154|0
+Haribhanga|IN|Murshidabad, West Bengal|24.51|87.90|154|0
+Haribhanj|IN|Saraikela Kharsawan, Jharkhand|22.81|85.83|154|0
+Haribor Naharoni|IN|Lakhimpur, Assam|27.12|93.93|154|0
+Harichandanpur|IN|Khordha, Odisha|19.85|85.23|154|0
+Harichandrapuram|IN|Thiruvallur, Tamil Nadu|13.17|79.75|154|0
+Harichanra Pimpri|IN|Beed, Maharashtra|19.06|76.07|154|0
+Haridapadar|IN|Ganjam, Odisha|19.60|84.67|154|0
+Haridasapalli|IN|Vikarabad, Telangana|17.31|77.79|154|0
+Haridaspur|IN|Hooghly, West Bengal|22.95|88.39|154|0
+Haridaspur|IN|Birbhum, West Bengal|24.25|87.75|154|0
+Haridaspur|IN|Baleshwar, Odisha|21.71|87.45|154|0
+Haridaspur|IN|Bhagalpur, Bihar|25.37|86.36|154|0
+Haridaspur|IN|Muzaffarpur, Bihar|26.12|85.38|154|0
+Haridasupuram|IN|Srikakulam, Andhra Pradesh|18.67|84.37|154|0
+Haridravathi|IN|Shivamogga, Karnataka|14.03|75.13|154|0
+Harigada|IN|Ganjam, Odisha|20.12|84.58|154|0
+Harigarh|IN|Jhalawar, Rajasthan|24.66|76.26|154|0
+Harigarh Kingan|IN|Kaithal, Haryana|29.80|76.42|154|0
+Harigawan|IN|Garhwa, Jharkhand|24.17|83.81|154|0
+Harihalli|IN|Hassan, Karnataka|12.84|75.86|154|0
+Harihans|IN|Siwan, Bihar|26.23|84.36|154|0
+Harihara|IN|Kodagu, Karnataka|12.06|75.99|154|0
+Hariharapallathadka|IN|Dakshina Kannada, Karnataka|12.61|75.61|154|0
+Hariharapura|IN|Hassan, Karnataka|12.86|76.24|154|0
+Hariharapuram|IN|Thiruvananthapuram, Kerala|8.79|76.70|154|0
+Hariharganj|IN|Fatehpur, Uttar Pradesh|26.15|80.59|154|0
+Hariharganj|IN|Pratapgarh, Uttar Pradesh|21.54|81.65|154|0
+Harihar Kshetra|IN|Saran, Bihar|25.69|85.18|154|0
+Hariharpur|IN|Farrukhabad, Uttar Pradesh|27.90|78.09|154|0
+Hariharpur|IN|Kannauj, Uttar Pradesh|27.14|79.44|154|0
+Hariharpur|IN|Banda, Uttar Pradesh|25.20|80.65|154|0
+Hariharpur|IN|Varanasi, Uttar Pradesh|25.35|82.82|154|0
+Hariharpur|IN|Jaunpur, Uttar Pradesh|26.69|81.55|154|0
+Hariharpur|IN|Ambedkar Nagar, Uttar Pradesh|26.43|82.99|154|0
+Hariharpur|IN|Mirzapur, Uttar Pradesh|25.75|83.95|154|0
+Hariharpur|IN|Hardoi, Uttar Pradesh|27.45|80.34|154|0
+Hariharpur|IN|Bahraich, Uttar Pradesh|27.46|81.66|154|0
+Hariharpur|IN|Ballia, Uttar Pradesh|25.83|84.27|154|0
+Hariharpur|IN|Kanker, Chhattisgarh|20.02|81.64|154|0
+Hariharpur|IN|Medinipur West, West Bengal|22.45|87.63|154|0
+Hariharpur|IN|Nayagarh, Odisha|20.02|85.08|154|0
+Hariharpur|IN|Anugul, Odisha|21.01|85.15|154|0
+Hariharpur|IN|Dumka, Jharkhand|24.49|86.78|154|0
+Hariharpur|IN|Garhwa, Jharkhand|23.95|85.98|154|0
+Hariharpur|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Hariharpur|IN|Ramgarh, Jharkhand|23.58|85.30|154|0
+Hariharpur|IN|Saran, Bihar|26.00|84.69|154|0
+Hariharpur|IN|Begusarai, Bihar|25.42|86.13|154|0
+Hariharpur Bedauli|IN|Mirzapur, Uttar Pradesh|25.15|82.58|154|0
+Hariharpur Kala|IN|Siwan, Bihar|26.26|84.60|154|0
+Hariharpur Kayasthan|IN|Ayodhya, Uttar Pradesh|26.75|81.83|154|0
+Harihar Pur Lalgarh|IN|Siwan, Bihar|26.26|84.60|154|0
+Hariharpur Rani|IN|Shravasti, Uttar Pradesh|27.70|81.88|154|0
+Hariharpursimra|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Hari Javalga|IN|Latur, Maharashtra|18.13|76.75|154|0
+Harijhama|IN|Medinipur East, West Bengal|22.46|87.77|154|0
+Hari Ke Kalan|IN|Sri Muktsar Sahib, Punjab|30.48|74.73|154|0
+Harikesavanallur|IN|Tirunelveli, Tamil Nadu|8.71|77.51|154|0
+Harikhsa|IN|Bhind, Madhya Pradesh|26.58|78.39|154|0
+Haril|IN|Kupwara, Jammu and Kashmir|34.37|74.30|154|0
+Harilochanpur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harimangalpara|IN|Dhalai, Tripura|23.88|91.90|154|0
+Hari Mau|IN|Amethi, Uttar Pradesh|26.32|81.65|154|0
+Harina|IN|East Singhbum, Jharkhand|22.62|86.16|154|0
+Hari Nagar|IN|Muzaffarnagar, Uttar Pradesh|29.64|77.89|154|0
+Harinagar|IN|Shivpuri, Madhya Pradesh|25.19|78.19|154|0
+Harinagar|IN|Medinipur West, West Bengal|22.71|87.62|154|0
+Harinagar|IN|Darbhanga, Bihar|25.86|85.78|154|0
+Harinagar Bazar|IN|Cachar, Assam|24.68|92.73|154|0
+Harinagar Pt IV|IN|Cachar, Assam|24.88|92.57|154|0
+Harinapali|IN|Sonepur, Odisha|20.96|83.94|154|0
+Harinarayanpur|IN|Nadia, West Bengal|23.69|88.40|154|0
+Harinarayanpur Dharampur|IN|Bankura, West Bengal|22.50|86.99|154|0
+Hari Nau|IN|Faridkot, Punjab|30.54|74.78|154|0
+Harinbari|IN|24 Paraganas South, West Bengal|21.74|88.09|154|0
+Harinbhatta|IN|Baloda Bazar, Chhattisgarh|21.50|81.50|154|0
+Harinetilla|IN|Cachar, Assam|24.69|92.75|154|0
+Haringhat River Research Insti|IN|Nadia, West Bengal|22.96|88.57|154|0
+Haring Kamsar|IN|Upper Subansiri, Arunachal Pradesh|28.15|94.71|154|0
+Harinkhola|IN|Hooghly, West Bengal|22.85|87.90|154|0
+Harinkhola|IN|24 Paraganas South, West Bengal|22.00|88.27|154|0
+Harinmar|IN|Khagaria, Bihar|25.51|86.48|154|0
+Harinsingha|IN|Birbhum, West Bengal|23.99|87.61|154|0
+Hario|IN|Bhagalpur, Bihar|24.36|84.65|154|0
+Harioka|IN|Birbhum, West Bengal|24.15|87.77|154|0
+Haripar|IN|Rajkot, Gujarat|22.10|70.98|154|0
+Haripar|IN|Jamnagar, Gujarat|22.26|70.33|154|0
+Haripar|IN|Jamnagar, Gujarat|22.27|70.00|154|0
+Haripar|IN|Devbhumi Dwarka, Gujarat|22.24|69.64|154|0
+Haripar|IN|Devbhumi Dwarka, Gujarat|22.01|69.45|154|0
+Haripar|IN|Surendranagar, Gujarat|23.00|71.52|154|0
+Haripar|IN|Morbi, Gujarat|22.98|70.72|154|0
+Haripar|IN|Botad, Gujarat|21.99|71.53|154|0
+Haripar|IN|Kachchh, Gujarat|23.20|69.67|154|0
+Haripar|IN|Kachchh, Gujarat|23.52|69.04|154|0
+Haripirala|IN|Hanumakonda, Telangana|17.51|79.64|154|0
+Haripora|IN|Ganderbal, Jammu and Kashmir|34.29|74.84|154|0
+Haripukuria|IN|Nadia, West Bengal|22.95|88.61|154|0
+Haripur|IN|Panchkula, Haryana|30.57|76.83|154|0
+Haripur|IN|Kurukshetra, Haryana|29.97|76.83|154|0
+Haripur|IN|Jalandhar, Punjab|31.13|75.47|154|0
+Haripur|IN|Solan, Himachal Pradesh|30.90|77.10|154|0
+Haripur|IN|Jaunpur, Uttar Pradesh|25.36|82.69|154|0
+Haripur|IN|Sultanpur, Uttar Pradesh|26.06|82.43|154|0
+Haripur|IN|Dehradun, Uttarakhand|30.27|78.06|154|0
+Haripur|IN|Pilibhit, Uttar Pradesh|27.88|79.91|154|0
+Haripur|IN|Pali, Rajasthan|26.03|74.04|154|0
+Haripur|IN|Junagadh, Gujarat|21.15|70.54|154|0
+Haripur|IN|Amreli, Gujarat|21.62|71.44|154|0
+Haripur|IN|Tapi, Gujarat|21.19|73.75|154|0
+Haripur|IN|Sangli, Maharashtra|16.82|74.61|154|0
+Haripur|IN|Bhopal, Madhya Pradesh|23.81|77.37|154|0
+Haripur|IN|Guna, Madhya Pradesh|24.65|77.24|154|0
+Haripur|IN|Hooghly, West Bengal|22.74|88.19|154|0
+Haripur|IN|Medinipur East, West Bengal|22.21|88.28|154|0
+Haripur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Haripur|IN|Khordha, Odisha|19.98|85.49|154|0
+Haripur|IN|Khordha, Odisha|20.20|85.27|154|0
+Haripur|IN|Puri, Odisha|20.12|85.86|154|0
+Haripur|IN|Jajapur, Odisha|20.72|86.28|154|0
+Haripur|IN|Baleshwar, Odisha|21.51|86.92|154|0
+Haripur|IN|Baleshwar, Odisha|21.26|86.39|154|0
+Haripur|IN|Mayurbhanj, Odisha|21.81|87.16|154|0
+Haripur|IN|Mayurbhanj, Odisha|21.80|86.71|154|0
+Haripur|IN|Ganjam, Odisha|19.18|84.73|154|0
+Haripur|IN|Banka, Bihar|25.76|86.46|154|0
+Haripur|IN|Dumka, Jharkhand|24.19|86.95|154|0
+Haripur|IN|Pashchim Champaran, Bihar|27.02|84.69|154|0
+Haripur|IN|Darbhanga, Bihar|25.80|85.99|154|0
+Haripur|IN|Khagaria, Bihar|25.51|86.48|154|0
+Haripur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Haripur|IN|Supaul, Bihar|26.13|86.61|154|0
+Haripur|IN|Saharsa, Bihar|25.88|86.60|154|0
+Haripura|IN|Kaithal, Haryana|29.67|76.26|154|0
+Haripura|IN|Fazilka, Punjab|30.93|74.61|154|0
+Haripura|IN|Kota, Rajasthan|25.29|76.09|154|0
+Haripura|IN|Jhunjhunu, Rajasthan|28.27|75.29|154|0
+Haripura|IN|Sikar, Rajasthan|27.49|75.83|154|0
+Haripura|IN|Hanumangarh, Rajasthan|29.92|74.48|154|0
+Haripura|IN|Amreli, Gujarat|21.69|71.28|154|0
+Haripura|IN|Chhotaudepur, Gujarat|15.59|73.47|154|0
+Haripura|IN|Bharuch, Gujarat|21.78|73.27|154|0
+Haripura|IN|Surat, Gujarat|21.12|73.11|154|0
+Haripuram|IN|Anakapalli, Andhra Pradesh|17.51|82.90|154|0
+Haripuram|IN|Srikakulam, Andhra Pradesh|19.12|84.69|154|0
+Haripuram|IN|Kasaragod, Kerala|12.23|75.12|154|0
+Haripur Baxi Tola|IN|Madhubani, Bihar|26.32|86.15|154|0
+Haripur Burudi|IN|Ganjam, Odisha|19.48|85.09|154|0
+Haripur Chak|IN|Hooghly, West Bengal|22.83|88.17|154|0
+Haripur Chhitka|IN|Nadia, West Bengal|23.84|88.55|154|0
+Haripur Dak|IN|Araria, Bihar|26.24|87.26|154|0
+Haripur Dih Tol|IN|Madhubani, Bihar|26.32|86.15|154|0
+Haripur Gorbana|IN|Godda, Jharkhand|24.83|87.17|154|0
+Haripur Harsan|IN|Udam Singh Nagar, Uttarakhand|29.23|79.33|154|0
+Haripur Hat|IN|Jajapur, Odisha|20.80|86.24|154|0
+Haripur Jalalabad|IN|Ayodhya, Uttar Pradesh|26.74|82.07|154|0
+Haripur Jemadeipur|IN|Jajapur, Odisha|20.88|85.94|154|0
+Haripur Kalan|IN|Dehradun, Uttarakhand|30.02|78.21|154|0
+Haripur Khalsa|IN|Jalandhar, Punjab|31.03|75.82|154|0
+Haripur Khol|IN|Sirmaur, Himachal Pradesh|30.46|77.39|154|0
+Haripur Kolwa|IN|Deoghar, Jharkhand|24.25|86.61|154|0
+Haripur Marron|IN|Prayagraj, Uttar Pradesh|25.46|81.83|154|0
+Haripur Patil|IN|Kathua, Jammu and Kashmir|32.42|73.26|154|0
+Haripur Sandoli|IN|Solan, Himachal Pradesh|30.90|77.10|154|0
+Haripursasan|IN|Khordha, Odisha|19.83|85.31|154|0
+Haripur Sirowal|IN|Jalandhar, Punjab|31.39|75.25|154|0
+Hariraha|IN|Supaul, Bihar|26.30|86.84|154|0
+Harirahi|IN|Purnia, Bihar|25.78|87.46|154|0
+Harirajpur|IN|Medinipur West, West Bengal|22.61|87.72|154|0
+Harirajpur|IN|Puri, Odisha|20.15|85.73|154|0
+Harirajpur|IN|Cuttack, Odisha|20.47|86.25|154|0
+Harirakha|IN|Jamtara, Jharkhand|23.97|86.84|154|0
+Harirampur|IN|Medinipur West, West Bengal|22.61|87.72|154|0
+Harirhat|IN|Coochbehar, West Bengal|26.25|89.67|154|0
+Harisal|IN|Amravati, Maharashtra|21.54|77.12|154|0
+Harisandra|IN|Ramanagara, Karnataka|12.80|77.32|154|0
+Harischandrapuram|IN|Guntur, Andhra Pradesh|16.57|80.44|154|0
+Harischandrapuram|IN|Srikakulam, Andhra Pradesh|18.29|83.90|154|0
+Harischandrapuram|IN|Thiruvarur, Tamil Nadu|10.70|79.58|154|0
+Harisenganj|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Harishankar|IN|Chamoli, Uttarakhand|30.35|79.17|154|0
+Harishchak|IN|Hooghly, West Bengal|22.66|87.87|154|0
+Harishi|IN|Shivamogga, Karnataka|14.50|74.94|154|0
+Harish Nagar|IN|Basti, Uttar Pradesh|26.79|82.47|154|0
+Harishnagar|IN|Hooghly, West Bengal|22.82|88.23|154|0
+Harishnagar|IN|Hailakandi, Assam|24.45|92.55|154|0
+Harishpur|IN|Medinipur West, West Bengal|22.33|87.32|154|0
+Harishpur|IN|24 Paraganas North, West Bengal|22.68|88.84|154|0
+Harishpur Ramnagar|IN|24 Paraganas South, West Bengal|22.23|88.84|154|0
+Harishtal|IN|Nainital, Uttarakhand|29.26|79.76|154|0
+Hari Singh Pundri|IN|Karnal, Haryana|29.59|76.11|154|0
+Harisinghpur|IN|Jagatsinghapur, Odisha|20.30|86.27|154|0
+Harisingori Mal|IN|Dindori, Madhya Pradesh|23.04|80.37|154|0
+Harit|IN|Hooghly, West Bengal|22.95|88.39|154|0
+Haritala|IN|Nadia, West Bengal|23.32|88.65|154|0
+Hariyadhana|IN|Jodhpur, Rajasthan|26.38|73.54|154|0
+Hariyagara|IN|Gonda, Uttar Pradesh|27.10|81.91|154|0
+Hariyahi|IN|Supaul, Bihar|26.35|86.07|154|0
+Hariyajun|IN|Nagaur, Rajasthan|27.02|74.84|154|0
+Hariyali|IN|Jalore, Rajasthan|24.88|71.83|154|0
+Hariyamali|IN|Pali, Rajasthan|25.92|73.67|154|0
+Hariyana Cattle Farm|IN|Buxar, Bihar|25.55|84.19|154|0
+Hariyani|IN|Agar Malwa, Madhya Pradesh|23.68|76.60|154|0
+Hariyapur|IN|Unnao, Uttar Pradesh|26.96|80.18|154|0
+Hariyar|IN|Jaisalmer, Rajasthan|27.60|71.41|154|0
+Hariyari|IN|Godda, Jharkhand|24.67|87.23|154|0
+Hariyasan|IN|Rajkot, Gujarat|21.85|70.13|154|0
+Hariyasar|IN|Jaisalmer, Rajasthan|26.49|71.66|154|0
+Hariya Thanda|IN|Bhadradri Kothagudem, Telangana|17.63|80.65|154|0
+Harjanpura|IN|Sikar, Rajasthan|27.61|75.71|154|0
+Harji|IN|Jalore, Rajasthan|25.29|72.86|154|0
+Harjoli Jatt|IN|Haridwar, Uttarakhand|29.71|77.85|154|0
+Harjupura|IN|Dholpur, Rajasthan|26.71|77.51|154|0
+Harkapur|IN|Prakasam, Andhra Pradesh|19.48|78.65|154|0
+Harkaranpur|IN|Amethi, Uttar Pradesh|26.37|81.77|154|0
+Harkauli|IN|Siddharth Nagar, Uttar Pradesh|27.35|83.12|154|0
+Harkhali|IN|Barmer, Rajasthan|25.91|71.53|154|0
+Harkhapur|IN|Bahraich, Uttar Pradesh|28.15|81.21|154|0
+Harkhar|IN|Jamui, Bihar|24.86|86.21|154|0
+Harkharkha|IN|Maldah, West Bengal|25.16|88.34|154|0
+Harkhauli|IN|Muzaffarpur, Bihar|26.17|85.69|154|0
+Harkhji Na Muvada|IN|Gandhinagar, Gujarat|22.40|72.05|154|0
+Harkhumau|IN|Amethi, Uttar Pradesh|26.15|81.81|154|0
+Harkia Khal|IN|Neemuch, Madhya Pradesh|24.28|74.87|154|0
+Harkinnimgaon|IN|Beed, Maharashtra|19.18|76.09|154|0
+Harkol|IN|Raigad, Maharashtra|18.14|73.25|154|0
+Harkote|IN|Bageshwar, Uttarakhand|29.88|79.90|154|0
+Harkul Budruk|IN|Sindhudurg, Maharashtra|16.27|73.74|154|0
+Harkul Khurd|IN|Sindhudurg, Maharashtra|16.33|73.78|154|0
+Harkundi|IN|Panch Mahals, Gujarat|22.73|73.57|154|0
+Harkur|IN|Udupi, Karnataka|13.72|74.70|154|0
+Harladih|IN|Giridih, Jharkhand|23.50|85.56|154|0
+Harlakhi|IN|Madhubani, Bihar|26.36|86.49|154|0
+Harlalpur|IN|Fatehgarh Sahib, Punjab|30.64|76.36|154|0
+Harlapur|IN|Dharwad, Karnataka|15.12|75.42|154|0
+Harlapur|IN|Gadag, Karnataka|15.42|75.77|154|0
+Harli|IN|Hazaribagh, Jharkhand|23.82|85.25|154|0
+Harlipeto|IN|Hazaribagh, Jharkhand|24.00|85.37|154|0
+Harlog|IN|Sirmaur, Himachal Pradesh|30.70|77.43|154|0
+Harlongpher|IN|Hojai, Assam|26.35|92.70|154|0
+Harmadiya|IN|Gir Somnath, Gujarat|20.93|70.84|154|0
+Harmani|IN|Chamoli, Uttarakhand|30.38|79.36|154|0
+Harmasra|IN|Bankura, West Bengal|23.02|87.11|154|0
+Harmoti Merbil|IN|Lakhimpur, Assam|27.12|93.93|154|0
+Harmu|IN|Lohardaga, Jharkhand|23.44|84.71|154|0
+Harna|IN|Madhubani, Bihar|26.36|86.49|154|0
+Harnagar|IN|Karauli, Rajasthan|26.44|77.07|154|0
+Harnahi|IN|Muzaffarpur, Bihar|26.28|85.10|154|0
+Harnahiya|IN|Sitamarhi, Bihar|26.56|85.52|154|0
+Harnahiya|IN|Sheohar, Bihar|26.59|85.24|154|0
+Harnal|IN|Vijayapura, Karnataka|16.88|76.10|154|0
+Harnaraina|IN|Purbi Champaran, Bihar|26.69|85.17|154|0
+Harnas|IN|Pune, Maharashtra|18.20|73.84|154|0
+Harnatar|IN|Siwan, Bihar|26.23|84.36|154|0
+Harnatar|IN|Pashchim Champaran, Bihar|27.30|84.02|154|0
+Harna Tayar|IN|Gonda, Uttar Pradesh|26.98|82.24|154|0
+Harnatha|IN|Purbi Champaran, Bihar|26.69|85.17|154|0
+Harnathpur|IN|Chittorgarh, Rajasthan|25.02|74.34|154|0
+Harnathpur|IN|Bhagalpur, Bihar|25.21|86.99|154|0
+Harnathpur|IN|Kaimur (bhabua), Bihar|25.08|83.52|154|0
+Harnathpur|IN|Siwan, Bihar|26.23|84.36|154|0
+Harnathpura|IN|Banswara, Rajasthan|23.54|74.73|154|0
+Harnau|IN|Jaisalmer, Rajasthan|26.75|69.92|154|0
+Harnaul|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Harnaut|IN|Aligarh, Uttar Pradesh|27.95|78.47|154|0
+Harnawa|IN|Nagaur, Rajasthan|26.90|74.53|154|0
+Harnawada|IN|Ujjain, Madhya Pradesh|23.21|75.49|154|0
+Harnawda|IN|Jhalawar, Rajasthan|24.03|75.85|154|0
+Harnawda Gaja|IN|Jhalawar, Rajasthan|24.04|75.99|154|0
+Harnawda Shaji ED|IN|Baran, Rajasthan|24.43|76.70|154|0
+Harnera|IN|Kangra, Himachal Pradesh|32.17|76.15|154|0
+Harni|IN|Pune, Maharashtra|18.19|74.12|154|0
+Harniav|IN|Ahmadabad, Gujarat|22.92|72.75|154|0
+Harnoor|IN|Kalaburagi, Karnataka|16.96|76.71|154|0
+Harnora|IN|Bilaspur, Himachal Pradesh|31.39|76.87|154|0
+Harnota|IN|Kangra, Himachal Pradesh|32.20|75.95|154|0
+Harnul|IN|Nashik, Maharashtra|20.30|74.44|154|0
+Harobele|IN|Ramanagara, Karnataka|12.40|77.43|154|0
+Harobelvadi|IN|Dharwad, Karnataka|15.62|75.07|154|0
+Haroda|IN|Kachchh, Gujarat|23.67|69.01|154|0
+Harodi|IN|Charki Dadri, Haryana|28.51|76.07|154|0
+Harogeri|IN|Gadag, Karnataka|15.27|75.83|154|0
+Harogoppa|IN|Shivamogga, Karnataka|14.18|75.42|154|0
+Harogulige|IN|Shivamogga, Karnataka|13.63|75.25|154|0
+Harohalli|IN|Bengaluru Rural, Karnataka|13.31|77.75|154|0
+Harohithlu|IN|Shivamogga, Karnataka|13.96|75.34|154|0
+Harokha Aswari|IN|Dumka, Jharkhand|24.58|87.01|154|0
+Haroli|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Harop|IN|Howrah, West Bengal|22.51|87.97|154|0
+Harora|IN|Saharanpur, Uttar Pradesh|30.00|77.68|154|0
+Harot|IN|Una, Himachal Pradesh|31.60|76.31|154|0
+Harowa|IN|Murshidabad, West Bengal|24.52|87.99|154|0
+Harpal|IN|Saharanpur, Uttar Pradesh|29.88|77.42|154|0
+Harpalia|IN|Barmer, Rajasthan|24.99|71.07|154|0
+Harpalpur|IN|Patiala, Punjab|30.39|76.59|154|0
+Harpalu Tal|IN|Churu, Rajasthan|28.56|75.45|154|0
+Harpatti|IN|Purnia, Bihar|25.78|87.48|154|0
+Harphari|IN|Sambhal, Uttar Pradesh|28.31|78.47|154|0
+Harpude|IN|Ratnagiri, Maharashtra|17.07|73.65|154|0
+Harpur|IN|Sultanpur, Uttar Pradesh|25.60|82.53|154|0
+Harpur|IN|Gorakhpur, Uttar Pradesh|26.40|83.30|154|0
+Harpur|IN|Buxar, Bihar|25.35|83.93|154|0
+Harpur|IN|Bhagalpur, Bihar|24.78|86.92|154|0
+Harpur|IN|Saran, Bihar|25.97|84.54|154|0
+Harpur|IN|Pashchim Champaran, Bihar|27.10|84.21|154|0
+Harpur|IN|Purbi Champaran, Bihar|26.36|85.37|154|0
+Harpura Dhandoi|IN|Gurdaspur, Punjab|31.75|75.17|154|0
+Harpur Ailoth|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Barhetta|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Belwa|IN|Vaishali, Bihar|25.80|85.46|154|0
+Harpur Bhindi|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Bochaha|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Budhat|IN|Gorakhpur, Uttar Pradesh|26.76|83.21|154|0
+Harpur Fatikwara|IN|Vaishali, Bihar|25.67|85.37|154|0
+Harpur Halla|IN|Rae Bareli, Uttar Pradesh|26.23|81.23|154|0
+Harpurjan|IN|Gopalganj, Bihar|26.18|84.81|154|0
+Harpurkala|IN|Sitamarhi, Bihar|26.50|85.51|154|0
+Harpur Mafi|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Harpur Mahmada|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Nag|IN|Purbi Champaran, Bihar|26.36|85.27|154|0
+Harpur Pusa|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Rewari|IN|Samastipur, Bihar|25.86|85.78|154|0
+Harpur Tengrahi|IN|Gopalganj, Bihar|26.34|84.67|154|0
+Harpurtiwari|IN|Maharajganj, Uttar Pradesh|26.98|83.56|154|0
+Harpur Tola|IN|Pashchim Champaran, Bihar|26.87|84.69|154|0
+Harpurwa|IN|Sitamarhi, Bihar|26.50|85.65|154|0
+Harra|IN|Sonbhadra, Uttar Pradesh|24.46|83.21|154|0
+Harra|IN|Mirzapur, Uttar Pradesh|24.77|82.42|154|0
+Harra|IN|Meerut, Uttar Pradesh|29.13|77.49|154|0
+Harradand|IN|Jashpur, Chhattisgarh|22.76|83.88|154|0
+Harradipa|IN|Jashpur, Chhattisgarh|23.15|83.80|154|0
+Harrai|IN|Barabanki, Uttar Pradesh|27.04|81.17|154|0
+Harrai|IN|Hardoi, Uttar Pradesh|27.71|79.97|154|0
+Harrai|IN|Hardoi, Uttar Pradesh|27.47|80.25|154|0
+Harrai|IN|Pilibhit, Uttar Pradesh|28.26|79.78|154|0
+Harrai|IN|Jabalpur, Madhya Pradesh|23.04|79.88|154|0
+Harrai|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Harrai|IN|Singrauli, Madhya Pradesh|23.86|82.07|154|0
+Harrai Badi|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Harrai Khari Deori|IN|Damoh, Madhya Pradesh|23.19|79.40|154|0
+Harrai Pur|IN|Bathinda, Punjab|30.30|74.82|154|0
+Harraipur|IN|Kaushambi, Uttar Pradesh|25.45|81.83|154|0
+Harraipur|IN|Pilibhit, Uttar Pradesh|28.80|79.77|154|0
+Harraiya|IN|Siddharth Nagar, Uttar Pradesh|27.28|83.08|154|0
+Harraiya|IN|Katni, Madhya Pradesh|24.04|80.66|154|0
+Harraiya Nankar|IN|Siddharth Nagar, Uttar Pradesh|27.18|82.93|154|0
+Harrajkhedi|IN|Sehore, Madhya Pradesh|22.92|76.77|154|0
+Harrajpura|IN|Ajmer, Rajasthan|26.09|74.46|154|0
+Harra Kheda|IN|Bhopal, Madhya Pradesh|23.51|77.41|154|0
+Harra Ki Chungi|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Harrakoder|IN|Dantewada, Chhattisgarh|19.20|81.44|154|0
+Harratola|IN|Chhattisgarh|20.61|80.72|154|0
+Harri|IN|Jashpur, Chhattisgarh|23.13|84.05|154|0
+Harri|IN|Madhubani, Bihar|26.36|86.49|154|0
+Harrot|IN|Kangra, Himachal Pradesh|31.93|76.59|154|0
+Harrwah|IN|Umaria, Madhya Pradesh|23.52|80.84|154|0
+Harsana|IN|Alwar, Rajasthan|27.32|76.84|154|0
+Harsana Kalan|IN|Sonipat, Haryana|29.01|76.96|154|0
+Harsani|IN|Surat, Gujarat|21.48|73.18|154|0
+Harsar|IN|Kangra, Himachal Pradesh|32.11|76.04|154|0
+Harsardhanauti|IN|Siwan, Bihar|26.09|84.46|154|0
+Harsauli|IN|Muzaffarnagar, Uttar Pradesh|29.29|77.42|154|0
+Harsawa|IN|Sikar, Rajasthan|27.92|74.98|154|0
+Harse Mansar|IN|Hoshiarpur, Punjab|31.99|75.62|154|0
+Harsena|IN|Kasganj, Uttar Pradesh|27.89|78.58|154|0
+Harser|IN|Muzaffarpur, Bihar|26.29|85.25|154|0
+Harsh|IN|Sikar, Rajasthan|27.52|75.20|154|0
+Harsha Chhina|IN|Amritsar, Punjab|31.75|74.79|154|0
+Harshadpur|IN|Jamnagar, Gujarat|22.36|70.12|154|0
+Harshaguda|IN|Ranga Reddy, Telangana|17.20|78.44|154|0
+Harshawara|IN|Udaipur, Rajasthan|24.04|73.43|154|0
+Harshi|IN|Aurangabad, Maharashtra|19.44|75.48|154|0
+Harshi|IN|Yavatmal, Maharashtra|19.90|77.55|154|0
+Harshosh|IN|Varanasi, Uttar Pradesh|25.45|82.87|154|0
+Harsi|IN|Kangra, Himachal Pradesh|31.88|76.65|154|0
+Harsi|IN|Gwalior, Madhya Pradesh|25.76|77.89|154|0
+Harsil|IN|Uttar Kashi, Uttarakhand|31.04|78.74|154|0
+Harsila|IN|Bageshwar, Uttarakhand|29.91|79.83|154|0
+Harsili|IN|Raisen, Madhya Pradesh|23.01|78.15|154|0
+Harsinghpur|IN|Farrukhabad, Uttar Pradesh|27.90|78.09|154|0
+Harsinghpur|IN|Hapur, Uttar Pradesh|28.64|77.77|154|0
+Harsinghpur|IN|Darbhanga, Bihar|26.05|86.22|154|0
+Harsinghpur Goa|IN|Farrukhabad, Uttar Pradesh|27.55|79.34|154|0
+Harsinghwa Chauhan|IN|Gonda, Uttar Pradesh|27.36|82.37|154|0
+Harsipind|IN|Hoshiarpur, Punjab|31.63|75.84|154|0
+Harsoda|IN|Buldhana, Maharashtra|20.89|76.20|154|0
+Harsodhan|IN|Ujjain, Madhya Pradesh|23.19|75.91|154|0
+Harsol|IN|Mandsaur, Madhya Pradesh|24.28|74.99|154|0
+Harsola|IN|Kaithal, Haryana|29.80|76.42|154|0
+Harsola|IN|Indore, Madhya Pradesh|22.57|75.82|154|0
+Harsolav|IN|Nagaur, Rajasthan|26.72|73.71|154|0
+Harsoli|IN|Jaipur, Rajasthan|27.14|75.41|154|0
+Harsoli|IN|Gandhinagar, Gujarat|22.34|72.01|154|0
+Harsoor|IN|Kalaburagi, Karnataka|17.43|76.97|154|0
+Harsour|IN|Hamirpur, Himachal Pradesh|31.47|76.50|154|0
+Harsud R.S|IN|East Nimar, Madhya Pradesh|21.96|76.71|154|0
+Harsul|IN|Yavatmal, Maharashtra|20.11|77.71|154|0
+Harsulia|IN|Jaipur, Rajasthan|26.68|75.64|154|0
+Harsurpur|IN|Amreli, Gujarat|21.74|71.32|154|0
+Harta|IN|Hoshiarpur, Punjab|31.65|75.84|154|0
+Hartala|IN|Jalgaon, Maharashtra|21.01|76.02|154|0
+Hartala|IN|Amravati, Maharashtra|20.92|77.58|154|0
+Hartan|IN|Yamunanagar, Haryana|30.11|77.11|154|0
+Harthala|IN|Sambhal, Uttar Pradesh|28.83|78.68|154|0
+Harthali|IN|Ratlam, Madhya Pradesh|23.33|75.03|154|0
+Harthi|IN|Ramanagara, Karnataka|13.02|77.24|154|0
+Harthikote|IN|Chitradurga, Karnataka|14.07|76.64|154|0
+Harthua Babhanpur|IN|Sultanpur, Uttar Pradesh|26.24|82.07|154|0
+Harti|IN|Gadag, Karnataka|15.33|75.56|154|0
+Hartola|IN|Nainital, Uttarakhand|29.48|79.56|154|0
+Hartopa|IN|East Singhbum, Jharkhand|22.70|86.26|154|0
+Haru|IN|Yavatmal, Maharashtra|20.22|78.91|154|0
+Haruchak|IN|Maldah, West Bengal|25.01|88.14|154|0
+Harudanga|IN|Murshidabad, West Bengal|25.02|87.94|154|0
+Harugoppa|IN|Belagavi, Karnataka|15.90|74.88|154|0
+Haru Khedi|IN|Ashoknagar, Madhya Pradesh|24.39|77.96|154|0
+Haruwal e|IN|Gurdaspur, Punjab|32.04|75.06|154|0
+Harveypatti|IN|Madurai, Tamil Nadu|9.88|78.02|154|0
+Harvi|IN|Vijaynagar, Karnataka|14.73|75.71|154|0
+Harvi|IN|Raichur, Karnataka|16.07|77.06|154|0
+Harwada|IN|Uttara Kannada, Karnataka|14.73|74.27|154|0
+Harwadi|IN|Latur, Maharashtra|18.11|75.78|154|0
+Harwal|IN|Kalaburagi, Karnataka|17.06|76.69|154|0
+Harwan|IN|Srinagar, Jammu and Kashmir|34.16|74.90|154|0
+Harwan|IN|Baramulla, Jammu and Kashmir|34.38|74.43|154|0
+Harwar|IN|Neemuch, Madhya Pradesh|24.47|74.87|154|0
+Harwargaon|IN|Osmanabad, Maharashtra|18.57|76.02|154|0
+Haryabara|IN|Araria, Bihar|26.13|87.47|154|0
+Haryal|IN|Pathankot, Punjab|32.33|75.80|154|0
+Haryal|IN|Ashoknagar, Madhya Pradesh|25.07|77.38|154|0
+Haryana|IN|Moradabad, Uttar Pradesh|28.66|78.35|154|0
+Hasai|IN|Banka, Bihar|24.10|84.31|154|0
+Hasakothur|IN|Nizamabad, Telangana|18.84|78.51|154|0
+Hasalpur|IN|Indore, Madhya Pradesh|22.56|75.76|154|0
+Hasalsar|IN|Jhunjhunu, Rajasthan|28.04|75.52|154|0
+Hasampur|IN|Sikar, Rajasthan|27.76|76.02|154|0
+Hasanapur|IN|Ahmednagar, Maharashtra|19.56|74.44|154|0
+Hasanapuram|IN|Prakasam, Andhra Pradesh|15.89|79.38|154|0
+Hasanapuram|IN|Spsr Nellore, Andhra Pradesh|14.67|79.76|154|0
+Hasanbada|IN|Konaseema, Andhra Pradesh|16.81|82.09|154|0
+Hasani|IN|Nalanda, Bihar|25.37|85.41|154|0
+Hasanpalia|IN|Ratlam, Madhya Pradesh|23.45|75.06|154|0
+Hasanpalli|IN|Kamareddy, Telangana|18.23|77.97|154|0
+Hasanpur|IN|Jhajjar, Haryana|28.73|76.93|154|0
+Hasanpur|IN|Gautam Buddha Nagar, Uttar Pradesh|28.19|77.68|154|0
+Hasanpur|IN|Kaushambi, Uttar Pradesh|25.45|81.83|154|0
+Hasanpur|IN|Barabanki, Uttar Pradesh|26.61|81.25|154|0
+Hasanpur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Hasanpur|IN|Balrampur, Uttar Pradesh|27.69|82.25|154|0
+Hasanpur|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Hasanpur|IN|Agra, Uttar Pradesh|27.29|78.07|154|0
+Hasanpur|IN|Banas Kantha, Gujarat|24.27|72.56|154|0
+Hasanpur|IN|Murshidabad, West Bengal|24.08|87.91|154|0
+Hasanpur|IN|Murshidabad, West Bengal|24.51|87.90|154|0
+Hasanpur|IN|Karimganj, Assam|24.87|92.56|154|0
+Hasanpur|IN|Arwal, Bihar|24.75|84.95|154|0
+Hasanpur|IN|Vaishali, Bihar|25.61|85.49|154|0
+Hasanpur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hasanpur|IN|Begusarai, Bihar|25.66|86.19|154|0
+Hasanpura|IN|Karauli, Rajasthan|26.11|76.89|154|0
+Hasanpur Baru|IN|Hathras, Uttar Pradesh|27.49|78.01|154|0
+Hasanpur Bhowapur|IN|Ghaziabad, Uttar Pradesh|28.64|77.32|154|0
+Hasanpur Biraon|IN|Varanasi, Uttar Pradesh|25.45|82.73|154|0
+Hasanpur Gurda|IN|Vaishali, Bihar|25.61|85.49|154|0
+Hasanpur Jitwarpur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hasanpur Kadim|IN|Meerut, Uttar Pradesh|28.94|77.79|154|0
+Hasanpur Kalan|IN|Meerut, Uttar Pradesh|28.89|77.87|154|0
+Hasanpur Katia|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Hasanpur Keoli|IN|Lucknow, Uttar Pradesh|26.84|80.95|154|0
+Hasanpur Luhari|IN|Shamli, Uttar Pradesh|29.60|77.48|154|0
+Hasanpur Manjapta|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Hasanpur [Rusera|IN|Samastipur, Bihar|25.86|85.78|154|0
+Hasanpur Tanda|IN|Barabanki, Uttar Pradesh|27.20|81.21|154|0
+Hasapur|IN|Nawada, Bihar|24.88|85.53|154|0
+Hasapur Bhadwas|IN|Vaishali, Bihar|25.83|85.39|154|0
+Hasargundagi|IN|Kalaburagi, Karnataka|17.14|76.59|154|0
+Hasargundagi|IN|Kalaburagi, Karnataka|17.54|77.33|154|0
+Hasaupur|IN|Fatehpur, Uttar Pradesh|25.95|81.05|154|0
+Hasda|IN|Bemetara, Chhattisgarh|21.19|81.46|154|0
+Hasda|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Hasda11|IN|Raipur, Chhattisgarh|21.24|81.71|154|0
+Hasdiha|IN|Dumka, Jharkhand|24.51|87.15|154|0
+Hasegaon|IN|Latur, Maharashtra|18.38|76.50|154|0
+Haseran|IN|Kannauj, Uttar Pradesh|27.03|79.49|154|0
+Hasgal|IN|Kamareddy, Telangana|18.43|77.76|154|0
+Hasgal|IN|Koppal, Karnataka|15.53|76.30|154|0
+Hashiware|IN|Raigad, Maharashtra|18.77|72.94|154|0
+Hasigala|IN|Bengaluru Rural, Karnataka|13.13|77.77|154|0
+Hasimnagar|IN|24 Paraganas South, West Bengal|22.31|88.25|154|0
+Hasimpur|IN|Katihar, Bihar|25.78|87.44|154|0
+Hasinabad|IN|Burhanpur, Madhya Pradesh|21.29|76.40|154|0
+Hasinpur|IN|Jajapur, Odisha|20.78|86.29|154|0
+Hasna|IN|Muzaffarpur, Bihar|26.15|85.49|154|0
+Hasnabad|IN|Sangareddy, Telangana|17.80|77.83|154|0
+Hasnabad|IN|Khammam, Telangana|17.33|79.90|154|0
+Hasnabad Rampur|IN|24 Paraganas North, West Bengal|22.25|88.99|154|0
+Hasnapur|IN|Lucknow, Uttar Pradesh|26.81|80.91|154|0
+Hasnapur|IN|Rae Bareli, Uttar Pradesh|26.32|81.24|154|0
+Hasnapur|IN|Sitapur, Uttar Pradesh|27.49|81.00|154|0
+Hasnapur|IN|Sitapur, Uttar Pradesh|27.23|80.85|154|0
+Hasnapur|IN|Shravasti, Uttar Pradesh|27.70|81.93|154|0
+Hasnapur|IN|Ahmednagar, Maharashtra|19.17|75.17|154|0
+Hasnapur|IN|Adilabad, Telangana|19.42|78.81|154|0
+Hasod|IN|Janjgir-champa, Chhattisgarh|21.75|82.92|154|0
+Hasol Tarf Saundal|IN|Ratnagiri, Maharashtra|16.62|73.54|154|0
+Hasona Jagmohanpur|IN|Aligarh, Uttar Pradesh|27.83|78.37|154|0
+Hasori BK|IN|Latur, Maharashtra|18.13|76.75|154|0
+Hassan|IN|Dinajpur Uttar, West Bengal|25.87|87.84|154|0
+Hassandahalli|IN|Kolar, Karnataka|12.89|78.03|154|0
+Hassanga|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Hassangarh|IN|Hisar, Haryana|29.51|76.34|154|0
+Hassannabad|IN|Palnadu, Andhra Pradesh|16.51|80.06|154|0
+Hassannayunipalem|IN|Palnadu, Andhra Pradesh|16.03|79.80|154|0
+Hassanpur|IN|Kurukshetra, Haryana|29.96|76.81|154|0
+Hassanpur|IN|Saharanpur, Uttar Pradesh|29.93|77.61|154|0
+Hassanpur|IN|Saharanpur, Uttar Pradesh|29.95|77.32|154|0
+Hassanpur|IN|Muzaffarnagar, Uttar Pradesh|29.26|77.97|154|0
+Hassanpur Madanpur|IN|Haridwar, Uttarakhand|30.00|77.80|154|0
+Hassanpur Mathiya|IN|Gopalganj, Bihar|26.41|84.59|154|0
+Hassanur|IN|Erode, Tamil Nadu|11.67|77.14|154|0
+Hassari|IN|Sheikhpura, Bihar|25.14|85.86|154|0
+Hassaur|IN|Barabanki, Uttar Pradesh|26.98|81.59|154|0
+Hasta|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Hasta Kalan|IN|Fazilka, Punjab|30.37|74.04|154|0
+Hastakaveri|IN|Spsr Nellore, Andhra Pradesh|14.04|79.70|154|0
+Hastal Village|IN|West, Delhi|28.64|77.05|154|0
+Hastam|IN|Banda, Uttar Pradesh|25.36|80.52|154|0
+Hastara|IN|Nanded, Maharashtra|19.55|77.56|154|0
+Haste|IN|Nashik, Maharashtra|20.34|73.68|154|0
+Hasteda|IN|Jaipur, Rajasthan|26.74|76.12|154|0
+Hastepimpalgaon|IN|Jalna, Maharashtra|20.33|75.71|154|0
+Hastepokhari|IN|Jalna, Maharashtra|19.61|75.78|154|0
+Hasthalpur|IN|Telangana|17.89|78.41|154|0
+Hasthinapuram|IN|Ariyalur, Tamil Nadu|11.11|79.14|154|0
+Hastinapur|IN|Gwalior, Madhya Pradesh|26.17|78.45|154|0
+Hastinapur|IN|Murshidabad, West Bengal|24.13|87.96|154|0
+Hastpur Chandfari|IN|Aligarh, Uttar Pradesh|27.77|77.98|154|0
+Hasua|IN|Siwan, Bihar|26.35|84.30|154|0
+Hasua Samadhimath|IN|Dinajpur Uttar, West Bengal|25.52|88.16|154|0
+Hasulahi Deoria|IN|Saran, Bihar|25.81|84.69|154|0
+Hasuwa|IN|Baloda Bazar, Chhattisgarh|21.24|81.71|154|0
+Haswa|IN|Amethi, Uttar Pradesh|25.87|80.91|154|0
+Hata|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Hata|IN|Deoria, Uttar Pradesh|26.83|83.79|154|0
+Hata|IN|Akola, Maharashtra|20.90|76.81|154|0
+Hata|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hata Banuadih|IN|Deoria, Uttar Pradesh|25.63|84.71|154|0
+Hatabharandi|IN|Nabarangpur, Odisha|20.03|81.95|154|0
+Hata Buzurg|IN|Gorakhpur, Uttar Pradesh|26.51|83.28|154|0
+Hatade|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Hatagram|IN|Bankura, West Bengal|23.16|86.93|154|0
+Hataguda|IN|Koraput, Odisha|18.70|82.86|154|0
+Hatai|IN|Ujjain, Madhya Pradesh|23.45|75.44|154|0
+Hatala|IN|Hingoli, Maharashtra|19.91|76.98|154|0
+Hatale|IN|Jalgaon, Maharashtra|20.44|75.11|154|0
+Hatalgeri|IN|Gadag, Karnataka|15.42|75.69|154|0
+Hatana|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Hatapur|IN|Bhadrak, Odisha|20.90|86.84|154|0
+Hata Rupauli|IN|Madhubani, Bihar|26.36|86.49|154|0
+Hatasahi Kutchery|IN|Jajapur, Odisha|20.74|86.57|154|0
+Hatawaha|IN|Chhatarpur, Madhya Pradesh|24.52|79.50|154|0
+Hatbahirgachi|IN|Nadia, West Bengal|23.24|88.61|154|0
+Hatbaincha|IN|Medinipur East, West Bengal|21.88|87.66|154|0
+Hat Balrampur|IN|Katihar, Bihar|25.54|87.57|154|0
+Hatbari|IN|Dumka, Jharkhand|24.21|87.24|154|0
+Hatbasantapur|IN|Hooghly, West Bengal|22.86|87.87|154|0
+Hatbavadi|IN|Barwani, Madhya Pradesh|21.82|74.76|154|0
+Hatbele|IN|Purba Bardhaman, West Bengal|23.24|88.25|154|0
+Hatbor|IN|Nagaon, Assam|26.64|92.98|154|0
+Hatchapai|IN|Kondagaon, Chhattisgarh|19.90|81.41|154|0
+Hatdi|IN|Kachchh, Gujarat|22.94|69.94|154|0
+Hatdi|IN|Jalna, Maharashtra|19.51|76.16|154|0
+Hateda|IN|Shivpuri, Madhya Pradesh|25.68|78.11|154|0
+Hatedi|IN|Buldhana, Maharashtra|20.47|76.10|154|0
+Hateghar|IN|Satara, Maharashtra|17.88|74.59|154|0
+Hatgacha|IN|24 Paraganas North, West Bengal|22.56|88.47|154|0
+Hatgachhi|IN|Dinajpur Uttar, West Bengal|25.52|88.16|154|0
+Hatgad|IN|Nashik, Maharashtra|20.56|73.64|154|0
+Hatgaon|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Hatgaon|IN|Ahmednagar, Maharashtra|19.33|75.55|154|0
+Hatgaon|IN|Jalgaon, Maharashtra|20.40|74.85|154|0
+Hatgaon|IN|Akola, Maharashtra|20.71|77.39|154|0
+Hatgopalpur|IN|Medinipur East, West Bengal|22.07|87.57|154|0
+Hatha|IN|Muzaffarpur, Bihar|25.86|85.78|154|0
+Hathab|IN|Bhavnagar, Gujarat|21.59|72.27|154|0
+Hathabhanri|IN|Simdega, Jharkhand|22.75|84.28|154|0
+Hathai|IN|Kanpur Dehat, Uttar Pradesh|26.25|80.08|154|0
+Hathai|IN|Dungarpur, Rajasthan|23.89|73.89|154|0
+Hathaj|IN|Kheda, Gujarat|22.70|72.87|154|0
+Hathal|IN|Sirohi, Rajasthan|24.67|72.63|154|0
+Hathala|IN|Barmer, Rajasthan|24.99|71.07|154|0
+Hathan|IN|Malerkotla, Punjab|30.45|75.82|154|0
+Hathana|IN|Damoh, Madhya Pradesh|23.80|79.38|154|0
+Hathanikala|IN|Mungeli, Chhattisgarh|22.07|81.69|154|0
+Hathariya|IN|Morena, Madhya Pradesh|26.36|77.89|154|0
+Hatharva|IN|Sabar Kantha, Gujarat|23.95|72.99|154|0
+Hathasani|IN|Rajkot, Gujarat|22.13|71.37|154|0
+Hathasani|IN|Bhavnagar, Gujarat|21.44|71.72|154|0
+Hathaunj|IN|Ballia, Uttar Pradesh|25.87|83.77|154|0
+Hathaura|IN|Banda, Uttar Pradesh|25.48|80.48|154|0
+Hathauri|IN|Darbhanga, Bihar|25.96|85.97|154|0
+Hathbai|IN|Dholpur, Rajasthan|26.85|78.04|154|0
+Hath Choya|IN|Shamli, Uttar Pradesh|29.62|77.30|154|0
+Hathel|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Hatheni|IN|Bharatpur, Rajasthan|27.23|77.50|154|0
+Hatheri|IN|Jalaun, Uttar Pradesh|26.12|79.29|154|0
+Hathia|IN|Sitapur, Uttar Pradesh|27.65|80.48|154|0
+Hathia|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Hathia|IN|Jamui, Bihar|24.92|86.22|154|0
+Hathia|IN|West Singhbhum, Jharkhand|22.71|85.67|154|0
+Hathiagarh|IN|Basti, Uttar Pradesh|26.92|82.74|154|0
+Hathiagarh|IN|Katni, Madhya Pradesh|23.47|80.05|154|0
+Hathiara|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Hathiawan|IN|Gaya, Bihar|25.24|84.69|154|0
+Hathibahra|IN|Mahasamund, Chhattisgarh|21.50|81.20|154|0
+Hathibathan|IN|Pakur, Jharkhand|24.81|87.56|154|0
+Hathibhar|IN|Katni, Madhya Pradesh|23.72|79.82|154|0
+Hathibinda|IN|East Singhbum, Jharkhand|22.71|86.31|154|0
+Hathideh|IN|Sikar, Rajasthan|27.52|75.87|154|0
+Hathidilod|IN|Baran, Rajasthan|24.77|76.63|154|0
+Hathidol|IN|Damoh, Madhya Pradesh|23.22|78.80|154|0
+Hathidra|IN|Banas Kantha, Gujarat|24.23|72.60|154|0
+Hathigadh|IN|Amreli, Gujarat|21.58|71.43|154|0
+Hathigahan|IN|Prayagraj, Uttar Pradesh|25.54|81.87|154|0
+Hathigaon|IN|Kanpur Nagar, Uttar Pradesh|26.28|80.49|154|0
+Hathigawan|IN|Pratapgarh, Uttar Pradesh|21.47|81.26|154|0
+Hathigo|IN|Ayodhya, Uttar Pradesh|26.48|82.13|154|0
+Hathika|IN|Kanpur Dehat, Uttar Pradesh|26.53|80.02|154|0
+Hathi Khoh|IN|Chhindwara, Madhya Pradesh|22.68|79.28|154|0
+Hathilpur|IN|Buxar, Bihar|25.63|84.33|154|0
+Hathin|IN|Kannauj, Uttar Pradesh|27.15|79.50|154|0
+Hathinapur|IN|Bajali, Assam|26.50|91.18|154|0
+Hathini|IN|Mau, Uttar Pradesh|25.98|83.62|154|0
+Hathini|IN|Rohtas, Bihar|25.08|84.06|154|0
+Hathionda|IN|Madhepura, Bihar|25.93|86.79|154|0
+Hathipura|IN|Arvalli, Gujarat|23.15|73.35|154|0
+Hathipur Chandoi|IN|Moradabad, Uttar Pradesh|28.66|78.35|154|0
+Hathipur Chittu|IN|Moradabad, Uttar Pradesh|28.66|78.35|154|0
+Hathira|IN|Kurukshetra, Haryana|29.96|76.81|154|0
+Hathitala|IN|Barmer, Rajasthan|25.49|71.41|154|0
+Hathivan|IN|Mahisagar, Gujarat|23.00|73.56|154|0
+Hathiya Gazipur|IN|Sitapur, Uttar Pradesh|27.60|80.99|154|0
+Hathiya Kheda|IN|Sehore, Madhya Pradesh|23.66|77.22|154|0
+Hathiyama|IN|Sheikhpura, Bihar|25.17|85.82|154|0
+Hathiyana|IN|Chittorgarh, Rajasthan|24.79|74.39|154|0
+Hathiyani|IN|Chandauli, Uttar Pradesh|25.26|83.26|154|0
+Hathiyapathar|IN|Dumka, Jharkhand|24.30|87.24|154|0
+Hathiyar|IN|Sonbhadra, Uttar Pradesh|23.99|82.99|154|0
+Hathiyar|IN|Gaya, Bihar|24.69|84.94|154|0
+Hathiyarkalan|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Hathiyok|IN|Bhagalpur, Bihar|24.52|84.12|154|0
+Hathkuri|IN|Katni, Madhya Pradesh|23.86|80.21|154|0
+Hathkuri|IN|Panna, Madhya Pradesh|24.24|80.06|154|0
+Hathla|IN|Devbhumi Dwarka, Gujarat|21.85|69.62|154|0
+Hathlangoo|IN|Baramulla, Jammu and Kashmir|34.35|74.51|154|0
+Hathma|IN|Barmer, Rajasthan|25.71|71.14|154|0
+Hathnawa|IN|Dumka, Jharkhand|24.40|86.99|154|0
+Hathnewra|IN|Janjgir-champa, Chhattisgarh|21.99|82.68|154|0
+Hathni|IN|Damoh, Madhya Pradesh|23.74|79.48|154|0
+Hathnoda|IN|Jaipur, Rajasthan|26.81|75.07|154|0
+Hathnoor|IN|Pauri Garhwal, Uttarakhand|30.00|78.58|154|0
+Hathnora|IN|Gwalior, Madhya Pradesh|25.89|78.33|154|0
+Hathnura|IN|Sangareddy, Telangana|17.74|78.17|154|0
+Hathoda|IN|Tapi, Gujarat|21.51|74.15|154|0
+Hathoda|IN|Surat, Gujarat|21.42|72.99|154|0
+Hathodi|IN|Bharatpur, Rajasthan|26.92|77.08|154|0
+Hathohan|IN|Chhatarpur, Madhya Pradesh|25.13|80.00|154|0
+Hathoj|IN|Sabar Kantha, Gujarat|23.95|72.94|154|0
+Hathol|IN|Hamirpur, Himachal Pradesh|31.69|76.37|154|0
+Hath Pakar|IN|Ambedkar Nagar, Uttar Pradesh|26.54|82.41|154|0
+Hathpau|IN|Mainpuri, Uttar Pradesh|24.55|78.12|154|0
+Hathpura|IN|Shahdol, Madhya Pradesh|23.23|81.24|154|0
+Hathra|IN|Chhattisgarh|20.49|80.87|154|0
+Hathrol|IN|Sabar Kantha, Gujarat|23.51|73.10|154|0
+Hathudani|IN|Khunti, Jharkhand|23.34|85.31|154|0
+Hathuka|IN|Tapi, Gujarat|21.05|73.26|154|0
+Hathuma|IN|Kanpur Dehat, Uttar Pradesh|26.45|79.83|154|0
+Hathur|IN|Kodagu, Karnataka|12.17|75.89|154|0
+Hathura|IN|Siwan, Bihar|26.30|84.37|154|0
+Hathurbalmuri|IN|Davangere, Karnataka|14.24|75.60|154|0
+Hathwani|IN|Sonbhadra, Uttar Pradesh|24.21|83.25|154|0
+Hati|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Hati|IN|Raigarh, Chhattisgarh|22.30|83.09|154|0
+Hati|IN|Hooghly, West Bengal|22.83|87.93|154|0
+Hati|IN|Jehanabad, Bihar|25.21|84.99|154|0
+Hati|IN|Supaul, Bihar|26.13|86.61|154|0
+Hatia|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Hatia|IN|Birbhum, West Bengal|23.86|87.74|154|0
+Hatia|IN|Dinajpur Uttar, West Bengal|25.22|88.77|154|0
+Hatiadiha|IN|Baleshwar, Odisha|21.61|87.03|154|0
+Hatiali Siding|IN|Dibrugarh, Assam|27.47|95.17|154|0
+Hatiamukh|IN|Marigaon, Assam|26.35|92.69|154|0
+Hatibandha|IN|Nuapada, Odisha|20.10|82.74|154|0
+Hatibari|IN|Jajapur, Odisha|20.89|85.95|154|0
+Hatibari|IN|Koraput, Odisha|18.31|82.63|154|0
+Hatibari|IN|Sambalpur, Odisha|21.33|84.10|154|0
+Hatibeda|IN|Nabarangpur, Odisha|19.41|82.38|154|0
+Hatibel|IN|South Garo Hills, Meghalaya|25.20|90.86|154|0
+Hatiberia|IN|Medinipur East, West Bengal|22.92|87.98|154|0
+Hatibondha|IN|Dibrugarh, Assam|27.38|95.17|154|0
+Haticherra Grant PT VII|IN|Cachar, Assam|24.84|92.81|154|0
+Haticherra T E|IN|Cachar, Assam|24.88|92.88|154|0
+Hatichung|IN|Nagaon, Assam|26.30|92.63|154|0
+Hatid|IN|Solapur, Maharashtra|17.28|75.03|154|0
+Hatiduba|IN|Coochbehar, West Bengal|26.40|89.48|154|0
+Hati Duba|IN|Lohit, Arunachal Pradesh|27.51|95.58|154|0
+Hatiekhowa|IN|Golaghat, Assam|26.51|93.97|154|0
+Hatigam|IN|Nabarangpur, Odisha|20.03|82.08|154|0
+Hatigarah|IN|Sahebganj, Jharkhand|25.02|87.60|154|0
+Hatigarh|IN|Jorhat, Assam|26.44|94.15|154|0
+Hatigarh|IN|Dhemaji, Assam|27.60|94.76|154|0
+Hatigarh Balichapori|IN|Jorhat, Assam|26.48|94.14|154|0
+Hatighisa|IN|Darjeeling, West Bengal|27.04|88.26|154|0
+Hatighuli|IN|Sivasagar, Assam|26.56|94.32|154|0
+Hatighuli|IN|Tinsukia, Assam|27.29|92.42|154|0
+Hatijhari|IN|Mayurbhanj, Odisha|21.68|86.90|154|0
+Hatikhal Bazar|IN|Cachar, Assam|24.65|92.89|154|0
+Hatikhali|IN|Dima Hasao, Assam|24.65|92.69|154|0
+Hatikhamba|IN|Rayagada, Odisha|19.24|83.64|154|0
+Hatikhera|IN|Ajmer, Rajasthan|26.45|74.58|154|0
+Hatikhoj|IN|Kalahandi, Odisha|20.30|83.40|154|0
+Hatikhuli|IN|Golaghat, Assam|26.54|94.32|154|0
+Hatikhulia|IN|Baleshwar, Odisha|21.40|86.66|154|0
+Hatikote|IN|Mayurbhanj, Odisha|21.86|86.74|154|0
+Hatikundar|IN|Purulia, West Bengal|23.29|86.59|154|0
+Hatilung|IN|Lakhimpur, Assam|27.23|94.09|154|0
+Hatimara|IN|Darrang, Assam|26.59|91.99|154|0
+Hatimari|IN|Maldah, West Bengal|25.01|88.14|154|0
+Hatimpur|IN|Siwan, Bihar|26.31|84.57|154|0
+Hatimunda|IN|Kandhamal, Odisha|19.69|84.08|154|0
+Hatimuri|IN|Purulia, West Bengal|23.46|86.15|154|0
+Hatinagar|IN|Murshidabad, West Bengal|24.10|88.25|154|0
+Hatinamati|IN|Nalbari, Assam|26.26|91.46|154|0
+Hatinda|IN|Maldah, West Bengal|25.01|88.14|154|0
+Hatinga|IN|Sonitpur, Assam|26.88|93.05|154|0
+Hatinghore|IN|Simdega, Jharkhand|22.62|84.50|154|0
+Hatini|IN|Kumuram Bheem Asifabad, Telangana|19.16|79.66|154|0
+Hatiota|IN|Ganjam, Odisha|19.69|84.78|154|0
+Hatipara|IN|Kamrup, Assam|26.11|91.34|154|0
+Hatipara|IN|Nagaon, Assam|26.35|92.69|154|0
+Hatipota|IN|Dhubri, Assam|26.55|90.52|154|0
+Hatipoti Grant|IN|Sivasagar, Assam|23.57|92.34|154|0
+Hatipukhuri|IN|Nagaon, Assam|26.45|92.66|154|0
+Hatirampur|IN|Bankura, West Bengal|23.06|86.88|154|0
+Hatiram Salbari|IN|Coochbehar, West Bengal|26.19|89.32|154|0
+Hatisa Bhagwantpur|IN|Hathras, Uttar Pradesh|27.59|78.02|154|0
+Hatisahi|IN|Mayurbhanj, Odisha|21.64|86.59|154|0
+Hatisala|IN|24 Paraganas South, West Bengal|22.54|88.53|154|0
+Hatisala|IN|Nadia, West Bengal|23.64|88.50|154|0
+Hatisar|IN|Bargarh, Odisha|21.47|83.54|154|0
+Hatisia|IN|South Garo Hills, Meghalaya|25.20|90.87|154|0
+Hativ|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Hatiya Kheri|IN|Kota, Rajasthan|24.76|75.88|154|0
+Hatiyawan|IN|Sultanpur, Uttar Pradesh|26.27|82.47|154|0
+Hatizar|IN|Bharatpur, Rajasthan|27.10|77.25|154|0
+Hatizuzua|IN|Nagaon, Assam|26.35|92.69|154|0
+Hatkachora|IN|Raipur, Chhattisgarh|19.43|82.22|154|0
+Hatkalua|IN|Murshidabad, West Bengal|23.75|87.93|154|0
+Hatkarra|IN|Raipur, Chhattisgarh|20.24|81.26|154|0
+Hatkayal|IN|Nanded, Maharashtra|18.72|77.09|154|0
+Hatkholasahapur|IN|Dinajpur Uttar, West Bengal|26.02|88.11|154|0
+Hatkhula|IN|Dibrugarh, Assam|27.45|95.00|154|0
+Hatkirtinagar|IN|Purba Bardhaman, West Bengal|23.44|87.69|154|0
+Hatkondal|IN|Kanker, Chhattisgarh|20.37|81.01|154|0
+Hatkongera|IN|Raipur, Chhattisgarh|20.32|81.51|154|0
+Hatkrishnanagar|IN|Bankura, West Bengal|23.19|87.54|154|0
+Hatkurulia|IN|24 Paraganas North, West Bengal|23.18|88.93|154|0
+Hatlaokhowa|IN|Nagaon, Assam|26.35|92.69|154|0
+Hatli|IN|Una, Himachal Pradesh|31.65|76.34|154|0
+Hatli|IN|Kangra, Himachal Pradesh|32.32|75.94|154|0
+Hatli|IN|Kathua, Jammu and Kashmir|32.42|75.58|154|0
+Hatli Jamwala|IN|Kangra, Himachal Pradesh|32.32|75.93|154|0
+Hatlot|IN|Satara, Maharashtra|17.92|73.66|154|0
+Hatma|IN|Raipur, Chhattisgarh|20.10|81.81|154|0
+Hatnapur|IN|Raisen, Madhya Pradesh|23.35|78.99|154|0
+Hatnara|IN|Ratlam, Madhya Pradesh|23.36|75.42|154|0
+Hatnatorang|IN|West Singhbhum, Jharkhand|22.68|85.63|154|0
+Hatni|IN|Buldhana, Maharashtra|20.40|76.23|154|0
+Hatni|IN|Hooghly, West Bengal|22.89|88.39|154|0
+Hatni|IN|Madhubani, Bihar|26.36|86.49|154|0
+Hatnoli|IN|Sangli, Maharashtra|17.03|74.60|154|0
+Hatnoor|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Hatnoor|IN|Parbhani, Maharashtra|19.40|76.39|154|0
+Hatnur|IN|Sangli, Maharashtra|17.08|74.62|154|0
+Hatoda|IN|Chhindwara, Madhya Pradesh|22.24|79.19|154|0
+Hatodbazar|IN|Baloda Bazar, Chhattisgarh|21.50|81.50|154|0
+Hatola|IN|Osmanabad, Maharashtra|18.46|75.66|154|0
+Hatola|IN|Beed, Maharashtra|18.66|76.56|154|0
+Hatola|IN|Akola, Maharashtra|20.51|77.20|154|0
+Hatola|IN|Yavatmal, Maharashtra|19.75|75.71|154|0
+Hatond|IN|Raigad, Maharashtra|18.69|73.24|154|0
+Hatoondi|IN|Alwar, Rajasthan|27.87|76.45|154|0
+Hatora|IN|Birbhum, West Bengal|23.84|87.62|154|0
+Hatpiplia|IN|Ratlam, Madhya Pradesh|23.72|75.37|154|0
+Hatra|IN|Budaun, Uttar Pradesh|28.23|79.07|154|0
+Hatral|IN|Nanded, Maharashtra|18.52|77.29|154|0
+Hatranka|IN|Bemetara, Chhattisgarh|21.74|81.37|154|0
+Hatru|IN|Amravati, Maharashtra|21.68|77.34|154|0
+Hatrun|IN|Akola, Maharashtra|20.84|76.89|154|0
+Hatrundi|IN|Nashik, Maharashtra|20.30|73.49|154|0
+Hatsa|IN|Budaun, Uttar Pradesh|28.30|78.97|154|0
+Hatsahi|IN|Jajapur, Odisha|20.88|86.21|154|0
+Hatsahi|IN|Baleshwar, Odisha|21.42|86.76|154|0
+Hatsarberia|IN|Medinipur West, West Bengal|22.54|87.71|154|0
+Hatserandi|IN|Birbhum, West Bengal|23.63|87.82|154|0
+Hatsridharpur|IN|Purba Bardhaman, West Bengal|23.24|88.16|154|0
+Hatsultanpur|IN|Medinipur West, West Bengal|22.38|87.44|154|0
+Hatta|IN|Hingoli, Maharashtra|19.77|76.80|154|0
+Hatta|IN|Hingoli, Maharashtra|19.33|76.95|154|0
+Hattalli|IN|Vijayapura, Karnataka|17.37|75.71|154|0
+Hattapali|IN|Raigarh, Chhattisgarh|21.43|83.25|154|0
+Hattapur|IN|Madhubani, Bihar|26.36|86.49|154|0
+Hattarkihal|IN|Vijayapura, Karnataka|16.65|75.89|154|0
+Hattarwat|IN|Belagavi, Karnataka|16.35|74.50|154|0
+Hatterga Halsi|IN|Latur, Maharashtra|18.13|76.75|154|0
+Hatthuba|IN|24 Paraganas North, West Bengal|22.86|88.67|154|0
+Hatti|IN|Nashik, Maharashtra|20.30|73.49|154|0
+Hatti|IN|Nashik, Maharashtra|20.29|74.12|154|0
+Hatti|IN|Aurangabad, Maharashtra|20.27|75.62|154|0
+Hatti|IN|Koppal, Karnataka|15.22|75.94|154|0
+Hattialur|IN|Belagavi, Karnataka|16.13|74.68|154|0
+Hattigudur|IN|Yadgir, Karnataka|16.60|76.88|154|0
+Hattihole|IN|Kodagu, Karnataka|12.49|75.80|154|0
+Hattij|IN|Solapur, Maharashtra|18.47|75.48|154|0
+Hattikanbus|IN|Solapur, Maharashtra|17.51|76.19|154|0
+Hattikeri|IN|Uttara Kannada, Karnataka|14.72|74.29|154|0
+Hatti KH|IN|Dhule, Maharashtra|21.23|74.44|154|0
+Hattikuni|IN|Yadgir, Karnataka|16.85|77.15|154|0
+Hattimattur|IN|Haveri, Karnataka|14.94|75.42|154|0
+Hattmabad|IN|Bulandshahr, Uttar Pradesh|28.34|77.86|154|0
+Hattur|IN|Solapur, Maharashtra|17.55|75.89|154|0
+Hatu Ghaghra|IN|Ranchi, Jharkhand|23.34|85.31|154|0
+Hatundi|IN|Ajmer, Rajasthan|26.37|74.65|154|0
+Hatundi|IN|Jodhpur, Rajasthan|27.14|73.05|154|0
+Hatunia|IN|Mandsaur, Madhya Pradesh|23.88|76.20|154|0
+Hatunia|IN|Mandsaur, Madhya Pradesh|24.32|75.65|154|0
+Hatura|IN|Dhenkanal, Odisha|20.69|85.21|154|0
+Haturna|IN|Amravati, Maharashtra|20.94|77.69|154|0
+Haturna|IN|Amravati, Maharashtra|21.34|78.24|154|0
+Hatve BK|IN|Pune, Maharashtra|18.24|73.84|154|0
+Hatwa|IN|Sant Kabeer Nagar, Uttar Pradesh|26.89|82.94|154|0
+Hatwa|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hatwakhas|IN|Sidhi, Madhya Pradesh|24.46|82.07|154|0
+Hatwalgaon|IN|Tehri Garhwal, Uttarakhand|30.34|78.25|154|0
+Hatwar|IN|Dinajpur Uttar, West Bengal|25.87|87.84|154|0
+Hatwari|IN|Guna, Madhya Pradesh|25.08|77.11|154|0
+Hatwaria|IN|Supaul, Bihar|26.16|86.80|154|0
+Hatwas|IN|Kangra, Himachal Pradesh|32.11|76.40|154|0
+Hatyadeli|IN|Jhabua, Madhya Pradesh|22.90|74.54|154|0
+Haukana|IN|Kheri, Uttar Pradesh|28.07|81.10|154|0
+Haunsnur|IN|Bagalkot, Karnataka|16.04|75.77|154|0
+Haurnar|IN|Dantewada, Chhattisgarh|18.92|81.37|154|0
+Hauruang|IN|Aizawl, Mizoram|22.88|92.71|154|0
+Hausitola|IN|Gondia, Maharashtra|21.48|80.21|154|0
+Hauz|IN|Jaunpur, Uttar Pradesh|26.36|82.55|154|0
+Hauzpura|IN|Vaishali, Bihar|25.41|85.51|154|0
+Havaligi|IN|Anantapur, Andhra Pradesh|15.19|77.20|154|0
+Havanagi|IN|Haveri, Karnataka|14.73|75.20|154|0
+Havanje|IN|Udupi, Karnataka|13.39|74.80|154|0
+Havanur|IN|Haveri, Karnataka|14.87|75.69|154|0
+Havaragi|IN|Bagalkot, Karnataka|16.06|76.08|154|0
+Haveli|IN|Yamunanagar, Haryana|30.38|76.78|154|0
+Haveli|IN|Panch Mahals, Gujarat|22.31|73.65|154|0
+Haveli|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Haveri V.N|IN|Haveri, Karnataka|14.80|75.39|154|0
+Havinal|IN|Ballari, Karnataka|15.43|76.80|154|0
+Havinal|IN|Vijayapura, Karnataka|17.35|75.68|154|0
+Havnoor|IN|Kalaburagi, Karnataka|17.25|76.69|154|0
+Hawai|IN|Anjaw, Arunachal Pradesh|27.90|96.85|154|0
+Hawaipur|IN|Hojai, Assam|26.35|92.70|154|0
+Hawaithang|IN|Cachar, Assam|24.68|92.83|154|0
+Hawakhana|IN|Hooghly, West Bengal|22.53|88.29|154|0
+Hawan|IN|Bilaspur, Himachal Pradesh|31.48|76.77|154|0
+Hawara Kalan|IN|Fatehgarh Sahib, Punjab|30.83|76.37|154|0
+Hawarga|IN|Nanded, Maharashtra|18.56|77.61|154|0
+Hawas|IN|Ludhiana, Punjab|30.96|75.95|154|0
+Hawasa|IN|Darbhanga, Bihar|25.75|85.65|154|0
+Hayan|IN|Kupwara, Jammu and Kashmir|34.46|74.12|154|0
+Hayat Nagar|IN|Gurdaspur, Punjab|32.04|75.36|154|0
+Hayatnagar|IN|Sultanpur, Uttar Pradesh|26.26|82.16|154|0
+Hayatnagar|IN|Sambhal, Uttar Pradesh|28.55|78.57|154|0
+Hayatnagar|IN|Hingoli, Maharashtra|19.28|77.07|154|0
+Hayatpur|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Hayatpur Rurki|IN|Hoshiarpur, Punjab|31.32|75.85|154|0
+Hayel Hangoon|IN|Kakching, Manipur|24.56|93.90|154|0
+Hayyal B|IN|Yadgir, Karnataka|16.56|76.96|154|0
+Hayyal K|IN|Yadgir, Karnataka|16.61|76.94|154|0
+Haza|IN|Dehradun, Uttarakhand|30.70|77.87|154|0
+Hazadisha|IN|Dima Hasao, Assam|25.30|93.13|154|0
+Hazara|IN|Jalandhar, Punjab|31.38|75.64|154|0
+Hazara Singh Wala|IN|Firozepur, Punjab|30.84|74.40|154|0
+Hazarat Ganj|IN|Budaun, Uttar Pradesh|28.01|78.98|154|0
+Hazarathgudem|IN|Prakasam, Andhra Pradesh|15.59|79.11|154|0
+Hazarat Jalalpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Hazaratpur|IN|Sitapur, Uttar Pradesh|27.50|80.99|154|0
+Hazaratpur|IN|Kheri, Uttar Pradesh|28.17|80.46|154|0
+Hazari|IN|Bokaro, Jharkhand|24.47|85.50|154|0
+Hazarigram Bazar|IN|Cachar, Assam|24.88|92.55|154|0
+Hazarigudem|IN|Nalgonda, Telangana|16.80|79.33|154|0
+Hazarikagaon|IN|Majuli, Assam|26.98|94.16|154|0
+Hazarikapara|IN|Darrang, Assam|26.40|91.90|154|0
+Hazarpur Nabagram|IN|Murshidabad, West Bengal|24.06|88.12|154|0
+Hazelbank|IN|Dibrugarh, Assam|27.45|95.08|154|0
+Hazipur|IN|Bulandshahr, Uttar Pradesh|28.63|78.12|154|0
+Hazipur|IN|Hardoi, Uttar Pradesh|27.16|80.78|154|0
+Hazipur|IN|Alwar, Rajasthan|27.69|76.45|154|0
+Hazipur|IN|Mancherial, Telangana|18.87|79.31|154|0
+Hazipur|IN|Yadadri Bhuvanagiri, Telangana|17.56|78.77|154|0
+Hazipur|IN|Hooghly, West Bengal|22.91|88.06|154|0
+Hazipur|IN|Purbi Champaran, Bihar|26.39|84.91|154|0
+Hazipuram|IN|Prakasam, Andhra Pradesh|15.43|79.41|154|0
+Hazipur Khazuria B|IN|Bareilly, Uttar Pradesh|28.59|79.58|154|0
+Hazipur Khera|IN|Agra, Uttar Pradesh|27.30|78.00|154|0
+Hazipur Nera|IN|Mainpuri, Uttar Pradesh|24.46|78.42|154|0
+Haziragaon|IN|Baksa, Assam|26.26|91.26|154|0
+Hazratpur|IN|Barabanki, Uttar Pradesh|27.20|81.21|154|0
+Hazratpur|IN|Budaun, Uttar Pradesh|27.89|79.43|154|0
+Hazratpur|IN|Birbhum, West Bengal|23.78|87.24|154|0
+H Barharwa|IN|Sitamarhi, Bihar|26.50|85.65|154|0
+H Bigha|IN|Aurangabad, Bihar|25.03|85.00|154|0
+HCGam|IN|Kulgam, Jammu and Kashmir|34.08|74.67|154|0
+H Chandei|IN|Sitamarhi, Bihar|26.47|85.71|154|0
+H Dumma|IN|Sheohar, Bihar|26.59|85.24|154|0
+Hearanganj|IN|Hazaribagh, Jharkhand|23.99|85.39|154|0
+Heavan|IN|Baramulla, Jammu and Kashmir|34.14|74.02|154|0
+Hebatpur|IN|Surendranagar, Gujarat|23.05|71.98|154|0
+Hebatpur|IN|Ahmadabad, Gujarat|22.36|71.94|154|0
+Hebbadihundi|IN|Mandya, Karnataka|12.38|76.66|154|0
+Hebbal|IN|Gadag, Karnataka|15.00|75.72|154|0
+Hebbal|IN|Dharwad, Karnataka|15.63|75.27|154|0
+Hebbal|IN|Koppal, Karnataka|15.45|76.61|154|0
+Hebbal|IN|Kalaburagi, Karnataka|17.30|77.11|154|0
+Hebbal|IN|Vijayapura, Karnataka|16.41|75.97|154|0
+Hebbal|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Hebbal|IN|Belagavi, Karnataka|15.60|74.56|154|0
+Hebbalagere|IN|Davangere, Karnataka|14.03|76.02|154|0
+Hebbalatti|IN|Vijayapura, Karnataka|16.66|75.56|154|0
+Hebbal B|IN|Yadgir, Karnataka|16.48|76.60|154|0
+Hebbale|IN|Kodagu, Karnataka|12.53|75.98|154|0
+Hebbale|IN|Hassan, Karnataka|12.81|76.12|154|0
+Hebbali|IN|Chitradurga, Karnataka|13.88|76.20|154|0
+Hebballi|IN|Dharwad, Karnataka|15.49|75.13|154|0
+Hebballi|IN|Bagalkot, Karnataka|15.89|75.60|154|0
+Hebbalu|IN|Hassan, Karnataka|13.20|75.92|154|0
+Hebbani|IN|Kolar, Karnataka|13.28|78.56|154|0
+Hebbarige|IN|Shivamogga, Karnataka|14.06|75.08|154|0
+Hebbasale|IN|Hassan, Karnataka|12.95|75.76|154|0
+Heben|IN|Saraikela Kharsawan, Jharkhand|22.96|86.05|154|0
+Heble|IN|Uttara Kannada, Karnataka|14.02|74.51|154|0
+Hebli|IN|Kalaburagi, Karnataka|17.59|76.51|154|0
+Hedave|IN|Jalgaon, Maharashtra|21.01|75.10|154|0
+Heddaripura|IN|Shivamogga, Karnataka|13.93|75.27|154|0
+Heddur|IN|Shivamogga, Karnataka|13.69|75.35|154|0
+Hedgimadra|IN|Yadgir, Karnataka|16.81|77.02|154|0
+Hediginahal|IN|Raichur, Karnataka|15.81|76.97|154|0
+Hedigonda|IN|Haveri, Karnataka|14.69|75.39|154|0
+Hediyal|IN|Haveri, Karnataka|14.54|75.54|154|0
+Hedogora|IN|Purba Bardhaman, West Bengal|23.56|87.56|154|0
+Hedri|IN|Dhar, Madhya Pradesh|22.38|75.31|154|0
+Hedri Pura|IN|Tonk, Rajasthan|25.97|76.09|154|0
+Hedul|IN|Sindhudurg, Maharashtra|16.15|73.63|154|0
+Hedum|IN|Chatra, Jharkhand|24.06|85.14|154|0
+Hee Gaon|IN|Soreng, Sikkim|27.25|88.19|154|0
+Heempur Buzurg|IN|Bijnor, Uttar Pradesh|29.13|78.32|154|0
+Heempur Deepa|IN|Bijnor, Uttar Pradesh|29.23|78.22|154|0
+Heera|IN|Raichur, Karnataka|16.19|76.82|154|0
+Heerakhal|IN|Pauri Garhwal, Uttarakhand|29.89|78.67|154|0
+Heera Lalka Pura|IN|Bhind, Madhya Pradesh|26.52|78.90|154|0
+Heeranar|IN|Dantewada, Chhattisgarh|19.00|81.35|154|0
+Heerapur|IN|Kondagaon, Chhattisgarh|19.74|81.04|154|0
+Heerapura|IN|Jaipur, Rajasthan|26.89|75.73|154|0
+Heerapura|IN|Bhind, Madhya Pradesh|26.25|78.93|154|0
+HeerapuraB.O|IN|Sheopur, Madhya Pradesh|26.05|76.95|154|0
+Heerawaa|IN|Jhunjhunu, Rajasthan|28.16|75.69|154|0
+Hegadihal|IN|Vijayapura, Karnataka|16.73|75.84|154|0
+Hegdoli|IN|Nizamabad, Telangana|18.60|77.78|154|0
+Heggadahalli|IN|Bengaluru Rural, Karnataka|13.36|77.65|154|0
+Heggadde|IN|Hassan, Karnataka|12.89|75.72|154|0
+Heggadihalli|IN|Hassan, Karnataka|12.68|76.03|154|0
+Heggala|IN|Kodagu, Karnataka|12.15|75.77|154|0
+Hegganadoddi|IN|Yadgir, Karnataka|16.59|76.63|154|0
+Hegganahalli|IN|Bengaluru Rural, Karnataka|13.22|77.68|154|0
+Hegganur|IN|Ramanagara, Karnataka|12.33|77.41|154|0
+Heggar R.C|IN|Uttara Kannada, Karnataka|14.81|74.62|154|0
+Heggasanahalli|IN|Raichur, Karnataka|16.28|77.35|154|0
+Heggatta|IN|Hassan, Karnataka|13.17|76.33|154|0
+Heggere|IN|Tumakuru, Karnataka|13.26|76.52|154|0
+Heggere|IN|Chitradurga, Karnataka|13.61|76.44|154|0
+Heggodu|IN|Shivamogga, Karnataka|13.63|75.18|154|0
+Heggudlu|IN|Chikkamagaluru, Karnataka|13.17|75.54|154|0
+Heggunda|IN|Bengaluru Rural, Karnataka|13.25|77.26|154|0
+Heibong Makhong|IN|Kakching, Manipur|24.61|93.91|154|0
+Heibongpokpi|IN|Imphal West, Manipur|24.85|93.82|154|0
+Heikrujam|IN|Imphal West, Manipur|24.73|93.82|154|0
+Heingang|IN|Imphal East, Manipur|24.84|93.94|154|0
+Heinganglok|IN|Kangpokpi, Manipur|24.61|94.12|154|0
+Heinoumakhong|IN|Imphal East, Manipur|24.84|93.97|154|0
+Heinoumakhong|IN|Thoubal, Manipur|24.71|93.95|154|0
+Heir|IN|Amritsar, Punjab|31.70|74.82|154|0
+Heirok Part 1|IN|Thoubal, Manipur|24.59|94.06|154|0
+Heirok Part 2|IN|Thoubal, Manipur|24.58|94.07|154|0
+Hejjala|IN|Ramanagara, Karnataka|12.86|77.42|154|0
+Hejmadikodi|IN|Udupi, Karnataka|13.10|74.77|154|0
+Hekra|IN|Kamrup, Assam|25.26|92.18|154|0
+Helababar|IN|Khargone, Madhya Pradesh|22.36|75.58|154|0
+Helacha|IN|Nalbari, Assam|26.22|91.17|154|0
+Helagahalli|IN|Ramanagara, Karnataka|12.37|77.41|154|0
+Helak|IN|Bharatpur, Rajasthan|27.23|77.38|154|0
+Helamb|IN|Latur, Maharashtra|18.26|77.08|154|0
+Helana|IN|Bajali, Assam|26.44|91.44|154|0
+Helapadawa|IN|Khargone, Madhya Pradesh|21.55|75.90|154|0
+Helapakri|IN|Jalpaiguri, West Bengal|26.43|88.86|154|0
+Helas|IN|Jalna, Maharashtra|19.66|76.44|154|0
+Helecha|IN|Kamrup, Assam|26.42|91.73|154|0
+Helemguri|IN|Biswanath, Assam|26.83|93.52|154|0
+Helgaon|IN|Satara, Maharashtra|17.40|74.20|154|0
+Hellor|IN|Jalandhar, Punjab|31.21|75.59|154|0
+Helna Susunia|IN|Bankura, West Bengal|23.13|87.19|154|0
+Helodar|IN|Arvalli, Gujarat|23.30|73.51|154|0
+Helwak|IN|Satara, Maharashtra|17.38|73.90|154|0
+Hemachandrapuram|IN|Bhadradri Kothagudem, Telangana|17.54|80.65|154|0
+Hemadala|IN|Chitradurga, Karnataka|14.02|76.66|154|0
+Hemaguri|IN|Alipurduar, West Bengal|26.55|89.81|154|0
+Hemal|IN|Amreli, Gujarat|20.92|71.26|154|0
+Hemalkasa|IN|Gadchiroli, Maharashtra|19.42|80.56|154|0
+Hemara|IN|Gaya, Bihar|25.23|84.67|154|0
+Hemaralahalli|IN|Chikkaballapura, Karnataka|13.28|77.91|154|0
+Hematpur|IN|Medinipur West, West Bengal|22.71|87.62|154|0
+Hematpur|IN|Gaya, Bihar|24.62|84.94|154|0
+Hemawas|IN|Pali, Rajasthan|25.77|73.35|154|0
+Hembarhal|IN|Raichur, Karnataka|16.26|77.35|154|0
+Hemda|IN|Jhalawar, Rajasthan|24.25|75.99|154|0
+Hemdhapur|IN|Gorakhpur, Uttar Pradesh|26.83|83.53|154|0
+Hemerjickz centre|IN|Villupuram, Tamil Nadu|12.02|79.76|154|0
+Hemguda|IN|Jalore, Rajasthan|25.03|71.78|154|0
+Hemis Changa|IN|Leh Ladakh, Ladakh|33.27|78.43|154|0
+Hemis Shukpacahan|IN|Leh Ladakh, Ladakh|34.98|76.06|154|0
+Hemkumari|IN|Coochbehar, West Bengal|26.26|88.84|154|0
+Hemkunj|IN|Katihar, Bihar|25.36|87.64|154|0
+Hemlai|IN|Jorhat, Assam|26.73|94.47|154|0
+Hemliyawas Kala|IN|Pali, Rajasthan|25.76|73.60|154|0
+Hemliyawas Khurd|IN|Pali, Rajasthan|25.75|73.62|154|0
+Hemlyawala|IN|Dausa, Rajasthan|26.01|75.10|154|0
+Hemmadi|IN|Udupi, Karnataka|13.68|74.70|154|0
+Hemmadi|IN|Uttara Kannada, Karnataka|14.74|74.88|154|0
+Hemmakki|IN|Chikkamagaluru, Karnataka|13.23|75.44|154|0
+Hemmanabethur|IN|Davangere, Karnataka|14.50|76.12|154|0
+Hemmige|IN|Hassan, Karnataka|12.83|75.89|154|0
+Hemnagar|IN|24 Paraganas North, West Bengal|22.21|88.98|154|0
+Hemnoor|IN|Yadgir, Karnataka|16.51|76.85|154|0
+Hempur|IN|Shravasti, Uttar Pradesh|27.71|82.23|154|0
+Hempur|IN|Mayurbhanj, Odisha|21.61|86.95|154|0
+Hemrajpur|IN|Gurdaspur, Punjab|32.06|75.37|154|0
+Hemrodih|IN|Giridih, Jharkhand|24.20|85.55|154|0
+Hendaljuri|IN|East Singhbum, Jharkhand|22.65|86.42|154|0
+Hendevelli|IN|Ranchi, Jharkhand|23.34|85.31|154|0
+Hendrun|IN|Dhule, Maharashtra|20.90|74.77|154|0
+Hendung|IN|West Singhbhum, Jharkhand|22.51|85.38|154|0
+Hengalpara|IN|Darrang, Assam|26.47|91.84|154|0
+Hengavalli|IN|Udupi, Karnataka|13.57|74.94|154|0
+Hengbung|IN|Kangpokpi, Manipur|25.22|94.00|154|0
+Henglep|IN|Churachandpur, Manipur|24.42|93.54|154|0
+Hengshi|IN|Chandel, Manipur|24.04|93.99|154|0
+Hengtam|IN|Churachandpur, Manipur|24.03|93.57|154|0
+Hengupati|IN|Bhadrak, Odisha|20.90|86.70|154|0
+Hening Kunglwa|IN|Peren, Nagaland|25.66|93.78|154|0
+Henjed|IN|Ranchi, Jharkhand|23.34|85.31|154|0
+Henjla|IN|Lohardaga, Jharkhand|23.54|84.87|154|0
+Hennagara|IN|Bengaluru Urban, Karnataka|12.79|77.67|154|0
+Hensahatu|IN|Purulia, West Bengal|23.46|85.89|154|0
+Hensamul|IN|Anugul, Odisha|20.97|85.16|154|0
+Hensla|IN|Purulia, West Bengal|23.28|86.26|154|0
+Hentalkhali|IN|24 Paraganas South, West Bengal|22.47|88.16|154|0
+Heon|IN|Shahid Bhagat Singh Nagar, Punjab|31.19|75.95|154|0
+Heonra|IN|Etawah, Uttar Pradesh|26.94|78.96|154|0
+Hepurkasha|IN|Chhattisgarh|20.35|80.82|154|0
+Her|IN|Latur, Maharashtra|18.37|77.14|154|0
+Heragu|IN|Hassan, Karnataka|13.06|76.27|154|0
+Heramba Gopalpur|IN|24 Paraganas South, West Bengal|21.87|88.45|154|0
+Herandyappanahalli|IN|Ramanagara, Karnataka|12.47|77.53|154|0
+Herangadi|IN|Uttara Kannada, Karnataka|14.23|74.58|154|0
+Heranj|IN|Kheda, Gujarat|22.82|72.94|154|0
+Heranj|IN|Kheda, Gujarat|15.59|72.66|154|0
+Heranjal|IN|Udupi, Karnataka|13.81|74.66|154|0
+Herapatty|IN|Nagaon, Assam|26.35|92.68|154|0
+Heravanadu|IN|Kodagu, Karnataka|12.38|75.71|154|0
+Herbona|IN|Purulia, West Bengal|23.02|86.41|154|0
+Herdi|IN|Supaul, Bihar|26.16|86.80|154|0
+Herga|IN|Udupi, Karnataka|13.37|74.80|154|0
+Herhanj|IN|Latehar, Jharkhand|23.84|84.78|154|0
+Herian|IN|Shahid Bhagat Singh Nagar, Punjab|30.87|76.26|154|0
+Herikudru|IN|Udupi, Karnataka|13.64|74.70|154|0
+Herkal|IN|Ballari, Karnataka|15.58|76.84|154|0
+Herkal|IN|Bagalkot, Karnataka|16.19|75.62|154|0
+Hermunde|IN|Udupi, Karnataka|13.28|75.02|154|0
+Herobhanga|IN|24 Paraganas South, West Bengal|22.23|88.61|154|0
+Heroor|IN|Koppal, Karnataka|15.49|76.51|154|0
+Heroor|IN|Kasaragod, Kerala|12.65|74.97|154|0
+Heroor K|IN|Kalaburagi, Karnataka|17.45|77.03|154|0
+Heru Diyara|IN|Munger, Bihar|25.35|86.46|154|0
+Herundi|IN|Raichur, Karnataka|16.41|76.84|154|0
+Herur|IN|Kodagu, Karnataka|12.46|75.89|154|0
+Herur|IN|Tumakuru, Karnataka|13.03|77.03|154|0
+Herur|IN|Udupi, Karnataka|13.41|74.75|154|0
+Herur|IN|Chikkamagaluru, Karnataka|13.37|75.40|154|0
+Herur|IN|Haveri, Karnataka|14.72|75.27|154|0
+Herur|IN|Bagalkot, Karnataka|16.06|76.05|154|0
+Herur92|IN|Udupi, Karnataka|13.24|74.79|154|0
+Hesadih|IN|West Singhbhum, Jharkhand|23.12|85.80|154|0
+Hesagarha|IN|Ramgarh, Jharkhand|23.86|85.44|154|0
+Hesakocha|IN|Saraikela Kharsawan, Jharkhand|22.96|85.98|154|0
+Hesal|IN|East Singhbum, Jharkhand|22.62|86.16|154|0
+Hesal|IN|Ranchi, Jharkhand|23.40|85.47|154|0
+Hesal|IN|Lohardaga, Jharkhand|23.54|84.82|154|0
+Hesalbil|IN|East Singhbum, Jharkhand|22.62|86.16|154|0
+Hesalkuti|IN|West Singhbhum, Jharkhand|22.71|85.67|154|0
+Hesalong|IN|Ramgarh, Jharkhand|23.69|85.41|154|0
+Hesarur|IN|Haveri, Karnataka|15.02|75.50|154|0
+Hesatu|IN|Latehar, Jharkhand|23.93|84.44|154|0
+Hesgal|IN|Chikkamagaluru, Karnataka|13.15|75.65|154|0
+Heskethur|IN|Udupi, Karnataka|13.55|74.78|154|0
+Hesla|IN|Giridih, Jharkhand|24.40|85.52|154|0
+Hesla|IN|Ramgarh, Jharkhand|23.67|85.47|154|0
+Hesrur|IN|Gadag, Karnataka|15.07|75.89|154|0
+Hesway|IN|Lohardaga, Jharkhand|23.42|84.52|154|0
+Het|IN|Sindhudurg, Maharashtra|16.58|73.78|154|0
+Hetale|IN|Chhattisgarh|20.08|80.91|154|0
+Hetalpur|IN|Aligarh, Uttar Pradesh|28.01|77.63|154|0
+Hetampur|IN|Chandauli, Uttar Pradesh|25.39|83.38|154|0
+Hetampur|IN|Morena, Madhya Pradesh|26.60|77.94|154|0
+Hetampur|IN|Bhojpur, Bihar|25.50|84.41|154|0
+Hetampura|IN|Bhiwani, Haryana|28.70|75.87|154|0
+Hetamsar|IN|Jhunjhunu, Rajasthan|28.07|75.24|154|0
+Hetanpur|IN|Samastipur, Bihar|25.61|85.49|154|0
+Hetapatti|IN|Prayagraj, Uttar Pradesh|25.50|81.93|154|0
+Hetapur|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Hetarkala|IN|Garhwa, Jharkhand|24.28|83.50|154|0
+Hetgugui|IN|Purulia, West Bengal|23.34|86.09|154|0
+Hethagodanahalli|IN|Hassan, Karnataka|12.76|76.15|154|0
+Hethma|IN|Simdega, Jharkhand|22.61|84.21|154|0
+Hethpochra|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Heth Shilangi|IN|Dumka, Jharkhand|24.32|87.27|154|0
+Hethua|IN|Buxar, Bihar|25.38|83.94|154|0
+Heti|IN|Gondia, Maharashtra|21.16|80.09|154|0
+Hetia|IN|Bankura, West Bengal|23.05|87.45|154|0
+Hetiasole|IN|Bankura, West Bengal|22.98|86.85|154|0
+Hetmapur|IN|Barabanki, Uttar Pradesh|27.24|81.36|154|0
+Hettakal|IN|The Nilgiris, Tamil Nadu|11.44|76.94|154|0
+Hetyagora|IN|Bankura, West Bengal|22.92|87.07|154|0
+Hetyakole|IN|Purulia, West Bengal|22.94|86.47|154|0
+Hewa|IN|Meerut, Uttar Pradesh|29.24|77.21|154|0
+Hewai|IN|Hazaribagh, Jharkhand|23.82|85.25|154|0
+Hewtaha Nedia|IN|Rae Bareli, Uttar Pradesh|26.08|81.28|154|0
+Heyamara|IN|Upper Subansiri, Arunachal Pradesh|28.10|94.64|154|0
+H. Goda|IN|Imphal East, Manipur|24.89|94.33|154|0
+H.Gollahalli|IN|Kolar, Karnataka|13.26|78.38|154|0
+H Hosahalli|IN|Ballari, Karnataka|15.40|76.97|154|0
+H.Hosakote|IN|Kolar, Karnataka|13.00|77.94|154|0
+Hiala|IN|Shahid Bhagat Singh Nagar, Punjab|31.04|76.11|154|0
+Hiatpur|IN|Hooghly, West Bengal|22.80|87.90|154|0
+Hiba|IN|Kurung Kumey, Arunachal Pradesh|27.53|93.30|154|0
+Hichka|IN|Kondagaon, Chhattisgarh|20.04|81.42|154|0
+Hichkad|IN|Uttara Kannada, Karnataka|14.61|74.34|154|0
+Hidayathnagar|IN|Kasaragod, Kerala|12.54|75.01|154|0
+Hidayatpur|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Hidibonglong|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Hidigaon|IN|Baleshwar, Odisha|21.46|86.99|154|0
+Hidilatari|IN|Nalbari, Assam|26.18|91.08|154|0
+Hidipi|IN|Karbi Anglong, Assam|26.02|93.77|154|0
+Hidli|IN|Betul, Madhya Pradesh|21.52|77.94|154|0
+Hidpal|IN|Dantewada, Chhattisgarh|18.97|81.35|154|0
+Hidur|IN|Chhattisgarh|19.96|81.84|154|0
+Highwavys|IN|Theni, Tamil Nadu|9.63|77.35|154|0
+Hijalberia|IN|Medinipur East, West Bengal|22.36|88.19|154|0
+Hijaldiha|IN|Bankura, West Bengal|23.05|87.45|154|0
+Hijalgora|IN|Paschim Bardhaman, West Bengal|23.72|87.13|154|0
+Hijalna|IN|Purba Bardhaman, West Bengal|23.19|87.91|154|0
+Hijli Cooperative|IN|Medinipur West, West Bengal|22.31|87.31|154|0
+Hijlitilabani|IN|Bankura, West Bengal|22.86|86.79|154|0
+Hijuli|IN|Nadia, West Bengal|23.19|88.58|154|0
+Hikameta|IN|Gadchiroli, Maharashtra|19.37|80.78|154|0
+Hikudi|IN|Sonepur, Odisha|20.87|83.91|154|0
+Hikul|IN|Narayanpur, Chhattisgarh|19.45|81.07|154|0
+Hilalpur Madarpur|IN|Vaishali, Bihar|25.69|85.31|154|0
+Hilara Colony|IN|Cachar, Assam|24.97|92.58|154|0
+Hilauli|IN|Unnao, Uttar Pradesh|26.45|80.95|154|0
+Hilaundha|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Hilaway|IN|Godda, Jharkhand|24.83|87.17|154|0
+Hilgan|IN|Sagar, Madhya Pradesh|23.77|78.91|154|0
+Hili Aftair|IN|Dinajpur Dakshin, West Bengal|25.22|88.77|154|0
+Hiliyana|IN|Udupi, Karnataka|13.56|74.89|154|0
+Hill Block 24|IN|Mayurbhanj, Odisha|21.52|86.42|154|0
+Hill Campus Pantnagar|IN|Tehri Garhwal, Uttarakhand|30.20|78.53|154|0
+Hillgrove|IN|The Nilgiris, Tamil Nadu|11.34|76.84|154|0
+Hillung|IN|Sonepur, Odisha|20.89|84.06|154|0
+Hillur|IN|Uttara Kannada, Karnataka|14.63|74.43|154|0
+Hiloidhari|IN|Dibrugarh, Assam|27.48|94.94|154|0
+Hilol|IN|Gandhinagar, Gujarat|23.04|72.88|154|0
+Hilora|IN|Birbhum, West Bengal|24.50|87.97|154|0
+Hilsa|IN|Jamui, Bihar|24.91|85.90|154|0
+Hilwari|IN|Baghpat, Uttar Pradesh|29.06|77.28|154|0
+Himakunta|IN|Y.S.R., Andhra Pradesh|14.58|78.13|154|0
+Himala|IN|Dohad, Gujarat|22.87|74.43|154|0
+Himamnagar|IN|Khammam, Telangana|17.36|80.46|154|0
+Himatpur|IN|Sabar Kantha, Gujarat|23.64|73.13|154|0
+Himatpura|IN|Fazilka, Punjab|30.93|74.61|154|0
+Himaunpur|IN|Mainpuri, Uttar Pradesh|24.56|78.37|154|0
+Himayathnagar|IN|Ranga Reddy, Telangana|17.34|78.31|154|0
+Hime|IN|Lower Siang, Arunachal Pradesh|27.33|94.22|154|0
+Himgiri|IN|Chamba, Himachal Pradesh|32.54|75.96|154|0
+Himitira|IN|Anugul, Odisha|20.92|84.48|154|0
+Himmatgarh|IN|Banswara, Rajasthan|23.11|74.36|154|0
+Himmatpur|IN|Bareilly, Uttar Pradesh|28.61|79.47|154|0
+Himmatpur|IN|Firozabad, Uttar Pradesh|24.11|78.22|154|0
+Himmatpur|IN|Sabar Kantha, Gujarat|23.64|73.13|154|0
+Himmatpur|IN|Vidisha, Madhya Pradesh|23.70|78.16|154|0
+Himmatpur|IN|Shivpuri, Madhya Pradesh|25.33|78.25|154|0
+Himmatpura|IN|Moga, Punjab|30.82|75.17|154|0
+Himmatpura|IN|Jodhpur, Rajasthan|26.35|72.33|154|0
+Himmatpura|IN|Mahesana, Gujarat|24.02|72.72|154|0
+Himmatpura|IN|Chhatarpur, Madhya Pradesh|24.78|79.55|154|0
+Himmer|IN|Hamirpur, Himachal Pradesh|31.66|76.66|154|0
+Himri|IN|Shimla, Himachal Pradesh|31.21|77.13|154|0
+Himri|IN|Shimla, Himachal Pradesh|31.22|77.41|154|0
+Himtana|IN|Malerkotla, Punjab|30.45|75.87|154|0
+Himtarh|IN|Pithoragarh, Uttarakhand|29.48|80.18|154|0
+Hinauta|IN|Kaushambi, Uttar Pradesh|25.30|81.81|154|0
+Hinauta|IN|Mirzapur, Uttar Pradesh|24.73|82.66|154|0
+Hinauta|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hinauta Kala|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Hinauti|IN|Sonbhadra, Uttar Pradesh|24.74|83.09|154|0
+Hinauti|IN|Mirzapur, Uttar Pradesh|25.11|82.88|154|0
+Hinauti|IN|Damoh, Madhya Pradesh|23.91|79.78|154|0
+Hinauti|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Hinauti|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Hinchgera|IN|Kalaburagi, Karnataka|17.15|76.39|154|0
+Hind|IN|Shamli, Uttar Pradesh|29.53|77.37|154|0
+Hindale|IN|Sindhudurg, Maharashtra|16.28|73.42|154|0
+Hindaura|IN|Sitapur, Uttar Pradesh|27.29|80.84|154|0
+Hindgir|IN|Hazaribagh, Jharkhand|23.69|85.08|154|0
+Hindi Baghaila|IN|Jaunpur, Uttar Pradesh|26.69|82.10|154|0
+Hindiganala|IN|Bengaluru Rural, Karnataka|13.22|77.91|154|0
+Hindiskere|IN|Tumakuru, Karnataka|13.15|76.89|154|0
+Hindla|IN|Tapi, Gujarat|20.98|73.84|154|0
+Hindola|IN|Ganjam, Odisha|19.61|84.74|154|0
+Hindolagwadi|IN|Khargone, Madhya Pradesh|22.36|75.60|154|0
+Hindolia|IN|Dohad, Gujarat|23.13|73.98|154|0
+Hindor|IN|Ganganagar, Rajasthan|29.09|73.94|154|0
+Hindora Khedi|IN|Shivpuri, Madhya Pradesh|24.88|78.00|154|0
+Hinduabad|IN|Sultanpur, Uttar Pradesh|25.97|83.87|154|0
+Hindu Binapal|IN|Kanker, Chhattisgarh|20.14|80.16|154|0
+Hindu Block|IN|Hojai, Assam|26.12|92.87|154|0
+Hindugaon|IN|Lakhimpur, Assam|27.45|95.01|154|0
+Hindupur|IN|Narayanpet, Telangana|16.41|77.35|154|0
+Hindupura|IN|Sawai Madhopur, Rajasthan|26.24|76.25|154|0
+Hindustan Farm|IN|Kheri, Uttar Pradesh|28.35|80.42|154|0
+Hingalajwadi|IN|Osmanabad, Maharashtra|18.19|76.06|154|0
+Hingalla|IN|Bharuch, Gujarat|21.81|73.00|154|0
+Hingana Karegaon|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Hingangade|IN|Sangli, Maharashtra|17.26|74.71|154|0
+Hingangaon|IN|Pune, Maharashtra|18.10|75.10|154|0
+Hingangaon|IN|Ahmednagar, Maharashtra|19.06|74.50|154|0
+Hingangaon|IN|Satara, Maharashtra|18.07|74.14|154|0
+Hingangaon Bk|IN|Sangli, Maharashtra|17.30|74.33|154|0
+Hingangaon Khurd|IN|Sangli, Maharashtra|17.32|74.40|154|0
+Hingani|IN|Hingoli, Maharashtra|19.63|77.20|154|0
+Hingani|IN|Nanded, Maharashtra|19.75|77.87|154|0
+Hingani|IN|Wardha, Maharashtra|20.84|78.71|154|0
+Hingani|IN|Vijayapura, Karnataka|17.33|75.90|154|0
+Hingani KD|IN|Akola, Maharashtra|21.10|76.84|154|0
+Hinganwadi|IN|Washim, Maharashtra|20.69|77.62|154|0
+Hingaria|IN|East Jaintia Hills, Meghalaya|25.11|92.25|154|0
+Hingawas|IN|Pali, Rajasthan|26.01|73.61|154|0
+Hinghnara|IN|Nadia, West Bengal|23.05|88.64|154|0
+Hingi|IN|Kota, Rajasthan|24.86|76.32|154|0
+Hinglat|IN|Pratapgarh, Rajasthan|23.75|74.80|154|0
+Hingli|IN|24 Paraganas North, West Bengal|22.97|88.69|154|0
+Hinglot|IN|Bharuch, Gujarat|21.70|72.90|154|0
+Hinglud|IN|Thane, Maharashtra|19.54|73.59|154|0
+Hingmeta|IN|Chhattisgarh|19.21|80.75|154|0
+Hingna|IN|Mansa, Punjab|30.14|74.94|154|0
+Hingna Barabhai|IN|Nagpur, Maharashtra|21.26|79.17|154|0
+Hingniberdi|IN|Pune, Maharashtra|18.46|74.58|154|0
+Hingni BK|IN|Beed, Maharashtra|18.97|76.26|154|0
+Hingona|IN|Morena, Madhya Pradesh|26.54|77.95|154|0
+Hingona BK|IN|Jalgaon, Maharashtra|20.99|75.34|154|0
+Hingona Kh|IN|Jalgaon, Maharashtra|20.54|75.12|154|0
+Hingoni|IN|Aurangabad, Maharashtra|19.93|74.72|154|0
+Hingonia|IN|Ajmer, Rajasthan|26.09|75.22|154|0
+Hingonia|IN|Baran, Rajasthan|25.25|76.47|154|0
+Hingoria|IN|Chittorgarh, Rajasthan|24.94|74.41|154|0
+Hingoria|IN|Mandsaur, Madhya Pradesh|24.28|74.99|154|0
+Hingua|IN|Araria, Bihar|25.78|87.48|154|0
+Hinguli|IN|Kamrup, Assam|26.35|91.69|154|0
+Hingutarjagdishpur|IN|Chandauli, Uttar Pradesh|25.28|83.01|154|0
+Hingwahera|IN|Alwar, Rajasthan|27.95|76.80|154|0
+Hingwara|IN|Bulandshahr, Uttar Pradesh|28.67|77.98|154|0
+Hinjirida|IN|Anugul, Odisha|21.00|84.71|154|0
+Hinjuri Shyampur|IN|Purulia, West Bengal|23.49|86.12|154|0
+Hinner|IN|Solan, Himachal Pradesh|30.97|77.11|154|0
+Hinota|IN|Dholpur, Rajasthan|26.84|77.90|154|0
+Hinota|IN|Chhatarpur, Madhya Pradesh|25.04|80.25|154|0
+Hinota Kalan|IN|Damoh, Madhya Pradesh|24.21|79.75|154|0
+Hinotia|IN|Guna, Madhya Pradesh|24.73|77.46|154|0
+Hinotia|IN|Datia, Madhya Pradesh|25.76|78.30|154|0
+Hinotia Bhoi|IN|Jabalpur, Madhya Pradesh|23.10|80.05|154|0
+Hinotia Mahalpur|IN|Raisen, Madhya Pradesh|23.32|78.03|154|0
+Hinoti Putrighat|IN|Damoh, Madhya Pradesh|23.56|79.17|154|0
+Hinotiya Khurd|IN|Ashoknagar, Madhya Pradesh|24.67|77.58|154|0
+Hinotya|IN|Rajgarh, Madhya Pradesh|24.11|76.76|154|0
+Hinsel|IN|Aligarh, Uttar Pradesh|28.03|77.92|154|0
+Hinsriyakhal|IN|Tehri Garhwal, Uttarakhand|30.26|78.67|154|0
+Hinta|IN|Udaipur, Rajasthan|24.57|74.17|154|0
+Hipalner|IN|Latur, Maharashtra|17.96|76.65|154|0
+Hipavadli|IN|Bhavnagar, Gujarat|21.38|71.59|154|0
+Hippalgaon|IN|Latur, Maharashtra|18.83|74.38|154|0
+Hippalgaon|IN|Latur, Maharashtra|18.38|76.50|154|0
+Hipparga J|IN|Kalaburagi, Karnataka|16.98|76.59|154|0
+Hipparga Mal|IN|Nanded, Maharashtra|18.78|77.56|154|0
+Hipparga Rava|IN|Osmanabad, Maharashtra|18.19|75.45|154|0
+Hipperga Kajala|IN|Latur, Maharashtra|18.70|76.93|154|0
+Hipperga Sayad|IN|Osmanabad, Maharashtra|18.19|75.45|154|0
+Hirabambai|IN|Amravati, Maharashtra|21.36|76.81|154|0
+Hirachuni|IN|East Singhbum, Jharkhand|22.75|86.34|154|0
+Hiradesar|IN|Jodhpur, Rajasthan|26.65|73.49|154|0
+Hiradgaon|IN|Ahmednagar, Maharashtra|18.57|74.66|154|0
+Hiradharpur|IN|Medinipur West, West Bengal|22.71|87.62|154|0
+Hiradihi|IN|Medinipur West, West Bengal|22.35|87.23|154|0
+Hiradpuri|IN|Aurangabad, Maharashtra|19.42|75.53|154|0
+Hiraj|IN|Solapur, Maharashtra|18.11|75.78|154|0
+Hiramanpur|IN|Varanasi, Uttar Pradesh|25.53|82.93|154|0
+Hirambhi|IN|Banka, Bihar|24.03|86.40|154|0
+Hiramma|IN|Sheohar, Bihar|26.57|85.23|154|0
+Hiran|IN|Una, Himachal Pradesh|31.42|76.23|154|0
+Hiranagar|IN|Tikamgarh, Madhya Pradesh|24.83|78.27|154|0
+Hirangaon|IN|Firozabad, Uttar Pradesh|24.66|78.97|154|0
+Hirankheda|IN|Sagar, Madhya Pradesh|23.71|78.29|154|0
+Hiran Khera|IN|Moradabad, Uttar Pradesh|28.81|78.93|154|0
+Hiranki|IN|North, Delhi|28.80|77.13|154|0
+Hirankudna|IN|West, Delhi|28.67|77.00|154|0
+Hiranwara|IN|Shamli, Uttar Pradesh|29.52|77.44|154|0
+Hiranyamangalam|IN|Karur, Tamil Nadu|10.87|78.44|154|0
+Hira Patti|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Hirapur|IN|Beed, Maharashtra|19.12|75.74|154|0
+Hirapur|IN|Gondia, Maharashtra|21.28|80.09|154|0
+Hirapur|IN|Gadchiroli, Maharashtra|20.25|79.66|154|0
+Hirapur|IN|Chandrapur, Maharashtra|20.62|79.52|154|0
+Hirapur|IN|Chandrapur, Maharashtra|19.80|79.11|154|0
+Hirapur|IN|Sagar, Madhya Pradesh|24.37|79.21|154|0
+Hirapur|IN|Tikamgarh, Madhya Pradesh|24.82|79.15|154|0
+Hirapur|IN|Panna, Madhya Pradesh|24.21|79.87|154|0
+Hirapur|IN|Raipur, Chhattisgarh|18.52|80.76|154|0
+Hirapur|IN|Raichur, Karnataka|16.00|77.29|154|0
+Hirapur|IN|Kalaburagi, Karnataka|17.33|76.80|154|0
+Hirapur|IN|Howrah, West Bengal|22.52|88.20|154|0
+Hirapur|IN|Hooghly, West Bengal|22.70|87.81|154|0
+Hirapur|IN|Medinipur East, West Bengal|21.67|87.54|154|0
+Hirapur|IN|Mayurbhanj, Odisha|21.69|86.60|154|0
+Hirapur|IN|Nabarangpur, Odisha|19.66|82.15|154|0
+Hirapur|IN|Kalahandi, Odisha|19.41|82.77|154|0
+Hirapur|IN|Balangir, Odisha|20.83|83.52|154|0
+Hirapur|IN|Pakur, Jharkhand|24.14|87.14|154|0
+Hirapura|IN|Ahmadabad, Gujarat|23.16|72.15|154|0
+Hirapura|IN|Rajgarh, Madhya Pradesh|23.93|76.74|154|0
+HirapuraB.O|IN|Morena, Madhya Pradesh|26.33|77.46|154|0
+Hirapur Kaudia|IN|Katni, Madhya Pradesh|23.71|80.49|154|0
+HirapurKhas|IN|Tikamgarh, Madhya Pradesh|24.76|79.23|154|0
+Hirata|IN|Dungarpur, Rajasthan|23.78|73.80|154|0
+Hiratola|IN|Gondia, Maharashtra|21.45|80.19|154|0
+Hiraundi|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Hirauni|IN|Sambhal, Uttar Pradesh|28.36|78.45|154|0
+Hiravadi|IN|Tapi, Gujarat|20.98|73.84|154|0
+Hirawal|IN|Ashoknagar, Madhya Pradesh|24.80|78.18|154|0
+Hirawali|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Hirbandh|IN|Bankura, West Bengal|23.06|86.81|154|0
+Hirdagarh|IN|Chhindwara, Madhya Pradesh|22.13|78.47|154|0
+Hirdamali|IN|Gondia, Maharashtra|21.37|80.20|154|0
+Hirdao|IN|Buldhana, Maharashtra|19.96|76.55|154|0
+Hirdi|IN|Betul, Madhya Pradesh|21.74|78.16|154|0
+Hirdoshi|IN|Pune, Maharashtra|18.12|73.67|154|0
+Hirealgi|IN|Kalaburagi, Karnataka|17.21|76.30|154|0
+Hirealoor|IN|Kalaburagi, Karnataka|16.97|77.16|154|0
+Hireanadihal|IN|Koppal, Karnataka|15.77|76.08|154|0
+Hireanaji|IN|Haveri, Karnataka|14.61|75.33|154|0
+Hireanur|IN|Yadgir, Karnataka|16.57|77.18|154|0
+Hirearlihalli|IN|Koppal, Karnataka|15.70|76.17|154|0
+Hireaurad|IN|Kalaburagi, Karnataka|17.44|76.89|154|0
+Hirebadwadgi|IN|Bagalkot, Karnataka|16.06|76.08|154|0
+Hirebandady|IN|Dakshina Kannada, Karnataka|12.81|75.27|154|0
+Hirebannigol|IN|Koppal, Karnataka|15.73|76.09|154|0
+Hirebannimatti|IN|Vijaynagar, Karnataka|14.91|75.69|154|0
+Hirebasur|IN|Haveri, Karnataka|14.68|75.30|154|0
+Hirebellikatti|IN|Belagavi, Karnataka|15.66|74.86|154|0
+Hirebendigeri|IN|Haveri, Karnataka|15.08|75.20|154|0
+Hire Bennur|IN|Kalaburagi, Karnataka|17.39|76.96|154|0
+Hirebetgera|IN|Kalaburagi, Karnataka|17.13|77.30|154|0
+Hirebettu|IN|Udupi, Karnataka|13.32|74.82|154|0
+Hirebevanur|IN|Vijayapura, Karnataka|17.22|76.05|154|0
+Hirebhergi|IN|Raichur, Karnataka|15.76|76.51|154|0
+Hirebidanur|IN|Chikkaballapura, Karnataka|13.60|77.53|154|0
+Hirebidari|IN|Haveri, Karnataka|14.64|75.81|154|0
+Hirebidnal|IN|Koppal, Karnataka|15.43|76.17|154|0
+Hirebommanhal|IN|Koppal, Karnataka|15.60|76.27|154|0
+Hirebudihal|IN|Bagalkot, Karnataka|16.06|75.65|154|0
+Hirebudnur|IN|Belagavi, Karnataka|15.97|74.88|154|0
+Hirebudur|IN|Raichur, Karnataka|16.19|77.36|154|0
+Hiredoddavadi|IN|Tumakuru, Karnataka|13.55|77.05|154|0
+Hiregadde|IN|Chikkamagaluru, Karnataka|13.39|75.43|154|0
+Hiregonigere|IN|Davangere, Karnataka|14.32|75.64|154|0
+Hiregonnagar|IN|Koppal, Karnataka|15.81|75.95|154|0
+Hiregour|IN|Kalaburagi, Karnataka|17.25|76.30|154|0
+Hiregouza|IN|Chikkamagaluru, Karnataka|13.37|75.88|154|0
+Hiregulbal|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Hiregunjal|IN|Dharwad, Karnataka|15.24|75.40|154|0
+Hireguntanur|IN|Chitradurga, Karnataka|14.21|76.28|154|0
+Hirehadligi|IN|Ballari, Karnataka|15.36|77.04|154|0
+Hirehal|IN|Gadag, Karnataka|15.80|75.77|154|0
+Hirehally|IN|Chitradurga, Karnataka|14.53|76.66|154|0
+Hirehanagi|IN|Raichur, Karnataka|16.12|76.85|154|0
+Hireharakuni|IN|Dharwad, Karnataka|15.17|75.28|154|0
+Hirehattiholi|IN|Belagavi, Karnataka|15.69|74.64|154|0
+Hireheggadahal|IN|Vijaynagar, Karnataka|14.93|76.33|154|0
+Hire Heroor|IN|Kalaburagi, Karnataka|17.09|76.67|154|0
+Hirehonnihalli|IN|Dharwad, Karnataka|15.24|75.00|154|0
+Hirehullal|IN|Haveri, Karnataka|14.74|75.24|154|0
+Hirejambur|IN|Shivamogga, Karnataka|14.36|75.30|154|0
+Hire Jewargi|IN|Kalaburagi, Karnataka|17.33|76.32|154|0
+Hirekabbar|IN|Haveri, Karnataka|14.35|75.57|154|0
+Hirekanagi|IN|Haveri, Karnataka|14.76|75.07|154|0
+Hirekandawadi|IN|Chitradurga, Karnataka|14.51|75.86|154|0
+Hirekasavi|IN|Shivamogga, Karnataka|14.35|75.23|154|0
+Hirekattigenahalli|IN|Chikkaballapura, Karnataka|13.30|78.04|154|0
+Hirekawalga|IN|Kalaburagi, Karnataka|17.17|76.70|154|0
+Hirekerehally|IN|Chitradurga, Karnataka|14.71|76.71|154|0
+Hirekeriginalli|IN|Ballari, Karnataka|14.95|76.46|154|0
+Hirekhed|IN|Koppal, Karnataka|15.57|76.42|154|0
+Hire Ki Dhani|IN|Barmer, Rajasthan|26.25|71.82|154|0
+Hirekodagali|IN|Bagalkot, Karnataka|16.06|76.05|154|0
+Hirekodige|IN|Chikkamagaluru, Karnataka|13.59|75.32|154|0
+Hirekogalur|IN|Davangere, Karnataka|14.20|75.97|154|0
+Hirekolachi|IN|Vijaynagar, Karnataka|14.91|75.87|154|0
+Hirekolale|IN|Chikkamagaluru, Karnataka|13.36|75.71|154|0
+Hirekonati|IN|Haveri, Karnataka|14.56|75.33|154|0
+Hirekop|IN|Belagavi, Karnataka|16.12|75.11|154|0
+Hirekoppa|IN|Gadag, Karnataka|15.48|75.65|154|0
+Hirekoppa|IN|Gadag, Karnataka|15.84|75.41|154|0
+Hirekottanakal|IN|Raichur, Karnataka|15.96|76.95|154|0
+Hirekudi|IN|Belagavi, Karnataka|16.46|74.59|154|0
+Hirekumblagunta|IN|Vijaynagar, Karnataka|14.64|76.40|154|0
+Hirelakkihal|IN|Raichur, Karnataka|16.04|76.33|154|0
+Hiremadhure|IN|Chitradurga, Karnataka|14.22|76.61|154|0
+Hiremagalagere|IN|Vijaynagar, Karnataka|14.54|75.98|154|0
+Hiremagalur|IN|Chikkamagaluru, Karnataka|13.30|75.80|154|0
+Hiremagi|IN|Bagalkot, Karnataka|16.09|75.93|154|0
+Hiremalali|IN|Davangere, Karnataka|14.05|75.86|154|0
+Hiremalgavi|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Hiremallanahole|IN|Davangere, Karnataka|14.54|76.45|154|0
+Hiremallanakere|IN|Vijaynagar, Karnataka|15.08|75.98|154|0
+Hiremallur|IN|Haveri, Karnataka|15.02|75.28|154|0
+Hiremanakatti|IN|Haveri, Karnataka|15.05|75.21|154|0
+Hiremane|IN|Shivamogga, Karnataka|14.20|74.87|154|0
+Hiremannapur|IN|Koppal, Karnataka|15.77|76.28|154|0
+Hiremannur|IN|Gadag, Karnataka|15.71|75.66|154|0
+Hiremanoli|IN|Belagavi, Karnataka|15.67|74.63|154|0
+Hiremaralihalli|IN|Haveri, Karnataka|14.92|75.48|154|0
+Hiremasali|IN|Vijayapura, Karnataka|17.06|76.05|154|0
+Hiremorab|IN|Haveri, Karnataka|14.40|75.48|154|0
+Hiremudnoor|IN|Yadgir, Karnataka|16.60|76.49|154|0
+Hiremugadur|IN|Haveri, Karnataka|14.90|75.45|154|0
+Hiremural|IN|Vijayapura, Karnataka|16.26|76.26|154|0
+Hiremyageri|IN|Koppal, Karnataka|15.68|75.92|154|0
+Hirenaganur|IN|Raichur, Karnataka|16.16|76.69|154|0
+Hirenagavalli|IN|Chikkaballapura, Karnataka|13.63|77.76|154|0
+Hirenallur|IN|Shivamogga, Karnataka|14.27|74.99|154|0
+Hirenallur|IN|Chikkamagaluru, Karnataka|13.67|76.04|154|0
+Hirenandihalli|IN|Belagavi, Karnataka|15.66|74.82|154|0
+Hirenandur|IN|Kalaburagi, Karnataka|17.25|76.90|154|0
+Hirenarthi|IN|Dharwad, Karnataka|15.28|75.30|154|0
+Hirenasabi|IN|Bagalkot, Karnataka|16.12|76.01|154|0
+Hireotageri|IN|Bagalkot, Karnataka|16.06|76.05|154|0
+Hirepadasalagi|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Hireraikumpi|IN|Raichur, Karnataka|16.43|77.15|154|0
+Hiresingangutti|IN|Bagalkot, Karnataka|16.06|76.05|154|0
+Hirethogaleri|IN|Davangere, Karnataka|14.47|75.92|154|0
+Hireulligeri|IN|Belagavi, Karnataka|15.68|75.09|154|0
+Hirewaddarkal|IN|Koppal, Karnataka|15.62|76.31|154|0
+Hirewaddatti|IN|Gadag, Karnataka|15.35|75.86|154|0
+Hireyemmiganur|IN|Chitradurga, Karnataka|14.12|76.06|154|0
+Hirgana|IN|Udupi, Karnataka|13.27|74.98|154|0
+Hirhi|IN|Lohardaga, Jharkhand|23.49|84.72|154|0
+Hiriangady|IN|Udupi, Karnataka|13.21|74.99|154|0
+Hirihalli|IN|Hassan, Karnataka|12.98|76.31|154|0
+Hiring|IN|Chatra, Jharkhand|24.44|84.81|154|0
+Hiri Pakaria|IN|Ambedkar Nagar, Uttar Pradesh|26.47|82.40|154|0
+Hirisadarahalli|IN|Hassan, Karnataka|13.46|76.31|154|0
+Hiriyur|IN|Hassan, Karnataka|13.34|76.19|154|0
+Hiriyur|IN|Shivamogga, Karnataka|13.80|75.68|154|0
+Hirlewadi|IN|Sindhudurg, Maharashtra|16.19|73.45|154|0
+Hirli|IN|Nabarangpur, Odisha|19.45|82.57|154|0
+Hirlok|IN|Sindhudurg, Maharashtra|16.08|73.77|154|0
+Hirma|IN|Jharsuguda, Odisha|21.79|83.98|154|0
+Hirna|IN|Sikar, Rajasthan|27.95|75.06|154|0
+Hirnachhapr|IN|Dindori, Madhya Pradesh|23.41|81.30|154|0
+Hirnawali|IN|Hanumangarh, Rajasthan|29.71|74.25|154|0
+Hirni|IN|Darbhanga, Bihar|25.86|85.78|154|0
+Hirnoda|IN|Jaipur, Rajasthan|26.88|75.34|154|0
+Hirodih|IN|Koderma, Jharkhand|24.45|85.43|154|0
+Hirola|IN|Dohad, Gujarat|23.10|74.16|154|0
+Hiroli|IN|Dantewada, Chhattisgarh|18.59|81.25|154|0
+Hiroli|IN|Kalaburagi, Karnataka|17.58|76.36|154|0
+Hironda|IN|Agra, Uttar Pradesh|26.92|77.95|154|0
+Hirondi|IN|Etah, Uttar Pradesh|27.44|78.83|154|0
+Hirong|IN|Shi Yomi, Arunachal Pradesh|28.34|94.24|154|0
+Hiron Kalan|IN|Mansa, Punjab|30.12|75.63|154|0
+Hironmoypur|IN|24 Paraganas South, West Bengal|22.12|88.68|154|0
+Hiropatti|IN|Madhubani, Bihar|25.84|86.21|154|0
+Hirpur|IN|Akola, Maharashtra|20.77|77.40|154|0
+Hirpur|IN|Amravati, Maharashtra|20.71|78.21|154|0
+Hirpura|IN|Mahesana, Gujarat|23.59|72.37|154|0
+Hirri|IN|Durg, Chhattisgarh|21.31|81.24|154|0
+Hirri|IN|Kondagaon, Chhattisgarh|19.79|81.60|154|0
+Hirri|IN|Bilaspur, Chhattisgarh|21.98|82.04|154|0
+Hirri|IN|Raigarh, Chhattisgarh|21.52|83.32|154|0
+Hirudayapuram|IN|Pudukkottai, Tamil Nadu|10.24|78.78|154|0
+Hirur|IN|Amravati, Maharashtra|21.20|77.63|154|0
+Hirur|IN|Haveri, Karnataka|14.72|75.10|154|0
+Hirur|IN|Vijayapura, Karnataka|16.54|76.25|154|0
+Hisale|IN|Dhule, Maharashtra|21.27|75.10|154|0
+Hisambad|IN|Kaushambi, Uttar Pradesh|25.38|81.51|154|0
+Hisampur|IN|Jaunpur, Uttar Pradesh|26.58|82.33|154|0
+Hisampur|IN|Tonk, Rajasthan|25.99|75.34|154|0
+Hisamuddinpur Pipra|IN|Ambedkar Nagar, Uttar Pradesh|26.49|82.85|154|0
+Hisardeorhi|IN|Madhubani, Bihar|26.26|86.08|154|0
+Hisawda|IN|Baghpat, Uttar Pradesh|28.97|77.36|154|0
+Hishabi|IN|24 Paraganas North, West Bengal|22.85|88.53|154|0
+Hishamada|IN|Bharatpur, Rajasthan|27.07|77.16|154|0
+Hismabad|IN|Latur, Maharashtra|18.83|74.38|154|0
+Hisri|IN|Latehar, Jharkhand|23.94|84.75|154|0
+Hisri|IN|Gumla, Jharkhand|23.33|84.13|154|0
+Hisri|IN|Lohardaga, Jharkhand|23.51|85.19|154|0
+Hissim|IN|Bokaro, Jharkhand|23.61|86.17|154|0
+Hissowal|IN|Ludhiana, Punjab|30.80|75.67|154|0
+Hiswal BK|IN|Nashik, Maharashtra|20.63|74.79|154|0
+Hiswal KH|IN|Nashik, Maharashtra|20.63|74.79|154|0
+Hiswan|IN|Jalna, Maharashtra|19.18|75.75|154|0
+Hitameta|IN|Dantewada, Chhattisgarh|19.18|81.40|154|0
+Hitameta-2|IN|Chhattisgarh|19.25|81.43|154|0
+Hitanubhalshi|IN|Uttar Kashi, Uttarakhand|30.71|78.35|154|0
+Hitawar|IN|Dantewada, Chhattisgarh|18.90|81.34|154|0
+Hitinhalli|IN|Vijayapura, Karnataka|16.75|75.75|154|0
+Hitku|IN|East Singhbum, Jharkhand|22.71|86.24|154|0
+Hitnal|IN|Koppal, Karnataka|15.34|76.30|154|0
+Hitni|IN|Belagavi, Karnataka|16.33|74.40|154|0
+Hittal Siroor|IN|Kalaburagi, Karnataka|17.34|76.59|154|0
+Hittinhalli|IN|Vijayapura, Karnataka|16.93|75.98|154|0
+Hivara Mo|IN|Chandrapur, Maharashtra|19.58|79.63|154|0
+Hivara Rohila|IN|Washim, Maharashtra|20.11|77.04|154|0
+Hivare|IN|Pune, Maharashtra|18.77|74.13|154|0
+Hivare|IN|Satara, Maharashtra|17.70|74.17|154|0
+Hivare|IN|Sangli, Maharashtra|17.26|74.70|154|0
+Hivare BK|IN|Pune, Maharashtra|19.20|73.97|154|0
+Hivare KH|IN|Pune, Maharashtra|19.28|73.99|154|0
+Hivare Zare|IN|Ahmednagar, Maharashtra|19.06|74.82|154|0
+Hivargaon Pathar|IN|Ahmednagar, Maharashtra|19.36|74.26|154|0
+Hivra BK|IN|Washim, Maharashtra|20.26|77.50|154|0
+Hivra Kabli|IN|Jalna, Maharashtra|19.36|77.78|154|0
+Hivra Roshangaon|IN|Jalna, Maharashtra|19.18|75.75|154|0
+Hivtad|IN|Sangli, Maharashtra|17.42|74.73|154|0
+Hiwale|IN|Sindhudurg, Maharashtra|16.20|73.60|154|0
+Hiwara|IN|Beed, Maharashtra|19.28|76.10|154|0
+Hiwara|IN|Gondia, Maharashtra|21.49|80.16|154|0
+Hiwara|IN|Wardha, Maharashtra|20.54|78.32|154|0
+Hiwara|IN|Yavatmal, Maharashtra|19.91|77.57|154|0
+Hiwara BK|IN|Buldhana, Maharashtra|20.14|76.56|154|0
+Hiwara BK|IN|Amravati, Maharashtra|20.66|77.70|154|0
+Hiwara Khurd|IN|Buldhana, Maharashtra|20.33|76.57|154|0
+Hiware|IN|Solapur, Maharashtra|18.28|75.08|154|0
+Hiware Korda|IN|Ahmednagar, Maharashtra|19.05|74.56|154|0
+Hiwargaon Pawasa|IN|Ahmednagar, Maharashtra|19.51|74.21|154|0
+Hiwari|IN|Yavatmal, Maharashtra|20.39|78.12|154|0
+Hiwarkhed|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Hiwarkhed|IN|Amravati, Maharashtra|21.39|78.08|154|0
+Hiwarkheda|IN|Nashik, Maharashtra|20.33|74.24|154|0
+Hiwra Bazar|IN|Nagpur, Maharashtra|21.37|79.28|154|0
+Hiwra Majra|IN|Yavatmal, Maharashtra|20.10|78.83|154|0
+Hiya|IN|Hardoi, Uttar Pradesh|27.40|80.13|154|0
+Hiya|IN|Kurung Kumey, Arunachal Pradesh|27.46|93.27|154|0
+Hiya|IN|Kurung Kumey, Arunachal Pradesh|27.75|93.46|154|0
+Hiyadesar|IN|Bikaner, Rajasthan|27.61|73.34|154|0
+Hiyairbond|IN|Cachar, Assam|24.68|93.06|154|0
+Hiyanglam|IN|Thoubal, Manipur|24.50|93.92|154|0
+Hiyangthang|IN|Imphal West, Manipur|24.73|93.90|154|0
+Hiyaroopur|IN|Basti, Uttar Pradesh|27.13|82.24|154|0
+Hizla|IN|Purulia, West Bengal|23.04|86.43|154|0
+HKala|IN|Madhepura, Bihar|25.93|86.79|154|0
+HKarah|IN|Saran, Bihar|26.00|84.69|154|0
+H. Katapali|IN|Jharsuguda, Odisha|21.87|84.03|154|0
+H.Kothanuru|IN|Ramanagara, Karnataka|12.58|77.34|154|0
+HManshahi|IN|Muzaffarpur, Bihar|26.12|85.36|154|0
+Hmarkhawlin|IN|Cachar, Assam|24.59|92.84|154|0
+Hmuifang|IN|Aizawl, Mizoram|23.45|92.76|154|0
+Hmunhmeltha|IN|Champhai, Mizoram|23.50|93.32|154|0
+Hmunpui|IN|Mamit, Mizoram|23.86|92.58|154|0
+Hmuntha|IN|Serchhip, Mizoram|23.49|92.94|154|0
+H Mutyalampadu|IN|NTR, Andhra Pradesh|16.90|80.62|154|0
+H. Nagasandra|IN|Chikkaballapura, Karnataka|13.65|77.50|154|0
+Hnahchang|IN|Lunglei, Mizoram|22.94|92.76|154|0
+Hnahlan|IN|Champhai, Mizoram|23.70|93.38|154|0
+HNKhera|IN|Agra, Uttar Pradesh|27.02|78.12|154|0
+Hoal|IN|Beed, Maharashtra|18.70|76.24|154|0
+Hobar|IN|Chamba, Himachal Pradesh|32.45|75.98|154|0
+Hochihalli|IN|Chikkamagaluru, Karnataka|13.61|76.24|154|0
+Hod|IN|Sikar, Rajasthan|27.58|75.58|154|0
+Hoda|IN|Banas Kantha, Gujarat|24.14|72.33|154|0
+Hodal Srirampur|IN|Medinipur West, West Bengal|22.71|87.62|154|0
+Hodalur|IN|Tumakuru, Karnataka|13.06|76.91|154|0
+Hodavade|IN|Sindhudurg, Maharashtra|15.89|73.70|154|0
+Hodayali|IN|Dausa, Rajasthan|26.53|76.19|154|0
+Hoddur|IN|Kodagu, Karnataka|12.32|75.72|154|0
+Hodgaon|IN|Raigad, Maharashtra|18.23|73.31|154|0
+Hodka|IN|Kachchh, Gujarat|23.67|69.60|154|0
+Hodkeshirur|IN|Uttara Kannada, Karnataka|14.38|74.51|154|0
+Hodla Kalan|IN|Mansa, Punjab|30.05|75.61|154|0
+Hodlur|IN|Kalaburagi, Karnataka|17.71|76.63|154|0
+Hodu|IN|Barmer, Rajasthan|25.61|71.76|154|0
+Hoera|IN|Hooghly, West Bengal|22.95|88.39|154|0
+Hogalagere|IN|Kolar, Karnataka|13.33|78.29|154|0
+Hogal Beria|IN|Nadia, West Bengal|24.04|88.70|154|0
+Hogarehalli|IN|Chikkamagaluru, Karnataka|13.57|75.89|154|0
+Hogarnal|IN|Raichur, Karnataka|15.82|76.53|154|0
+Hogenakkal|IN|Dharmapuri, Tamil Nadu|12.14|78.02|154|0
+Hogla|IN|Medinipur East, West Bengal|23.12|87.82|154|0
+Hoidad|IN|Bhavnagar, Gujarat|21.62|72.24|154|0
+Hoisalakatte|IN|Tumakuru, Karnataka|13.33|76.39|154|0
+Hojai R.S|IN|Hojai, Assam|26.35|92.70|154|0
+Hokiye|IN|Zunheboto, Nagaland|25.76|94.56|154|0
+Hokkundi|IN|Vijayapura, Karnataka|16.65|75.53|154|0
+Hokra|IN|Pithoragarh, Uttarakhand|30.03|80.09|154|0
+Hokrani|IN|Raichur, Karnataka|16.11|77.15|154|0
+Hol|IN|Pune, Maharashtra|18.11|74.35|154|0
+Hol|IN|Satara, Maharashtra|17.68|73.97|154|0
+Hol|IN|Dhule, Maharashtra|21.21|74.78|154|0
+Holagundi|IN|Vijaynagar, Karnataka|15.04|76.01|154|0
+Holalagunda|IN|Tumakuru, Karnataka|12.92|76.93|154|0
+Holalkere|IN|Hassan, Karnataka|13.44|76.36|154|0
+Holalkere R.S|IN|Chitradurga, Karnataka|14.05|76.20|154|0
+Holambi Kalan|IN|North, Delhi|28.77|77.12|154|0
+Holangadde|IN|Uttara Kannada, Karnataka|14.45|74.38|154|0
+Holawas|IN|Alwar, Rajasthan|27.64|76.34|154|0
+Hole|IN|Solapur, Maharashtra|17.77|75.30|154|0
+Holebenavalli|IN|Shivamogga, Karnataka|13.94|75.63|154|0
+Holegadde|IN|Uttara Kannada, Karnataka|14.36|74.42|154|0
+Holehadagali|IN|Gadag, Karnataka|15.82|75.69|154|0
+Holeharalahalli|IN|Davangere, Karnataka|14.31|75.63|154|0
+Holehosur|IN|Belagavi, Karnataka|15.74|74.74|154|0
+Holemannur|IN|Gadag, Karnataka|15.83|75.62|154|0
+Holenaglapur|IN|Belagavi, Karnataka|15.71|74.79|154|0
+Holgira|IN|Hingoli, Maharashtra|19.78|76.76|154|0
+Holi|IN|Ambala, Haryana|30.24|77.06|154|0
+Holi|IN|Latur, Maharashtra|18.38|76.50|154|0
+Holi|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Holi Bazar|IN|Palghar, Maharashtra|19.35|72.80|154|0
+Holichagaon|IN|Satara, Maharashtra|17.65|74.37|154|0
+Holidana|IN|Dinajpur Dakshin, West Bengal|25.30|88.57|154|0
+Holikabas|IN|Sikar, Rajasthan|27.48|75.68|154|0
+Holipura|IN|Agra, Uttar Pradesh|26.00|78.00|154|0
+Holkunda|IN|Kalaburagi, Karnataka|17.53|76.97|154|0
+Hollong Gutibari|IN|Tinsukia, Assam|27.55|95.69|154|0
+Hollongi Chariali|IN|Papum Pare, Arunachal Pradesh|26.57|93.35|154|0
+Hollowdanga|IN|Dhemaji, Assam|27.42|94.43|154|0
+Holnantha|IN|Dhule, Maharashtra|21.68|74.76|154|0
+Hologuri|IN|Charaideo, Assam|23.42|92.16|154|0
+Holong|IN|Latehar, Jharkhand|23.84|84.78|154|0
+Holongerkuthi|IN|Coochbehar, West Bengal|26.38|89.39|154|0
+Hol Pimpri|IN|Jalgaon, Maharashtra|20.95|75.10|154|0
+Holur|IN|Kolar, Karnataka|13.25|78.21|154|0
+Hommaradi|IN|Haveri, Karnataka|14.73|75.43|154|0
+Honaga|IN|Belagavi, Karnataka|15.95|74.52|154|0
+Honaganhalli|IN|Vijayapura, Karnataka|16.68|75.73|154|0
+Honakuppi|IN|Belagavi, Karnataka|16.22|75.01|154|0
+Honali|IN|Latur, Maharashtra|18.26|77.08|154|0
+Honawad|IN|Vijayapura, Karnataka|16.81|75.42|154|0
+Honawandi|IN|Raipur, Chhattisgarh|20.08|81.79|154|0
+Hond|IN|Navsari, Gujarat|20.74|73.03|154|0
+Hong|IN|Lower Subansiri, Arunachal Pradesh|27.56|93.85|154|0
+Hongadahalla|IN|Hassan, Karnataka|12.79|75.70|154|0
+Hongenahalli|IN|Kolar, Karnataka|13.05|77.99|154|0
+Hongera|IN|Yadgir, Karnataka|16.82|77.19|154|0
+Hongere|IN|Hassan, Karnataka|12.95|76.20|154|0
+Hongunta|IN|Kalaburagi, Karnataka|17.06|76.99|154|0
+Honhed|IN|Raipur, Chhattisgarh|20.18|81.51|154|0
+Honipora|IN|Pulwama, Jammu and Kashmir|34.10|74.61|154|0
+Honjaram|IN|Srikakulam, Andhra Pradesh|18.35|83.76|154|0
+Honkram|IN|West Karbi Anglong, Assam|25.81|92.47|154|0
+Honlokrok|IN|West Karbi Anglong, Assam|25.25|92.46|154|0
+Honmav|IN|Uttara Kannada, Karnataka|14.42|74.41|154|0
+Honmurgi|IN|Solapur, Maharashtra|17.51|75.89|154|0
+Honnagondanahalli|IN|Tumakuru, Karnataka|13.70|77.32|154|0
+Honnahalli|IN|Raichur, Karnataka|16.16|76.69|154|0
+Honnakatti|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Honnali|IN|Srikakulam, Andhra Pradesh|18.92|84.46|154|0
+Honnalli|IN|Vijayapura, Karnataka|16.94|75.92|154|0
+Honnalli|IN|Vijayapura, Karnataka|16.74|76.42|154|0
+Honnapur|IN|Dharwad, Karnataka|15.44|74.85|154|0
+Honnasandra|IN|Bengaluru Rural, Karnataka|13.04|77.33|154|0
+Honnatti|IN|Haveri, Karnataka|14.75|75.64|154|0
+Honnavalli|IN|Hassan, Karnataka|12.77|76.09|154|0
+Honnavalli|IN|Chikkamagaluru, Karnataka|13.44|75.24|154|0
+Honnavalli Road|IN|Tumakuru, Karnataka|13.26|76.48|154|0
+Honnavara|IN|Hassan, Karnataka|13.12|76.18|154|0
+Honnayakanahalli|IN|Ramanagara, Karnataka|12.68|77.08|154|0
+Honnebagi|IN|Tumakuru, Karnataka|13.42|76.62|154|0
+Honnekodige|IN|Chikkamagaluru, Karnataka|13.57|75.54|154|0
+Honnenahalli|IN|Tumakuru, Karnataka|13.06|77.03|154|0
+Honnenahalli|IN|Hassan, Karnataka|12.95|76.55|154|0
+Honnenahalli|IN|Chikkamagaluru, Karnataka|13.61|76.23|154|0
+Honnenahalli|IN|Chitradurga, Karnataka|13.84|76.30|154|0
+Honniganahalli|IN|Ramanagara, Karnataka|12.43|77.28|154|0
+Honniganur|IN|Gadag, Karnataka|15.78|75.80|154|0
+Honnihal|IN|Bagalkot, Karnataka|16.34|75.64|154|0
+Honnur|IN|Anantapur, Andhra Pradesh|14.95|77.26|154|0
+Honnur|IN|Davangere, Karnataka|14.91|77.09|154|0
+Honnutgi|IN|Vijayapura, Karnataka|16.82|75.92|154|0
+Honsal|IN|Solapur, Maharashtra|17.83|75.95|154|0
+Honsigere|IN|Tumakuru, Karnataka|13.12|77.45|154|0
+Honwadaj|IN|Nanded, Maharashtra|18.67|77.39|154|0
+Hoode|IN|Udupi, Karnataka|13.41|74.70|154|0
+Hoodi|IN|Bengaluru Urban, Karnataka|12.99|77.72|154|0
+Hoograjuli|IN|Sonitpur, Assam|26.77|92.27|154|0
+Hoolagera|IN|Kalaburagi, Karnataka|17.43|77.08|154|0
+Hoolgera|IN|Koppal, Karnataka|15.95|76.05|154|0
+Hoolgeri|IN|Bagalkot, Karnataka|16.04|75.54|154|0
+Hooli|IN|Belagavi, Karnataka|15.80|75.19|154|0
+Hoolikatti|IN|Belagavi, Karnataka|15.66|74.75|154|0
+Hoolikatti|IN|Belagavi, Karnataka|15.82|75.22|154|0
+Hoor|IN|Garhwa, Jharkhand|24.18|83.81|154|0
+Horalagallu|IN|Ramanagara, Karnataka|12.48|77.40|154|0
+Horali|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Horalkatti|IN|Belagavi, Karnataka|15.79|75.26|154|0
+Hori Devi|IN|Kangra, Himachal Pradesh|32.17|75.91|154|0
+Horila|IN|Chandauli, Uttar Pradesh|27.30|83.09|154|0
+Horil Chhapra|IN|Bhojpur, Bihar|25.62|84.39|154|0
+Horladih|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Horlapur|IN|Kushi Nagar, Uttar Pradesh|26.70|83.80|154|0
+Horoor|IN|Kodagu, Karnataka|12.42|75.81|154|0
+Horrawala|IN|Dehradun, Uttarakhand|30.47|77.78|154|0
+Horsely Hills|IN|Annamayya, Andhra Pradesh|14.10|78.33|154|0
+Horti|IN|Osmanabad, Maharashtra|17.80|76.22|154|0
+Hortoki|IN|Kolasib, Mizoram|24.06|92.60|154|0
+Horzey|IN|Leh Ladakh, Ladakh|34.21|77.07|154|0
+Hosa Agrahara|IN|Shivamogga, Karnataka|13.61|75.25|154|0
+Hosabale|IN|Shivamogga, Karnataka|14.32|75.05|154|0
+Hosabettu|IN|Dakshina Kannada, Karnataka|13.03|75.01|154|0
+Hosabettu|IN|Kasaragod, Kerala|12.71|74.89|154|0
+Hosadu|IN|Udupi, Karnataka|13.69|74.68|154|0
+Hosadurga|IN|Ramanagara, Karnataka|12.41|77.55|154|0
+Hosagodnakoppa|IN|Shivamogga, Karnataka|14.31|75.37|154|0
+Hosahalli|IN|Bengaluru Rural, Karnataka|13.44|77.46|154|0
+Hosahalli|IN|Tumakuru, Karnataka|13.62|77.10|154|0
+Hosahalli|IN|Hassan, Karnataka|13.02|76.58|154|0
+Hosahalli|IN|Chikkamagaluru, Karnataka|13.17|75.56|154|0
+Hosahalli|IN|Shivamogga, Karnataka|13.88|75.55|154|0
+Hosahalli|IN|Davangere, Karnataka|14.12|75.77|154|0
+Hosahalli|IN|Gadag, Karnataka|15.41|75.51|154|0
+Hosahalli|IN|Koppal, Karnataka|15.42|76.55|154|0
+Hosahalli|IN|Koppal, Karnataka|15.31|76.31|154|0
+Hosahallipet|IN|Chikkamagaluru, Karnataka|13.31|75.70|154|0
+Hosahudya|IN|Chikkaballapura, Karnataka|13.80|77.77|154|0
+Hosakatti|IN|Haveri, Karnataka|14.34|75.51|154|0
+Hosakere|IN|Tumakuru, Karnataka|13.66|77.21|154|0
+Hosakere|IN|Davangere, Karnataka|14.62|76.29|154|0
+Hosakoppa|IN|Chikkamagaluru, Karnataka|13.48|75.31|154|0
+Hosakoppalu|IN|Hassan, Karnataka|12.98|76.11|154|0
+Hosakote|IN|Vijaynagar, Karnataka|14.64|76.10|154|0
+Hosakuli|IN|Uttara Kannada, Karnataka|14.32|74.48|154|0
+Hosala|IN|Udupi, Karnataka|13.48|74.75|154|0
+Hosali|IN|Uttara Kannada, Karnataka|14.88|74.13|154|0
+Hosalli|IN|Gadag, Karnataka|15.70|75.81|154|0
+Hosalli|IN|Kalaburagi, Karnataka|17.37|77.23|154|0
+Hosaniralagi|IN|Haveri, Karnataka|14.98|75.29|154|0
+Hosapattan|IN|Uttara Kannada, Karnataka|14.25|74.46|154|0
+Hosapete|IN|Raichur, Karnataka|16.25|77.32|154|0
+Hosavantmuri|IN|Belagavi, Karnataka|16.03|74.53|154|0
+Hosdarpur Garhi|IN|Hapur, Uttar Pradesh|28.72|77.85|154|0
+Hosephu|IN|Zunheboto, Nagaland|25.90|94.56|154|0
+Hoshiar Nagar|IN|Amritsar, Punjab|31.58|74.68|154|0
+Hoshiarpur Kalota|IN|Hoshiarpur, Punjab|31.51|75.91|154|0
+Hoshiarpur Taqipur|IN|S.A.S Nagar, Punjab|30.69|76.70|154|0
+Hoskera|IN|Koppal, Karnataka|15.49|76.56|154|0
+Hoskera|IN|Yadgir, Karnataka|16.66|76.72|154|0
+Hoskote|IN|Kodagu, Karnataka|12.44|75.88|154|0
+Hoskote Indl. Area|IN|Bengaluru Rural, Karnataka|13.12|77.84|154|0
+Hoskoti|IN|Belagavi, Karnataka|16.17|75.27|154|0
+Hosmar|IN|Udupi, Karnataka|13.14|75.13|154|0
+Hossainpur|IN|Purba Bardhaman, West Bengal|23.42|88.05|154|0
+Hossir|IN|Bokaro, Jharkhand|23.46|85.48|154|0
+Hosudi|IN|Shivamogga, Karnataka|13.92|75.64|154|0
+Hosur|IN|Latur, Maharashtra|18.12|76.75|154|0
+Hosur|IN|Ramanagara, Karnataka|12.74|77.45|154|0
+Hosur|IN|Kodagu, Karnataka|12.22|75.89|154|0
+Hosur|IN|Tumakuru, Karnataka|13.75|76.90|154|0
+Hosur|IN|Hassan, Karnataka|12.69|75.84|154|0
+Hosur|IN|Chikkamagaluru, Karnataka|13.45|75.40|154|0
+Hosur|IN|Shivamogga, Karnataka|14.26|75.47|154|0
+Hosur|IN|Haveri, Karnataka|15.00|75.14|154|0
+Hosur|IN|Vijaynagar, Karnataka|15.27|76.38|154|0
+Hosur|IN|Raichur, Karnataka|15.90|76.95|154|0
+Hosur|IN|Vijayapura, Karnataka|16.42|75.44|154|0
+Hosur|IN|Bagalkot, Karnataka|16.12|76.01|154|0
+Hosur|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Hosur anandapuram|IN|Shivamogga, Karnataka|13.90|74.96|154|0
+Hosur Siddapur|IN|Raichur, Karnataka|16.34|76.79|154|0
+Hosurwadi|IN|Kalaburagi, Karnataka|17.37|76.12|154|0
+Hotai|IN|Palamu, Jharkhand|24.04|84.48|154|0
+Hotanahalli|IN|Haveri, Karnataka|14.89|75.14|154|0
+Hote|IN|Kurung Kumey, Arunachal Pradesh|27.42|93.30|154|0
+Hotegali|IN|Uttara Kannada, Karnataka|14.88|74.18|154|0
+Hote Veo|IN|East Kameng, Arunachal Pradesh|27.16|93.59|154|0
+Hotgigaon|IN|Solapur, Maharashtra|17.56|75.96|154|0
+Hothian|IN|Tarn Taran, Punjab|31.40|75.12|154|0
+Hothijikhadba|IN|Jamnagar, Gujarat|21.97|69.99|154|0
+Hothoyoniyon Ki Basti|IN|Barmer, Rajasthan|25.74|71.19|154|0
+Hothpeth|IN|Yadgir, Karnataka|16.76|76.82|154|0
+Hoti|IN|Sangareddy, Telangana|17.66|77.58|154|0
+Hotigaon|IN|Jalore, Rajasthan|24.87|71.58|154|0
+Hotlo|IN|Ranchi, Jharkhand|23.18|85.59|154|0
+Hotor|IN|24 Paraganas South, West Bengal|22.31|88.40|154|0
+Hottal|IN|Nanded, Maharashtra|18.48|77.56|154|0
+Hottapur|IN|Ganjam, Odisha|19.50|84.85|154|0
+Hotwar|IN|Ranchi, Jharkhand|23.37|85.39|154|0
+House burg|IN|Mulugu, Telangana|18.10|79.80|154|0
+Howrarpar|IN|Dhubri, Assam|26.01|89.91|154|0
+Howtoly|IN|Golaghat, Assam|26.50|93.97|154|0
+Hoyahatu|IN|West Singhbhum, Jharkhand|22.68|85.63|154|0
+Hrangchalkawn|IN|Aizawl, Mizoram|22.85|92.79|154|0
+Hrianghmun|IN|Saitual, Mizoram|23.97|93.29|154|0
+Hridaipur|IN|Bhadohi, Uttar Pradesh|25.39|82.56|154|0
+Hridaychak|IN|Arwal, Bihar|19.88|75.34|154|0
+Hridaypur|IN|Nadia, West Bengal|23.63|88.58|154|0
+Hriphaw|IN|Aizawl, Mizoram|24.20|92.42|154|0
+Hruaikawn|IN|Champhai, Mizoram|23.29|93.36|154|0
+H Sodanapalli|IN|Anantapur, Andhra Pradesh|14.58|77.54|154|0
+Hualngohmun|IN|Aizawl, Mizoram|23.66|92.73|154|0
+Hualtu|IN|Serchhip, Mizoram|23.53|92.92|154|0
+Hubbangeri|IN|Uttara Kannada, Karnataka|14.49|74.38|154|0
+Hubbathalai|IN|The Nilgiris, Tamil Nadu|11.36|76.77|154|0
+Hubbi Ganj|IN|Azamgarh, Uttar Pradesh|25.99|82.76|154|0
+Hubnur|IN|Vijayapura, Karnataka|16.94|75.53|154|0
+Huchadi|IN|Chhattisgarh|19.65|80.92|154|0
+Huda|IN|Raichur, Karnataka|15.69|76.80|154|0
+Huda Herampur|IN|Murshidabad, West Bengal|24.20|88.15|154|0
+Hudan Bhatori|IN|Chamba, Himachal Pradesh|33.11|76.48|154|0
+Hudas|IN|Nagaur, Rajasthan|27.49|74.23|154|0
+Hudebeeranahalli|IN|Kalaburagi, Karnataka|17.39|77.31|154|0
+Hudeel|IN|Nagaur, Rajasthan|27.36|75.08|154|0
+Hudem|IN|Vijaynagar, Karnataka|14.63|76.58|154|0
+Hudera|IN|Churu, Rajasthan|28.10|74.59|154|0
+Hudera|IN|Sikar, Rajasthan|28.01|74.83|154|0
+Hudi|IN|Yavatmal, Maharashtra|20.39|78.12|154|0
+Hudia|IN|Nagaur, Rajasthan|27.03|74.68|154|0
+Hudina|IN|Mahendragarh, Haryana|28.04|76.12|154|0
+Hudkuli|IN|Kumuram Bheem Asifabad, Telangana|19.42|79.78|154|0
+Hudli|IN|Amreli, Gujarat|21.35|71.14|154|0
+Hudoli|IN|Uttar Kashi, Uttarakhand|30.84|78.11|154|0
+Hudon Ki Dhani|IN|Barmer, Rajasthan|25.91|71.53|154|0
+Hudra|IN|Madhubani, Bihar|26.26|86.08|154|0
+Hudraha|IN|Shahdol, Madhya Pradesh|23.59|81.09|154|0
+Hudu|IN|Saraikela Kharsawan, Jharkhand|22.81|86.03|154|0
+Huduguru|IN|Chikkaballapura, Karnataka|13.65|77.57|154|0
+Hudukhata|IN|Barpeta, Assam|26.30|91.04|154|0
+Hudukula|IN|Kolar, Karnataka|13.07|78.15|154|0
+Hudupara|IN|Sivasagar, Assam|26.99|94.63|154|0
+Hugulapata|IN|Ganjam, Odisha|19.38|84.85|154|0
+Huidrom|IN|Imphal East, Manipur|24.82|93.96|154|0
+Huigere|IN|Chikkamagaluru, Karnataka|13.28|75.50|154|0
+Huikap|IN|Kangpokpi, Manipur|24.71|94.00|154|0
+Huildore|IN|Tumakuru, Karnataka|13.70|77.32|154|0
+Huilgol|IN|Gadag, Karnataka|15.52|75.66|154|0
+Huime|IN|Ukhrul, Manipur|25.25|94.32|154|0
+Huining|IN|Ukhrul, Manipur|25.17|94.32|154|0
+Hukampura|IN|Jhunjhunu, Rajasthan|27.91|75.53|154|0
+HukaniPengo|IN|Dibang Valley, Arunachal Pradesh|28.21|96.59|154|0
+Hukanjuri|IN|Tirap, Arunachal Pradesh|27.11|95.45|154|0
+Huker|IN|Tuensang, Nagaland|26.05|94.70|154|0
+Hukkran|IN|Hoshiarpur, Punjab|31.47|75.98|154|0
+Hukmikheda|IN|Karauli, Rajasthan|26.81|77.10|154|0
+Hukpang|IN|Longleng, Nagaland|26.47|94.81|154|0
+Hukuma|IN|Ganjam, Odisha|19.76|84.40|154|0
+Hukuma|IN|Ganjam, Odisha|19.14|84.43|154|0
+Hukunda|IN|Ramanagara, Karnataka|12.41|77.46|154|0
+Hukurakhat|IN|Golaghat, Assam|26.51|93.97|154|0
+Huladenahalli|IN|Kolar, Karnataka|12.94|78.04|154|0
+Hulagbal|IN|Vijayapura, Karnataka|16.41|76.24|154|0
+Hulagbali|IN|Belagavi, Karnataka|16.66|75.00|154|0
+Hulaginal|IN|Bagalkot, Karnataka|16.09|75.93|154|0
+Hulalbari|IN|Jorhat, Assam|26.47|94.19|154|0
+Hulas|IN|Supaul, Bihar|26.13|86.61|154|0
+Hulashi Tola|IN|Patna, Bihar|25.64|84.88|154|0
+Hulesra|IN|Siwan, Bihar|26.18|84.08|154|0
+Hulgera|IN|Sangareddy, Telangana|17.86|77.69|154|0
+Hulghat|IN|Kanker, Chhattisgarh|20.16|80.80|154|0
+Hulgol|IN|Uttara Kannada, Karnataka|14.74|74.88|154|0
+Hulhuli|IN|Kishanganj, Bihar|26.42|88.13|154|0
+Hulhundu|IN|Ranchi, Jharkhand|23.26|85.29|154|0
+Hulibele|IN|Kolar, Karnataka|13.01|78.17|154|0
+Hulical|IN|The Nilgiris, Tamil Nadu|11.32|76.77|154|0
+Hulidevarabana|IN|Shivamogga, Karnataka|14.02|75.00|154|0
+Huligere|IN|Chikkamagaluru, Karnataka|13.56|76.20|154|0
+Hulihalli|IN|Tumakuru, Karnataka|13.33|76.39|154|0
+Hulihyder|IN|Koppal, Karnataka|15.66|76.39|154|0
+Hulikal|IN|Ramanagara, Karnataka|13.14|77.15|154|0
+Hulikal|IN|Shivamogga, Karnataka|13.73|75.02|154|0
+Hulikallu|IN|Hassan, Karnataka|12.70|76.04|154|0
+Hulikatte|IN|Davangere, Karnataka|14.46|76.10|154|0
+Hulikatti|IN|Vijaynagar, Karnataka|14.81|75.88|154|0
+Hulikere|IN|Chikkamagaluru, Karnataka|13.39|75.96|154|0
+Hulikere|IN|Vijaynagar, Karnataka|14.62|76.45|154|0
+Hulikunta|IN|Vijaynagar, Karnataka|14.76|76.53|154|0
+Hulikunte|IN|Bengaluru Rural, Karnataka|13.28|77.35|154|0
+Hulikunte|IN|Tumakuru, Karnataka|13.45|77.66|154|0
+Hulikunte|IN|Tumakuru, Karnataka|13.72|77.24|154|0
+Hulikunte|IN|Chitradurga, Karnataka|14.14|76.72|154|0
+Hulimangala|IN|Bengaluru Urban, Karnataka|12.82|77.64|154|0
+Hulithotlu|IN|Chitradurga, Karnataka|14.02|76.54|154|0
+Huliyapur|IN|Koppal, Karnataka|15.73|76.33|154|0
+Huljanti|IN|Solapur, Maharashtra|17.35|75.55|154|0
+Hulkihal|IN|Koppal, Karnataka|15.57|76.60|154|0
+Hulkund|IN|Belagavi, Karnataka|16.15|75.12|154|0
+Hulkur|IN|Kolar, Karnataka|13.03|78.35|154|0
+Hull|IN|Lahul and Spiti, Himachal Pradesh|32.62|77.38|154|0
+Hullangala|IN|Hassan, Karnataka|12.78|76.12|154|0
+Hullathi|IN|The Nilgiris, Tamil Nadu|11.48|76.70|154|0
+Hullatti|IN|Haveri, Karnataka|14.49|75.49|154|0
+Hullatti|IN|Haveri, Karnataka|14.86|75.10|154|0
+Hullegowdanahalli|IN|Bengaluru Urban, Karnataka|13.05|77.41|154|0
+Hullehal|IN|Chitradurga, Karnataka|14.40|76.30|154|0
+Hullekere|IN|Tumakuru, Karnataka|13.26|76.71|154|0
+Hullekere|IN|Hassan, Karnataka|13.19|76.37|154|0
+Hullenahalli|IN|Ramanagara, Karnataka|13.07|77.09|154|0
+Hullenahalli|IN|Tumakuru, Karnataka|13.45|77.26|154|0
+Hullikeri|IN|Bagalkot, Karnataka|15.91|75.68|154|0
+Hulloli|IN|Belagavi, Karnataka|16.27|74.65|154|0
+Hullugundi|IN|Hassan, Karnataka|13.10|75.97|154|0
+Hullur|IN|Chitradurga, Karnataka|14.19|76.30|154|0
+Hullur|IN|Gadag, Karnataka|15.08|75.58|154|0
+Hullur|IN|Gadag, Karnataka|15.74|75.67|154|0
+Hullur|IN|Kalaburagi, Karnataka|17.11|76.45|154|0
+Hullur|IN|Vijayapura, Karnataka|16.35|76.00|154|0
+Hullur Lt|IN|Vijayapura, Karnataka|16.35|76.00|154|0
+Hulyal|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Humajam|IN|Chatra, Jharkhand|23.66|85.14|154|0
+Humaniapota|IN|Nadia, West Bengal|23.14|88.69|154|0
+Humarmala|IN|Sindhudurg, Maharashtra|16.08|73.71|154|0
+Humaunpur|IN|Sitapur, Uttar Pradesh|27.53|80.90|154|0
+Humayunpur|IN|Rohtak, Haryana|28.74|76.51|154|0
+Humayupur|IN|Sitamarhi, Bihar|26.45|85.67|154|0
+Humbrat|IN|Sindhudurg, Maharashtra|16.32|73.72|154|0
+Humbri|IN|Ratnagiri, Maharashtra|17.34|74.03|154|0
+Humbu|IN|Latehar, Jharkhand|23.88|84.70|154|0
+Humchadakatte|IN|Shivamogga, Karnataka|13.88|75.23|154|0
+Humgaon|IN|Raigad, Maharashtra|18.92|73.32|154|0
+Humgaon|IN|Satara, Maharashtra|17.88|74.59|154|0
+Humnapur|IN|Nizamabad, Telangana|18.57|77.92|154|0
+Humta|IN|Ranchi, Jharkhand|23.21|85.59|154|0
+Humtsu|IN|Wokha, Nagaland|26.10|94.25|154|0
+Humuki|IN|Ganjam, Odisha|19.59|84.72|154|0
+Humuri|IN|Ganjam, Odisha|19.37|85.00|154|0
+Hunakunti|IN|Vijayapura, Karnataka|16.21|76.18|154|0
+Hunasakatte Junction|IN|Shivamogga, Karnataka|13.74|75.99|154|0
+Hunasamaranahalli|IN|Bengaluru Urban, Karnataka|13.13|77.65|154|0
+Hunasanahalli|IN|Ramanagara, Karnataka|12.38|77.59|154|0
+Hunavinadu|IN|Chitradurga, Karnataka|13.82|76.32|154|0
+Hunda|IN|Kendujhar, Odisha|21.40|85.67|154|0
+Hundapalasapal|IN|Kendujhar, Odisha|21.31|85.69|154|0
+Hunder|IN|Leh Ladakh, Ladakh|34.58|77.50|154|0
+Hundrakunwar|IN|Basti, Uttar Pradesh|26.87|82.51|154|0
+Hundru|IN|Ranchi, Jharkhand|23.32|85.33|154|0
+Hundung|IN|Ukhrul, Manipur|25.08|94.36|154|0
+Hundur|IN|Ranchi, Jharkhand|23.47|85.40|154|0
+Hungaon Kallan|IN|Jodhpur, Rajasthan|26.13|73.45|154|0
+Hungund|IN|Haveri, Karnataka|14.91|75.17|154|0
+Hungunda|IN|Nanded, Maharashtra|18.81|77.82|154|0
+Hungundi|IN|Gadag, Karnataka|15.79|75.69|154|0
+Hunhuna|IN|Ayodhya, Uttar Pradesh|26.78|81.62|154|0
+Hunj|IN|Sabar Kantha, Gujarat|23.64|73.16|154|0
+Hunjanal|IN|Tumakuru, Karnataka|13.44|77.06|154|0
+Hunkunda|IN|Kolar, Karnataka|13.05|78.25|154|0
+Hunli|IN|Lower Dibang Valley, Arunachal Pradesh|28.33|95.95|154|0
+Hunnargi|IN|Belagavi, Karnataka|16.49|74.42|154|0
+Hunnur|IN|Solapur, Maharashtra|17.28|75.39|154|0
+Hunsaghatta|IN|Chikkamagaluru, Karnataka|13.74|75.92|154|0
+Hunsavalli|IN|Hassan, Karnataka|13.00|76.01|154|0
+Hunseghatta|IN|Tumakuru, Karnataka|13.17|76.56|154|0
+Hunsehalli|IN|Tumakuru, Karnataka|13.75|76.90|154|0
+Hunsekatte|IN|Tumakuru, Karnataka|13.72|77.24|154|0
+Hunsemakki|IN|Udupi, Karnataka|13.59|74.78|154|0
+Hunsepur|IN|Barabanki, Uttar Pradesh|26.85|81.46|154|0
+Hunshikatti|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Hunshikatti|IN|Belagavi, Karnataka|15.70|74.78|154|0
+Hunshyal PG|IN|Belagavi, Karnataka|16.23|74.91|154|0
+Hunshyal P.G. Cross|IN|Belagavi, Karnataka|16.24|74.90|154|0
+Hunshyal P.Y|IN|Belagavi, Karnataka|16.31|75.03|154|0
+Hunsi Hadgil|IN|Kalaburagi, Karnataka|17.42|76.54|154|0
+Hunsihal|IN|Koppal, Karnataka|15.60|76.20|154|0
+Hunsihole|IN|Yadgir, Karnataka|16.38|76.64|154|0
+Hunsyal|IN|Vijayapura, Karnataka|16.70|76.33|154|0
+Huntapara|IN|Alipurduar, West Bengal|26.75|89.26|154|0
+Hupuli|IN|Pithoragarh, Uttarakhand|29.91|80.18|154|0
+Hura Keshabpur|IN|Purulia, West Bengal|23.34|86.60|154|0
+Huralihal|IN|Vijaynagar, Karnataka|14.72|76.55|154|0
+Huralikoppi|IN|Haveri, Karnataka|14.92|75.35|154|0
+Hurangda|IN|West Singhbhum, Jharkhand|22.77|85.59|154|0
+Hurda|IN|Simdega, Jharkhand|22.50|85.04|154|0
+Hurhuri|IN|Bareilly, Uttar Pradesh|28.50|79.41|154|0
+Hurhuri|IN|Ranchi, Jharkhand|23.44|85.23|154|0
+Huria|IN|Purba Bardhaman, West Bengal|23.18|87.82|154|0
+Huria Kalan|IN|Alwar, Rajasthan|28.16|76.34|154|0
+Hurka|IN|Rohtas, Bihar|24.93|84.21|154|0
+Hurla|IN|Kullu, Himachal Pradesh|31.87|77.30|154|0
+Hurlaung|IN|Palamu, Jharkhand|24.04|84.35|154|0
+Hurlung|IN|Bokaro, Jharkhand|23.99|85.79|154|0
+Hurlung|IN|East Singhbum, Jharkhand|22.79|86.30|154|0
+Hurnali|IN|Chatra, Jharkhand|24.06|84.94|154|0
+Hurragawali|IN|Bijapur, Chhattisgarh|19.00|81.13|154|0
+Hurtarai|IN|Kanker, Chhattisgarh|19.93|81.14|154|0
+Hurua|IN|Ranchi, Jharkhand|23.33|85.37|154|0
+Hurudi|IN|Hassan, Karnataka|13.03|75.70|154|0
+Hurulagere|IN|Kolar, Karnataka|13.00|77.94|154|0
+Huruli|IN|Shivamogga, Karnataka|14.58|75.18|154|0
+Huruli|IN|Shivamogga, Karnataka|13.61|75.11|154|0
+Hurumda|IN|Purulia, West Bengal|23.16|85.97|154|0
+Hurusgundagi|IN|Yadgir, Karnataka|16.81|76.91|154|0
+Husainabad|IN|Ballia, Uttar Pradesh|25.89|84.29|154|0
+Husaina Bad Grant|IN|Balrampur, Uttar Pradesh|27.22|82.30|154|0
+Husaina Khurd|IN|Vaishali, Bihar|25.86|85.30|154|0
+Husainganj|IN|Sitapur, Uttar Pradesh|27.29|80.84|154|0
+Husainpur|IN|Ambedkar Nagar, Uttar Pradesh|26.36|82.58|154|0
+Husainpur|IN|Muzaffarnagar, Uttar Pradesh|29.30|78.05|154|0
+Husainpur|IN|Morena, Madhya Pradesh|26.41|77.61|154|0
+Husainpur|IN|Madhubani, Bihar|26.26|86.08|154|0
+Husainpura|IN|Nagaur, Rajasthan|27.59|74.73|154|0
+Husainpur Girant|IN|Ambedkar Nagar, Uttar Pradesh|26.54|82.66|154|0
+Husainpur Hamir|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Husainpur Khani|IN|Sitapur, Uttar Pradesh|27.50|80.99|154|0
+Husainpur Pukhta|IN|Budaun, Uttar Pradesh|27.96|78.95|154|0
+Husainpur Sudnaha|IN|Ambedkar Nagar, Uttar Pradesh|26.57|82.61|154|0
+Husaintekri|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Husenabad|IN|Junagadh, Gujarat|21.10|70.17|154|0
+Huskur|IN|Bengaluru Urban, Karnataka|12.86|77.71|154|0
+Huskur|IN|Bengaluru Urban, Karnataka|13.12|77.43|154|0
+Husner|IN|Sri Muktsar Sahib, Punjab|30.21|74.65|154|0
+Husri|IN|Uttara Kannada, Karnataka|14.74|74.88|154|0
+Hussa|IN|Nanded, Maharashtra|18.90|77.63|154|0
+Hussaina|IN|Begusarai, Bihar|25.42|86.13|154|0
+Hussainabad|IN|Suryapet, Telangana|17.18|79.81|154|0
+Hussainabad|IN|Sheikhpura, Bihar|25.11|85.86|154|0
+Hussainabad|IN|Deoghar, Jharkhand|24.27|86.65|154|0
+Hussainabad Bhanwara|IN|Muzaffarnagar, Uttar Pradesh|29.25|77.56|154|0
+Hussainganj Kala|IN|Amethi, Uttar Pradesh|26.27|82.00|154|0
+Hussainnagaram|IN|Palnadu, Andhra Pradesh|16.52|80.23|154|0
+Hussainpalli|IN|Jayashankar Bhupalapally, Telangana|18.14|79.75|154|0
+Hussainpur|IN|Bijnor, Uttar Pradesh|29.55|78.14|154|0
+Hussain Pur|IN|Nalanda, Bihar|25.25|85.62|154|0
+Hussainpura|IN|Malerkotla, Punjab|30.96|75.82|154|0
+Hussainpura|IN|Tumakuru, Karnataka|14.17|77.48|154|0
+Hussainpuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.74|83.76|154|0
+Hussain Puram|IN|Kakinada, Andhra Pradesh|17.03|82.14|154|0
+Hussainpur Bhopara|IN|Muzaffarnagar, Uttar Pradesh|29.35|77.70|154|0
+Hussainpur Kalan|IN|Muzaffarnagar, Uttar Pradesh|29.33|77.46|154|0
+Hussain Pur Lalowal|IN|Hoshiarpur, Punjab|31.30|75.33|154|0
+Hussaipurnand|IN|Siwan, Bihar|26.23|84.36|154|0
+Hussangam|IN|Bandipora, Jammu and Kashmir|34.56|75.14|154|0
+Hussepur|IN|Saran, Bihar|25.98|84.58|154|0
+Hussepur|IN|Saran, Bihar|25.93|84.83|154|0
+Hussepur|IN|Gopalganj, Bihar|26.45|84.11|154|0
+Hussepur|IN|Muzaffarpur, Bihar|26.19|84.39|154|0
+Hussir|IN|Ranchi, Jharkhand|23.45|85.44|154|0
+Hutap|IN|Latehar, Jharkhand|23.67|84.74|154|0
+Hutap|IN|Ranchi, Jharkhand|23.65|84.99|154|0
+Hutar|IN|Palamu, Jharkhand|24.19|83.40|154|0
+Hutar|IN|Gumla, Jharkhand|23.22|84.49|154|0
+Huthur|IN|Kolar, Karnataka|13.13|78.26|154|0
+Hutmarah|IN|Anantnag, Jammu and Kashmir|33.89|74.24|154|0
+Hutsu|IN|Phek, Nagaland|25.72|94.72|154|0
+Hutt|IN|Kathua, Jammu and Kashmir|32.71|75.82|154|0
+Huttar Coliewary|IN|Latehar, Jharkhand|23.85|84.11|154|0
+Huttigudda|IN|Raichur, Karnataka|15.79|76.56|154|0
+Hutti Village|IN|Raichur, Karnataka|16.20|76.66|154|0
+Hutupani|IN|Sundargarh, Odisha|22.39|84.16|154|0
+Huvanur|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Huvinahadagali Bazar|IN|Vijaynagar, Karnataka|15.02|75.93|154|0
+Huvinahole|IN|Chitradurga, Karnataka|13.98|76.76|154|0
+Huvinashigli|IN|Haveri, Karnataka|15.04|75.43|154|0
+Huvinbhavi|IN|Raichur, Karnataka|16.03|76.63|154|0
+Huvinhalli|IN|Vijayapura, Karnataka|17.05|76.22|154|0
+Huzrangagarah|IN|Nagaon, Assam|26.35|92.68|154|0
+Hyalya|IN|Vijaynagar, Karnataka|14.85|76.22|154|0
+Hyarada|IN|Vijaynagar, Karnataka|14.82|75.78|154|0
+Hyder|IN|Ashoknagar, Madhya Pradesh|24.66|77.87|154|0
+Hydersaipeta|IN|Khammam, Telangana|17.35|80.01|154|0
+Hydrabad|IN|Unnao, Uttar Pradesh|26.82|80.49|154|0
+Hysodlur|IN|Kodagu, Karnataka|12.02|75.88|154|0

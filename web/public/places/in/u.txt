@@ -1,0 +1,1511 @@
+U Agaram|IN|Cuddalore, Tamil Nadu|11.54|79.40|154|0
+Uamrara|IN|Bulandshahr, Uttar Pradesh|28.16|78.30|154|0
+Uaradha|IN|Cuttack, Odisha|20.23|86.01|154|0
+Uaraili|IN|Chatra, Jharkhand|24.43|84.81|154|0
+Ubali|IN|Nagpur, Maharashtra|21.27|78.87|154|0
+Ubarpur|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Ubayavedanthapuram|IN|Thiruvarur, Tamil Nadu|10.93|79.71|154|0
+Ubbalagandi|IN|Karnataka|15.19|76.72|154|0
+Ubbaradka Mithur|IN|Dakshina Kannada, Karnataka|12.57|75.44|154|0
+Uber|IN|Bharuch, Gujarat|22.13|72.80|154|0
+Uber|IN|Jehanabad, Bihar|25.21|84.99|154|0
+Ubha|IN|Mansa, Punjab|30.11|75.36|154|0
+Ubhadanda|IN|Sindhudurg, Maharashtra|15.84|73.64|154|0
+Ubhai Asadnagar|IN|Etah, Uttar Pradesh|27.42|79.21|154|0
+Ubhaka|IN|Bharatpur, Rajasthan|27.68|77.16|154|0
+Ubhale|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Ubhaon|IN|Ballia, Uttar Pradesh|26.16|83.85|154|0
+Ubhaon|IN|Kaimur (bhabua), Bihar|25.05|83.79|154|0
+Ubharan|IN|Arvalli, Gujarat|23.37|73.36|154|0
+Ubharia|IN|Narmada, Gujarat|21.46|73.79|154|0
+Ubhegaon|IN|Chhindwara, Madhya Pradesh|21.89|79.00|154|0
+Ubhewal|IN|Sangrur, Punjab|30.21|75.78|154|0
+Ubhreau|IN|Dehradun, Uttarakhand|30.79|77.85|154|0
+Ubli|IN|Dungarpur, Rajasthan|23.51|74.02|154|0
+Ubora|IN|Niwari, Madhya Pradesh|26.04|78.96|154|0
+Ubra|IN|Katni, Madhya Pradesh|23.94|80.81|154|0
+Ubsal|IN|Arvalli, Gujarat|23.82|73.27|154|0
+Ubuda|IN|Jharsuguda, Odisha|21.74|83.83|154|0
+Ucassiam|IN|North Goa, Goa|15.64|72.99|154|0
+Ucha|IN|Jalandhar, Punjab|31.39|75.25|154|0
+Uchaabali|IN|Jajapur, Odisha|21.16|86.07|154|0
+Uchad|IN|Datia, Madhya Pradesh|25.88|78.46|154|0
+Uchadhungi|IN|Rudra Prayag, Uttarakhand|30.41|79.08|154|0
+Uchagaon|IN|Gorakhpur, Uttar Pradesh|26.40|83.30|154|0
+Uchagaon|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Uchaghana|IN|Hazaribagh, Jharkhand|23.99|85.79|154|0
+Uchaiya|IN|Amreli, Gujarat|20.96|71.46|154|0
+Uchakapat|IN|Sambalpur, Odisha|22.08|84.36|154|0
+Uchalpukuri|IN|Coochbehar, West Bengal|26.18|88.99|154|0
+Uchana|IN|Karnal, Haryana|29.53|76.00|154|0
+Uchande|IN|Jalgaon, Maharashtra|21.09|76.03|154|0
+Uchangi|IN|Hassan, Karnataka|12.74|75.81|154|0
+Uchangidurga|IN|Vijaynagar, Karnataka|14.56|76.05|154|0
+Uchankulam|IN|Tirunelveli, Tamil Nadu|8.72|77.40|154|0
+Uchapan|IN|Chhotaudepur, Gujarat|15.59|73.59|154|0
+Ucharpi|IN|Mahisagar, Gujarat|23.12|73.47|154|0
+Uchat|IN|Palghar, Maharashtra|19.52|73.10|154|0
+Uchathara|IN|Pathankot, Punjab|32.44|75.76|154|0
+Uchaunlia|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Uchawad|IN|Barwani, Madhya Pradesh|22.04|75.21|154|0
+Uchawal|IN|Hardoi, Uttar Pradesh|27.57|80.12|154|0
+Uchbhitti|IN|Raigarh, Chhattisgarh|21.92|83.33|154|0
+Uchedia|IN|Bharuch, Gujarat|21.71|73.12|154|0
+Uchehara|IN|Shahdol, Madhya Pradesh|23.36|81.02|154|0
+Uchehra|IN|Shahdol, Madhya Pradesh|23.12|81.17|154|0
+Uchekon|IN|Imphal East, Manipur|24.80|93.94|154|0
+Uchera|IN|Ballia, Uttar Pradesh|25.86|83.84|154|0
+Uchet|IN|Panch Mahals, Gujarat|22.30|73.65|154|0
+Uchetha|IN|Bhadohi, Uttar Pradesh|25.34|82.58|154|0
+Uchhabali|IN|Kendujhar, Odisha|21.94|85.78|154|0
+Uchhad|IN|Bharuch, Gujarat|22.11|72.87|154|0
+Uchhagram|IN|Purba Bardhaman, West Bengal|23.39|87.65|154|0
+Uchhahpali|IN|Ayodhya, Uttar Pradesh|26.65|81.99|154|0
+Uchhaiti|IN|Pithoragarh, Uttarakhand|30.10|80.29|154|0
+Uchhal|IN|Madhubani, Bihar|26.59|86.14|154|0
+Uchhepota|IN|24 Paraganas South, West Bengal|22.50|88.42|154|0
+Uchhola|IN|Rudra Prayag, Uttarakhand|30.48|79.46|154|0
+Uchhula|IN|Kalahandi, Odisha|20.05|83.04|154|0
+Uchhupur|IN|Puri, Odisha|20.02|85.89|154|0
+Uchia|IN|Datia, Madhya Pradesh|25.89|78.46|154|0
+Uchildah|IN|24 Paraganas North, West Bengal|22.60|88.70|154|0
+Uchinatham|IN|Ramanathapuram, Tamil Nadu|9.16|78.29|154|0
+Uchita|IN|Barabanki, Uttar Pradesh|26.73|81.40|154|0
+Uchitpur|IN|Medinipur West, West Bengal|22.22|87.56|154|0
+Uchiwa|IN|Kakching, Manipur|24.60|93.91|154|0
+Uchiwa Wangban|IN|Kakching, Manipur|24.60|93.91|154|0
+Uchkagaon|IN|Gopalganj, Bihar|26.36|84.36|154|0
+Uchkaran|IN|Birbhum, West Bengal|23.68|87.87|154|0
+Uchnarkhurd|IN|Chittorgarh, Rajasthan|24.80|74.36|154|0
+Uchosan|IN|Banas Kantha, Gujarat|24.10|71.45|154|0
+Uchpur|IN|Birbhum, West Bengal|23.92|87.78|154|0
+Uchudiha|IN|Medinipur West, West Bengal|22.00|87.30|154|0
+Uchur|IN|Tirupati, Andhra Pradesh|13.70|80.08|154|0
+Uchvania|IN|Dohad, Gujarat|22.84|74.24|154|0
+Udachan|IN|Kalaburagi, Karnataka|17.21|76.17|154|0
+Udadawane|IN|Ahmednagar, Maharashtra|19.60|73.77|154|0
+Udadya|IN|Nandurbar, Maharashtra|21.99|74.40|154|0
+Udagatti|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Udagi|IN|Solapur, Maharashtra|17.51|76.19|154|0
+Udaigarh|IN|Palamu, Jharkhand|24.25|83.27|154|0
+Udaigram|IN|Darjeeling, West Bengal|27.04|88.13|154|0
+Udaikalan|IN|Sawai Madhopur, Rajasthan|26.55|76.77|154|0
+Udaikaranpur|IN|Pilibhit, Uttar Pradesh|28.51|80.15|154|0
+Udaina Kathwar|IN|Sirmaur, Himachal Pradesh|30.85|77.30|154|0
+Udaipur|IN|Ambala, Haryana|30.39|76.81|154|0
+Udaipur|IN|Chamba, Himachal Pradesh|32.59|76.10|154|0
+Udaipur|IN|Aligarh, Uttar Pradesh|28.02|77.91|154|0
+Udaipur|IN|Kanpur Nagar, Uttar Pradesh|26.32|80.27|154|0
+Udaipur|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Udaipur|IN|Pratapgarh, Uttar Pradesh|21.16|81.47|154|0
+Udaipur|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Udaipur|IN|Balrampur, Uttar Pradesh|27.68|82.19|154|0
+Udaipur|IN|Rajnandgaon, Chhattisgarh|21.55|80.96|154|0
+Udaipur|IN|Purulia, West Bengal|23.51|86.44|154|0
+Udai Pur|IN|Tinsukia, Assam|27.28|95.68|154|0
+Udaipur|IN|Namsai, Arunachal Pradesh|27.53|96.04|154|0
+Udaipur|IN|Rohtas, Bihar|24.63|83.92|154|0
+Udaipur|IN|Samastipur, Bihar|25.86|85.78|154|0
+Udaipura|IN|Etah, Uttar Pradesh|27.51|78.94|154|0
+Udaipura|IN|Banswara, Rajasthan|23.42|74.23|154|0
+Udaipura|IN|Chhatarpur, Madhya Pradesh|24.60|79.54|154|0
+Udaipura|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Udaipurbhoor|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Udaipuria Jagir|IN|Udaipur, Rajasthan|24.19|73.90|154|0
+Udaipur Kalan|IN|Ajmer, Rajasthan|26.49|74.86|154|0
+Udaipur Mahewa|IN|Kheri, Uttar Pradesh|27.95|80.77|154|0
+Udai Rampur Nangla|IN|Hapur, Uttar Pradesh|28.64|77.58|154|0
+Udaisury|IN|Aizawl, Mizoram|22.52|92.62|154|0
+Udalani Bazar|IN|Hojai, Assam|26.35|92.70|154|0
+Udali No 1|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Udaliyawas|IN|Jodhpur, Rajasthan|26.18|73.71|154|0
+Udalpur|IN|Mahesana, Gujarat|23.56|72.48|154|0
+Udalthana|IN|Aizawl, Mizoram|22.59|92.60|154|0
+Udamalakudithi|IN|Chittoor, Andhra Pradesh|13.36|79.36|154|0
+Udamalgidda|IN|Narayanpet, Telangana|16.82|77.51|154|0
+Udamanda|IN|Chamoli, Uttarakhand|30.32|79.20|154|0
+Udamandi|IN|Jhunjhunu, Rajasthan|28.23|75.99|154|0
+Udambar|IN|Baleshwar, Odisha|21.55|86.90|154|0
+Udamgal|IN|Raichur, Karnataka|16.12|77.34|154|0
+Udamkal|IN|Koppal, Karnataka|15.48|76.44|154|0
+Udan|IN|Gandhinagar, Gujarat|23.30|72.90|154|0
+Udana|IN|Karnal, Haryana|29.40|76.96|154|0
+Udandapur|IN|Jogulamba Gadwal, Telangana|16.07|77.80|154|0
+Udane|IN|Dhule, Maharashtra|20.89|74.64|154|0
+Udankhedi|IN|Rajgarh, Madhya Pradesh|23.67|76.63|154|0
+Udanpur|IN|Jalaun, Uttar Pradesh|26.12|79.75|154|0
+U. Dantilingi|IN|Ganjam, Odisha|19.79|84.34|154|0
+Udanwadi|IN|Solapur, Maharashtra|17.33|75.05|154|0
+Udapur|IN|Pune, Maharashtra|19.21|73.87|154|0
+Udapur|IN|Amravati, Maharashtra|21.42|78.34|154|0
+Udar|IN|Balangir, Odisha|20.55|83.44|154|0
+Udari|IN|Marigaon, Assam|26.25|92.34|154|0
+Udas|IN|Jhunjhunu, Rajasthan|28.09|75.43|154|0
+Udasa|IN|Nagpur, Maharashtra|21.11|79.14|154|0
+Udasar|IN|Bikaner, Rajasthan|27.98|72.31|154|0
+Udasar|IN|Barmer, Rajasthan|25.32|71.54|154|0
+Udathavaripalem|IN|Tirupati, Andhra Pradesh|14.13|79.86|154|0
+Udavagandla|IN|Y.S.R., Andhra Pradesh|14.53|78.32|154|0
+Udawala|IN|Dausa, Rajasthan|26.74|76.12|154|0
+Udawat Nagar|IN|Jaisalmer, Rajasthan|27.01|71.92|154|0
+Udayagiri|IN|Kannur, Kerala|12.24|75.48|154|0
+Udayamuthur|IN|Tirupathur, Tamil Nadu|12.44|78.58|154|0
+Udayanatham|IN|Ariyalur, Tamil Nadu|11.15|79.41|154|0
+Udayapuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.85|83.80|154|0
+Udayargudi|IN|Cuddalore, Tamil Nadu|11.29|79.56|154|0
+Udayarkoil|IN|Thiruvallur, Tamil Nadu|13.04|80.03|154|0
+Udayarkulam|IN|Tuticorin, Tamil Nadu|8.74|77.81|154|0
+Udayarpalayam|IN|Salem, Tamil Nadu|11.44|78.49|154|0
+Udayarpalayam West|IN|Ariyalur, Tamil Nadu|11.18|79.29|154|0
+Udayathur|IN|Tirunelveli, Tamil Nadu|8.26|77.72|154|0
+Udaychandrapur|IN|Nadia, West Bengal|23.56|88.31|154|0
+Udayendiram|IN|Tirupathur, Tamil Nadu|12.70|78.62|154|0
+Udayganjapatna|IN|Baleshwar, Odisha|21.65|87.44|154|0
+Udaynagar Colony|IN|Murshidabad, West Bengal|23.60|88.22|154|0
+Udaypur|IN|Hooghly, West Bengal|22.71|87.86|154|0
+Udaypur|IN|Puri, Odisha|19.95|86.22|154|0
+Udaypur|IN|Jajapur, Odisha|20.74|86.30|154|0
+Udaypur|IN|Sivasagar, Assam|27.13|94.74|154|0
+Udaypura|IN|Sagar, Madhya Pradesh|23.73|79.15|154|0
+Udaypura Tiwari|IN|Sagar, Madhya Pradesh|23.70|78.86|154|0
+Udaypur Bithwar|IN|Madhubani, Bihar|26.59|86.14|154|0
+Udayrajpur|IN|24 Paraganas North, West Bengal|22.70|88.46|154|0
+Udbadal|IN|Medinipur East, West Bengal|22.01|87.70|154|0
+Udbal|IN|Raichur, Karnataka|15.94|76.83|154|0
+Udd|IN|Sirohi, Rajasthan|24.97|72.77|154|0
+Uddandapuram|IN|Anakapalli, Andhra Pradesh|17.39|82.64|154|0
+Uddangi|IN|Vizianagaram, Andhra Pradesh|18.40|83.24|154|0
+Uddat Saidewala|IN|Mansa, Punjab|29.82|75.48|154|0
+Uddavolu|IN|Vizianagaram, Andhra Pradesh|18.53|83.63|154|0
+Uddavolu|IN|Parvathipuram Manyam, Andhra Pradesh|18.72|83.53|154|0
+Uddihal|IN|Anantapur, Andhra Pradesh|15.00|76.38|154|0
+Uddoke|IN|Amritsar, Punjab|31.72|75.10|154|0
+Udegolam|IN|Ballari, Karnataka|15.53|76.81|154|0
+Udekaran|IN|Sri Muktsar Sahib, Punjab|30.50|74.55|154|0
+Udepur|IN|Almora, Uttarakhand|29.84|79.21|154|0
+Udera|IN|Bageshwar, Uttarakhand|29.81|79.81|154|0
+Udera|IN|Gadchiroli, Maharashtra|19.82|79.81|154|0
+Uderoo|IN|Anakapalli, Andhra Pradesh|17.76|83.00|154|0
+Udesurung|IN|Kalahandi, Odisha|20.10|82.82|154|0
+Udeva|IN|Chikkamagaluru, Karnataka|13.56|75.83|154|0
+Udevara|IN|Hassan, Karnataka|13.02|75.82|154|0
+Udeypur|IN|Kalahandi, Odisha|19.97|83.22|154|0
+Udgaon|IN|Sawai Madhopur, Rajasthan|26.41|76.23|154|0
+Udgawan|IN|Datia, Madhya Pradesh|25.53|78.37|154|0
+Udgi|IN|Kalaburagi, Karnataka|17.15|77.22|154|0
+Udhadih|IN|Bhagalpur, Bihar|24.42|84.12|154|0
+Udhale|IN|Palghar, Maharashtra|19.75|73.41|154|0
+Udhale Budruk|IN|Ratnagiri, Maharashtra|17.84|73.40|154|0
+Udhamgarh|IN|Yamunanagar, Haryana|30.48|77.23|154|0
+Udhampur|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Udhanapur|IN|Korea, Chhattisgarh|23.11|82.28|154|0
+Udhanwal|IN|Gurdaspur, Punjab|31.73|75.37|154|0
+Udhanwal|IN|Shahid Bhagat Singh Nagar, Punjab|31.42|75.54|154|0
+Udhar|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Udharan|IN|Ballia, Uttar Pradesh|26.08|83.76|154|0
+Udharanpur|IN|Hardoi, Uttar Pradesh|27.40|80.13|154|0
+Udharna|IN|Ayodhya, Uttar Pradesh|26.36|82.27|154|0
+Udhat|IN|Pune, Maharashtra|18.06|74.69|154|0
+Udhauli|IN|Barabanki, Uttar Pradesh|26.93|81.20|154|0
+Udhavala|IN|Dohad, Gujarat|22.72|73.94|154|0
+Udhave|IN|Palghar, Maharashtra|20.12|72.92|154|0
+Udhewadi|IN|Pune, Maharashtra|18.83|73.39|154|0
+Udhinbuzurg|IN|Kaushambi, Uttar Pradesh|25.44|81.85|154|0
+Udhonangal|IN|Amritsar, Punjab|31.67|75.23|154|0
+Udhopur|IN|Jalandhar, Punjab|31.24|75.63|154|0
+Udhopur|IN|Deoria, Uttar Pradesh|26.73|83.29|154|0
+UdhotpuraB.O|IN|Sheopur, Madhya Pradesh|25.44|76.59|154|0
+UdhotpuraB.O|IN|Bhind, Madhya Pradesh|26.60|78.76|154|0
+Udhowal|IN|Jalandhar, Punjab|31.13|75.47|154|0
+Udhowali Khurd|IN|Gurdaspur, Punjab|31.95|75.03|154|0
+Udhra|IN|Ganjam, Odisha|19.89|84.66|154|0
+Udhwa|IN|Sahebganj, Jharkhand|25.19|87.61|154|0
+Udi|IN|Datia, Madhya Pradesh|25.98|78.78|154|0
+Udiana|IN|Kamrup, Assam|26.19|91.75|154|0
+Udiapali|IN|Balangir, Odisha|20.75|82.92|154|0
+Udiawan|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Udik|IN|Upper Subansiri, Arunachal Pradesh|28.31|94.20|154|0
+Udikeri|IN|Belagavi, Karnataka|15.72|74.95|154|0
+Udina|IN|Datia, Madhya Pradesh|25.89|78.69|154|0
+Udinur|IN|Kasaragod, Kerala|12.16|75.16|154|0
+Udit Bhagat Ram|IN|Mansa, Punjab|29.90|75.33|154|0
+Uditnarayanpur|IN|Kalahandi, Odisha|19.95|83.14|154|0
+Udiyapal|IN|Raipur, Chhattisgarh|19.26|82.15|154|0
+Udiyari|IN|Pithoragarh, Uttarakhand|29.82|80.04|154|0
+Udjerla|IN|Palnadu, Andhra Pradesh|16.22|79.75|154|0
+Udkhed|IN|Amravati, Maharashtra|21.28|77.89|154|0
+Udliyas|IN|Bhilwara, Rajasthan|25.39|74.80|154|0
+UDMA Padinhare|IN|Kasaragod, Kerala|12.44|75.02|154|0
+Udmari|IN|Nagaon, Assam|26.42|92.84|154|0
+Udmawala|IN|Rampur, Uttar Pradesh|28.97|78.94|154|0
+Udna|IN|Jabalpur, Madhya Pradesh|22.53|79.41|154|0
+Udnabad|IN|Giridih, Jharkhand|24.90|86.21|154|0
+Udotgarh|IN|Bhind, Madhya Pradesh|26.73|78.52|154|0
+Udpudi|IN|Belagavi, Karnataka|16.08|75.26|154|0
+Udpur|IN|Shamli, Uttar Pradesh|29.61|77.12|154|0
+Udpura|IN|Chittorgarh, Rajasthan|24.74|74.76|154|0
+Udpura|IN|Baran, Rajasthan|25.29|76.33|154|0
+Udpur Ghelhawa|IN|Jaunpur, Uttar Pradesh|26.88|82.77|154|0
+Udranga|IN|Jajapur, Odisha|20.79|86.42|154|0
+Udri|IN|Uttar Kashi, Uttarakhand|30.51|78.50|154|0
+Udri|IN|Shivamogga, Karnataka|14.44|75.15|154|0
+Udsar|IN|Churu, Rajasthan|28.43|74.54|154|0
+Udsar|IN|Bikaner, Rajasthan|27.70|73.72|154|0
+Udsar|IN|Ganganagar, Rajasthan|29.52|73.46|154|0
+Udshah|IN|Unnao, Uttar Pradesh|26.80|80.39|154|0
+Udtamalla|IN|Raipur, Chhattisgarh|18.55|80.74|154|0
+Ududa|IN|Raigarh, Chhattisgarh|22.50|83.12|154|0
+Udugani|IN|Shivamogga, Karnataka|14.34|75.26|154|0
+Udugere|IN|Chikkamagaluru, Karnataka|13.59|76.20|154|0
+Udukkampalayam|IN|Tiruppur, Tamil Nadu|10.56|77.14|154|0
+Udukunte|IN|Ramanagara, Karnataka|13.13|77.24|154|0
+Udumbanthala|IN|Kasaragod, Kerala|12.11|75.18|154|0
+Udumpur|IN|Mancherial, Telangana|19.12|79.00|154|0
+Udupa|IN|Malkangiri, Odisha|19.67|83.14|154|0
+Udusu|IN|Sundargarh, Odisha|22.29|85.02|154|0
+Uduvally|IN|Chitradurga, Karnataka|13.88|76.58|154|0
+Uduvare|IN|Hassan, Karnataka|12.84|76.08|154|0
+Udwaha|IN|Shivpuri, Madhya Pradesh|25.46|78.26|154|0
+Udwaria|IN|Sirohi, Rajasthan|24.71|72.73|154|0
+Udwat Nagar|IN|Barabanki, Uttar Pradesh|26.94|81.51|154|0
+Udyavara|IN|Kasaragod, Kerala|12.74|74.89|154|0
+Ufalda|IN|Pauri Garhwal, Uttarakhand|30.20|78.80|154|0
+Ufalgadia|IN|Mayurbhanj, Odisha|22.02|86.98|154|0
+Ufaraikhal|IN|Pauri Garhwal, Uttarakhand|29.91|79.09|154|0
+Ufraul|IN|Vaishali, Bihar|25.67|85.21|154|0
+Ufrauli|IN|Muzaffarpur, Bihar|26.12|85.36|154|0
+Ufrikala|IN|Anuppur, Madhya Pradesh|22.82|81.56|154|0
+Ugahni|IN|Rohtas, Bihar|24.63|83.92|154|0
+Ugala|IN|Ambala, Haryana|30.38|76.78|154|0
+Ugalan|IN|Hisar, Haryana|29.19|76.22|154|0
+Ugalia|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Ugalvan|IN|Bhavnagar, Gujarat|21.21|71.60|154|0
+Ugalwat|IN|Bagalkot, Karnataka|16.04|75.54|154|0
+Ugamna Kotra|IN|Udaipur, Rajasthan|24.09|73.74|154|0
+Uganavadi|IN|Bengaluru Rural, Karnataka|13.24|77.66|154|0
+Ugane|IN|Hassan, Karnataka|13.07|76.02|154|0
+Ugani|IN|Patiala, Punjab|30.53|76.54|154|0
+Ugapur|IN|Bhadohi, Uttar Pradesh|25.39|82.56|154|0
+Ugarbudruk|IN|Belagavi, Karnataka|16.65|74.79|154|0
+Ugargol|IN|Belagavi, Karnataka|15.75|75.17|154|0
+Ugariwas|IN|Jaipur, Rajasthan|26.86|75.40|154|0
+Ugarkhod|IN|Belagavi, Karnataka|15.63|74.77|154|0
+Ugarpur|IN|Farrukhabad, Uttar Pradesh|27.15|78.04|154|0
+Ugawa|IN|Akola, Maharashtra|20.80|76.99|154|0
+Ugayanur|IN|Tiruppur, Tamil Nadu|11.02|77.35|154|0
+Ugedi|IN|Kachchh, Gujarat|23.46|69.14|154|0
+Uggar Aulakh|IN|Amritsar, Punjab|31.80|74.70|154|0
+Uggi|IN|Jalandhar, Punjab|31.37|75.38|154|0
+Ugginakeri|IN|Dharwad, Karnataka|15.25|75.03|154|0
+Ugginapalem|IN|Visakhapatanam, Andhra Pradesh|17.65|82.90|154|0
+Uggumudi|IN|Tirupati, Andhra Pradesh|13.70|80.08|154|0
+Ughadewadi|IN|Solapur, Maharashtra|17.80|75.09|154|0
+Ughaiti|IN|Budaun, Uttar Pradesh|28.23|78.81|154|0
+Ughaon|IN|Korea, Chhattisgarh|23.72|82.50|154|0
+Ugharpur|IN|Sultanpur, Uttar Pradesh|26.35|82.39|154|0
+Ugharpur Bhatpura|IN|Sultanpur, Uttar Pradesh|26.26|82.08|154|0
+Ughroj|IN|Ahmadabad, Gujarat|23.24|72.54|154|0
+Ugi|IN|Anugul, Odisha|20.85|84.88|154|0
+Ugla|IN|Gir Somnath, Gujarat|20.93|71.04|154|0
+Ugli|IN|Shajapur, Madhya Pradesh|23.45|76.81|154|0
+Ugoo|IN|Unnao, Uttar Pradesh|26.81|80.30|154|0
+Ugpur|IN|Hardoi, Uttar Pradesh|27.23|80.44|154|0
+UG Puram|IN|Srikakulam, Andhra Pradesh|18.65|84.37|154|0
+Ugrahan|IN|Sangrur, Punjab|30.05|75.77|154|0
+Ugrapur Sultan Patti|IN|Farrukhabad, Uttar Pradesh|27.12|79.73|154|0
+Ugratara|IN|Bhadrak, Odisha|20.83|86.76|154|0
+Ugrawai|IN|Kamareddy, Telangana|18.33|78.39|154|0
+Ugvem|IN|South Goa, Goa|15.22|74.17|154|0
+Uhar|IN|Vidisha, Madhya Pradesh|24.02|77.81|154|0
+Uitikiri|IN|Baleshwar, Odisha|21.62|87.08|154|0
+Ujalvav|IN|Bhavnagar, Gujarat|21.90|71.73|154|0
+Ujan|IN|Samastipur, Bihar|25.86|85.78|154|0
+Ujanbahbari|IN|Barpeta, Assam|26.66|91.05|154|0
+Ujani|IN|Latur, Maharashtra|18.25|76.50|154|0
+Ujani|IN|Beed, Maharashtra|18.71|76.69|154|0
+Ujanikuri|IN|Charaideo, Assam|27.06|95.09|154|0
+Ujani Rajabari|IN|Jorhat, Assam|26.71|94.40|154|0
+Ujanitarani|IN|Jorhat, Assam|26.27|94.08|154|0
+Ujan Tarapur|IN|Cachar, Assam|24.83|93.02|154|0
+Ujanwada|IN|Banas Kantha, Gujarat|24.01|71.61|154|0
+Ujara|IN|Chhatarpur, Madhya Pradesh|25.05|79.62|154|0
+Ujarai|IN|Agra, Uttar Pradesh|27.09|77.87|154|0
+Ujari Sikathi|IN|Kaimur (bhabua), Bihar|25.07|83.64|154|0
+Ujedia|IN|Sabar Kantha, Gujarat|23.32|72.95|154|0
+Ujeti|IN|Panch Mahals, Gujarat|22.45|73.45|154|0
+Ujgaon|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Ujhaawl|IN|Bhind, Madhya Pradesh|26.24|78.57|154|0
+Ujhaiya Fakirpur|IN|Mainpuri, Uttar Pradesh|27.13|78.13|154|0
+Ujhana|IN|Jind, Haryana|29.59|76.11|154|0
+Ujhiani|IN|Etawah, Uttar Pradesh|26.63|79.21|154|0
+Ujirpade|IN|Dakshina Kannada, Karnataka|12.75|75.18|154|0
+Ujirpur|IN|Birbhum, West Bengal|24.26|87.99|154|0
+Ujjain Factory|IN|Ujjain, Madhya Pradesh|23.22|75.80|154|0
+Ujjaini|IN|Palghar, Maharashtra|19.79|73.25|154|0
+Ujjaini Kalan|IN|Gonda, Uttar Pradesh|27.21|82.23|154|0
+Ujjainiya|IN|Ujjain, Madhya Pradesh|23.29|75.87|154|0
+Ujjali|IN|Narayanpet, Telangana|16.57|77.44|154|0
+Ujjalwas|IN|Hanumangarh, Rajasthan|29.19|74.98|154|0
+Ujjini|IN|Tumakuru, Karnataka|12.87|77.03|154|0
+Ujlamb|IN|Latur, Maharashtra|18.42|76.84|154|0
+Ujlan|IN|Jaisalmer, Rajasthan|26.92|70.91|154|0
+Ujleshvar|IN|Arvalli, Gujarat|23.35|73.25|154|0
+Ujnedi|IN|Hamirpur, Uttar Pradesh|25.87|80.07|154|0
+Ujneth|IN|Sagar, Madhya Pradesh|24.13|78.46|154|0
+Ujoli|IN|Alwar, Rajasthan|28.09|76.73|154|0
+Ujrar|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Ujua|IN|Darbhanga, Bihar|25.86|85.78|154|0
+Ujunia|IN|Murshidabad, West Bengal|23.77|88.10|154|0
+Ujyan|IN|Jhansi, Uttar Pradesh|25.41|78.71|154|0
+Ukachhi|IN|Ballia, Uttar Pradesh|25.90|83.99|154|0
+Ukadgaon|IN|Solapur, Maharashtra|18.64|75.76|154|0
+Ukadiya|IN|Gir Somnath, Gujarat|21.03|70.43|154|0
+Ukai|IN|Jashpur, Chhattisgarh|23.20|83.87|154|0
+Ukala|IN|Dhar, Madhya Pradesh|22.55|74.82|154|0
+Ukalda|IN|Kota, Rajasthan|25.20|76.12|154|0
+Ukali|IN|Buldhana, Maharashtra|20.15|76.57|154|0
+Ukali Bazar|IN|Akola, Maharashtra|20.97|76.80|154|0
+Ukali Jahangir|IN|Washim, Maharashtra|19.99|77.19|154|0
+Ukamar|IN|Latehar, Jharkhand|23.82|84.19|154|0
+Ukarda|IN|Rajkot, Gujarat|22.46|70.61|154|0
+Ukardi|IN|Ahmadabad, Gujarat|23.34|72.07|154|0
+Ukardina Muvada|IN|Kheda, Gujarat|15.59|72.97|154|0
+Ukarha|IN|Sidhi, Madhya Pradesh|24.19|81.75|154|0
+Ukathi|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Ukathu|IN|Fatehpur, Uttar Pradesh|25.70|81.17|154|0
+Ukawad|IN|Guna, Madhya Pradesh|24.76|77.53|154|0
+Ukha|IN|Churachandpur, Manipur|24.48|93.59|154|0
+Ukha|IN|Mon, Nagaland|26.42|94.94|154|0
+Ukhai|IN|Siwan, Bihar|26.22|84.36|154|0
+Ukhala Dungri|IN|Sabar Kantha, Gujarat|24.00|73.19|154|0
+Ukhal Channa|IN|Jhajjar, Haryana|28.68|76.75|154|0
+Ukhali|IN|Hamirpur, Himachal Pradesh|31.54|76.62|154|0
+Ukhali|IN|Parbhani, Maharashtra|18.89|76.62|154|0
+Ukhali|IN|Hingoli, Maharashtra|19.45|76.89|154|0
+Ukhamati|IN|Lakhimpur, Assam|27.46|94.23|154|0
+Ukhari|IN|Barabanki, Uttar Pradesh|27.04|81.17|154|0
+Ukharla|IN|Bhavnagar, Gujarat|21.63|72.13|154|0
+Ukheda|IN|Kachchh, Gujarat|23.35|69.12|154|0
+Ukhlana|IN|Aligarh, Uttar Pradesh|27.98|78.17|154|0
+Ukhlinawada|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Ukhlod|IN|Ahmadabad, Gujarat|23.22|72.04|154|0
+Ukhra|IN|Farrukhabad, Uttar Pradesh|27.55|79.34|154|0
+Ukhradihi|IN|Bankura, West Bengal|23.39|87.11|154|0
+Ukhra Sarangpur|IN|Purba Bardhaman, West Bengal|23.52|88.28|154|0
+Ukhreli|IN|Mahisagar, Gujarat|23.24|73.93|154|0
+Ukhrend|IN|Firozabad, Uttar Pradesh|24.46|78.58|154|0
+Ukhrid|IN|Purba Bardhaman, West Bengal|23.17|87.72|154|0
+Ukiam|IN|Kamrup, Assam|26.05|91.39|154|0
+Ukiapalli|IN|Koraput, Odisha|19.15|82.28|154|0
+Ukkadagatri|IN|Davangere, Karnataka|14.44|75.65|154|0
+Ukkadai|IN|Thanjavur, Tamil Nadu|10.80|79.35|154|0
+Ukkadgaon|IN|Ahmednagar, Maharashtra|18.71|74.60|154|0
+Ukkadgaon|IN|Parbhani, Maharashtra|18.90|76.89|154|0
+Ukkal|IN|Tiruvannamalai, Tamil Nadu|12.96|80.20|154|0
+Ukkalgaon|IN|Ahmednagar, Maharashtra|19.56|74.62|154|0
+Ukkalgaon|IN|Parbhani, Maharashtra|19.26|76.50|154|0
+Ukkali|IN|Vijayapura, Karnataka|16.73|75.88|154|0
+Ukkaram|IN|Erode, Tamil Nadu|11.41|77.23|154|0
+Ukkayapalle|IN|Y.S.R., Andhra Pradesh|14.48|78.85|154|0
+Ukkhalgaon|IN|Ahmednagar, Maharashtra|18.90|74.75|154|0
+Ukkinadka|IN|Kasaragod, Kerala|12.63|75.09|154|0
+Ukkinal|IN|Yadgir, Karnataka|16.76|76.67|154|0
+Ukkund|IN|Haveri, Karnataka|14.60|75.53|154|0
+Ukma|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Ukni|IN|Yavatmal, Maharashtra|20.06|78.95|154|0
+Ukrandi|IN|Birbhum, West Bengal|23.68|87.87|154|0
+Ukshi|IN|Ratnagiri, Maharashtra|17.13|73.44|154|0
+Ukta|IN|Valsad, Gujarat|20.51|73.25|154|0
+Ukundara|IN|Jagatsinghapur, Odisha|20.31|86.05|154|0
+Ula|IN|Howrah, West Bengal|22.53|88.20|154|0
+Ulabari|IN|Nalbari, Assam|26.21|91.28|154|0
+Ulagampattu|IN|Tiruvannamalai, Tamil Nadu|12.49|79.44|154|0
+Ulagudi|IN|Virudhunagar, Tamil Nadu|9.63|78.30|154|0
+Ulahikhurd|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Ulaibettu|IN|Dakshina Kannada, Karnataka|12.92|74.94|154|0
+Ulaiyur|IN|Ramanathapuram, Tamil Nadu|9.38|78.64|154|0
+Ulakia|IN|Surguja, Chhattisgarh|22.69|83.49|154|0
+Ulanad|IN|Pathanamthitta, Kerala|9.24|76.70|154|0
+Ulangra|IN|Chamoli, Uttarakhand|30.07|79.60|154|0
+Ulansa|IN|Chamba, Himachal Pradesh|32.45|76.45|154|0
+Ulara|IN|Sitapur, Uttar Pradesh|27.60|80.99|154|0
+Ulashi|IN|Nadia, West Bengal|23.30|88.69|154|0
+Ulavapalli|IN|Spsr Nellore, Andhra Pradesh|14.52|79.57|154|0
+Ulba|IN|Balangir, Odisha|20.72|83.18|154|0
+Ulda|IN|Prayagraj, Uttar Pradesh|25.44|81.85|154|0
+Uldag|IN|Gumla, Jharkhand|23.65|84.63|154|0
+Uldan|IN|Jhansi, Uttar Pradesh|25.25|79.06|154|0
+Uldan|IN|Sagar, Madhya Pradesh|24.06|78.79|154|0
+Uldanda|IN|Palamu, Jharkhand|24.19|83.40|154|0
+Uldhan|IN|Meerut, Uttar Pradesh|28.80|77.72|154|0
+Ule|IN|Solapur, Maharashtra|17.68|75.89|154|0
+Uledha|IN|Bijnor, Uttar Pradesh|29.48|78.31|154|0
+Ulga|IN|Uttara Kannada, Karnataka|14.88|74.24|154|0
+Ulgada|IN|Bokaro, Jharkhand|24.43|85.52|154|0
+Uli|IN|Dakshina Kannada, Karnataka|12.89|75.17|154|0
+Uli|IN|Upper Subansiri, Arunachal Pradesh|28.54|94.14|154|0
+Uli|IN|Lower Siang, Arunachal Pradesh|27.35|94.31|154|0
+Ulianallore|IN|Ranipet, Tamil Nadu|12.92|79.58|154|0
+Uliapur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Uliara|IN|Bankura, West Bengal|23.08|87.33|154|0
+Ulichi|IN|Prakasam, Andhra Pradesh|15.54|80.16|154|0
+Ulidih|IN|Ranchi, Jharkhand|23.03|85.74|154|0
+Ulihatu|IN|Khunti, Jharkhand|22.98|85.49|154|0
+Ulikupa|IN|Kalahandi, Odisha|20.03|83.24|154|0
+Ulilohar|IN|Ranchi, Jharkhand|23.15|85.75|154|0
+Ulimella|IN|Y.S.R., Andhra Pradesh|14.45|78.26|154|0
+Uliya|IN|Chhattisgarh|19.80|80.57|154|0
+Uliyanadu|IN|Kollam, Kerala|8.94|76.72|154|0
+Uliyannoor|IN|Ernakulam, Kerala|10.10|76.34|154|0
+Uliyaragoli|IN|Udupi, Karnataka|13.25|74.73|154|0
+Uliyathadka|IN|Kerala|12.54|74.98|154|0
+Uliyil|IN|Kannur, Kerala|11.95|75.67|154|0
+Uljhawan|IN|Sehore, Madhya Pradesh|23.10|77.18|154|0
+Ulkhar|IN|Raigarh, Chhattisgarh|21.66|83.07|154|0
+Ulkunda|IN|Birbhum, West Bengal|23.89|87.81|154|0
+Ulladabri|IN|Jalpaiguri, West Bengal|26.54|88.80|154|0
+Ullagaddi Khanapur|IN|Belagavi, Karnataka|16.17|74.51|154|0
+Ullai|IN|Bhilwara, Rajasthan|25.25|74.16|154|0
+Ullampalli|IN|Karimnagar, Telangana|18.18|79.22|154|0
+Ullamparru|IN|West Godavari, Andhra Pradesh|16.53|81.73|154|0
+Ullanam|IN|Malappuram, Kerala|11.05|75.86|154|0
+Ullanam North|IN|Malappuram, Kerala|11.05|75.86|154|0
+Ullannur|IN|Pathanamthitta, Kerala|9.26|76.68|154|0
+Ullappanahalli|IN|Chikkaballapura, Karnataka|13.44|77.96|154|0
+Ullavur|IN|Kanchipuram, Tamil Nadu|12.83|79.70|154|0
+Ullela|IN|Bhilwara, Rajasthan|25.51|75.23|154|0
+Ullesugur|IN|Yadgir, Karnataka|16.65|77.08|154|0
+Ulli|IN|Vellore, Tamil Nadu|12.89|78.84|154|0
+Ullia|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Ulliakudi|IN|Ariyalur, Tamil Nadu|11.08|79.16|154|0
+Ullikadai|IN|Thanjavur, Tamil Nadu|10.93|79.20|154|0
+Ullikallu|IN|Anantapur, Andhra Pradesh|15.45|77.60|154|0
+Ullipittadorli|IN|Kumuram Bheem Asifabad, Telangana|19.23|79.24|154|0
+Ulliyakottai|IN|Dindigul, Tamil Nadu|10.66|78.07|154|0
+Ullodu|IN|Chikkaballapura, Karnataka|13.64|77.70|154|0
+Ullody|IN|Kasaragod, Kerala|12.56|75.05|154|0
+Ulloor|IN|Thiruvananthapuram, Kerala|8.54|76.93|154|0
+Ullukurukki|IN|Krishnagiri, Tamil Nadu|12.59|77.83|154|0
+Ullur|IN|Udupi, Karnataka|13.63|74.90|154|0
+Ullur|IN|Shivamogga, Karnataka|14.14|75.11|154|0
+Ullur|IN|Thanjavur, Tamil Nadu|10.98|79.40|154|0
+Ulnar|IN|Raipur, Chhattisgarh|19.92|82.61|154|0
+Uloop|IN|Osmanabad, Maharashtra|18.45|75.68|154|0
+Ultajaan|IN|Golaghat, Assam|26.50|93.97|154|0
+Ultapani|IN|Kokrajhar, Assam|26.45|90.30|154|0
+Ultoor|IN|Udupi, Karnataka|13.55|74.72|154|0
+Ulubari|IN|Baksa, Assam|26.61|91.58|154|0
+Ulubari|IN|Sonitpur, Assam|26.62|92.80|154|0
+Uludanga|IN|24 Paraganas North, West Bengal|22.86|88.74|154|0
+Ulughutu|IN|Sahebganj, Jharkhand|25.02|87.65|154|0
+Uluguli|IN|Kodagu, Karnataka|12.45|75.82|154|0
+Ulukunchi|IN|West Karbi Anglong, Assam|26.35|92.69|154|0
+Ulundai|IN|Thiruvallur, Tamil Nadu|12.97|79.94|154|0
+Ulundai|IN|Tiruvannamalai, Tamil Nadu|12.95|80.00|154|0
+Ulup Gaon|IN|Tinsukia, Assam|27.29|95.66|154|0
+Uluthimadai|IN|Sivaganga, Tamil Nadu|9.73|78.33|154|0
+Uluvathi|IN|Vijaynagar, Karnataka|15.01|76.16|154|0
+Ulvanoor|IN|Bhadradri Kothagudem, Telangana|17.61|80.70|154|0
+Ulwa|IN|Raigad, Maharashtra|18.99|73.11|154|0
+Ulware|IN|Uttara Kannada, Karnataka|14.60|74.37|154|0
+Umachagi|IN|Dharwad, Karnataka|15.33|75.37|154|0
+Umadhara|IN|Bharuch, Gujarat|21.81|73.24|154|0
+Umahikalan|IN|Saharanpur, Uttar Pradesh|29.86|77.43|154|0
+Umaithalaivanpatti|IN|Tenkasi, Tamil Nadu|9.19|77.57|154|0
+Umaiya|IN|Kachchh, Gujarat|23.59|70.76|154|0
+Umakantatola|IN|Maldah, West Bengal|25.29|88.38|154|0
+Umale|IN|Jalgaon, Maharashtra|20.92|75.64|154|0
+Umali|IN|Buldhana, Maharashtra|20.80|76.24|154|0
+Umamaheswarapuram|IN|Prakasam, Andhra Pradesh|15.40|79.51|154|0
+Umamaheswarapuram|IN|Thanjavur, Tamil Nadu|10.99|79.42|154|0
+Umand|IN|Chittorgarh, Rajasthan|24.77|74.32|154|0
+Umania|IN|Anuppur, Madhya Pradesh|22.85|81.66|154|0
+Umapur|IN|Mau, Uttar Pradesh|25.96|83.69|154|0
+Umapur|IN|Ayodhya, Uttar Pradesh|26.69|81.67|154|0
+Umapur|IN|Buldhana, Maharashtra|20.54|76.18|154|0
+Umapur Gana Patti|IN|Amethi, Uttar Pradesh|26.15|81.77|154|0
+Umapur Saraiya|IN|Kaimur (bhabua), Bihar|24.99|83.59|154|0
+Umar|IN|Ratlam, Madhya Pradesh|23.23|74.88|154|0
+Umar|IN|Neemuch, Madhya Pradesh|24.86|75.13|154|0
+Umara|IN|Sultanpur, Uttar Pradesh|26.51|81.78|154|0
+Umara|IN|Sikar, Rajasthan|27.22|75.25|154|0
+Umara|IN|Nanded, Maharashtra|19.20|77.40|154|0
+Umara|IN|Akola, Maharashtra|21.13|77.00|154|0
+Umara Balapur|IN|Akola, Maharashtra|20.43|76.72|154|0
+Umaradah|IN|Raipur, Chhattisgarh|20.16|81.52|154|0
+Umarahat|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Umarahni|IN|Banda, Uttar Pradesh|25.57|80.64|154|0
+Umaraia|IN|Amreli, Gujarat|21.15|71.20|154|0
+Umaraj|IN|Vijayapura, Karnataka|17.43|75.65|154|0
+Umaramines|IN|Udaipur, Rajasthan|24.52|73.78|154|0
+Umarani|IN|Sangli, Maharashtra|17.13|75.22|154|0
+Umarani|IN|Belagavi, Karnataka|16.40|74.63|154|0
+Umara Shamshuddin|IN|Washim, Maharashtra|20.09|77.28|154|0
+Umaraya|IN|Vadodara, Gujarat|15.59|72.92|154|0
+Umarban|IN|Dhar, Madhya Pradesh|22.33|75.27|154|0
+Umarda|IN|Surendranagar, Gujarat|22.60|71.37|154|0
+Umarda|IN|Surat, Gujarat|21.47|73.64|154|0
+Umardari|IN|Nanded, Maharashtra|18.71|77.37|154|0
+Umarde|IN|Dhule, Maharashtra|21.55|74.94|154|0
+Umarde KH|IN|Nandurbar, Maharashtra|21.39|74.31|154|0
+Umardih|IN|Mandla, Madhya Pradesh|21.84|82.01|154|0
+Umardoh|IN|Chhindwara, Madhya Pradesh|22.03|78.53|154|0
+Umare|IN|Ratnagiri, Maharashtra|16.99|73.29|154|0
+Umareddiyur|IN|Erode, Tamil Nadu|11.63|77.73|154|0
+Umargam|IN|Bharuch, Gujarat|21.54|73.22|154|0
+Umargaon|IN|Dhamtari, Chhattisgarh|21.50|81.20|154|0
+Umargaon|IN|Kondagaon, Chhattisgarh|19.73|81.90|154|0
+Umarge|IN|Solapur, Maharashtra|17.52|76.20|154|0
+Umargot|IN|Surat, Gujarat|21.47|73.64|154|0
+Umarha|IN|Bhadohi, Uttar Pradesh|25.26|82.61|154|0
+Umari|IN|Mahoba, Uttar Pradesh|25.35|79.58|154|0
+Umari|IN|Hamirpur, Uttar Pradesh|25.71|79.93|154|0
+Umari|IN|Fatehpur, Uttar Pradesh|25.92|80.80|154|0
+Umari|IN|Prayagraj, Uttar Pradesh|25.50|81.93|154|0
+Umari|IN|Jaunpur, Uttar Pradesh|26.88|82.58|154|0
+Umari|IN|Jaunpur, Uttar Pradesh|26.58|82.55|154|0
+Umari|IN|Pratapgarh, Uttar Pradesh|21.54|81.23|154|0
+Umari|IN|Sitapur, Uttar Pradesh|27.77|80.73|154|0
+Umari|IN|Bahraich, Uttar Pradesh|27.54|81.65|154|0
+Umari|IN|Bhilwara, Rajasthan|25.46|74.06|154|0
+Umari|IN|Mahesana, Gujarat|24.04|72.72|154|0
+Umari|IN|Parbhani, Maharashtra|19.19|76.64|154|0
+Umari|IN|Gondia, Maharashtra|21.38|79.88|154|0
+Umari|IN|Akola, Maharashtra|20.72|77.03|154|0
+Umari|IN|Washim, Maharashtra|20.09|77.60|154|0
+Umari|IN|Chhatarpur, Madhya Pradesh|24.83|79.92|154|0
+Umari|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Umari|IN|Panna, Madhya Pradesh|24.48|80.43|154|0
+Umari|IN|Madhubani, Bihar|26.59|86.14|154|0
+Umaria|IN|Bahraich, Uttar Pradesh|27.85|81.52|154|0
+Umaria|IN|Basti, Uttar Pradesh|26.64|82.68|154|0
+Umaria|IN|Jhalawar, Rajasthan|24.63|76.40|154|0
+Umaria Choubey|IN|Jabalpur, Madhya Pradesh|23.28|79.99|154|0
+Umaria Chowki|IN|Khargone, Madhya Pradesh|22.40|76.30|154|0
+Umaria Isra|IN|Chhindwara, Madhya Pradesh|22.04|79.09|154|0
+Umaria Kudari|IN|Jabalpur, Madhya Pradesh|23.10|80.05|154|0
+Umaria Patan|IN|Jabalpur, Madhya Pradesh|23.47|80.05|154|0
+Umaria Pathra|IN|Jabalpur, Madhya Pradesh|23.28|79.99|154|0
+Umariasari|IN|Prayagraj, Uttar Pradesh|25.44|81.85|154|0
+Umari Ganeshpur|IN|Sitapur, Uttar Pradesh|28.80|79.03|154|0
+Umari Govindpur|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Umari Jalal|IN|Ambedkar Nagar, Uttar Pradesh|26.47|82.94|154|0
+Umari Kala|IN|Sonbhadra, Uttar Pradesh|24.75|82.97|154|0
+Umari Kalan|IN|Moradabad, Uttar Pradesh|29.06|78.63|154|0
+Umari Kalan|IN|Sant Kabeer Nagar, Uttar Pradesh|26.79|83.08|154|0
+Umari Kalan|IN|Sheopur, Madhya Pradesh|25.86|77.24|154|0
+Umari Khurd|IN|Chhindwara, Madhya Pradesh|22.60|79.09|154|0
+Umari Kotila|IN|Pratapgarh, Uttar Pradesh|21.66|81.56|154|0
+Umarikottai|IN|Tuticorin, Tamil Nadu|8.82|77.99|154|0
+Umari Potdar|IN|Chandrapur, Maharashtra|19.88|79.56|154|0
+Umari Road|IN|Yavatmal, Maharashtra|20.02|78.55|154|0
+Umariya|IN|Hamirpur, Uttar Pradesh|25.88|80.55|154|0
+Umariya|IN|Udaipur, Rajasthan|24.25|73.21|154|0
+Umariya Alis Kachniya Tola|IN|Umaria, Madhya Pradesh|23.48|80.96|154|0
+Umariya Bazar|IN|Sant Kabeer Nagar, Uttar Pradesh|26.06|83.02|154|0
+Umariyadadar|IN|Bilaspur, Chhattisgarh|22.40|82.16|154|0
+Umariya Pandey|IN|Sant Kabeer Nagar, Uttar Pradesh|26.06|83.02|154|0
+Umariya Semra|IN|Sagar, Madhya Pradesh|23.75|78.44|154|0
+Umarkanchan|IN|Satara, Maharashtra|17.22|73.91|154|0
+Umarkhali|IN|Khargone, Madhya Pradesh|21.76|75.60|154|0
+Umarkheda|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Umarkhoh|IN|Raisen, Madhya Pradesh|23.54|78.31|154|0
+Umarkhohi|IN|Gaurella Pendra Marwahi, Chhattisgarh|22.64|82.04|154|0
+Umarkui|IN|Tapi, Gujarat|20.96|73.28|154|0
+Umarkui|IN|Dadra and Nagar Haveli, The Dadra and Nagar Haveli and Daman and Diu|20.26|73.09|154|0
+Umarkui|IN|Navsari, Gujarat|20.72|73.32|154|0
+Umarkutch|IN|Tapi, Gujarat|20.96|73.28|154|0
+Umarlai|IN|Barmer, Rajasthan|25.82|72.43|154|0
+Umarpal|IN|Rajnandgaon, Chhattisgarh|20.50|80.76|154|0
+Umarpatta|IN|Dhule, Maharashtra|20.97|73.94|154|0
+Umarpayali|IN|Gondia, Maharashtra|20.81|79.92|154|0
+Umarpur|IN|Hoshiarpur, Punjab|31.15|75.12|154|0
+Umarpur|IN|Kanpur Dehat, Uttar Pradesh|26.37|79.63|154|0
+Umarpur|IN|Sultanpur, Uttar Pradesh|26.27|82.47|154|0
+Umarpur|IN|Muzaffarnagar, Uttar Pradesh|29.33|77.51|154|0
+Umarpur|IN|Karimganj, Assam|24.87|92.56|154|0
+Umarpur Diar|IN|Buxar, Bihar|25.60|84.00|154|0
+Umarsadi|IN|Valsad, Gujarat|20.53|72.89|154|0
+Umarsar|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Umarsara|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Umarsenda|IN|Etawah, Uttar Pradesh|26.80|79.23|154|0
+Umarsia|IN|Bareilly, Uttar Pradesh|28.29|79.42|154|0
+Umarthana|IN|Guna, Madhya Pradesh|24.20|76.96|154|0
+Umarva|IN|Chhotaudepur, Gujarat|15.59|73.37|154|0
+Umarva|IN|Narmada, Gujarat|21.84|73.32|154|0
+Umarvavdoor|IN|Tapi, Gujarat|20.86|73.37|154|0
+Umarwada|IN|Bharuch, Gujarat|21.58|72.97|154|0
+Umarwada|IN|Bhandara, Maharashtra|21.39|79.80|154|0
+Umarwahi|IN|Rajnandgaon, Chhattisgarh|20.94|80.84|154|0
+Umarwal Billa|IN|Jalandhar, Punjab|31.53|75.81|154|0
+Umarwas|IN|Bhiwani, Haryana|28.64|75.94|154|0
+Umarwas|IN|Rajsamand, Rajasthan|25.34|73.72|154|0
+Umarzar|IN|Surat, Gujarat|21.44|73.52|154|0
+Umathi|IN|Chhotaudepur, Gujarat|15.59|74.06|154|0
+Umatta Chatti|IN|Chamoli, Uttarakhand|30.64|79.45|154|0
+Umattanad|IN|Thanjavur, Tamil Nadu|10.25|79.25|154|0
+Umayalpathi|IN|Mayiladuthurai, Tamil Nadu|11.27|79.77|154|0
+Umayalpuram|IN|Mayiladuthurai, Tamil Nadu|11.11|79.78|154|0
+Umayalpuram|IN|Thanjavur, Tamil Nadu|10.95|79.28|154|0
+Umayalpuram|IN|Salem, Tamil Nadu|11.64|78.47|154|0
+Umbada|IN|Banswara, Rajasthan|23.69|74.19|154|0
+Umbalacheri|IN|Nagapattinam, Tamil Nadu|10.50|79.72|154|0
+Umbalapadi|IN|Thanjavur, Tamil Nadu|10.96|79.26|154|0
+Umbarda Bazar|IN|Washim, Maharashtra|20.47|77.60|154|0
+Umbargaon|IN|Ahmednagar, Maharashtra|19.58|74.68|154|0
+Umbarge|IN|Solapur, Maharashtra|18.34|75.72|154|0
+Umbarghar|IN|Ratnagiri, Maharashtra|17.59|73.16|154|0
+Umbari|IN|Gir Somnath, Gujarat|20.89|70.53|154|0
+Umbari|IN|Banas Kantha, Gujarat|24.06|71.94|154|0
+Umbarkhed|IN|Jalgaon, Maharashtra|20.54|74.91|154|0
+Umbarkhed|IN|Buldhana, Maharashtra|20.00|76.00|154|0
+Umbarle|IN|Ratnagiri, Maharashtra|17.75|73.19|154|0
+Umbarpada|IN|Nashik, Maharashtra|20.57|73.59|154|0
+Umbarthan|IN|Nashik, Maharashtra|20.58|73.50|154|0
+Umber|IN|Panch Mahals, Gujarat|23.12|73.90|154|0
+Umbharti|IN|Dhule, Maharashtra|20.89|74.19|154|0
+Umbhrat|IN|Navsari, Gujarat|21.02|72.74|154|0
+Umbidi|IN|Kottayam, Kerala|9.51|76.61|154|0
+Umbilickampatti|IN|Salem, Tamil Nadu|11.90|78.11|154|0
+Umblebylu|IN|Shivamogga, Karnataka|13.76|75.57|154|0
+Umbra|IN|Ahmednagar, Maharashtra|19.39|74.73|154|0
+Umbrad|IN|Nashik, Maharashtra|20.20|73.47|154|0
+Umbraj|IN|Pune, Maharashtra|19.22|74.02|154|0
+Umbre Navlakh|IN|Pune, Maharashtra|18.79|73.69|154|0
+Umcherra|IN|West Karbi Anglong, Assam|25.68|93.38|154|0
+Umdang|IN|West Khasi Hills, Meghalaya|25.60|91.00|154|0
+Umdiangsiar|IN|West Khasi Hills, Meghalaya|25.81|91.32|154|0
+Umedanda|IN|Ranchi, Jharkhand|23.62|85.16|154|0
+Umed Nagar|IN|Jodhpur, Rajasthan|26.54|72.97|154|0
+Umednagar|IN|Hailakandi, Assam|24.56|92.64|154|0
+Umedpur|IN|Dehradun, Uttarakhand|30.14|78.03|154|0
+Umedpur|IN|Jalore, Rajasthan|25.32|72.91|154|0
+Umedpur|IN|Solapur, Maharashtra|17.68|75.89|154|0
+Umedpur|IN|Buxar, Bihar|25.63|84.34|154|0
+Umedpura|IN|Sabar Kantha, Gujarat|23.85|72.94|154|0
+Umej|IN|Gir Somnath, Gujarat|20.89|71.16|154|0
+Umela|IN|Palghar, Maharashtra|19.36|72.83|154|0
+Umerkhanguda|IN|Ranga Reddy, Telangana|17.27|78.67|154|0
+Umeshwarpur|IN|Surajpur, Chhattisgarh|23.01|82.80|154|0
+Umeta|IN|Anand, Gujarat|22.33|73.05|154|0
+Umga|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Umiang|IN|West Jaintia Hills, Meghalaya|25.47|91.15|154|0
+Umilada|IN|Srikakulam, Andhra Pradesh|18.29|83.90|154|0
+Umiong|IN|West Jaintia Hills, Meghalaya|25.70|91.40|154|0
+Umjakoid|IN|West Jaintia Hills, Meghalaya|25.57|91.47|154|0
+Umko|IN|Balrampur, Chhattisgarh|23.33|83.82|154|0
+Umlapher|IN|Ri Bhoi, Meghalaya|26.12|92.20|154|0
+Um Latdoh|IN|East Jaintia Hills, Meghalaya|25.20|92.27|154|0
+Umloti|IN|Raichur, Karnataka|15.73|76.48|154|0
+Ummadgarhi|IN|Banswara, Rajasthan|23.41|74.24|154|0
+Ummanapalli|IN|Prakasam, Andhra Pradesh|15.50|79.27|154|0
+Ummanazhi|IN|Palakkad, Kerala|15.59|76.41|154|0
+Ummannur|IN|Kollam, Kerala|8.93|76.82|154|0
+Ummeda|IN|Nizamabad, Telangana|18.88|78.15|154|0
+Ummedgarh Bansi|IN|Morena, Madhya Pradesh|26.47|77.88|154|0
+Ummedjot|IN|Gonda, Uttar Pradesh|27.10|82.00|154|0
+Ummedpur|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Ummedpura|IN|Kota, Rajasthan|25.35|76.27|154|0
+Ummegarh|IN|Gwalior, Madhya Pradesh|25.87|77.80|154|0
+Umpanai|IN|West Karbi Anglong, Assam|26.35|92.69|154|0
+Umpdem|IN|Ri Bhoi, Meghalaya|25.69|91.78|154|0
+Umra|IN|Bharuch, Gujarat|22.09|72.79|154|0
+Umra|IN|Surat, Gujarat|21.17|72.78|154|0
+Umra|IN|Surat, Gujarat|20.92|73.22|154|0
+Umra|IN|Parbhani, Maharashtra|18.93|76.95|154|0
+Umra|IN|Sagar, Madhya Pradesh|23.86|79.10|154|0
+Umrad|IN|Solapur, Maharashtra|18.32|75.08|154|0
+Umrad|IN|Buldhana, Maharashtra|19.95|76.12|154|0
+Umrad|IN|Chhindwara, Madhya Pradesh|21.90|79.07|154|0
+Umradah|IN|Raipur, Chhattisgarh|20.41|81.54|154|0
+Umradi|IN|Chhindwara, Madhya Pradesh|22.25|78.54|154|0
+Umra Dih|IN|Amethi, Uttar Pradesh|26.36|81.66|154|0
+Umraha|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Umrahan|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Umrain|IN|Auraiya, Uttar Pradesh|26.92|79.37|154|0
+Umrain|IN|Kannauj, Uttar Pradesh|26.96|79.79|154|0
+Umraj|IN|Bharuch, Gujarat|21.73|72.97|154|0
+Umraj|IN|Nanded, Maharashtra|18.84|77.12|154|0
+Umrakh|IN|Surat, Gujarat|21.14|73.08|154|0
+Umrala|IN|Jamnagar, Gujarat|22.03|70.30|154|0
+Umrala|IN|Nashik, Maharashtra|20.20|73.83|154|0
+Umrale|IN|Palghar, Maharashtra|19.42|72.80|154|0
+Umrali|IN|Rajkot, Gujarat|22.15|71.00|154|0
+Umrali|IN|Junagadh, Gujarat|21.52|70.77|154|0
+Umrali|IN|Alirajpur, Madhya Pradesh|22.11|74.37|154|0
+Umramau|IN|Rae Bareli, Uttar Pradesh|26.17|81.06|154|0
+Umran|IN|Rae Bareli, Uttar Pradesh|26.23|81.02|154|0
+Umrang Nongbah|IN|Ri Bhoi, Meghalaya|26.00|92.06|154|0
+Umrani|IN|Vijayapura, Karnataka|17.39|75.73|154|0
+Umrapar|IN|Kachchh, Gujarat|23.38|70.14|154|0
+Umrapur Chauhan|IN|Gonda, Uttar Pradesh|27.00|81.95|154|0
+Umrar|IN|Pratapgarh, Uttar Pradesh|21.45|81.45|154|0
+Umrari|IN|Hardoi, Uttar Pradesh|27.27|80.39|154|0
+Umrath|IN|Ratnagiri, Maharashtra|17.34|73.25|154|0
+Umrauli|IN|Hardoi, Uttar Pradesh|27.57|80.05|154|0
+Umrawal|IN|Lucknow, Uttar Pradesh|26.84|80.95|154|0
+Umrawal Kirsia|IN|Barabanki, Uttar Pradesh|26.62|81.38|154|0
+Umrawan|IN|Ambedkar Nagar, Uttar Pradesh|26.43|82.33|154|0
+Umreh|IN|Dholpur, Rajasthan|26.62|77.57|154|0
+Umreli|IN|Korba, Chhattisgarh|22.08|82.72|154|0
+Umren|IN|Alwar, Rajasthan|27.50|76.57|154|0
+Umrend|IN|Bharatpur, Rajasthan|26.96|77.22|154|0
+Umretha|IN|Agra, Uttar Pradesh|26.84|78.42|154|0
+Umri|IN|Kurukshetra, Haryana|29.97|76.83|154|0
+Umri|IN|Auraiya, Uttar Pradesh|26.64|79.57|154|0
+Umri|IN|Kanpur Nagar, Uttar Pradesh|26.21|80.27|154|0
+Umri|IN|Aligarh, Uttar Pradesh|19.29|78.44|154|0
+Umri|IN|Beed, Maharashtra|19.06|76.29|154|0
+Umri|IN|Nanded, Maharashtra|19.84|78.20|154|0
+Umri|IN|Wardha, Maharashtra|21.16|78.47|154|0
+Umri|IN|Rajgarh, Madhya Pradesh|23.59|76.84|154|0
+Umri|IN|Damoh, Madhya Pradesh|23.83|79.44|154|0
+Umri|IN|Guna, Madhya Pradesh|24.74|77.31|154|0
+Umri|IN|Prakasam, Andhra Pradesh|19.45|78.75|154|0
+Umria Baloda|IN|Mandsaur, Madhya Pradesh|24.18|75.61|154|0
+Umri Kala|IN|Shivpuri, Madhya Pradesh|25.29|78.03|154|0
+Umrikalan|IN|Saharanpur, Uttar Pradesh|29.80|77.53|154|0
+Umri Kap|IN|Yavatmal, Maharashtra|19.96|78.11|154|0
+Umri Mamadabad|IN|Amravati, Maharashtra|20.92|77.25|154|0
+Umroli|IN|Palghar, Maharashtra|19.76|72.76|154|0
+Umroli|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Umru|IN|Patan, Gujarat|15.59|72.95|154|0
+Umru|IN|Nagaon, Assam|25.92|92.53|154|0
+Um Satai|IN|East Jaintia Hills, Meghalaya|25.28|92.32|154|0
+Umsaw|IN|West Jaintia Hills, Meghalaya|25.86|91.58|154|0
+Umsawwar|IN|East Khasi Hills, Meghalaya|25.38|92.06|154|0
+Umshru|IN|Ri Bhoi, Meghalaya|25.95|91.55|154|0
+Umsiej|IN|West Jaintia Hills, Meghalaya|25.68|91.36|154|0
+Umswai|IN|West Karbi Anglong, Assam|26.35|92.69|154|0
+Umta|IN|Jehanabad, Bihar|25.24|84.67|154|0
+Umtar|IN|Belagavi, Karnataka|16.01|75.41|154|0
+Umtngam|IN|Ri Bhoi, Meghalaya|25.77|92.13|154|0
+Umtngar|IN|Ri Bhoi, Meghalaya|25.81|91.71|154|0
+Umuri|IN|Koraput, Odisha|18.86|82.56|154|0
+Umuri|IN|Koraput, Odisha|18.80|82.71|154|0
+Umwein|IN|West Jaintia Hills, Meghalaya|25.61|91.18|154|0
+Unad|IN|Mahesana, Gujarat|23.84|72.72|154|0
+Unada|IN|Chhotaudepur, Gujarat|15.59|73.24|154|0
+Unagatla|IN|West Godavari, Andhra Pradesh|16.96|81.66|154|0
+Unai|IN|Vellore, Tamil Nadu|12.88|78.97|154|0
+Unai Pallathur|IN|Vellore, Tamil Nadu|12.89|78.98|154|0
+Unai Vaniyambadi|IN|Vellore, Tamil Nadu|12.87|78.98|154|0
+Unaiyur|IN|Tiruchirappalli, Tamil Nadu|10.20|78.78|154|0
+Unakdev|IN|Nanded, Maharashtra|19.86|78.25|154|0
+Unali|IN|Saharanpur, Uttar Pradesh|29.95|77.49|154|0
+Unamalai|IN|Chengalpattu, Tamil Nadu|12.51|79.88|154|0
+Unanthangal|IN|Namakkal, Tamil Nadu|11.45|78.38|154|0
+Unara Jambedia|IN|Bankura, West Bengal|23.46|87.27|154|0
+Unarsikhurd|IN|Vidisha, Madhya Pradesh|24.30|77.34|154|0
+Unathur|IN|Salem, Tamil Nadu|11.67|78.79|154|0
+Unaula|IN|Gorakhpur, Uttar Pradesh|26.83|83.53|154|0
+Unch|IN|Bharatpur, Rajasthan|27.27|77.16|154|0
+Uncha|IN|Auraiya, Uttar Pradesh|26.57|79.42|154|0
+Uncha|IN|Kannauj, Uttar Pradesh|27.12|79.73|154|0
+Uncha|IN|Agra, Uttar Pradesh|27.31|78.09|154|0
+Uncha|IN|Jalaun, Uttar Pradesh|26.31|79.23|154|0
+Uncha|IN|Bhilwara, Rajasthan|25.74|75.35|154|0
+Uncha Chandna|IN|Yamunanagar, Haryana|30.20|77.15|154|0
+Unchadi|IN|Bhavnagar, Gujarat|21.25|72.04|154|0
+Unchadi|IN|Ahmadabad, Gujarat|23.16|72.03|154|0
+Uncha Gaom|IN|Bharatpur, Rajasthan|27.13|77.47|154|0
+Uncha Gaon|IN|Hardoi, Uttar Pradesh|27.27|79.84|154|0
+Uncha Gaon|IN|Moradabad, Uttar Pradesh|28.84|78.77|154|0
+Unchagaon|IN|Rampur, Uttar Pradesh|28.61|79.16|154|0
+Uncha Gaon|IN|Shamli, Uttar Pradesh|29.36|77.22|154|0
+Unchagaon|IN|Etah, Uttar Pradesh|27.49|78.01|154|0
+Unchahara Kala|IN|Basti, Uttar Pradesh|26.86|82.41|154|0
+Uncha Islamabad|IN|Mainpuri, Uttar Pradesh|27.85|78.45|154|0
+Unchakhera Ajai|IN|Sitapur, Uttar Pradesh|27.28|80.92|154|0
+Unchakhera Kalan|IN|Sitapur, Uttar Pradesh|27.23|80.85|154|0
+Unchamajra|IN|Gurugram, Haryana|28.33|76.78|154|0
+Unchamala|IN|Tapi, Gujarat|21.11|73.40|154|0
+Uncha Samana|IN|Karnal, Haryana|29.40|76.96|154|0
+Unchdeeh|IN|Prayagraj, Uttar Pradesh|25.26|82.04|154|0
+Unchdih|IN|Jaunpur, Uttar Pradesh|26.08|82.50|154|0
+Unchegaon|IN|Nanded, Maharashtra|19.55|77.62|154|0
+Unchera|IN|Bharatpur, Rajasthan|27.73|77.27|154|0
+Unchgaon|IN|Jaunpur, Uttar Pradesh|26.88|82.58|154|0
+Unchgaon|IN|Jaunpur, Uttar Pradesh|26.28|82.51|154|0
+Unchgaon|IN|Basti, Uttar Pradesh|26.86|82.41|154|0
+Unchgaon Sani|IN|Unnao, Uttar Pradesh|26.44|80.68|154|0
+Unchha|IN|Sabar Kantha, Gujarat|23.40|72.87|154|0
+Unchi Auni|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Unchibita|IN|West Singhbhum, Jharkhand|22.68|85.63|154|0
+Unchi Dhanal|IN|Sabar Kantha, Gujarat|24.09|72.97|154|0
+Unchi Mandal|IN|Morbi, Gujarat|23.08|70.40|154|0
+Undabanda|IN|Anantapur, Andhra Pradesh|15.32|76.54|154|0
+Undach Luhar Falia|IN|Navsari, Gujarat|20.75|72.99|154|0
+Undach Vania Falia|IN|Navsari, Gujarat|20.74|73.00|154|0
+Undai|IN|Banas Kantha, Gujarat|24.03|71.63|154|0
+Undai|IN|Shajapur, Madhya Pradesh|23.48|76.76|154|0
+Undale|IN|Satara, Maharashtra|17.16|74.09|154|0
+Undangaon|IN|Aurangabad, Maharashtra|20.30|75.65|154|0
+Undani|IN|Mahesana, Gujarat|23.86|72.79|154|0
+Undarapatti|IN|Tiruppur, Tamil Nadu|10.65|77.53|154|0
+Undargaon|IN|Solapur, Maharashtra|18.03|75.58|154|0
+Undari|IN|Yavatmal, Maharashtra|20.42|78.52|154|0
+Undari Juni|IN|Barmer, Rajasthan|25.25|71.76|154|0
+Undarpatti|IN|Dindigul, Tamil Nadu|10.46|77.97|154|0
+Undasa|IN|Ujjain, Madhya Pradesh|23.23|75.83|154|0
+Undava|IN|Narmada, Gujarat|21.93|73.74|154|0
+Undavalli|IN|Guntur, Andhra Pradesh|16.50|80.58|154|0
+Undegaon|IN|Hingoli, Maharashtra|19.50|76.89|154|0
+Undekode|IN|Narayanpet, Telangana|16.51|77.68|154|0
+Undera|IN|Agra, Uttar Pradesh|27.07|77.71|154|0
+Underda|IN|Dungarpur, Rajasthan|23.91|73.83|154|0
+Underi|IN|Raigad, Maharashtra|17.97|73.39|154|0
+Undhai|IN|Mahesana, Gujarat|23.82|72.73|154|0
+Undhela|IN|Kheda, Gujarat|15.59|72.66|154|0
+Undiganalu|IN|Hassan, Karnataka|13.26|76.13|154|0
+Undirgaon|IN|Ahmednagar, Maharashtra|19.68|74.65|154|0
+Undirkhede|IN|Jalgaon, Maharashtra|20.85|75.08|154|0
+Undirwadi|IN|Nashik, Maharashtra|19.99|74.55|154|0
+Undiyal|IN|Mahabubnagar, Telangana|16.38|77.77|154|0
+Undkha|IN|Barmer, Rajasthan|25.63|71.38|154|0
+Undoth|IN|Kachchh, Gujarat|22.99|69.21|154|0
+Undra|IN|Bharatpur, Rajasthan|27.20|77.63|154|0
+Undra|IN|Patan, Gujarat|15.59|73.48|154|0
+Undra|IN|Mahisagar, Gujarat|23.14|73.48|154|0
+Undrana|IN|Banas Kantha, Gujarat|24.42|71.78|154|0
+Undrel|IN|Ahmadabad, Gujarat|22.96|72.77|154|0
+Undri|IN|Beed, Maharashtra|18.77|76.17|154|0
+Undri|IN|Nanded, Maharashtra|18.59|77.48|154|0
+Undri|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Undriyasara|IN|Barmer, Rajasthan|25.74|71.83|154|0
+Undu|IN|Barmer, Rajasthan|26.19|71.24|154|0
+Unduda|IN|West Singhbhum, Jharkhand|22.38|85.19|154|0
+Undura|IN|Mau, Uttar Pradesh|26.12|83.14|154|0
+Unduru|IN|Kakinada, Andhra Pradesh|17.03|82.20|154|0
+Undwa|IN|Rae Bareli, Uttar Pradesh|26.23|81.24|154|0
+Undwa|IN|Kota, Rajasthan|24.59|75.89|154|0
+Unegaon|IN|Raigad, Maharashtra|18.19|73.28|154|0
+Unehchak|IN|Saran, Bihar|25.77|85.03|154|0
+Ungaon|IN|Nagpur, Maharashtra|21.19|79.29|154|0
+Ungar|IN|Mokokchung, Nagaland|26.49|94.66|154|0
+Ungaranahalli|IN|Dharmapuri, Tamil Nadu|12.12|78.20|154|0
+Ungma|IN|Mokokchung, Nagaland|26.30|94.50|154|0
+Unhel Nagdev|IN|Jhalawar, Rajasthan|23.84|75.60|154|0
+Uni|IN|Ratlam, Madhya Pradesh|23.72|75.37|154|0
+Uniara Khurd|IN|Tonk, Rajasthan|26.16|75.21|154|0
+Uniatatarpur|IN|Purba Bardhaman, West Bengal|23.55|87.76|154|0
+Unikicherla|IN|Hanumakonda, Telangana|18.00|79.53|154|0
+Unikili|IN|Eluru, Andhra Pradesh|16.53|81.11|154|0
+Uniyalgaon|IN|Tehri Garhwal, Uttarakhand|30.35|78.40|154|0
+Uniyana|IN|Rudra Prayag, Uttarakhand|30.58|79.14|154|0
+Unjanai|IN|Sivaganga, Tamil Nadu|10.02|78.82|154|0
+Unjanai|IN|Namakkal, Tamil Nadu|11.40|77.87|154|0
+UnjanaiKavundampalayam|IN|Namakkal, Tamil Nadu|11.34|77.98|154|0
+Unjapalayam|IN|Namakkal, Tamil Nadu|11.16|78.03|154|0
+Unji|IN|Basti, Uttar Pradesh|26.75|82.85|154|0
+Unjini|IN|Ariyalur, Tamil Nadu|11.23|79.20|154|0
+Unjividuthi|IN|Thanjavur, Tamil Nadu|10.52|79.19|154|0
+Unkala|IN|Banswara, Rajasthan|23.15|74.40|154|0
+Unkalan|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Unkliya|IN|Chittorgarh, Rajasthan|24.74|74.69|154|0
+Unkroond|IN|Dausa, Rajasthan|26.76|75.88|154|0
+Unn|IN|Surat, Gujarat|21.14|72.84|154|0
+Unnankulam|IN|Tirunelveli, Tamil Nadu|8.52|77.71|154|0
+Unnava|IN|Palnadu, Andhra Pradesh|16.18|80.28|154|0
+Unniyur|IN|Tiruchirappalli, Tamil Nadu|11.00|78.18|154|0
+Unnwa|IN|Unnao, Uttar Pradesh|26.95|80.46|154|0
+Unola|IN|Budaun, Uttar Pradesh|28.04|79.05|154|0
+Unri|IN|Jalore, Rajasthan|25.24|72.25|154|0
+Unroad|IN|Barmer, Rajasthan|25.84|71.33|154|0
+Unsar|IN|Muzaffarpur, Bihar|26.15|85.49|154|0
+Unta|IN|Chatra, Jharkhand|24.20|84.87|154|0
+Untadi|IN|Surendranagar, Gujarat|22.56|71.84|154|0
+Untakheda|IN|Pratapgarh, Rajasthan|24.19|74.63|154|0
+Untarda|IN|Arvalli, Gujarat|23.24|73.02|154|0
+Untavad|IN|Dhule, Maharashtra|21.32|74.86|154|0
+Untbet Shampar|IN|Morbi, Gujarat|22.88|70.51|154|0
+Unteva|IN|Surat, Gujarat|21.25|73.30|154|0
+Unthakallu|IN|Anantapur, Andhra Pradesh|15.06|76.59|154|0
+Unthel|IN|Pratapgarh, Rajasthan|23.63|74.83|154|0
+Unthu|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Untia|IN|Purba Bardhaman, West Bengal|23.34|88.08|154|0
+Untkhari|IN|Anand, Gujarat|22.66|73.05|154|0
+Untoorkatte|IN|Shivamogga, Karnataka|13.66|75.18|154|0
+Untsar|IN|Patiala, Punjab|30.36|76.68|154|0
+Untva|IN|Mahesana, Gujarat|23.32|72.36|154|0
+Untvad|IN|Amreli, Gujarat|21.92|71.22|154|0
+Untvada|IN|Gir Somnath, Gujarat|20.88|71.16|154|0
+Untvada|IN|Anand, Gujarat|22.49|72.66|154|0
+Untwal|IN|Alwar, Rajasthan|27.61|76.72|154|0
+Unurkha|IN|Sultanpur, Uttar Pradesh|26.15|82.55|154|0
+Unwas|IN|Rajsamand, Rajasthan|24.88|73.72|154|0
+Unwas|IN|Buxar, Bihar|25.43|84.02|154|0
+Unyura|IN|Almora, Uttarakhand|29.46|79.63|154|0
+Upadhyapandeypur|IN|Buxar, Bihar|25.63|84.11|154|0
+Upadhyapur|IN|Ayodhya, Uttar Pradesh|26.78|82.14|154|0
+Upadhyaypur|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Upalai|IN|Solapur, Maharashtra|18.20|75.62|154|0
+Upalaputti|IN|Ganjam, Odisha|19.28|84.91|154|0
+Upalave|IN|Satara, Maharashtra|17.98|74.44|154|0
+Upalavi|IN|Sangli, Maharashtra|16.98|74.67|154|0
+Upalda|IN|Medinipur West, West Bengal|22.46|87.77|154|0
+Upale|IN|Ratnagiri, Maharashtra|16.90|73.50|154|0
+Upale|IN|Sindhudurg, Maharashtra|16.61|73.77|154|0
+Upale Dhumala|IN|Solapur, Maharashtra|18.11|75.91|154|0
+Upale Mayani|IN|Sangli, Maharashtra|17.31|74.40|154|0
+Upali|IN|Aurangabad, Maharashtra|20.30|75.65|154|0
+Upali|IN|Beed, Maharashtra|18.96|76.13|154|0
+Upalwate|IN|Solapur, Maharashtra|18.13|75.26|154|0
+Upampali|IN|Chhattisgarh|18.31|81.45|154|0
+Uparakhas|IN|Tikamgarh, Madhya Pradesh|25.28|78.89|154|0
+Uparbatri|IN|Purulia, West Bengal|23.40|86.11|154|0
+Uparchakmarhia|IN|Banka, Bihar|24.76|86.26|154|0
+Upardal|IN|Ahmadabad, Gujarat|22.86|72.15|154|0
+Upar Fatepur|IN|Murshidabad, West Bengal|24.36|88.08|154|0
+Upargadala|IN|Koraput, Odisha|19.10|82.91|154|0
+Upari|IN|Solapur, Maharashtra|17.66|75.22|154|0
+Upariyala|IN|Surendranagar, Gujarat|23.15|71.89|154|0
+Uparjagatpur|IN|Medinipur West, West Bengal|22.06|87.39|154|0
+Uparjari|IN|Purulia, West Bengal|23.30|86.10|154|0
+Uparjhar|IN|Balangir, Odisha|20.59|83.50|154|0
+Uparkahan|IN|Purulia, West Bengal|23.38|86.19|154|0
+Uparla|IN|Barmer, Rajasthan|25.48|71.07|154|0
+Upar Pujadih|IN|Dumka, Jharkhand|24.48|87.48|154|0
+Upar Sankra|IN|Purulia, West Bengal|23.55|86.70|154|0
+Uparwada|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Uparwah|IN|Rajnandgaon, Chhattisgarh|21.10|81.03|154|0
+Uparwahi|IN|Chandrapur, Maharashtra|19.72|79.22|154|0
+Uparwara|IN|Raipur, Chhattisgarh|21.50|81.20|154|0
+Upen Chowki Kuchlibari|IN|Coochbehar, West Bengal|26.25|89.02|154|0
+Upera|IN|Hapur, Uttar Pradesh|28.73|77.90|154|0
+Upera|IN|Mahesana, Gujarat|23.83|72.50|154|0
+Upergaon|IN|Dungarpur, Rajasthan|23.84|73.81|154|0
+Uperkamta|IN|Chhattisgarh|20.06|81.26|154|0
+Upermiting|IN|Koraput, Odisha|18.90|83.06|154|0
+Upertonaka|IN|Chhattisgarh|20.20|81.21|154|0
+Upet|IN|Dantewada, Chhattisgarh|18.98|81.38|154|0
+Uphara|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Upla|IN|Osmanabad, Maharashtra|18.19|76.03|154|0
+Upla|IN|Barwani, Madhya Pradesh|21.86|75.03|154|0
+Uplagarh|IN|Sirohi, Rajasthan|24.45|72.85|154|0
+Upla Ghantala|IN|Banswara, Rajasthan|23.59|74.46|154|0
+Upla Hat|IN|Baleshwar, Odisha|21.75|87.44|154|0
+Uplai|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Uplai Budruk|IN|Solapur, Maharashtra|17.99|75.47|154|0
+Uplai Khurd|IN|Solapur, Maharashtra|17.97|75.49|154|0
+Uplat|IN|Palghar, Maharashtra|20.12|72.92|154|0
+Uplibor|IN|Sirohi, Rajasthan|24.42|72.90|154|0
+Uploor|IN|Nizamabad, Telangana|18.84|78.51|154|0
+Upni|IN|Bikaner, Rajasthan|27.95|73.97|154|0
+Upni|IN|Sidhi, Madhya Pradesh|24.38|81.94|154|0
+Uppada|IN|Malappuram, Kerala|11.38|76.27|154|0
+Uppaguntapalle|IN|Y.S.R., Andhra Pradesh|14.73|78.83|154|0
+Uppaka|IN|Bhadradri Kothagudem, Telangana|17.93|80.83|154|0
+Uppakapadu|IN|West Godavari, Andhra Pradesh|16.80|81.47|154|0
+Uppal|IN|Amritsar, Punjab|31.50|75.18|154|0
+Uppal|IN|Jogulamba Gadwal, Telangana|15.95|77.84|154|0
+Uppal|IN|Raichur, Karnataka|15.73|76.91|154|0
+Uppala Chalaka|IN|Khammam, Telangana|17.33|80.36|154|0
+Uppalachelka|IN|Khammam, Telangana|17.21|80.66|154|0
+Uppaladinni|IN|Vijayapura, Karnataka|16.67|75.48|154|0
+Uppala Gate|IN|Kasaragod, Kerala|12.68|74.90|154|0
+Uppalam|IN|Srikakulam, Andhra Pradesh|18.88|84.58|154|0
+Uppalamarthy|IN|Tirupati, Andhra Pradesh|13.93|80.04|154|0
+Uppalancha|IN|Nalgonda, Telangana|17.35|79.32|154|0
+Uppalapadu|IN|Guntur, Andhra Pradesh|16.31|80.51|154|0
+Uppalapadu|IN|Palnadu, Andhra Pradesh|16.19|80.03|154|0
+Uppalapadu|IN|Palnadu, Andhra Pradesh|16.35|79.40|154|0
+Uppalapadu|IN|Palnadu, Andhra Pradesh|16.39|80.00|154|0
+Uppalapadu|IN|Palnadu, Andhra Pradesh|16.08|80.23|154|0
+Uppalapadu|IN|Prakasam, Andhra Pradesh|15.14|79.24|154|0
+Uppalapadu|IN|Spsr Nellore, Andhra Pradesh|14.57|79.97|154|0
+Uppalapadu|IN|Eluru, Andhra Pradesh|16.93|81.15|154|0
+Uppaldoddi|IN|Raichur, Karnataka|15.81|76.63|154|0
+Uppaledinne|IN|Prakasam, Andhra Pradesh|15.32|79.80|154|0
+Uppaluru|IN|Y.S.R., Andhra Pradesh|14.60|78.40|154|0
+Uppaluru|IN|Krishna, Andhra Pradesh|16.49|80.78|154|0
+Uppalwai|IN|Kamareddy, Telangana|18.42|78.33|154|0
+Uppanapalligattu|IN|East Godavari, Andhra Pradesh|17.74|81.18|154|0
+Uppanayakanahalli|IN|Vijaynagar, Karnataka|14.96|75.89|154|0
+Uppangala|IN|Kakinada, Andhra Pradesh|16.75|82.19|154|0
+Upparagatta|IN|Vijaynagar, Karnataka|14.99|76.27|154|0
+Upparagere|IN|Vijaynagar, Karnataka|14.79|75.98|154|0
+Uppara Hosahalli|IN|Ballari, Karnataka|15.54|76.93|154|0
+Upparapalle|IN|Y.S.R., Andhra Pradesh|14.75|78.61|154|0
+Upparapalli|IN|Warangal, Telangana|17.71|79.92|154|0
+Upparapalli|IN|Warangal, Telangana|17.87|79.80|154|0
+Upparapalli|IN|Anantapur, Andhra Pradesh|14.64|77.63|154|0
+Upparapalli|IN|Y.S.R., Andhra Pradesh|14.54|78.78|154|0
+Upparapatti|IN|Krishnagiri, Tamil Nadu|12.26|78.49|154|0
+Upparbahal|IN|Dumka, Jharkhand|24.60|87.02|154|0
+Uppardiha|IN|Baleshwar, Odisha|21.55|86.67|154|0
+Upparguda|IN|Mahabubabad, Telangana|17.45|80.03|154|0
+Upparhal|IN|Raichur, Karnataka|16.04|77.36|154|0
+Upparigenahalli|IN|Chitradurga, Karnataka|14.01|76.36|154|0
+Upparnandihal|IN|Raichur, Karnataka|16.03|76.34|154|0
+Upparpatti|IN|Theni, Tamil Nadu|9.96|77.42|154|0
+Uppatur|IN|Y.S.R., Andhra Pradesh|14.56|79.03|154|0
+Upper Bahiyar|IN|Deoghar, Jharkhand|24.25|86.61|154|0
+Upper Behli|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Upper Bhalukpong HQ|IN|West Kameng, Arunachal Pradesh|27.06|92.38|154|0
+Upper Bhambla|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Upper Bolsaldam|IN|North Garo Hills, Meghalaya|25.90|90.89|154|0
+Upper Borajan|IN|Lower Siang, Arunachal Pradesh|27.36|94.36|154|0
+Upper Dalapchand|IN|Kalimpong, West Bengal|27.06|88.47|154|0
+Upper Dalapchand|IN|Pakyong, Sikkim|27.19|88.67|154|0
+Upper Dikal Mukh|IN|Pakke Kessang, Arunachal Pradesh|26.57|93.15|154|0
+Upper Dosogre|IN|South Garo Hills, Meghalaya|25.27|90.63|154|0
+Upperdural|IN|Koraput, Odisha|18.75|82.43|154|0
+Upper Gai|IN|Papum Pare, Arunachal Pradesh|27.14|93.26|154|0
+Upper Geram|IN|Papum Pare, Arunachal Pradesh|27.13|93.42|154|0
+Upper Jambal|IN|West Garo Hills, Meghalaya|25.85|90.90|154|0
+Upper Kalaichar|IN|South West Garo Hills, Meghalaya|25.45|89.87|154|0
+Upperkanti|IN|Koraput, Odisha|18.95|83.11|154|0
+Upper Khamdong|IN|Pakyong, Sikkim|27.17|88.66|154|0
+Upperkutinga|IN|Koraput, Odisha|19.06|83.10|154|0
+Upper Lambagaon|IN|Kangra, Himachal Pradesh|31.91|76.55|154|0
+Upper Lengtha|IN|Golaghat, Assam|26.28|93.88|154|0
+Upper Mallial|IN|Karimnagar, Telangana|18.53|78.99|154|0
+Upper Martam|IN|East District, Sikkim|27.26|88.55|154|0
+Upper Nazira|IN|Sivasagar, Assam|26.99|94.63|154|0
+Upper Ngaba|IN|Upper Subansiri, Arunachal Pradesh|28.13|94.10|154|0
+Upper Panbari|IN|Sonitpur, Assam|26.83|92.49|154|0
+Upper Pendam|IN|Pakyong, Sikkim|27.21|88.51|154|0
+Uppersitwa|IN|Dumka, Jharkhand|24.35|87.15|154|0
+Upper Tirutani|IN|Thiruvallur, Tamil Nadu|13.16|79.58|154|0
+Upperu|IN|Eluru, Andhra Pradesh|17.53|81.17|154|0
+Uppidamangalam|IN|Karur, Tamil Nadu|10.90|78.16|154|0
+Uppilakai|IN|Kasaragod, Kerala|12.28|75.12|154|0
+Uppilipalayam|IN|Tiruppur, Tamil Nadu|11.19|77.18|154|0
+Uppiliyakudi|IN|Pudukkottai, Tamil Nadu|10.52|78.82|154|0
+Uppinakudru|IN|Udupi, Karnataka|13.66|74.69|154|0
+Uppinapattan|IN|Uttara Kannada, Karnataka|14.47|74.49|154|0
+Uppinivalasa|IN|Srikakulam, Andhra Pradesh|18.29|83.90|154|0
+Upplapadu|IN|Spsr Nellore, Andhra Pradesh|14.53|79.36|154|0
+Uppli|IN|Sangrur, Punjab|30.21|75.82|154|0
+Uppli Kothi|IN|Kangra, Himachal Pradesh|32.10|76.27|154|0
+Upponi|IN|Uttara Kannada, Karnataka|14.24|74.59|154|0
+Uppoor|IN|Ramanathapuram, Tamil Nadu|9.85|78.93|154|0
+Uppugal|IN|Jangoan, Telangana|17.88|79.42|154|0
+Uppukandam|IN|Idukki, Kerala|9.79|77.11|154|0
+Uppukottai|IN|Theni, Tamil Nadu|9.96|77.42|154|0
+Uppu Lingapur|IN|Medak, Telangana|17.93|78.36|154|0
+Uppuluru|IN|West Godavari, Andhra Pradesh|16.64|81.49|154|0
+Uppumagulur|IN|Bapatla, Andhra Pradesh|16.08|80.07|154|0
+Uppunashi|IN|Haveri, Karnataka|14.72|75.27|154|0
+Uppupalayam|IN|Namakkal, Tamil Nadu|11.30|77.91|154|0
+Uppupalayam|IN|Tiruppur, Tamil Nadu|10.96|77.69|154|0
+Uppupettai|IN|Ranipet, Tamil Nadu|12.86|79.30|154|0
+Uppur|IN|Udupi, Karnataka|13.40|74.75|154|0
+Uppur|IN|Kallakurichi, Tamil Nadu|11.74|78.68|154|0
+Uppusaka|IN|Bhadradri Kothagudem, Telangana|17.64|80.75|154|0
+Upputhode|IN|Idukki, Kerala|9.88|77.01|154|0
+Upputuru|IN|Bapatla, Andhra Pradesh|15.95|80.29|154|0
+Uprai|IN|Datia, Madhya Pradesh|25.74|78.41|154|0
+Uprara|IN|Bageshwar, Uttarakhand|29.77|79.87|154|0
+Uprari Chaukote|IN|Almora, Uttarakhand|29.86|79.13|154|0
+Uprari ED|IN|Almora, Uttarakhand|29.60|79.46|154|0
+Upraura|IN|Prayagraj, Uttar Pradesh|25.26|82.04|154|0
+Upreda|IN|Chittorgarh, Rajasthan|25.07|74.39|154|0
+Upreta|IN|Udaipur, Rajasthan|24.41|73.37|154|0
+Upsal|IN|Navsari, Gujarat|20.78|73.32|154|0
+Ura|IN|Purba Bardhaman, West Bengal|23.32|87.72|154|0
+Urabinatti|IN|Belagavi, Karnataka|16.08|74.72|154|0
+Uradallapalem LWE|IN|West Godavari, Andhra Pradesh|16.70|81.59|154|0
+Uradi|IN|Gadchiroli, Maharashtra|20.49|80.20|154|0
+Uragapura|IN|Ramanagara, Karnataka|12.74|77.38|154|0
+Uragi|IN|Pauri Garhwal, Uttarakhand|30.07|78.82|154|0
+Urahiloga|IN|Sonitpur, Assam|26.91|92.65|154|0
+Urai|IN|Chamba, Himachal Pradesh|32.41|76.39|154|0
+Urai|IN|Pithoragarh, Uttarakhand|29.71|80.23|154|0
+Uraidabri|IN|Rajnandgaon, Chhattisgarh|21.31|80.92|154|0
+Urain|IN|Lakhisarai, Bihar|25.17|86.22|154|0
+U Rajupalem|IN|Y.S.R., Andhra Pradesh|14.44|78.52|154|0
+Urakkanadu|IN|Kottayam, Kerala|9.60|76.85|154|0
+Urakkarai|IN|Tiruchirappalli, Tamil Nadu|11.14|78.42|154|0
+Ural|IN|Akola, Maharashtra|20.81|76.83|154|0
+Ural|IN|Villupuram, Tamil Nadu|12.28|79.63|154|0
+Uralgaon|IN|Pune, Maharashtra|18.56|74.43|154|0
+Urali|IN|Cuttack, Odisha|20.42|85.90|154|0
+Uralipatti|IN|Dindigul, Tamil Nadu|10.20|78.26|154|0
+Urallur|IN|Kozhikode, Kerala|11.49|75.73|154|0
+Uralvoimozhi|IN|Tirunelveli, Tamil Nadu|8.21|77.64|154|0
+Urambu|IN|Kanniyakumari, Tamil Nadu|8.23|77.26|154|0
+Uramma Temple|IN|Vijaynagar, Karnataka|14.91|76.38|154|0
+Urang|IN|Sri Muktsar Sahib, Punjab|30.19|74.51|154|0
+Uranganpatti|IN|Madurai, Tamil Nadu|10.00|78.43|154|0
+Urangattiri|IN|Malappuram, Kerala|11.24|76.08|154|0
+Uranipuram|IN|Thanjavur, Tamil Nadu|10.49|79.20|154|0
+Urappanur|IN|Madurai, Tamil Nadu|9.86|77.99|154|0
+Urapuli|IN|Ramanathapuram, Tamil Nadu|9.58|78.55|154|0
+Uravade|IN|Pune, Maharashtra|18.49|73.68|154|0
+Uravakonda|IN|Anantapur, Andhra Pradesh|15.53|77.47|154|0
+Urawarhastref|IN|Firozabad, Uttar Pradesh|24.12|78.33|154|0
+Urba|IN|Raigarh, Chhattisgarh|22.09|83.48|154|0
+UR Bangra|IN|Gopalganj, Bihar|26.57|84.35|154|0
+Ur Bishunpur|IN|Gaya, Bihar|24.69|84.94|154|0
+Urdan|IN|Patiala, Punjab|30.79|76.89|154|0
+Urdana|IN|Hamirpur, Uttar Pradesh|25.62|80.18|154|0
+Urdana Camp|IN|Raigarh, Chhattisgarh|21.92|83.41|154|0
+Urdani|IN|Umaria, Madhya Pradesh|23.49|80.71|154|0
+Urdara|IN|Surguja, Chhattisgarh|23.09|83.44|154|0
+Urdauli|IN|Sitapur, Uttar Pradesh|27.65|80.48|154|0
+Urden|IN|Karauli, Rajasthan|26.79|76.83|154|0
+Urdhabpur|IN|Medinipur East, West Bengal|21.88|87.61|154|0
+Urdi|IN|Gonda, Uttar Pradesh|27.22|81.75|154|0
+Urdina|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Urdmau|IN|Chhatarpur, Madhya Pradesh|25.05|79.62|154|0
+Urdua Kala|IN|Jabalpur, Madhya Pradesh|23.28|79.99|154|0
+Urdur|IN|Kasaragod, Kerala|12.55|75.25|154|0
+Ureeka|IN|Jhunjhunu, Rajasthan|28.36|75.91|154|0
+Urel Chandpur|IN|24 Paraganas South, West Bengal|22.22|88.40|154|0
+Urena|IN|Budaun, Uttar Pradesh|28.26|79.06|154|0
+Ureng|IN|Etawah, Uttar Pradesh|26.68|79.25|154|0
+Uresar|IN|Firozabad, Uttar Pradesh|24.15|78.13|154|0
+Urgadur|IN|Shivamogga, Karnataka|13.91|75.58|154|0
+Urgam|IN|Chamoli, Uttarakhand|30.56|79.39|154|0
+Urgaon|IN|Jalaun, Uttar Pradesh|26.13|79.40|154|0
+Uriagaon|IN|Nagaon, Assam|26.35|92.69|154|0
+Uriakode|IN|Thiruvananthapuram, Kerala|8.54|77.07|154|0
+Uriamghat|IN|Golaghat, Assam|26.20|93.86|154|0
+Uriamguri|IN|Sonitpur, Assam|26.70|92.85|154|0
+Uriasai|IN|Medinipur West, West Bengal|22.64|87.50|154|0
+Urichintala|IN|Anantapur, Andhra Pradesh|14.93|77.91|154|0
+Urigam|IN|Krishnagiri, Tamil Nadu|12.28|77.68|154|0
+Uri Ka Dih|IN|Pratapgarh, Uttar Pradesh|21.25|81.65|154|0
+Urimari|IN|Hazaribagh, Jharkhand|23.85|85.22|154|0
+Urivi|IN|Krishna, Andhra Pradesh|16.37|81.18|154|0
+Uriyur|IN|Ranipet, Tamil Nadu|13.05|79.76|154|0
+Urjam|IN|Srikakulam, Andhra Pradesh|18.37|84.10|154|0
+Urjhe|IN|Rajnandgaon, Chhattisgarh|20.43|80.73|154|0
+Urkad|IN|Tirunelveli, Tamil Nadu|8.71|77.47|154|0
+Urkeri|IN|Uttara Kannada, Karnataka|14.40|74.43|154|0
+Urkhli|IN|West Jaintia Hills, Meghalaya|25.69|91.40|154|0
+Urkia|IN|West Singhbhum, Jharkhand|22.58|85.21|154|0
+Urla|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Urla|IN|Bareilly, Uttar Pradesh|28.37|79.43|154|0
+Urladani|IN|Kalahandi, Odisha|20.15|83.62|154|0
+Urlaha|IN|Araria, Bihar|26.25|87.61|154|0
+Urlakulapadu|IN|Alluri Sitharama Raju, Andhra Pradesh|17.41|82.16|154|0
+Urlana Kalan|IN|Panipat, Haryana|29.59|76.11|154|0
+Urma|IN|Dhanbad, Jharkhand|23.73|86.67|154|0
+Urmal|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Urmal|IN|Saraikela Kharsawan, Jharkhand|22.95|85.87|154|0
+Urmapal|IN|Raipur, Chhattisgarh|18.59|81.81|154|0
+Urmelalagian|IN|Tenkasi, Tamil Nadu|9.01|77.33|154|0
+Urming|IN|West Singhbhum, Jharkhand|22.38|85.19|154|0
+Urmura|IN|Firozabad, Uttar Pradesh|24.11|78.11|154|0
+Urnai|IN|Kurukshetra, Haryana|29.98|76.59|154|0
+Urni|IN|Kinnaur, Himachal Pradesh|31.48|78.09|154|0
+Urongial|IN|Jorhat, Assam|26.27|94.08|154|0
+Urra Bazar|IN|Bahraich, Uttar Pradesh|28.05|81.33|154|0
+Ursaan|IN|Kanpur Dehat, Uttar Pradesh|26.38|79.74|154|0
+Urse|IN|Palghar, Maharashtra|19.99|72.74|154|0
+Urse|IN|Pune, Maharashtra|18.77|73.40|154|0
+Ursugi|IN|Garhwa, Jharkhand|24.19|83.83|154|0
+Urta|IN|Simdega, Jharkhand|22.62|84.50|154|0
+Urtan|IN|Anuppur, Madhya Pradesh|23.32|81.98|154|0
+Urthan|IN|Mainpuri, Uttar Pradesh|24.65|78.92|154|0
+Urtuli|IN|Rajnandgaon, Chhattisgarh|21.56|80.97|154|0
+Urtum|IN|Bilaspur, Chhattisgarh|22.13|82.22|154|0
+Urubage|IN|Chikkamagaluru, Karnataka|13.01|75.60|154|0
+Urukela|IN|Anugul, Odisha|20.92|84.60|154|0
+Urukunnu|IN|Kollam, Kerala|8.99|77.02|154|0
+Urul|IN|Satara, Maharashtra|17.36|74.03|154|0
+Urulanthanni|IN|Ernakulam, Kerala|10.13|76.76|154|0
+Uruli Devachi|IN|Pune, Maharashtra|18.46|73.96|154|0
+Urumadla|IN|Nalgonda, Telangana|17.19|79.09|154|0
+Urumankulam|IN|Tirunelveli, Tamil Nadu|8.30|77.81|154|0
+Urumunda|IN|Kendujhar, Odisha|21.66|85.46|154|0
+Urup|IN|Imphal East, Manipur|24.72|93.97|154|0
+Ururi|IN|Medinipur East, West Bengal|22.06|87.71|154|0
+Urutur|IN|Y.S.R., Andhra Pradesh|14.58|78.50|154|0
+Uruvachal|IN|Kannur, Kerala|11.90|75.58|154|0
+Uruvalu|IN|Dakshina Kannada, Karnataka|12.88|75.27|154|0
+Uruvati|IN|Sivaganga, Tamil Nadu|9.82|78.73|154|0
+Uruwa|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Urwa|IN|Gwalior, Madhya Pradesh|26.19|78.16|154|0
+Urwahi|IN|Chhattisgarh|20.58|80.74|154|0
+Urwa Vaish|IN|Ayodhya, Uttar Pradesh|26.77|82.14|154|0
+Usad|IN|Gaurella Pendra Marwahi, Chhattisgarh|23.06|82.12|154|0
+Usaith|IN|Morena, Madhya Pradesh|26.83|78.34|154|0
+Usap|IN|Sindhudurg, Maharashtra|15.67|74.04|154|0
+Usapari|IN|Chhattisgarh|19.04|81.06|154|0
+Usar|IN|Rajsamand, Rajasthan|25.00|73.59|154|0
+Usar|IN|Raigad, Maharashtra|18.56|72.98|154|0
+Usarahi Deodha|IN|Madhubani, Bihar|26.59|86.14|154|0
+Usarana|IN|Lucknow, Uttar Pradesh|27.08|80.90|154|0
+Usarani|IN|Palghar, Maharashtra|19.58|72.72|154|0
+Usarani|IN|Burhanpur, Madhya Pradesh|21.23|76.51|154|0
+Usarghar|IN|Raigad, Maharashtra|18.17|73.30|154|0
+Usari|IN|Kondagaon, Chhattisgarh|19.25|81.86|154|0
+Usari Kala|IN|Saran, Bihar|25.96|84.79|154|0
+Usari Khamaria|IN|Mirzapur, Uttar Pradesh|24.90|82.95|154|0
+Usari Khurd|IN|Mau, Uttar Pradesh|25.84|83.85|154|0
+Usar Khurd|IN|Raigad, Maharashtra|18.48|73.21|154|0
+Usarwahi|IN|Durg, Chhattisgarh|21.91|80.85|154|0
+Usasa|IN|Ballia, Uttar Pradesh|25.89|84.00|154|0
+Usas Deora|IN|Gaya, Bihar|24.62|84.94|154|0
+Usegaon|IN|Chandrapur, Maharashtra|20.43|79.46|154|0
+Useli|IN|Kondagaon, Chhattisgarh|20.10|81.16|154|0
+Usfa|IN|Patna, Bihar|25.61|85.14|154|0
+Usfar|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Usha Form|IN|Kheri, Uttar Pradesh|28.17|80.49|154|0
+Usha Haranhat|IN|Dinajpur Dakshin, West Bengal|25.36|88.52|154|0
+Ushanagar Colony|IN|Bhind, Madhya Pradesh|26.56|78.77|154|0
+Ushapur|IN|Dibrugarh, Assam|27.28|95.24|154|0
+Ushara Shahid|IN|Basti, Uttar Pradesh|26.89|82.89|154|0
+Ushardihi|IN|Birbhum, West Bengal|23.62|87.59|154|0
+Ushawan|IN|Budaun, Uttar Pradesh|27.81|79.35|154|0
+Ushegaon|IN|Kumuram Bheem Asifabad, Telangana|19.40|78.87|154|0
+Ushidpur|IN|Nadia, West Bengal|23.40|88.41|154|0
+Ushigaon|IN|Nabarangpur, Odisha|19.35|82.57|154|0
+Ushkura|IN|Baramulla, Jammu and Kashmir|34.14|74.02|154|0
+Ushmanpur|IN|Agra, Uttar Pradesh|27.32|78.11|154|0
+Ushra Colony|IN|Sundargarh, Odisha|22.24|84.69|154|0
+Ushrala Chak|IN|Chandrapur, Maharashtra|20.15|79.66|154|0
+Ushri Chandpura|IN|Saran, Bihar|26.07|84.88|154|0
+Ushti|IN|Saran, Bihar|26.00|84.69|154|0
+Usilampatti|IN|Dindigul, Tamil Nadu|10.58|78.03|154|0
+Usilangulam|IN|Sivaganga, Tamil Nadu|9.75|78.67|154|0
+Usirikayalapalli|IN|Bhadradri Kothagudem, Telangana|17.60|80.32|154|0
+Uska|IN|Maharajganj, Uttar Pradesh|27.07|83.53|154|0
+Uskaled|IN|Raipur, Chhattisgarh|18.77|80.50|154|0
+Uskapatnam|IN|Bijapur, Chhattisgarh|19.01|81.41|154|0
+Uskar|IN|Ballia, Uttar Pradesh|26.08|83.76|154|0
+Uskewaya|IN|Chhattisgarh|17.80|81.39|154|0
+Usmali|IN|Jalgaon, Maharashtra|21.38|75.69|154|0
+Usman|IN|Tarn Taran, Punjab|31.38|75.00|154|0
+Usmanchak|IN|Patna, Bihar|25.21|85.23|154|0
+Usman Khera|IN|Fazilka, Punjab|30.04|73.98|154|0
+Usmanpur|IN|Shahid Bhagat Singh Nagar, Punjab|31.06|76.18|154|0
+Usmanpur|IN|Sambhal, Uttar Pradesh|28.07|78.76|154|0
+Usmanpur Sarfra|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Usneedha|IN|Firozabad, Uttar Pradesh|24.21|79.37|154|0
+Usoor|IN|Raipur, Chhattisgarh|18.48|80.74|154|0
+Usrad|IN|Bhavnagar, Gujarat|21.75|71.94|154|0
+Usrahar|IN|Etawah, Uttar Pradesh|26.95|79.29|154|0
+Usraina|IN|Gonda, Uttar Pradesh|27.23|81.91|154|0
+Usrair|IN|Gonda, Uttar Pradesh|27.11|81.74|154|0
+Usram|IN|Aligarh, Uttar Pradesh|27.91|77.96|154|0
+Usrani|IN|Bharatpur, Rajasthan|27.36|77.27|154|0
+Usrar|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Usrauli|IN|Sultanpur, Uttar Pradesh|26.08|82.48|154|0
+Usri|IN|Kanpur Dehat, Uttar Pradesh|26.71|79.75|154|0
+Usri|IN|Darbhanga, Bihar|25.86|85.78|154|0
+Usribazar|IN|Gopalganj, Bihar|26.26|84.74|154|0
+Usribod|IN|Rajnandgaon, Chhattisgarh|21.02|81.08|154|0
+Usrol|IN|Chittorgarh, Rajasthan|24.89|74.21|154|0
+Usroli|IN|Raigad, Maharashtra|18.40|72.91|154|0
+Usrot|IN|Raigarh, Chhattisgarh|21.90|83.30|154|0
+Usta|IN|Ganjam, Odisha|19.61|84.46|154|0
+Ustehar|IN|Kangra, Himachal Pradesh|32.04|76.64|154|0
+Usthal Dumala|IN|Ahmednagar, Maharashtra|19.48|74.93|154|0
+Usthale|IN|Nashik, Maharashtra|20.30|73.49|154|0
+Ustiya|IN|Kachchh, Gujarat|23.39|68.96|154|0
+Ustoli|IN|Chamoli, Uttarakhand|30.25|79.46|154|0
+Ustran|IN|Jodhpur, Rajasthan|26.65|73.49|154|0
+Usturi|IN|Latur, Maharashtra|18.13|76.75|154|0
+Usulumarru|IN|West Godavari, Andhra Pradesh|16.82|81.73|154|0
+Uswad|IN|Nashik, Maharashtra|20.30|74.44|154|0
+Uswad|IN|Jalna, Maharashtra|19.83|76.49|154|0
+Utagi|IN|Sangli, Maharashtra|17.27|75.60|154|0
+Utaki|IN|Palamu, Jharkhand|24.18|84.15|154|0
+Utamber|IN|Jodhpur, Rajasthan|26.24|73.02|154|0
+Utarda|IN|Bharatpur, Rajasthan|27.17|77.13|154|0
+Utarda|IN|Korba, Chhattisgarh|22.26|82.49|154|0
+Utari|IN|Betul, Madhya Pradesh|21.78|77.37|154|0
+Utari Road|IN|Palamu, Jharkhand|23.87|85.99|154|0
+Utarpara|IN|Rae Bareli, Uttar Pradesh|26.32|81.43|154|0
+Utarsarthu|IN|Jehanabad, Bihar|25.21|84.99|154|0
+Utasamudram|IN|Eluru, Andhra Pradesh|17.02|80.99|154|0
+Utasani|IN|Aligarh, Uttar Pradesh|27.93|77.61|154|0
+Utavali|IN|Narmada, Gujarat|15.59|73.18|154|0
+Utawad|IN|Dhar, Madhya Pradesh|22.62|75.33|154|0
+Utawali|IN|Palghar, Maharashtra|19.71|73.10|154|0
+Utchil|IN|Pune, Maharashtra|19.22|73.72|154|0
+Uteep|IN|Chamba, Himachal Pradesh|32.57|76.15|154|0
+Utelia|IN|Ahmadabad, Gujarat|22.47|72.34|154|0
+Uteshra|IN|Saharsa, Bihar|25.88|86.60|154|0
+Uthalpeth|IN|Chandrapur, Maharashtra|19.96|79.64|154|0
+Uthamacholamangalam|IN|Cuddalore, Tamil Nadu|11.41|79.75|154|0
+Uthamadhanapuram|IN|Thanjavur, Tamil Nadu|10.92|79.28|154|0
+Uthamanallur|IN|Thanjavur, Tamil Nadu|10.89|79.15|154|0
+Uthamanoor|IN|Sivaganga, Tamil Nadu|9.65|78.56|154|0
+Uthamaseri|IN|Tiruchirappalli, Tamil Nadu|10.84|78.78|154|0
+Uthamasolapuram|IN|Salem, Tamil Nadu|11.61|78.10|154|0
+Uthandikandigai|IN|Thiruvallur, Tamil Nadu|13.31|80.21|154|0
+Uthandiyur|IN|Erode, Tamil Nadu|11.48|77.18|154|0
+Uthangudi|IN|Madurai, Tamil Nadu|9.95|78.17|154|0
+Uthangulam|IN|Tenkasi, Tamil Nadu|9.06|77.49|154|0
+Uthani Nuagaon|IN|Mayurbhanj, Odisha|21.84|86.68|154|0
+Uthanur|IN|Kolar, Karnataka|13.21|78.29|154|0
+Uthapuram|IN|Madurai, Tamil Nadu|9.88|77.71|154|0
+Utharana|IN|Bundi, Rajasthan|25.60|76.11|154|0
+Utharda|IN|Udaipur, Rajasthan|24.34|74.00|154|0
+Uthayakudi|IN|Ramanathapuram, Tamil Nadu|9.56|78.76|154|0
+Uthimoodu|IN|Pathanamthitta, Kerala|9.33|76.79|154|0
+Uthiramadankudiyiruppu|IN|Tuticorin, Tamil Nadu|8.39|78.00|154|0
+Uthloor|IN|Medak, Telangana|18.06|77.94|154|0
+Uthman|IN|Sirohi, Rajasthan|25.03|72.97|154|0
+Uthnol|IN|Rajsamand, Rajasthan|24.91|73.88|154|0
+Uthukuli|IN|Tiruchirappalli, Tamil Nadu|10.50|78.55|154|0
+Uthupatti|IN|Dindigul, Tamil Nadu|10.24|77.91|154|0
+Uthupatti|IN|Tuticorin, Tamil Nadu|9.10|77.83|154|0
+Uti|IN|Latur, Maharashtra|18.25|76.50|154|0
+Uti|IN|Buldhana, Maharashtra|20.15|76.57|154|0
+Utila|IN|Gwalior, Madhya Pradesh|26.16|78.33|154|0
+Utinda|IN|Pauri Garhwal, Uttarakhand|30.00|78.58|154|0
+Utkoor|IN|Nalgonda, Telangana|17.28|79.42|154|0
+Utkoor|IN|Nalgonda, Telangana|16.85|79.32|154|0
+Utla|IN|Alluri Sitharama Raju, Andhra Pradesh|17.38|81.94|154|0
+Utlapalli|IN|Nalgonda, Telangana|16.91|79.60|154|0
+Utlapally|IN|Nalgonda, Telangana|16.63|79.17|154|0
+Utli Bara|IN|Gaya, Bihar|24.62|84.94|154|0
+Utlodha|IN|Jhajjar, Haryana|28.63|76.69|154|0
+Utlou|IN|Bishnupur, Manipur|24.73|93.86|154|0
+Utmaanpur|IN|Unnao, Uttar Pradesh|26.85|80.26|154|0
+Utnal|IN|Vijayapura, Karnataka|16.72|75.81|154|0
+Utnoor|IN|Kamareddy, Telangana|18.41|78.27|154|0
+Utorda|IN|South Goa, Goa|15.46|73.18|154|0
+Utpur|IN|Hamirpur, Himachal Pradesh|31.79|76.61|154|0
+Utra|IN|Aligarh, Uttar Pradesh|27.86|78.31|154|0
+Utradabas|IN|Hanumangarh, Rajasthan|29.01|75.24|154|0
+Utrain|IN|Gaya, Bihar|24.72|84.86|154|0
+Utraj|IN|Sirohi, Rajasthan|24.59|72.71|154|0
+Utraj|IN|Vadodara, Gujarat|15.59|73.02|154|0
+Utran|IN|Jalgaon, Maharashtra|20.75|75.38|154|0
+Utrane|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Utraon|IN|Prayagraj, Uttar Pradesh|25.50|81.93|154|0
+Utras|IN|Pratapgarh, Uttar Pradesh|21.55|81.25|154|0
+Utraula|IN|Gonda, Uttar Pradesh|27.06|81.82|154|0
+Utraula Bazar|IN|Balrampur, Uttar Pradesh|27.32|82.42|154|0
+Utraura|IN|Bageshwar, Uttarakhand|30.10|79.85|154|0
+Utraut|IN|Chandauli, Uttar Pradesh|25.28|83.12|154|0
+Utrawal|IN|Sant Kabeer Nagar, Uttar Pradesh|26.79|83.08|154|0
+Utrawaly|IN|Bulandshahr, Uttar Pradesh|28.42|77.90|154|0
+Utrawan|IN|Lucknow, Uttar Pradesh|26.56|81.03|154|0
+Utrawan|IN|Gaya, Bihar|24.62|84.94|154|0
+Utrethia|IN|Lucknow, Uttar Pradesh|26.78|80.94|154|0
+Utrethu|IN|Ambedkar Nagar, Uttar Pradesh|26.60|82.48|154|0
+Utroli|IN|Pune, Maharashtra|18.13|73.86|154|0
+Utrouly|IN|Bulandshahr, Uttar Pradesh|28.41|77.85|154|0
+Uttam|IN|Bargarh, Odisha|21.64|83.52|154|0
+Uttamdih|IN|Purulia, West Bengal|23.21|85.98|154|0
+Uttameshwara|IN|Chikkamagaluru, Karnataka|13.45|75.34|154|0
+Uttamnagar|IN|Udam Singh Nagar, Uttarakhand|28.89|79.56|154|0
+Uttamnagar|IN|Pune, Maharashtra|18.52|73.76|154|0
+Uttampur|IN|Cuttack, Odisha|20.44|85.87|154|0
+Uttamsara|IN|Amravati, Maharashtra|20.86|77.66|154|0
+Uttangal|IN|Cuddalore, Tamil Nadu|11.53|79.42|154|0
+Uttangara|IN|Jajapur, Odisha|20.79|86.43|154|0
+Uttangi|IN|Vijaynagar, Karnataka|14.99|76.04|154|0
+Uttanur|IN|Jogulamba Gadwal, Telangana|16.00|77.64|154|0
+Uttanur|IN|Ballari, Karnataka|15.44|77.00|154|0
+Uttarabrahmanapalle|IN|Chittoor, Andhra Pradesh|14.16|77.92|154|0
+Uttarakanchi|IN|Kakinada, Andhra Pradesh|17.30|82.21|154|0
+Uttar Amloga|IN|Sonitpur, Assam|26.62|92.80|154|0
+Uttar Amtalia|IN|Medinipur East, West Bengal|21.87|87.83|154|0
+Uttaran|IN|Cuttack, Odisha|20.24|86.05|154|0
+Uttarapalli|IN|Vizianagaram, Andhra Pradesh|17.90|83.20|154|0
+Uttar Asda|IN|Medinipur West, West Bengal|21.93|87.48|154|0
+Uttar Bahirgachhi|IN|Nadia, West Bengal|23.66|88.41|154|0
+Uttar Ballavpur|IN|24 Paraganas South, West Bengal|22.13|88.38|154|0
+Uttarbarh|IN|Medinipur West, West Bengal|22.28|87.59|154|0
+Uttarbarsiral|IN|Nalbari, Assam|26.33|91.28|154|0
+Uttar Batora|IN|Howrah, West Bengal|22.59|87.87|154|0
+Uttarbil|IN|Medinipur West, West Bengal|22.86|87.35|154|0
+Uttar Birampur|IN|24 Paraganas South, West Bengal|22.02|88.30|154|0
+Uttarbonogram|IN|Birbhum, West Bengal|23.84|87.62|154|0
+Uttar Borbil|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Uttar Chandipur|IN|Maldah, West Bengal|25.16|88.34|154|0
+Uttardanga|IN|24 Paraganas South, West Bengal|22.19|88.86|154|0
+Uttar Dariapur|IN|Maldah, West Bengal|25.29|88.38|154|0
+Uttar Daribash|IN|Coochbehar, West Bengal|26.33|88.86|154|0
+Uttardhankhal|IN|Medinipur West, West Bengal|22.61|87.72|154|0
+Uttar Dhantala|IN|Jalpaiguri, West Bengal|26.40|88.72|154|0
+Uttar Dulia|IN|Jorhat, Assam|26.49|94.24|154|0
+Uttar Dumurkhola|IN|Medinipur West, West Bengal|22.28|87.23|154|0
+Uttar Eral|IN|Medinipur West, West Bengal|22.38|87.74|154|0
+Uttarey|IN|West District, Sikkim|27.26|88.09|154|0
+Uttar Falimari|IN|Coochbehar, West Bengal|26.39|89.81|154|0
+Uttargaon|IN|Sambalpur, Odisha|21.95|84.42|154|0
+Uttar Garanjan|IN|Nagaon, Assam|26.35|92.70|154|0
+Uttar Ghogarkuthi|IN|Coochbehar, West Bengal|26.17|89.28|154|0
+Uttar Gopinathpur|IN|Murshidabad, West Bengal|24.17|87.98|154|0
+Uttarharaschak|IN|Medinipur East, West Bengal|21.84|87.81|154|0
+Uttar Jharpardah|IN|Howrah, West Bengal|22.64|88.22|154|0
+Uttar Kalamdan|IN|Medinipur East, West Bengal|21.93|87.80|154|0
+Uttar Kankandighi|IN|24 Paraganas South, West Bengal|21.97|88.46|154|0
+Uttar Kanpur|IN|Medinipur East, West Bengal|21.71|87.57|154|0
+Uttar Karanji|IN|Dinajpur Dakshin, West Bengal|25.36|88.52|154|0
+Uttar Kashipur|IN|24 Paraganas South, West Bengal|22.56|88.59|154|0
+Uttar Kasthamahal|IN|24 Paraganas South, West Bengal|22.14|88.40|154|0
+Uttar Khatowal|IN|Nagaon, Assam|26.35|92.70|154|0
+Uttarkhayerbuni|IN|Birbhum, West Bengal|23.84|87.62|154|0
+Uttar Krishnapur|IN|Cachar, Assam|24.80|92.80|154|0
+Uttarkuchi|IN|Baksa, Assam|26.31|91.21|154|0
+Uttarkul|IN|Cuttack, Odisha|20.39|86.23|154|0
+Uttar Kulabali|IN|Lakhimpur, Assam|27.45|95.01|154|0
+Uttarkulhat|IN|Jajapur, Odisha|20.77|86.48|154|0
+Uttar Kusum|IN|24 Paraganas South, West Bengal|22.23|88.30|154|0
+Uttarlai Mines|IN|Barmer, Rajasthan|25.81|71.48|154|0
+Uttar Lakshminarayanpur|IN|24 Paraganas South, West Bengal|22.07|88.37|154|0
+Uttar Lakshmipur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Uttar Lalpani|IN|Cachar, Assam|25.17|93.05|154|0
+Uttarl R.S|IN|Barmer, Rajasthan|25.81|71.48|154|0
+Uttar Madhabpur|IN|24 Paraganas South, West Bengal|22.77|88.47|154|0
+Uttar Mahadipur|IN|Maldah, West Bengal|25.29|88.38|154|0
+Uttar Malikanghumti|IN|24 Paraganas North, West Bengal|22.24|89.02|154|0
+Uttar Mansri|IN|Howrah, West Bengal|22.67|87.94|154|0
+Uttarmechogram|IN|Medinipur East, West Bengal|22.40|87.72|154|0
+Uttar Mendabari|IN|Alipurduar, West Bengal|26.68|89.36|154|0
+Uttar Moukhali|IN|24 Paraganas South, West Bengal|22.32|88.37|154|0
+Uttar Mukundapur|IN|24 Paraganas South, West Bengal|22.14|88.21|154|0
+Uttarnama|IN|Nalanda, Bihar|25.24|85.57|154|0
+Uttar Nararthali|IN|Alipurduar, West Bengal|26.54|89.78|154|0
+Uttarni|IN|Barmer, Rajasthan|25.87|71.82|154|0
+Uttaron|IN|Uttar Kashi, Uttarakhand|30.93|78.48|154|0
+Uttar Para|IN|Dinajpur Dakshin, West Bengal|25.36|88.52|154|0
+Uttar Parokata|IN|Alipurduar, West Bengal|26.48|89.71|154|0
+Uttarpatkapara|IN|Alipurduar, West Bengal|26.53|89.44|154|0
+Uttar Petboha|IN|Nagaon, Assam|26.26|92.64|154|0
+Uttar Raipur|IN|24 Paraganas South, West Bengal|22.47|88.20|154|0
+Uttar Rajarampur|IN|24 Paraganas South, West Bengal|22.14|88.24|154|0
+Uttar Ramna|IN|Murshidabad, West Bengal|24.27|87.85|154|0
+Uttarramnagar|IN|Purba Bardhaman, West Bengal|23.58|87.63|154|0
+Uttar Ranibarh|IN|Medinipur West, West Bengal|21.92|87.30|154|0
+Uttar Saptibari|IN|Jalpaiguri, West Bengal|26.51|88.92|154|0
+Uttar Sautanchak|IN|Medinipur East, West Bengal|22.26|87.88|154|0
+Uttar Shibkhata|IN|Alipurduar, West Bengal|26.43|89.84|154|0
+Uttarsia|IN|Udam Singh Nagar, Uttarakhand|28.91|79.51|154|0
+Uttar Simlabari|IN|Alipurduar, West Bengal|26.53|89.36|154|0
+Uttarsitaram Pur|IN|24 Paraganas South, West Bengal|21.63|88.41|154|0
+Uttar Sonpur|IN|Cachar, Assam|24.83|93.02|154|0
+Uttarsu|IN|Rudra Prayag, Uttarakhand|30.42|79.00|154|0
+Uttartajpur|IN|Medinipur East, West Bengal|21.85|87.60|154|0
+Uttarthu|IN|Nalanda, Bihar|25.26|85.64|154|0
+Uttarwadhona|IN|Yavatmal, Maharashtra|20.49|77.87|154|0
+Uttasara|IN|Bokaro, Jharkhand|23.39|85.52|154|0
+Uttawar|IN|Palwal, Haryana|27.98|77.19|154|0
+Utter Behni|IN|Samba, Jammu and Kashmir|32.62|75.00|154|0
+Uttha|IN|Kanpur Nagar, Uttar Pradesh|26.85|80.06|154|0
+Uttra|IN|Madhubani, Bihar|26.40|85.99|154|0
+Uttrala|IN|Kangra, Himachal Pradesh|32.11|76.64|154|0
+Uttrapur|IN|Kangra, Himachal Pradesh|31.91|76.60|154|0
+Uttri Karma|IN|Bokaro, Jharkhand|23.57|85.17|154|0
+Uttukadu|IN|Kanchipuram, Tamil Nadu|12.83|79.70|154|0
+Uttupatti|IN|Karur, Tamil Nadu|10.70|77.94|154|0
+Uttur|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Utukur|IN|Y.S.R., Andhra Pradesh|14.46|78.81|154|0
+Utukur|IN|Spsr Nellore, Andhra Pradesh|14.13|79.67|154|0
+Utunia|IN|Deogarh, Odisha|21.28|84.85|154|0
+Uturi|IN|Sultanpur, Uttar Pradesh|26.20|82.06|154|0
+Utwad|IN|Jalna, Maharashtra|20.33|75.71|154|0
+Utwara|IN|Aligarh, Uttar Pradesh|27.91|77.96|154|0
+Uva|IN|Surat, Gujarat|21.12|73.11|154|0
+Uvari|IN|Tirunelveli, Tamil Nadu|8.28|77.89|154|0
+Uvoimedu|IN|Nagapattinam, Tamil Nadu|10.41|79.65|154|0
+Uyarathukudiyiruppu|IN|Tuticorin, Tamil Nadu|8.37|77.99|154|0
+Uyumpok|IN|Imphal East, Manipur|24.93|94.05|154|0
+Uyyakondanthirumalai|IN|Tiruchirappalli, Tamil Nadu|10.82|78.66|154|0
+Uyyamballi|IN|Ramanagara, Karnataka|12.39|77.40|154|0
+Uzankupa|IN|Hailakandi, Assam|24.08|92.15|154|0
+Uzankuri|IN|Kamrup, Assam|26.25|91.52|154|0
+Uzirpukuria|IN|Nadia, West Bengal|23.12|88.66|154|0
+Uziyari|IN|Pauri Garhwal, Uttarakhand|30.15|78.77|154|0

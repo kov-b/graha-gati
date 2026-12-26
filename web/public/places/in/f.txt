@@ -1,0 +1,457 @@
+Fadanpura|IN|Sikar, Rajasthan|27.85|75.10|154|0
+Fadkimal|IN|Dindori, Madhya Pradesh|22.61|80.50|154|0
+Fadsar|IN|Morbi, Gujarat|22.87|70.56|154|0
+Fadtala Badi|IN|Alirajpur, Madhya Pradesh|22.02|74.32|154|0
+Fafanj|IN|Rudra Prayag, Uttarakhand|30.20|79.20|154|0
+Fafni|IN|Kondagaon, Chhattisgarh|19.15|81.92|154|0
+Fag|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Fagas|IN|Jamnagar, Gujarat|22.09|70.35|154|0
+Fagnaul|IN|Etah, Uttar Pradesh|27.56|78.94|154|0
+Fagotra|IN|Jalore, Rajasthan|25.00|72.03|154|0
+Fagunagaon|IN|Chirang, Assam|26.50|90.74|154|0
+Fagundah|IN|Balod, Chhattisgarh|20.69|81.40|154|0
+Fagupur|IN|Purba Bardhaman, West Bengal|23.27|87.81|154|0
+Faguram|IN|Janjgir-champa, Chhattisgarh|21.95|83.10|154|0
+Fagvel|IN|Kheda, Gujarat|15.59|73.13|154|0
+Fahimpur Khurd|IN|Muzaffarnagar, Uttar Pradesh|29.24|77.77|154|0
+Failaguri|IN|Kokrajhar, Assam|26.40|89.88|154|0
+Faing|IN|Leh Ladakh, Ladakh|34.18|77.49|154|0
+Fair Field|IN|Idukki, Kerala|9.63|76.96|154|0
+Faizabad|IN|Saharanpur, Uttar Pradesh|30.32|77.59|154|0
+Faizabad|IN|Medak, Telangana|17.84|78.12|154|0
+Faizganj Behta|IN|Budaun, Uttar Pradesh|28.39|78.85|154|0
+Faiznagar|IN|Bareilly, Uttar Pradesh|28.58|79.55|154|0
+Faizpur Ninana|IN|Baghpat, Uttar Pradesh|29.01|77.08|154|0
+Faizullahpur|IN|Mau, Uttar Pradesh|25.86|83.52|154|0
+Faizullahpur|IN|Gopalganj, Bihar|26.18|84.67|154|0
+Fajil Nagar|IN|Nadia, West Bengal|23.93|88.49|154|0
+Fakalapather|IN|Jorhat, Assam|26.50|94.14|154|0
+Fakali Pathar|IN|Nagaon, Assam|26.41|92.74|154|0
+Fakharpur|IN|Baghpat, Uttar Pradesh|28.84|77.30|154|0
+Fakharpur|IN|Sitapur, Uttar Pradesh|27.57|80.41|154|0
+Fakhrabad|IN|Kaimur (bhabua), Bihar|25.09|83.72|154|0
+Fakialgaon|IN|Dibrugarh, Assam|27.28|95.24|154|0
+Fakirabad|IN|Kendrapara, Odisha|20.50|86.42|154|0
+Fakirapur|IN|Balrampur, Uttar Pradesh|27.27|82.37|154|0
+Fakirdanga|IN|Nadia, West Bengal|23.34|88.34|154|0
+Fakirpada|IN|Cuttack, Odisha|20.42|86.00|154|0
+Fakirpuri|IN|Bahraich, Uttar Pradesh|27.87|81.50|154|0
+Fakirwali|IN|Ganganagar, Rajasthan|29.62|73.68|154|0
+Fakot|IN|Tehri Garhwal, Uttarakhand|30.23|78.35|154|0
+Fakrabad|IN|Ahmednagar, Maharashtra|18.56|75.27|154|0
+Fakuagram|IN|Karimganj, Assam|24.68|92.34|154|0
+Fakuli|IN|Saran, Bihar|25.84|84.72|154|0
+Faladhara|IN|Valsad, Gujarat|20.51|73.09|154|0
+Falangani|IN|Golaghat, Assam|26.50|93.97|154|0
+Falasan|IN|Sabar Kantha, Gujarat|23.80|72.91|154|0
+Falasi|IN|Rudra Prayag, Uttarakhand|30.36|79.05|154|0
+Falda|IN|Pauri Garhwal, Uttarakhand|30.05|78.73|154|0
+Faleda|IN|Gautam Buddha Nagar, Uttar Pradesh|28.21|77.55|154|0
+Falegaon|IN|Washim, Maharashtra|20.20|77.32|154|0
+Falegaon|IN|Washim, Maharashtra|20.06|77.20|154|0
+Falegaon|IN|Yavatmal, Maharashtra|20.65|78.15|154|0
+Falenda|IN|Tehri Garhwal, Uttarakhand|30.43|78.69|154|0
+Fali|IN|Surat, Gujarat|21.30|73.23|154|0
+Faliawas|IN|Jaipur, Rajasthan|26.80|75.99|154|0
+Falihamari Pathar|IN|Marigaon, Assam|26.42|92.34|154|0
+Falimari|IN|Coochbehar, West Bengal|26.38|89.81|154|0
+Falimari Pt i|IN|Dhubri, Assam|26.06|89.96|154|0
+Falka|IN|Katihar, Bihar|26.07|87.39|154|0
+Falka Kalan|IN|Pali, Rajasthan|26.39|73.97|154|0
+Falla|IN|Jamnagar, Gujarat|22.53|70.30|154|0
+Fallangani|IN|Golaghat, Assam|26.45|93.86|154|0
+Falna Village|IN|Pali, Rajasthan|25.23|73.24|154|0
+Falod|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Falonj|IN|Dungarpur, Rajasthan|23.87|73.87|154|0
+Faloura|IN|Jammu, Jammu and Kashmir|32.62|74.26|154|0
+Falsawata|IN|Sawai Madhopur, Rajasthan|26.20|76.46|154|0
+Falu|IN|Mahesana, Gujarat|23.56|72.75|154|0
+Falyati|IN|Bageshwar, Uttarakhand|29.94|79.59|154|0
+Fanar|IN|Dehradun, Uttarakhand|30.32|78.03|154|0
+Fanaswada|IN|Valsad, Gujarat|20.64|73.01|154|0
+Fangadi|IN|Ahmadabad, Gujarat|22.94|72.33|154|0
+Fangani|IN|Anand, Gujarat|22.48|72.80|154|0
+Fangia|IN|Dohad, Gujarat|22.57|73.95|154|0
+Fangloshi|IN|Thane, Maharashtra|19.39|73.66|154|0
+Fango|IN|Khagaria, Bihar|25.51|86.48|154|0
+Fania|IN|Mayurbhanj, Odisha|22.03|86.87|154|0
+Fanta|IN|Chhotaudepur, Gujarat|15.59|73.45|154|0
+Faqarsar|IN|Sri Muktsar Sahib, Punjab|30.19|74.51|154|0
+Farad|IN|Shajapur, Madhya Pradesh|23.25|76.90|154|0
+Faradfod|IN|Balod, Chhattisgarh|20.95|81.08|154|0
+Farahada|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Farang|IN|Kalahandi, Odisha|19.95|82.89|154|0
+Faraspura|IN|Dholpur, Rajasthan|26.77|78.09|154|0
+Faraswani|IN|Korba, Chhattisgarh|22.10|82.67|154|0
+Faraswani|IN|Janjgir-champa, Chhattisgarh|21.84|83.05|154|0
+Faraswani|IN|Raigarh, Chhattisgarh|21.58|83.19|154|0
+Farda|IN|Munger, Bihar|25.37|86.47|154|0
+Fardaha|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Fardaha|IN|Darbhanga, Bihar|26.01|86.05|154|0
+Farda Sumerpur|IN|Bahraich, Uttar Pradesh|27.43|81.77|154|0
+Faredi|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Faredi|IN|Arvalli, Gujarat|23.36|73.47|154|0
+Fareed Nagar Mustqum|IN|Moradabad, Uttar Pradesh|29.19|78.86|154|0
+Fareedpeta|IN|Srikakulam, Andhra Pradesh|18.28|83.82|154|0
+Fareedpur|IN|Medak, Telangana|18.08|78.20|154|0
+Fareedpur|IN|Mahabubnagar, Telangana|16.53|77.78|154|0
+Farenda|IN|Kheri, Uttar Pradesh|27.97|80.15|154|0
+Farendaha|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Farenda Khurda|IN|Gonda, Uttar Pradesh|27.07|82.47|154|0
+Fareni|IN|Rajkot, Gujarat|21.71|70.50|154|0
+Farenzi|IN|Mainpuri, Uttar Pradesh|27.12|78.12|154|0
+Farer|IN|Porbandar, Gujarat|21.46|70.01|154|0
+Farfod|IN|Raipur, Chhattisgarh|21.50|81.20|154|0
+Farida|IN|Firozabad, Uttar Pradesh|24.12|78.23|154|0
+Farida Nagar|IN|Pathankot, Punjab|32.20|75.57|154|0
+Faridapur|IN|Hardoi, Uttar Pradesh|27.40|80.13|154|0
+Faridewala|IN|Firozepur, Punjab|29.97|74.58|154|0
+Faridkhanwadi|IN|Belagavi, Karnataka|16.67|74.79|154|0
+Faridpet|IN|Kamareddy, Telangana|18.31|78.46|154|0
+Faridpur|IN|Hisar, Haryana|29.36|74.08|154|0
+Faridpur|IN|Karnal, Haryana|29.59|76.11|154|0
+Faridpur|IN|Azamgarh, Uttar Pradesh|26.13|82.81|154|0
+Faridpur|IN|Sultanpur, Uttar Pradesh|26.24|82.58|154|0
+Faridpur|IN|Bareilly, Uttar Pradesh|28.78|79.50|154|0
+Faridpur|IN|Purba Bardhaman, West Bengal|23.33|88.04|154|0
+Faridpur|IN|Dinajpur Uttar, West Bengal|25.67|88.33|154|0
+Faridpur|IN|Patna, Bihar|25.13|85.12|154|0
+Faridpur|IN|Siwan, Bihar|26.11|84.29|154|0
+Faridpur Bhogi|IN|Bijnor, Uttar Pradesh|29.39|78.17|154|0
+Faridpur Katter|IN|Unnao, Uttar Pradesh|26.96|80.11|154|0
+Faridpur Khushal|IN|Sambhal, Uttar Pradesh|28.40|78.62|154|0
+Faridpur Salem|IN|Kaushambi, Uttar Pradesh|25.44|81.61|154|0
+Fariha|IN|Azamgarh, Uttar Pradesh|26.39|82.65|154|0
+Fariyadka|IN|Bhavnagar, Gujarat|21.72|72.07|154|0
+Farkana Gangagarhi|IN|Bulandshahr, Uttar Pradesh|28.19|77.96|154|0
+Farkanara|IN|Raigarh, Chhattisgarh|22.10|83.08|154|0
+Farkande|IN|Jalgaon, Maharashtra|20.84|75.26|154|0
+Farkande Talli|IN|Chamoli, Uttarakhand|30.07|79.27|154|0
+Farkawn|IN|Champhai, Mizoram|23.08|93.29|154|0
+Farkia|IN|Ajmer, Rajasthan|26.43|74.83|154|0
+Farkia|IN|Araria, Bihar|25.78|87.48|154|0
+Farkoda|IN|Indore, Madhya Pradesh|23.01|75.53|154|0
+Farmana|IN|Rohtak, Haryana|28.46|76.61|154|0
+Farm Colony Suratgarh|IN|Ganganagar, Rajasthan|29.32|73.91|154|0
+Farmland|IN|Tamenglong, Manipur|25.00|93.48|154|0
+Farm Tea Estate|IN|The Nilgiris, Tamil Nadu|11.42|76.83|154|0
+Farnot|IN|Kathua, Jammu and Kashmir|32.71|75.97|154|0
+Farod|IN|Panch Mahals, Gujarat|22.57|73.61|154|0
+Faroli|IN|Kasganj, Uttar Pradesh|27.77|78.80|154|0
+Farreh|IN|Khagaria, Bihar|25.51|86.48|154|0
+Farrukh Ng|IN|Ghaziabad, Uttar Pradesh|28.73|77.37|154|0
+Farsali|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Farsand|IN|Gorakhpur, Uttar Pradesh|26.29|83.49|154|0
+Farsari|IN|Pauri Garhwal, Uttarakhand|29.91|79.09|154|0
+Farsatar|IN|Ballia, Uttar Pradesh|26.07|83.81|154|0
+Farsatoli|IN|Jashpur, Chhattisgarh|22.38|83.74|154|0
+Farshipam|IN|Sonitpur, Assam|26.83|92.49|154|0
+Farsia|IN|Dhamtari, Chhattisgarh|21.50|81.20|154|0
+Farso|IN|Bharatpur, Rajasthan|27.02|77.30|154|0
+Fartia Bhima|IN|Bhiwani, Haryana|28.43|75.80|154|0
+Fartikui|IN|Vadodara, Gujarat|15.59|73.31|154|0
+Fasalwadi|IN|Sangareddy, Telangana|17.64|78.12|154|0
+Fasia|IN|Godda, Jharkhand|24.83|87.21|154|0
+Fasia|IN|Gumla, Jharkhand|22.87|84.83|154|0
+Fasimal|IN|Sambalpur, Odisha|21.60|84.28|154|0
+Fasterpur|IN|Mungeli, Chhattisgarh|22.11|81.55|154|0
+Fata|IN|Alirajpur, Madhya Pradesh|22.00|74.00|154|0
+Fatahapur|IN|Sheohar, Bihar|26.58|85.23|154|0
+Fatamahul|IN|Dhanbad, Jharkhand|23.84|86.31|154|0
+Fatana|IN|Porbandar, Gujarat|21.84|69.56|154|0
+Fatapukur|IN|Jalpaiguri, West Bengal|26.57|88.54|154|0
+Fatasimalugaon|IN|Sonitpur, Assam|26.71|92.54|154|0
+Fatechak|IN|Medinipur West, West Bengal|22.38|87.74|154|0
+Fategarh|IN|Nayagarh, Odisha|20.30|85.33|154|0
+Fateha|IN|Muzaffarpur, Bihar|26.33|85.45|154|0
+Fateha|IN|Begusarai, Bihar|25.42|86.13|154|0
+Fatehabad|IN|Muzaffarpur, Bihar|28.28|79.79|154|0
+Fatehgarh|IN|Ambala, Haryana|30.38|76.78|154|0
+Fateh Garh|IN|Jhalawar, Rajasthan|24.23|76.12|154|0
+Fatehgarh|IN|Hanumangarh, Rajasthan|29.51|74.24|154|0
+Fatehgarh Dabri Khana|IN|Faridkot, Punjab|30.44|75.00|154|0
+Fatehgarh Haryana|IN|Bhiwani, Haryana|28.71|76.22|154|0
+Fatehgarhi|IN|Aligarh, Uttar Pradesh|27.98|77.80|154|0
+Fatehgarh Korotana|IN|Moga, Punjab|30.94|75.24|154|0
+Fatehgarh Niara|IN|Hoshiarpur, Punjab|31.54|74.23|154|0
+Fatehgarh Niwan|IN|Fatehgarh Sahib, Punjab|30.70|76.31|154|0
+Fatehgarh Panjgrian|IN|Sangrur, Punjab|30.52|75.71|154|0
+Fateh Garh Panjtoor|IN|Moga, Punjab|31.06|75.13|154|0
+Fatehgarh Sabrah|IN|Firozepur, Punjab|31.10|74.93|154|0
+Fatehgarh Shukarchack|IN|Amritsar, Punjab|31.66|74.98|154|0
+Fatehgarh Siwian|IN|Ludhiana, Punjab|30.97|75.06|154|0
+Fatehgarh Tumbi|IN|Yamunanagar, Haryana|30.32|77.23|154|0
+Fatehkhani|IN|Maldah, West Bengal|25.01|88.14|154|0
+Fatehmamud|IN|Coochbehar, West Bengal|26.33|88.81|154|0
+Fateh Nagar|IN|Sitapur, Uttar Pradesh|27.40|80.69|154|0
+Fateh Pora|IN|Anantnag, Jammu and Kashmir|33.65|75.16|154|0
+Fatehpur|IN|Yamunanagar, Haryana|30.21|77.13|154|0
+Fatehpur|IN|Hoshiarpur, Punjab|31.45|75.45|154|0
+Fatehpur|IN|Pathankot, Punjab|32.29|75.45|154|0
+Fatehpur|IN|Patiala, Punjab|30.53|76.15|154|0
+Fatehpur|IN|Mansa, Punjab|30.14|74.94|154|0
+Fatehpur|IN|Mandi, Himachal Pradesh|31.63|76.73|154|0
+Fatehpur|IN|Hamirpur, Himachal Pradesh|31.76|76.37|154|0
+Fatehpur|IN|Rajouri, Jammu and Kashmir|33.38|74.62|154|0
+Fatehpur|IN|Kasganj, Uttar Pradesh|27.65|78.91|154|0
+Fatehpur|IN|Kannauj, Uttar Pradesh|27.09|79.82|154|0
+Fatehpur|IN|Ambedkar Nagar, Uttar Pradesh|26.37|82.75|154|0
+Fatehpur|IN|Amethi, Uttar Pradesh|25.84|80.89|154|0
+Fatehpur|IN|Pratapgarh, Uttar Pradesh|21.43|81.43|154|0
+Fatehpur|IN|Budaun, Uttar Pradesh|28.01|79.22|154|0
+Fatehpur|IN|Pauri Garhwal, Uttarakhand|29.81|78.61|154|0
+Fatehpur|IN|Siddharth Nagar, Uttar Pradesh|27.20|82.65|154|0
+Fatehpur|IN|Deoria, Uttar Pradesh|26.73|83.29|154|0
+Fatehpur|IN|Udaipur, Rajasthan|24.90|73.61|154|0
+Fatehpur|IN|Karauli, Rajasthan|26.59|77.11|154|0
+Fatehpur|IN|Baran, Rajasthan|25.10|76.58|154|0
+Fatehpur|IN|Mandsaur, Madhya Pradesh|24.07|75.39|154|0
+Fatehpur|IN|Damoh, Madhya Pradesh|24.18|79.51|154|0
+Fatehpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Fatehpur|IN|Jajapur, Odisha|20.70|86.46|154|0
+Fatehpur|IN|Baleshwar, Odisha|21.32|86.46|154|0
+Fatehpur|IN|Patna, Bihar|25.51|85.19|154|0
+Fatehpur|IN|Patna, Bihar|25.39|85.65|154|0
+Fatehpur|IN|Jamui, Bihar|24.81|86.36|154|0
+Fatehpur|IN|Bhagalpur, Bihar|24.63|84.23|154|0
+Fatehpur|IN|Bhagalpur, Bihar|24.76|86.26|154|0
+Fatehpur|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Fatehpur|IN|Madhepura, Bihar|25.93|86.79|154|0
+Fatehpur|IN|Katihar, Bihar|25.54|87.57|154|0
+Fatehpur|IN|Kishanganj, Bihar|26.31|87.76|154|0
+Fatehpura|IN|Etawah, Uttar Pradesh|26.63|79.19|154|0
+Fatehpura|IN|Sikar, Rajasthan|27.52|74.84|154|0
+Fatehpura|IN|Sikar, Rajasthan|27.60|75.48|154|0
+Fatehpura|IN|Hanumangarh, Rajasthan|29.62|74.40|154|0
+Fatehpur Bela|IN|Samastipur, Bihar|25.86|85.78|154|0
+Fatehpur Belabagh|IN|Ambedkar Nagar, Uttar Pradesh|26.48|82.60|154|0
+Fatehpur Beni|IN|Auraiya, Uttar Pradesh|26.63|79.45|154|0
+Fatehpur Billoch|IN|Faridabad, Haryana|28.26|77.37|154|0
+Fatehpur Chain|IN|Saran, Bihar|25.80|84.95|154|0
+Fatehpur Fulwaria|IN|Vaishali, Bihar|25.67|85.37|154|0
+Fatehpur Gayand|IN|Hardoi, Uttar Pradesh|27.68|79.99|154|0
+Fatehpur Gazi|IN|Hardoi, Uttar Pradesh|27.69|80.03|154|0
+Fatehpur Ghat|IN|Prayagraj, Uttar Pradesh|25.55|81.73|154|0
+Fatehpuri|IN|Fatehabad, Haryana|29.72|75.57|154|0
+Fatehpur Kalan|IN|Bijnor, Uttar Pradesh|29.27|78.19|154|0
+Fateh Pur Khurd|IN|Hoshiarpur, Punjab|31.25|75.41|154|0
+Fateh Pur Kothi|IN|Hoshiarpur, Punjab|31.65|75.84|154|0
+Fatehpur Malakpur|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Fatehpur Minian|IN|Sri Muktsar Sahib, Punjab|30.07|74.48|154|0
+Fatehpur Nepa|IN|Gaya, Bihar|24.62|84.94|154|0
+Fatehpur Poothi|IN|Baghpat, Uttar Pradesh|29.06|77.34|154|0
+Fatehpur Roshnai|IN|Kanpur Nagar, Uttar Pradesh|26.43|80.17|154|0
+Fatehpur Samsoi|IN|Sambhal, Uttar Pradesh|28.40|78.62|154|0
+Fatehpur Sanda|IN|Arwal, Bihar|25.30|84.63|154|0
+Fatehpur Sangat|IN|Sultanpur, Uttar Pradesh|26.15|81.81|154|0
+Fatehpur Tagga|IN|Faridabad, Haryana|28.35|77.19|154|0
+Fatehpur Talratoy|IN|Mau, Uttar Pradesh|26.12|83.14|154|0
+Fatehpur Tanda|IN|Dehradun, Uttarakhand|30.17|78.13|154|0
+Fatehpur Tekari|IN|Fatehpur, Uttar Pradesh|25.92|80.81|154|0
+Fatehpurwapur|IN|Bahraich, Uttar Pradesh|27.54|81.48|154|0
+Fatehwal|IN|Amritsar, Punjab|31.87|74.72|154|0
+Fatepur|IN|Surendranagar, Gujarat|23.40|71.63|154|0
+Fatepur|IN|Amreli, Gujarat|21.57|71.21|154|0
+Fatepur|IN|Kheda, Gujarat|22.70|72.87|154|0
+Fatepur|IN|Medinipur West, West Bengal|22.54|87.71|154|0
+Fatepur|IN|Dinajpur Dakshin, West Bengal|25.22|88.77|154|0
+Fatepur|IN|Nadia, West Bengal|22.94|88.59|154|0
+Fatepur|IN|Murshidabad, West Bengal|24.06|87.89|154|0
+Fatepur|IN|Bhadrak, Odisha|20.93|86.54|154|0
+Fatepura|IN|Gandhinagar, Gujarat|23.30|72.22|154|0
+Fatepur Hat|IN|Dinajpur Uttar, West Bengal|25.36|88.52|154|0
+Fatepur Majdia|IN|Nadia, West Bengal|23.42|88.73|154|0
+Fatepur Mota|IN|Sabar Kantha, Gujarat|23.49|73.01|154|0
+Fatepur Sindri|IN|Purulia, West Bengal|23.04|86.49|154|0
+Fatesingpur|IN|Medinipur West, West Bengal|22.43|87.32|154|0
+Fatewadi|IN|Ahmadabad, Gujarat|22.98|72.50|154|0
+Fathenagar|IN|Nizamabad, Telangana|18.79|77.99|154|0
+Fathepur|IN|Nainital, Uttarakhand|29.26|79.46|154|0
+Fathepur|IN|Nizamabad, Telangana|18.85|78.30|154|0
+Fathepur|IN|Hanumakonda, Telangana|17.56|79.69|154|0
+Fathepur|IN|Jangoan, Telangana|17.81|79.33|154|0
+Fathepur|IN|Mahabubnagar, Telangana|16.84|78.15|154|0
+Fathepura|IN|Ajmer, Rajasthan|26.41|74.42|154|0
+Fathimanagar|IN|Tiruchirappalli, Tamil Nadu|10.67|78.60|154|0
+Fathima Nagar|IN|Kanniyakumari, Tamil Nadu|8.31|77.14|154|0
+Fathimapuram|IN|Perambalur, Tamil Nadu|11.34|78.89|154|0
+Fathimapuram|IN|Kottayam, Kerala|9.44|76.56|154|0
+Fathlapur|IN|Kamareddy, Telangana|18.38|77.68|154|0
+Fathui|IN|Ganganagar, Rajasthan|30.06|73.86|154|0
+Fatickpur|IN|24 Paraganas South, West Bengal|21.91|88.35|154|0
+Fatkara|IN|Balangir, Odisha|20.65|83.35|154|0
+Fatorpa|IN|South Goa, Goa|15.50|73.20|154|0
+Fatsar|IN|Gir Somnath, Gujarat|20.93|70.98|154|0
+Fatta Maluka|IN|Mansa, Punjab|30.14|74.94|154|0
+Fattapura|IN|Pali, Rajasthan|25.16|73.10|154|0
+Fattapur Kalan|IN|Barabanki, Uttar Pradesh|26.79|81.58|154|0
+Fattapur Ry|IN|Chandrapur, Maharashtra|20.42|78.98|154|0
+Fattepur|IN|Nandurbar, Maharashtra|21.66|74.46|154|0
+Fatttuwala|IN|Firozepur, Punjab|30.99|74.61|154|0
+Fattu Dhinga|IN|Kapurthala, Punjab|31.38|75.33|154|0
+Fattupur|IN|Gurdaspur, Punjab|31.97|75.11|154|0
+Fatu Ka Bag|IN|Kangra, Himachal Pradesh|32.22|75.83|154|0
+Fatullapur|IN|Murshidabad, West Bengal|24.07|88.04|154|0
+Fatyabad|IN|Ahmednagar, Maharashtra|19.55|74.57|154|0
+Fatyapur|IN|Barwani, Madhya Pradesh|21.58|75.17|154|0
+Fauzi Coloney|IN|Udam Singh Nagar, Uttarakhand|29.19|79.10|154|0
+Fazalpur|IN|Bulandshahr, Uttar Pradesh|28.14|78.07|154|0
+Fazalpur|IN|Bijnor, Uttar Pradesh|29.30|78.42|154|0
+Fazalpur|IN|Baghpat, Uttar Pradesh|29.06|77.38|154|0
+Fazalpur|IN|Vadodara, Gujarat|15.59|73.46|154|0
+Fazalpur Dhaki|IN|Bijnor, Uttar Pradesh|29.19|78.32|154|0
+Fazilnagar|IN|Rajanna Sircilla, Telangana|18.56|78.89|154|0
+Fazilpur|IN|Gurugram, Haryana|28.39|77.05|154|0
+Fazilpur|IN|Sonipat, Haryana|28.99|77.01|154|0
+Fazilpur|IN|24 Paraganas North, West Bengal|22.73|88.58|154|0
+Fazilpur|IN|Begusarai, Bihar|25.42|86.13|154|0
+Fazlabad|IN|Gurdaspur, Punjab|31.94|75.16|154|0
+Fazl Ali College|IN|Mokokchung, Nagaland|26.33|94.55|154|0
+Fazula Chak|IN|Gurdaspur, Punjab|31.87|75.28|154|0
+Fechual|IN|Jorhat, Assam|26.71|94.40|154|0
+Federation Buildings|IN|Ranipet, Tamil Nadu|12.91|79.27|154|0
+Feench|IN|Jodhpur, Rajasthan|26.33|73.08|154|0
+Fefar|IN|Banswara, Rajasthan|23.57|74.69|154|0
+Fegad|IN|Nagpur, Maharashtra|20.93|79.58|154|0
+Fekari|IN|Durg, Chhattisgarh|21.05|81.41|154|0
+Felsani|IN|Mahisagar, Gujarat|23.02|73.32|154|0
+Fenairbond|IN|Karimganj, Assam|24.75|92.34|154|0
+Fengche|IN|East Kameng, Arunachal Pradesh|27.19|92.57|154|0
+Fengche Jayanti|IN|East Kameng, Arunachal Pradesh|27.19|92.59|154|0
+Fengpui|IN|Dima Hasao, Assam|24.58|92.87|154|0
+Ferkuva|IN|Chhotaudepur, Gujarat|15.59|73.57|154|0
+Ferozepur Kalan|IN|Pathankot, Punjab|32.33|75.58|154|0
+Ferozpur Kala|IN|Sultanpur, Uttar Pradesh|26.35|81.98|154|0
+Ferozpur Makhdoomi|IN|Ayodhya, Uttar Pradesh|26.75|81.75|154|0
+Ferusa|IN|Saran, Bihar|25.88|84.80|154|0
+Fes|IN|Nandurbar, Maharashtra|21.41|74.64|154|0
+Fesuda|IN|Chandauli, Uttar Pradesh|25.28|83.38|154|0
+Fetagaon|IN|Golaghat, Assam|26.51|93.97|154|0
+Fetehpur|IN|Alwar, Rajasthan|27.72|76.38|154|0
+Fetra|IN|Washim, Maharashtra|20.41|77.18|154|0
+Fetra|IN|Yavatmal, Maharashtra|19.90|77.55|154|0
+Fewgram|IN|Birbhum, West Bengal|23.76|87.84|154|0
+FGirmishani|IN|Sitamarhi, Bihar|26.56|85.52|154|0
+Fichwada|IN|Bharuch, Gujarat|21.85|73.28|154|0
+Fifad|IN|Amreli, Gujarat|21.42|71.54|154|0
+Filozpura|IN|Sheopur, Madhya Pradesh|25.58|76.66|154|0
+Finav|IN|Anand, Gujarat|22.31|72.62|154|0
+Finchod|IN|Sabar Kantha, Gujarat|23.85|72.84|154|0
+Finglas|IN|Supaul, Bihar|26.13|86.61|154|0
+Firka Kilaiyur|IN|Tiruchirappalli, Tamil Nadu|10.58|78.45|154|0
+Firojpur Tarhar|IN|Gonda, Uttar Pradesh|27.16|81.93|154|0
+Firoujpur|IN|Gautam Buddha Nagar, Uttar Pradesh|28.17|77.75|154|0
+Firozabad|IN|Kheri, Uttar Pradesh|27.82|81.24|154|0
+Firozabad|IN|Kalaburagi, Karnataka|17.08|76.79|154|0
+Firozabad Bazar|IN|Firozabad, Uttar Pradesh|24.36|78.21|154|0
+Firuddin Pur|IN|Azamgarh, Uttar Pradesh|26.39|82.65|154|0
+Firwasi|IN|Nagaur, Rajasthan|27.40|74.58|154|0
+Fiskuti|IN|Chandrapur, Maharashtra|20.06|79.85|154|0
+Fitari|IN|Uttar Kashi, Uttarakhand|31.14|78.27|154|0
+Fitari|IN|Dindori, Madhya Pradesh|22.51|81.23|154|0
+Fitkasani|IN|Jodhpur, Rajasthan|26.33|73.15|154|0
+F K Palem|IN|Kakinada, Andhra Pradesh|17.08|82.19|154|0
+Flago|IN|East Kameng, Arunachal Pradesh|27.36|93.72|154|0
+Fodewada|IN|Gadchiroli, Maharashtra|19.52|80.82|154|0
+Fogera|IN|Barmer, Rajasthan|25.84|71.33|154|0
+Fokirtakia Sarberiahat|IN|24 Paraganas North, West Bengal|22.38|88.79|154|0
+Folddhanari|IN|Uttar Kashi, Uttarakhand|30.71|78.35|154|0
+Fonder|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Fool khedi|IN|Rajgarh, Madhya Pradesh|24.01|76.66|154|0
+Foolmal|IN|Alirajpur, Madhya Pradesh|22.11|74.37|154|0
+Footala|IN|Sikar, Rajasthan|27.42|75.71|154|0
+Footalo|IN|Jaipur, Rajasthan|27.02|76.94|154|0
+Forbisganj|IN|Gonda, Uttar Pradesh|27.13|81.94|154|0
+Forebey Dam Camp|IN|Alluri Sitharama Raju, Andhra Pradesh|17.93|81.80|154|0
+Forest Bazar|IN|West Karbi Anglong, Assam|25.85|92.86|154|0
+Forest Lodge|IN|Bharatpur, Rajasthan|27.19|77.51|154|0
+Forna|IN|Banas Kantha, Gujarat|24.19|71.87|154|0
+Fort Daudnagar|IN|Aurangabad, Bihar|25.03|85.00|154|0
+Fot|IN|Devbhumi Dwarka, Gujarat|22.03|69.65|154|0
+Fotdi|IN|Kachchh, Gujarat|23.22|69.49|154|0
+Foulkspeta|IN|Alluri Sitharama Raju, Andhra Pradesh|17.53|82.21|154|0
+Fozal|IN|Kullu, Himachal Pradesh|32.09|77.09|154|0
+Fozuwala|IN|Ganganagar, Rajasthan|29.45|73.88|154|0
+Frahimabad|IN|Nawada, Bihar|24.88|85.53|154|0
+Freser Ganj|IN|24 Paraganas South, West Bengal|21.58|88.26|154|0
+Fubgaon Kharbi|IN|Yavatmal, Maharashtra|20.31|77.77|154|0
+Fudeda|IN|Mahesana, Gujarat|23.69|72.80|154|0
+Fufgaon|IN|Kondagaon, Chhattisgarh|19.60|81.67|154|0
+Fukhanarhat|IN|Lakhimpur, Assam|27.14|94.11|154|0
+Fukkimeta|IN|Gondia, Maharashtra|21.44|80.42|154|0
+Fulaguri|IN|Nagaon, Assam|26.23|92.52|154|0
+Fulay|IN|Kachchh, Gujarat|23.44|68.75|154|0
+Fulbagadi|IN|Chhattisgarh|18.38|81.55|154|0
+Fulbari|IN|Maldah, West Bengal|25.06|88.15|154|0
+Fulbari|IN|Coochbehar, West Bengal|26.50|89.13|154|0
+Fulbari|IN|Jorhat, Assam|26.60|94.20|154|0
+Fulbari|IN|Cachar, Assam|24.86|92.60|154|0
+Fulbariabad|IN|24 Paraganas North, West Bengal|22.56|88.77|154|0
+Fulbari Bokanadi|IN|Lakhimpur, Assam|27.16|94.01|154|0
+Fulbarihat|IN|Jalpaiguri, West Bengal|26.54|88.72|154|0
+Fulberia|IN|Medinipur West, West Bengal|22.86|87.35|154|0
+Fulcher|IN|Gadchiroli, Maharashtra|19.56|80.75|154|0
+Fulelpur|IN|Patna, Bihar|25.44|85.64|154|0
+Fulesh|IN|Azamgarh, Uttar Pradesh|25.99|82.76|154|0
+Fuleswar|IN|Howrah, West Bengal|22.48|88.11|154|0
+Fuletra|IN|Mahesana, Gujarat|23.22|72.39|154|0
+Fulgaddi|IN|Belagavi, Karnataka|16.25|74.94|154|0
+Fulgaon|IN|Pune, Maharashtra|18.58|74.23|154|0
+Fulgeria|IN|Medinipur West, West Bengal|22.20|87.37|154|0
+Fulgram|IN|Surendranagar, Gujarat|22.55|71.54|154|0
+Fulgram|IN|Purba Bardhaman, West Bengal|23.44|88.06|154|0
+Fulguri|IN|Chirang, Assam|26.52|90.40|154|0
+Fulia|IN|Palamu, Jharkhand|24.32|83.93|154|0
+Fulia Boyra|IN|Nadia, West Bengal|23.24|88.50|154|0
+Fuljhar|IN|Rajnandgaon, Chhattisgarh|21.16|81.16|154|0
+Fuljhar|IN|Kendujhar, Odisha|21.74|85.43|154|0
+Fuljhore|IN|Paschim Bardhaman, West Bengal|23.54|87.34|154|0
+Fuljhore|IN|Purulia, West Bengal|23.01|86.48|154|0
+Fulka|IN|Gir Somnath, Gujarat|20.86|70.93|154|0
+Fulkadabri|IN|Coochbehar, West Bengal|26.32|88.95|154|0
+Fulkahan|IN|Sitamarhi, Bihar|26.85|85.58|154|0
+Fulkimunda|IN|Balangir, Odisha|20.71|82.82|154|0
+Fulkodo|IN|Rajnandgaon, Chhattisgarh|20.44|80.80|154|0
+Fulkusma Khattagram|IN|Bankura, West Bengal|23.16|86.93|154|0
+Fullidumar|IN|Banka, Bihar|24.98|86.79|154|0
+Fullodi|IN|Bijapur, Chhattisgarh|19.01|81.05|154|0
+Fulmati|IN|Bankura, West Bengal|23.02|87.11|154|0
+Fulnar|IN|Chhattisgarh|18.86|81.45|154|0
+Fulpur|IN|Murshidabad, West Bengal|24.33|88.06|154|0
+Fulpura|IN|Dohad, Gujarat|23.14|74.25|154|0
+Fulra|IN|Kachchh, Gujarat|23.71|68.79|154|0
+Fulrama|IN|Junagadh, Gujarat|21.39|70.03|154|0
+Fulsar|IN|Bhavnagar, Gujarat|21.28|72.03|154|0
+Fulsar|IN|Narmada, Gujarat|21.71|73.59|154|0
+Fulsusunia|IN|Bankura, West Bengal|23.13|87.19|154|0
+Fultala|IN|24 Paraganas North, West Bengal|22.84|88.70|154|0
+Fultari|IN|Pithoragarh, Uttarakhand|29.83|80.52|154|0
+Fultoli Bazar|IN|Hojai, Assam|26.35|92.70|154|0
+Fului|IN|Hooghly, West Bengal|22.89|88.38|154|0
+Fulumari|IN|Washim, Maharashtra|20.10|77.56|154|0
+Fulur|IN|Birbhum, West Bengal|23.96|87.68|154|0
+Fulvadi|IN|Narmada, Gujarat|22.00|73.44|154|0
+Fulwadi|IN|Surat, Gujarat|21.25|73.30|154|0
+Fulwari|IN|Bageshwar, Uttarakhand|30.10|79.85|154|0
+Fulwari|IN|Mungeli, Chhattisgarh|22.29|81.56|154|0
+Fulwar kaswa|IN|Baleshwar, Odisha|21.54|86.94|154|0
+Funda|IN|Kalahandi, Odisha|19.94|82.90|154|0
+Fundari|IN|Chhattisgarh|18.98|81.14|154|0
+Fundi|IN|Gadchiroli, Maharashtra|19.50|80.35|154|0
+Funga|IN|Anuppur, Madhya Pradesh|23.18|81.81|154|0
+Fungar|IN|Champawat, Uttarakhand|29.34|80.12|154|0
+Fungkah|IN|Lawngtlai, Mizoram|22.65|92.97|154|0
+Fungus|IN|Ratnagiri, Maharashtra|17.17|73.55|154|0
+Furdiheti|IN|Chandrapur, Maharashtra|19.74|79.72|154|0
+Furfura|IN|Hooghly, West Bengal|22.76|88.17|154|0
+Fursatpur|IN|Saran, Bihar|25.86|84.97|154|0
+Furus|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Fushrabad|IN|Purulia, West Bengal|23.46|86.54|154|0
+Futer|IN|Tikamgarh, Madhya Pradesh|24.88|79.09|154|0
+Futera Alias Nayagaon|IN|Ashoknagar, Madhya Pradesh|24.89|77.95|154|0
+Futgaon Badni|IN|Gadag, Karnataka|15.12|75.54|154|0
+Futigoda|IN|24 Paraganas South, West Bengal|22.15|88.41|154|0
+Futkibari|IN|Kokrajhar, Assam|26.34|90.21|154|0
+Futkipara|IN|Jalpaiguri, West Bengal|26.62|88.54|154|0
+Futukisole|IN|Mayurbhanj, Odisha|21.91|86.89|154|0
+Futuri|IN|Kamrup, Assam|26.10|91.51|154|0

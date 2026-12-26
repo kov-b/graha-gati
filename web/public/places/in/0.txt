@@ -1,0 +1,122 @@
+103 Rdl|IN|Ganganagar, Rajasthan|29.00|73.96|154|0
+10tk|IN|Ganganagar, Rajasthan|29.52|73.51|154|0
+10 Tkw|IN|Ganganagar, Rajasthan|29.70|73.92|154|0
+10 Z|IN|Ganganagar, Rajasthan|29.91|73.84|154|0
+11ps|IN|Ganganagar, Rajasthan|29.55|73.48|154|0
+11 Z|IN|Ganganagar, Rajasthan|29.93|73.83|154|0
+12 Gb|IN|Ganganagar, Rajasthan|29.30|73.64|154|0
+12 Nrd-A|IN|Ganganagar, Rajasthan|29.48|73.69|154|0
+12 Z|IN|Ganganagar, Rajasthan|29.90|73.80|154|0
+13ff|IN|Ganganagar, Rajasthan|29.76|73.53|154|0
+14 Bgd|IN|Ganganagar, Rajasthan|29.28|73.50|154|0
+14ff|IN|Ganganagar, Rajasthan|29.75|73.49|154|0
+14 S Majhiwala|IN|Ganganagar, Rajasthan|29.95|73.44|154|0
+15 Ff|IN|Ganganagar, Rajasthan|29.67|73.43|154|0
+15 Np|IN|Ganganagar, Rajasthan|29.43|73.57|154|0
+15 O|IN|Ganganagar, Rajasthan|29.87|73.50|154|0
+15 Velampalayam|IN|Tiruppur, Tamil Nadu|11.14|77.30|154|0
+15 Z|IN|Ganganagar, Rajasthan|29.89|73.78|154|0
+16bb|IN|Ganganagar, Rajasthan|29.74|73.69|154|0
+16ps|IN|Ganganagar, Rajasthan|29.55|73.58|154|0
+1700 Chain PWD Camp|IN|West Kameng, Arunachal Pradesh|26.55|92.07|154|0
+173 K.M. Point|IN|Dibang Valley, Arunachal Pradesh|28.28|95.50|154|0
+17 Gb|IN|Ganganagar, Rajasthan|29.28|73.61|154|0
+17 K.Y.D|IN|Bikaner, Rajasthan|28.78|72.66|154|0
+1.825 Rdl|IN|Ganganagar, Rajasthan|29.17|73.93|154|0
+18th Mile Camp|IN|East Kameng, Arunachal Pradesh|27.29|93.12|154|0
+19 F|IN|Ganganagar, Rajasthan|29.93|73.66|154|0
+19 Gb|IN|Ganganagar, Rajasthan|29.28|73.57|154|0
+19ps|IN|Ganganagar, Rajasthan|29.54|73.53|154|0
+19 Rb|IN|Ganganagar, Rajasthan|29.62|73.44|154|0
+19 Z|IN|Ganganagar, Rajasthan|29.94|73.76|154|0
+1 Ap|IN|Ganganagar, Rajasthan|29.20|73.87|154|0
+1 Bpsm|IN|Ganganagar, Rajasthan|29.23|73.67|154|0
+1 Do|IN|Ganganagar, Rajasthan|29.08|73.67|154|0
+1 Jkm|IN|Ganganagar, Rajasthan|29.34|73.61|154|0
+1O Spd|IN|Ganganagar, Rajasthan|29.34|74.21|154|0
+1 R|IN|Ganganagar, Rajasthan|30.02|73.67|154|0
+1 Srpm|IN|Ganganagar, Rajasthan|29.30|74.18|154|0
+20th Mile|IN|Lohit, Arunachal Pradesh|27.51|95.56|154|0
+22ps|IN|Ganganagar, Rajasthan|29.54|73.46|154|0
+23bb|IN|Ganganagar, Rajasthan|29.69|73.62|154|0
+23 Ff|IN|Ganganagar, Rajasthan|29.66|73.45|154|0
+23 Z|IN|Ganganagar, Rajasthan|29.91|73.71|154|0
+24 Ntr|IN|Hanumangarh, Rajasthan|29.23|74.86|154|0
+24 Ssw|IN|Hanumangarh, Rajasthan|29.47|74.27|154|0
+25 Gb|IN|Ganganagar, Rajasthan|29.23|73.59|154|0
+26 Ssw|IN|Hanumangarh, Rajasthan|29.47|74.26|154|0
+27.845 Rdr|IN|Ganganagar, Rajasthan|29.14|73.85|154|0
+28 Ff|IN|Ganganagar, Rajasthan|29.68|73.36|154|0
+28 Pbn-B|IN|Ganganagar, Rajasthan|29.37|73.88|154|0
+29bb|IN|Ganganagar, Rajasthan|29.68|73.57|154|0
+2 Bkm|IN|Ganganagar, Rajasthan|29.12|73.63|154|0
+2 Bmm|IN|Ganganagar, Rajasthan|29.15|73.74|154|0
+2 Bwsm|IN|Ganganagar, Rajasthan|29.44|73.22|154|0
+2 Ffa|IN|Ganganagar, Rajasthan|29.67|73.43|154|0
+2 Gbm|IN|Ganganagar, Rajasthan|29.16|73.83|154|0
+2 Gdsm|IN|Ganganagar, Rajasthan|29.10|73.60|154|0
+2 K.L.D|IN|Bikaner, Rajasthan|28.81|72.72|154|0
+2 No Bokanala|IN|Lakhimpur, Assam|27.45|95.01|154|0
+2noNatunfulia|IN|Nadia, West Bengal|23.25|88.42|154|0
+2rb|IN|Ganganagar, Rajasthan|29.65|73.65|154|0
+2 Spd|IN|Ganganagar, Rajasthan|29.46|73.79|154|0
+31ml|IN|Ganganagar, Rajasthan|29.52|73.71|154|0
+32 Bb|IN|Ganganagar, Rajasthan|29.68|73.53|154|0
+34 Pbn-A|IN|Ganganagar, Rajasthan|29.32|73.88|154|0
+35 Bb|IN|Ganganagar, Rajasthan|29.66|73.49|154|0
+37 Lnp|IN|Ganganagar, Rajasthan|29.68|73.82|154|0
+37 Ps|IN|Ganganagar, Rajasthan|29.53|73.27|154|0
+38 Pbn|IN|Ganganagar, Rajasthan|29.29|73.88|154|0
+39 Ptp|IN|Hanumangarh, Rajasthan|29.85|74.13|154|0
+3 Bpm|IN|Ganganagar, Rajasthan|29.25|73.66|154|0
+3 C Chotti|IN|Ganganagar, Rajasthan|29.94|73.76|154|0
+3 F D M|IN|Ganganagar, Rajasthan|29.39|73.79|154|0
+3 Jkm|IN|Ganganagar, Rajasthan|29.34|73.54|154|0
+3 Ksm|IN|Ganganagar, Rajasthan|29.26|73.70|154|0
+3mk|IN|Ganganagar, Rajasthan|29.55|73.66|154|0
+3 No Borbil|IN|Tinsukia, Assam|27.39|95.63|154|0
+3 O|IN|Ganganagar, Rajasthan|29.87|73.58|154|0
+3 Y|IN|Ganganagar, Rajasthan|29.96|73.88|154|0
+40f|IN|Ganganagar, Rajasthan|29.79|73.62|154|0
+40 Gb|IN|Ganganagar, Rajasthan|29.20|73.45|154|0
+40 K.M. Camp|IN|East Kameng, Arunachal Pradesh|27.35|93.03|154|0
+41 Pbn|IN|Ganganagar, Rajasthan|29.33|73.83|154|0
+41rb|IN|Ganganagar, Rajasthan|29.62|73.58|154|0
+42 Gb|IN|Ganganagar, Rajasthan|29.19|73.51|154|0
+42 H|IN|Ganganagar, Rajasthan|29.88|73.43|154|0
+43rd Mile|IN|Lohit, Arunachal Pradesh|27.59|96.11|154|0
+44 Ssw|IN|Hanumangarh, Rajasthan|29.46|74.16|154|0
+47 F|IN|Ganganagar, Rajasthan|29.81|73.47|154|0
+4 Bld|IN|Ganganagar, Rajasthan|29.33|73.47|154|0
+4 Mrn|IN|Hanumangarh, Rajasthan|29.24|75.27|154|0
+4nn|IN|Ganganagar, Rajasthan|29.77|73.67|154|0
+50gg|IN|Ganganagar, Rajasthan|29.76|73.56|154|0
+5 Eea|IN|Ganganagar, Rajasthan|29.69|73.69|154|0
+5nn|IN|Ganganagar, Rajasthan|29.77|73.65|154|0
+5 Rmg|IN|Hanumangarh, Rajasthan|29.15|74.93|154|0
+5tk|IN|Ganganagar, Rajasthan|29.49|73.55|154|0
+61 F|IN|Ganganagar, Rajasthan|29.74|73.38|154|0
+63 Velampalayam|IN|Tiruppur, Tamil Nadu|11.14|77.31|154|0
+67rb|IN|Ganganagar, Rajasthan|29.59|73.47|154|0
+68np|IN|Ganganagar, Rajasthan|29.41|73.36|154|0
+6 Bgd|IN|Ganganagar, Rajasthan|29.34|73.64|154|0
+6cc|IN|Ganganagar, Rajasthan|29.74|73.63|154|0
+6 Gb|IN|Ganganagar, Rajasthan|29.31|73.70|154|0
+6 O|IN|Ganganagar, Rajasthan|29.87|73.55|154|0
+6 Rpm|IN|Hanumangarh, Rajasthan|29.27|74.77|154|0
+6th Mile Camp|IN|Namsai, Arunachal Pradesh|27.41|95.54|154|0
+6tk|IN|Ganganagar, Rajasthan|29.52|73.54|154|0
+71rb|IN|Ganganagar, Rajasthan|29.60|73.45|154|0
+79.200 Rdl|IN|Ganganagar, Rajasthan|29.03|73.92|154|0
+7 Lc|IN|Ganganagar, Rajasthan|29.31|73.70|154|0
+7 Mod|IN|Hanumangarh, Rajasthan|29.59|74.14|154|0
+85 R.Komarapalayam|IN|Namakkal, Tamil Nadu|11.43|78.13|154|0
+8 K.M. Labour Camp|IN|Tawang, Arunachal Pradesh|27.36|91.48|154|0
+8nn|IN|Ganganagar, Rajasthan|29.76|73.59|154|0
+9 Jrk|IN|Hanumangarh, Rajasthan|29.61|74.19|154|0
+9 Ml|IN|Ganganagar, Rajasthan|29.77|73.87|154|0
+9 Nrd - A|IN|Ganganagar, Rajasthan|29.47|73.71|154|0
+9ps|IN|Ganganagar, Rajasthan|29.56|73.50|154|0
+9 Sdr|IN|Hanumangarh, Rajasthan|29.22|75.16|154|0
+9 Ssw|IN|Mulugu, Telangana|29.52|74.38|154|0
+9thMile Thanda|IN|Bhadradri Kothagudem, Telangana|17.55|80.43|154|0

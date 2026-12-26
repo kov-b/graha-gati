@@ -1,0 +1,563 @@
+Wabagai|IN|Kakching, Manipur|24.53|93.90|154|0
+Wabgaon|IN|Wardha, Maharashtra|20.63|78.47|154|0
+Wachal Chiring|IN|South Garo Hills, Meghalaya|25.20|90.79|154|0
+Wada|IN|Chandrapur, Maharashtra|19.92|79.16|154|0
+Wada|IN|Baleshwar, Odisha|21.32|86.65|154|0
+Wada Bagang|IN|East Kameng, Arunachal Pradesh|27.42|93.10|154|0
+Wadad|IN|Bhandara, Maharashtra|21.03|80.00|154|0
+Wadad|IN|Akola, Maharashtra|20.86|77.13|154|0
+Wadad|IN|Yavatmal, Maharashtra|20.39|78.12|154|0
+Wadageri|IN|Bagalkot, Karnataka|15.91|75.93|154|0
+Wadaji|IN|Buldhana, Maharashtra|20.88|76.18|154|0
+Wadakapur|IN|Peddapalli, Telangana|18.62|79.29|154|0
+Wadala|IN|Jalandhar, Punjab|31.34|75.35|154|0
+Wadala|IN|Wardha, Maharashtra|21.21|78.20|154|0
+Wadala Banger|IN|Gurdaspur, Punjab|31.95|75.16|154|0
+Wadala Bhittewad|IN|Amritsar, Punjab|31.66|74.77|154|0
+Wadala Granthia|IN|Gurdaspur, Punjab|31.82|75.29|154|0
+Wadala Johal|IN|Amritsar, Punjab|31.64|75.01|154|0
+Wadala Kalan|IN|Kapurthala, Punjab|31.38|75.33|154|0
+Wadala Khurd|IN|Amritsar, Punjab|31.59|75.23|154|0
+Wadala Viram|IN|Amritsar, Punjab|31.78|74.95|154|0
+Wadali|IN|Ahmednagar, Maharashtra|20.22|74.60|154|0
+Wadali|IN|Aurangabad, Maharashtra|20.26|75.05|154|0
+Wadali|IN|Betul, Madhya Pradesh|20.92|77.77|154|0
+Wadali Deshmukh|IN|Akola, Maharashtra|21.10|77.15|154|0
+Wadali Guru|IN|Amritsar, Punjab|31.62|74.80|154|0
+Wadali Nazik|IN|Nashik, Maharashtra|20.10|73.88|154|0
+Wadalkalan|IN|Amritsar, Punjab|31.64|75.04|154|0
+Wadamba|IN|Nagpur, Maharashtra|21.60|79.38|154|0
+Wadaparthi|IN|Yadadri Bhuvanagiri, Telangana|17.56|78.83|154|0
+Wadavali|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Wadcherla|IN|Vikarabad, Telangana|17.17|77.67|154|0
+Waddanhalli|IN|Yadgir, Karnataka|16.86|77.06|154|0
+Waddeman|IN|Mahabubnagar, Telangana|16.54|77.80|154|0
+Waddepalli|IN|Sangareddy, Telangana|17.67|78.23|154|0
+Waddepalli|IN|Siddipet, Telangana|17.53|78.34|154|0
+Waddepalli|IN|Jogulamba Gadwal, Telangana|15.89|77.83|154|0
+Waddepalli|IN|Raichur, Karnataka|16.32|77.46|154|0
+Wadder Nichama|IN|Kupwara, Jammu and Kashmir|34.40|74.72|154|0
+Waddhamna|IN|Nagpur, Maharashtra|21.15|78.97|154|0
+Waddi|IN|Sangareddy, Telangana|17.85|77.59|154|0
+Waddial|IN|Nirmal, Telangana|19.10|78.34|154|0
+Waddiyat|IN|Nizamabad, Telangana|18.80|78.50|154|0
+Wadegaon|IN|Gondia, Maharashtra|21.32|79.93|154|0
+Wadegaon|IN|Prakasam, Andhra Pradesh|19.53|78.77|154|0
+Wadegaon Bandya|IN|Gondia, Maharashtra|21.32|79.93|154|0
+Wadegaon R.S|IN|Gondia, Maharashtra|20.77|79.97|154|0
+Wadel|IN|Dhule, Maharashtra|20.99|74.73|154|0
+Wadepuri|IN|Nanded, Maharashtra|19.05|77.26|154|0
+Waderhatti|IN|Belagavi, Karnataka|16.25|74.92|154|0
+Wadgaon|IN|Osmanabad, Maharashtra|18.19|76.03|154|0
+Wadgaon|IN|Osmanabad, Maharashtra|18.19|75.45|154|0
+Wadgaon|IN|Ahmednagar, Maharashtra|18.98|74.99|154|0
+Wadgaon|IN|Nashik, Maharashtra|19.27|74.15|154|0
+Wadgaon|IN|Parbhani, Maharashtra|18.94|76.65|154|0
+Wadgaon|IN|Nanded, Maharashtra|18.53|77.36|154|0
+Wadgaon|IN|Chandrapur, Maharashtra|19.74|79.12|154|0
+Wadgaon Daula|IN|Beed, Maharashtra|19.05|74.93|154|0
+Wadgaon Deo|IN|Osmanabad, Maharashtra|18.02|76.07|154|0
+Wadgaon Fatepur|IN|Amravati, Maharashtra|21.28|77.44|154|0
+Wadgaon Gadhwe|IN|Yavatmal, Maharashtra|20.35|77.86|154|0
+Wadgaon Jahagir|IN|Osmanabad, Maharashtra|18.19|76.04|154|0
+Wadgaon Kati|IN|Osmanabad, Maharashtra|17.88|75.94|154|0
+Wadgaon Lakh|IN|Osmanabad, Maharashtra|18.02|76.07|154|0
+Wadgaon Mahore|IN|Amravati, Maharashtra|20.99|77.77|154|0
+Wadgaon Mali|IN|Buldhana, Maharashtra|20.21|76.37|154|0
+Wadgaon P.S|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Wadgaon Rajdi|IN|Amravati, Maharashtra|20.80|78.07|154|0
+Wadgaon Road|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Wadgaon Tejan|IN|Buldhana, Maharashtra|19.96|76.55|154|0
+Wadgaon Tigji|IN|Aurangabad, Maharashtra|20.52|75.35|154|0
+Wadhao|IN|Buldhana, Maharashtra|19.98|76.52|154|0
+Wadhavi|IN|Washim, Maharashtra|20.49|77.34|154|0
+Wadhe|IN|Satara, Maharashtra|17.72|74.03|154|0
+Wadhegaon|IN|Solapur, Maharashtra|17.43|75.25|154|0
+Wadholi|IN|Chandrapur, Maharashtra|19.76|79.70|154|0
+Wadhona|IN|Chandrapur, Maharashtra|20.40|79.68|154|0
+Wadhona|IN|Wardha, Maharashtra|20.95|78.22|154|0
+Wadhona|IN|Amravati, Maharashtra|20.73|78.11|154|0
+Wadhona Bazar|IN|Yavatmal, Maharashtra|20.42|78.52|154|0
+Wadhona Ramnath|IN|Amravati, Maharashtra|20.58|77.65|154|0
+Wadhwana|IN|Vadodara, Gujarat|15.59|73.59|154|0
+Wadi|IN|Thane, Maharashtra|19.41|73.36|154|0
+Wadi|IN|Jalgaon, Maharashtra|20.60|75.42|154|0
+Wadi|IN|Dhule, Maharashtra|21.45|74.85|154|0
+Wadi|IN|Parbhani, Maharashtra|19.28|76.35|154|0
+Wadi|IN|Buldhana, Maharashtra|20.84|76.46|154|0
+Wadi Adampur|IN|Akola, Maharashtra|20.98|76.80|154|0
+Wadiaram|IN|Medak, Telangana|17.96|78.46|154|0
+Wadi BK|IN|Jalna, Maharashtra|20.30|75.75|154|0
+Wadi BK|IN|Nanded, Maharashtra|19.19|77.27|154|0
+Wadipora|IN|Kupwara, Jammu and Kashmir|34.40|74.72|154|0
+Wadipur|IN|Howrah, West Bengal|22.62|88.18|154|0
+Wadi Ramasgaon|IN|Jalna, Maharashtra|19.52|75.99|154|0
+Wadivarhe|IN|Nashik, Maharashtra|19.70|73.56|154|0
+Wadkhol|IN|Sindhudurg, Maharashtra|15.82|73.68|154|0
+Wadkuli|IN|Chandrapur, Maharashtra|19.77|79.66|154|0
+Wadlakonda|IN|Warangal, Telangana|17.78|79.68|154|0
+Wadmurambi|IN|Latur, Maharashtra|18.26|77.08|154|0
+Wadner|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Wadner Bholaji|IN|Buldhana, Maharashtra|20.84|76.32|154|0
+Wadnergangai|IN|Amravati, Maharashtra|21.05|77.18|154|0
+Wadoda|IN|Nagpur, Maharashtra|21.13|79.32|154|0
+Wadoli|IN|Nanded, Maharashtra|19.76|78.14|154|0
+Wadoora|IN|Baramulla, Jammu and Kashmir|34.34|74.40|154|0
+Wadsa|IN|Nanded, Maharashtra|19.89|78.00|154|0
+Wadshivane|IN|Solapur, Maharashtra|18.18|75.23|154|0
+Wadura|IN|Amravati, Maharashtra|20.72|77.62|154|0
+Wadvali|IN|Raigad, Maharashtra|18.07|73.43|154|0
+Wadwadgi|IN|Vijayapura, Karnataka|16.57|76.17|154|0
+Wadwal|IN|Solapur, Maharashtra|17.79|75.69|154|0
+Wadwali|IN|Raigad, Maharashtra|18.20|73.00|154|0
+Wadwali|IN|Aurangabad, Maharashtra|19.48|75.38|154|0
+Wadwat|IN|Narayanpet, Telangana|16.45|77.48|154|0
+Wafale|IN|Solapur, Maharashtra|17.90|75.58|154|0
+Wafoli|IN|Sindhudurg, Maharashtra|15.85|73.85|154|0
+Wagach|IN|Chhotaudepur, Gujarat|15.59|73.30|154|0
+Wagachi|IN|East Garo Hills, Meghalaya|25.81|90.44|154|0
+Wagat|IN|Kupwara, Jammu and Kashmir|34.40|74.72|154|0
+Wagawade RC|IN|Belagavi, Karnataka|15.85|74.66|154|0
+Wagdari|IN|Osmanabad, Maharashtra|17.80|76.22|154|0
+Wagen Pathar No.II|IN|Namsai, Arunachal Pradesh|27.37|95.57|154|0
+Wagha|IN|Akola, Maharashtra|20.46|77.17|154|0
+Waghadi|IN|Dhule, Maharashtra|21.38|74.86|154|0
+Waghadi Bk|IN|Dhule, Maharashtra|21.11|74.83|154|0
+Waghadu|IN|Jalgaon, Maharashtra|20.45|75.05|154|0
+Waghala|IN|Parbhani, Maharashtra|19.15|76.48|154|0
+Waghala|IN|Buldhana, Maharashtra|20.21|76.37|154|0
+Waghale|IN|Nandurbar, Maharashtra|21.29|74.18|154|0
+Waghali|IN|Jalgaon, Maharashtra|20.51|75.11|154|0
+Waghalwada|IN|Nanded, Maharashtra|18.95|77.69|154|0
+Waghamba|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Waghambe|IN|Ratnagiri, Maharashtra|17.34|73.25|154|0
+Waghangaon|IN|Ratnagiri, Maharashtra|16.76|73.60|154|0
+Waghapur|IN|Pune, Maharashtra|18.40|74.13|154|0
+Waghapur|IN|Ahmednagar, Maharashtra|19.55|74.23|154|0
+Waghapur|IN|Ahmednagar, Maharashtra|19.41|74.03|154|0
+Waghapur|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Waghapur|IN|Adilabad, Telangana|19.57|78.46|154|0
+Waghare|IN|Nashik, Maharashtra|19.64|73.57|154|0
+Waghar Takli|IN|Yavatmal, Maharashtra|19.99|78.34|154|0
+Waghdad Dam|IN|Nashik, Maharashtra|20.07|73.79|154|0
+Waghebabhulgaon|IN|Beed, Maharashtra|18.73|75.84|154|0
+Waghera|IN|Nashik, Maharashtra|19.92|73.54|154|0
+Wagheri|IN|Raigad, Maharashtra|18.24|73.45|154|0
+Wagheri|IN|Sindhudurg, Maharashtra|16.39|73.73|154|0
+Waghi|IN|Parbhani, Maharashtra|19.71|76.51|154|0
+Waghi|IN|Nanded, Maharashtra|19.16|77.24|154|0
+Waghi Bobde|IN|Parbhani, Maharashtra|19.42|76.73|154|0
+Waghira|IN|Beed, Maharashtra|18.81|75.61|154|0
+Waghivare|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Waghivare|IN|Sindhudurg, Maharashtra|16.45|73.57|154|0
+Waghluj|IN|Beed, Maharashtra|18.95|74.98|154|0
+Waghnakh|IN|Chandrapur, Maharashtra|20.36|78.85|154|0
+Wagholi|IN|Raigad, Maharashtra|18.21|73.46|154|0
+Wagholi|IN|Solapur, Maharashtra|17.91|75.16|154|0
+Wagholi|IN|Osmanabad, Maharashtra|18.19|76.04|154|0
+Wagholi|IN|Latur, Maharashtra|18.51|76.85|154|0
+Wagholi|IN|Satara, Maharashtra|17.74|74.16|154|0
+Wagholi|IN|Wardha, Maharashtra|20.59|78.80|154|0
+Wagholi|IN|Gadchiroli, Maharashtra|19.90|79.08|154|0
+Waghora|IN|Beed, Maharashtra|19.25|76.12|154|0
+Waghotan|IN|Sindhudurg, Maharashtra|16.50|73.43|154|0
+Waghotre|IN|Kolhapur, Maharashtra|15.84|74.12|154|0
+Waghrat|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Waghra-Waghri|IN|Maharashtra|20.82|75.14|154|0
+Waghrul|IN|Jalna, Maharashtra|20.33|75.71|154|0
+Waghva|IN|Chhotaudepur, Gujarat|15.59|73.59|154|0
+Wagingera|IN|Yadgir, Karnataka|16.51|76.69|154|0
+Waha|IN|Agra, Uttar Pradesh|27.03|77.81|154|0
+Wahabwala|IN|Fazilka, Punjab|30.16|74.20|154|0
+Wahal|IN|Anjaw, Arunachal Pradesh|27.55|96.45|154|0
+Wahangaon|IN|Chandrapur, Maharashtra|20.49|79.23|154|0
+Wahangikhurd|IN|Gwalior, Madhya Pradesh|26.16|78.33|154|0
+Wahani|IN|Bhandara, Maharashtra|21.46|79.84|154|0
+Wahegaon|IN|Aurangabad, Maharashtra|19.71|74.90|154|0
+Wahegaon Amla|IN|Beed, Maharashtra|19.15|75.94|154|0
+Wahidpura|IN|Jhunjhunu, Rajasthan|28.07|75.21|154|0
+Wahira|IN|Beed, Maharashtra|18.86|74.96|154|0
+Wahong|IN|Ukhrul, Manipur|25.46|94.56|154|0
+Wahthre|IN|West Khasi Hills, Meghalaya|25.52|90.90|154|0
+Wai|IN|Hingoli, Maharashtra|19.69|77.37|154|0
+Wai|IN|Yavatmal, Maharashtra|20.02|78.55|154|0
+Waibugh|IN|Pulwama, Jammu and Kashmir|33.87|74.89|154|0
+Waidaha|IN|Sultanpur, Uttar Pradesh|26.77|81.11|154|0
+Waifad|IN|Wardha, Maharashtra|20.75|78.60|154|0
+Waigaon|IN|Latur, Maharashtra|18.83|74.38|154|0
+Waigaon|IN|Amravati, Maharashtra|21.02|77.64|154|0
+Waigaon Gond|IN|Wardha, Maharashtra|20.64|78.61|154|0
+Waigaon Haldya|IN|Wardha, Maharashtra|20.64|78.61|154|0
+Waigaon Nipani|IN|Wardha, Maharashtra|20.64|78.61|154|0
+Waigaon Tukum|IN|Chandrapur, Maharashtra|20.24|79.25|154|0
+Waigaul|IN|Washim, Maharashtra|20.13|77.65|154|0
+Waii|IN|East Kameng, Arunachal Pradesh|27.35|92.56|154|0
+Waikhong|IN|Kakching, Manipur|24.42|93.94|154|0
+Wailana|IN|Gautam Buddha Nagar, Uttar Pradesh|28.31|77.64|154|0
+Wailoo Kralpora|IN|Baramulla, Jammu and Kashmir|34.08|74.50|154|0
+Wailwada|IN|Uttara Kannada, Karnataka|14.86|74.26|154|0
+Waina|IN|Buxar, Bihar|25.43|84.29|154|0
+Waina Jamuni Pur|IN|Bhojpur, Bihar|25.42|84.36|154|0
+Waingane|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Waingani|IN|Sindhudurg, Maharashtra|16.17|73.46|154|0
+Wainganiwadi|IN|Sindhudurg, Maharashtra|15.88|73.60|154|0
+Waingavde|IN|Sindhudurg, Maharashtra|16.14|73.60|154|0
+Waini|IN|Sultanpur, Uttar Pradesh|26.15|82.19|154|0
+Waipana|IN|Nanded, Maharashtra|19.34|77.69|154|0
+Wai Pargane Mana|IN|Akola, Maharashtra|20.68|77.46|154|0
+Wai Pargane Mangrulpir|IN|Washim, Maharashtra|20.44|77.38|154|0
+Waipet|IN|Adilabad, Telangana|19.33|78.63|154|0
+Waiphale|IN|Sangli, Maharashtra|17.19|74.76|154|0
+Wair|IN|Gautam Buddha Nagar, Uttar Pradesh|28.34|77.70|154|0
+Waira Firozpur|IN|Bulandshahr, Uttar Pradesh|28.66|78.04|154|0
+Wairat Rajapur|IN|Akola, Maharashtra|20.88|76.96|154|0
+Wairengba|IN|Tamenglong, Manipur|24.97|93.56|154|0
+Wairy Bhutnath|IN|Sindhudurg, Maharashtra|16.04|73.48|154|0
+Wait|IN|Hapur, Uttar Pradesh|28.76|77.99|154|0
+Waiton|IN|Imphal East, Manipur|24.87|93.99|154|0
+Waiyao|IN|Nalanda, Bihar|25.26|85.64|154|0
+Wajar|IN|Adilabad, Telangana|19.42|78.21|154|0
+Wajegaon|IN|Nanded, Maharashtra|19.14|77.34|154|0
+Wajgaon|IN|Nashik, Maharashtra|20.46|74.18|154|0
+Wajhar|IN|Barwani, Madhya Pradesh|21.73|74.94|154|0
+Wajidnagar|IN|Kamareddy, Telangana|18.39|77.79|154|0
+Wajrakhandi|IN|Kamareddy, Telangana|18.31|77.61|154|0
+Wajyula|IN|Bageshwar, Uttarakhand|29.90|79.62|154|0
+Waka|IN|Nanded, Maharashtra|19.00|77.43|154|0
+Wakad|IN|Nashik, Maharashtra|20.00|74.31|154|0
+Wakad|IN|Nanded, Maharashtra|19.24|77.57|154|0
+Wakad|IN|Washim, Maharashtra|20.04|76.69|154|0
+Wakadi|IN|Osmanabad, Maharashtra|18.29|75.44|154|0
+Wakadi|IN|Ahmednagar, Maharashtra|19.68|74.58|154|0
+Wakadi|IN|Ahmednagar, Maharashtra|19.52|75.12|154|0
+Wakan|IN|Raigad, Maharashtra|17.96|73.53|154|0
+Wakanfata|IN|Raigad, Maharashtra|18.57|73.15|154|0
+Wakav|IN|Solapur, Maharashtra|17.81|75.64|154|0
+Wakching|IN|Mon, Nagaland|26.70|94.89|154|0
+Wakdi|IN|Gadchiroli, Maharashtra|20.25|79.66|154|0
+Waked|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Wakeshwar|IN|Satara, Maharashtra|17.60|74.42|154|0
+Wakha|IN|Kargil, Ladakh|34.16|77.67|154|0
+Wakhari|IN|Solapur, Maharashtra|17.68|75.33|154|0
+Wakhari|IN|Nashik, Maharashtra|20.46|74.18|154|0
+Wakhari|IN|Jalna, Maharashtra|20.33|75.71|154|0
+Wakhen Phai|IN|Imphal East, Manipur|24.87|93.98|154|0
+Waki|IN|Palghar, Maharashtra|19.99|72.74|154|0
+Waki|IN|Pune, Maharashtra|18.16|74.32|154|0
+Waki|IN|Solapur, Maharashtra|17.55|75.14|154|0
+Waki|IN|Solapur, Maharashtra|17.34|75.28|154|0
+Waki|IN|Palghar, Maharashtra|19.76|73.16|154|0
+Waki|IN|Nashik, Maharashtra|19.69|73.66|154|0
+Waki|IN|Ahmednagar, Maharashtra|19.56|73.77|154|0
+Waki BK|IN|Pune, Maharashtra|18.80|73.89|154|0
+Waki Budruk|IN|Raigad, Maharashtra|18.15|73.51|154|0
+Wakilanwali|IN|Firozepur, Punjab|30.95|74.94|154|0
+Waki Raipur|IN|Amravati, Maharashtra|21.02|77.57|154|0
+Wakka|IN|Longding, Arunachal Pradesh|26.79|95.44|154|0
+Wakla|IN|Aurangabad, Maharashtra|19.93|74.72|154|0
+Waklan|IN|Thane, Maharashtra|19.17|73.05|154|0
+Wakod|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Wakodi|IN|Hingoli, Maharashtra|19.67|77.31|154|0
+Wakodi|IN|Nagpur, Maharashtra|21.39|79.00|154|0
+Wakpangram A|IN|West Khasi Hills, Meghalaya|25.45|90.81|154|0
+Wakro|IN|Lohit, Arunachal Pradesh|27.78|96.35|154|0
+Wakurde BK|IN|Sangli, Maharashtra|17.04|74.04|154|0
+Wakurde Khurd|IN|Sangli, Maharashtra|17.04|74.04|154|0
+Wakvad|IN|Dhule, Maharashtra|21.54|74.99|154|0
+Wala|IN|Chhattisgarh|19.98|80.90|154|0
+Walad|IN|Gondia, Maharashtra|21.46|80.19|154|0
+Waladgaon|IN|Aurangabad, Maharashtra|20.47|75.54|154|0
+Walag|IN|Nanded, Maharashtra|18.47|77.46|154|0
+Walan Budruk|IN|Raigad, Maharashtra|18.23|73.49|154|0
+Walandi|IN|Latur, Maharashtra|18.26|77.08|154|0
+Walani|IN|Chandrapur, Maharashtra|20.50|79.59|154|0
+Walan Khurd|IN|Raigad, Maharashtra|18.13|73.39|154|0
+Walekhindi|IN|Sangli, Maharashtra|17.23|75.12|154|0
+Walhivare|IN|Thane, Maharashtra|19.38|73.74|154|0
+Wali|IN|Udaipur, Rajasthan|24.40|73.93|154|0
+Wali|IN|Bharuch, Gujarat|21.78|73.33|154|0
+Walidad|IN|Arwal, Bihar|24.75|84.95|154|0
+Waliganj|IN|Bhojpur, Bihar|25.57|84.69|154|0
+Walipur|IN|Lakhisarai, Bihar|25.24|86.14|154|0
+Walke|IN|Raigad, Maharashtra|18.48|72.97|154|0
+Walkhed|IN|Nashik, Maharashtra|20.20|73.83|154|0
+Walkheda|IN|Dhule, Maharashtra|21.11|74.87|154|0
+Walki|IN|Pune, Maharashtra|18.46|74.58|154|0
+Walki|IN|Ahmednagar, Maharashtra|19.10|74.86|154|0
+Walki|IN|Nanded, Maharashtra|19.40|77.67|154|0
+Walki|IN|Belagavi, Karnataka|16.38|74.45|154|0
+Walla|IN|Anjaw, Arunachal Pradesh|27.54|96.48|154|0
+Wallardie|IN|Idukki, Kerala|9.60|77.11|154|0
+Wallong|IN|Anjaw, Arunachal Pradesh|28.13|97.02|154|0
+Walmidi|IN|Jangoan, Telangana|17.62|79.46|154|0
+Walni|IN|Nagpur, Maharashtra|21.21|78.52|154|0
+Walni|IN|Bhandara, Maharashtra|20.79|79.64|154|0
+Walong BRTF Camp|IN|Anjaw, Arunachal Pradesh|28.08|97.12|154|0
+Walope|IN|Ratnagiri, Maharashtra|17.51|73.52|154|0
+Walpur|IN|Alirajpur, Madhya Pradesh|22.11|74.37|154|0
+Walsa Khalsa|IN|Jalna, Maharashtra|20.30|75.75|154|0
+Walsangi|IN|Latur, Maharashtra|18.83|74.38|154|0
+Walsara|IN|Gadchiroli, Maharashtra|19.91|79.95|154|0
+Walsa Wadala|IN|Jalna, Maharashtra|20.30|75.75|154|0
+Walsawangi|IN|Jalna, Maharashtra|20.53|75.83|154|0
+Walteru|IN|Srikakulam, Andhra Pradesh|18.35|83.76|154|0
+Walthi|IN|Pithoragarh, Uttarakhand|30.06|80.32|154|0
+Walunj|IN|Pune, Maharashtra|18.27|74.15|154|0
+Walwad|IN|Osmanabad, Maharashtra|18.45|75.68|154|0
+Walwai|IN|Alirajpur, Madhya Pradesh|22.76|74.59|154|0
+Walye|IN|Ratnagiri, Maharashtra|16.62|73.54|154|0
+Wamaken|IN|Mokokchung, Nagaland|26.71|94.65|154|0
+Wambay Colony|IN|NTR, Andhra Pradesh|16.54|80.65|154|0
+Wamisenggre|IN|South Garo Hills, Meghalaya|25.25|90.62|154|0
+Wamliang|IN|Anjaw, Arunachal Pradesh|27.57|96.43|154|0
+Wampora|IN|Bandipora, Jammu and Kashmir|34.64|74.92|154|0
+Wanadongri|IN|Nagpur, Maharashtra|21.10|78.98|154|0
+Wanadurga|IN|Yadgir, Karnataka|16.63|76.70|154|0
+Wanakbori|IN|Mahisagar, Gujarat|22.88|73.36|154|0
+Wandar|IN|Moga, Punjab|30.53|74.93|154|0
+Wandar|IN|Pali, Rajasthan|25.53|73.54|154|0
+Wandergada|IN|Koraput, Odisha|18.39|82.68|154|0
+Wander Jatana|IN|Faridkot, Punjab|30.62|74.75|154|0
+Wandli|IN|Betul, Madhya Pradesh|21.64|78.19|154|0
+Wandra|IN|Chandrapur, Maharashtra|20.51|79.82|154|0
+Wanegaon|IN|Aurangabad, Maharashtra|19.47|76.53|154|0
+Waneri|IN|Chandrapur, Maharashtra|20.28|79.62|154|0
+Wanewadi|IN|Osmanabad, Maharashtra|18.19|76.06|154|0
+Wangal|IN|Chamba, Himachal Pradesh|32.61|75.98|154|0
+Wangamarthy|IN|Nalgonda, Telangana|17.32|79.47|154|0
+Wangani|IN|Pune, Maharashtra|18.30|73.64|154|0
+Wangat|IN|Ganderbal, Jammu and Kashmir|34.30|75.16|154|0
+Wangbal|IN|Thoubal, Manipur|24.61|94.03|154|0
+Wangdhari|IN|Latur, Maharashtra|18.11|75.78|154|0
+Wanghroli|IN|Kheda, Gujarat|22.80|73.22|154|0
+Wangi|IN|Solapur, Maharashtra|17.52|75.72|154|0
+Wangi|IN|Beed, Maharashtra|19.00|76.32|154|0
+Wangi|IN|Beed, Maharashtra|18.93|75.82|154|0
+Wangi Bk|IN|Osmanabad, Maharashtra|18.29|75.44|154|0
+Wangi i|IN|Solapur, Maharashtra|18.22|75.13|154|0
+Wangi IIi|IN|Solapur, Maharashtra|18.26|75.16|154|0
+Wanglee|IN|Imphal East, Manipur|24.51|94.43|154|0
+Wangoo|IN|Bishnupur, Manipur|24.39|93.80|154|0
+Wangoo Laipham|IN|Kakching, Manipur|24.38|93.85|154|0
+Wangoo Tera|IN|Bishnupur, Manipur|24.39|93.85|154|0
+Wangtoo|IN|Kinnaur, Himachal Pradesh|31.56|77.95|154|0
+Wanigam|IN|Baramulla, Jammu and Kashmir|34.18|74.48|154|0
+Wanjargaon|IN|Aurangabad, Maharashtra|19.87|74.70|154|0
+Wanjarkheda|IN|Latur, Maharashtra|18.51|76.85|154|0
+Wanjarwada|IN|Latur, Maharashtra|18.83|74.38|154|0
+Wanjarwadi|IN|Osmanabad, Maharashtra|18.45|75.68|154|0
+Wanke|IN|Ratnagiri, Maharashtra|17.01|73.51|154|0
+Wankhed|IN|Buldhana, Maharashtra|20.97|76.74|154|0
+Wankidi|IN|Adilabad, Telangana|19.21|78.38|154|0
+Wanla|IN|Leh Ladakh, Ladakh|34.98|76.06|154|0
+Wanli|IN|Dibang Valley, Arunachal Pradesh|28.33|95.49|154|0
+Wannali|IN|Nanded, Maharashtra|18.62|77.59|154|0
+Wanoja|IN|Washim, Maharashtra|20.40|77.23|154|0
+Wanola|IN|Nanded, Maharashtra|19.75|78.02|154|0
+Wanpoh|IN|Anantnag, Jammu and Kashmir|33.73|75.11|154|0
+Wanri|IN|Udaipur, Rajasthan|24.70|73.74|154|0
+Wan Tara Singh|IN|Tarn Taran, Punjab|31.32|74.55|154|0
+Wanu|IN|Longding, Arunachal Pradesh|26.55|95.15|154|0
+Wanwarla|IN|Yavatmal, Maharashtra|19.91|77.57|154|0
+Wanzale|IN|Nandurbar, Maharashtra|21.23|74.14|154|0
+Wanzari|IN|Yavatmal, Maharashtra|20.06|78.95|154|0
+Waoli|IN|Jalaun, Uttar Pradesh|26.56|79.48|154|0
+Wapti|IN|Hingoli, Maharashtra|19.52|77.25|154|0
+War|IN|Sonbhadra, Uttar Pradesh|24.64|83.13|154|0
+War|IN|Dhule, Maharashtra|20.91|74.69|154|0
+Wara Bhai Ka|IN|Firozepur, Punjab|30.93|75.31|154|0
+Wara Bhai Ka|IN|Faridkot, Punjab|30.44|75.00|154|0
+Wara Daraka|IN|Faridkot, Punjab|30.62|74.75|154|0
+Wara Jahangir|IN|Washim, Maharashtra|20.11|77.31|154|0
+Warala|IN|Washim, Maharashtra|20.00|77.26|154|0
+Waranga|IN|Hingoli, Maharashtra|19.44|77.42|154|0
+Waranghushi|IN|Ahmednagar, Maharashtra|19.60|73.77|154|0
+Warapgoan|IN|Beed, Maharashtra|18.65|75.97|154|0
+Wara Waryam Singh|IN|Firozepur, Punjab|30.86|74.94|154|0
+Wardendisha|IN|Dima Hasao, Assam|25.30|93.13|154|0
+Wardh|IN|Yavatmal, Maharashtra|19.75|75.71|154|0
+Wardhamaneri|IN|Wardha, Maharashtra|21.00|78.23|154|0
+Wardhamankota|IN|Suryapet, Telangana|17.38|79.44|154|0
+Wardhapuram|IN|Suryapet, Telangana|16.78|79.80|154|0
+Wardi|IN|Haveri, Karnataka|14.79|75.29|154|0
+Ward No. 14|IN|Gurugram, Haryana|28.49|77.01|154|0
+Ware|IN|Nashik, Maharashtra|20.24|73.82|154|0
+Waregaon|IN|Aurangabad, Maharashtra|19.47|76.53|154|0
+Ware Wadgaon|IN|Osmanabad, Maharashtra|18.45|75.68|154|0
+Wargal|IN|Siddipet, Telangana|17.77|78.62|154|0
+Wargaon|IN|Sindhudurg, Maharashtra|16.50|73.63|154|0
+Wari|IN|Ahmednagar, Maharashtra|19.82|74.57|154|0
+Wari|IN|Akola, Maharashtra|21.17|76.78|154|0
+Wari|IN|Samastipur, Bihar|25.86|85.78|154|0
+Wariguntham|IN|Medak, Telangana|17.94|78.17|154|0
+Wari Kalan|IN|Pratapgarh, Uttar Pradesh|21.25|81.25|154|0
+Warimagiri|IN|South Garo Hills, Meghalaya|25.25|90.61|154|0
+Warispur|IN|Vaishali, Bihar|25.86|85.30|154|0
+Warkhed|IN|Buldhana, Maharashtra|20.80|76.29|154|0
+Warkheda|IN|Hingoli, Maharashtra|19.94|76.92|154|0
+Warkur|IN|Narayanpet, Telangana|16.50|77.44|154|0
+Warla|IN|Barwani, Madhya Pradesh|21.69|75.10|154|0
+Warmawsaw|IN|Ri Bhoi, Meghalaya|26.19|91.75|154|0
+Warna|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Warni|IN|Beed, Maharashtra|19.06|75.40|154|0
+Warola|IN|Beed, Maharashtra|19.22|76.05|154|0
+Waroli|IN|Washim, Maharashtra|20.21|77.64|154|0
+Waromung|IN|Mokokchung, Nagaland|26.56|94.53|154|0
+Warpal|IN|Amritsar, Punjab|31.63|74.87|154|0
+Warphal|IN|Jalna, Maharashtra|19.57|76.26|154|0
+Warpora|IN|Baramulla, Jammu and Kashmir|34.34|74.48|154|0
+Warrian|IN|Tarn Taran, Punjab|32.14|75.32|154|0
+Warsa|IN|Dhule, Maharashtra|20.91|73.98|154|0
+Warsabad|IN|Banka, Bihar|25.08|86.73|154|0
+Warsawada|IN|Gadchiroli, Maharashtra|19.66|79.99|154|0
+Warsun|IN|Kupwara, Jammu and Kashmir|34.51|74.17|154|0
+Wartala|IN|Nanded, Maharashtra|18.72|77.26|154|0
+Waru|IN|Kurung Kumey, Arunachal Pradesh|27.54|93.26|154|0
+Warud|IN|Parbhani, Maharashtra|19.61|76.65|154|0
+Warud|IN|Buldhana, Maharashtra|20.39|76.02|154|0
+Warud|IN|Akola, Maharashtra|21.04|76.91|154|0
+Waruda|IN|Osmanabad, Maharashtra|18.19|76.03|154|0
+Warud BK|IN|Jalna, Maharashtra|20.30|75.75|154|0
+Warud Bk|IN|Amravati, Maharashtra|21.20|77.19|154|0
+Warud Chakrapani|IN|Hingoli, Maharashtra|19.81|76.85|154|0
+Warud Jaulka|IN|Akola, Maharashtra|21.00|77.08|154|0
+Warud JR|IN|Yavatmal, Maharashtra|20.42|78.52|154|0
+Warudkazi|IN|Aurangabad, Maharashtra|19.88|75.34|154|0
+Warud KH|IN|Aurangabad, Maharashtra|20.37|75.62|154|0
+Warud KH|IN|Jalna, Maharashtra|20.27|76.02|154|0
+Warud Road|IN|Chandrapur, Maharashtra|19.71|79.34|154|0
+Warud Tangde|IN|Jalna, Maharashtra|20.53|75.83|154|0
+Warwade|IN|Solapur, Maharashtra|17.97|75.32|154|0
+Warwand|IN|Buldhana, Maharashtra|20.53|76.18|154|0
+Warwandi|IN|Ahmednagar, Maharashtra|19.42|74.38|154|0
+Warwandi|IN|Nashik, Maharashtra|20.51|74.05|154|0
+Warwant|IN|Nanded, Maharashtra|18.81|77.32|154|0
+Warwat|IN|Chandrapur, Maharashtra|20.04|79.33|154|0
+Warwat Bakal|IN|Buldhana, Maharashtra|20.65|77.87|154|0
+Warwati|IN|Beed, Maharashtra|18.77|76.46|154|0
+Warwat Khanderao|IN|Buldhana, Maharashtra|20.97|76.74|154|0
+Waryam Nangal|IN|Amritsar, Punjab|31.73|74.99|154|0
+Warzadi|IN|Aurangabad, Maharashtra|19.88|75.34|154|0
+Wasa|IN|Gadchiroli, Maharashtra|19.77|80.74|154|0
+Wasadargah|IN|Siddharth Nagar, Uttar Pradesh|26.82|82.24|154|0
+Wasadi|IN|Rajnandgaon, Chhattisgarh|20.51|80.81|154|0
+Wasala|IN|Gadchiroli, Maharashtra|20.14|79.37|154|0
+Wasali|IN|Nashik, Maharashtra|19.70|73.56|154|0
+Wasangaon|IN|Latur, Maharashtra|18.38|76.50|154|0
+Wasar|IN|Sangareddy, Telangana|18.14|77.67|154|0
+Wasardi|IN|Dhule, Maharashtra|21.48|74.84|154|0
+Wasari|IN|Washim, Maharashtra|20.12|76.91|154|0
+Wasera|IN|Chandrapur, Maharashtra|20.28|79.58|154|0
+Washan|IN|Sangli, Maharashtra|16.44|73.84|154|0
+Washere|IN|Pune, Maharashtra|18.94|73.73|154|0
+Washi|IN|Raigad, Maharashtra|18.75|73.03|154|0
+Washi|IN|Wardha, Maharashtra|20.55|78.84|154|0
+Washimbe|IN|Solapur, Maharashtra|18.28|75.00|154|0
+Washi Tarf Devrukh|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Washi Tarf Sangmeshwar|IN|Ratnagiri, Maharashtra|17.17|73.55|154|0
+Wasilpur|IN|Arwal, Bihar|25.24|84.67|154|0
+Wasipur|IN|Amroha, Uttar Pradesh|28.95|78.26|154|0
+Wasni Bzk|IN|Amravati, Maharashtra|21.29|77.57|154|0
+Wastapur|IN|Amravati, Maharashtra|21.36|77.35|154|0
+Wastari|IN|Kalaburagi, Karnataka|16.94|76.58|154|0
+Wasur|IN|Nanded, Maharashtra|18.57|77.41|154|0
+Watad|IN|Ratnagiri, Maharashtra|17.29|73.31|154|0
+Watambre|IN|Solapur, Maharashtra|17.38|75.11|154|0
+Watapora|IN|Bandipora, Jammu and Kashmir|34.42|74.61|154|0
+Watehalli|IN|Hassan, Karnataka|13.03|75.79|154|0
+Watephal|IN|Osmanabad, Maharashtra|18.23|76.06|154|0
+Watephal|IN|Ahmednagar, Maharashtra|19.08|74.80|154|0
+Watergam|IN|Baramulla, Jammu and Kashmir|34.31|74.32|154|0
+Water Works|IN|Ayodhya, Uttar Pradesh|26.78|82.13|154|0
+Watfali|IN|Yavatmal, Maharashtra|20.49|77.87|154|0
+Watgal|IN|Raichur, Karnataka|16.10|76.75|154|0
+Wathoda|IN|Osmanabad, Maharashtra|18.40|76.58|154|0
+Wathoda Naya|IN|Amravati, Maharashtra|21.23|78.00|154|0
+Wathoda Sh|IN|Amravati, Maharashtra|21.00|77.54|154|0
+Wathode|IN|Dhule, Maharashtra|21.27|74.92|154|0
+Wathugundla|IN|Narayanpet, Telangana|16.81|77.56|154|0
+Watia|IN|Barabanki, Uttar Pradesh|27.20|81.21|154|0
+Watijor|IN|Hojai, Assam|26.35|92.70|154|0
+Watipally|IN|Siddipet, Telangana|17.82|78.85|154|0
+Watkhed|IN|Wardha, Maharashtra|20.65|78.49|154|0
+Watkhed|IN|Yavatmal, Maharashtra|20.65|78.15|154|0
+Watlab|IN|Baramulla, Jammu and Kashmir|34.37|74.56|154|0
+Watluj|IN|Pune, Maharashtra|18.46|74.58|154|0
+Watong|IN|Anjaw, Arunachal Pradesh|27.53|96.48|154|0
+Watrana|IN|Chandrapur, Maharashtra|19.66|79.67|154|0
+Wattinagulapalli|IN|Ranga Reddy, Telangana|17.42|78.29|154|0
+Watur|IN|Jalna, Maharashtra|19.68|76.28|154|0
+Waunching|IN|Mon, Nagaland|26.66|94.85|154|0
+Wavad|IN|Nandurbar, Maharashtra|21.35|74.32|154|0
+Wavandhal|IN|Raigad, Maharashtra|18.90|73.32|154|0
+Wavarle|IN|Raigad, Maharashtra|18.90|73.32|154|0
+Wave|IN|Ratnagiri, Maharashtra|17.59|73.66|154|0
+Wavediwali|IN|Raigad, Maharashtra|18.34|73.20|154|0
+Wavghar|IN|Ratnagiri, Maharashtra|17.99|73.31|154|0
+Wavi Harsh|IN|Nashik, Maharashtra|19.89|73.53|154|0
+Wawanje|IN|Raigad, Maharashtra|19.03|73.09|154|0
+Wayil|IN|Ganderbal, Jammu and Kashmir|34.28|74.81|154|0
+Waypur|IN|Dhule, Maharashtra|21.14|74.78|154|0
+Wazar|IN|Parbhani, Maharashtra|19.81|76.55|154|0
+Wazar|IN|Nanded, Maharashtra|18.33|77.40|154|0
+Wazar|IN|Buldhana, Maharashtra|20.35|76.06|154|0
+Wazeedu Nagaram|IN|Mulugu, Telangana|17.86|80.34|154|0
+Wazhiho|IN|Phek, Nagaland|25.67|94.72|154|0
+Wazid Ke Khurd|IN|Barnala, Punjab|30.46|75.57|154|0
+Wazidpur|IN|Patiala, Punjab|30.44|76.13|154|0
+Wazidpur|IN|Jaunpur, Uttar Pradesh|26.15|82.17|154|0
+Wazipur|IN|Gurugram, Haryana|28.42|76.91|154|0
+Wazirabad|IN|Gurugram, Haryana|28.45|77.07|154|0
+Wazirnagar|IN|Sitapur, Uttar Pradesh|27.65|80.48|154|0
+Wazirpur|IN|Kasganj, Uttar Pradesh|27.77|78.69|154|0
+Wazirpur|IN|Patna, Bihar|25.56|85.65|154|0
+Wazitpur|IN|Agra, Uttar Pradesh|27.06|78.22|154|0
+Wazitpur|IN|Patna, Bihar|25.59|85.14|154|0
+Wazur|IN|Parbhani, Maharashtra|19.07|76.84|154|0
+Wedgaon|IN|Chandrapur, Maharashtra|19.54|79.57|154|0
+Wegaon|IN|Yavatmal, Maharashtra|20.10|78.83|154|0
+Wehelpada|IN|Palghar, Maharashtra|19.86|73.12|154|0
+Weikut|IN|East Khasi Hills, Meghalaya|25.25|91.00|154|0
+Wejgaon|IN|Chandrapur, Maharashtra|19.51|79.57|154|0
+Welbeck Estate|IN|The Nilgiris, Tamil Nadu|11.38|76.73|154|0
+Welgurtola|IN|Gadchiroli, Maharashtra|19.51|80.10|154|0
+Wellal|IN|Mancherial, Telangana|18.85|79.58|154|0
+Welturi|IN|Beed, Maharashtra|19.06|75.06|154|0
+Wembly|IN|Idukki, Kerala|9.60|76.89|154|0
+Wer|IN|Nagaur, Rajasthan|23.69|73.60|154|0
+Werkhed|IN|Amravati, Maharashtra|21.07|78.13|154|0
+West Dekorai|IN|Pakke Kessang, Arunachal Pradesh|26.56|92.58|154|0
+West Eleri|IN|Kasaragod, Kerala|12.35|75.33|154|0
+West Gangavaram|IN|Prakasam, Andhra Pradesh|15.83|79.53|154|0
+West Harinagar|IN|Karimganj, Assam|24.55|92.43|154|0
+West Hill Chungam|IN|Kozhikode, Kerala|11.29|75.78|154|0
+West Kadungalloor|IN|Ernakulam, Kerala|10.11|76.32|154|0
+West Kodikulam|IN|Idukki, Kerala|9.94|76.76|154|0
+West Lokaram|IN|Khammam, Telangana|17.24|80.51|154|0
+West Nalkata|IN|Dhalai, Tripura|24.07|91.99|154|0
+West Nemmale|IN|Kodagu, Karnataka|12.03|75.95|154|0
+West Orathai|IN|Karur, Tamil Nadu|11.04|78.03|154|0
+West Pendam|IN|East District, Sikkim|27.22|88.51|154|0
+West Rajapalayam|IN|Salem, Tamil Nadu|11.62|78.43|154|0
+Westsanabandh|IN|Bankura, West Bengal|23.28|86.99|154|0
+West Veerayapalem|IN|Prakasam, Andhra Pradesh|15.92|79.60|154|0
+West Veliyathunad|IN|Ernakulam, Kerala|10.13|76.31|154|0
+WhtI|IN|Dehradun, Uttarakhand|30.48|77.76|154|0
+WhtII|IN|Dehradun, Uttarakhand|30.47|77.78|154|0
+Wighawali|IN|Raigad, Maharashtra|18.28|73.24|154|0
+Willa|IN|Chhatarpur, Madhya Pradesh|24.45|80.48|154|0
+Willong|IN|Senapati, Manipur|25.47|93.97|154|0
+Wing|IN|Satara, Maharashtra|18.16|73.91|154|0
+Wingko|IN|Namsai, Arunachal Pradesh|27.63|95.95|154|0
+Wintong|IN|Changlang, Arunachal Pradesh|27.21|96.12|154|0
+Winzer|IN|Pune, Maharashtra|18.30|73.64|154|0
+Wirwar|IN|Karbi Anglong, Assam|26.21|93.05|154|0
+Wok|IN|South District, Sikkim|27.32|88.61|154|0
+Wokha Village|IN|Wokha, Nagaland|26.11|94.25|154|0
+Wootpalli|IN|Vikarabad, Telangana|17.13|77.84|154|0
+Workanhalli|IN|Yadgir, Karnataka|16.75|77.19|154|0
+Wotte Cheda|IN|East Kameng, Arunachal Pradesh|27.33|93.11|154|0
+Wozhu Old|IN|Wokha, Nagaland|26.39|94.23|154|0
+Wozhuro|IN|Wokha, Nagaland|26.00|94.16|154|0
+Wsaina|IN|Unnao, Uttar Pradesh|26.45|80.54|154|0
+Wussan|IN|Ganderbal, Jammu and Kashmir|34.29|74.84|154|0

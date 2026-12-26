@@ -1,0 +1,2574 @@
+Laa|IN|Upper Subansiri, Arunachal Pradesh|27.51|94.13|154|0
+Laad|IN|Korba, Chhattisgarh|22.38|82.25|154|0
+Laba|IN|Rayagada, Odisha|19.19|83.95|154|0
+Labacpar PT III|IN|Cachar, Assam|24.83|93.02|154|0
+Labadadhara|IN|Panch Mahals, Gujarat|22.52|73.72|154|0
+Laban|IN|Bundi, Rajasthan|25.55|76.23|154|0
+Labana|IN|Shimla, Himachal Pradesh|31.47|77.68|154|0
+Labana|IN|Jaipur, Rajasthan|27.11|75.96|154|0
+Labanchoa|IN|Murshidabad, West Bengal|24.07|88.04|154|0
+Labaniya|IN|Kota, Rajasthan|24.90|76.43|154|0
+Labanyagada|IN|Gajapati, Odisha|18.82|84.32|154|0
+Labara|IN|Srikakulam, Andhra Pradesh|18.75|84.09|154|0
+Labarpur|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Labba|IN|Srikakulam, Andhra Pradesh|18.67|83.95|154|0
+Labbarthi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.53|82.17|154|0
+Labdangguri Gaon|IN|Barpeta, Assam|26.33|91.01|154|0
+Labeda|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Labha|IN|Kondagaon, Chhattisgarh|19.74|81.81|154|0
+Labham|IN|Srikakulam, Andhra Pradesh|18.52|83.80|154|0
+Labhari|IN|Bareilly, Uttar Pradesh|28.31|79.21|154|0
+Labhari|IN|Budaun, Uttar Pradesh|27.85|79.43|154|0
+Labheda|IN|Shivpuri, Madhya Pradesh|25.17|78.15|154|0
+Labhera|IN|Jhansi, Uttar Pradesh|25.73|79.10|154|0
+Labhgaon|IN|Khagaria, Bihar|25.51|86.48|154|0
+Labkani|IN|Deoria, Uttar Pradesh|27.63|83.29|154|0
+Labnapar|IN|Basti, Uttar Pradesh|26.92|82.74|154|0
+Labna Patkhauli|IN|Bihar|25.28|84.44|154|0
+Laboc T E|IN|Cachar, Assam|24.81|93.02|154|0
+Labour Colony|IN|Agra, Uttar Pradesh|27.21|78.05|154|0
+Labrang|IN|Kinnaur, Himachal Pradesh|31.70|78.54|154|0
+Labrawada|IN|Dhar, Madhya Pradesh|22.60|75.30|154|0
+Labri|IN|Sahebganj, Jharkhand|24.89|87.61|154|0
+Labriya|IN|Dhar, Madhya Pradesh|22.86|75.03|154|0
+Lachada|IN|Sundargarh, Odisha|21.78|84.72|154|0
+Lachaguda|IN|Khammam, Telangana|17.33|80.44|154|0
+Lachagudem|IN|Khammam, Telangana|17.14|80.21|154|0
+Lachampur|IN|Adilabad, Telangana|19.70|78.67|154|0
+Lachan|IN|Kamareddy, Telangana|18.45|77.70|154|0
+Lachapet|IN|Siddipet, Telangana|18.17|78.65|154|0
+Lachapet|IN|Kamareddy, Telangana|18.30|78.52|154|0
+Lachayra|IN|Vidisha, Madhya Pradesh|24.20|78.06|154|0
+Lachchhipur|IN|Pratapgarh, Uttar Pradesh|21.52|81.65|154|0
+Lachchipur|IN|Gorakhpur, Uttar Pradesh|26.73|83.59|154|0
+Lachen|IN|North District, Sikkim|27.71|88.55|154|0
+Lachera|IN|Muzaffarnagar, Uttar Pradesh|29.41|77.66|154|0
+Lachhadi|IN|Mahesana, Gujarat|23.61|72.55|154|0
+Lachhanpur|IN|Baloda Bazar, Chhattisgarh|21.50|81.20|154|0
+Lachharas|IN|Chhotaudepur, Gujarat|15.59|73.54|154|0
+Lachharsar|IN|Churu, Rajasthan|28.10|74.36|154|0
+Lachhbar Bajaha|IN|Barabanki, Uttar Pradesh|26.91|81.35|154|0
+Lachhi|IN|Pauri Garhwal, Uttarakhand|29.89|79.03|154|0
+Lachhia|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Lachhi Kaituka|IN|Saran, Bihar|25.93|84.98|154|0
+Lachhipur|IN|East Singhbum, Jharkhand|22.87|86.43|154|0
+Lachhiwala|IN|Dehradun, Uttarakhand|30.17|78.13|154|0
+Lachhmanpur|IN|Bankura, West Bengal|23.45|87.02|154|0
+Lachhnauta|IN|Pashchim Champaran, Bihar|27.24|84.38|154|0
+Lachhuar|IN|Bihar|24.92|86.01|154|0
+Lachhutola|IN|Bhojpur, Bihar|25.66|84.50|154|0
+Lachhwar|IN|Gopalganj, Bihar|26.37|84.34|154|0
+Lachida|IN|Bargarh, Odisha|21.80|83.59|154|0
+Lachigudem|IN|Bhadradri Kothagudem, Telangana|17.79|81.00|154|0
+Lachima|IN|Nalbari, Assam|26.44|91.44|154|0
+Lachipora|IN|Baramulla, Jammu and Kashmir|34.35|74.17|154|0
+Lachipur|IN|Jhargram, West Bengal|22.43|87.32|154|0
+Lachit Nagar|IN|Dibrugarh, Assam|27.18|95.11|154|0
+Lachit Pathar|IN|Hojai, Assam|26.35|92.70|154|0
+Lachman Khunta|IN|Baleshwar, Odisha|21.66|87.00|154|0
+Lachowal|IN|Hoshiarpur, Punjab|31.46|75.48|154|0
+Lachragarh|IN|Simdega, Jharkhand|22.64|84.87|154|0
+Lachru Kalan|IN|Patiala, Punjab|30.15|76.63|154|0
+Lachumpalli|IN|Anantapur, Andhra Pradesh|15.07|77.52|154|0
+Lachung|IN|North District, Sikkim|27.68|88.74|154|0
+Lachura|IN|Bhilwara, Rajasthan|25.61|74.36|154|0
+Lad|IN|Charki Dadri, Haryana|28.51|75.94|154|0
+Lad|IN|Sambalpur, Odisha|21.71|84.37|154|0
+Lada|IN|East Kameng, Arunachal Pradesh|27.57|92.78|154|0
+Lada H.Q|IN|East Kameng, Arunachal Pradesh|27.34|92.46|154|0
+Ladai|IN|Nagpur, Maharashtra|21.19|78.80|154|0
+Ladain|IN|Jhajjar, Haryana|28.68|76.51|154|0
+Ladaj|IN|Chandrapur, Maharashtra|20.59|79.84|154|0
+Ladana|IN|Jaipur, Rajasthan|26.66|75.58|154|0
+Ladana Baba|IN|Kaithal, Haryana|29.80|76.42|154|0
+Ladana Chaku|IN|Kaithal, Haryana|29.80|76.42|154|0
+Ladanendal|IN|Sivaganga, Tamil Nadu|9.81|78.29|154|0
+Ladani|IN|Udaipur, Rajasthan|24.79|74.04|154|0
+Ladanpur|IN|Amroha, Uttar Pradesh|28.95|78.26|154|0
+Ladapuram|IN|Perambalur, Tamil Nadu|11.24|78.74|154|0
+Ladaura Dargah|IN|Samastipur, Bihar|25.86|85.78|154|0
+Ladaura Pakari|IN|Muzaffarpur, Bihar|26.12|85.36|154|0
+Ladavaram|IN|Tiruvannamalai, Tamil Nadu|12.43|79.10|154|0
+Ladavaram|IN|Ranipet, Tamil Nadu|12.85|79.35|154|0
+Ladawa|IN|Nagaur, Rajasthan|26.47|74.06|154|0
+Ladawali|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Ladawra|IN|Jhansi, Uttar Pradesh|25.86|79.13|154|0
+Lad Banjara|IN|Sangrur, Punjab|29.99|75.98|154|0
+Ladbori|IN|Chandrapur, Maharashtra|20.31|79.63|154|0
+Lad Chincholi|IN|Kalaburagi, Karnataka|17.47|76.64|154|0
+Ladda|IN|Bilaspur, Himachal Pradesh|31.50|76.72|154|0
+Ladda Brahmandiha|IN|Bankura, West Bengal|23.02|87.11|154|0
+Laddivadi|IN|Salem, Tamil Nadu|11.44|78.76|154|0
+Laddivadi|IN|Namakkal, Tamil Nadu|11.17|78.17|154|0
+Ladegaon|IN|Sangli, Maharashtra|16.96|74.22|154|0
+Ladegaon|IN|Satara, Maharashtra|17.45|74.33|154|0
+Ladegaon|IN|Washim, Maharashtra|20.63|77.54|154|0
+Ladella|IN|Hanumakonda, Telangana|18.09|79.64|154|0
+Ladewadgaon|IN|Beed, Maharashtra|18.73|76.25|154|0
+Ladgad|IN|Wardha, Maharashtra|20.99|78.48|154|0
+Ladghar|IN|Ratnagiri, Maharashtra|17.76|73.20|154|0
+Ladhagi|IN|Himachal Pradesh|31.44|77.44|154|0
+Ladhai Ke|IN|Moga, Punjab|30.71|75.04|154|0
+Ladha Mundha|IN|Gurdaspur, Punjab|31.71|75.34|154|0
+Ladhana|IN|Sikar, Rajasthan|27.49|75.34|154|0
+Ladhasar|IN|Churu, Rajasthan|28.15|74.63|154|0
+Ladhaua|IN|Aligarh, Uttar Pradesh|27.81|78.27|154|0
+Ladhaula|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Ladhewal|IN|Amritsar, Punjab|31.58|74.72|154|0
+Ladhna|IN|Jamtara, Jharkhand|23.97|86.84|154|0
+Ladhpur|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Ladhra|IN|Jalandhar, Punjab|31.33|75.58|154|0
+Ladhriya|IN|Bikaner, Rajasthan|28.30|74.07|154|0
+Ladhu Khera|IN|Agra, Uttar Pradesh|26.91|77.98|154|0
+Ladhuwala Uttar|IN|Fazilka, Punjab|30.57|74.25|154|0
+Ladhwaya|IN|Gwalior, Madhya Pradesh|25.99|78.23|154|0
+Ladigam|IN|Ganjam, Odisha|19.22|84.83|154|0
+Ladigaon|IN|Fatehpur, Uttar Pradesh|25.93|80.81|154|0
+Ladikabas|IN|Sikar, Rajasthan|27.67|75.98|154|0
+Ladjalgaon|IN|Ahmednagar, Maharashtra|19.12|75.19|154|0
+Ladkhan @ Nayagaon|IN|Bikaner, Rajasthan|27.70|72.73|154|0
+Ladkhed|IN|Yavatmal, Maharashtra|20.35|77.86|154|0
+Ladki|IN|Amravati, Maharashtra|21.25|77.94|154|0
+Ladkui|IN|Sehore, Madhya Pradesh|22.81|77.22|154|0
+Ladlapur|IN|Kalaburagi, Karnataka|16.98|77.04|154|0
+Lad Mugali|IN|Kalaburagi, Karnataka|17.62|76.88|154|0
+Ladnapur|IN|Buldhana, Maharashtra|21.17|76.69|154|0
+Ladnoor|IN|Siddipet, Telangana|16.96|78.65|154|0
+Ladod|IN|Chhotaudepur, Gujarat|15.59|73.57|154|0
+Ladoli|IN|Rudra Prayag, Uttarakhand|30.25|79.09|154|0
+Ladoli|IN|Nagaur, Rajasthan|26.97|74.61|154|0
+Ladoora|IN|Baramulla, Jammu and Kashmir|34.27|74.40|154|0
+Lado Sarai|IN|South, Delhi|28.52|77.18|154|0
+Ladour|IN|Darbhanga, Bihar|25.29|86.32|154|0
+Ladout|IN|Rohtak, Haryana|28.50|76.60|154|0
+Lad Pur|IN|North West, Delhi|28.73|77.01|154|0
+Ladpur|IN|Jhajjar, Haryana|28.60|76.78|154|0
+Lad Pur|IN|Bulandshahr, Uttar Pradesh|28.69|78.00|154|0
+Ladpur|IN|Hathras, Uttar Pradesh|27.56|78.12|154|0
+Ladpur|IN|Mahoba, Uttar Pradesh|25.32|79.71|154|0
+Ladpur|IN|Alwar, Rajasthan|28.55|76.78|154|0
+Ladpur|IN|Sikar, Rajasthan|27.46|75.48|154|0
+Ladpur|IN|Sikar, Rajasthan|27.35|75.36|154|0
+Ladpur|IN|Mahisagar, Gujarat|23.23|73.79|154|0
+Ladpura|IN|Bhilwara, Rajasthan|25.15|75.12|154|0
+Ladradadar|IN|Dindori, Madhya Pradesh|22.34|81.22|154|0
+Ladrawan|IN|Jhajjar, Haryana|28.51|76.87|154|0
+Ladria|IN|Churu, Rajasthan|28.38|75.09|154|0
+Ladsawangi|IN|Aurangabad, Maharashtra|19.88|75.34|154|0
+Ladudi|IN|Junagadh, Gujarat|21.11|70.45|154|0
+Ladugarh|IN|Purnia, Bihar|25.77|87.47|154|0
+Ladunda|IN|Jhunjhunu, Rajasthan|28.45|75.77|154|0
+Laduru|IN|Gajapati, Odisha|19.46|84.33|154|0
+Ladusa|IN|Mandsaur, Madhya Pradesh|23.88|76.20|154|0
+Ladusar|IN|Jhunjhunu, Rajasthan|28.23|75.30|154|0
+Laduwas|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Laduwas|IN|Bhilwara, Rajasthan|25.48|74.34|154|0
+Ladvel|IN|Kheda, Gujarat|15.59|73.50|154|0
+Ladvi|IN|Surat, Gujarat|21.27|72.96|154|0
+Ladwa|IN|Hisar, Haryana|29.11|75.82|154|0
+Lad Wahwapung|IN|East Jaintia Hills, Meghalaya|25.27|92.32|154|0
+Ladwara|IN|Kangra, Himachal Pradesh|32.18|76.22|154|0
+Ladwari|IN|Niwari, Madhya Pradesh|25.26|78.75|154|0
+Lafa|IN|Korba, Chhattisgarh|22.45|82.29|154|0
+Lafakuchi|IN|Baksa, Assam|26.44|91.44|154|0
+Lafda|IN|Shahdol, Madhya Pradesh|23.38|81.56|154|0
+Lafinkhurd|IN|Mahasamund, Chhattisgarh|21.50|81.50|154|0
+Lafra|IN|Mandla, Madhya Pradesh|22.51|80.41|154|0
+Lafran|IN|Hamirpur, Himachal Pradesh|31.69|76.52|154|0
+Lafughati|IN|Shimla, Himachal Pradesh|31.23|77.63|154|0
+Lag|IN|Kangra, Himachal Pradesh|31.85|76.20|154|0
+Lagadapadu|IN|Palnadu, Andhra Pradesh|16.48|80.23|154|0
+Lagam|IN|Ranchi, Jharkhand|23.36|85.87|154|0
+Lagar|IN|Khagaria, Bihar|25.51|86.48|154|0
+Lagarayi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.56|82.20|154|0
+Lagargawan|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Lag Baliana|IN|Kangra, Himachal Pradesh|31.82|76.21|154|0
+Lagda|IN|Purulia, West Bengal|23.37|86.32|154|0
+Lagdaghat|IN|Solan, Himachal Pradesh|30.90|77.10|154|0
+Lag Devi|IN|Hamirpur, Himachal Pradesh|31.76|76.60|154|0
+Lagdha|IN|Vidisha, Madhya Pradesh|23.76|78.19|154|0
+Lagdhar|IN|Mandi, Himachal Pradesh|31.71|76.94|154|0
+Lagdum|IN|Pakur, Jharkhand|24.35|87.70|154|0
+Laget Khera|IN|Rajsamand, Rajasthan|25.96|74.31|154|0
+Laggi Gamlin|IN|West Siang, Arunachal Pradesh|28.60|94.34|154|0
+Laghosa|IN|Birbhum, West Bengal|23.89|87.79|154|0
+Laghul|IN|Nanded, Maharashtra|18.74|77.72|154|0
+Laglesra|IN|Unnao, Uttar Pradesh|26.72|80.47|154|0
+Laglud|IN|Nanded, Maharashtra|19.16|77.84|154|0
+Lagma|IN|Munger, Bihar|25.37|86.47|154|0
+Lagma|IN|Bhagalpur, Bihar|24.92|84.21|154|0
+Lagma Azamgarh|IN|Sitamarhi, Bihar|26.42|85.57|154|0
+Lagma Deorhi|IN|Saharsa, Bihar|25.88|86.59|154|0
+Lagmanwin|IN|Hamirpur, Himachal Pradesh|31.62|76.67|154|0
+LAGMA Rambhadrapur|IN|Darbhanga, Bihar|26.34|85.58|154|0
+Lagouti|IN|Kullu, Himachal Pradesh|31.43|77.69|154|0
+Lagra|IN|Mungeli, Chhattisgarh|22.19|81.55|154|0
+Lagroo Abrol|IN|Kangra, Himachal Pradesh|31.83|76.28|154|0
+Laguaborah|IN|Dhemaji, Assam|27.30|94.41|154|0
+La Gudalur|IN|Kallakurichi, Tamil Nadu|11.80|79.12|154|0
+Lagunaha|IN|Pashchim Champaran, Bihar|27.02|84.23|154|0
+Lagunia|IN|Samastipur, Bihar|25.86|85.78|154|0
+Lagunia Raghukanth|IN|Samastipur, Bihar|25.86|85.78|154|0
+Lagunia Surya Kanth|IN|Samastipur, Bihar|25.86|85.78|154|0
+Laha|IN|Ambala, Haryana|30.69|76.86|154|0
+Laha|IN|Birbhum, West Bengal|24.11|87.86|154|0
+Lahabari|IN|Kheri, Uttar Pradesh|28.06|81.12|154|0
+Lahadpur|IN|East Nimar, Madhya Pradesh|22.15|76.81|154|0
+Lahai|IN|Pathanamthitta, Kerala|9.37|76.91|154|0
+Lahan|IN|Nanded, Maharashtra|19.28|77.46|154|0
+Lahan Arvi|IN|Wardha, Maharashtra|21.20|78.15|154|0
+Lahanda|IN|Bargarh, Odisha|21.41|83.85|154|0
+Lahanda|IN|Sundargarh, Odisha|22.28|84.92|154|0
+Lahangar|IN|Mahasamund, Chhattisgarh|21.50|81.50|154|0
+Lahang Dumaria|IN|Bhojpur, Bihar|25.61|84.50|154|0
+Lahangpur|IN|Mirzapur, Uttar Pradesh|25.05|82.44|154|0
+Lahan shahada|IN|Nandurbar, Maharashtra|21.46|74.30|154|0
+Lahar|IN|Hamirpur, Himachal Pradesh|31.65|76.55|154|0
+Lahara|IN|Siddharth Nagar, Uttar Pradesh|27.07|82.96|154|0
+Lahargawan|IN|Panna, Madhya Pradesh|24.31|80.40|154|0
+Lahar Gird|IN|Jhansi, Uttar Pradesh|25.47|78.52|154|0
+Lahar Haveli|IN|Datia, Madhya Pradesh|25.82|78.87|154|0
+Lahari|IN|Kathua, Jammu and Kashmir|32.02|74.97|154|0
+Laharijan|IN|Karbi Anglong, Assam|26.02|93.77|154|0
+Laharnia|IN|Supaul, Bihar|26.13|86.89|154|0
+Laharpur|IN|Yamunanagar, Haryana|30.38|76.78|154|0
+Laharpur East|IN|Sitapur, Uttar Pradesh|27.78|80.91|154|0
+Lahasa|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Lahasani|IN|Ballia, Uttar Pradesh|26.00|83.85|154|0
+Lahat|IN|Kangra, Himachal Pradesh|31.96|76.52|154|0
+Lahathua|IN|Gaya, Bihar|24.46|85.14|154|0
+Lahati|IN|Godda, Jharkhand|24.94|87.35|154|0
+Lahatta|IN|Darbhanga, Bihar|26.24|86.18|154|0
+Lahaura|IN|Mirzapur, Uttar Pradesh|24.99|82.76|154|0
+Lahauta|IN|Sultanpur, Uttar Pradesh|26.14|82.56|154|0
+Lahauta Ghatwari|IN|Munger, Bihar|25.37|86.47|154|0
+Lahavit|IN|Nashik, Maharashtra|20.00|73.79|154|0
+Lahchura|IN|Jalaun, Uttar Pradesh|26.09|79.25|154|0
+Lahe|IN|Maharashtra|19.55|73.37|154|0
+Lahegaon|IN|Amravati, Maharashtra|21.21|77.96|154|0
+Laheji|IN|Siwan, Bihar|26.09|84.46|154|0
+Laheri|IN|Gadchiroli, Maharashtra|19.39|80.29|154|0
+Lahi|IN|Barabanki, Uttar Pradesh|26.93|81.19|154|0
+Lahi Faridpur|IN|Budaun, Uttar Pradesh|28.12|79.15|154|0
+Lahilpar|IN|Deoria, Uttar Pradesh|25.63|84.71|154|0
+Lahinggaon|IN|Jorhat, Assam|26.71|94.40|154|0
+Lahiri Pur|IN|24 Paraganas South, West Bengal|22.11|88.91|154|0
+Lahkarpara|IN|Nalbari, Assam|26.12|94.12|154|0
+Lahladpur|IN|Saran, Bihar|25.78|84.73|154|0
+Lahlahe|IN|Palamu, Jharkhand|23.98|84.22|154|0
+Lahli|IN|Rohtak, Haryana|28.45|76.38|154|0
+Lahod|IN|Baloda Bazar, Chhattisgarh|21.50|81.20|154|0
+Laholial|IN|Lakhimpur, Assam|27.01|93.92|154|0
+Lahorijan|IN|Biswanath, Assam|26.71|93.17|154|0
+Lahowal|IN|Jorhat, Assam|26.53|94.28|154|0
+Lahpatra|IN|Surguja, Chhattisgarh|23.04|83.09|154|0
+Lahra|IN|Chamba, Himachal Pradesh|32.78|76.09|154|0
+Lahra|IN|Farrukhabad, Uttar Pradesh|27.55|79.34|154|0
+Lahra|IN|Agra, Uttar Pradesh|26.98|78.21|154|0
+Lahrabad|IN|Bhojpur, Bihar|25.33|84.39|154|0
+Lahrapur|IN|Auraiya, Uttar Pradesh|26.65|79.70|154|0
+Lahri Gujran|IN|Pathankot, Punjab|32.19|75.49|154|0
+Lahritiwaridih|IN|Bhojpur, Bihar|25.31|84.41|154|0
+Lahroli|IN|Bhind, Madhya Pradesh|26.46|78.95|154|0
+Lahrra|IN|Morena, Madhya Pradesh|26.24|77.62|154|0
+Lahsar|IN|Jabalpur, Madhya Pradesh|23.27|80.29|154|0
+Lahsari|IN|Gorakhpur, Uttar Pradesh|26.70|83.40|154|0
+Lahsoda|IN|Sawai Madhopur, Rajasthan|25.83|76.33|154|0
+Lahsuna|IN|Patna, Bihar|25.99|85.12|154|0
+Lahsunpath|IN|Balrampur, Chhattisgarh|23.41|83.75|154|0
+Lahthan|IN|Bhojpur, Bihar|25.37|84.33|154|0
+Lahuar|IN|Nalanda, Bihar|25.04|85.44|154|0
+Lahur|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Lahureta|IN|Banda, Uttar Pradesh|25.15|80.41|154|0
+Lahuri|IN|Beed, Maharashtra|18.78|76.02|154|0
+Lahwar|IN|Darbhanga, Bihar|25.91|86.30|154|0
+Lai|IN|Lakhisarai, Bihar|25.16|86.20|154|0
+Lai Budwa|IN|Balrampur, Uttar Pradesh|27.44|82.72|154|0
+Laiching Khongsang|IN|Tengnoupal, Manipur|24.47|94.04|154|0
+Laidaguma|IN|Sambalpur, Odisha|21.74|84.44|154|0
+Laigi|IN|Upper Subansiri, Arunachal Pradesh|27.50|94.22|154|0
+Laigura|IN|Sambalpur, Odisha|21.83|84.43|154|0
+Laii|IN|Senapati, Manipur|25.50|94.39|154|0
+Laijhapi|IN|Barwani, Madhya Pradesh|22.01|74.66|154|0
+Laika|IN|Tinsukia, Assam|27.56|95.32|154|0
+Laikera|IN|Sundargarh, Odisha|22.21|83.77|154|0
+Laikoiching|IN|Kangpokpi, Manipur|24.84|94.08|154|0
+Laila|IN|Dakshina Kannada, Karnataka|12.99|75.29|154|0
+Lailapur|IN|Cachar, Assam|24.69|92.85|154|0
+Lailcherra|IN|Cachar, Assam|24.83|92.78|154|0
+Lailon|IN|Shimla, Himachal Pradesh|31.47|77.75|154|0
+Lailong|IN|Churachandpur, Manipur|24.67|93.95|154|0
+Lailor|IN|West Singhbhum, Jharkhand|22.32|85.16|154|0
+Lailuri|IN|Nagaon, Assam|26.35|92.69|154|0
+Laimekuri|IN|Dhemaji, Assam|27.83|95.22|154|0
+Laimoya|IN|East Kameng, Arunachal Pradesh|27.24|93.53|154|0
+Laimura|IN|Deogarh, Odisha|21.70|84.67|154|0
+Lainagaon|IN|Tinsukia, Assam|27.48|95.35|154|0
+Laing|IN|Sundargarh, Odisha|22.24|84.65|154|0
+Lainga|IN|Korba, Chhattisgarh|22.76|82.26|154|0
+Laing Colony|IN|Sundargarh, Odisha|22.27|84.63|154|0
+Laiphal|IN|Jhalawar, Rajasthan|24.72|76.26|154|0
+Laiphrakom|IN|Imphal West, Manipur|24.75|93.89|154|0
+Laiphrok Maring|IN|Imphal East, Manipur|24.74|94.00|154|0
+Laipuli|IN|Tinsukia, Assam|27.49|95.25|154|0
+Lairabokhong|IN|Thoubal, Manipur|24.70|93.92|154|0
+Lairen Sajik|IN|Imphal West, Manipur|24.85|93.82|154|0
+Lairouching|IN|Senapati, Manipur|25.39|94.09|154|0
+Laisang|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Laisang Bagan|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Laisawral|IN|Lunglei, Mizoram|23.26|92.48|154|0
+Laitara|IN|Kalahandi, Odisha|20.15|83.21|154|0
+Laitphlang|IN|West Jaintia Hills, Meghalaya|25.50|91.42|154|0
+Laiyala|IN|Jamnagar, Gujarat|22.51|70.49|154|0
+Lajai|IN|Morbi, Gujarat|23.08|70.40|154|0
+Lajjakigarhi|IN|Dholpur, Rajasthan|26.81|77.70|154|0
+Lakadbari|IN|Navsari, Gujarat|20.63|73.26|154|0
+Lakadiya|IN|Bhavnagar, Gujarat|21.46|72.07|154|0
+Lakadjawalga|IN|Latur, Maharashtra|18.83|74.38|154|0
+Lakadkot|IN|Nandurbar, Maharashtra|21.70|74.49|154|0
+Lakadwas|IN|Udaipur, Rajasthan|24.55|73.81|154|0
+Lakamapur|IN|Koppal, Karnataka|15.37|76.04|154|0
+Lakarbank|IN|Dumka, Jharkhand|24.51|87.15|154|0
+Lakarhat|IN|Amroha, Uttar Pradesh|29.06|78.63|154|0
+Lakari|IN|Siwan, Bihar|26.22|84.36|154|0
+Lakarka|IN|Dhanbad, Jharkhand|23.78|86.30|154|0
+Lakarmara|IN|Godda, Jharkhand|24.60|87.02|154|0
+Lakauda|IN|Sidhi, Madhya Pradesh|24.45|81.84|154|0
+Lakcherla|IN|Vikarabad, Telangana|17.06|77.72|154|0
+Lakdaram|IN|Sangareddy, Telangana|17.59|78.20|154|0
+Lakdi Poyada|IN|Mahisagar, Gujarat|23.10|73.42|154|0
+Lakdya Hanuman|IN|Dhule, Maharashtra|21.39|75.04|154|0
+Lakh|IN|Kannauj, Uttar Pradesh|26.95|79.65|154|0
+Lakh|IN|Ahmednagar, Maharashtra|19.51|74.68|154|0
+Lakh|IN|Hingoli, Maharashtra|19.64|77.14|154|0
+Lakha|IN|Ludhiana, Punjab|30.64|75.45|154|0
+Lakhabaval|IN|Jamnagar, Gujarat|22.41|69.99|154|0
+Lakhadkot|IN|Chandrapur, Maharashtra|19.68|79.34|154|0
+Lakhagadh|IN|Kachchh, Gujarat|23.57|70.93|154|0
+Lakha Guda|IN|Rajsamand, Rajasthan|25.63|73.92|154|0
+Lakhaha|IN|Kheri, Uttar Pradesh|27.91|80.61|154|0
+Lakhahakam|IN|Ganganagar, Rajasthan|29.58|73.33|154|0
+Lakhai Kalan|IN|Bahraich, Uttar Pradesh|27.85|81.52|154|0
+Lakhaipur|IN|Gaya, Bihar|24.62|84.94|154|0
+Lakhaiy|IN|Jamui, Bihar|24.97|86.34|154|0
+Lakhalgaon|IN|Nashik, Maharashtra|20.01|73.81|154|0
+Lakhali|IN|Tapi, Gujarat|21.05|73.38|154|0
+Lakhali|IN|Janjgir-champa, Chhattisgarh|21.91|82.77|154|0
+Lakhamandal|IN|Dehradun, Uttarakhand|30.73|78.07|154|0
+Lakhamapur|IN|Nanded, Maharashtra|19.87|77.94|154|0
+Lakhamapur|IN|Bagalkot, Karnataka|15.91|75.68|154|0
+Lakhamara|IN|Bargarh, Odisha|21.09|83.02|154|0
+Lakhamei|IN|Senapati, Manipur|25.39|94.30|154|0
+Lakhampur|IN|Chandrapur, Maharashtra|19.98|79.27|154|0
+Lakhana|IN|Jaipur, Rajasthan|26.73|75.77|154|0
+Lakhana|IN|Nuapada, Odisha|20.73|82.65|154|0
+Lakhana|IN|Patna, Bihar|25.37|85.37|154|0
+Lakhanabari|IN|Lakhimpur, Assam|27.12|93.93|154|0
+Lakhanahat|IN|Basti, Uttar Pradesh|26.73|82.68|154|0
+Lakhananath Road|IN|Baleshwar, Odisha|21.84|87.22|154|0
+Lakhanapur|IN|Belagavi, Karnataka|16.46|74.43|154|0
+Lakhanapuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.75|83.55|154|0
+Lakhanasahi|IN|Mayurbhanj, Odisha|21.81|86.62|154|0
+Lakhanayakankoppa|IN|Belagavi, Karnataka|15.88|75.33|154|0
+Lakhandih|IN|Ambedkar Nagar, Uttar Pradesh|26.42|82.93|154|0
+Lakhandihara|IN|Buxar, Bihar|25.55|84.18|154|0
+Lakhangaon|IN|Pune, Maharashtra|18.97|74.02|154|0
+Lakhangaon|IN|Osmanabad, Maharashtra|18.46|75.66|154|0
+Lakhangaon|IN|Barwani, Madhya Pradesh|22.07|75.25|154|0
+Lakhanguwan|IN|Chhatarpur, Madhya Pradesh|24.91|79.59|154|0
+Lakhani|IN|Bageshwar, Uttarakhand|29.78|79.60|154|0
+Lakhani|IN|Sikar, Rajasthan|27.38|75.52|154|0
+Lakhani|IN|Aurangabad, Maharashtra|20.08|75.01|154|0
+Lakhani|IN|Vaishali, Bihar|25.69|85.31|154|0
+Lakhania|IN|Kachchh, Gujarat|23.33|68.97|154|0
+Lakhani Mubarakpur|IN|Mau, Uttar Pradesh|25.29|83.08|154|0
+Lakhanipur|IN|Arwal, Bihar|25.23|84.67|154|0
+Lakhanka|IN|Bhavnagar, Gujarat|21.52|72.25|154|0
+Lakhanka|IN|Botad, Gujarat|21.96|71.66|154|0
+Lakhan Kalan|IN|Gurdaspur, Punjab|31.99|75.20|154|0
+Lakhan Kalan|IN|Kapurthala, Punjab|31.38|75.33|154|0
+Lakhan Ke Padde|IN|Kapurthala, Punjab|31.43|75.25|154|0
+Lakhanmau|IN|Mainpuri, Uttar Pradesh|24.56|79.55|154|0
+Lakhanpal|IN|Gurdaspur, Punjab|32.04|75.47|154|0
+Lakhanpal|IN|Jalandhar, Punjab|31.18|75.73|154|0
+Lakhanpar|IN|Patna, Bihar|25.23|85.25|154|0
+Lakhanpatti|IN|Begusarai, Bihar|25.42|86.13|154|0
+Lakhanpor|IN|Surat, Gujarat|21.08|72.99|154|0
+Lakhanpur|IN|Bilaspur, Himachal Pradesh|31.33|76.76|154|0
+Lakhanpur|IN|Farrukhabad, Uttar Pradesh|27.55|79.34|154|0
+Lakhanpur|IN|Banda, Uttar Pradesh|25.56|80.99|154|0
+Lakhanpur|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Lakhanpur|IN|Ambedkar Nagar, Uttar Pradesh|26.45|82.78|154|0
+Lakhanpur|IN|Budaun, Uttar Pradesh|28.03|79.18|154|0
+Lakhanpur|IN|Bharatpur, Rajasthan|27.11|77.31|154|0
+Lakhanpur|IN|Bharatpur, Rajasthan|26.98|77.18|154|0
+Lakhanpur|IN|Sawai Madhopur, Rajasthan|26.31|76.19|154|0
+Lakhanpur|IN|Dohad, Gujarat|23.15|74.09|154|0
+Lakhanpur|IN|Kanker, Chhattisgarh|20.03|81.62|154|0
+Lakhanpur|IN|Purulia, West Bengal|23.34|86.58|154|0
+Lakhanpur|IN|Bargarh, Odisha|21.64|83.52|154|0
+Lakhanpur|IN|Munger, Bihar|24.58|84.95|154|0
+Lakhanpur|IN|Dumka, Jharkhand|24.56|87.25|154|0
+Lakhanpur|IN|Pashchim Champaran, Bihar|26.98|84.44|154|0
+Lakhanpur|IN|Muzaffarpur, Bihar|25.56|85.97|154|0
+Lakhanpur|IN|Begusarai, Bihar|25.42|86.13|154|0
+Lakhanpura|IN|Patna, Bihar|25.44|85.39|154|0
+Lakhanvaas|IN|Rajgarh, Madhya Pradesh|23.80|77.17|154|0
+Lakhanwada|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Lakhanwah|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Lakhanwas|IN|Guna, Madhya Pradesh|24.15|77.10|154|0
+Lakhapadar|IN|Amreli, Gujarat|21.30|71.28|154|0
+Lakhapar|IN|Kachchh, Gujarat|23.20|70.06|154|0
+Lakhapar|IN|Kachchh, Gujarat|22.94|69.73|154|0
+Lakhapar|IN|Kachchh, Gujarat|23.70|68.95|154|0
+Lakhapur|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Lakhapur|IN|Nandurbar, Maharashtra|21.66|74.32|154|0
+Lakhapuri|IN|Kondagaon, Chhattisgarh|20.26|81.15|154|0
+Lakhari|IN|Shivpuri, Madhya Pradesh|24.85|78.01|154|0
+Lakhatigaon|IN|Pithoragarh, Uttarakhand|29.76|80.20|154|0
+Lakhau|IN|Churu, Rajasthan|28.36|75.09|154|0
+Lakhaura|IN|Mainpuri, Uttar Pradesh|27.12|78.46|154|0
+Lakhaura|IN|Anuppur, Madhya Pradesh|22.99|81.50|154|0
+Lakhaura|IN|Purbi Champaran, Bihar|26.84|85.01|154|0
+Lakhauri|IN|Ayodhya, Uttar Pradesh|26.77|81.97|154|0
+Lakhauri Jalalpur|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Lakhavad Moti|IN|Rajkot, Gujarat|22.27|71.32|154|0
+LakhavadNani|IN|Rajkot, Gujarat|22.16|71.10|154|0
+Lakhawadi|IN|Navsari, Gujarat|20.79|73.26|154|0
+Lakhawali|IN|Udaipur, Rajasthan|24.67|73.69|154|0
+Lakhawar|IN|Jehanabad, Bihar|25.17|85.10|154|0
+Lakhegaon|IN|Aurangabad, Maharashtra|19.67|75.38|154|0
+Lakhegaon|IN|Gondia, Maharashtra|21.35|79.93|154|0
+Lakheni|IN|Botad, Gujarat|22.05|71.80|154|0
+Lakhepura|IN|Dholpur, Rajasthan|26.68|77.69|154|0
+Lakhewadi|IN|Pune, Maharashtra|17.95|74.99|154|0
+Lakhewali|IN|Sri Muktsar Sahib, Punjab|30.47|74.52|154|0
+Lakhi|IN|Medinipur East, West Bengal|21.99|87.82|154|0
+Lakhibari|IN|Medinipur West, West Bengal|22.24|87.67|154|0
+Lakhibari|IN|Jorhat, Assam|26.71|94.40|154|0
+Lakhibari Tiniali|IN|Golaghat, Assam|26.11|92.14|154|0
+Lakhibazar|IN|Karimganj, Assam|24.87|92.35|154|0
+Lakhichak|IN|Medinipur West, West Bengal|22.35|87.23|154|0
+Lakhigam|IN|Bharuch, Gujarat|21.69|72.55|154|0
+Lakhiganj Bazar|IN|Kokrajhar, Assam|26.30|90.23|154|0
+Lakhi Jehangir|IN|Yavatmal, Maharashtra|19.90|77.55|154|0
+Lakhikundi|IN|Dumka, Jharkhand|24.24|87.26|154|0
+Lakhima|IN|Maharajganj, Uttar Pradesh|26.88|83.55|154|0
+Lakhimari|IN|Dhubri, Assam|26.10|89.81|154|0
+Lakhimi Jan|IN|Sivasagar, Assam|26.99|94.63|154|0
+Lakhimpur|IN|Udalguri, Assam|26.57|91.98|154|0
+Lakhinagar T E|IN|Hailakandi, Assam|24.65|92.57|154|0
+Lakhipathar|IN|Dhemaji, Assam|27.60|94.76|154|0
+Lakhipather|IN|Tinsukia, Assam|27.39|95.63|154|0
+Lakhipur|IN|Sahebganj, Jharkhand|24.82|87.67|154|0
+Lakhipur Kapsa|IN|Pratapgarh, Uttar Pradesh|21.45|81.55|154|0
+Lakhirbond PT II|IN|Hailakandi, Assam|24.68|92.56|154|0
+Lakhiyarvira|IN|Kachchh, Gujarat|23.38|69.34|154|0
+Lakh Khind|IN|Yavatmal, Maharashtra|20.31|77.77|154|0
+Lakhlan|IN|Churu, Rajasthan|28.67|75.30|154|0
+Lakhmapur|IN|Hardoi, Uttar Pradesh|27.49|79.89|154|0
+Lakhmari|IN|Kurukshetra, Haryana|30.08|76.99|154|0
+Lakhminia Bazar|IN|Begusarai, Bihar|25.42|86.13|154|0
+Lakhmipur|IN|Ambedkar Nagar, Uttar Pradesh|26.24|83.06|154|0
+Lakhmipur|IN|Vaishali, Bihar|25.67|85.41|154|0
+Lakhmir Wala|IN|Mansa, Punjab|29.86|75.39|154|0
+Lakhna|IN|Tarn Taran, Punjab|31.25|74.57|154|0
+Lakhnaula|IN|Gurugram, Haryana|28.41|76.99|154|0
+Lakhnaur|IN|Mau, Uttar Pradesh|26.11|83.71|154|0
+Lakhnaur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Lakhnaur|IN|Saharanpur, Uttar Pradesh|29.90|77.60|154|0
+Lakhnaura|IN|Ambala, Haryana|30.69|76.86|154|0
+Lakhnauti|IN|Prayagraj, Uttar Pradesh|25.24|81.87|154|0
+Lakhnauti|IN|Saharanpur, Uttar Pradesh|29.79|77.21|154|0
+Lakhni|IN|Damoh, Madhya Pradesh|23.70|79.65|154|0
+Lakhnipatti|IN|Ambedkar Nagar, Uttar Pradesh|26.42|82.89|154|0
+Lakhnoo|IN|Bilaspur, Himachal Pradesh|31.23|76.61|154|0
+Lakhnoudih|IN|Banka, Bihar|25.65|86.92|154|0
+Lakhnour|IN|Madhubani, Bihar|26.40|86.16|154|0
+Lakhnu|IN|Hathras, Uttar Pradesh|27.53|78.12|154|0
+Lakho|IN|Begusarai, Bihar|25.42|86.13|154|0
+Lakho Ke Behram|IN|Firozepur, Punjab|30.84|74.40|154|0
+Lakhola|IN|Bhilwara, Rajasthan|25.17|74.30|154|0
+Lakholi|IN|Rajnandgaon, Chhattisgarh|21.09|81.05|154|0
+Lakholi|IN|Raipur, Chhattisgarh|21.50|81.20|154|0
+Lakhond|IN|Kachchh, Gujarat|23.26|69.78|154|0
+Lakhoni|IN|Rajgarh, Madhya Pradesh|24.14|76.39|154|0
+Lakhoni Megwalon Ki Dhani|IN|Barmer, Rajasthan|25.53|71.72|154|0
+Lakhopur|IN|Nalbari, Assam|26.22|91.17|154|0
+Lakhora|IN|Nizamabad, Telangana|18.80|78.35|154|0
+Lakhori|IN|Bhandara, Maharashtra|21.09|79.85|154|0
+Lakhoria|IN|Deoghar, Jharkhand|24.37|86.81|154|0
+Lakhowjaan Tiniali|IN|Golaghat, Assam|26.64|93.60|154|0
+Lakhpat|IN|Kachchh, Gujarat|23.81|68.77|154|0
+Lakhperaganj|IN|Kheri, Uttar Pradesh|27.94|80.89|154|0
+Lakhpur|IN|Kapurthala, Punjab|31.22|75.77|154|0
+Lakhpur|IN|Shahid Bhagat Singh Nagar, Punjab|31.15|75.96|154|0
+Lakhpuri|IN|Akola, Maharashtra|20.84|77.36|154|0
+Lakhra|IN|Purulia, West Bengal|23.15|86.71|154|0
+Lakhram|IN|Bilaspur, Chhattisgarh|22.24|82.20|154|0
+Lakh Rayachi|IN|Yavatmal, Maharashtra|20.11|77.71|154|0
+Lakhri|IN|Kathua, Jammu and Kashmir|32.64|75.39|154|0
+Lakhroni|IN|Damoh, Madhya Pradesh|23.92|79.21|154|0
+Lakh Sanija|IN|Kota, Rajasthan|25.45|76.20|154|0
+Lakhtar|IN|Jamnagar, Gujarat|22.63|70.38|154|0
+Lakhu|IN|Jhunjhunu, Rajasthan|28.21|75.69|154|0
+Lakhuapakar|IN|Gorakhpur, Uttar Pradesh|26.70|83.38|154|0
+Lakhuli|IN|Vidisha, Madhya Pradesh|23.49|78.10|154|0
+Lakhun|IN|Kheri, Uttar Pradesh|27.82|81.11|154|0
+Lakhurani|IN|Agra, Uttar Pradesh|27.03|78.08|154|0
+Lakhuria|IN|Purba Bardhaman, West Bengal|23.55|87.82|154|0
+Lakhusar|IN|Bikaner, Rajasthan|28.33|73.19|154|0
+Lakhuwabehar|IN|Sitapur, Uttar Pradesh|27.58|80.58|154|0
+Lakhuwal|IN|Amritsar, Punjab|31.56|75.29|154|0
+Lakhuwala|IN|Bijnor, Uttar Pradesh|29.39|78.30|154|0
+Lakhvad|IN|Mahesana, Gujarat|23.59|72.42|154|0
+Lakhwar|IN|Dehradun, Uttarakhand|30.70|77.87|154|0
+Lakhwara|IN|Barmer, Rajasthan|25.48|71.07|154|0
+Laki|IN|Saiha, Mizoram|22.15|93.01|154|0
+Lakkaguda|IN|Vizianagaram, Andhra Pradesh|18.98|83.64|154|0
+Lakkakanagal|IN|Alwar, Rajasthan|27.78|76.29|154|0
+Lakkalkatti|IN|Gadag, Karnataka|15.77|75.90|154|0
+Lakkamanaickenpatti|IN|Tiruppur, Tamil Nadu|10.87|77.64|154|0
+Lakkamdinni|IN|Raichur, Karnataka|16.23|76.95|154|0
+Lakkammanahalli|IN|Chikkamagaluru, Karnataka|13.38|75.91|154|0
+Lakkanapalle|IN|Chittoor, Andhra Pradesh|13.21|78.75|154|0
+Lakkapuram|IN|Erode, Tamil Nadu|11.31|77.75|154|0
+Lakkarajugarlapadu|IN|Guntur, Andhra Pradesh|16.34|80.17|154|0
+Lakkaram|IN|Adilabad, Telangana|19.38|78.80|154|0
+Lakkarda|IN|Sawai Madhopur, Rajasthan|26.06|76.50|154|0
+Lakkarwala|IN|Sri Muktsar Sahib, Punjab|30.19|74.51|154|0
+Lakkattoor|IN|Kottayam, Kerala|9.62|76.64|154|0
+Lakkavaram|IN|Suryapet, Telangana|16.87|79.85|154|0
+Lakkavaram|IN|Prakasam, Andhra Pradesh|15.70|79.79|154|0
+Lakkavaram|IN|Alluri Sitharama Raju, Andhra Pradesh|17.74|81.51|154|0
+Lakkavarapupeta|IN|Alluri Sitharama Raju, Andhra Pradesh|17.80|82.25|154|0
+Lakkenahalli|IN|Ramanagara, Karnataka|13.06|77.30|154|0
+Lakkenahalli|IN|Tumakuru, Karnataka|13.32|76.98|154|0
+Lakkepur|IN|Peddapalli, Telangana|18.63|79.64|154|0
+Lakkha Baundi|IN|Bahraich, Uttar Pradesh|27.56|81.49|154|0
+Lakkharampur|IN|Bahraich, Uttar Pradesh|27.58|81.60|154|0
+Lakkidam|IN|Vizianagaram, Andhra Pradesh|18.13|83.29|154|0
+Lakkidi|IN|Wayanad, Kerala|11.54|76.05|154|0
+Lakkihally|IN|Chitradurga, Karnataka|13.93|76.45|154|0
+Lakkinaickenpatti|IN|Tirupathur, Tamil Nadu|12.46|78.50|154|0
+Lakkinayakkanpatti|IN|Kallakurichi, Tamil Nadu|11.99|78.88|154|0
+Lakkivalasa|IN|Srikakulam, Andhra Pradesh|18.58|83.89|154|0
+Lakkojanahalli|IN|Ramanagara, Karnataka|12.64|77.28|154|0
+Lakkonda|IN|Alluri Sitharama Raju, Andhra Pradesh|17.39|81.91|154|0
+Lakkondanahalli|IN|Bengaluru Rural, Karnataka|13.12|77.77|154|0
+Lakkundi|IN|Belagavi, Karnataka|15.86|74.76|154|0
+Lakkupuram|IN|Srikakulam, Andhra Pradesh|18.52|83.80|154|0
+Lakkur|IN|Bengaluru Rural, Karnataka|13.24|77.24|154|0
+Lakkur|IN|Kolar, Karnataka|13.00|77.94|154|0
+Lakkur|IN|Hassan, Karnataka|12.59|76.16|154|0
+Lakkur|IN|Cuddalore, Tamil Nadu|11.47|79.01|154|0
+Laklapathar|IN|Tinsukia, Assam|27.38|95.89|154|0
+Laknavaram|IN|Mulugu, Telangana|18.19|80.15|154|0
+Laknepalli|IN|Warangal, Telangana|17.94|79.83|154|0
+Lakrakhanda|IN|Bokaro, Jharkhand|23.64|86.12|154|0
+Lakri|IN|Saraikela Kharsawan, Jharkhand|22.96|86.05|154|0
+Lakri Dargah|IN|Gopalganj, Bihar|26.37|84.34|154|0
+Lakri Fazalpur|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Lakroda|IN|Gandhinagar, Gujarat|23.44|72.79|154|0
+Lakshagrih|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Lakshipur|IN|Dinajpur Uttar, West Bengal|26.31|88.28|154|0
+Lakshmampalli|IN|Anantapur, Andhra Pradesh|14.57|77.74|154|0
+Lakshmampalli|IN|Anantapur, Andhra Pradesh|14.28|77.14|154|0
+Lakshmanchak|IN|Medinipur East, West Bengal|21.83|87.92|154|0
+Lakshmaneswaram|IN|West Godavari, Andhra Pradesh|16.40|81.69|154|0
+Lakshmanpur|IN|Howrah, West Bengal|22.63|88.27|154|0
+Lakshmanpur|IN|Hooghly, West Bengal|22.74|88.06|154|0
+Lakshmanpur|IN|Medinipur West, West Bengal|22.73|87.68|154|0
+Lakshmapuram|IN|Dharmapuri, Tamil Nadu|11.91|78.36|154|0
+Lakshmeshwar Court|IN|Gadag, Karnataka|15.13|75.47|154|0
+Lakshmi Coil|IN|Idukki, Kerala|9.59|77.02|154|0
+Lakshmi Janardanpur|IN|24 Paraganas South, West Bengal|21.86|88.43|154|0
+Lakshmikantapara|IN|Jalpaiguri, West Bengal|26.70|88.93|154|0
+Lakshmikantapur|IN|24 Paraganas South, West Bengal|22.11|88.32|154|0
+Lakshmikisan Farm|IN|Nizamabad, Telangana|18.79|77.98|154|0
+Lakshmimanagaram|IN|Tuticorin, Tamil Nadu|8.50|78.12|154|0
+Lakshminagar|IN|Nanded, Maharashtra|19.21|77.38|154|0
+Lakshminaickenpalayam|IN|Coimbatore, Tamil Nadu|10.93|77.15|154|0
+Lakshminaiduvalasa|IN|Parvathipuram Manyam, Andhra Pradesh|18.89|83.42|154|0
+Lakshminarasapuram|IN|Prakasam, Andhra Pradesh|15.07|79.48|154|0
+Lakshminarasapuram|IN|Kakinada, Andhra Pradesh|16.95|81.98|154|0
+Lakshminarasimhapuram|IN|Krishna, Andhra Pradesh|16.57|81.08|154|0
+Lakshminarayanapuram|IN|West Godavari, Andhra Pradesh|16.60|81.59|154|0
+Lakshminarayanapuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.77|83.34|154|0
+Lakshminarayanapuram|IN|Cuddalore, Tamil Nadu|11.79|79.56|154|0
+Lakshmi Narayan Pur|IN|Birbhum, West Bengal|23.86|87.33|154|0
+Lakshminathpur|IN|Murshidabad, West Bengal|23.94|87.62|154|0
+Lakshminayakanpatti|IN|Theni, Tamil Nadu|9.90|77.31|154|0
+Lakshminia|IN|Supaul, Bihar|26.13|86.61|154|0
+Lakshmipeta|IN|Y.S.R., Andhra Pradesh|14.76|78.75|154|0
+Lakshmipur|IN|Purba Bardhaman, West Bengal|23.51|88.33|154|0
+Lakshmipur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Lakshmipur|IN|Nadia, West Bengal|23.51|88.59|154|0
+Lakshmipura|IN|Ramanagara, Karnataka|12.83|77.29|154|0
+Lakshmipura|IN|Bengaluru Urban, Karnataka|13.04|77.46|154|0
+Lakshmipura|IN|Kolar, Karnataka|13.45|78.30|154|0
+Lakshmipura|IN|Tumakuru, Karnataka|13.83|77.20|154|0
+Lakshmipuram|IN|Khammam, Telangana|17.10|80.27|154|0
+Lakshmipuram|IN|Chittoor, Andhra Pradesh|12.75|78.34|154|0
+Lakshmipuram|IN|Krishna, Andhra Pradesh|17.05|80.58|154|0
+Lakshmipuram|IN|Prakasam, Andhra Pradesh|15.89|79.39|154|0
+Lakshmipuram|IN|Srikakulam, Andhra Pradesh|18.18|83.78|154|0
+Lakshmipuram|IN|West Godavari, Andhra Pradesh|17.02|81.56|154|0
+Lakshmipuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.66|83.41|154|0
+Lakshmipuram|IN|Madurai, Tamil Nadu|10.03|78.22|154|0
+Lakshmipuram|IN|Virudhunagar, Tamil Nadu|9.35|77.69|154|0
+Lakshmipuram|IN|Tuticorin, Tamil Nadu|8.45|78.01|154|0
+Lakshmipuram|IN|Sivaganga, Tamil Nadu|10.18|78.80|154|0
+Lakshmipuram Agraharam|IN|Parvathipuram Manyam, Andhra Pradesh|18.68|83.30|154|0
+Lakshmipur Pabartak|IN|24 Paraganas South, West Bengal|21.57|88.25|154|0
+Lakshmisagara|IN|Tumakuru, Karnataka|13.77|76.82|154|0
+Lakshmisagara|IN|Chitradurga, Karnataka|14.28|76.29|154|0
+Lakshumpalli|IN|Anantapur, Andhra Pradesh|15.19|77.82|154|0
+Lakshyakuri|IN|Medinipur East, West Bengal|22.46|87.77|154|0
+Laksian|IN|Hoshiarpur, Punjab|31.56|75.45|154|0
+Laksyar|IN|Dehradun, Uttarakhand|30.32|78.03|154|0
+Laku Ka Lewa|IN|Udaipur, Rajasthan|24.32|74.33|154|0
+Lakurdi|IN|Purba Bardhaman, West Bengal|23.24|87.84|154|0
+Lakya|IN|Chikkamagaluru, Karnataka|13.35|75.87|154|0
+Lala|IN|Kachchh, Gujarat|23.18|68.76|154|0
+Lala Bazar|IN|Pratapgarh, Uttar Pradesh|21.78|81.88|154|0
+Lala Bhadsara|IN|Patna, Bihar|25.39|84.82|154|0
+Lala Chhapara|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Lala Deb Block|IN|Hailakandi, Assam|24.65|92.57|154|0
+Lalaghatta|IN|Ramanagara, Karnataka|12.64|77.22|154|0
+Lalai|IN|Ajmer, Rajasthan|26.04|75.10|154|0
+Lala ka pura|IN|Morena, Madhya Pradesh|26.68|78.41|154|0
+Lalakheda|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Lalamandi|IN|Jhunjhunu, Rajasthan|28.23|75.97|154|0
+Lalamkoduru|IN|Anakapalli, Andhra Pradesh|17.49|82.96|154|0
+Lalamukh|IN|Hailakandi, Assam|24.56|92.64|154|0
+Lalana Khurd|IN|Nagaur, Rajasthan|26.86|74.54|154|0
+Lalania|IN|Hanumangarh, Rajasthan|29.01|74.73|154|0
+Lalanpur|IN|Mau, Uttar Pradesh|26.12|83.14|154|0
+Lalapeta|IN|Tirupati, Andhra Pradesh|13.96|79.58|154|0
+Lalapettai|IN|Tirupathur, Tamil Nadu|12.54|78.71|154|0
+Lalapur|IN|Mirzapur, Uttar Pradesh|24.98|82.35|154|0
+Lalapuram|IN|Khammam, Telangana|17.22|80.33|154|0
+Lalapuram|IN|Madurai, Tamil Nadu|9.62|77.90|154|0
+Lalapur Bhader|IN|Bhagalpur, Bihar|25.29|87.27|154|0
+Lalapur Bhatpura|IN|Prayagraj, Uttar Pradesh|25.30|81.81|154|0
+Lalarchak|IN|Karimganj, Assam|24.87|92.35|154|0
+Lalas|IN|Nagaur, Rajasthan|27.35|75.08|154|0
+Lalasar|IN|Jaipur, Rajasthan|27.22|75.50|154|0
+Lalasi|IN|Sikar, Rajasthan|27.78|75.10|154|0
+Lalat|IN|Medinipur West, West Bengal|21.98|87.46|154|0
+Lalauda|IN|Fatehabad, Haryana|29.72|75.90|154|0
+Lalauri Khera|IN|Pilibhit, Uttar Pradesh|28.63|79.84|154|0
+Lalavadar|IN|Amreli, Gujarat|21.58|71.27|154|0
+Lalawada|IN|Banas Kantha, Gujarat|24.14|72.46|154|0
+Lalawadi|IN|Betul, Madhya Pradesh|21.91|78.18|154|0
+Lalbag|IN|Jajapur, Odisha|20.87|86.32|154|0
+Lalbahadur Nagar|IN|Rajnandgaon, Chhattisgarh|21.28|80.91|154|0
+Lalbai|IN|Sri Muktsar Sahib, Punjab|30.20|74.66|154|0
+Lalbathani|IN|Maldah, West Bengal|25.16|88.34|154|0
+Lalbazar|IN|Paschim Bardhaman, West Bengal|23.74|86.84|154|0
+Lalbazar|IN|Nadia, West Bengal|23.81|88.58|154|0
+Lalbazar PartII|IN|Coochbehar, West Bengal|26.11|89.27|154|0
+Lalbengwa|IN|Patna, Bihar|25.59|85.14|154|0
+Lalchhara|IN|Dhalai, Tripura|23.95|92.02|154|0
+Laldaha|IN|Birbhum, West Bengal|23.73|87.72|154|0
+Lal Dhang|IN|Bijnor, Uttar Pradesh|29.85|78.32|154|0
+Laleana|IN|Bathinda, Punjab|30.00|75.02|154|0
+Lalei|IN|Sundargarh, Odisha|21.77|84.95|154|0
+Lale Mau|IN|Gonda, Uttar Pradesh|27.08|81.66|154|0
+Lalgadi Malakpet|IN|Medchal Malkajgiri, Telangana|17.63|78.48|154|0
+Lalganj|IN|Paschim Bardhaman, West Bengal|23.72|86.89|154|0
+Lalganj|IN|Dinajpur Uttar, West Bengal|25.89|87.84|154|0
+Lalganj|IN|Supaul, Bihar|26.24|87.02|154|0
+Lalganj|IN|Purnia, Bihar|25.73|87.49|154|0
+Lalganj Bazar|IN|Rae Bareli, Uttar Pradesh|26.16|80.97|154|0
+Lalgaon|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Lalgard|IN|Dhar, Madhya Pradesh|22.50|75.05|154|0
+Lalgarh|IN|Pratapgarh, Rajasthan|23.87|74.80|154|0
+Lalgarh|IN|Palamu, Jharkhand|23.13|85.16|154|0
+Lalgarh|IN|Pashchim Champaran, Bihar|26.80|84.54|154|0
+Lalgun|IN|Satara, Maharashtra|17.65|74.37|154|0
+Lalhaua|IN|Kheri, Uttar Pradesh|27.78|80.46|154|0
+Lalheri Kalan|IN|Yamunanagar, Haryana|30.33|77.38|154|0
+Lali|IN|Fatehabad, Haryana|29.69|75.58|154|0
+Lali|IN|Ranchi, Jharkhand|23.37|85.33|154|0
+Lalimchiga|IN|Sivasagar, Assam|26.81|94.52|154|0
+Laling|IN|Dhule, Maharashtra|20.82|74.75|154|0
+Lalinomath|IN|Arvalli, Gujarat|23.35|73.11|154|0
+Lalitapahandi|IN|Puri, Odisha|19.97|85.93|154|0
+Lalitapur|IN|Medinipur West, West Bengal|21.98|87.33|154|0
+Lalitgiri|IN|Cuttack, Odisha|20.60|86.26|154|0
+Lalitpur|IN|Mau, Uttar Pradesh|25.29|83.08|154|0
+Lalitpur|IN|Satna, Madhya Pradesh|24.23|80.77|154|0
+Laliya|IN|Balrampur, Uttar Pradesh|27.56|82.15|154|0
+Laliyad|IN|Surendranagar, Gujarat|22.51|71.72|154|0
+Laliyana|IN|Kachchh, Gujarat|23.26|70.54|154|0
+Laljeet ka pura|IN|Morena, Madhya Pradesh|26.67|78.28|154|0
+Lalkhal|IN|Jiribam, Manipur|24.68|93.11|154|0
+Lalkhandiar|IN|Murshidabad, West Bengal|24.56|88.03|154|0
+Lalkheda|IN|Khargone, Madhya Pradesh|21.88|76.03|154|0
+Lal Kuan|IN|South, Delhi|28.53|77.21|154|0
+Lalkuan|IN|Bulandshahr, Uttar Pradesh|28.41|77.86|154|0
+Lalkuri|IN|Dinajpur Uttar, West Bengal|26.02|88.02|154|0
+Lalkuria|IN|Madhepura, Bihar|25.93|86.79|154|0
+Lalkurti Bazar|IN|Jhansi, Uttar Pradesh|25.44|78.60|154|0
+Lalle|IN|Firozepur, Punjab|30.92|74.62|154|0
+Lallen|IN|Mamit, Mizoram|23.62|92.46|154|0
+Lallian|IN|Jalandhar, Punjab|31.35|75.62|154|0
+Lallian Wali|IN|Mansa, Punjab|30.14|74.94|154|0
+Lallong Pt II|IN|Cachar, Assam|24.83|93.02|154|0
+Lallong T E|IN|Cachar, Assam|24.81|93.02|154|0
+Lallu Basai|IN|Morena, Madhya Pradesh|26.57|78.22|154|0
+Lallung|IN|Changlang, Arunachal Pradesh|27.51|95.93|154|0
+Lal Madri|IN|Rajsamand, Rajasthan|24.87|73.78|154|0
+Lalmania|IN|Madhubani, Bihar|26.40|86.16|154|0
+Lalmanpur|IN|Ambedkar Nagar, Uttar Pradesh|26.30|83.04|154|0
+Lalmati|IN|Kohima, Nagaland|25.74|94.01|154|0
+Lalmati Gaon|IN|Dibrugarh, Assam|27.10|95.22|154|0
+Lalmati Tumbagan|IN|Kokrajhar, Assam|26.29|89.88|154|0
+Lalmdesar|IN|Bikaner, Rajasthan|27.82|73.17|154|0
+Lalnagar|IN|Medinipur West, West Bengal|22.07|87.36|154|0
+Lal Nagar Sipahia|IN|Balrampur, Uttar Pradesh|27.60|82.33|154|0
+Lalner|IN|Bulandshahr, Uttar Pradesh|28.22|78.06|154|0
+Laloai|IN|Sagar, Madhya Pradesh|24.14|78.52|154|0
+Laloda|IN|Sabar Kantha, Gujarat|23.82|73.01|154|0
+Laloi|IN|Jamnagar, Gujarat|22.22|70.24|154|0
+Laloi|IN|Bhopal, Madhya Pradesh|23.64|77.33|154|0
+Laloo|IN|Kanpur Dehat, Uttar Pradesh|26.75|79.84|154|0
+Laloo Chapra|IN|Muzaffarpur, Bihar|26.15|85.05|154|0
+Laloorikhal|IN|Tehri Garhwal, Uttarakhand|30.26|78.64|154|0
+Laloowala|IN|Moradabad, Uttar Pradesh|28.95|78.83|154|0
+Lalori Kalan|IN|Ludhiana, Punjab|30.73|76.21|154|0
+Lalorkalan|IN|Morena, Madhya Pradesh|26.53|77.99|154|0
+Lalpalpur|IN|Hardoi, Uttar Pradesh|27.32|80.19|154|0
+Lalpani|IN|Hailakandi, Assam|24.40|92.56|154|0
+Lalpar|IN|Morbi, Gujarat|22.89|70.86|154|0
+Lalparda|IN|Devbhumi Dwarka, Gujarat|22.01|69.61|154|0
+Lalpora|IN|Kupwara, Jammu and Kashmir|34.07|74.72|154|0
+Lalpora Bangil|IN|Baramulla, Jammu and Kashmir|34.10|74.54|154|0
+Lalpuir|IN|Sitapur, Uttar Pradesh|27.23|80.85|154|0
+Lalpur|IN|Ambala, Haryana|30.46|77.13|154|0
+Lalpur|IN|Fatehpur, Uttar Pradesh|26.02|80.55|154|0
+Lalpur|IN|Jaunpur, Uttar Pradesh|25.15|81.49|154|0
+Lalpur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Lalpur|IN|Sitapur, Uttar Pradesh|27.58|80.58|154|0
+Lalpur|IN|Pilibhit, Uttar Pradesh|28.52|79.98|154|0
+Lalpur|IN|Udam Singh Nagar, Uttarakhand|28.94|79.46|154|0
+Lalpur|IN|Bahraich, Uttar Pradesh|27.58|81.60|154|0
+Lalpur|IN|Bahraich, Uttar Pradesh|27.34|81.53|154|0
+Lalpur|IN|Basti, Uttar Pradesh|26.79|82.47|154|0
+Lalpur|IN|Maharajganj, Uttar Pradesh|27.31|83.32|154|0
+Lalpur|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Lalpur|IN|Jhunjhunu, Rajasthan|28.25|75.42|154|0
+Lalpur|IN|Chhatarpur, Madhya Pradesh|23.87|80.02|154|0
+Lalpur|IN|Shivpuri, Madhya Pradesh|25.52|78.07|154|0
+Lalpur|IN|Gaurella Pendra Marwahi, Chhattisgarh|22.82|81.90|154|0
+Lalpur|IN|Mungeli, Chhattisgarh|22.11|81.54|154|0
+Lalpur|IN|Medinipur East, West Bengal|24.36|87.80|154|0
+Lalpur|IN|Murshidabad, West Bengal|24.68|87.97|154|0
+Lalpur|IN|24 Paraganas South, West Bengal|22.13|88.42|154|0
+Lalpur|IN|Nawada, Bihar|24.83|85.88|154|0
+Lalpur|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Lalpur|IN|Sitamarhi, Bihar|26.39|85.51|154|0
+Lalpur|IN|Supaul, Bihar|26.35|86.07|154|0
+Lalpur|IN|Supaul, Bihar|26.13|86.61|154|0
+Lalpur|IN|Supaul, Bihar|26.24|87.02|154|0
+Lalpura|IN|Tarn Taran, Punjab|31.38|75.00|154|0
+Lalpura|IN|Alwar, Rajasthan|27.26|76.16|154|0
+Lalpura|IN|Dausa, Rajasthan|26.99|75.55|154|0
+Lalpura|IN|Bhind, Madhya Pradesh|26.24|78.92|154|0
+Lalpuram|IN|Guntur, Andhra Pradesh|16.27|80.41|154|0
+Lalpuram|IN|Cuddalore, Tamil Nadu|11.43|79.73|154|0
+Lalpur II|IN|Kanpur Dehat, Uttar Pradesh|26.46|79.96|154|0
+Lalpur Kalan|IN|Rampur, Uttar Pradesh|28.61|79.16|154|0
+Lalpur Karauta|IN|Barabanki, Uttar Pradesh|27.24|81.36|154|0
+Lalpur Rehsena|IN|Dholpur, Rajasthan|26.75|78.03|154|0
+Lalpur RS|IN|Kanpur Dehat, Uttar Pradesh|26.46|79.96|154|0
+Lalpur Sarropatti|IN|Madhepura, Bihar|25.93|86.79|154|0
+Lalpur SheorajPur|IN|Kanpur Dehat, Uttar Pradesh|26.49|80.05|154|0
+Lalpur Umri|IN|Sawai Madhopur, Rajasthan|26.43|76.68|154|0
+Lalrai|IN|Pali, Rajasthan|25.20|73.29|154|0
+Lalri|IN|Una, Himachal Pradesh|31.35|76.27|154|0
+Lalsahpur|IN|Darbhanga, Bihar|26.56|85.93|154|0
+Lal Saraiya|IN|Pashchim Champaran, Bihar|26.76|84.64|154|0
+Lalsari|IN|Nagaur, Rajasthan|27.40|74.58|154|0
+Lalsingh|IN|Ganjam, Odisha|19.95|84.57|154|0
+Lalthanda|IN|Bhadradri Kothagudem, Telangana|17.57|80.55|154|0
+Lalua|IN|Medinipur East, West Bengal|21.99|87.65|154|0
+Lalu Ghuman|IN|Tarn Taran, Punjab|31.49|74.84|154|0
+Laluhi|IN|Bahraich, Uttar Pradesh|27.57|81.60|154|0
+Laluka|IN|Hooghly, West Bengal|22.65|88.38|154|0
+Lalumau|IN|Rae Bareli, Uttar Pradesh|26.10|80.92|154|0
+Lalunggaon|IN|Nagaon, Assam|26.35|92.69|154|0
+Lalusahi|IN|Gajapati, Odisha|18.87|84.22|154|0
+Lalutola|IN|Rajnandgaon, Chhattisgarh|21.07|80.67|154|0
+Lalwadi|IN|Tonk, Rajasthan|26.98|76.15|154|0
+Lalwas|IN|Jaipur, Rajasthan|26.98|76.15|154|0
+Lalyana|IN|Baghpat, Uttar Pradesh|28.86|77.39|154|0
+Lam|IN|Guntur, Andhra Pradesh|16.38|80.43|154|0
+Lama|IN|Banda, Uttar Pradesh|25.58|80.39|154|0
+Lama Bankata|IN|Sultanpur, Uttar Pradesh|26.26|82.08|154|0
+Lama Camp|IN|Churachandpur, Manipur|24.15|93.59|154|0
+Lamachaur|IN|Nainital, Uttarakhand|29.23|79.42|154|0
+Lamagaon|IN|Tinsukia, Assam|27.29|95.66|154|0
+Lama Goan|IN|Darjeeling, West Bengal|27.06|88.14|154|0
+Lamagra|IN|Ajmer, Rajasthan|26.42|74.62|154|0
+Lamahatta|IN|Darjeeling, West Bengal|27.05|88.34|154|0
+Lamahi|IN|Varanasi, Uttar Pradesh|25.39|83.01|154|0
+Lamajuar|IN|Karimganj, Assam|24.55|92.82|154|0
+Lamana|IN|Ajmer, Rajasthan|26.24|74.48|154|0
+Lamangaon|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Lamarikala|IN|Garhwa, Jharkhand|23.95|85.98|154|0
+Lam Ars|IN|Guntur, Andhra Pradesh|16.37|80.43|154|0
+Lamatola|IN|Anuppur, Madhya Pradesh|23.22|82.09|154|0
+Lamayuru|IN|Leh Ladakh, Ladakh|34.98|76.06|154|0
+Lamba|IN|Ajmer, Rajasthan|26.39|75.00|154|0
+Lamba|IN|Jhunjhunu, Rajasthan|28.25|75.46|154|0
+Lamba|IN|Jodhpur, Rajasthan|26.20|73.58|154|0
+Lamba|IN|Devbhumi Dwarka, Gujarat|21.89|69.31|154|0
+Lambadithanda|IN|Peddapalli, Telangana|18.49|79.45|154|0
+Lambadi Thanda|IN|Jagitial, Telangana|18.68|79.19|154|0
+Lambadiya|IN|Sabar Kantha, Gujarat|24.27|73.06|154|0
+Lambagar|IN|Chamoli, Uttarakhand|30.65|79.52|154|0
+Lambagar|IN|Chamoli, Uttarakhand|30.00|79.44|154|0
+Lamba Gothra|IN|Jhunjhunu, Rajasthan|28.24|75.56|154|0
+Lambajatan|IN|Nagaur, Rajasthan|26.66|73.86|154|0
+Lamba Kalan|IN|Tonk, Rajasthan|26.13|75.56|154|0
+Lamba Khari Ka|IN|Bhilwara, Rajasthan|25.89|74.61|154|0
+Lambakhera|IN|Rampur, Uttar Pradesh|28.97|78.94|154|0
+Lambakho|IN|Bundi, Rajasthan|25.05|75.48|154|0
+Lamba Kund Ka|IN|Ajmer, Rajasthan|26.05|74.61|154|0
+Lambana Moolwan|IN|Bikaner, Rajasthan|27.63|72.93|154|0
+Lambar|IN|Mahasamund, Chhattisgarh|21.50|81.50|154|0
+Lambha|IN|Ahmadabad, Gujarat|22.93|72.58|154|0
+Lambhvel|IN|Anand, Gujarat|22.58|72.94|154|0
+Lambi Ahir|IN|Jhunjhunu, Rajasthan|28.16|75.88|154|0
+Lambia Kalan|IN|Bhilwara, Rajasthan|25.60|74.51|154|0
+Lambia Khurd|IN|Bhilwara, Rajasthan|25.59|74.65|154|0
+Lambia Station|IN|Bhilwara, Rajasthan|25.68|74.61|154|0
+Lambiya|IN|Pali, Rajasthan|26.20|73.94|154|0
+Lambodi|IN|Rajsamand, Rajasthan|25.31|73.80|154|0
+Lamboi Khongnagkhong|IN|Imphal West, Manipur|24.81|93.90|154|0
+Lambor Bari|IN|Churu, Rajasthan|28.56|75.37|154|0
+Lambori|IN|Chandrapur, Maharashtra|19.65|79.00|154|0
+Lambota|IN|Latur, Maharashtra|18.12|76.75|154|0
+Lamboti|IN|Solapur, Maharashtra|17.82|75.65|154|0
+Lambra Kangri|IN|Hoshiarpur, Punjab|31.58|75.75|154|0
+Lambui|IN|Ukhrul, Manipur|25.03|94.28|154|0
+Lamchhip|IN|Aizawl, Mizoram|23.44|92.78|154|0
+Lamdand|IN|Jashpur, Chhattisgarh|22.23|83.63|154|0
+Lamdangmei|IN|Kangpokpi, Manipur|24.72|93.63|154|0
+Lamdeng|IN|Imphal West, Manipur|24.84|93.88|154|0
+Lamdik|IN|Upper Subansiri, Arunachal Pradesh|28.14|94.83|154|0
+Lamehata|IN|Fatehpur, Uttar Pradesh|25.93|80.81|154|0
+Lamer|IN|Bilaspur, Chhattisgarh|22.21|82.07|154|0
+Lamgaon|IN|Surguja, Chhattisgarh|23.04|83.35|154|0
+Lamgarh|IN|Simdega, Jharkhand|22.62|84.98|154|0
+Lamgondi|IN|Rudra Prayag, Uttarakhand|30.50|79.08|154|0
+Lamheta Ghat|IN|Jabalpur, Madhya Pradesh|23.11|79.83|154|0
+Lamichaur|IN|Gopalganj, Bihar|26.45|84.11|154|0
+Lamin|IN|West Jaintia Hills, Meghalaya|25.21|92.03|154|0
+Lamin Pandori|IN|Hoshiarpur, Punjab|31.74|75.23|154|0
+Lami Patra|IN|Palamu, Jharkhand|23.57|85.65|154|0
+Lamiya|IN|Sikar, Rajasthan|27.30|75.42|154|0
+Lamjana|IN|Latur, Maharashtra|18.07|76.59|154|0
+Lamkan|IN|Hardoi, Uttar Pradesh|27.30|79.90|154|0
+Lamkana|IN|Aurangabad, Maharashtra|19.97|75.55|154|0
+Lamkana|IN|Datia, Madhya Pradesh|25.67|78.25|154|0
+Lamkang Khunou|IN|Tengnoupal, Manipur|24.41|94.06|154|0
+Lamkani|IN|Dhule, Maharashtra|21.09|74.57|154|0
+Lamker|IN|Raipur, Chhattisgarh|19.12|81.52|154|0
+Lamkot|IN|Tehri Garhwal, Uttarakhand|30.35|78.42|154|0
+Lamlai|IN|Imphal East, Manipur|24.87|94.05|154|0
+Lamlang Gate|IN|Ukhrul, Manipur|25.08|94.28|154|0
+Lamlanghupi|IN|Kangpokpi, Manipur|24.61|93.75|154|0
+Lamlehri|IN|Una, Himachal Pradesh|31.48|76.31|154|0
+Lamlong Khullen|IN|Tengnoupal, Manipur|24.51|94.11|154|0
+Lamlong Khunou|IN|Tengnoupal, Manipur|24.34|94.00|154|0
+Lammasingi|IN|Visakhapatanam, Andhra Pradesh|17.82|82.49|154|0
+Lammeta|IN|Rajnandgaon, Chhattisgarh|21.10|81.03|154|0
+Lamochar Kalan|IN|Fazilka, Punjab|30.60|74.25|154|0
+Lampakalova|IN|Kakinada, Andhra Pradesh|17.27|82.19|154|0
+Lamphou Charu|IN|Chandel, Manipur|24.27|94.01|154|0
+Lampolai|IN|Nagaur, Rajasthan|26.64|74.19|154|0
+Lamptibahal|IN|Jharsuguda, Odisha|21.83|83.92|154|0
+Lampur|IN|North, Delhi|28.85|77.09|154|0
+Lampuwa|IN|Sikar, Rajasthan|27.37|75.48|154|0
+Lamrah|IN|East Kameng, Arunachal Pradesh|27.41|93.21|154|0
+Lamsakhang|IN|Hojai, Assam|26.35|92.70|154|0
+Lamsar|IN|Jalaun, Uttar Pradesh|26.32|79.26|154|0
+Lamsarai|IN|Anuppur, Madhya Pradesh|22.87|81.46|154|0
+Lamtara|IN|Panna, Madhya Pradesh|24.02|80.21|154|0
+Lamti|IN|Sundargarh, Odisha|22.09|84.26|154|0
+Lamu|IN|Chamba, Himachal Pradesh|32.33|76.55|154|0
+Lamungia|IN|Kandhamal, Odisha|20.04|84.27|154|0
+Lamzawl|IN|Saitual, Mizoram|23.82|93.21|154|0
+Lanacheta|IN|Sirmaur, Himachal Pradesh|30.70|77.43|154|0
+Lanapalar|IN|Sirmaur, Himachal Pradesh|30.70|77.43|154|0
+Lanch|IN|Datia, Madhya Pradesh|25.92|78.48|154|0
+Lanchanpura|IN|Vadodara, Gujarat|15.59|73.36|154|0
+Landa|IN|Ambala, Haryana|30.22|76.88|154|0
+Landajuali|IN|Ganjam, Odisha|19.70|84.63|154|0
+Landakottai|IN|Dindigul, Tamil Nadu|10.81|78.16|154|0
+Landapathar|IN|Balangir, Odisha|20.54|83.31|154|0
+Landaur Cantt|IN|Dehradun, Uttarakhand|30.41|78.09|154|0
+Lande|IN|Moga, Punjab|30.79|75.20|154|0
+Landeke|IN|Moga, Punjab|30.86|75.19|154|0
+Lander Keema|IN|Kaithal, Haryana|29.80|76.42|154|0
+Landewadi|IN|Pune, Maharashtra|18.99|73.92|154|0
+Landgewadi|IN|Sangli, Maharashtra|16.66|74.55|154|0
+Landhran|IN|Jalandhar, Punjab|31.05|75.86|154|0
+Landi|IN|Kurukshetra, Haryana|29.97|76.83|154|0
+Landonpur Grant|IN|Kheri, Uttar Pradesh|28.00|80.39|154|0
+Landup|IN|Khunti, Jharkhand|23.03|85.45|154|0
+Landupada|IN|West Singhbhum, Jharkhand|22.67|85.63|154|0
+Landupdih|IN|Ranchi, Jharkhand|23.15|85.78|154|0
+Landupsenha|IN|Latehar, Jharkhand|23.44|84.68|154|0
+Lanela|IN|Jaisalmer, Rajasthan|27.07|70.78|154|0
+Lang|IN|Patiala, Punjab|30.41|76.35|154|0
+Langach|IN|Chittorgarh, Rajasthan|24.96|74.42|154|0
+Langah|IN|Gurdaspur, Punjab|32.02|75.28|154|0
+Langala|IN|Bhavnagar, Gujarat|21.79|71.74|154|0
+Langalabeda|IN|Koraput, Odisha|18.61|82.67|154|0
+Langaleswar|IN|Ganjam, Odisha|19.66|85.16|154|0
+Langalgram|IN|Coochbehar, West Bengal|26.30|89.68|154|0
+Langalhata|IN|Birbhum, West Bengal|23.83|87.92|154|0
+Langari|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Langarpeth|IN|Sangli, Maharashtra|17.07|74.95|154|0
+Langarpura|IN|Siwan, Bihar|26.24|84.16|154|0
+Langathel|IN|Imphal West, Manipur|24.55|94.05|154|0
+Langbang|IN|Kurung Kumey, Arunachal Pradesh|27.57|93.32|154|0
+Langbangdingpi|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Langbutse|IN|Tawang, Arunachal Pradesh|27.36|91.53|154|0
+Langcholiet|IN|Karbi Anglong, Assam|26.35|92.70|154|0
+Langdang|IN|Papum Pare, Arunachal Pradesh|27.13|93.22|154|0
+Langdi|IN|Narmada, Gujarat|21.47|73.97|154|0
+Langeana Kalan|IN|Moga, Punjab|30.72|75.02|154|0
+Langeana Khurd|IN|Moga, Punjab|30.72|75.02|154|0
+Langera|IN|Barmer, Rajasthan|25.72|71.36|154|0
+Langeri|IN|Hoshiarpur, Punjab|31.12|75.46|154|0
+Langeri Jagirdaran|IN|Shahid Bhagat Singh Nagar, Punjab|31.27|75.84|154|0
+Langerwas|IN|Alwar, Rajasthan|27.82|76.73|154|0
+Langha|IN|Dehradun, Uttarakhand|30.42|77.80|154|0
+Langha|IN|Chhindwara, Madhya Pradesh|21.51|78.59|154|0
+Langhin Manikpur|IN|Karbi Anglong, Assam|26.21|93.05|154|0
+Langhin Tiniali|IN|Karbi Anglong, Assam|26.21|93.05|154|0
+Langja|IN|West Jaintia Hills, Meghalaya|25.69|91.19|154|0
+Langjing Achouba|IN|Imphal West, Manipur|24.78|93.88|154|0
+Langkashi|IN|Tinsukia, Assam|27.48|95.43|154|0
+Langla|IN|Barpeta, Assam|26.21|90.52|154|0
+Langlacherra|IN|Cachar, Assam|24.54|92.73|154|0
+Langlakso|IN|Karbi Anglong, Assam|26.21|93.05|154|0
+Langmar|IN|West Khasi Hills, Meghalaya|25.34|90.89|154|0
+Langmeidong|IN|Kakching, Manipur|24.38|93.65|154|0
+Langna|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Langnok|IN|Tuensang, Nagaland|26.19|95.05|154|0
+Langol Housing Complex|IN|Imphal West, Manipur|24.82|93.90|154|0
+Langon Ki Dhani|IN|Barmer, Rajasthan|26.43|71.41|154|0
+Langotian|IN|Jammu, Jammu and Kashmir|32.59|74.78|154|0
+Langpok|IN|Bishnupur, Manipur|24.72|93.86|154|0
+Langra Bazar|IN|Deoria, Uttar Pradesh|26.35|83.77|154|0
+Langshonthiang|IN|West Jaintia Hills, Meghalaya|25.60|91.06|154|0
+Langsi|IN|Chamoli, Uttarakhand|30.50|79.45|154|0
+Langthabal|IN|Imphal West, Manipur|24.75|93.92|154|0
+Langudi|IN|Bhadrak, Odisha|21.01|86.51|154|0
+Langulia|IN|Birbhum, West Bengal|23.97|87.45|154|0
+Langura|IN|Bareilly, Uttar Pradesh|28.37|79.44|154|0
+Langwalyun Bagar|IN|Pauri Garhwal, Uttarakhand|30.20|78.80|154|0
+Lanjakota|IN|Prakasam, Andhra Pradesh|15.55|79.00|154|0
+Lanjeshwar|IN|Osmanabad, Maharashtra|18.62|75.60|154|0
+Lanji|IN|Nuapada, Odisha|20.27|82.67|154|0
+Lanjit|IN|Surajpur, Chhattisgarh|23.52|82.90|154|0
+Lanjta|IN|Bilaspur, Himachal Pradesh|31.54|76.67|154|0
+Lanjud|IN|Buldhana, Maharashtra|20.79|76.70|154|0
+Lank|IN|Shamli, Uttar Pradesh|29.38|77.38|154|0
+Lank|IN|Arvalli, Gujarat|23.16|73.25|154|0
+Lanka|IN|Bijapur, Chhattisgarh|19.24|80.76|154|0
+Lanka|IN|Papum Pare, Arunachal Pradesh|26.57|93.31|154|0
+Lankagada|IN|Kandhamal, Odisha|20.05|83.63|154|0
+Lankai|IN|Banswara, Rajasthan|23.22|74.20|154|0
+Lankal|IN|Narayanpet, Telangana|16.38|77.77|154|0
+Lankalakurapadu|IN|Palnadu, Andhra Pradesh|16.31|80.11|154|0
+Lankalpalli|IN|Nalgonda, Telangana|16.99|78.95|154|0
+Lankam|IN|Srikakulam, Andhra Pradesh|18.37|83.90|154|0
+Lanka Mallaram|IN|Bhadradri Kothagudem, Telangana|17.93|80.83|154|0
+Lankapada|IN|Jagatsinghapur, Odisha|20.36|86.31|154|0
+Lankapalli|IN|Raipur, Chhattisgarh|18.51|80.75|154|0
+Lankapalli|IN|Khammam, Telangana|17.20|80.73|154|0
+Lankapalli Agraharam|IN|Eluru, Andhra Pradesh|16.49|80.89|154|0
+Lankapillipalem|IN|Vizianagaram, Andhra Pradesh|18.13|83.60|154|0
+Lankelapalem|IN|Anakapalli, Andhra Pradesh|17.69|83.10|154|0
+Lankeswarigrant|IN|Hojai, Assam|26.35|92.70|154|0
+Lankhi|IN|Chamoli, Uttarakhand|30.23|79.45|154|0
+Lao|IN|East Kameng, Arunachal Pradesh|27.06|93.17|154|0
+Laojora|IN|East Singhbum, Jharkhand|22.95|86.33|154|0
+Laopani|IN|Nagaon, Assam|26.12|92.31|154|0
+Lapa|IN|Khunti, Jharkhand|23.00|84.96|154|0
+Lapanga|IN|Sambalpur, Odisha|21.72|84.01|154|0
+Lapanga Colliery|IN|Ramgarh, Jharkhand|23.63|85.52|154|0
+Lapangap|IN|West Jaintia Hills, Meghalaya|25.66|92.45|154|0
+Lapania|IN|Dungarpur, Rajasthan|23.84|74.07|154|0
+Lapawali|IN|Karauli, Rajasthan|26.78|76.90|154|0
+Laphupat|IN|Kakching, Manipur|24.50|93.87|154|0
+Lapiana|IN|Kangra, Himachal Pradesh|32.14|76.11|154|0
+Lapkaman|IN|Ahmadabad, Gujarat|23.13|72.50|154|0
+Lapla|IN|Barmer, Rajasthan|25.88|71.62|154|0
+Lapod|IN|Pali, Rajasthan|25.27|73.57|154|0
+Lapran|IN|Ludhiana, Punjab|30.75|75.93|154|0
+Lapsi|IN|Basti, Uttar Pradesh|26.93|82.71|154|0
+Lapsia|IN|Rajsamand, Rajasthan|25.11|74.11|154|0
+Lapta|IN|Anuppur, Madhya Pradesh|22.97|81.87|154|0
+Lapundara Barthan|IN|Barmer, Rajasthan|26.05|72.08|154|0
+Lapundara Tarli|IN|Barmer, Rajasthan|26.05|72.05|154|0
+Lapung|IN|Ranchi, Jharkhand|23.11|84.94|154|0
+Lapwaha|IN|Bhind, Madhya Pradesh|26.24|78.96|154|0
+Lar|IN|Tikamgarh, Madhya Pradesh|24.67|79.00|154|0
+Lara|IN|Purulia, West Bengal|23.35|86.76|154|0
+Laralutudag|IN|Chatra, Jharkhand|24.20|84.87|154|0
+Larango|IN|Gumla, Jharkhand|23.30|84.62|154|0
+Laranpur|IN|Nalanda, Bihar|25.09|85.31|154|0
+Larasara|IN|Bargarh, Odisha|21.80|83.59|154|0
+Larathi|IN|Udaipur, Rajasthan|24.05|73.59|154|0
+Larayata|IN|Datia, Madhya Pradesh|25.63|78.50|154|0
+Largaon Markatola|IN|Raipur, Chhattisgarh|20.34|81.57|154|0
+Largari|IN|Latehar, Jharkhand|23.80|84.46|154|0
+Larhoon|IN|Kangra, Himachal Pradesh|32.15|75.90|154|0
+Lari|IN|Arwal, Bihar|25.12|85.02|154|0
+Lariapali|IN|Sambalpur, Odisha|22.01|84.44|154|0
+Laridora|IN|Baramulla, Jammu and Kashmir|34.14|74.02|154|0
+Larima|IN|Balrampur, Chhattisgarh|23.23|83.91|154|0
+Laripani|IN|Raigarh, Chhattisgarh|22.31|83.50|154|0
+Larji|IN|Kullu, Himachal Pradesh|31.72|77.22|154|0
+Larka|IN|Nuapada, Odisha|20.20|82.67|154|0
+Larkhaur|IN|Etawah, Uttar Pradesh|26.93|78.93|154|0
+Larkipora|IN|Anantnag, Jammu and Kashmir|33.65|75.17|154|0
+Larkuchi|IN|Nalbari, Assam|26.18|91.08|154|0
+Larnoo|IN|Anantnag, Jammu and Kashmir|34.08|74.63|154|0
+Laroi|IN|Jalandhar, Punjab|31.33|75.58|154|0
+Larol|IN|Bhind, Madhya Pradesh|26.37|79.05|154|0
+Laron|IN|Tikamgarh, Madhya Pradesh|25.10|79.22|154|0
+Larong|IN|Chandel, Manipur|24.45|94.08|154|0
+Laroo|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Larot|IN|Shimla, Himachal Pradesh|31.21|77.61|154|0
+Laroya|IN|Jalandhar, Punjab|31.33|75.58|154|0
+Laroya|IN|Shahid Bhagat Singh Nagar, Punjab|31.12|75.96|154|0
+Larpur|IN|Ambedkar Nagar, Uttar Pradesh|26.39|82.64|154|0
+Larsauli|IN|Sonipat, Haryana|29.02|77.06|154|0
+Larsingpar|IN|Cachar, Assam|24.84|92.81|154|0
+Larsing T E|IN|Cachar, Assam|24.88|92.88|154|0
+Larta|IN|Khunti, Jharkhand|23.06|85.09|154|0
+Lartah|IN|Kangra, Himachal Pradesh|32.10|76.27|154|0
+Laru|IN|West Jaintia Hills, Meghalaya|25.78|92.12|154|0
+Larua|IN|Samastipur, Bihar|25.86|85.78|154|0
+Laruara|IN|Begusarai, Bihar|25.42|86.13|154|0
+Larukhoa Gobindapur|IN|Dinajpur Uttar, West Bengal|25.25|88.77|154|0
+Laruri|IN|Phek, Nagaland|25.70|94.84|154|0
+Lasa|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Lasada|IN|Banswara, Rajasthan|23.79|74.17|154|0
+Lasadia|IN|Ajmer, Rajasthan|26.09|75.22|154|0
+Lasadia|IN|Udaipur, Rajasthan|24.26|74.24|154|0
+Lasadiaya Kalan|IN|Chittorgarh, Rajasthan|25.16|74.40|154|0
+Lasadiya|IN|Bhilwara, Rajasthan|25.50|74.76|154|0
+Lasang|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Lasani|IN|Rajsamand, Rajasthan|25.58|74.01|154|0
+Lasanpor|IN|Surat, Gujarat|20.83|73.25|154|0
+Lasara Khurd|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Lasari|IN|Bhojpur, Bihar|25.37|84.60|154|0
+Lasdawn|IN|Chittorgarh, Rajasthan|24.66|74.58|154|0
+Laseri|IN|Churu, Rajasthan|28.71|75.48|154|0
+Lashkarpur|IN|Saharanpur, Uttar Pradesh|30.00|77.71|154|0
+Lashkarpur|IN|Sitapur, Uttar Pradesh|27.49|81.00|154|0
+Lashkarpur|IN|Vidisha, Madhya Pradesh|23.62|77.80|154|0
+Lasia|IN|Simdega, Jharkhand|22.76|84.79|154|0
+Lasina|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Lasiyari|IN|Chamoli, Uttarakhand|30.29|79.57|154|0
+Lasjan|IN|Srinagar, Jammu and Kashmir|34.13|74.61|154|0
+Laskana|IN|Surat, Gujarat|21.34|72.75|154|0
+Laskarhat|IN|Dinajpur Dakshin, West Bengal|25.30|88.57|154|0
+Laskari|IN|Banka, Bihar|24.24|84.25|154|0
+Laskari|IN|Madhepura, Bihar|25.93|86.79|154|0
+Laskarpara|IN|West Garo Hills, Meghalaya|25.89|90.35|154|0
+Laskarpathar|IN|Hojai, Assam|26.35|92.70|154|0
+Laskarpur|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Laskarpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Lasona|IN|Latur, Maharashtra|18.26|77.08|154|0
+Lass|IN|Sirohi, Rajasthan|24.79|73.04|154|0
+Lassoi|IN|Malerkotla, Punjab|30.58|76.01|154|0
+Lassuri|IN|Jalandhar, Punjab|31.37|75.38|154|0
+Lastala|IN|Bargarh, Odisha|21.80|83.59|154|0
+Lasudia|IN|Indore, Madhya Pradesh|22.91|76.10|154|0
+Lasudia|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Lasudia|IN|Neemuch, Madhya Pradesh|24.48|75.14|154|0
+Lasudia|IN|Mandsaur, Madhya Pradesh|24.32|75.65|154|0
+Lasudia Brahmin|IN|Dewas, Madhya Pradesh|23.14|76.24|154|0
+Lasudia Ila|IN|Mandsaur, Madhya Pradesh|24.08|76.52|154|0
+Lasudiakhas|IN|Sehore, Madhya Pradesh|23.09|76.86|154|0
+Lasudia Kulmi|IN|Dewas, Madhya Pradesh|23.21|76.26|154|0
+Lasudia Shaha|IN|Jhalawar, Rajasthan|24.27|76.68|154|0
+Lasudiya Surajmal|IN|Ratlam, Madhya Pradesh|23.61|75.74|154|0
+Lasudliya Vijaysinh|IN|Sehore, Madhya Pradesh|22.94|76.72|154|0
+Lasuldiya Malak|IN|Shajapur, Madhya Pradesh|23.25|76.83|154|0
+Lasur|IN|Neemuch, Madhya Pradesh|24.59|74.86|154|0
+Lasura Kd|IN|Buldhana, Maharashtra|20.35|76.11|154|0
+Lasurgaon|IN|Aurangabad, Maharashtra|20.24|74.40|154|0
+Lasurna|IN|Pune, Maharashtra|18.11|75.02|154|0
+Lasuwa|IN|Barmer, Rajasthan|25.68|70.97|154|0
+Lat|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Lata|IN|Purulia, West Bengal|22.81|86.49|154|0
+Latabod|IN|Balod, Chhattisgarh|20.79|81.25|154|0
+Latagaon|IN|Satna, Madhya Pradesh|24.58|81.83|154|0
+Latakel|IN|Simdega, Jharkhand|22.65|85.04|154|0
+Lataki|IN|Giridih, Jharkhand|24.23|86.12|154|0
+Latalaga|IN|Sundargarh, Odisha|22.17|84.39|154|0
+Latamali|IN|Dhar, Madhya Pradesh|22.38|75.19|154|0
+Latani|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Latapara|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Latar|IN|Anuppur, Madhya Pradesh|23.16|81.91|154|0
+Latara|IN|Pali, Rajasthan|25.21|73.37|154|0
+Latar Kundrijor|IN|West Singhbhum, Jharkhand|22.28|85.50|154|0
+Latasera|IN|Uttar Kashi, Uttarakhand|30.78|78.62|154|0
+Latauna|IN|Godda, Jharkhand|24.83|87.17|154|0
+Latauna|IN|Supaul, Bihar|26.12|86.88|154|0
+Lataur|IN|Fatehgarh Sahib, Punjab|30.55|76.40|154|0
+Latawh|IN|Saiha, Mizoram|22.35|92.96|154|0
+Latbeliara|IN|Bankura, West Bengal|23.08|87.33|154|0
+Latbhabanipur|IN|Birbhum, West Bengal|23.67|87.46|154|0
+Latchambhavi|IN|Palnadu, Andhra Pradesh|16.44|79.31|154|0
+Latchannagudipudi|IN|Guntur, Andhra Pradesh|16.46|80.39|154|0
+Latchayyapeta|IN|Parvathipuram Manyam, Andhra Pradesh|18.61|83.53|154|0
+Latchireddipalem|IN|Kakinada, Andhra Pradesh|17.38|82.42|154|0
+Late|IN|Ranchi, Jharkhand|23.36|85.33|154|0
+Lateefpur|IN|Fatehpur, Uttar Pradesh|26.15|80.59|154|0
+Latesara|IN|Janjgir-champa, Chhattisgarh|21.74|83.19|154|0
+Lath|IN|Sonipat, Haryana|29.13|76.69|154|0
+Lath|IN|Rajkot, Gujarat|21.73|70.28|154|0
+Lathakhaman|IN|Simdega, Jharkhand|22.62|84.50|154|0
+Lathanga|IN|Jagatsinghapur, Odisha|20.27|86.44|154|0
+Lathao|IN|Namsai, Arunachal Pradesh|27.74|95.91|154|0
+Lathatoli|IN|Gumla, Jharkhand|23.23|84.12|154|0
+Lathbora|IN|Jashpur, Chhattisgarh|22.55|83.97|154|0
+Lathedi|IN|Kachchh, Gujarat|22.99|69.02|154|0
+Latheya|IN|Palamu, Jharkhand|23.87|85.99|154|0
+Lathi|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Lathi|IN|Chandrapur, Maharashtra|19.55|79.49|154|0
+Lathi|IN|Ganjam, Odisha|19.32|84.79|154|0
+Lathial|IN|Kangra, Himachal Pradesh|31.99|75.86|154|0
+Lathidad|IN|Botad, Gujarat|22.10|71.77|154|0
+Lathigram|IN|Cachar, Assam|24.88|92.88|154|0
+Lathimara|IN|Cachar, Assam|24.88|92.57|154|0
+Lathipada|IN|Ganjam, Odisha|19.79|84.52|154|0
+Lathuni|IN|Udaipur, Rajasthan|24.24|73.38|154|0
+Lathur|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Lati|IN|Gir Somnath, Gujarat|20.87|70.44|154|0
+Latibari|IN|Baksa, Assam|26.43|91.45|154|0
+Latibpur|IN|Howrah, West Bengal|23.15|87.97|154|0
+Latifpur|IN|Meerut, Uttar Pradesh|29.18|78.04|154|0
+Latihanawa|IN|Purbi Champaran, Bihar|26.83|85.01|154|0
+Latingkhal|IN|Jiribam, Manipur|24.73|93.11|154|0
+Latipura|IN|Vadodara, Gujarat|15.59|72.92|154|0
+Latmarka|IN|Kanker, Chhattisgarh|20.10|80.85|154|0
+Latori|IN|Gondia, Maharashtra|21.37|80.47|154|0
+Latori|IN|Surajpur, Chhattisgarh|23.23|83.10|154|0
+Latpanchar|IN|Darjeeling, West Bengal|26.71|88.43|154|0
+Latra|IN|Gumla, Jharkhand|22.99|84.91|154|0
+Latraha|IN|Purnia, Bihar|25.78|87.48|154|0
+Latrahiya|IN|Saran, Bihar|25.89|85.03|154|0
+Latratu|IN|Ranchi, Jharkhand|23.30|85.02|154|0
+Latta|IN|Godda, Jharkhand|24.72|87.15|154|0
+Latta|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Lattabar|IN|Dumka, Jharkhand|24.58|87.01|154|0
+Lat Tara|IN|Pratapgarh, Uttar Pradesh|21.25|81.65|154|0
+Latu|IN|Karimganj, Assam|24.82|92.29|154|0
+Latu|IN|Latehar, Jharkhand|23.94|84.72|154|0
+Latuk|IN|Pakyong, Sikkim|27.28|88.70|154|0
+Laturi|IN|Kota, Rajasthan|24.89|76.42|154|0
+Laturi Gehlot|IN|Agar Malwa, Madhya Pradesh|23.93|76.22|154|0
+Latuwa|IN|Baloda Bazar, Chhattisgarh|21.50|81.50|154|0
+Latwa|IN|Vadodara, Gujarat|15.59|73.78|154|0
+Laua|IN|Sidhi, Madhya Pradesh|24.48|82.14|154|0
+Lauaarikala|IN|Chandauli, Uttar Pradesh|27.30|83.09|154|0
+Laua Lagam|IN|Madhepura, Bihar|25.93|86.79|154|0
+Laubanj|IN|Bageshwar, Uttarakhand|29.78|79.60|154|0
+Lauberia|IN|Birbhum, West Bengal|24.03|87.32|154|0
+Laucha|IN|Kishanganj, Bihar|26.31|87.76|154|0
+Lauda|IN|Mungeli, Chhattisgarh|21.92|81.96|154|0
+Laudaha|IN|Jhargram, West Bengal|22.18|87.16|154|0
+Laudangri|IN|Medinipur West, West Bengal|22.69|87.77|154|0
+Laudidhara|IN|Bargarh, Odisha|21.15|82.85|154|0
+Laufa|IN|Madhubani, Bihar|26.40|86.16|154|0
+Laugaon|IN|Fatehpur, Uttar Pradesh|25.93|80.81|154|0
+Laugram|IN|Bankura, West Bengal|23.04|87.61|154|0
+Lauhar Farna|IN|Bhojpur, Bihar|25.65|84.69|154|0
+Lauhati|IN|24 Paraganas North, West Bengal|22.61|88.52|154|0
+Laujore|IN|Birbhum, West Bengal|23.94|87.36|154|0
+Lauka|IN|Tarn Taran, Punjab|31.33|74.87|154|0
+Laukaha|IN|Supaul, Bihar|26.13|86.61|154|0
+Laukahi|IN|Bahraich, Uttar Pradesh|27.37|81.74|154|0
+Laukahi|IN|Madhubani, Bihar|26.40|86.16|154|0
+Laukahi Isanagar|IN|Kheri, Uttar Pradesh|27.93|81.18|154|0
+Laukahi Mallapur|IN|Kheri, Uttar Pradesh|27.92|81.18|154|0
+Laukahi Sukhasan|IN|Purnia, Bihar|25.78|87.48|154|0
+Laukahwa|IN|Balrampur, Uttar Pradesh|27.49|82.34|154|0
+Laukariya|IN|Pashchim Champaran, Bihar|26.73|84.43|154|0
+Laukhan|IN|Purbi Champaran, Bihar|26.69|85.17|154|0
+Lauki|IN|Dhule, Maharashtra|21.41|74.94|154|0
+Laukiha|IN|Kheri, Uttar Pradesh|28.08|80.83|154|0
+Lauki Khera|IN|Kheri, Uttar Pradesh|28.12|80.27|154|0
+Laul|IN|Solapur, Maharashtra|18.04|75.39|154|0
+Laul|IN|Beed, Maharashtra|19.10|76.19|154|0
+Laulai|IN|Lucknow, Uttar Pradesh|26.87|81.04|154|0
+Lauli|IN|Sitapur, Uttar Pradesh|27.33|80.56|154|0
+Lauloi|IN|Dhenkanal, Odisha|20.74|85.97|154|0
+Launda|IN|Chandauli, Uttar Pradesh|25.28|83.26|154|0
+Laungpur|IN|Bareilly, Uttar Pradesh|28.89|79.60|154|0
+Laupara|IN|Jhargram, West Bengal|22.62|86.78|154|0
+Laupati|IN|Tinsukia, Assam|27.48|95.35|154|0
+Laurh|IN|Supaul, Bihar|25.58|85.22|154|0
+Lauri|IN|Chitrakoot, Uttar Pradesh|25.19|81.24|154|0
+Lauriston|IN|The Nilgiris, Tamil Nadu|11.57|76.50|154|0
+Lauriya|IN|Purbi Champaran, Bihar|26.26|85.26|154|0
+Lautan|IN|Sitamarhi, Bihar|26.27|85.43|154|0
+Lauwa|IN|Saran, Bihar|26.07|84.88|154|0
+Lauwa Beerpur|IN|Gonda, Uttar Pradesh|26.85|82.13|154|0
+Lauwa Kala|IN|Saran, Bihar|26.00|84.69|154|0
+Lauwar|IN|Pratapgarh, Uttar Pradesh|21.25|81.55|154|0
+Lava|IN|Kalimpong, West Bengal|27.12|88.58|154|0
+Lavachha|IN|Surat, Gujarat|21.26|72.93|154|0
+Lavachha|IN|Valsad, Gujarat|20.30|72.98|154|0
+Lavadia|IN|Jamnagar, Gujarat|22.32|70.12|154|0
+Lavakui|IN|Chhotaudepur, Gujarat|15.59|73.42|154|0
+Laval|IN|Kheda, Gujarat|22.75|72.68|154|0
+Lavana|IN|Banas Kantha, Gujarat|24.29|71.76|154|0
+Lavang|IN|Solapur, Maharashtra|17.89|75.13|154|0
+Lavara|IN|Banas Kantha, Gujarat|24.61|71.92|154|0
+Lavari|IN|Sabar Kantha, Gujarat|23.37|73.01|154|0
+Lavarpur|IN|Gandhinagar, Gujarat|22.65|72.47|154|0
+Lavchali|IN|Dang, Gujarat|20.90|73.73|154|0
+Lavedi|IN|Etawah, Uttar Pradesh|26.67|79.11|154|0
+Laveru|IN|Srikakulam, Andhra Pradesh|18.21|83.69|154|0
+Lavet|IN|Surat, Gujarat|21.34|72.75|154|0
+Lavgan|IN|Ratnagiri, Maharashtra|16.90|73.50|154|0
+Lavhali Otur|IN|Ahmednagar, Maharashtra|19.42|73.82|154|0
+Lavidam Agraharam|IN|Vizianagaram, Andhra Pradesh|18.31|83.50|154|0
+Lavsara|IN|Janjgir-champa, Chhattisgarh|21.99|82.86|154|0
+Lavval|IN|Mulugu, Telangana|18.18|80.26|154|0
+Law|IN|Gaya, Bihar|24.62|84.94|154|0
+Lawa|IN|Tehri Garhwal, Uttarakhand|30.23|78.48|154|0
+Lawa|IN|Tonk, Rajasthan|26.35|75.56|154|0
+Lawa|IN|Chhattisgarh|18.63|81.18|154|0
+Lawa|IN|East Singhbum, Jharkhand|22.91|86.39|154|0
+Lawadar|IN|Tonk, Rajasthan|26.05|75.84|154|0
+Lawagaon|IN|Kondagaon, Chhattisgarh|19.15|81.91|154|0
+Lawagara|IN|Latehar, Jharkhand|23.88|84.56|154|0
+Lawaghoghari|IN|Chhindwara, Madhya Pradesh|21.92|78.64|154|0
+Lawale|IN|Pune, Maharashtra|18.54|73.73|154|0
+Lawalong|IN|Chatra, Jharkhand|24.31|85.24|154|0
+Lawan|IN|Mahendragarh, Haryana|28.27|76.14|154|0
+Lawan|IN|Jaisalmer, Rajasthan|26.92|70.91|154|0
+Lawan|IN|Bhind, Madhya Pradesh|26.54|78.74|154|0
+Lawana Bhawaniganj|IN|Pratapgarh, Uttar Pradesh|21.25|81.37|154|0
+Lawani|IN|Tehri Garhwal, Uttarakhand|30.51|78.36|154|0
+Lawani|IN|Madhubani, Bihar|26.36|86.49|154|0
+Lawani Kalan|IN|Unnao, Uttar Pradesh|26.77|80.21|154|0
+Lawapur Mahnar|IN|Vaishali, Bihar|25.61|85.49|154|0
+Lawapur Narain|IN|Vaishali, Bihar|25.61|85.49|154|0
+Lawa Rampur|IN|Siwan, Bihar|26.22|84.36|154|0
+Lawaran|IN|Jodhpur, Rajasthan|26.61|72.28|154|0
+Lawari|IN|Mandsaur, Madhya Pradesh|23.58|76.53|154|0
+Lawasal|IN|Jhalawar, Rajasthan|24.49|76.35|154|0
+Lawatara|IN|Bemetara, Chhattisgarh|21.59|81.50|154|0
+Lawaypora|IN|Bandipora, Jammu and Kashmir|34.44|74.63|154|0
+Lawdanga|IN|Kokrajhar, Assam|26.48|90.15|154|0
+Lawera|IN|Ajmer, Rajasthan|26.30|74.73|154|0
+Lawhala|IN|Buldhana, Maharashtra|20.15|76.57|154|0
+Lawngban|IN|Saiha, Mizoram|22.29|92.87|154|0
+Lawnu|IN|Longding, Arunachal Pradesh|27.42|95.19|154|0
+Lawri Umri|IN|Bhandara, Maharashtra|21.08|80.00|154|0
+Laxamanpatti|IN|Bhadohi, Uttar Pradesh|25.36|82.51|154|0
+Laxamipur|IN|Madhubani, Bihar|26.36|86.49|154|0
+Laximipur|IN|Dumka, Jharkhand|24.35|87.15|154|0
+Laxmakkapalli|IN|Jangoan, Telangana|17.57|79.42|154|0
+Laxman Bharda|IN|Rajnandgaon, Chhattisgarh|20.98|80.80|154|0
+Laxman Bigha|IN|Gaya, Bihar|24.62|84.94|154|0
+Laxmanchanda|IN|Nirmal, Telangana|19.02|78.47|154|0
+Laxman Chapra|IN|Ballia, Uttar Pradesh|25.75|84.56|154|0
+Laxmaneshwar Nath Dham|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Laxmangarh|IN|Chandauli, Uttar Pradesh|25.28|83.12|154|0
+Laxmangarh|IN|Surguja, Chhattisgarh|22.87|82.99|154|0
+Laxmani|IN|Alirajpur, Madhya Pradesh|22.00|74.00|154|0
+Laxman Nagar|IN|Jodhpur, Rajasthan|27.15|73.04|154|0
+Laxman Nagar|IN|Darbhanga, Bihar|25.29|86.32|154|0
+Laxmanpur|IN|Barabanki, Uttar Pradesh|26.84|81.15|154|0
+Laxmanpur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Laxmanpur|IN|Vaishali, Bihar|25.83|85.39|154|0
+Laxmanpur|IN|Darbhanga, Bihar|25.99|86.03|154|0
+Laxmanpur Bazar|IN|Shravasti, Uttar Pradesh|27.66|82.07|154|0
+Laxmanpur Kothi|IN|Shravasti, Uttar Pradesh|27.59|81.60|154|0
+Laxmanpur Pilakh|IN|Kanpur Dehat, Uttar Pradesh|26.57|79.74|154|0
+Laxmanpur Semrahniya|IN|Shravasti, Uttar Pradesh|27.66|82.07|154|0
+Laxmantunda|IN|Giridih, Jharkhand|23.59|86.20|154|0
+Laxmapur|IN|Medak, Telangana|18.13|78.36|154|0
+Laxmapuram|IN|Yadadri Bhuvanagiri, Telangana|17.35|79.12|154|0
+Laxmi dahiwadi|IN|Solapur, Maharashtra|17.48|75.30|154|0
+Laxmidevipally|IN|Bhadradri Kothagudem, Telangana|17.50|80.60|154|0
+Laxmidevipet|IN|Jayashankar Bhupalapally, Telangana|18.30|79.96|154|0
+Laxmidevipeta|IN|Srikakulam, Andhra Pradesh|18.30|83.89|154|0
+Laxmiganj|IN|Rae Bareli, Uttar Pradesh|26.23|81.24|154|0
+Laxmiganj|IN|Siwan, Bihar|25.91|84.21|154|0
+Laxmiganj Mandi|IN|Gwalior, Madhya Pradesh|26.20|78.15|154|0
+Laxmiganj Sisai|IN|Siwan, Bihar|26.22|84.49|154|0
+Laxmikant Ganj|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Laxmikheda|IN|Tapi, Gujarat|21.48|74.20|154|0
+Laxmi Nagar|IN|Balrampur, Uttar Pradesh|27.47|82.44|154|0
+Laxmi Nagar|IN|Mathura, Uttar Pradesh|27.49|77.69|154|0
+Laxminagar|IN|Dewas, Madhya Pradesh|22.51|76.38|154|0
+Laxminagar|IN|Medak, Telangana|18.02|78.09|154|0
+Laxminagar|IN|Jajapur, Odisha|20.90|86.14|154|0
+Laxminagaram|IN|Bhadradri Kothagudem, Telangana|17.86|80.93|154|0
+Laxmi Naik Thanda|IN|Telangana|17.19|79.71|154|0
+Laxminarasapuram|IN|East Godavari, Andhra Pradesh|16.96|81.98|154|0
+Laxminarayanpur|IN|Puri, Odisha|20.12|85.80|154|0
+Laxminarayanpur|IN|Kendrapara, Odisha|20.55|86.31|154|0
+Laxmipally|IN|Mahabubnagar, Telangana|16.63|77.85|154|0
+Laxmipar N|IN|Kachchh, Gujarat|23.45|69.02|154|0
+Laxmipeta|IN|Visakhapatanam, Andhra Pradesh|18.25|82.55|154|0
+Laxmiprasad|IN|Boudh, Odisha|20.86|84.20|154|0
+Laxmipul|IN|24 Paraganas North, West Bengal|22.79|88.59|154|0
+Laxmipur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Laxmipur|IN|Budaun, Uttar Pradesh|28.38|79.00|154|0
+Laxmipur|IN|Deoria, Uttar Pradesh|26.73|83.29|154|0
+Laxmipur|IN|Kushi Nagar, Uttar Pradesh|26.70|83.80|154|0
+Laxmipur|IN|Panna, Madhya Pradesh|24.74|80.28|154|0
+Laxmipur|IN|Kanker, Chhattisgarh|20.02|81.64|154|0
+Laxmipur|IN|Mancherial, Telangana|18.88|79.28|154|0
+Laxmipur|IN|Jagitial, Telangana|18.81|78.98|154|0
+Laxmipur|IN|Karimnagar, Telangana|18.61|79.10|154|0
+Laxmipur|IN|Mahabubabad, Telangana|17.67|80.01|154|0
+Laxmipur|IN|Yadgir, Karnataka|16.54|76.80|154|0
+Laxmipur|IN|Medinipur West, West Bengal|22.82|87.61|154|0
+Laxmipur|IN|Ganjam, Odisha|19.35|84.89|154|0
+Laxmipur|IN|Gajapati, Odisha|18.95|84.28|154|0
+Laxmipur|IN|Kalahandi, Odisha|19.90|83.20|154|0
+Laxmipur|IN|Gaya, Bihar|25.22|84.69|154|0
+Laxmipur|IN|Banka, Bihar|25.90|86.87|154|0
+Laxmipur|IN|Purbi Champaran, Bihar|26.67|85.14|154|0
+Laxmipur|IN|Pashchim Champaran, Bihar|26.89|84.49|154|0
+Laxmipur|IN|Madhubani, Bihar|26.36|86.49|154|0
+Laxmipur|IN|Supaul, Bihar|26.16|86.80|154|0
+Laxmipur|IN|Katihar, Bihar|25.78|87.44|154|0
+Laxmipura|IN|Tonk, Rajasthan|25.10|75.43|154|0
+Laxmipura|IN|Chittorgarh, Rajasthan|24.54|74.28|154|0
+Laxmipura|IN|Bundi, Rajasthan|25.54|76.38|154|0
+Laxmipura|IN|Anand, Gujarat|22.49|72.66|154|0
+Laxmipura|IN|Ballari, Karnataka|15.35|76.78|154|0
+Laxmipuram|IN|Rajanna Sircilla, Telangana|18.36|78.84|154|0
+Laxmipuram|IN|Karimnagar, Telangana|18.45|79.28|154|0
+Laxmipuram|IN|Khammam, Telangana|17.10|80.27|154|0
+Laxmipuram|IN|Bhadradri Kothagudem, Telangana|17.78|80.61|154|0
+Laxmipuram|IN|Khammam, Telangana|17.24|80.56|154|0
+Laxmipuram|IN|Anakapalli, Andhra Pradesh|17.83|82.90|154|0
+Laxmipuram|IN|Visakhapatanam, Andhra Pradesh|18.27|82.53|154|0
+Laxmipur Babhania|IN|Bhagalpur, Bihar|24.30|84.26|154|0
+Laxmipur Baboo|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Laxmipur Bherihari|IN|Pashchim Champaran, Bihar|27.40|83.90|154|0
+Laxmipur Bhojichak|IN|Godda, Jharkhand|25.00|87.21|154|0
+Laxmipur Bisharia|IN|Purnia, Bihar|25.93|86.79|154|0
+Laxmipur Chiraya|IN|Banka, Bihar|24.76|86.26|154|0
+Laxmipurdeurwa|IN|Maharajganj, Uttar Pradesh|27.24|83.71|154|0
+Laxmipurektanga|IN|Maharajganj, Uttar Pradesh|27.15|83.67|154|0
+Laxmipurgirdhar|IN|Purnia, Bihar|24.27|86.33|154|0
+Laxmipur Kakorba|IN|Darbhanga, Bihar|25.91|86.17|154|0
+Laxmipur Khurd|IN|Maharajganj, Uttar Pradesh|27.40|83.75|154|0
+Laxmipur Lalchand|IN|Madhepura, Bihar|25.93|86.79|154|0
+Laxmipur Mishra|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Laxmipur Pokhariya|IN|Purbi Champaran, Bihar|26.86|84.79|154|0
+Laxmipurshiwala|IN|Maharajganj, Uttar Pradesh|27.11|83.64|154|0
+Laxmitola|IN|Dinajpur Dakshin, West Bengal|25.39|88.51|154|0
+Laxmiwadi|IN|Ahmednagar, Maharashtra|19.79|74.47|154|0
+Laxmonia|IN|Dinajpur Uttar, West Bengal|25.87|87.82|154|0
+Layadgundi|IN|Bagalkot, Karnataka|16.04|75.77|154|0
+Layaganda|IN|Visakhapatanam, Andhra Pradesh|18.36|82.88|154|0
+Layekbandh|IN|Bankura, West Bengal|23.19|87.30|154|0
+Layekpara|IN|Bankura, West Bengal|22.90|87.12|154|0
+Laykapur|IN|Jamtara, Jharkhand|23.96|87.20|154|0
+Layra|IN|Vidisha, Madhya Pradesh|24.17|78.09|154|0
+Lazami|IN|Zunheboto, Nagaland|25.86|94.25|154|0
+Lazu|IN|Tirap, Arunachal Pradesh|26.90|95.58|154|0
+L Bhagwati|IN|Madhepura, Bihar|25.93|86.79|154|0
+LBPura|IN|Samastipur, Bihar|25.86|85.78|154|0
+Lc Ashthan|IN|Madhepura, Bihar|25.93|86.79|154|0
+L C Hathras|IN|Hathras, Uttar Pradesh|27.61|78.05|154|0
+Lebaka|IN|Y.S.R., Andhra Pradesh|14.26|79.21|154|0
+Lebaka|IN|Y.S.R., Andhra Pradesh|14.57|78.68|154|0
+Lebda|IN|Balangir, Odisha|20.26|83.02|154|0
+Lebgeri|IN|Koppal, Karnataka|15.41|76.21|154|0
+Lebidi|IN|Bargarh, Odisha|21.29|83.47|154|0
+Lebrang|IN|Tawang, Arunachal Pradesh|27.37|91.50|154|0
+Lebri|IN|Upper Subansiri, Arunachal Pradesh|27.51|94.24|154|0
+Lebukhali|IN|24 Paraganas North, West Bengal|22.38|88.95|154|0
+Lebur|IN|Spsr Nellore, Andhra Pradesh|14.48|80.07|154|0
+Leburbond|IN|Cachar, Assam|24.84|92.81|154|0
+Leda|IN|Mandi, Himachal Pradesh|31.56|76.93|154|0
+Leda|IN|Raipur, Chhattisgarh|18.72|81.84|154|0
+Ledada|IN|Gondia, Maharashtra|21.32|79.87|154|0
+Ledaharia|IN|Dhanbad, Jharkhand|23.73|86.67|154|0
+Ledarmer|IN|Jalore, Rajasthan|25.06|72.35|154|0
+Ledgaon|IN|Dhar, Madhya Pradesh|22.68|75.08|154|0
+Ledhpa|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Ledi|IN|Yamunanagar, Haryana|30.30|77.39|154|0
+Ledi|IN|Maharajganj, Uttar Pradesh|27.33|83.76|154|0
+Ledi|IN|Nagaur, Rajasthan|27.65|74.40|154|0
+Ledo Tikok|IN|Tinsukia, Assam|27.28|95.68|154|0
+Leduka|IN|Jaunpur, Uttar Pradesh|25.83|80.80|154|0
+Leduki|IN|Mirzapur, Uttar Pradesh|24.82|82.49|154|0
+Ledum|IN|East Siang, Arunachal Pradesh|27.94|95.13|154|0
+Leegalamarri|IN|Jagitial, Telangana|18.71|79.12|154|0
+Leel|IN|Kurung Kumey, Arunachal Pradesh|27.50|93.28|154|0
+Leelachela|IN|Karimganj, Assam|24.55|92.43|154|0
+Leela Deva|IN|Sonbhadra, Uttar Pradesh|23.99|82.94|154|0
+Leelam|IN|Pithoragarh, Uttarakhand|30.15|80.25|154|0
+Leelamba|IN|Pali, Rajasthan|26.20|73.94|154|0
+Leelan|IN|Ludhiana, Punjab|30.87|75.47|154|0
+Leelapur Kala|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Leel Camp|IN|Kurung Kumey, Arunachal Pradesh|27.50|93.28|154|0
+Leeli|IN|Alwar, Rajasthan|27.41|76.65|154|0
+Leel Kalan|IN|Gurdaspur, Punjab|31.80|75.36|154|0
+Leelma|IN|Barmer, Rajasthan|25.93|70.52|154|0
+Leelsar|IN|Barmer, Rajasthan|25.50|71.41|154|0
+Leemachouhan|IN|Rajgarh, Madhya Pradesh|23.75|76.49|154|0
+Leemi|IN|Jhalawar, Rajasthan|24.64|76.37|154|0
+Leemri|IN|Dungarpur, Rajasthan|23.63|74.04|154|0
+Leepuram|IN|Kanniyakumari, Tamil Nadu|8.10|77.57|154|0
+Leeri|IN|Ajmer, Rajasthan|26.22|74.53|154|0
+Lefera|IN|Charaideo, Assam|27.09|95.17|154|0
+Leghan|IN|Bhiwani, Haryana|28.70|75.87|154|0
+Legisipalli|IN|Alluri Sitharama Raju, Andhra Pradesh|18.06|82.67|154|0
+Lego|IN|Bankura, West Bengal|23.04|87.61|154|0
+Legon Ki Dhani|IN|Barmer, Rajasthan|26.13|71.93|154|0
+Legship|IN|West District, Sikkim|27.27|88.27|154|0
+Leguntapadu|IN|Spsr Nellore, Andhra Pradesh|14.51|80.02|154|0
+Lehaku|IN|Khargone, Madhya Pradesh|21.75|75.34|154|0
+Lehal|IN|Jalandhar, Punjab|31.16|75.87|154|0
+Lehal Kalan|IN|Sangrur, Punjab|29.88|75.86|154|0
+Lehani|IN|Kushi Nagar, Uttar Pradesh|26.73|83.29|154|0
+Lehani|IN|Washim, Maharashtra|20.11|76.93|154|0
+Lehar|IN|Jammu, Jammu and Kashmir|32.90|74.74|154|0
+Leharka|IN|Amritsar, Punjab|31.74|75.10|154|0
+Lehchora Kalan|IN|Bharatpur, Rajasthan|27.01|77.33|154|0
+Lehegaon|IN|Amravati, Maharashtra|20.97|77.33|154|0
+Lehgadua|IN|Chhindwara, Madhya Pradesh|21.73|79.35|154|0
+Lehli Kalan|IN|Hoshiarpur, Punjab|31.02|75.46|154|0
+Lehra|IN|Ludhiana, Punjab|30.71|75.85|154|0
+Lehra|IN|Aligarh, Uttar Pradesh|27.95|78.47|154|0
+Lehrabazar|IN|Maharajganj, Uttar Pradesh|27.20|83.20|154|0
+Lehra Bega|IN|Bathinda, Punjab|30.25|75.16|154|0
+Lehra Dhur Kot|IN|Bathinda, Punjab|30.26|75.20|154|0
+Lehraian|IN|Fatehabad, Haryana|29.67|75.73|154|0
+Lehra Khanna|IN|Bathinda, Punjab|30.22|75.14|154|0
+Lehrara|IN|Sonipat, Haryana|29.01|76.96|154|0
+Lehri|IN|Bilaspur, Himachal Pradesh|31.37|76.45|154|0
+Lehroon|IN|Pathankot, Punjab|32.26|75.64|154|0
+Lehugaon|IN|Biswanath, Assam|26.71|93.17|154|0
+Lei|IN|Sabar Kantha, Gujarat|23.85|72.90|154|0
+Leibi|IN|Tengnoupal, Manipur|24.39|94.25|154|0
+Leijangphai|IN|Pherzawl, Manipur|24.27|93.28|154|0
+Leimapokpam|IN|Bishnupur, Manipur|24.69|93.84|154|0
+Leimaram|IN|Bishnupur, Manipur|24.71|93.79|154|0
+Leimatak|IN|Churachandpur, Manipur|24.58|93.67|154|0
+Leingangching|IN|Chandel, Manipur|24.65|93.99|154|0
+Leiri|IN|Dima Hasao, Assam|24.54|92.73|154|0
+Leisan|IN|Pherzawl, Manipur|25.50|94.13|154|0
+Leisenzo|IN|Champhai, Mizoram|23.29|93.33|154|0
+Leite|IN|Hnahthial, Mizoram|22.90|92.91|154|0
+Leithum|IN|Champhai, Mizoram|23.24|93.27|154|0
+Leiting|IN|Kamjong, Manipur|24.93|94.30|154|0
+Lejam|IN|Pithoragarh, Uttarakhand|29.84|80.17|154|0
+Lejuar|IN|Saran, Bihar|27.07|77.54|154|0
+Lekang|IN|Lower Subansiri, Arunachal Pradesh|27.31|93.32|154|0
+Lekawada|IN|Gandhinagar, Gujarat|22.62|72.41|154|0
+Lekha|IN|Gadchiroli, Maharashtra|20.36|80.19|154|0
+Lekhanpur|IN|Cuttack, Odisha|20.55|86.08|154|0
+Lekoda|IN|Ujjain, Madhya Pradesh|23.05|75.72|154|0
+Lekoda Anjana|IN|Ujjain, Madhya Pradesh|23.32|75.48|154|0
+Lekri|IN|Alwar, Rajasthan|27.64|76.38|154|0
+Lekshmipuram|IN|Kanniyakumari, Tamil Nadu|8.18|77.28|154|0
+Leku|IN|Dhemaji, Assam|27.83|95.22|154|0
+Lellapalle|IN|Prakasam, Andhra Pradesh|15.99|79.41|154|0
+Lem|IN|Chatra, Jharkhand|24.21|84.87|154|0
+Lembakhul|IN|Kangpokpi, Manipur|24.69|94.06|154|0
+Lembalakudi|IN|Pudukkottai, Tamil Nadu|10.29|78.76|154|0
+Lembhai|IN|Ganjam, Odisha|19.95|84.62|154|0
+Lembo|IN|Jajapur, Odisha|21.00|85.90|154|0
+Lemiking|IN|Upper Subansiri, Arunachal Pradesh|28.34|93.59|154|0
+Lemroo|IN|Korba, Chhattisgarh|22.60|82.83|154|0
+Lemta|IN|Tamenglong, Manipur|24.96|93.72|154|0
+Lemuabad|IN|Patna, Bihar|25.49|85.78|154|0
+Lemur|IN|Ranga Reddy, Telangana|17.14|78.52|154|0
+Lenad Khurd|IN|Thane, Maharashtra|19.51|73.35|154|0
+Lenda|IN|Bargarh, Odisha|22.03|83.78|154|0
+L.Endathur|IN|Chengalpattu, Tamil Nadu|12.61|79.76|154|0
+Lendave Chinchali|IN|Solapur, Maharashtra|17.42|75.31|154|0
+Lendezari|IN|Bhandara, Maharashtra|21.49|79.58|154|0
+Lendhra|IN|Raigarh, Chhattisgarh|21.64|83.03|154|0
+Lendori|IN|Chhindwara, Madhya Pradesh|21.68|78.59|154|0
+Lendra|IN|Dantewada, Chhattisgarh|18.88|81.33|154|0
+Lendu|IN|Khordha, Odisha|19.98|85.55|154|0
+Lendura|IN|Cuttack, Odisha|20.45|86.14|154|0
+Leng|IN|Serchhip, Mizoram|23.16|93.12|154|0
+Lengamara|IN|Medinipur West, West Bengal|22.12|87.23|154|0
+Lengdam|IN|Upper Subansiri, Arunachal Pradesh|28.10|93.58|154|0
+Lengdi|IN|Kurung Kumey, Arunachal Pradesh|27.50|93.47|154|0
+Lengeri Bazar|IN|Dibrugarh, Assam|27.24|94.98|154|0
+Lengeribori|IN|Marigaon, Assam|26.35|92.69|154|0
+Lenglong|IN|Tamenglong, Manipur|25.24|93.70|154|0
+Lengrai|IN|Dibrugarh, Assam|27.38|95.17|154|0
+Lengrijan|IN|Dimapur, Nagaland|25.91|93.69|154|0
+Lengwa|IN|Chatra, Jharkhand|24.21|84.87|154|0
+Lenjha|IN|Balangir, Odisha|20.29|83.09|154|0
+Lenjwara|IN|Bemetara, Chhattisgarh|21.56|81.52|154|0
+Lenkalagadda|IN|Jayashankar Bhupalapally, Telangana|18.67|80.05|154|0
+Lenko|IN|Kurung Kumey, Arunachal Pradesh|27.47|93.37|154|0
+Lenkudipada|IN|Nayagarh, Odisha|20.10|85.10|154|0
+Lensipokhari|IN|Darjeeling, West Bengal|27.04|88.26|154|0
+Leonana|IN|Sirmaur, Himachal Pradesh|30.85|77.30|154|0
+Leondi|IN|Prayagraj, Uttar Pradesh|25.30|81.82|154|0
+Lepajaring|IN|Upper Subansiri, Arunachal Pradesh|27.98|94.22|154|0
+Lepatand|IN|Saraikela Kharsawan, Jharkhand|23.05|85.91|154|0
+Lephori|IN|Phek, Nagaland|25.61|94.62|154|0
+Leporiang H.Q|IN|Papum Pare, Arunachal Pradesh|27.14|93.20|154|0
+Lerha|IN|Deoria, Uttar Pradesh|27.63|83.29|154|0
+Lerhaka|IN|Chandauli, Uttar Pradesh|27.30|83.09|154|0
+Leriak|IN|Upper Subansiri, Arunachal Pradesh|28.73|94.42|154|0
+Leriya|IN|Junagadh, Gujarat|21.40|70.72|154|0
+Lesarda|IN|Bundi, Rajasthan|25.35|75.91|154|0
+Leswa|IN|Ajmer, Rajasthan|26.10|74.32|154|0
+Leswa|IN|Bhilwara, Rajasthan|25.40|74.37|154|0
+Leswa|IN|Chittorgarh, Rajasthan|24.75|74.39|154|0
+Leswin|IN|Chamba, Himachal Pradesh|32.84|76.15|154|0
+Letabera|IN|Simdega, Jharkhand|22.45|84.29|154|0
+Letapalle|IN|Y.S.R., Andhra Pradesh|14.52|78.60|154|0
+Letar|IN|Kheda, Gujarat|15.59|73.14|154|0
+Letchmi Estate|IN|Idukki, Kerala|10.06|77.00|154|0
+Letchumanapatti|IN|Pudukkottai, Tamil Nadu|10.63|78.78|154|0
+Letekupukhuri|IN|Lakhimpur, Assam|27.48|95.01|154|0
+Letemda|IN|Saraikela Kharsawan, Jharkhand|23.14|85.93|154|0
+Leteripar Bazar|IN|Nagaon, Assam|26.41|92.74|154|0
+Letheka|IN|Dhenkanal, Odisha|20.74|86.01|154|0
+Lethingia|IN|Kandhamal, Odisha|20.09|84.06|154|0
+Leti|IN|Champawat, Uttarakhand|29.39|80.26|154|0
+Letoteril|IN|East Singhbum, Jharkhand|22.57|86.01|154|0
+Levidoora|IN|Anantnag, Jammu and Kashmir|33.73|75.15|154|0
+Levinjipuram|IN|Tirunelveli, Tamil Nadu|8.17|77.58|154|0
+Lewa|IN|Yavatmal, Maharashtra|19.91|77.57|154|0
+Lewa|IN|Shivpuri, Madhya Pradesh|25.17|77.46|154|0
+Leya|IN|Kurung Kumey, Arunachal Pradesh|27.43|93.17|154|0
+Leya|IN|Upper Subansiri, Arunachal Pradesh|28.65|94.46|154|0
+Leyangi|IN|West Singhbhum, Jharkhand|22.53|85.82|154|0
+Lezai|IN|Dibrugarh, Assam|27.10|95.22|154|0
+Lezar Mahdewa|IN|Maharajganj, Uttar Pradesh|27.13|83.29|154|0
+Lhas|IN|Jhalawar, Rajasthan|24.38|76.64|154|0
+Lhasurne|IN|Satara, Maharashtra|17.70|74.17|154|0
+Lhor|IN|Mahesana, Gujarat|23.19|72.32|154|0
+Lhou|IN|Tawang, Arunachal Pradesh|27.58|91.94|154|0
+Liabarthy|IN|Telangana|17.75|79.63|154|0
+Liago|IN|Lohit, Arunachal Pradesh|27.54|96.14|154|0
+Libberheri|IN|Haridwar, Uttarakhand|29.77|77.86|154|0
+Libia|IN|Lower Subansiri, Arunachal Pradesh|27.59|93.31|154|0
+Libra|IN|Raigarh, Chhattisgarh|22.11|83.50|154|0
+Libung|IN|Chandel, Manipur|24.19|94.15|154|0
+LIC Colony|IN|Chengalpattu, Tamil Nadu|12.90|80.09|154|0
+Lichana|IN|Nagaur, Rajasthan|27.10|74.95|154|0
+Lichlit|IN|Lower Subansiri, Arunachal Pradesh|27.27|93.39|154|0
+Lichubari|IN|Jorhat, Assam|26.72|94.23|154|0
+Lidaupur|IN|Jalaun, Uttar Pradesh|26.38|79.28|154|0
+Lidhar|IN|Amritsar, Punjab|31.50|75.21|154|0
+Lidhar Kalan|IN|Shahid Bhagat Singh Nagar, Punjab|31.16|75.88|154|0
+Lidhiyayi|IN|Kheri, Uttar Pradesh|27.72|80.37|154|0
+Lidhora|IN|Vidisha, Madhya Pradesh|24.01|77.72|154|0
+Lidhran|IN|Jalandhar, Punjab|31.32|75.59|154|0
+Liduk|IN|Lower Siang, Arunachal Pradesh|27.49|94.31|154|0
+Ligga|IN|Chamba, Himachal Pradesh|32.68|76.03|154|0
+Ligiripukhuri|IN|Sivasagar, Assam|26.99|94.63|154|0
+Ligok Kayi|IN|West Siang, Arunachal Pradesh|28.88|94.27|154|0
+Ligwa Gyadi|IN|East Kameng, Arunachal Pradesh|27.30|93.73|154|0
+Liha BK|IN|Buldhana, Maharashtra|20.88|76.18|154|0
+Lihagaon|IN|Raipur, Chhattisgarh|20.02|81.83|154|0
+Liha Khedi|IN|Aurangabad, Maharashtra|20.27|75.62|154|0
+Lihigaon|IN|Nagpur, Maharashtra|21.15|79.16|154|0
+Lihoda|IN|Gandhinagar, Gujarat|23.20|72.90|154|0
+Likhakchapori|IN|Lakhimpur, Assam|27.23|94.09|154|0
+Likhala|IN|Amreli, Gujarat|21.26|71.45|154|0
+Likhatiya|IN|Dungarpur, Rajasthan|23.53|73.90|154|0
+Likhatwada|IN|Gadchiroli, Maharashtra|20.08|80.46|154|0
+Likhawa|IN|Jhunjhunu, Rajasthan|28.45|75.69|154|0
+Likhi|IN|Sabar Kantha, Gujarat|23.71|73.02|154|0
+Likhi|IN|Khargone, Madhya Pradesh|22.06|75.41|154|0
+Likhithwada|IN|Chandrapur, Maharashtra|19.78|79.69|154|0
+Likhit Pimpri|IN|Jalna, Maharashtra|19.42|76.28|154|0
+Likhmadesar|IN|Bikaner, Rajasthan|27.90|73.87|154|0
+Likhma Ka Bas|IN|Sikar, Rajasthan|27.30|75.34|154|0
+Likhmewala|IN|Ganganagar, Rajasthan|29.52|73.44|154|0
+Likhmisar|IN|Bikaner, Rajasthan|27.90|73.87|154|0
+Liki|IN|Rajsamand, Rajasthan|25.31|73.96|154|0
+Likir|IN|Leh Ladakh, Ladakh|34.29|77.21|154|0
+Likitipadar|IN|Rayagada, Odisha|19.26|83.98|154|0
+Liklikhong Bazar|IN|Imphal East, Manipur|24.90|94.04|154|0
+Lilajhir|IN|Betul, Madhya Pradesh|22.13|78.27|154|0
+Lilaki|IN|Churu, Rajasthan|28.71|75.23|154|0
+Lilanwali|IN|Hanumangarh, Rajasthan|29.70|74.38|154|0
+Lilapar|IN|Morbi, Gujarat|23.08|70.40|154|0
+Lilapore|IN|Valsad, Gujarat|20.64|72.93|154|0
+Lilapur|IN|Surendranagar, Gujarat|22.93|71.83|154|0
+Lilapur|IN|Dibrugarh, Assam|27.35|95.32|154|0
+Lilari|IN|Bhojpur, Bihar|25.39|84.46|154|0
+Lilari Bharauli|IN|Mau, Uttar Pradesh|25.94|83.47|154|0
+Lilas|IN|Bhiwani, Haryana|28.91|75.61|154|0
+Lilasikala|IN|Sonbhadra, Uttar Pradesh|24.09|83.16|154|0
+Lilatari|IN|Dumka, Jharkhand|24.58|87.01|154|0
+Lila Tola|IN|Anuppur, Madhya Pradesh|22.94|81.39|154|0
+Lilaur|IN|Bareilly, Uttar Pradesh|28.31|79.15|154|0
+Lilawati|IN|Churu, Rajasthan|28.45|75.40|154|0
+Lilchha|IN|Arvalli, Gujarat|23.77|73.20|154|0
+Lileanpur|IN|Cachar, Assam|24.83|92.78|154|0
+Lilejhar|IN|Raipur, Chhattisgarh|20.43|81.33|154|0
+Lilen|IN|Peren, Nagaland|25.64|93.60|154|0
+Lilgawan|IN|Raisen, Madhya Pradesh|23.30|78.07|154|0
+Lilhaul|IN|Samastipur, Bihar|25.86|85.78|154|0
+Lili|IN|Bageshwar, Uttarakhand|30.10|79.85|154|0
+Liligada|IN|Gajapati, Odisha|19.46|84.36|154|0
+Liliya|IN|Nagaur, Rajasthan|26.65|74.03|154|0
+Lilkar|IN|Ballia, Uttar Pradesh|26.07|84.06|154|0
+Lilod|IN|Vadodara, Gujarat|21.88|73.23|154|0
+Liloi Kala|IN|Gonda, Uttar Pradesh|26.95|81.90|154|0
+Liloj|IN|Dausa, Rajasthan|27.08|76.64|154|0
+Lilon|IN|Shamli, Uttar Pradesh|29.43|77.29|154|0
+Lilora|IN|Vadodara, Gujarat|15.59|73.52|154|0
+Lilothi Jhala|IN|Dholpur, Rajasthan|26.62|77.43|154|0
+Lilouti|IN|Balrampur, Chhattisgarh|23.52|83.46|154|0
+Lilsi|IN|Sitapur, Uttar Pradesh|27.53|80.90|154|0
+Lilwachh|IN|Rohtas, Bihar|25.30|84.14|154|0
+Lilwal|IN|Hardoi, Uttar Pradesh|27.47|80.21|154|0
+Lilwan|IN|Budaun, Uttar Pradesh|27.76|79.27|154|0
+Lilwani|IN|Banswara, Rajasthan|23.34|74.24|154|0
+Lilwasa|IN|Dungarpur, Rajasthan|23.86|74.01|154|0
+Lily|IN|Kangra, Himachal Pradesh|32.09|76.32|154|0
+Lima|IN|Koraput, Odisha|18.86|82.56|154|0
+Limadhra|IN|Junagadh, Gujarat|21.30|70.58|154|0
+Limadia|IN|Mahisagar, Gujarat|23.26|73.85|154|0
+Limapadar|IN|Rayagada, Odisha|19.30|83.77|154|0
+Limarua|IN|Mandla, Madhya Pradesh|22.50|80.31|154|0
+Limb|IN|Arvalli, Gujarat|23.26|73.02|154|0
+Limb|IN|Sangli, Maharashtra|17.04|74.61|154|0
+Limba|IN|Parbhani, Maharashtra|19.10|76.44|154|0
+Limba|IN|Nirmal, Telangana|19.18|78.04|154|0
+Limbada|IN|Surat, Gujarat|21.44|73.23|154|0
+Limbadia|IN|Ahmadabad, Gujarat|23.12|72.68|154|0
+Limbaganesh|IN|Beed, Maharashtra|18.80|75.65|154|0
+Limbala Hudi|IN|Hingoli, Maharashtra|19.71|76.83|154|0
+Limbarda|IN|Tapi, Gujarat|21.11|73.40|154|0
+Limbarwada|IN|Mahisagar, Gujarat|23.18|73.43|154|0
+Limbavas|IN|Mandsaur, Madhya Pradesh|24.28|74.99|154|0
+Limbdiya|IN|Botad, Gujarat|21.88|71.44|154|0
+Limbgaon|IN|Nanded, Maharashtra|19.18|77.19|154|0
+Limbhoi|IN|Sabar Kantha, Gujarat|23.87|72.99|154|0
+Limbhola|IN|Mahisagar, Gujarat|23.27|73.80|154|0
+Limbi|IN|Tapi, Gujarat|21.33|73.88|154|0
+Limbi|IN|Barwani, Madhya Pradesh|21.95|74.70|154|0
+Limbichincholi|IN|Solapur, Maharashtra|17.60|76.09|154|0
+Limbodapar|IN|Indore, Madhya Pradesh|22.85|75.55|154|0
+Limbodara|IN|Arvalli, Gujarat|23.52|73.62|154|0
+Limbodara|IN|Mahisagar, Gujarat|23.14|73.67|154|0
+Limbodra|IN|Gandhinagar, Gujarat|23.39|72.67|154|0
+Limbol|IN|Dhar, Madhya Pradesh|22.17|74.89|154|0
+Limbuda|IN|Jamnagar, Gujarat|22.61|70.29|154|0
+Limbuda|IN|Junagadh, Gujarat|21.57|70.09|154|0
+Limbuguri|IN|Tinsukia, Assam|27.56|95.32|154|0
+Limbur|IN|Kamareddy, Telangana|18.54|77.68|154|0
+Limda|IN|Sabar Kantha, Gujarat|23.94|73.33|154|0
+Limda|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Limda H|IN|Bhavnagar, Gujarat|21.80|71.64|154|0
+Limdarha|IN|Mahasamund, Chhattisgarh|21.50|81.50|154|0
+Limdi|IN|Vadodara, Gujarat|15.59|74.15|154|0
+Limdi|IN|Bharuch, Gujarat|21.82|72.73|154|0
+Limdi|IN|Narmada, Gujarat|21.85|73.71|154|0
+Limdi Doli|IN|Mahisagar, Gujarat|23.07|73.88|154|0
+Limdi Timba|IN|Mahisagar, Gujarat|23.34|73.61|154|0
+Lime Stone Town Ship|IN|NTR, Andhra Pradesh|16.87|80.09|154|0
+Limet|IN|Bharuch, Gujarat|21.60|73.15|154|0
+Limida|IN|Sundargarh, Odisha|22.36|84.95|154|0
+Limli|IN|Surendranagar, Gujarat|22.67|71.57|154|0
+Limodra|IN|Bharuch, Gujarat|21.74|73.15|154|0
+Limodra|IN|Surat, Gujarat|21.43|73.02|154|0
+Limora|IN|Balod, Chhattisgarh|20.69|81.40|154|0
+Limpangaon|IN|Ahmednagar, Maharashtra|18.45|74.54|154|0
+Limtara|IN|Durg, Chhattisgarh|21.29|81.47|154|0
+Limtara|IN|Rajnandgaon, Chhattisgarh|21.43|81.03|154|0
+Limthan|IN|Banswara, Rajasthan|23.46|74.41|154|0
+Limzar|IN|Navsari, Gujarat|20.73|73.30|154|0
+Line Bazar|IN|Gopalganj, Bihar|26.36|84.33|154|0
+Linga|IN|Dang, Gujarat|20.76|73.79|154|0
+Linga|IN|Amravati, Maharashtra|21.52|78.42|154|0
+Linga|IN|Chhindwara, Madhya Pradesh|21.97|78.93|154|0
+Linga|IN|Chhindwara, Madhya Pradesh|22.33|78.75|154|0
+Lingad|IN|Surat, Gujarat|21.34|72.75|154|0
+Lingadahalli|IN|Tumakuru, Karnataka|13.89|76.90|154|0
+Lingadahalli|IN|Davangere, Karnataka|14.10|75.87|154|0
+Lingadahalli|IN|Haveri, Karnataka|14.50|75.65|154|0
+Lingadahalli|IN|Ballari, Karnataka|15.11|76.66|154|0
+Lingadahalli|IN|Vijayapura, Karnataka|16.47|76.21|154|0
+Lingadhalli|IN|Koppal, Karnataka|15.67|76.34|154|0
+Lingagarh|IN|Kandhamal, Odisha|20.07|84.32|154|0
+Lingagiri|IN|Raipur, Chhattisgarh|18.55|80.74|154|0
+Lingagiri|IN|Warangal, Telangana|17.81|79.85|154|0
+Lingagiri|IN|Suryapet, Telangana|16.88|79.82|154|0
+Lingagudem|IN|Bhadradri Kothagudem, Telangana|17.60|80.34|154|0
+Lingagudem|IN|Khammam, Telangana|17.26|80.67|154|0
+Lingagudem|IN|Khammam, Telangana|17.26|80.24|154|0
+Lingagudem|IN|NTR, Andhra Pradesh|16.90|80.22|154|0
+Lingagudem|IN|Eluru, Andhra Pradesh|17.02|80.97|154|0
+Lingaipally|IN|Medak, Telangana|18.08|78.03|154|0
+Lingajatlapur|IN|Chhindwara, Madhya Pradesh|21.63|78.46|154|0
+Linga Kotwal|IN|Washim, Maharashtra|20.07|76.83|154|0
+Lingal|IN|Jayashankar Bhupalapally, Telangana|18.27|79.75|154|0
+Lingala|IN|Mulugu, Telangana|18.19|80.17|154|0
+Lingala|IN|Khammam, Telangana|17.15|80.51|154|0
+Lingala|IN|Suryapet, Telangana|16.96|79.71|154|0
+Lingala|IN|Eluru, Andhra Pradesh|16.47|81.15|154|0
+Lingala|IN|NTR, Andhra Pradesh|16.95|80.22|154|0
+Lingala Ghanpur|IN|Jangoan, Telangana|16.78|78.58|154|0
+Lingalapadu|IN|NTR, Andhra Pradesh|16.77|80.24|154|0
+Lingalapadu|IN|Spsr Nellore, Andhra Pradesh|14.70|79.87|154|0
+Lingalapalli|IN|Bhadradri Kothagudem, Telangana|17.60|81.06|154|0
+Lingalavalasa|IN|Srikakulam, Andhra Pradesh|18.46|83.75|154|0
+Lingalavalasa|IN|Srikakulam, Andhra Pradesh|18.61|84.16|154|0
+Lingalavalasa|IN|Srikakulam, Andhra Pradesh|18.27|84.00|154|0
+Lingamanaickenpatti|IN|Karur, Tamil Nadu|10.70|77.90|154|0
+Lingamarni|IN|Sonepur, Odisha|21.12|83.61|154|0
+Lingamgunta|IN|Prakasam, Andhra Pradesh|15.56|80.04|154|0
+Lingamguntla|IN|Palnadu, Andhra Pradesh|16.44|80.28|154|0
+Lingamguntla Agraharam|IN|Palnadu, Andhra Pradesh|16.22|80.03|154|0
+Lingampalli|IN|Ranga Reddy, Telangana|17.20|78.72|154|0
+Lingampalli|IN|Medak, Telangana|17.94|77.82|154|0
+Lingampalli|IN|Kamareddy, Telangana|18.24|78.13|154|0
+Lingampalli|IN|Jangoan, Telangana|17.94|79.25|154|0
+Lingampalli|IN|Jangoan, Telangana|17.83|78.93|154|0
+Lingampalli|IN|Y.S.R., Andhra Pradesh|14.52|78.88|154|0
+Lingampalli|IN|Kalaburagi, Karnataka|17.09|77.42|154|0
+Lingampally|IN|Telangana|17.05|77.92|154|0
+Lingampally|IN|Sangareddy, Telangana|17.67|77.78|154|0
+Lingampally|IN|Suryapet, Telangana|17.33|79.70|154|0
+Lingampally|IN|Narayanpet, Telangana|16.56|77.52|154|0
+Lingampaly|IN|Mahabubnagar, Telangana|16.84|78.15|154|0
+Lingamparthi|IN|Kakinada, Andhra Pradesh|17.27|82.13|154|0
+Lingampatti|IN|Tuticorin, Tamil Nadu|9.18|77.91|154|0
+Lingampet|IN|Jagitial, Telangana|18.72|78.75|154|0
+Lingampet|IN|Rajanna Sircilla, Telangana|18.58|78.74|154|0
+Lingampeta|IN|Vizianagaram, Andhra Pradesh|17.99|83.14|154|0
+Lingamukkapalle|IN|Palnadu, Andhra Pradesh|16.00|79.61|154|0
+Linganaboyinacherla|IN|West Godavari, Andhra Pradesh|16.42|81.68|154|0
+Linganamakki|IN|Shivamogga, Karnataka|14.17|74.85|154|0
+Lingankhan Doddi|IN|Raichur, Karnataka|16.10|77.47|154|0
+Linganmath|IN|Belagavi, Karnataka|15.46|74.73|154|0
+Lingannapalem|IN|Khammam, Telangana|17.11|80.41|154|0
+Lingannapet|IN|Rajanna Sircilla, Telangana|18.29|78.60|154|0
+Linganur|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Linganvai|IN|Jogulamba Gadwal, Telangana|15.89|78.09|154|0
+Lingapalem|IN|Eluru, Andhra Pradesh|16.95|80.99|154|0
+Lingapani|IN|Dewas, Madhya Pradesh|22.84|76.97|154|0
+Lingapur|IN|Raipur, Chhattisgarh|18.89|80.32|154|0
+Lingapur|IN|Sangareddy, Telangana|18.01|77.84|154|0
+Lingapur|IN|Medak, Telangana|17.79|78.14|154|0
+Lingapur|IN|Kamareddy, Telangana|18.32|78.31|154|0
+Lingapur|IN|Nirmal, Telangana|19.05|78.72|154|0
+Lingapur|IN|Mancherial, Telangana|18.99|79.16|154|0
+Lingapur|IN|Kumuram Bheem Asifabad, Telangana|19.27|79.03|154|0
+Lingapur|IN|Karimnagar, Telangana|18.44|79.23|154|0
+Lingapur|IN|Jagitial, Telangana|18.75|79.06|154|0
+Lingapur|IN|Siddipet, Telangana|17.99|79.06|154|0
+Lingapur|IN|Bagalkot, Karnataka|16.34|75.63|154|0
+Lingapuram|IN|Mahabubabad, Telangana|17.91|79.81|154|0
+Lingapuram|IN|Mulugu, Telangana|17.92|80.97|154|0
+Lingapuram|IN|Palnadu, Andhra Pradesh|16.54|80.33|154|0
+Lingapuram|IN|Prakasam, Andhra Pradesh|15.58|79.03|154|0
+Lingapuram|IN|Visakhapatanam, Andhra Pradesh|17.57|82.67|154|0
+Lingapuram|IN|Alluri Sitharama Raju, Andhra Pradesh|17.58|81.21|154|0
+Lingaraju Agraharam|IN|Spsr Nellore, Andhra Pradesh|14.92|79.92|154|0
+Lingarajupalem|IN|Anakapalli, Andhra Pradesh|17.44|82.81|154|0
+Lingaraopalem|IN|Palnadu, Andhra Pradesh|16.21|80.21|154|0
+Lingareddipalayam|IN|Pondicherry, Puducherry|11.92|79.63|154|0
+Lingareddipalli|IN|Anantapur, Andhra Pradesh|14.98|78.26|154|0
+Lingareddipalli|IN|Prakasam, Andhra Pradesh|15.43|79.53|154|0
+Lingareddipally|IN|Siddipet, Telangana|18.07|78.52|154|0
+Lingareddy|IN|Kamareddy, Telangana|18.21|78.01|154|0
+Lingareddy Palli|IN|Y.S.R., Andhra Pradesh|14.41|78.79|154|0
+Lingasa|IN|Jalna, Maharashtra|19.45|76.27|154|0
+Lingasamudram|IN|Tirupati, Andhra Pradesh|14.11|79.55|154|0
+Lingathadimedu|IN|Ariyalur, Tamil Nadu|11.13|79.10|154|0
+Lingavadi|IN|Dindigul, Tamil Nadu|10.15|78.18|154|0
+Lingavaram|IN|Krishna, Andhra Pradesh|16.46|81.00|154|0
+Lingbing|IN|Upper Subansiri, Arunachal Pradesh|28.27|93.13|154|0
+Lingbuk Riamukh|IN|Upper Subansiri, Arunachal Pradesh|28.16|94.92|154|0
+Lingchom|IN|West District, Sikkim|27.53|88.51|154|0
+Lingda|IN|Anand, Gujarat|22.69|73.07|154|0
+Lingdem|IN|North District, Sikkim|27.54|88.45|154|0
+Lingdeo|IN|Ahmednagar, Maharashtra|19.44|74.06|154|0
+Lingdhal|IN|Gadag, Karnataka|15.52|75.56|154|0
+Lingdok|IN|North District, Sikkim|27.38|88.57|154|0
+Lingdum|IN|East District, Sikkim|27.33|88.57|154|0
+Lingee|IN|East District, Sikkim|27.37|88.44|154|0
+Lingeti|IN|Alluri Sitharama Raju, Andhra Pradesh|18.17|82.47|154|0
+Lingi|IN|Nanded, Maharashtra|19.83|78.27|154|0
+Lingi|IN|Adilabad, Telangana|19.70|78.38|154|0
+Lingi|IN|Upper Subansiri, Arunachal Pradesh|28.19|94.28|154|0
+Lingia|IN|Darjeeling, West Bengal|27.00|88.24|154|0
+Lingiware|IN|Sangli, Maharashtra|17.42|74.94|154|0
+Lingmoo|IN|South District, Sikkim|27.34|88.48|154|0
+Lingnoor|IN|Sangli, Maharashtra|16.82|74.64|154|0
+Lingojigudem|IN|Yadadri Bhuvanagiri, Telangana|17.26|78.93|154|0
+Lingojipalle|IN|Prakasam, Andhra Pradesh|15.62|79.16|154|0
+Lingshiphai|IN|Pherzawl, Manipur|24.30|93.68|154|0
+Lingsthali|IN|Vadodara, Gujarat|15.59|73.18|154|0
+Lingtam|IN|Pakyong, Sikkim|27.23|88.75|154|0
+Lingthem|IN|North District, Sikkim|27.52|88.50|154|0
+Lingupalli|IN|Kamareddy, Telangana|18.41|78.69|154|0
+Lingwa|IN|Dhar, Madhya Pradesh|21.93|75.25|154|0
+Lingzey|IN|East District, Sikkim|27.30|88.47|154|0
+Linkey|IN|Pakyong, Sikkim|27.23|88.65|154|0
+Linko|IN|Upper Subansiri, Arunachal Pradesh|27.49|93.37|154|0
+Liowokha Old|IN|Wokha, Nagaland|26.10|94.26|154|0
+Lipania|IN|Purulia, West Bengal|23.33|86.37|154|0
+Lipaspali|IN|Sundargarh, Odisha|21.84|83.62|154|0
+Lipin|IN|Lower Siang, Arunachal Pradesh|27.53|94.60|154|0
+Lipinda|IN|Sambalpur, Odisha|21.21|84.13|154|0
+Lipniwave|IN|Raigad, Maharashtra|18.08|73.18|154|0
+Lippa|IN|Kinnaur, Himachal Pradesh|31.60|78.45|154|0
+Lipu Yomcha|IN|West Siang, Arunachal Pradesh|28.72|94.34|154|0
+Liromoba|IN|West Siang, Arunachal Pradesh|28.41|94.29|154|0
+Liromoba|IN|West Siang, Arunachal Pradesh|28.07|94.50|154|0
+Liru|IN|Lower Siang, Arunachal Pradesh|27.41|94.41|154|0
+Lirum|IN|West Siang, Arunachal Pradesh|28.34|94.29|154|0
+Lisadia|IN|Baran, Rajasthan|25.13|76.54|154|0
+Lisarh|IN|Shamli, Uttar Pradesh|29.36|77.34|154|0
+Lisari|IN|Meerut, Uttar Pradesh|28.94|77.70|154|0
+Lisariya|IN|Sikar, Rajasthan|27.40|75.73|154|0
+Lish|IN|West Kameng, Arunachal Pradesh|27.37|92.25|154|0
+Lissing|IN|East Siang, Arunachal Pradesh|28.30|94.48|154|0
+Litani|IN|Hisar, Haryana|29.51|76.34|154|0
+Litan Sareikhong|IN|Imphal East, Manipur|24.96|94.24|154|0
+Liti|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Litia Semaria|IN|Durg, Chhattisgarh|21.34|81.21|154|0
+Litiguda|IN|Koraput, Odisha|18.76|82.93|154|0
+Litipara|IN|Pakur, Jharkhand|24.69|87.62|154|0
+Littran|IN|Jalandhar, Punjab|31.22|75.77|154|0
+Liwachangning|IN|Tengnoupal, Manipur|24.41|94.01|154|0
+Liwasarai|IN|Chandel, Manipur|24.37|94.01|154|0
+Liya|IN|Surendranagar, Gujarat|22.80|71.29|154|0
+Liyai|IN|Senapati, Manipur|25.47|94.30|154|0
+Liyai Khunou|IN|Senapati, Manipur|25.49|94.29|154|0
+L Kachuara|IN|Patna, Bihar|25.37|85.26|154|0
+L Kalyanpur|IN|Lakhisarai, Bihar|25.24|86.07|154|0
+Lkhamohna|IN|Nawada, Bihar|24.83|85.56|154|0
+L Laxmipur|IN|Munger, Bihar|25.12|86.55|154|0
+LMPalapalayam|IN|Erode, Tamil Nadu|11.44|77.52|154|0
+LMPatti|IN|Samastipur, Bihar|25.86|85.78|154|0
+Lnd Peta|IN|Eluru, Andhra Pradesh|17.21|81.51|154|0
+L.N.Pur|IN|Ganjam, Odisha|19.22|84.51|154|0
+Loam|IN|Darbhanga, Bihar|26.22|86.00|154|0
+Lob|IN|Bageshwar, Uttarakhand|29.84|79.78|154|0
+Loba|IN|Birbhum, West Bengal|23.71|87.39|154|0
+Loba|IN|Gajapati, Odisha|19.02|84.29|154|0
+Lobhi|IN|Bhandara, Maharashtra|21.58|79.71|154|0
+Lobi Dariya|IN|Papum Pare, Arunachal Pradesh|27.63|93.37|154|0
+Loch|IN|Kamrup, Assam|26.35|91.73|154|0
+Lochanabori|IN|Marigaon, Assam|26.45|92.42|154|0
+Lochanmati Dangapara|IN|Murshidabad, West Bengal|23.68|88.12|154|0
+Lochanpur|IN|Murshidabad, West Bengal|24.20|88.15|154|0
+Lochapada|IN|Ganjam, Odisha|19.35|84.78|154|0
+Locherla|IN|Vizianagaram, Andhra Pradesh|18.48|83.53|154|0
+Lochum|IN|Kargil, Ladakh|34.16|77.67|154|0
+Lochung|IN|East Kameng, Arunachal Pradesh|27.31|93.36|154|0
+Lod|IN|Almora, Uttarakhand|29.79|79.53|154|0
+Lodai|IN|Kachchh, Gujarat|23.40|69.89|154|0
+Lodam|IN|Jashpur, Chhattisgarh|22.97|84.35|154|0
+Lodana|IN|Gautam Buddha Nagar, Uttar Pradesh|28.12|77.73|154|0
+Lodawal|IN|Dungarpur, Rajasthan|23.90|74.20|154|0
+Loddaputti|IN|Srikakulam, Andhra Pradesh|19.12|84.69|154|0
+Lode|IN|Sangli, Maharashtra|17.04|74.61|154|0
+Loded|IN|Chhattisgarh|18.78|80.53|154|0
+Lodga|IN|Latur, Maharashtra|18.38|76.50|154|0
+Lodh|IN|Ratlam, Madhya Pradesh|23.72|75.37|154|0
+Lodh|IN|Mandsaur, Madhya Pradesh|23.43|76.02|154|0
+Lodha|IN|Banswara, Rajasthan|23.55|74.41|154|0
+Lodha|IN|Balrampur, Chhattisgarh|23.86|83.47|154|0
+Lodhachua|IN|Nayagarh, Odisha|20.11|85.39|154|0
+Lodhamai|IN|Etah, Uttar Pradesh|27.70|78.66|154|0
+Lodhani|IN|Dhenkanal, Odisha|20.88|85.31|154|0
+Lodhare|IN|Nashik, Maharashtra|20.26|74.92|154|0
+Lodhasholi|IN|East Singhbum, Jharkhand|22.48|86.72|154|0
+Lodhasuli|IN|Jhargram, West Bengal|22.37|87.12|154|0
+Lodhaura|IN|Ayodhya, Uttar Pradesh|26.69|81.67|154|0
+Lodhaura|IN|Barabanki, Uttar Pradesh|26.93|81.40|154|0
+Lodhia|IN|Almora, Uttarakhand|29.62|79.66|154|0
+Lodhia|IN|Raigarh, Chhattisgarh|21.60|83.29|154|0
+Lodhi Majra|IN|Rupnagar, Punjab|30.97|76.37|154|0
+Lodhimajra|IN|Solan, Himachal Pradesh|30.91|77.09|154|0
+Lodhipur Milak|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Lodhivali|IN|Raigad, Maharashtra|18.89|73.21|154|0
+Lodhma|IN|Jashpur, Chhattisgarh|22.78|84.00|154|0
+Lodhma|IN|Ranchi, Jharkhand|23.24|85.20|154|0
+Lodhomahat|IN|Darjeeling, West Bengal|27.04|88.26|154|0
+Lodhowal|IN|Ludhiana, Punjab|30.98|75.79|154|0
+Lodhurka|IN|Purulia, West Bengal|23.35|86.53|154|0
+Lodhva|IN|Gir Somnath, Gujarat|20.83|70.57|154|0
+Lodhwan|IN|Kangra, Himachal Pradesh|32.27|75.74|154|0
+Lodhwara|IN|Chitrakoot, Uttar Pradesh|25.25|80.92|154|0
+Lodhwari|IN|Rae Bareli, Uttar Pradesh|26.15|81.33|154|0
+Lodhway|IN|Gaya, Bihar|24.62|84.94|154|0
+Lodi|IN|Shahdol, Madhya Pradesh|23.63|81.49|154|0
+Lodia|IN|Pratapgarh, Rajasthan|24.02|74.46|154|0
+Lodidalanka|IN|Eluru, Andhra Pradesh|16.46|81.30|154|0
+Lodikachari|IN|Dima Hasao, Assam|24.54|92.69|154|0
+Lodipur|IN|Ambedkar Nagar, Uttar Pradesh|26.50|82.59|154|0
+Lodipur|IN|Gaya, Bihar|24.69|84.94|154|0
+Lodipur|IN|Gaya, Bihar|24.62|84.94|154|0
+Lodipur Newada|IN|Hamirpur, Uttar Pradesh|25.78|79.96|154|0
+Lodipur Utrawan|IN|Rae Bareli, Uttar Pradesh|26.32|80.90|154|0
+Lodiyahi|IN|Begusarai, Bihar|25.42|86.13|154|0
+Lodiyana|IN|Ajmer, Rajasthan|25.94|75.00|154|0
+Lodla|IN|Chamoli, Uttarakhand|30.24|79.37|154|0
+Lodna|IN|Bankura, West Bengal|23.14|87.20|154|0
+Lododdi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.48|82.30|154|0
+Lodokore|IN|Kurung Kumey, Arunachal Pradesh|27.57|93.45|154|0
+Lodra|IN|Patan, Gujarat|15.59|71.97|154|0
+Lodrani|IN|Kachchh, Gujarat|23.89|70.63|154|0
+Lodrani|IN|Banas Kantha, Gujarat|24.43|71.38|154|0
+Lodta Haridasot|IN|Jodhpur, Rajasthan|26.73|72.42|154|0
+Loej|IN|Junagadh, Gujarat|21.17|70.07|154|0
+Lofandi|IN|Bilaspur, Chhattisgarh|22.19|82.09|154|0
+Loffa|IN|East Kameng, Arunachal Pradesh|27.23|93.03|154|0
+Logain|IN|Banka, Bihar|24.76|86.91|154|0
+Logain|IN|Godda, Jharkhand|25.03|87.32|154|0
+Logisa|IN|Vizianagaram, Andhra Pradesh|18.29|83.29|154|0
+Logum Jining|IN|West Siang, Arunachal Pradesh|28.20|94.82|154|0
+Loha|IN|Rampur, Uttar Pradesh|28.61|79.16|154|0
+Loha|IN|Churu, Rajasthan|28.00|74.61|154|0
+Loha|IN|Nanded, Maharashtra|19.31|77.59|154|0
+Loha|IN|Jamui, Bihar|24.73|86.31|154|0
+Loha|IN|Madhubani, Bihar|26.36|86.49|154|0
+Lohabaranchak|IN|Medinipur West, West Bengal|22.19|87.41|154|0
+Lohadaha|IN|Murshidabad, West Bengal|23.52|88.31|154|0
+Lohadda|IN|Baghpat, Uttar Pradesh|29.10|77.29|154|0
+Lohadi|IN|Sonbhadra, Uttar Pradesh|24.71|82.82|154|0
+Lohagaon|IN|Vijayapura, Karnataka|16.88|75.61|154|0
+Lohagarh|IN|Jhansi, Uttar Pradesh|25.92|78.99|154|0
+Lohagarh|IN|Pratapgarh, Rajasthan|23.99|74.26|154|0
+Lohai|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Lohajhiri|IN|Chhindwara, Madhya Pradesh|22.60|78.78|154|0
+Lohali|IN|Nainital, Uttarakhand|29.50|79.51|154|0
+Loham|IN|Firozepur, Punjab|30.92|74.62|154|0
+Loham|IN|Satara, Maharashtra|18.74|74.21|154|0
+Lohamarh|IN|Kannauj, Uttar Pradesh|26.96|79.79|154|0
+Lohan|IN|Sheikhpura, Bihar|25.02|85.87|154|0
+Lohana|IN|Ujjain, Madhya Pradesh|22.91|75.37|154|0
+Lohanda|IN|Dinajpur Uttar, West Bengal|25.60|88.12|154|0
+Lohanda|IN|Bihar|24.97|86.03|154|0
+Lohandia Bazar|IN|Godda, Jharkhand|24.50|86.67|154|0
+Lohangi|IN|Chhindwara, Madhya Pradesh|21.68|78.93|154|0
+Lohangi Raiyat|IN|Chhindwara, Madhya Pradesh|22.89|78.25|154|0
+Lohangpur|IN|Barabanki, Uttar Pradesh|26.62|81.38|154|0
+Lohani|IN|Bhiwani, Haryana|28.70|75.87|154|0
+Lohapool|IN|Kalimpong, West Bengal|26.97|88.42|154|0
+Lohar|IN|Jaisalmer, Rajasthan|26.82|69.53|154|0
+Lohar|IN|Purba Bardhaman, West Bengal|23.45|88.10|154|0
+Lohara|IN|Kurukshetra, Haryana|29.99|77.04|154|0
+Lohara|IN|Moga, Punjab|30.86|75.19|154|0
+Lohara|IN|Sri Muktsar Sahib, Punjab|30.06|74.61|154|0
+Lohara|IN|Mandi, Himachal Pradesh|31.59|76.93|154|0
+Lohara|IN|Kangra, Himachal Pradesh|32.09|75.96|154|0
+Lohara|IN|Una, Himachal Pradesh|31.77|76.20|154|0
+Lohara|IN|Sonbhadra, Uttar Pradesh|24.88|83.06|154|0
+Lohara|IN|Latur, Maharashtra|18.37|77.14|154|0
+Lohara|IN|Jalgaon, Maharashtra|20.73|75.55|154|0
+Lohara|IN|Gondia, Maharashtra|21.32|80.39|154|0
+Lohara|IN|Gondia, Maharashtra|21.52|80.15|154|0
+Lohara|IN|Chandrapur, Maharashtra|19.97|79.16|154|0
+Lohara|IN|Chandrapur, Maharashtra|20.52|79.51|154|0
+Lohara|IN|Akola, Maharashtra|20.82|76.76|154|0
+Lohara|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Lohara BK|IN|Hingoli, Maharashtra|19.52|77.15|154|0
+Lohara Izara|IN|Yavatmal, Maharashtra|19.73|77.45|154|0
+Loharakhas|IN|Bhadohi, Uttar Pradesh|25.28|82.46|154|0
+Loharan|IN|Jalandhar, Punjab|31.33|75.58|154|0
+Loharaura|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Loharband|IN|Cachar, Assam|24.65|92.69|154|0
+Loharda|IN|Hamirpur, Himachal Pradesh|31.76|76.42|154|0
+Loharda|IN|Dewas, Madhya Pradesh|22.59|76.59|154|0
+Lohardi|IN|Kangra, Himachal Pradesh|31.71|76.93|154|0
+Lohare|IN|Raigad, Maharashtra|18.01|73.43|154|0
+Lohare Mirpur|IN|Ahmednagar, Maharashtra|19.64|74.39|154|0
+Lohargal|IN|Jhunjhunu, Rajasthan|27.67|75.39|154|0
+Lohargara|IN|Garhwa, Jharkhand|24.49|83.70|154|0
+Lohargarha|IN|Kishanganj, Bihar|26.31|87.76|154|0
+Loharghat|IN|Solan, Himachal Pradesh|31.19|76.84|154|0
+Loharghat|IN|Kamrup, Assam|26.08|91.56|154|0
+Loharheri|IN|Jhajjar, Haryana|28.67|76.75|154|0
+Lohari|IN|Jhajjar, Haryana|28.74|76.51|154|0
+Lohari|IN|Kanpur Dehat, Uttar Pradesh|26.33|80.13|154|0
+Lohari|IN|Prayagraj, Uttar Pradesh|25.44|81.84|154|0
+Lohari|IN|Dehradun, Uttarakhand|30.72|77.84|154|0
+Lohari|IN|Khargone, Madhya Pradesh|22.40|75.47|154|0
+Lohari|IN|Tinsukia, Assam|26.34|94.07|154|0
+Lohari|IN|Banka, Bihar|24.37|87.98|154|0
+Loharia|IN|Banswara, Rajasthan|23.08|74.68|154|0
+Loharibanda|IN|Srikakulam, Andhra Pradesh|18.86|84.56|154|0
+Lohari Bhoor|IN|Amroha, Uttar Pradesh|28.90|78.46|154|0
+Lohari Bk|IN|Jalgaon, Maharashtra|20.66|75.42|154|0
+Lohari Jatu|IN|Bhiwani, Haryana|28.94|76.03|154|0
+Loharijola|IN|Parvathipuram Manyam, Andhra Pradesh|18.78|83.87|154|0
+Lohari Ragho|IN|Hisar, Haryana|29.22|76.14|154|0
+Lohari Sawanga|IN|Nagpur, Maharashtra|21.26|78.40|154|0
+Loharka Kalan|IN|Amritsar, Punjab|31.73|74.86|154|0
+Loharkatha|IN|Nalbari, Assam|26.16|91.21|154|0
+Loharkhet|IN|Bageshwar, Uttarakhand|29.95|79.90|154|0
+Loharki|IN|Jaisalmer, Rajasthan|27.11|71.87|154|0
+Loharli|IN|Hamirpur, Himachal Pradesh|31.43|76.57|154|0
+Loharli|IN|Una, Himachal Pradesh|31.70|76.34|154|0
+Lohar Majra Kalan|IN|Fatehgarh Sahib, Punjab|30.69|76.33|154|0
+Lohar Majra Khurd|IN|Fatehgarh Sahib, Punjab|30.76|76.40|154|0
+Lohar Partapura|IN|Jalandhar, Punjab|31.35|75.62|154|0
+Loharpur|IN|Barabanki, Uttar Pradesh|26.91|81.35|154|0
+Loharpur|IN|Murshidabad, West Bengal|24.64|87.99|154|0
+Loharpurwa|IN|Gorakhpur, Uttar Pradesh|27.04|83.26|154|0
+Loharsan|IN|Sant Kabeer Nagar, Uttar Pradesh|27.00|83.04|154|0
+Loharsi|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Loharsi|IN|Janjgir-champa, Chhattisgarh|21.78|82.34|154|0
+Loharsingh|IN|Raigarh, Chhattisgarh|21.84|83.35|154|0
+Loharsison|IN|Bilaspur, Chhattisgarh|21.77|82.34|154|0
+Loharwa|IN|Barmer, Rajasthan|25.23|71.53|154|0
+Loharwada|IN|Jaipur, Rajasthan|26.80|74.95|154|0
+Loharwara|IN|Charki Dadri, Haryana|28.67|76.37|154|0
+Loharwara|IN|Tonk, Rajasthan|27.56|75.71|154|0
+Loharwara|IN|Ajmer, Rajasthan|26.30|74.37|154|0
+Loharwin|IN|Bilaspur, Himachal Pradesh|31.45|76.73|154|0
+Lohata|IN|Osmanabad, Maharashtra|18.57|76.02|154|0
+Lohatar|IN|Jalgaon, Maharashtra|20.65|75.27|154|0
+Lohat baddi|IN|Ludhiana, Punjab|30.62|75.71|154|0
+Lohathal|IN|Pithoragarh, Uttarakhand|29.86|80.03|154|0
+Lohattar|IN|Kanker, Chhattisgarh|20.34|80.87|154|0
+Lohawat Jatabas|IN|Jodhpur, Rajasthan|27.05|72.56|154|0
+Lohaypalli|IN|Ranga Reddy, Telangana|17.04|78.83|154|0
+Lohban|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Lohbandha|IN|Godda, Jharkhand|24.83|87.17|154|0
+Lohchi|IN|Munger, Bihar|25.12|86.55|154|0
+Lohda|IN|Chitrakoot, Uttar Pradesh|25.34|80.94|154|0
+Lohdan|IN|Kaimur (bhabua), Bihar|25.05|83.44|154|0
+Lohepar|IN|Maharajganj, Uttar Pradesh|27.15|83.76|154|0
+Lohesra|IN|Nirmal, Telangana|19.03|78.09|154|0
+Lohgad|IN|Nagpur, Maharashtra|21.42|78.70|154|0
+Lohgad|IN|Akola, Maharashtra|20.48|77.08|154|0
+Lohgaon|IN|Osmanabad, Maharashtra|17.80|76.22|154|0
+Lohgaon|IN|Ahmednagar, Maharashtra|19.59|74.50|154|0
+Lohgaon|IN|Ahmednagar, Maharashtra|19.25|74.51|154|0
+Lohgaon|IN|Aurangabad, Maharashtra|19.60|75.27|154|0
+Lohgaon|IN|Parbhani, Maharashtra|19.15|76.80|154|0
+Lohgaon|IN|Hingoli, Maharashtra|19.69|77.04|154|0
+Lohgaon|IN|Amravati, Maharashtra|20.60|77.68|154|0
+Lohgara|IN|Prayagraj, Uttar Pradesh|25.30|81.81|154|0
+Lohgarh|IN|Moga, Punjab|30.93|75.26|154|0
+Lohgarh|IN|Amritsar, Punjab|31.56|75.21|154|0
+Lohgarh Thakran|IN|Firozepur, Punjab|30.92|74.62|154|0
+Lohi|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Lohia Head|IN|Udam Singh Nagar, Uttarakhand|28.92|80.02|154|0
+Lohijara|IN|Gopalganj, Bihar|26.41|84.59|154|0
+Lohinda|IN|Jaunpur, Uttar Pradesh|25.86|81.86|154|0
+Lohitha|IN|Hanumakonda, Telangana|17.84|79.66|154|0
+Lohitmukh|IN|Biswanath, Assam|26.71|92.90|154|0
+Lohitpur|IN|Lohit, Arunachal Pradesh|28.00|96.21|154|0
+Lohiya|IN|Meerut, Uttar Pradesh|29.16|77.73|154|0
+Lohiya|IN|Bikaner, Rajasthan|27.72|72.88|154|0
+Lohiyanagar|IN|Sitapur, Uttar Pradesh|28.80|79.03|154|0
+Lohiya Nagar|IN|Bahraich, Uttar Pradesh|28.05|81.33|154|0
+Lohjhar|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Lohjhara|IN|Ambedkar Nagar, Uttar Pradesh|26.48|82.41|154|0
+Lohna|IN|Madhubani, Bihar|26.36|86.49|154|0
+Lohoner|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Lohra|IN|Banda, Uttar Pradesh|25.55|80.95|154|0
+Lohra|IN|Jamui, Bihar|24.94|86.17|154|0
+Lohrala|IN|Nanded, Maharashtra|18.80|77.58|154|0
+Lohra Mau|IN|Sultanpur, Uttar Pradesh|26.21|82.10|154|0
+Lohsana Bara|IN|Churu, Rajasthan|28.43|75.19|154|0
+Lohsana Chhota|IN|Churu, Rajasthan|28.40|75.21|154|0
+Lohsari|IN|Muzaffarpur, Bihar|26.15|85.49|154|0
+Lohsimbly|IN|Patiala, Punjab|30.36|76.36|154|0
+Loicha|IN|Bundi, Rajasthan|25.27|75.56|154|0
+Loiliang|IN|Lohit, Arunachal Pradesh|27.94|96.16|154|0
+Loiliang|IN|Anjaw, Arunachal Pradesh|27.58|96.42|154|0
+Loing|IN|Raigarh, Chhattisgarh|21.86|83.49|154|0
+Loinga|IN|Bhavnagar, Gujarat|21.22|71.87|154|0
+Loinga|IN|Palamu, Jharkhand|23.57|85.65|154|0
+Loi Sarai|IN|Muzaffarnagar, Uttar Pradesh|29.32|77.41|154|0
+Loisingh|IN|Jharsuguda, Odisha|21.86|83.92|154|0
+Loisingi|IN|Kandhamal, Odisha|20.53|83.87|154|0
+Loitang Leikinthabi|IN|Imphal West, Manipur|24.89|93.87|154|0
+Lokai|IN|Giridih, Jharkhand|24.28|85.36|154|0
+Lokai|IN|Koderma, Jharkhand|24.47|85.61|154|0
+Lokaldari|IN|Betul, Madhya Pradesh|21.48|77.50|154|0
+Lokali|IN|Belagavi, Karnataka|15.66|74.57|154|0
+Lokamaleswaram North|IN|Thrissur, Kerala|10.23|76.19|154|0
+Lokanathapura|IN|Chikkamagaluru, Karnataka|13.42|75.36|154|0
+Lokbad|IN|Dhanbad, Jharkhand|23.90|86.27|154|0
+Loke|IN|Upper Subansiri, Arunachal Pradesh|28.24|93.46|154|0
+Lokebadi|IN|Kandhamal, Odisha|20.08|84.17|154|0
+Lokenathpur|IN|Murshidabad, West Bengal|24.35|87.90|154|0
+Lokepith Bishnupur|IN|Medinipur West, West Bengal|22.38|87.74|154|0
+Lokesor|IN|Kheri, Uttar Pradesh|27.94|80.72|154|0
+Lokhanda|IN|Buldhana, Maharashtra|20.35|76.24|154|0
+Lokhandi|IN|Jashpur, Chhattisgarh|22.90|84.25|154|0
+Lokhandi Sawargaon|IN|Beed, Maharashtra|18.69|76.32|154|0
+Lokhari|IN|Shivpuri, Madhya Pradesh|25.48|77.31|154|0
+Lokhesole|IN|Bankura, West Bengal|23.08|87.33|154|0
+Lokikere|IN|Davangere, Karnataka|14.30|75.93|154|0
+Lokikere|IN|Vijaynagar, Karnataka|14.63|76.50|154|0
+Lokiya Tahir|IN|Balrampur, Uttar Pradesh|27.14|82.39|154|0
+Loklung|IN|Dibang Valley, Arunachal Pradesh|27.57|95.34|154|0
+Lokmanipur|IN|Pauri Garhwal, Uttarakhand|29.75|78.53|154|0
+Lokmanpur|IN|Bhagalpur, Bihar|24.36|84.03|154|0
+Loknathpur|IN|Sultanpur, Uttar Pradesh|26.27|82.47|154|0
+Lokpeng|IN|East Siang, Arunachal Pradesh|28.13|94.55|154|0
+Lokpur|IN|Kannauj, Uttar Pradesh|27.12|79.44|154|0
+Lokpur|IN|Birbhum, West Bengal|23.87|87.28|154|0
+Lokra|IN|Gurugram, Haryana|28.27|76.74|154|0
+Lokshala|IN|Bhavnagar, Gujarat|21.42|72.19|154|0
+Lokur|IN|Dharwad, Karnataka|15.60|74.97|154|0
+Lokur|IN|Belagavi, Karnataka|16.72|74.79|154|0
+Lokurthy|IN|Narayanpet, Telangana|16.88|77.52|154|0
+Lola|IN|Amritsar, Punjab|31.63|75.08|154|0
+Lolada|IN|Patan, Gujarat|15.59|72.67|154|0
+Lolawa|IN|Barmer, Rajasthan|25.57|71.96|154|0
+Lolay|IN|Kalimpong, West Bengal|27.06|88.47|154|0
+Loliem Polem|IN|South Goa, Goa|15.71|73.21|154|0
+Loliya|IN|Ahmadabad, Gujarat|22.52|72.17|154|0
+Loliyana|IN|Bhavnagar, Gujarat|21.94|71.79|154|0
+Lolki|IN|Surajpur, Chhattisgarh|23.57|83.23|154|0
+Lolla|IN|Konaseema, Andhra Pradesh|16.89|82.00|154|0
+Lolugu|IN|Srikakulam, Andhra Pradesh|18.35|83.76|154|0
+Loma|IN|Muzaffarpur, Bihar|26.12|85.36|154|0
+Loma|IN|Vaishali, Bihar|26.00|85.08|154|0
+Lomada|IN|Y.S.R., Andhra Pradesh|14.60|78.22|154|0
+Lonad|IN|Thane, Maharashtra|19.27|72.96|154|0
+Lonagra|IN|Akola, Maharashtra|20.84|76.91|154|0
+Lonar|IN|Hardoi, Uttar Pradesh|27.10|80.10|154|0
+Lonara|IN|Gondia, Maharashtra|21.27|79.88|154|0
+Lonara|IN|Khargone, Madhya Pradesh|21.93|75.39|154|0
+Lonarwadi|IN|Sangli, Maharashtra|16.94|74.95|154|0
+Lonarwadi|IN|Nashik, Maharashtra|19.82|73.97|154|0
+Lonavelli|IN|Kumuram Bheem Asifabad, Telangana|19.55|79.64|154|0
+Lonbehel|IN|Yavatmal, Maharashtra|20.06|77.95|154|0
+Lon BK|IN|Jalgaon, Maharashtra|21.09|74.94|154|0
+Lond|IN|Nawada, Bihar|24.77|85.43|154|0
+Londa|IN|East Kameng, Arunachal Pradesh|27.31|93.11|154|0
+Londa|IN|Kaimur (bhabua), Bihar|24.70|83.73|154|0
+Londewadi|IN|Solapur, Maharashtra|17.81|75.64|154|0
+Londhare|IN|Nandurbar, Maharashtra|21.53|74.59|154|0
+Londhave|IN|Jalgaon, Maharashtra|21.01|74.99|154|0
+Londhe|IN|Jalgaon, Maharashtra|20.60|74.87|154|0
+Londholi|IN|Chandrapur, Maharashtra|20.06|79.88|154|0
+Londra|IN|Gumla, Jharkhand|23.10|84.84|154|0
+Lonere|IN|Raigad, Maharashtra|18.16|73.31|154|0
+Lonetree|IN|Idukki, Kerala|9.68|77.00|154|0
+Longa|IN|Gumla, Jharkhand|22.85|85.45|154|0
+Longai|IN|Karimganj, Assam|24.41|92.30|154|0
+Longaighat|IN|Karimganj, Assam|24.88|92.34|154|0
+Longai Road|IN|Karimganj, Assam|24.88|92.34|154|0
+Longa Koireng|IN|Kangpokpi, Manipur|24.80|93.78|154|0
+Longasar|IN|Jaisalmer, Rajasthan|26.46|71.75|154|0
+Longchem|IN|Mokokchung, Nagaland|26.62|94.50|154|0
+Longching|IN|Mon, Nagaland|26.52|94.94|154|0
+Longchong-I|IN|Changlang, Arunachal Pradesh|27.20|96.21|154|0
+Longchong - II|IN|Changlang, Arunachal Pradesh|27.20|96.22|154|0
+Longdi|IN|Bhavnagar, Gujarat|21.21|71.89|154|0
+Longding Koling H.Q|IN|Kurung Kumey, Arunachal Pradesh|27.05|93.41|154|0
+Longfong|IN|Longding, Arunachal Pradesh|26.78|95.29|154|0
+Long Gaon|IN|Tinsukia, Assam|27.28|95.68|154|0
+Longi Kalan|IN|Moradabad, Uttar Pradesh|29.19|78.86|154|0
+Longja|IN|Chandel, Manipur|24.14|93.81|154|0
+Longjang|IN|Mokokchung, Nagaland|26.46|94.55|154|0
+Longkhaw|IN|Longding, Arunachal Pradesh|26.46|95.14|154|0
+Longkhojan|IN|Longding, Arunachal Pradesh|27.62|95.21|154|0
+Longkhu|IN|Dima Hasao, Assam|24.98|92.83|154|0
+Longkhum|IN|Mokokchung, Nagaland|26.26|94.41|154|0
+Longkong|IN|Mokokchung, Nagaland|26.39|94.62|154|0
+Longlefoth|IN|Kurung Kumey, Arunachal Pradesh|27.46|93.25|154|0
+Longmatra|IN|Kiphire, Nagaland|25.79|94.75|154|0
+Longmisa|IN|Mokokchung, Nagaland|26.36|94.60|154|0
+Longnak|IN|Mokokchung, Nagaland|26.50|94.44|154|0
+Longni|IN|Mandi, Himachal Pradesh|31.79|76.73|154|0
+Longnit|IN|Karbi Anglong, Assam|25.84|93.44|154|0
+Longodeva|IN|Moga, Punjab|30.97|74.99|154|0
+Longpi|IN|Jiribam, Manipur|24.62|93.34|154|0
+Longpong|IN|Pakke Kessang, Arunachal Pradesh|27.12|93.16|154|0
+Longpong Senghe|IN|Mon, Nagaland|26.77|95.07|154|0
+Longpotia|IN|Charaideo, Assam|27.06|95.09|154|0
+Longpram|IN|Tamenglong, Manipur|25.14|93.57|154|0
+Longran Village|IN|Changlang, Arunachal Pradesh|27.13|95.42|154|0
+Longsa|IN|Mokokchung, Nagaland|26.22|94.55|154|0
+Longsari|IN|Dhar, Madhya Pradesh|22.30|74.88|154|0
+Longsom|IN|Longding, Arunachal Pradesh|26.56|95.18|154|0
+Longtang|IN|Tuensang, Nagaland|26.33|94.74|154|0
+Longtokur|IN|Tuensang, Nagaland|26.14|94.70|154|0
+Longtsung|IN|Wokha, Nagaland|26.10|94.10|154|0
+Longuparthi|IN|Visakhapatanam, Andhra Pradesh|18.14|82.98|154|0
+Longvi|IN|Changlang, Arunachal Pradesh|27.17|96.35|154|0
+Longwa|IN|Mon, Nagaland|26.67|95.19|154|0
+Lonhra|IN|Hardoi, Uttar Pradesh|27.15|80.39|154|0
+Lonhtpur|IN|Amreli, Gujarat|20.59|71.23|154|0
+Loni|IN|Osmanabad, Maharashtra|18.29|75.44|154|0
+Loni|IN|Latur, Maharashtra|18.37|77.14|154|0
+Loni|IN|Beed, Maharashtra|19.06|75.37|154|0
+Loni|IN|Satara, Maharashtra|18.12|74.04|154|0
+Loni|IN|Jalna, Maharashtra|19.34|76.19|154|0
+Loni|IN|Nanded, Maharashtra|19.27|77.42|154|0
+Loni|IN|Nanded, Maharashtra|18.39|77.45|154|0
+Loni|IN|Nanded, Maharashtra|19.70|78.16|154|0
+Loni|IN|Buldhana, Maharashtra|20.35|76.06|154|0
+Loni|IN|Amravati, Maharashtra|21.47|78.21|154|0
+Loni|IN|Yavatmal, Maharashtra|20.39|78.12|154|0
+Loni|IN|Yavatmal, Maharashtra|19.75|75.71|154|0
+Loni|IN|Burhanpur, Madhya Pradesh|21.27|76.14|154|0
+Loniadeeh|IN|Azamgarh, Uttar Pradesh|26.07|82.87|154|0
+Loni Arab|IN|Washim, Maharashtra|20.57|77.60|154|0
+Loni Bhapkar|IN|Pune, Maharashtra|18.16|74.42|154|0
+Loni BK|IN|Vijayapura, Karnataka|17.31|75.78|154|0
+Loni Deokar|IN|Pune, Maharashtra|18.21|74.93|154|0
+Loni Gaoli|IN|Buldhana, Maharashtra|20.14|76.56|154|0
+Lonighat|IN|Beed, Maharashtra|18.70|75.61|154|0
+Loni Haveli|IN|Ahmednagar, Maharashtra|18.88|74.36|154|0
+Lonikand|IN|Pune, Maharashtra|18.63|74.03|154|0
+Loni Katra|IN|Barabanki, Uttar Pradesh|26.61|81.25|154|0
+Lonikurd|IN|Sangareddy, Telangana|17.75|77.84|154|0
+Loni Masadpur|IN|Ahmednagar, Maharashtra|18.47|75.62|154|0
+Loni Mavala|IN|Ahmednagar, Maharashtra|19.05|74.23|154|0
+Loni Sm|IN|Washim, Maharashtra|19.91|76.62|154|0
+Loni Takli|IN|Amravati, Maharashtra|20.79|77.68|154|0
+Loni Vyanknath|IN|Ahmednagar, Maharashtra|18.71|74.59|154|0
+Lonje|IN|Jalgaon, Maharashtra|20.39|75.09|154|0
+Lonjo|IN|West Singhbhum, Jharkhand|22.63|85.49|154|0
+Lonkhairi|IN|Nagpur, Maharashtra|21.28|79.06|154|0
+Lonkhairi Tukum|IN|Chandrapur, Maharashtra|20.20|79.71|154|0
+Lonkheda|IN|Dhule, Maharashtra|21.09|74.52|154|0
+Lonkheda|IN|Nandurbar, Maharashtra|21.57|74.49|154|0
+Lonkhedi|IN|Dhule, Maharashtra|20.90|74.53|154|0
+Lon Pirache|IN|Jalgaon, Maharashtra|20.62|75.14|154|0
+Lonsara Khurd|IN|Barwani, Madhya Pradesh|22.01|74.98|154|0
+Lonshi|IN|Raigad, Maharashtra|18.21|73.28|154|0
+Lonvire|IN|Solapur, Maharashtra|17.32|75.17|154|0
+Lonwadi|IN|Aurangabad, Maharashtra|20.30|75.65|154|0
+Lonwahi|IN|Chandrapur, Maharashtra|20.30|79.67|154|0
+Look|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Lookhi|IN|Rewari, Haryana|28.41|76.40|154|0
+Loomamau|IN|Hardoi, Uttar Pradesh|27.14|80.53|154|0
+Loona|IN|Jhunjhunu, Rajasthan|28.20|75.34|154|0
+Loonawas|IN|Jalore, Rajasthan|25.12|72.11|154|0
+Loonawas Kallan|IN|Jodhpur, Rajasthan|26.30|72.98|154|0
+Loonawas Khara|IN|Jodhpur, Rajasthan|26.08|72.81|154|0
+Loonkhan|IN|Bikaner, Rajasthan|28.67|72.95|154|0
+Lootu|IN|Jhunjhunu, Rajasthan|28.22|75.25|154|0
+Lopada|IN|Udaipur, Rajasthan|24.82|74.01|154|0
+Lopali|IN|Barmer, Rajasthan|26.01|71.83|154|0
+Lopatnuthala|IN|Y.S.R., Andhra Pradesh|14.50|78.09|154|0
+Lopoke|IN|Amritsar, Punjab|31.72|74.63|154|0
+Lopon|IN|Moga, Punjab|30.82|75.17|154|0
+Lopudi|IN|Eluru, Andhra Pradesh|16.92|80.95|154|0
+Lopudi|IN|Anakapalli, Andhra Pradesh|17.82|82.85|154|0
+Lora - I & II|IN|Papum Pare, Arunachal Pradesh|27.17|93.58|154|0
+Loram|IN|Chatra, Jharkhand|24.30|85.16|154|0
+Lore i|IN|Sindhudurg, Maharashtra|16.40|73.74|154|0
+Lore II|IN|Sindhudurg, Maharashtra|16.41|73.76|154|0
+Lorenthepi|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Loretto|IN|Dakshina Kannada, Karnataka|12.93|75.04|154|0
+Lorha|IN|Umaria, Madhya Pradesh|23.52|80.77|154|0
+Lorhi|IN|Sonbhadra, Uttar Pradesh|24.66|83.05|154|0
+Loria|IN|Kachchh, Gujarat|23.43|69.68|154|0
+Loriatanr|IN|Giridih, Jharkhand|24.69|85.92|154|0
+Lorli|IN|Dehradun, Uttarakhand|30.70|77.87|154|0
+Loroli|IN|Nagaur, Rajasthan|27.09|74.61|154|0
+Lorpur|IN|Ambedkar Nagar, Uttar Pradesh|26.39|82.56|154|0
+Lorta Achalawatan|IN|Jodhpur, Rajasthan|26.92|72.39|154|0
+Lorwara|IN|Sawai Madhopur, Rajasthan|26.14|76.31|154|0
+Lorwara|IN|Sikar, Rajasthan|27.56|75.71|154|0
+Losal Chhoti|IN|Sikar, Rajasthan|27.39|74.97|154|0
+Losami|IN|Phek, Nagaland|25.62|94.44|154|0
+Losari gutlapadu|IN|West Godavari, Andhra Pradesh|16.41|81.47|154|0
+Loshghani|IN|Lakhisarai, Bihar|25.22|86.31|154|0
+Losing|IN|Udaipur, Rajasthan|24.80|73.63|154|0
+Lota|IN|Kurung Kumey, Arunachal Pradesh|28.03|93.47|154|0
+Lotakigaon|IN|Dhemaji, Assam|27.43|94.31|154|0
+Lotan|IN|Siddharth Nagar, Uttar Pradesh|27.37|83.15|154|0
+Lotana|IN|Sirohi, Rajasthan|24.77|72.92|154|0
+Lotapahar|IN|West Singhbhum, Jharkhand|22.62|85.57|154|0
+Lotapata|IN|Coochbehar, West Bengal|26.49|89.24|154|0
+Lotarh|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Lotarva|IN|Tapi, Gujarat|20.82|73.28|154|0
+Loteshwar|IN|Patan, Gujarat|15.59|72.67|154|0
+Lotewadi|IN|Solapur, Maharashtra|17.45|75.19|154|0
+Lother|IN|Visakhapatanam, Andhra Pradesh|18.34|83.05|154|0
+Lothra|IN|Etah, Uttar Pradesh|27.37|78.78|154|0
+Lothugedda|IN|Vizianagaram, Andhra Pradesh|18.33|83.21|154|0
+Lothuvagu|IN|Bhadradri Kothagudem, Telangana|17.57|80.62|154|0
+Lotia|IN|Jhunjhunu, Rajasthan|28.29|75.78|154|0
+Lotia|IN|Chhotaudepur, Gujarat|15.59|73.17|154|0
+Lotiakrishna|IN|Agar Malwa, Madhya Pradesh|24.94|76.14|154|0
+Lotiya|IN|Chhindwara, Madhya Pradesh|22.39|78.56|154|0
+Lotiyajunarda|IN|Ujjain, Madhya Pradesh|23.65|75.74|154|0
+Lotkhedi|IN|Mandsaur, Madhya Pradesh|23.87|76.17|154|0
+Lotna|IN|Unnao, Uttar Pradesh|26.47|80.94|154|0
+Lototi|IN|Pali, Rajasthan|26.23|73.91|154|0
+Loto Yangfo|IN|East Kameng, Arunachal Pradesh|27.45|93.44|154|0
+Lotsu|IN|Wokha, Nagaland|26.07|94.08|154|0
+Lotturu|IN|Srikakulam, Andhra Pradesh|18.86|84.35|154|0
+Lotwa|IN|Gumla, Jharkhand|22.87|84.58|154|0
+Lotwada|IN|Amravati, Maharashtra|20.90|77.18|154|0
+Lotwara|IN|Dausa, Rajasthan|26.99|76.73|154|0
+Louda|IN|Bankura, West Bengal|23.14|87.20|154|0
+Loukok Mayai Leikai|IN|Kakching, Manipur|24.61|93.90|154|0
+Loulara|IN|Purulia, West Bengal|23.17|86.66|154|0
+Lourdepuram|IN|Thiruvananthapuram, Kerala|8.34|77.06|154|0
+Lourembam|IN|Kangpokpi, Manipur|24.73|93.81|154|0
+Loushing|IN|Imphal East, Manipur|24.87|94.38|154|0
+Lowagain|IN|Lohardaga, Jharkhand|23.44|84.68|154|0
+Lowahapa|IN|Kurung Kumey, Arunachal Pradesh|27.49|93.32|154|0
+Lowa Kalan|IN|Jhajjar, Haryana|28.64|76.93|154|0
+Lowale|IN|Ratnagiri, Maharashtra|17.17|73.55|154|0
+Lowang|IN|Kathua, Jammu and Kashmir|32.71|75.82|154|0
+Lowa S|IN|Gadchiroli, Maharashtra|18.97|80.15|154|0
+Lowa Singhan Khera|IN|Unnao, Uttar Pradesh|26.48|80.97|154|0
+Lower Averi|IN|Kangra, Himachal Pradesh|32.07|76.60|154|0
+Lower Baljek Aduma|IN|West Garo Hills, Meghalaya|25.76|90.37|154|0
+Lower Bhalukpong|IN|West Kameng, Arunachal Pradesh|27.04|92.38|154|0
+Lower Chisikgre|IN|West Garo Hills, Meghalaya|25.81|90.16|154|0
+Lower Chongtong|IN|Darjeeling, West Bengal|27.09|88.21|154|0
+Lower Dhalara|IN|Mandi, Himachal Pradesh|31.84|76.68|154|0
+Lower Dzongu|IN|North District, Sikkim|27.50|88.43|154|0
+Lower Ghallour|IN|Kangra, Himachal Pradesh|31.83|76.28|154|0
+Lower Ghanala|IN|Mandi, Himachal Pradesh|31.86|76.64|154|0
+Lower Koti|IN|Shimla, Himachal Pradesh|30.91|77.49|154|0
+Lower Liyak|IN|East Kameng, Arunachal Pradesh|27.31|92.49|154|0
+Lower Lumpi|IN|Kamrup, Assam|26.07|91.39|154|0
+Lower Nekora|IN|South Garo Hills, Meghalaya|25.19|90.97|154|0
+Lower Soureni|IN|Darjeeling, West Bengal|26.87|88.17|154|0
+Lower Taraso|IN|Papum Pare, Arunachal Pradesh|26.56|93.20|154|0
+Lower Tipri|IN|Kangra, Himachal Pradesh|31.86|76.09|154|0
+Lower Tubung|IN|Papum Pare, Arunachal Pradesh|26.56|93.29|154|0
+Lowkata|IN|Baksa, Assam|26.33|91.01|154|0
+Lowpara|IN|Nalbari, Assam|26.16|91.21|154|0
+Lowtola|IN|Nalbari, Assam|26.16|91.21|154|0
+Loya|IN|Surendranagar, Gujarat|22.35|71.61|154|0
+Loya Badshapur|IN|Etah, Uttar Pradesh|27.57|78.74|154|0
+Loyal|IN|Jhunjhunu, Rajasthan|28.05|75.65|154|0
+Loyapalli|IN|Palnadu, Andhra Pradesh|16.30|79.37|154|0
+Loyo|IN|Ranchi, Jharkhand|23.37|84.98|154|0
+Loyra|IN|Udaipur, Rajasthan|24.66|73.66|154|0
+Loza|IN|Sirmaur, Himachal Pradesh|30.85|77.30|154|0
+L Ponnavolu|IN|Anakapalli, Andhra Pradesh|17.86|82.73|154|0
+L.S.Farm|IN|Chittoor, Andhra Pradesh|13.20|78.75|154|0
+L Tangkhul|IN|Kamjong, Manipur|24.65|94.12|154|0
+Luabasa|IN|East Singhbum, Jharkhand|22.77|86.27|154|0
+Luakera|IN|Sundargarh, Odisha|22.27|84.82|154|0
+Luangmual|IN|Aizawl, Mizoram|23.74|92.71|154|0
+Luangpawn|IN|Saitual, Mizoram|23.66|92.97|154|0
+Luaram|IN|Sundargarh, Odisha|22.46|85.02|154|0
+Lubana|IN|Patiala, Punjab|30.42|76.20|154|0
+Lubangarh|IN|Ludhiana, Punjab|30.96|76.19|154|0
+Lubanianwali|IN|Sri Muktsar Sahib, Punjab|30.54|74.45|154|0
+Lubengarh|IN|Kalahandi, Odisha|20.21|83.72|154|0
+Lubha|IN|Kondagaon, Chhattisgarh|19.80|81.85|154|0
+Luchi|IN|Upper Subansiri, Arunachal Pradesh|28.12|94.26|154|0
+Luchi|IN|Upper Subansiri, Arunachal Pradesh|28.74|94.22|154|0
+Luchui|IN|Azamgarh, Uttar Pradesh|29.25|69.13|154|0
+Ludara Shashan|IN|Shimla, Himachal Pradesh|30.99|77.81|154|0
+Ludbay|IN|Kachchh, Gujarat|23.60|69.17|154|0
+Ludder Mahadev|IN|Hamirpur, Himachal Pradesh|31.63|76.66|154|0
+Ludhar|IN|Amritsar, Punjab|31.71|74.98|154|0
+Ludharia|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Ludhauni|IN|Kheri, Uttar Pradesh|27.85|81.01|154|0
+Ludhauri|IN|Kheri, Uttar Pradesh|28.25|80.83|154|0
+Ludhawai|IN|Bharatpur, Rajasthan|27.18|77.42|154|0
+Ludhawali|IN|Morena, Madhya Pradesh|26.82|78.30|154|0
+Ludhaya|IN|Ashoknagar, Madhya Pradesh|24.55|78.23|154|0
+Ludhera|IN|Dehradun, Uttarakhand|30.72|77.84|154|0
+Ludhiani|IN|Etawah, Uttar Pradesh|26.69|79.21|154|0
+Ludhoo|IN|Pulwama, Jammu and Kashmir|33.65|84.56|154|0
+Ludhora|IN|Damoh, Madhya Pradesh|23.93|79.74|154|0
+Ludra|IN|Banas Kantha, Gujarat|24.10|71.73|154|0
+Ludret|IN|Kangra, Himachal Pradesh|32.02|76.09|154|0
+Ludva|IN|Kachchh, Gujarat|23.10|69.41|154|0
+Lugasi|IN|Chhatarpur, Madhya Pradesh|25.08|79.06|154|0
+Lugdara Mal|IN|Dindori, Madhya Pradesh|23.06|80.83|154|0
+Luhagudi|IN|Gajapati, Odisha|19.46|84.36|154|0
+Luhamunda|IN|Anugul, Odisha|20.93|84.72|154|0
+Luhapank|IN|Sambalpur, Odisha|21.07|84.41|154|0
+Luharaly Ludhiyana|IN|Bulandshahr, Uttar Pradesh|28.49|77.87|154|0
+Luharguwn|IN|Niwari, Madhya Pradesh|25.19|78.67|154|0
+Luhari|IN|Hapur, Uttar Pradesh|28.73|78.05|154|0
+Luhari|IN|Baghpat, Uttar Pradesh|29.07|77.19|154|0
+Luhari|IN|Jhansi, Uttar Pradesh|25.25|79.06|154|0
+Luhari|IN|Ratlam, Madhya Pradesh|23.64|75.12|154|0
+Luhari|IN|Damoh, Madhya Pradesh|24.08|79.55|154|0
+Luharia|IN|Jhalawar, Rajasthan|23.98|75.90|154|0
+Luharia|IN|Neemuch, Madhya Pradesh|24.59|74.86|154|0
+Luharikala|IN|Bhilwara, Rajasthan|25.62|75.34|154|0
+Luhari Kherra|IN|Etah, Uttar Pradesh|27.56|79.08|154|0
+Luhari Khurd|IN|Muzaffarnagar, Uttar Pradesh|29.53|77.63|154|0
+Luhariya|IN|Bhilwara, Rajasthan|25.48|74.43|154|0
+Luharli|IN|Gautam Buddha Nagar, Uttar Pradesh|28.49|77.62|154|0
+Luharpura|IN|Bundi, Rajasthan|25.54|75.91|154|0
+Luhasa|IN|Bharatpur, Rajasthan|27.24|77.21|154|0
+Luhasi|IN|Gorakhpur, Uttar Pradesh|26.80|83.59|154|0
+Luhasinga|IN|Anugul, Odisha|20.77|84.40|154|0
+Luhasingha|IN|Balangir, Odisha|20.83|83.05|154|0
+Luhawad|IN|Kota, Rajasthan|25.46|76.46|154|0
+Luhesor|IN|Bharatpur, Rajasthan|27.64|77.22|154|0
+Luheta Khurd|IN|Hathras, Uttar Pradesh|27.49|77.98|154|0
+Luhiapur|IN|Auraiya, Uttar Pradesh|26.47|79.57|154|0
+Luhicha|IN|Pilibhit, Uttar Pradesh|28.26|79.78|154|0
+Luhkari|IN|Jabalpur, Madhya Pradesh|23.17|80.11|154|0
+Luhna|IN|Kangra, Himachal Pradesh|32.03|76.30|154|0
+Luhri|IN|Kullu, Himachal Pradesh|31.47|77.75|154|0
+Luhsana|IN|Muzaffarnagar, Uttar Pradesh|29.31|77.46|154|0
+Luhuringia|IN|Kandhamal, Odisha|20.13|84.29|154|0
+Luing|IN|East District, Sikkim|27.36|88.59|154|0
+Lukapara|IN|Raigarh, Chhattisgarh|21.64|83.41|154|0
+Lukhambi|IN|Noney, Manipur|24.86|93.56|154|0
+Lukhavada|IN|Dohad, Gujarat|22.86|73.95|154|0
+Lukhi|IN|Kurukshetra, Haryana|29.96|76.81|154|0
+Lukhi|IN|Jashpur, Chhattisgarh|23.08|84.12|154|0
+Lukhu|IN|Barmer, Rajasthan|25.16|71.39|154|0
+Lukhuyimi|IN|Zunheboto, Nagaland|26.03|94.59|154|0
+Lukka|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Lukkeri|IN|Uttara Kannada, Karnataka|14.47|74.39|154|0
+Lukluki|IN|Godda, Jharkhand|24.83|87.21|154|0
+Luktara|IN|Banda, Uttar Pradesh|25.62|80.32|154|0
+Lukulam|IN|Srikakulam, Andhra Pradesh|18.43|83.99|154|0
+Lukumai|IN|Dibrugarh, Assam|27.27|94.89|154|0
+Lukwasa|IN|Shivpuri, Madhya Pradesh|25.10|77.59|154|0
+Lulang|IN|Deogarh, Odisha|21.29|84.75|154|0
+Lulas|IN|Bhilwara, Rajasthan|25.50|74.84|154|0
+Lulkidihi|IN|Sundargarh, Odisha|22.51|84.02|154|0
+Lulla|IN|Koraput, Odisha|19.06|82.84|154|0
+Luloj|IN|Karauli, Rajasthan|26.35|76.75|154|0
+Lulwa|IN|Ajmer, Rajasthan|26.10|74.32|154|0
+Lumawas|IN|Jhunjhunu, Rajasthan|28.06|75.23|154|0
+Lumb|IN|Baghpat, Uttar Pradesh|29.26|77.22|154|0
+Lumberdung|IN|Tawang, Arunachal Pradesh|27.57|91.85|154|0
+Lumbha|IN|Gir Somnath, Gujarat|20.98|70.56|154|0
+Lumdang|IN|Kurung Kumey, Arunachal Pradesh|27.58|93.32|154|0
+Lumding Bazar|IN|Hojai, Assam|26.35|92.70|154|0
+Lumdung|IN|East Kameng, Arunachal Pradesh|27.17|93.41|154|0
+Lumla H.Q|IN|Tawang, Arunachal Pradesh|27.32|91.43|154|0
+Lumlingthyang|IN|East District, Sikkim|27.53|88.51|154|0
+Luna|IN|Vadodara, Gujarat|15.59|73.06|154|0
+Luna|IN|Bharuch, Gujarat|21.52|73.16|154|0
+Lunada|IN|Barmer, Rajasthan|25.91|71.53|154|0
+Lunahandi|IN|Anugul, Odisha|20.76|84.40|154|0
+Lunaheda|IN|Mandsaur, Madhya Pradesh|24.28|74.99|154|0
+Lunasan|IN|Mahesana, Gujarat|23.26|72.43|154|0
+Lunchh|IN|Churu, Rajasthan|28.03|74.66|154|0
+Lunda|IN|Udaipur, Rajasthan|24.39|74.32|154|0
+Lundhara|IN|Bhavnagar, Gujarat|22.09|71.91|154|0
+Lundi|IN|Latehar, Jharkhand|23.71|84.40|154|0
+Lundra|IN|Surguja, Chhattisgarh|23.12|83.41|154|0
+Luneherasadak|IN|Dhar, Madhya Pradesh|22.23|75.09|154|0
+Lunej|IN|Anand, Gujarat|22.31|72.62|154|0
+Lunera|IN|Ratlam, Madhya Pradesh|23.33|75.03|154|0
+Lunga|IN|Bhadrak, Odisha|21.07|86.69|154|0
+Lungbun|IN|Saiha, Mizoram|22.47|93.10|154|0
+Lungchem|IN|Aizawl, Mizoram|23.13|92.61|154|0
+Lungchhuan|IN|Serchhip, Mizoram|23.15|93.01|154|0
+Lungchi|IN|Kurung Kumey, Arunachal Pradesh|27.47|93.52|154|0
+Lungchin|IN|Churachandpur, Manipur|24.04|93.45|154|0
+Lungchuk|IN|South District, Sikkim|27.39|88.60|154|0
+Lungdai|IN|Kolasib, Mizoram|23.88|92.74|154|0
+Lungdar W|IN|Mamit, Mizoram|23.64|92.59|154|0
+Lungkawlh|IN|Serchhip, Mizoram|23.08|93.09|154|0
+Lungmuat|IN|Kolasib, Mizoram|23.97|92.78|154|0
+Lungpang|IN|Changlang, Arunachal Pradesh|27.18|96.16|154|0
+Lungpher N|IN|Saitual, Mizoram|23.79|92.98|154|0
+Lungpher S|IN|Lawngtlai, Mizoram|22.62|93.01|154|0
+Lungpho|IN|Serchhip, Mizoram|23.38|93.00|154|0
+Lungphu|IN|Kamjong, Manipur|24.99|94.43|154|0
+Lungphunlian|IN|Champhai, Mizoram|23.76|93.31|154|0
+Lungrang S|IN|Aizawl, Mizoram|22.73|92.65|154|0
+Lungsen|IN|Aizawl, Mizoram|22.87|92.77|154|0
+Lungshung|IN|Churachandpur, Manipur|24.32|93.51|154|0
+Lungsum|IN|Aizawl, Mizoram|24.15|92.94|154|0
+Lungtan|IN|Khawzawl, Mizoram|23.38|93.10|154|0
+Lungte|IN|Shi Yomi, Arunachal Pradesh|28.36|94.24|154|0
+Lungthul|IN|Churachandpur, Manipur|24.07|93.46|154|0
+Lungtian|IN|Saiha, Mizoram|22.73|92.97|154|0
+Lungtu|IN|Gumla, Jharkhand|23.95|84.74|154|0
+Lunherabujurg|IN|Dhar, Madhya Pradesh|22.21|75.23|154|0
+Luni|IN|Kachchh, Gujarat|22.87|69.81|154|0
+Luni|IN|Ratlam, Madhya Pradesh|23.61|75.74|154|0
+Luni|IN|Ratlam, Madhya Pradesh|23.45|74.78|154|0
+Lunia|IN|Bhadrak, Odisha|20.97|86.54|154|0
+Lunia|IN|Mayurbhanj, Odisha|21.95|86.91|154|0
+Luniawas|IN|Jaipur, Rajasthan|26.87|75.89|154|0
+Luniawas|IN|Jaipur, Rajasthan|26.01|75.10|154|0
+Lunibahal|IN|Boudh, Odisha|20.66|84.41|154|0
+Lunivav|IN|Rajkot, Gujarat|22.03|70.70|154|0
+Luniyasar|IN|Jalore, Rajasthan|24.73|71.84|154|0
+Lunki|IN|Amreli, Gujarat|21.81|71.27|154|0
+Lunol|IN|Sirohi, Rajasthan|24.61|72.58|154|0
+Lunpur|IN|Banas Kantha, Gujarat|24.16|72.09|154|0
+Lunsapur|IN|Amreli, Gujarat|21.55|70.66|154|0
+Lunsar|IN|Morbi, Gujarat|22.66|71.10|154|0
+Lunsariya|IN|Morbi, Gujarat|22.60|71.00|154|0
+Lunsing|IN|South District, Sikkim|27.53|88.51|154|0
+Luntra|IN|Chamoli, Uttarakhand|30.29|79.44|154|0
+Lunukhurd|IN|Barmer, Rajasthan|25.84|71.33|154|0
+Lunwa|IN|Nagaur, Rajasthan|27.04|75.19|154|0
+Luppi|IN|Giridih, Jharkhand|24.22|86.25|154|0
+Lupung|IN|Mayurbhanj, Odisha|22.45|86.03|154|0
+Lupung|IN|Hazaribagh, Jharkhand|24.11|85.20|154|0
+Lupungdih|IN|Saraikela Kharsawan, Jharkhand|22.96|86.05|154|0
+Lupursingha|IN|Bargarh, Odisha|21.26|83.76|154|0
+Lurgikala|IN|Balrampur, Chhattisgarh|23.59|83.44|154|0
+Lurgi Sargawan|IN|Balrampur, Chhattisgarh|23.45|83.53|154|0
+Lurka|IN|Bankura, West Bengal|22.50|86.99|154|0
+Luru|IN|Gumla, Jharkhand|23.03|84.41|154|0
+Lurulangso|IN|Karbi Anglong, Assam|25.84|93.44|154|0
+Lurunga|IN|Hazaribagh, Jharkhand|23.78|85.33|154|0
+Lusa|IN|Mirzapur, Uttar Pradesh|24.89|82.81|154|0
+Lusdi|IN|Bhavnagar, Gujarat|21.11|71.64|154|0
+Lushaicherra|IN|Aizawl, Mizoram|24.25|92.38|154|0
+Lusvada|IN|Navsari, Gujarat|20.80|72.95|154|0
+Lutar|IN|Prayagraj, Uttar Pradesh|25.18|82.08|154|0
+Lute|IN|Upper Subansiri, Arunachal Pradesh|28.81|94.22|154|0
+Luthakalan|IN|Varanasi, Uttar Pradesh|25.49|83.01|154|0
+Luthsumi|IN|Zunheboto, Nagaland|26.04|94.59|154|0
+Luthugedda Jn|IN|Alluri Sitharama Raju, Andhra Pradesh|17.86|82.44|154|0
+Luthurbandh|IN|Balangir, Odisha|20.18|83.21|154|0
+Luthurpank|IN|Sonepur, Odisha|20.97|84.07|154|0
+Lutra|IN|Bilaspur, Chhattisgarh|22.15|82.38|154|0
+Lutsan|IN|Hathras, Uttar Pradesh|27.59|78.29|154|0
+Lutua|IN|Gaya, Bihar|24.54|84.71|154|0
+Lutuhi|IN|Sant Kabeer Nagar, Uttar Pradesh|26.63|82.99|154|0
+Luvana|IN|Banas Kantha, Gujarat|24.56|71.81|154|0
+Luvara|IN|Bhavnagar, Gujarat|21.46|71.56|154|0
+Luvara|IN|Amreli, Gujarat|21.23|71.39|154|0
+Luvara|IN|Bharuch, Gujarat|21.67|72.55|154|0
+Luvara|IN|Bharuch, Gujarat|21.77|73.03|154|0
+Luvara|IN|Surat, Gujarat|21.45|73.32|154|0
+Luvariya|IN|Amreli, Gujarat|21.62|71.40|154|0
+Luvarvav|IN|Bhavnagar, Gujarat|21.54|71.85|154|0
+Luvishe New|IN|Zunheboto, Nagaland|25.99|94.60|154|0
+Luvvasingi|IN|Alluri Sitharama Raju, Andhra Pradesh|18.04|82.47|154|0
+Luwangsangbam|IN|Imphal East, Manipur|24.89|93.90|154|0
+Luwangsangol|IN|Kangpokpi, Manipur|24.97|93.90|154|0
+Luxbagan|IN|24 Paraganas South, West Bengal|22.13|88.89|154|0
+Luyang Valley|IN|Mokokchung, Nagaland|26.67|94.64|154|0
+Luzaphuhu|IN|Phek, Nagaland|25.63|94.49|154|0
+Lvp Nagar|IN|Maharajganj, Uttar Pradesh|27.12|83.51|154|0
+Lwani|IN|Chamoli, Uttarakhand|30.11|79.59|154|0
+Lweshal|IN|Almora, Uttarakhand|29.81|79.61|154|0
+Lymphuid|IN|Ri Bhoi, Meghalaya|26.01|92.25|154|0

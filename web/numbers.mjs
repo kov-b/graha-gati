@@ -1,0 +1,146 @@
+// The numbers on the pages about the site, each from a result file or from the code itself. What is missing stops the build.
+import { readdirSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const WEB = dirname(fileURLToPath(import.meta.url));
+const PAGE = join(WEB, 'page');
+const DATA = join(WEB, '..', 'evals', 'data');
+const AI = join(WEB, '..', 'api', 'src', 'astroforge_api', 'ai');
+const read = (...path) => readFileSync(join(...path), 'utf8');
+
+export function numbers() {
+  const DECISIONS = join(DATA, 'decisions');
+  const records = readdirSync(DECISIONS)
+    .filter((n) => n.endsWith('.json'))
+    .sort()
+    .map((n) => JSON.parse(read(DECISIONS, n)));
+  const plain = records.filter((r) => r.decision === 'accepted' && !r.inputs?.model).at(-1);
+  const AGENT = join(DATA, 'ask_agent', 'results');
+  // a run whose kept answers were judged again by stricter rules counts by those (ADR 0137)
+  const judgedAgain = Object.fromEntries(
+    readdirSync(join(AGENT, '..', 'regraded'))
+      .sort()
+      .map((n) => JSON.parse(read(AGENT, '..', 'regraded', n)))
+      .filter((r) => !r.as_now) // what today's code would make of it was not measured in the run
+      // a later, stricter look may lower what came out of an exam. Rules corrected after the answers were seen may not raise it (ADR 0142)
+      .map((r) => [r.run, { passed: Math.min(r.passed, r.passed_then), passed_then: r.passed_then }]),
+  );
+  const runs = readdirSync(AGENT)
+    .filter((n) => n.endsWith('.json'))
+    .sort()
+    .map((n) => {
+      const run = JSON.parse(read(AGENT, n));
+      return { ...run, ...judgedAgain[n], file: n };
+    })
+    .filter((run) => run.rows); // a measurement of the check lies there too
+  // the site runs without thinking; a run with it was a comparison (ADR 0137)
+  const agent = runs.filter((r) => !r.fresh && r.form !== true && r.thinking !== 'adaptive').at(-1);
+  const fresh = runs.filter((r) => r.fresh).at(-1);
+  const day = (iso) =>
+    new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const onClaude = [];
+  if (agent)
+    onClaude.push(
+      `On questions we had worked with, ${agent.passed} of ${agent.scenarios} answers of the agent above passed our automatic rules ` +
+        `(${agent.model}, ${day(agent.at)}), with a median of ${agent.median_seconds} s.`,
+    );
+  if (fresh) {
+    // the rules know only the mistakes they were written for, so every answer of that exam was read as well (ADR 0139, 0141, 0142)
+    const found = JSON.parse(read(AGENT, '..', 'read', fresh.file));
+    const [first, second] = runs.filter((r) => r.fresh).slice(-3);
+    onClaude.push(
+      `On new questions, written by an agent that had seen no code, ${fresh.passed} of ${fresh.scenarios} passed them in the last exam ` +
+        `(${day(fresh.at)}), after ${second.passed} and ${first.passed} in the two before. Then every answer was read beside its chart. In the last exam the ` +
+        `reply to the question itself was right in ${found.reply_to_the_question_right} of ${found.answers}, and in ${found.with_something_false} answers ` +
+        `something was false. ${found.not_answered} questions got no answer, ${found.not_answered_because_of_the_app} of them because of our own code, which stands ` +
+        `before and after Claude. What it did wrong is repaired, and no exam has been taken since.`,
+    );
+  }
+  // the agent loop as it is in the code, without its bookkeeping: each line shown must still be there
+  const LOOP = [
+    'request = self._request(system + tools.rules, messages, max_tokens) | {"tools": tools.specs}',
+    'for round_ in range(tools.max_rounds + 1):',
+    '    if round_ == tools.max_rounds or self._clock() - began > self.LOOP_SECONDS:',
+    '        request["tool_choice"] = {"type": "none"}',
+    '    r = self._send(request)',
+    '    calls = [b for b in r.content if b.type == "tool_use"]',
+    '    if r.stop_reason != "tool_use" or not calls:',
+    '        break',
+  ];
+  const provider = read(AI, 'provider.py');
+  for (const line of LOOP) if (!provider.includes(line.trim())) throw new Error(`the agent loop has changed: ${line}`);
+  const loop = [
+    ...LOOP,
+    '    results = [tool_result(call.id, tools.run(call.name, call.input)) for call in calls]',
+    '    request["messages"] += [assistant(r.content), user(results)]',
+  ].join('\n');
+  // the team of agents against one alone (ADR 0131): the runs that decided it (ADR 0134). The first run's check still raised many
+  // false alarms, and it is left out for that
+  const RUNS = join(DATA, 'ask_agent', 'year_ahead');
+  const versusRuns = ['20261222T222352Z', '20261222T224127Z'].map((at) =>
+    JSON.parse(read(RUNS, `${at}-claude-haiku-5-5.json`)),
+  );
+  const pairs = versusRuns.flatMap((r) => r.rows).filter((r) => r.team.shown && r.alone.shown);
+  const won = (who) => pairs.filter((r) => r.verdict === who).length;
+  const mean = (who, what) =>
+    versusRuns.reduce((sum, r) => sum + r.means[who][what] * r.charts, 0) /
+    versusRuns.reduce((n, r) => n + r.charts, 0);
+  const usd = (x) => `US$${x.toFixed(4)}`;
+  const versus =
+    `Where both readings could be shown (${pairs.length} pairs), a blind judge (${versusRuns[0].judge}) preferred the single agent ${won('alone')} times and the team ` +
+    `${won('team')} time${won('team') === 1 ? '' : 's'}, and could not decide ${won('tie')} times. A reading by the team cost ${usd(mean('team', 'cost_usd'))}, by one ` +
+    `agent ${usd(mean('alone', 'cost_usd'))}.`;
+  // and what happens to the answer (ADR 0130)
+  const CHECK = [
+    'asks = premise.decide(asked.question, chart)',
+    'said, report = check(c.text, chart, asks=asks)',
+    'to_put_right(c.text, messages[-1].content, tools, report.wrong, asks.plain)',
+    'if what:',
+    '    again = self._correct(system, [*messages, *looked_up(tools)], c.text, "\\n\\n".join(what))',
+    '    if again is not None:',
+    '        now = check(again.completion.text, chart, asks=asks)',
+    'if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):',
+    '    return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)',
+  ];
+  const publicAsk = read(AI, 'public.py');
+  for (const line of CHECK)
+    if (!publicAsk.includes(line.trim())) throw new Error(`the answer's check has changed: ${line}`);
+  const CLAIMS = join(DATA, 'ask_agent', 'claims', 'results');
+  // on what Claude itself wrote (--real, ADR 0136), the mistakes the first check found
+  const firstRun = readdirSync(CLAIMS)
+    .filter((n) => n.startsWith('before-real-'))
+    .sort()
+    .at(-1);
+  const before = JSON.parse(read(CLAIMS, firstRun));
+  // on texts written after it was finished (ADR 0137), each of its alarms read one by one
+  const judged = JSON.parse(read(CLAIMS, '..', 'judged-alarms-last-exam.json')).alarms;
+  // one wrong word at a time, by kind, the check of today (ADR 0139)
+  const planted = readdirSync(AGENT)
+    .filter((n) => n.endsWith('-planted-by-kind.json'))
+    .sort()
+    .at(-1);
+  const kinds = JSON.parse(read(AGENT, planted)).all_texts.now.ask;
+  // who runs it and how to reach them (ADR 0133). Until both are filled in, the pages send people to whoever sent the link
+  const owner = JSON.parse(read(PAGE, 'owner.json'));
+  if (!owner.name !== !owner.email) throw new Error('owner.json: a name and an e-mail address, or neither');
+  return {
+    ...plain.metrics,
+    rounds: /^MAX_ROUNDS: Final = (\d+)$/m.exec(read(AI, 'ask_tools.py'))[1],
+    date: day(plain.at),
+    claude: onClaude.join(' ') || 'not measured yet. The numbers above are not Claude’s.',
+    by: owner.name ? `By ${owner.name}. ` : '',
+    run: owner.name ? `, run by ${owner.name}` : '',
+    contact: owner.email ? `write to ${owner.email}` : 'reply to the person who sent you the link',
+    updated: day(owner.updated),
+    d3celestial: read(PAGE, 'd3-celestial-LICENSE.txt').trim(), // BSD-3-Clause: the whole notice goes with the stars
+    loop,
+    check: CHECK.join('\n'),
+    versus,
+    'real.first': before.found_share,
+    'kind.now': kinds.found_share,
+    ...Object.fromEntries(Object.entries(kinds.by_kind).map(([k, v]) => [`kind.${k}`, v.found_share])),
+    alarms: judged.length,
+    'alarms.real': judged.filter((a) => a.real).length,
+  };
+}

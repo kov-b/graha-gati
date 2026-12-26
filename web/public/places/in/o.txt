@@ -1,0 +1,527 @@
+Oad|IN|Dungarpur, Rajasthan|23.73|74.01|154|0
+Oakland|IN|Dibrugarh, Assam|27.45|95.08|154|0
+Oari|IN|Purba Bardhaman, West Bengal|23.20|87.72|154|0
+Obalapura|IN|Bengaluru Rural, Karnataka|13.24|77.31|154|0
+Obalapura|IN|Tumakuru, Karnataka|13.43|77.15|154|0
+Obalapura|IN|Hassan, Karnataka|13.04|76.41|154|0
+Obarideeh|IN|Balrampur, Uttar Pradesh|27.11|82.42|154|0
+Obayapalle|IN|Y.S.R., Andhra Pradesh|14.77|78.66|154|0
+Obera Sundarpur|IN|Gumla, Jharkhand|23.04|84.54|154|0
+Obha|IN|Bharuch, Gujarat|21.46|72.87|154|0
+Obireddipalle|IN|Annamayya, Andhra Pradesh|13.62|78.26|154|0
+Obla|IN|Banswara, Rajasthan|23.35|74.03|154|0
+Oblapur|IN|Jangoan, Telangana|17.73|79.48|154|0
+Oblapur|IN|Belagavi, Karnataka|16.02|75.31|154|0
+Oblinaickenhalli|IN|Dharmapuri, Tamil Nadu|12.11|78.29|154|0
+Obra|IN|Bhiwani, Haryana|28.63|75.62|154|0
+Obra|IN|Umaria, Madhya Pradesh|23.51|80.59|154|0
+Obra|IN|Garhwa, Jharkhand|24.10|83.82|154|0
+Obra|IN|Garhwa, Jharkhand|24.33|83.82|154|0
+Obradeeh|IN|Sonbhadra, Uttar Pradesh|24.69|82.91|154|0
+Obra Kalan|IN|Udaipur, Rajasthan|24.79|73.51|154|0
+Obri|IN|Sambhal, Uttar Pradesh|28.83|78.68|154|0
+Obulakkapalli|IN|Prakasam, Andhra Pradesh|15.90|79.32|154|0
+Obulampalli|IN|Y.S.R., Andhra Pradesh|14.52|78.83|154|0
+Obulanaidupalem|IN|Guntur, Andhra Pradesh|16.26|80.36|154|0
+Obulapuram|IN|Anantapur, Andhra Pradesh|14.69|77.73|154|0
+Obulapuram|IN|Anantapur, Andhra Pradesh|14.83|76.66|154|0
+Obulapuram|IN|Prakasam, Andhra Pradesh|15.30|78.88|154|0
+Obulareddypalle|IN|Y.S.R., Andhra Pradesh|14.44|78.44|154|0
+Obulareddypeta|IN|Y.S.R., Andhra Pradesh|14.70|78.70|154|0
+Obulesunipalle|IN|Palnadu, Andhra Pradesh|16.42|79.56|154|0
+Obulkeshavapur|IN|Jangoan, Telangana|17.75|79.08|154|0
+Ochhan|IN|Bharuch, Gujarat|21.86|72.77|154|0
+Ochhan|IN|Bharuch, Gujarat|21.98|73.03|154|0
+Ochhapura|IN|Sheopur, Madhya Pradesh|25.89|77.00|154|0
+Ochhari|IN|Chittorgarh, Rajasthan|24.84|74.63|154|0
+Oda|IN|Sirohi, Rajasthan|25.03|72.81|154|0
+Oda|IN|Rajsamand, Rajasthan|25.02|73.55|154|0
+Oda|IN|Udaipur, Rajasthan|24.41|73.37|154|0
+Oda|IN|Sabar Kantha, Gujarat|23.84|72.86|154|0
+Odabada|IN|Dungarpur, Rajasthan|23.81|73.60|154|0
+Odada|IN|Tehri Garhwal, Uttarakhand|30.23|78.38|154|0
+Odadar|IN|Porbandar, Gujarat|21.58|69.67|154|0
+Odadhar|IN|Tehri Garhwal, Uttarakhand|30.43|78.66|154|0
+Odaimarichan|IN|Tenkasi, Tamil Nadu|8.80|77.53|154|0
+Odaipatti|IN|Dindigul, Tamil Nadu|10.59|77.68|154|0
+Odaipatti|IN|Madurai, Tamil Nadu|9.70|77.97|154|0
+Odaipatti|IN|Virudhunagar, Tamil Nadu|9.29|77.92|154|0
+Odakkanallur|IN|Cuddalore, Tamil Nadu|11.15|79.89|154|0
+Odal|IN|Puri, Odisha|19.93|85.58|154|0
+Odalavadi|IN|Tiruvannamalai, Tamil Nadu|12.72|79.57|154|0
+Odalchua|IN|Jhargram, West Bengal|22.63|86.76|154|0
+Odalguri|IN|Bajali, Assam|26.50|91.18|154|0
+Odan|IN|Rajsamand, Rajasthan|24.90|73.81|154|0
+Odan|IN|Baloda Bazar, Chhattisgarh|21.50|81.20|154|0
+Odanga|IN|Bhadrak, Odisha|21.13|86.38|154|0
+Odangi|IN|Baleshwar, Odisha|21.56|86.98|154|0
+Odapada|IN|Jajapur, Odisha|21.07|86.20|154|0
+Odappai|IN|Thiruvallur, Tamil Nadu|13.21|79.80|154|0
+Odappankuppam|IN|Cuddalore, Tamil Nadu|11.67|79.42|154|0
+Odar|IN|Varanasi, Uttar Pradesh|25.46|82.88|154|0
+Odar|IN|Kaimur (bhabua), Bihar|24.91|83.53|154|0
+Odara|IN|Kheri, Uttar Pradesh|27.81|80.51|154|0
+Odasalahalli|IN|Dharmapuri, Tamil Nadu|12.11|78.29|154|0
+Odasha|IN|Anugul, Odisha|21.27|85.21|154|0
+Odasingh|IN|Cuttack, Odisha|20.54|86.10|154|0
+Odasingi|IN|Ganjam, Odisha|19.34|84.56|154|0
+Odathurai|IN|Erode, Tamil Nadu|11.46|77.52|154|0
+Odayagoundenpalayam|IN|Erode, Tamil Nadu|11.44|77.30|154|0
+Odayalampudur|IN|Tiruchirappalli, Tamil Nadu|11.06|78.28|154|0
+Odayalipatti|IN|Pudukkottai, Tamil Nadu|10.60|78.91|154|0
+Odayalur|IN|Thanjavur, Tamil Nadu|10.91|79.37|154|0
+Odayam|IN|Thiruvananthapuram, Kerala|8.75|76.69|154|0
+Odayampalayam|IN|Coimbatore, Tamil Nadu|11.01|77.00|154|0
+Odayandahalli|IN|Krishnagiri, Tamil Nadu|12.51|78.03|154|0
+Odayarkoil|IN|Thanjavur, Tamil Nadu|10.79|79.31|154|0
+Oddampatti|IN|Tiruchirappalli, Tamil Nadu|11.23|78.58|154|0
+Oddampattu|IN|Villupuram, Tamil Nadu|12.05|79.24|154|0
+Oddapatti|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Oddepalle|IN|Chittoor, Andhra Pradesh|14.66|79.03|154|0
+Odderpalayam|IN|Coimbatore, Tamil Nadu|11.00|77.08|154|0
+Odderpalayam|IN|Coimbatore, Tamil Nadu|11.24|77.09|154|0
+Oddi|IN|Shimla, Himachal Pradesh|31.29|77.48|154|0
+Oddisso Andeigoda|IN|Jajapur, Odisha|20.83|86.13|154|0
+Oddualvagupalle|IN|Prakasam, Andhra Pradesh|15.42|78.99|154|0
+Oddupalli|IN|Anantapur, Andhra Pradesh|14.67|77.45|154|0
+Odekera|IN|Janjgir-champa, Chhattisgarh|21.82|82.85|154|0
+Odela|IN|Peddapalli, Telangana|18.45|79.45|154|0
+Odera|IN|Hamirpur, Uttar Pradesh|25.55|79.57|154|0
+Odgadi|IN|Singrauli, Madhya Pradesh|23.85|82.38|154|0
+Odgaon|IN|Uttar Kashi, Uttarakhand|30.79|78.14|154|0
+Odgi|IN|Surajpur, Chhattisgarh|23.47|82.81|154|0
+Odha|IN|Arvalli, Gujarat|23.21|73.31|154|0
+Odha|IN|Nashik, Maharashtra|20.01|73.77|154|0
+Odha|IN|Gariyaband, Chhattisgarh|20.35|82.33|154|0
+Odhav|IN|Ahmadabad, Gujarat|23.46|71.99|154|0
+Odhava|IN|Banas Kantha, Gujarat|24.42|72.38|154|0
+Odhava D|IN|Banas Kantha, Gujarat|24.25|72.04|154|0
+Odhiyam|IN|Perambalur, Tamil Nadu|11.22|78.99|154|0
+Odhpura|IN|Gwalior, Madhya Pradesh|26.21|78.10|154|0
+Odhva|IN|Patan, Gujarat|23.89|72.04|154|0
+Odi|IN|Dholpur, Rajasthan|26.76|77.87|154|0
+Odia|IN|Bemetara, Chhattisgarh|21.87|81.41|154|0
+Odiakhurd|IN|Kabirdham, Chhattisgarh|21.87|81.18|154|0
+Odiampattu|IN|Pondicherry, Puducherry|11.91|79.78|154|0
+Odiapentha|IN|Koraput, Odisha|18.92|82.95|154|0
+Odikkadu|IN|Thiruvallur, Tamil Nadu|13.19|79.94|154|0
+Odisha|IN|Dhenkanal, Odisha|20.97|85.75|154|0
+Odisso|IN|Jagatsinghapur, Odisha|20.21|86.19|154|0
+Odit|IN|Nagaur, Rajasthan|27.65|74.40|154|0
+Odiya Khedi|IN|Jhalawar, Rajasthan|24.16|76.03|154|0
+Odiyathur|IN|Villupuram, Tamil Nadu|12.02|79.32|154|0
+Odiyathur|IN|Vellore, Tamil Nadu|12.87|78.93|154|0
+Odiyathur|IN|Salem, Tamil Nadu|11.55|78.66|154|0
+Odiyoor|IN|Dakshina Kannada, Karnataka|12.74|75.03|154|0
+Odra|IN|Hardoi, Uttar Pradesh|27.29|80.11|154|0
+Odra Pachlai|IN|Hardoi, Uttar Pradesh|27.21|80.16|154|0
+Odru|IN|Chhattisgarh|19.16|80.56|154|0
+Odu|IN|Surendranagar, Gujarat|23.23|71.69|154|0
+Odugampatti|IN|Pudukkottai, Tamil Nadu|10.58|78.86|154|0
+Odukkur|IN|Pudukkottai, Tamil Nadu|10.54|78.75|154|0
+Odund|IN|Chittorgarh, Rajasthan|24.89|74.54|154|0
+Oduvankurichi|IN|Namakkal, Tamil Nadu|11.44|78.25|154|0
+Odwara|IN|Banswara, Rajasthan|23.50|74.14|154|0
+Odwara|IN|Jalore, Rajasthan|25.51|72.59|154|0
+Odwariya|IN|Dungarpur, Rajasthan|23.90|73.84|154|0
+Oeni Mishra|IN|Sonbhadra, Uttar Pradesh|24.75|82.95|154|0
+Ogada|IN|Palghar, Maharashtra|19.72|73.29|154|0
+Ogala|IN|Barmer, Rajasthan|25.16|71.39|154|0
+Ogalur|IN|Perambalur, Tamil Nadu|11.39|79.06|154|0
+Ogan|IN|Ahmadabad, Gujarat|23.07|72.16|154|0
+Ogipur|IN|Aligarh, Uttar Pradesh|28.08|77.88|154|0
+Ogla|IN|Pithoragarh, Uttarakhand|29.74|80.31|154|0
+Ogli|IN|Shimla, Himachal Pradesh|31.10|77.13|154|0
+Ognaj|IN|Ahmadabad, Gujarat|23.12|72.51|154|0
+Ogodu|IN|Nalgonda, Telangana|17.25|79.46|154|0
+Oguru|IN|Prakasam, Andhra Pradesh|15.23|79.96|154|0
+Ohal|IN|Puri, Odisha|20.03|85.96|154|0
+Ohari|IN|Nawada, Bihar|24.92|85.59|154|0
+Ohra|IN|Chamba, Himachal Pradesh|32.55|76.08|154|0
+Ohraphati|IN|Chamba, Himachal Pradesh|32.44|76.53|154|0
+Oie|IN|Kangra, Himachal Pradesh|32.00|76.30|154|0
+Oina|IN|Jaunpur, Uttar Pradesh|25.88|81.73|154|0
+Oinam|IN|Bishnupur, Manipur|24.69|93.80|154|0
+Oinam Hill|IN|Senapati, Manipur|25.35|93.97|154|0
+Oinam Thingel|IN|Imphal West, Manipur|24.77|93.94|154|0
+Ojanhalli|IN|Koppal, Karnataka|15.39|76.15|154|0
+Ojayada|IN|Bhilwara, Rajasthan|25.21|74.60|154|0
+Ojha Baraon|IN|Buxar, Bihar|25.49|84.26|154|0
+Ojhadih|IN|Deoghar, Jharkhand|24.25|86.61|154|0
+Ojhaganj|IN|Basti, Uttar Pradesh|26.75|82.58|154|0
+Ojhar|IN|Barwani, Madhya Pradesh|21.86|75.24|154|0
+Ojhara|IN|Khargone, Madhya Pradesh|22.05|75.62|154|0
+Ojharkhed|IN|Nashik, Maharashtra|20.24|73.82|154|0
+Ojharkhed|IN|Nashik, Maharashtra|20.09|73.40|154|0
+Ojhaul|IN|Darbhanga, Bihar|25.60|85.34|154|0
+Ojtu|IN|Jhunjhunu, Rajasthan|28.22|75.60|154|0
+Ojugu|IN|Upper Subansiri, Arunachal Pradesh|28.26|93.11|154|0
+Okaity|IN|Darjeeling, West Bengal|27.04|88.26|154|0
+Okali|IN|Kalaburagi, Karnataka|17.60|76.96|154|0
+Okarsa|IN|Purba Bardhaman, West Bengal|23.53|88.19|154|0
+Okenar|IN|Chhattisgarh|18.86|81.20|154|0
+Okhaldhunga|IN|Nainital, Uttarakhand|29.59|79.83|154|0
+Okhalisirod|IN|Bageshwar, Uttarakhand|29.76|79.76|154|0
+Okhalson|IN|Bageshwar, Uttarakhand|29.90|79.62|154|0
+Okhamadhi|IN|Devbhumi Dwarka, Gujarat|22.17|69.08|154|0
+Okhar|IN|Bilaspur, Chhattisgarh|21.86|82.23|154|0
+Okharey|IN|West District, Sikkim|27.14|88.10|154|0
+Okhargara|IN|Garhwa, Jharkhand|24.18|83.81|154|0
+Okhari Kheda|IN|Ashoknagar, Madhya Pradesh|24.95|77.82|154|0
+Okhariyagolab|IN|Nawada, Bihar|24.83|85.88|154|0
+Okharoo|IN|Shimla, Himachal Pradesh|31.21|77.61|154|0
+Okhla|IN|Tehri Garhwal, Uttarakhand|30.46|78.43|154|0
+Okhra|IN|Firozabad, Uttar Pradesh|27.57|79.63|154|0
+Okhrani|IN|Pithoragarh, Uttarakhand|29.88|80.10|154|0
+Okkanad Kilaiyur|IN|Thanjavur, Tamil Nadu|10.63|79.33|154|0
+Okkanadumelaiyur|IN|Thanjavur, Tamil Nadu|10.64|79.32|154|0
+Okkarai|IN|Tiruchirappalli, Tamil Nadu|11.21|78.54|154|0
+Okkaraipatti|IN|Theni, Tamil Nadu|9.90|77.28|154|0
+Okkilipatti|IN|Salem, Tamil Nadu|11.58|77.77|154|0
+Okkur|IN|Nagapattinam, Tamil Nadu|10.83|79.77|154|0
+Okkur Perunthamarai|IN|Pudukkottai, Tamil Nadu|10.01|79.02|154|0
+Oklong|IN|Senapati, Manipur|25.39|94.01|154|0
+Oklu|IN|Chandel, Manipur|24.21|94.04|154|0
+O Koothur|IN|Ariyalur, Tamil Nadu|11.15|79.14|154|0
+Okram Wangmataba|IN|Thoubal, Manipur|24.66|93.96|154|0
+Okrang|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Oktan|IN|Noney, Manipur|24.93|93.67|154|0
+Ola|IN|Nirmal, Telangana|19.18|78.07|154|0
+Ola|IN|Puri, Odisha|19.91|85.71|154|0
+Olaba|IN|Cuttack, Odisha|20.51|85.22|154|0
+Oladan|IN|Nagaur, Rajasthan|26.82|73.86|154|0
+Olaga|IN|Bhadrak, Odisha|20.83|86.62|154|0
+Olagankathan|IN|Kallakurichi, Tamil Nadu|11.70|78.93|154|0
+Olagapuram|IN|Villupuram, Tamil Nadu|12.16|79.77|154|0
+Olagiyanallur|IN|Kallakurichi, Tamil Nadu|11.62|78.97|154|0
+Olahanpur|IN|Saran, Bihar|25.88|84.80|154|0
+Olaikuda|IN|Ramanathapuram, Tamil Nadu|9.31|79.33|154|0
+Olaipadi|IN|Tiruvannamalai, Tamil Nadu|12.11|79.24|154|0
+Olaipadi|IN|Perambalur, Tamil Nadu|11.33|79.09|154|0
+Olaipatti|IN|Salem, Tamil Nadu|11.78|78.01|154|0
+Olaiyur|IN|Kanchipuram, Tamil Nadu|12.61|79.76|154|0
+Olaiyur|IN|Ariyalur, Tamil Nadu|11.41|79.32|154|0
+Olak|IN|Surendranagar, Gujarat|22.93|71.89|154|0
+Olakana|IN|Cuttack, Odisha|20.57|86.27|154|0
+Olakara|IN|Malappuram, Kerala|10.85|75.89|154|0
+Olakkchinnanur|IN|Salem, Tamil Nadu|11.52|77.89|154|0
+Olalakoil|IN|Erode, Tamil Nadu|11.30|77.33|154|0
+Olalapadi|IN|Palakkad, Kerala|15.59|76.83|154|0
+Olamathil|IN|Malappuram, Kerala|11.14|76.04|154|0
+Olanakhera|IN|Rajsamand, Rajasthan|25.23|74.00|154|0
+Olanda|IN|Bharatpur, Rajasthan|27.58|77.18|154|0
+Olanga|IN|Bhadrak, Odisha|21.10|86.45|154|0
+Olanpara|IN|Howrah, West Bengal|22.50|87.99|154|0
+Olapadi|IN|Salem, Tamil Nadu|11.62|78.52|154|0
+Olapalayam|IN|Erode, Tamil Nadu|11.27|77.54|154|0
+Olapalayam|IN|Tiruppur, Tamil Nadu|10.96|77.65|154|0
+Olapur Ganguar|IN|Khagaria, Bihar|25.51|86.48|154|0
+Olarah|IN|Jagatsinghapur, Odisha|20.14|86.36|154|0
+Olasingh|IN|Khordha, Odisha|20.06|85.50|154|0
+Olat|IN|Kasaragod, Kerala|12.20|75.20|154|0
+Olathanni|IN|Thiruvananthapuram, Kerala|8.37|77.09|154|0
+Olavaipu|IN|Alappuzha, Kerala|9.80|76.34|154|0
+Olavattur|IN|Malappuram, Kerala|11.20|75.94|154|0
+Olayampadi|IN|Kannur, Kerala|12.18|75.32|154|0
+Olda|IN|Alluri Sitharama Raju, Andhra Pradesh|18.13|82.85|154|0
+Old Batlagundu|IN|Dindigul, Tamil Nadu|10.15|77.74|154|0
+Old Daring|IN|West Siang, Arunachal Pradesh|27.51|94.48|154|0
+Old Daroji|IN|Ballari, Karnataka|15.27|76.67|154|0
+Old Dhule|IN|Dhule, Maharashtra|20.91|74.78|154|0
+Old Hane|IN|Upper Subansiri, Arunachal Pradesh|28.58|94.20|154|0
+Oldih|IN|Purulia, West Bengal|23.41|86.02|154|0
+Old Kharagpur|IN|Medinipur West, West Bengal|22.35|87.23|154|0
+Old Lainwang|IN|Tirap, Arunachal Pradesh|27.51|95.37|154|0
+Old Mau|IN|Jhansi, Uttar Pradesh|25.23|79.21|154|0
+Old Oddanchatram|IN|Dindigul, Tamil Nadu|10.49|77.75|154|0
+Old Perungalathur|IN|Chengalpattu, Tamil Nadu|12.90|80.06|154|0
+Old Phek|IN|Phek, Nagaland|25.67|94.47|154|0
+Old Richi|IN|Upper Subansiri, Arunachal Pradesh|28.14|94.15|154|0
+Old Riddi|IN|Upper Subansiri, Arunachal Pradesh|28.30|94.12|154|0
+Old Singarayakonda|IN|Prakasam, Andhra Pradesh|15.25|80.02|154|0
+Old Town|IN|Kumuram Bheem Asifabad, Telangana|19.35|79.48|154|0
+Old Town Ujire|IN|Dakshina Kannada, Karnataka|13.00|75.32|154|0
+Old Varni|IN|Nizamabad, Telangana|18.54|77.92|154|0
+Old Ziro|IN|Lower Subansiri, Arunachal Pradesh|27.68|93.88|154|0
+Ole|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Oledha|IN|Bulandshahr, Uttar Pradesh|28.53|77.78|154|0
+Olehrian|IN|Kangra, Himachal Pradesh|32.23|75.66|154|0
+Olei Chandanpur|IN|Jajapur, Odisha|20.69|86.48|154|0
+Olgora|IN|Bokaro, Jharkhand|23.69|86.11|154|0
+Olhan|IN|Puri, Odisha|19.97|85.57|154|0
+Olikana|IN|Puri, Odisha|20.09|85.94|154|0
+Olimidi|IN|Thiruvarur, Tamil Nadu|10.77|79.45|154|0
+Olimohamedpet|IN|Kanchipuram, Tamil Nadu|12.85|79.75|154|0
+Olipur|IN|Baleshwar, Odisha|21.59|86.96|154|0
+Olipur Sarhachia|IN|Sitamarhi, Bihar|26.27|85.43|154|0
+Oliya|IN|Amreli, Gujarat|21.40|71.41|154|0
+Oliyamangalam|IN|Pudukkottai, Tamil Nadu|10.42|78.54|154|0
+Oliyapuram|IN|Ernakulam, Kerala|9.89|76.57|154|0
+Ollalo|IN|Jajapur, Odisha|21.00|86.06|154|0
+Ollarigada|IN|Ganjam, Odisha|19.43|84.69|154|0
+Olmani|IN|Belagavi, Karnataka|15.70|74.40|154|0
+Olmara|IN|Baleshwar, Odisha|21.94|87.23|154|0
+Olmunda|IN|Gumla, Jharkhand|23.04|84.74|154|0
+Olna|IN|Pauri Garhwal, Uttarakhand|30.01|78.69|154|0
+Olugarai|IN|Pondicherry, Puducherry|11.94|79.78|154|0
+Olugarai|IN|Kanchipuram, Tamil Nadu|12.83|79.70|154|0
+Olundiyapattu|IN|Villupuram, Tamil Nadu|12.05|79.77|154|0
+Olvi|IN|Jodhpur, Rajasthan|26.20|73.46|154|0
+Olwa|IN|Kullu, Himachal Pradesh|31.17|77.53|154|0
+Omachapuzha|IN|Malappuram, Kerala|10.98|75.93|154|0
+Omadingi|IN|Rayagada, Odisha|19.09|83.72|154|0
+Omali|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Omampuliyur|IN|Cuddalore, Tamil Nadu|11.22|79.56|154|0
+Omandur|IN|Villupuram, Tamil Nadu|12.16|79.69|154|0
+Omandur|IN|Tiruchirappalli, Tamil Nadu|11.03|78.67|154|0
+Omanur|IN|Malappuram, Kerala|11.25|75.97|154|0
+Omarikadu|IN|Tuticorin, Tamil Nadu|8.63|78.06|154|0
+Omaro|IN|West Singhbhum, Jharkhand|22.38|85.19|154|0
+Ombathuveli|IN|Thanjavur, Tamil Nadu|10.87|79.27|154|0
+Omerga Chivari|IN|Osmanabad, Maharashtra|18.01|76.07|154|0
+Omerga Court|IN|Latur, Maharashtra|17.96|76.65|154|0
+Omipper|IN|Villupuram, Tamil Nadu|12.17|79.85|154|0
+O M P|IN|Cuttack, Odisha|20.46|85.91|154|0
+Ompoli - Hoj|IN|Papum Pare, Arunachal Pradesh|27.15|93.40|154|0
+Onagam|IN|Bandipora, Jammu and Kashmir|34.43|74.61|154|0
+Onakkoor|IN|Ernakulam, Kerala|9.89|76.50|154|0
+Onama|IN|Sheikhpura, Bihar|25.14|85.86|154|0
+Onambakkam|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Onamthuruthu|IN|Kottayam, Kerala|15.59|76.50|154|0
+Onangudi|IN|Pudukkottai, Tamil Nadu|10.28|78.88|154|0
+Onarsingh Ki Bhagal|IN|Udaipur, Rajasthan|24.56|74.02|154|0
+Onchiyam|IN|Kozhikode, Kerala|11.66|75.58|154|0
+Onda|IN|North Goa, Goa|15.90|74.11|154|0
+Onda|IN|Nalanda, Bihar|25.25|85.66|154|0
+Ondeeh|IN|Amethi, Uttar Pradesh|26.33|81.40|154|0
+Ondelgaddi|IN|Bharatpur, Rajasthan|27.02|77.56|154|0
+Onder|IN|Ashoknagar, Madhya Pradesh|24.29|77.93|154|0
+Ondhe|IN|Palghar, Maharashtra|19.77|73.09|154|0
+Ondrahal|IN|Koraput, Odisha|18.75|82.43|154|0
+Ondrangi|IN|Koraput, Odisha|18.50|82.90|154|0
+Oney|IN|Nashik, Maharashtra|19.96|73.87|154|0
+Ongana|IN|Raigarh, Chhattisgarh|22.41|83.27|154|0
+Ongapadi|IN|Vellore, Tamil Nadu|12.82|78.95|154|0
+Ongayee|IN|Udhampur, Jammu and Kashmir|33.31|75.06|154|0
+ONGC dronagiri|IN|Raigad, Maharashtra|18.88|72.95|154|0
+Ongpangkong|IN|Mokokchung, Nagaland|26.33|94.50|154|0
+Ongur|IN|Villupuram, Tamil Nadu|12.39|79.19|154|0
+Onia|IN|Sant Kabeer Nagar, Uttar Pradesh|27.08|83.07|154|0
+Oni navase|IN|Ratnagiri, Maharashtra|17.59|73.16|154|0
+Onjal|IN|Navsari, Gujarat|20.83|72.84|154|0
+Onjal Machhivad|IN|Navsari, Gujarat|20.81|72.83|154|0
+Onnalvadi|IN|Krishnagiri, Tamil Nadu|12.68|77.86|154|0
+Onnappagoundanahalli|IN|Dharmapuri, Tamil Nadu|12.13|77.90|154|0
+Ontimamidipalli|IN|Hanumakonda, Telangana|17.88|79.54|154|0
+Ontimiddi|IN|Anantapur, Andhra Pradesh|14.55|77.03|154|0
+Oodlabari|IN|Jalpaiguri, West Bengal|26.86|88.62|154|0
+Ookal|IN|Hanumakonda, Telangana|17.94|79.71|154|0
+Ookal Raiparthy|IN|Warangal, Telangana|17.67|79.66|154|0
+Ookode|IN|Thiruvananthapuram, Kerala|8.44|77.06|154|0
+Ookondi|IN|Nalgonda, Telangana|17.14|79.08|154|0
+Oolavadi|IN|Chikkaballapura, Karnataka|13.40|78.09|154|0
+Oolenur|IN|Koppal, Karnataka|15.50|76.72|154|0
+Oonaiyur|IN|Pudukkottai, Tamil Nadu|10.21|78.77|154|0
+Oonnakavu|IN|Pathanamthitta, Kerala|9.39|76.76|154|0
+Oonnukal|IN|Ernakulam, Kerala|10.05|76.72|154|0
+Oonnukal|IN|Pathanamthitta, Kerala|9.25|76.74|154|0
+Ooraed|IN|Peddapalli, Telangana|18.48|79.64|154|0
+Oorakam Kizhumuri|IN|Malappuram, Kerala|11.06|76.01|154|0
+Oorakam Melmuri|IN|Malappuram, Kerala|11.07|76.08|154|0
+Ooramana|IN|Ernakulam, Kerala|9.97|76.51|154|0
+Ooranikottai|IN|Ramanathapuram, Tamil Nadu|9.91|78.93|154|0
+Oorattam|IN|Mulugu, Telangana|18.32|80.22|154|0
+Oorgoundanur|IN|Tiruvannamalai, Tamil Nadu|11.75|79.30|154|0
+Oorgudi|IN|Thiruvarur, Tamil Nadu|10.79|79.51|154|0
+Oorkere|IN|Tumakuru, Karnataka|13.40|77.09|154|0
+Oorkunte Mittur|IN|Kolar, Karnataka|13.07|78.34|154|0
+Oorupoika|IN|Thiruvananthapuram, Kerala|8.68|76.85|154|0
+Ootai|IN|Mahabubabad, Telangana|18.00|80.05|154|0
+Ootathur|IN|Tiruchirappalli, Tamil Nadu|11.07|78.86|154|0
+Oothu|IN|Tirunelveli, Tamil Nadu|8.58|77.34|154|0
+Oothucadu|IN|Thiruvarur, Tamil Nadu|10.88|79.31|154|0
+Ootlapalli|IN|Bhadradri Kothagudem, Telangana|17.24|81.10|154|0
+Ootpur|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Oottupara|IN|Pathanamthitta, Kerala|9.20|76.88|154|0
+Opa|IN|Lohardaga, Jharkhand|23.57|84.76|154|0
+Ope|IN|Nalanda, Bihar|25.20|85.30|154|0
+Opera|IN|Bhandara, Maharashtra|20.76|79.88|154|0
+Oper Uzaragaon|IN|Nagaon, Assam|24.16|92.14|154|0
+Opivada Venkampeta|IN|Srikakulam, Andhra Pradesh|18.29|83.90|154|0
+Oppadavadi|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Oppair|IN|Jogulamba Gadwal, Telangana|16.24|77.79|154|0
+Oppilan|IN|Ramanathapuram, Tamil Nadu|9.21|78.54|154|0
+Oppiliappankoil|IN|Thanjavur, Tamil Nadu|10.96|79.43|154|0
+Ora|IN|Chitrakoot, Uttar Pradesh|25.43|80.92|154|0
+Ora|IN|Bharuch, Gujarat|21.87|72.88|154|0
+Ora|IN|Kandhamal, Odisha|19.90|83.89|154|0
+Orabagicha|IN|Munger, Bihar|25.25|86.43|154|0
+Orachandbilla|IN|Mayurbhanj, Odisha|21.80|86.71|154|0
+Oragadam|IN|Thiruvallur, Tamil Nadu|13.12|80.13|154|0
+Oragadam|IN|Chengalpattu, Tamil Nadu|12.84|79.95|154|0
+Oraha|IN|Banda, Uttar Pradesh|25.29|80.62|154|0
+Orahi|IN|Madhepura, Bihar|26.16|86.80|154|0
+Oraikkalpalayam|IN|Coimbatore, Tamil Nadu|11.16|77.07|154|0
+Oraina|IN|Nawada, Bihar|24.96|85.53|154|0
+Oraiyur|IN|Cuddalore, Tamil Nadu|11.82|79.50|154|0
+O.Rajapalayam|IN|Namakkal, Tamil Nadu|11.41|77.91|154|0
+Orakadu|IN|Thiruvallur, Tamil Nadu|13.23|80.15|154|0
+Orak Camp|IN|Upper Subansiri, Arunachal Pradesh|28.21|93.32|154|0
+Orali|IN|Jhargram, West Bengal|22.63|86.76|154|0
+Orali|IN|Kendujhar, Odisha|21.13|86.28|154|0
+Oran|IN|Sabar Kantha, Gujarat|23.41|72.82|154|0
+Oranda|IN|Cuttack, Odisha|20.54|85.80|154|0
+Oranga|IN|Balrampur, Chhattisgarh|23.18|83.23|154|0
+Orangur|IN|Cuddalore, Tamil Nadu|11.50|78.96|154|0
+Orani Dalpatpur|IN|Aligarh, Uttar Pradesh|28.03|78.29|154|0
+Orantharayankudikadu|IN|Thanjavur, Tamil Nadu|10.58|79.26|154|0
+Orappam|IN|Krishnagiri, Tamil Nadu|12.53|78.28|154|0
+Orasahi|IN|Bhadrak, Odisha|20.78|86.81|154|0
+Orathupalayam|IN|Tiruppur, Tamil Nadu|10.87|77.76|154|0
+Orathur|IN|Villupuram, Tamil Nadu|12.00|79.50|154|0
+Orathur|IN|Nagapattinam, Tamil Nadu|10.73|79.80|154|0
+Orathur|IN|Thanjavur, Tamil Nadu|10.81|78.93|154|0
+Oravil|IN|Kozhikode, Kerala|11.46|75.77|154|0
+Orawara|IN|Basti, Uttar Pradesh|26.92|82.74|154|0
+Ordana|IN|Bokaro, Jharkhand|23.39|85.49|154|0
+Ordanance Dep Talegaon Dabhade|IN|Maharashtra|18.79|73.65|154|0
+Ore|IN|Sirohi, Rajasthan|24.50|72.82|154|0
+Orella|IN|Ranga Reddy, Telangana|17.36|78.13|154|0
+Orenga|IN|West Singhbhum, Jharkhand|22.51|85.38|154|0
+Oreya|IN|Gumla, Jharkhand|23.36|84.32|154|0
+Orga|IN|Simdega, Jharkhand|22.45|84.92|154|0
+Orgam|IN|Surat, Gujarat|21.18|73.22|154|0
+Orgram|IN|Purba Bardhaman, West Bengal|23.44|87.77|154|0
+Orhar|IN|Unnao, Uttar Pradesh|26.56|80.56|154|0
+Ori|IN|Mirzapur, Uttar Pradesh|25.14|83.08|154|0
+Ori|IN|Rajkot, Gujarat|22.04|71.21|154|0
+Ori|IN|Narmada, Gujarat|21.91|73.39|154|0
+Ori|IN|Ratnagiri, Maharashtra|17.17|73.40|154|0
+Oria|IN|Hazaribagh, Jharkhand|23.99|85.39|154|0
+Oria|IN|Saraikela Kharsawan, Jharkhand|23.14|85.93|154|0
+Oricheri|IN|Erode, Tamil Nadu|11.47|77.60|154|0
+Orientoli|IN|Sonitpur, Assam|26.68|92.44|154|0
+Orikanta|IN|Cuttack, Odisha|20.43|86.18|154|0
+Orikkai|IN|Kanchipuram, Tamil Nadu|12.80|79.71|154|0
+Orikottai|IN|Ramanathapuram, Tamil Nadu|9.82|78.91|154|0
+Oril|IN|Azamgarh, Uttar Pradesh|26.07|83.18|154|0
+Orina|IN|Datia, Madhya Pradesh|25.72|78.24|154|0
+Oriya|IN|Kanpur Nagar, Uttar Pradesh|26.83|80.06|154|0
+Oriya|IN|Sirohi, Rajasthan|24.62|72.74|154|0
+Oriya|IN|Kendujhar, Odisha|21.39|85.42|154|0
+Oriyawan|IN|Nalanda, Bihar|25.25|85.25|154|0
+Oriyur|IN|Ramanathapuram, Tamil Nadu|9.85|79.05|154|0
+Orkela|IN|Jashpur, Chhattisgarh|22.93|83.98|154|0
+Orkhar|IN|Giridih, Jharkhand|24.22|85.55|154|0
+Orki|IN|Ganganagar, Rajasthan|30.09|73.89|154|0
+Orla|IN|Ramgarh, Jharkhand|23.75|85.48|154|0
+Orlaha|IN|Purnia, Bihar|25.74|87.10|154|0
+Orlaha Bazitpur|IN|Supaul, Bihar|26.13|86.89|154|0
+Orma|IN|Surat, Gujarat|21.31|72.73|154|0
+Ormo|IN|Pakur, Jharkhand|24.50|87.51|154|0
+Oros Budruk|IN|Sindhudurg, Maharashtra|16.12|73.68|154|0
+Orpa|IN|Narmada, Gujarat|21.93|73.77|154|0
+Orphuli|IN|Howrah, West Bengal|22.44|87.91|154|0
+Orrah|IN|Kaimur (bhabua), Bihar|24.98|83.67|154|0
+Orro|IN|Nawada, Bihar|24.94|85.43|154|0
+Orsa|IN|Latehar, Jharkhand|23.74|84.50|154|0
+Orukodi|IN|Villupuram, Tamil Nadu|11.92|79.43|154|0
+Oruthattu|IN|Dindigul, Tamil Nadu|10.19|77.90|154|0
+Oruvai|IN|Ballari, Karnataka|15.35|76.46|154|0
+Oruvandur|IN|Namakkal, Tamil Nadu|11.05|78.16|154|0
+Orvada|IN|Panch Mahals, Gujarat|22.80|73.77|154|0
+Orwaria|IN|Udaipur, Rajasthan|24.26|74.08|154|0
+Osa|IN|Kaushambi, Uttar Pradesh|25.30|81.81|154|0
+Osa|IN|Junagadh, Gujarat|21.37|70.06|154|0
+Osade|IN|Pune, Maharashtra|18.38|73.69|154|0
+Osain|IN|Bhojpur, Bihar|25.56|84.41|154|0
+Osa Mafi|IN|Amroha, Uttar Pradesh|28.90|78.46|154|0
+Osanga|IN|Cuttack, Odisha|20.55|86.21|154|0
+Osara|IN|Mandsaur, Madhya Pradesh|23.37|76.20|154|0
+Osargaon|IN|Sindhudurg, Maharashtra|16.20|73.64|154|0
+Osav|IN|Jhalawar, Rajasthan|24.25|76.07|154|0
+Oshivale|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Osia|IN|Unnao, Uttar Pradesh|26.34|80.68|154|0
+Osiya|IN|Unnao, Uttar Pradesh|26.79|80.35|154|0
+Oskana|IN|Jagatsinghapur, Odisha|20.07|86.32|154|0
+Oskapalli|IN|Anugul, Odisha|21.01|84.44|154|0
+Osmanchak|IN|Medinipur East, West Bengal|22.21|88.28|154|0
+Osmanpur|IN|Jalna, Maharashtra|19.53|76.26|154|0
+O.Sowdapuram|IN|Namakkal, Tamil Nadu|11.48|78.09|154|0
+Ostapala|IN|Cuttack, Odisha|20.52|85.23|154|0
+Ostapur|IN|Cuttack, Odisha|20.51|86.20|154|0
+Ostapur|IN|Kendrapara, Odisha|20.51|86.47|154|0
+Osur|IN|Tiruvannamalai, Tamil Nadu|13.17|80.01|154|0
+Otala|IN|Morbi, Gujarat|22.60|70.63|154|0
+Otalan|IN|Ludhiana, Punjab|30.82|76.20|154|0
+Otapurwa|IN|Chhatarpur, Madhya Pradesh|24.91|79.59|154|0
+Otar|IN|West Singhbhum, Jharkhand|22.71|85.67|154|0
+Otaria|IN|Ahmadabad, Gujarat|22.25|72.13|154|0
+Otaria Sarvodaya Ashram|IN|Ahmadabad, Gujarat|22.24|72.13|154|0
+Otav|IN|Sindhudurg, Maharashtra|16.36|73.64|154|0
+Otavane|IN|Sindhudurg, Maharashtra|15.89|73.86|154|0
+Oteband|IN|Durg, Chhattisgarh|21.04|81.29|154|0
+Otekasa|IN|Kanker, Chhattisgarh|19.25|81.03|154|0
+Otenda|IN|Kondagaon, Chhattisgarh|19.85|81.93|154|0
+Otha|IN|Bhavnagar, Gujarat|21.19|71.84|154|0
+Othaiyur|IN|Tamil Nadu|10.93|78.08|154|0
+Othaka|IN|Puri, Odisha|20.01|86.17|154|0
+Othakoilpatti|IN|Madurai, Tamil Nadu|10.18|78.34|154|0
+Othalur West|IN|Malappuram, Kerala|10.80|76.08|154|0
+Othayal Mettupatti|IN|Virudhunagar, Tamil Nadu|9.33|77.89|154|0
+Othgi Tarhar|IN|Prayagraj, Uttar Pradesh|25.30|81.81|154|0
+Othian|IN|Amritsar, Punjab|31.80|74.68|154|0
+Othwala|IN|Jalore, Rajasthan|25.35|72.40|154|0
+Otihal|IN|Vijayapura, Karnataka|16.89|76.14|154|0
+Oting|IN|Mon, Nagaland|26.85|94.96|154|0
+Otongkhua|IN|Longding, Arunachal Pradesh|27.53|95.22|154|0
+Ottackal|IN|Kollam, Kerala|8.97|77.05|154|0
+Ottakoil|IN|Ariyalur, Tamil Nadu|11.19|79.11|154|0
+Ottalloor|IN|Idukki, Kerala|9.84|76.71|154|0
+Ottathai|IN|Kannur, Kerala|12.20|75.49|154|0
+Otteri Extension|IN|Chengalpattu, Tamil Nadu|12.87|80.05|154|0
+Ottimalla|IN|Rajanna Sircilla, Telangana|18.55|78.89|154|0
+Ottimedu|IN|Cuddalore, Tamil Nadu|11.43|79.45|154|0
+Ottiyambakkam|IN|Chengalpattu, Tamil Nadu|12.59|80.03|154|0
+Ottupatti|IN|Dindigul, Tamil Nadu|10.22|77.80|154|0
+Otur|IN|Nashik, Maharashtra|20.40|73.99|154|0
+Oudapada|IN|Kendrapara, Odisha|20.54|86.67|154|0
+Ouguri|IN|Dibrugarh, Assam|27.22|95.17|154|0
+Ouguri Dangdhara|IN|Lakhimpur, Assam|27.31|94.45|154|0
+Ouguri Missing|IN|Jorhat, Assam|26.49|94.24|154|0
+Ouguri Shyam|IN|Charaideo, Assam|27.06|95.09|154|0
+Ouphulia Chariali|IN|Dibrugarh, Assam|27.24|94.98|154|0
+Outal|IN|Deogarh, Odisha|21.58|85.16|154|0
+Outola|IN|Darrang, Assam|26.58|91.95|154|0
+Ovali|IN|Ratnagiri, Maharashtra|17.49|73.58|154|0
+Ovaliye|IN|Sindhudurg, Maharashtra|16.17|73.64|154|0
+Ovarur|IN|Thiruvarur, Tamil Nadu|10.49|79.60|154|0
+Owala|IN|Chandrapur, Maharashtra|20.52|79.60|154|0
+Owan|IN|Bundi, Rajasthan|25.45|75.35|154|0
+Owara|IN|Gondia, Maharashtra|21.20|80.35|154|0
+Owoora|IN|Kupwara, Jammu and Kashmir|34.51|74.17|154|0
+Oxiguri|IN|Kokrajhar, Assam|26.64|89.99|154|0
+Oyan|IN|East Siang, Arunachal Pradesh|27.89|95.31|154|0
+Oyarchak|IN|Chandauli, Uttar Pradesh|25.28|83.38|154|0
+Oyyangudi|IN|Tuticorin, Tamil Nadu|8.57|77.99|154|0
+Oz|IN|Vadodara, Gujarat|21.87|73.18|154|0
+Ozar|IN|Valsad, Gujarat|20.52|73.08|154|0
+Ozar|IN|Valsad, Gujarat|20.34|73.09|154|0
+Ozar|IN|Palghar, Maharashtra|20.01|73.12|154|0
+Ozar|IN|Pune, Maharashtra|19.19|73.90|154|0
+Ozar|IN|Jalgaon, Maharashtra|20.47|75.04|154|0
+Ozaram|IN|Sindhudurg, Maharashtra|16.42|73.63|154|0
+Ozarda|IN|Valsad, Gujarat|20.43|73.20|154|0
+Ozarde|IN|Satara, Maharashtra|17.92|73.95|154|0
+Ozarde|IN|Sangli, Maharashtra|17.03|74.21|154|0
+Ozare|IN|Ratnagiri, Maharashtra|16.71|73.60|154|0
+Ozare Budruk|IN|Ratnagiri, Maharashtra|16.98|73.73|154|0
+Ozare Khurd|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Ozari|IN|North Goa, Goa|16.09|72.30|154|0
+Ozewadi|IN|Solapur, Maharashtra|17.59|75.46|154|0
+Ozhalur|IN|Chengalpattu, Tamil Nadu|12.64|79.96|154|0
+Ozhavetti|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Ozhinhavalappu|IN|Kasaragod, Kerala|12.26|75.10|154|0
+Ozhughur|IN|Ranipet, Tamil Nadu|12.93|79.37|154|0
+Ozhukkuparackal|IN|Kollam, Kerala|8.92|76.87|154|0
+Ozhur|IN|Malappuram, Kerala|10.96|75.91|154|0

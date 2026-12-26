@@ -1,0 +1,2858 @@
+Vabeli|IN|Alwar, Rajasthan|27.21|76.68|154|0
+Vachalabara|IN|Devbhumi Dwarka, Gujarat|22.28|69.50|154|0
+Vachhadal|IN|Banas Kantha, Gujarat|24.50|72.25|154|0
+Vachhakapar|IN|Morbi, Gujarat|22.45|70.75|154|0
+Vachhoa|IN|Amritsar, Punjab|31.85|74.89|154|0
+Vachhol|IN|Banas Kantha, Gujarat|24.60|72.32|154|0
+Vachunur|IN|Karimnagar, Telangana|18.32|79.12|154|0
+Vad|IN|Surat, Gujarat|21.45|73.32|154|0
+Vad|IN|Navsari, Gujarat|20.69|73.10|154|0
+Vada|IN|Banas Kantha, Gujarat|23.99|71.85|154|0
+Vadacheri|IN|Tirupathur, Tamil Nadu|12.73|78.64|154|0
+Vadackal|IN|Alappuzha, Kerala|9.46|76.33|154|0
+Vadacode|IN|Ernakulam, Kerala|10.02|76.33|154|0
+Vadacode Kailas Colony|IN|Ernakulam, Kerala|10.05|76.36|154|0
+Vadad|IN|Kheda, Gujarat|22.84|73.27|154|0
+Vadad|IN|Ratnagiri, Maharashtra|17.45|73.45|154|0
+Vadada|IN|Srikakulam, Andhra Pradesh|18.29|83.91|154|0
+Vadada|IN|Vizianagaram, Andhra Pradesh|18.47|83.49|154|0
+Vadad Hasol|IN|Ratnagiri, Maharashtra|16.76|73.45|154|0
+Vadadla|IN|Anand, Gujarat|22.82|72.75|154|0
+Vadadla|IN|Bharuch, Gujarat|21.74|73.02|154|0
+Vadadla|IN|Bharuch, Gujarat|22.11|72.66|154|0
+Vadadla Tanti|IN|Surat, Gujarat|21.74|73.01|154|0
+Vadagadu|IN|Dindigul, Tamil Nadu|10.46|77.73|154|0
+Vadagam|IN|Mahisagar, Gujarat|23.28|73.59|154|0
+Vadagarai|IN|Nagapattinam, Tamil Nadu|10.86|79.66|154|0
+Vadagounji|IN|Dindigul, Tamil Nadu|10.32|77.58|154|0
+Vadagudi|IN|Thiruvarur, Tamil Nadu|10.90|79.59|154|0
+Vadagudi|IN|Sivaganga, Tamil Nadu|10.13|78.81|154|0
+Vadailluppai|IN|Tiruvannamalai, Tamil Nadu|12.66|79.54|154|0
+Vadaj|IN|Pune, Maharashtra|19.15|73.86|154|0
+Vadakadambadi|IN|Chengalpattu, Tamil Nadu|12.64|80.19|154|0
+Vadakalpakkam|IN|Tiruvannamalai, Tamil Nadu|12.78|79.68|154|0
+Vadakarai|IN|Thiruvallur, Tamil Nadu|13.17|80.17|154|0
+Vadakarai|IN|Virudhunagar, Tamil Nadu|9.33|77.61|154|0
+Vadakarai Alathur|IN|Thiruvarur, Tamil Nadu|10.87|79.27|154|0
+Vadakaraiatur|IN|Namakkal, Tamil Nadu|11.14|77.89|154|0
+Vadakaraikilpidagai|IN|Tenkasi, Tamil Nadu|9.03|77.25|154|0
+Vadakaraithayanur|IN|Villupuram, Tamil Nadu|12.00|79.24|154|0
+Vadakattupatti|IN|Pudukkottai, Tamil Nadu|10.19|78.86|154|0
+Vadakattupatti|IN|Dindigul, Tamil Nadu|10.30|78.05|154|0
+Vadakhalla|IN|Chamarajanagara, Karnataka|12.08|77.49|154|0
+Vadakkalur|IN|Perambalur, Tamil Nadu|11.36|79.05|154|0
+Vadakkalur|IN|Coimbatore, Tamil Nadu|11.27|77.10|154|0
+Vadakkampatti|IN|Madurai, Tamil Nadu|9.71|77.95|154|0
+Vadakkangara|IN|Malappuram, Kerala|11.02|76.14|154|0
+Vadakkathipatti|IN|Vellore, Tamil Nadu|12.88|78.86|154|0
+Vadakkedathukavu Jn|IN|Pathanamthitta, Kerala|9.13|76.74|154|0
+Vadakkukariseri|IN|Tuticorin, Tamil Nadu|8.77|77.92|154|0
+Vadakkumadevi|IN|Perambalur, Tamil Nadu|11.29|78.87|154|0
+Vadakkumangudi|IN|Cuddalore, Tamil Nadu|11.34|79.69|154|0
+Vadakkumbad|IN|Kannur, Kerala|11.78|75.52|154|0
+Vadakkumbadramanthali|IN|Kannur, Kerala|12.07|75.18|154|0
+Vadakkumbhagom|IN|Kollam, Kerala|8.97|76.56|154|0
+Vadakkumbram|IN|Malappuram, Kerala|10.91|76.08|154|0
+Vadakkummury|IN|Idukki, Kerala|9.87|76.68|154|0
+Vadakkumpadam|IN|Malappuram, Kerala|11.26|76.24|154|0
+Vadakkunatham|IN|Virudhunagar, Tamil Nadu|9.36|78.21|154|0
+Vadakkupalayam|IN|Cuddalore, Tamil Nadu|11.18|79.81|154|0
+Vadakkupattu|IN|Kanchipuram, Tamil Nadu|12.76|79.92|154|0
+Vadakkupattu|IN|Tirupathur, Tamil Nadu|12.67|78.55|154|0
+Vadakkupoigainallur|IN|Nagapattinam, Tamil Nadu|10.73|79.84|154|0
+Vadakkupudupalayam|IN|Erode, Tamil Nadu|11.09|77.87|154|0
+Vadakkupudur|IN|Tenkasi, Tamil Nadu|9.17|77.48|154|0
+Vadakkupuram|IN|Pathanamthitta, Kerala|9.27|76.83|154|0
+Vadakkur|IN|Thanjavur, Tamil Nadu|10.64|79.17|154|0
+Vadakkuthaiyurpalayam|IN|Erode, Tamil Nadu|11.34|77.73|154|0
+Vadakkuvandanam|IN|Tuticorin, Tamil Nadu|9.03|77.89|154|0
+Vadakkuvelur|IN|Cuddalore, Tamil Nadu|11.42|79.81|154|0
+Vadakkuveppilankulam|IN|Tirunelveli, Tamil Nadu|8.31|77.62|154|0
+Vadakodevazhakulam|IN|Ernakulam, Kerala|9.95|76.67|154|0
+Vadakovanur|IN|Thiruvarur, Tamil Nadu|10.69|79.51|154|0
+Vadakuthu|IN|Cuddalore, Tamil Nadu|11.59|79.56|154|0
+Vadala|IN|Rajkot, Gujarat|21.77|70.30|154|0
+Vadala|IN|Gir Somnath, Gujarat|20.95|70.69|154|0
+Vadala|IN|Kachchh, Gujarat|22.92|69.85|154|0
+Vadala|IN|Solapur, Maharashtra|17.64|75.92|154|0
+Vadala Ghed|IN|Junagadh, Gujarat|21.42|70.08|154|0
+Vadalagunta|IN|West Godavari, Andhra Pradesh|17.09|81.51|154|0
+Vadala Moti Metana|IN|Jamnagar, Gujarat|22.25|70.46|154|0
+Vadala Rana|IN|Porbandar, Gujarat|21.84|69.45|154|0
+Vadala Sethna|IN|Jamnagar, Gujarat|22.03|70.12|154|0
+Vadale|IN|Satara, Maharashtra|17.98|74.44|154|0
+Vadale Vadli|IN|Jalgaon, Maharashtra|20.54|75.09|154|0
+Vadali|IN|Rajkot, Gujarat|22.21|70.89|154|0
+Vadali|IN|Surendranagar, Gujarat|22.17|71.18|154|0
+Vadali|IN|Eluru, Andhra Pradesh|16.43|81.13|154|0
+Vadalia Sinhan|IN|Devbhumi Dwarka, Gujarat|22.28|69.71|154|0
+Vadali BK|IN|Nashik, Maharashtra|20.29|74.59|154|0
+Vadalivilai|IN|Tirunelveli, Tamil Nadu|8.36|77.60|154|0
+Vadalmoti|IN|Bhavnagar, Gujarat|21.19|71.55|154|0
+Vadama|IN|Thrissur, Kerala|10.25|76.28|154|0
+Vadamadurai|IN|Thiruvallur, Tamil Nadu|13.29|80.04|154|0
+Vadamalaikurichi|IN|Virudhunagar, Tamil Nadu|9.63|77.92|154|0
+Vadamalaimanakadu|IN|Nagapattinam, Tamil Nadu|10.45|79.70|154|0
+Vadamalaipatti|IN|Tiruchirappalli, Tamil Nadu|11.14|78.47|154|0
+Vadamalaisamudram|IN|Tuticorin, Tamil Nadu|9.00|78.12|154|0
+Vadamalapuram|IN|Virudhunagar, Tamil Nadu|9.50|77.83|154|0
+Vadamalapuram|IN|Tenkasi, Tamil Nadu|9.14|77.45|154|0
+Vadamambakkam|IN|Ranipet, Tamil Nadu|13.10|79.68|154|0
+Vadamanapakkam|IN|Tiruvannamalai, Tamil Nadu|12.45|79.55|154|0
+Vadamangalam|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Vadamanipakkam|IN|Chengalpattu, Tamil Nadu|12.51|79.88|154|0
+Vadamarudur|IN|Villupuram, Tamil Nadu|11.90|79.30|154|0
+Vadamathur|IN|Tiruvannamalai, Tamil Nadu|12.01|78.43|154|0
+Vadamattam|IN|Mayiladuthurai, Tamil Nadu|10.97|79.53|154|0
+Vadambachery|IN|Coimbatore, Tamil Nadu|11.44|77.71|154|0
+Vadamon|IN|Kollam, Kerala|8.96|76.91|154|0
+Vadampalli|IN|Prakasam, Andhra Pradesh|15.92|79.30|154|0
+Vadanallur|IN|Kanchipuram, Tamil Nadu|12.61|79.76|154|0
+Vadanamkurussi|IN|Palakkad, Kerala|15.59|76.38|154|0
+Vadanathampatti|IN|Tenkasi, Tamil Nadu|9.10|77.41|154|0
+Vadanbail|IN|Shivamogga, Karnataka|14.21|74.77|154|0
+Vadanerkunam|IN|Villupuram, Tamil Nadu|12.24|79.82|154|0
+Vadangli|IN|Nashik, Maharashtra|19.85|74.00|154|0
+Vadapadhar|IN|Kachchh, Gujarat|23.15|68.79|154|0
+Vadapalai|IN|Villupuram, Tamil Nadu|12.29|79.33|154|0
+Vadapalanji|IN|Madurai, Tamil Nadu|9.93|78.01|154|0
+Vadapalli|IN|Alluri Sitharama Raju, Andhra Pradesh|17.53|81.82|154|0
+Vadaperumbakkam|IN|Chennai, Tamil Nadu|13.16|80.19|154|0
+Vadaponparappi|IN|Kallakurichi, Tamil Nadu|12.00|78.95|154|0
+Vadapuram|IN|Malappuram, Kerala|11.26|76.20|154|0
+Vadapuri|IN|Pune, Maharashtra|18.12|75.03|154|0
+Vadarevu|IN|Bapatla, Andhra Pradesh|15.80|80.41|154|0
+Vadarlapadu|IN|Eluru, Andhra Pradesh|16.57|81.26|154|0
+Vadasada|IN|Rajkot, Gujarat|21.78|70.75|154|0
+Vadasan|IN|Mahesana, Gujarat|23.59|72.60|154|0
+Vadasar|IN|Kachchh, Gujarat|23.12|69.44|154|0
+Vadaseri|IN|Karur, Tamil Nadu|10.73|78.53|154|0
+Vadasma|IN|Mahesana, Gujarat|23.41|72.49|154|0
+Vada Talav|IN|Panch Mahals, Gujarat|22.49|73.55|154|0
+Vadathalaikulam|IN|Cuddalore, Tamil Nadu|11.48|79.59|154|0
+Vadathinallur|IN|Tiruvannamalai, Tamil Nadu|12.45|79.55|154|0
+Vadathorasalur|IN|Kallakurichi, Tamil Nadu|11.78|79.07|154|0
+Vadatra|IN|Devbhumi Dwarka, Gujarat|22.20|69.51|154|0
+Vadattupara|IN|Ernakulam, Kerala|10.18|76.71|154|0
+Vadattur|IN|Thiruvallur, Tamil Nadu|13.18|79.97|154|0
+Vadavalam|IN|Pudukkottai, Tamil Nadu|10.42|78.90|154|0
+Vadavali|IN|Thane, Maharashtra|19.51|73.10|154|0
+Vadavalli|IN|Eluru, Andhra Pradesh|16.40|81.19|154|0
+Vadavallikaramadai|IN|Coimbatore, Tamil Nadu|11.26|77.01|154|0
+Vadavanakkambadi|IN|Tiruvannamalai, Tamil Nadu|12.75|80.18|154|0
+Vadavathur|IN|Namakkal, Tamil Nadu|11.11|78.28|154|0
+Vadavedampatti|IN|Coimbatore, Tamil Nadu|10.86|77.22|154|0
+Vadaver|IN|Thiruvarur, Tamil Nadu|10.87|79.52|154|0
+Vadavi|IN|Gadag, Karnataka|15.04|75.69|154|0
+Vadayampadi|IN|Ernakulam, Kerala|9.97|76.45|154|0
+Vadbare|IN|Nashik, Maharashtra|20.33|74.24|154|0
+Vadbhet|IN|Dohad, Gujarat|22.70|73.91|154|0
+Vaddagere|IN|Tumakuru, Karnataka|13.72|77.24|154|0
+Vaddala|IN|Mahisagar, Gujarat|22.95|73.33|154|0
+Vaddamanu|IN|Guntur, Andhra Pradesh|16.53|80.42|154|0
+Vaddanahalli|IN|Tumakuru, Karnataka|13.64|76.99|154|0
+Vaddarahalli|IN|Hassan, Karnataka|12.84|76.44|154|0
+Vaddatti|IN|Ballari, Karnataka|15.30|76.86|154|0
+Vadddigudem|IN|Eluru, Andhra Pradesh|16.58|81.07|154|0
+Vaddemanu|IN|Y.S.R., Andhra Pradesh|14.96|78.94|154|0
+Vaddemgunta|IN|Palnadu, Andhra Pradesh|16.13|79.70|154|0
+Vaddepalem|IN|Anantapur, Andhra Pradesh|14.16|76.69|154|0
+Vaddepalli|IN|Kamareddy, Telangana|18.23|77.94|154|0
+Vaddepally|IN|Nalgonda, Telangana|16.90|78.92|154|0
+Vaddeswaram|IN|Guntur, Andhra Pradesh|16.45|80.60|154|0
+Vaddimadugu|IN|Prakasam, Andhra Pradesh|15.68|79.44|154|0
+Vaddipa|IN|Visakhapatanam, Andhra Pradesh|17.75|82.62|154|0
+Vaddipadu|IN|Prakasam, Andhra Pradesh|15.76|79.49|154|0
+Vaddiparru|IN|West Godavari, Andhra Pradesh|16.54|81.81|154|0
+Vaddipatla|IN|Nalgonda, Telangana|16.64|79.11|154|0
+Vaddu|IN|Ballari, Karnataka|15.19|76.63|154|0
+Vaddur|IN|Adilabad, Telangana|19.27|78.42|154|0
+Vade|IN|Jalgaon, Maharashtra|20.59|75.07|154|0
+Vadebholhai|IN|Pune, Maharashtra|18.16|73.72|154|0
+Vadegavan|IN|Ahmednagar, Maharashtra|18.69|74.17|154|0
+Vadel|IN|Nashik, Maharashtra|20.55|74.53|154|0
+Vadela|IN|Dohad, Gujarat|22.84|73.95|154|0
+Vadelav|IN|Panch Mahals, Gujarat|22.80|73.74|154|0
+Vadeli|IN|Anand, Gujarat|22.36|72.86|154|0
+Vadeli|IN|Chhotaudepur, Gujarat|15.59|72.86|154|0
+Vadera|IN|Amreli, Gujarat|21.60|71.11|154|0
+Vaderahalli|IN|Tumakuru, Karnataka|13.66|77.21|154|0
+Vaderahathur|IN|Davangere, Karnataka|14.12|75.63|154|0
+Vadeshwar|IN|Pune, Maharashtra|18.76|73.46|154|0
+Vadfali|IN|Nandurbar, Maharashtra|21.26|73.97|154|0
+Vadfali|IN|Nandurbar, Maharashtra|21.74|73.85|154|0
+Vadfalia|IN|Bharuch, Gujarat|21.60|73.20|154|0
+Vadgam|IN|Surendranagar, Gujarat|23.36|71.78|154|0
+Vadgam|IN|Anand, Gujarat|22.31|72.62|154|0
+Vadgamda|IN|Banas Kantha, Gujarat|24.41|71.69|154|0
+Vadgaon|IN|Satara, Maharashtra|17.44|74.06|154|0
+Vadgaon|IN|Sangli, Maharashtra|17.14|74.79|154|0
+Vadgaon|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Vadgaon|IN|Nashik, Maharashtra|20.59|74.67|154|0
+Vadgaon|IN|Nandurbar, Maharashtra|21.61|74.67|154|0
+Vadgaon Ambe|IN|Jalgaon, Maharashtra|20.65|75.50|154|0
+Vadgaon Anand|IN|Pune, Maharashtra|19.19|74.08|154|0
+Vadgaon Bk|IN|Jalgaon, Maharashtra|20.60|75.21|154|0
+Vadgaon Ghenanad|IN|Pune, Maharashtra|18.72|73.94|154|0
+Vadgaon Gupta|IN|Ahmednagar, Maharashtra|19.15|74.71|154|0
+Vadgaon Haveli|IN|Satara, Maharashtra|17.34|74.03|154|0
+Vadgaon J.S|IN|Satara, Maharashtra|17.45|74.33|154|0
+Vadgaon Kandali|IN|Pune, Maharashtra|18.74|73.64|154|0
+Vadgaon Kashimbeg|IN|Pune, Maharashtra|19.03|73.91|154|0
+Vadgaon Kh|IN|Jalgaon, Maharashtra|20.60|75.21|154|0
+Vadgaon Lambe|IN|Jalgaon, Maharashtra|20.54|74.98|154|0
+Vadgaon Landaga|IN|Ahmednagar, Maharashtra|19.57|74.09|154|0
+Vadgaon Mohite|IN|Sangli, Maharashtra|17.20|74.40|154|0
+Vadgaon Pan|IN|Ahmednagar, Maharashtra|19.59|74.27|154|0
+Vadgaon Pangu|IN|Nashik, Maharashtra|20.30|74.44|154|0
+Vadgaon Peer|IN|Pune, Maharashtra|18.88|74.09|154|0
+Vadgaon Pingala|IN|Nashik, Maharashtra|19.81|73.84|154|0
+Vadgaon Rasai|IN|Pune, Maharashtra|18.56|74.43|154|0
+Vadgaon Shinde|IN|Pune, Maharashtra|18.64|73.96|154|0
+Vadgaon Tandali|IN|Ahmednagar, Maharashtra|19.09|74.85|154|0
+Vadgas|IN|Ahmadabad, Gujarat|23.09|71.95|154|0
+Vadghar|IN|Raigad, Maharashtra|18.09|73.07|154|0
+Vadhanur|IN|Pondicherry, Puducherry|11.97|79.63|154|0
+Vadharoda|IN|Mahesana, Gujarat|23.19|72.19|154|0
+Vadharva|IN|Morbi, Gujarat|23.06|70.83|154|0
+Vadhav|IN|Raigad, Maharashtra|18.76|73.03|154|0
+Vadhavan|IN|Palghar, Maharashtra|19.89|72.69|154|0
+Vadhavi|IN|Junagadh, Gujarat|21.56|70.40|154|0
+Vadhela|IN|Ahmadabad, Gujarat|22.16|71.97|154|0
+Vadhera|IN|Amreli, Gujarat|20.35|71.03|154|0
+Vadhu BK|IN|Pune, Maharashtra|18.68|74.05|154|0
+Vadhuvarpatti|IN|Virudhunagar, Tamil Nadu|9.42|78.04|154|0
+Vadhvania|IN|Surat, Gujarat|21.22|73.23|154|0
+Vadi|IN|Panch Mahals, Gujarat|22.91|73.42|154|0
+Vadi|IN|Surat, Gujarat|21.44|73.34|154|0
+Vadi|IN|Alirajpur, Madhya Pradesh|22.26|74.35|154|0
+Vadi|IN|Tenkasi, Tamil Nadu|8.92|77.37|154|0
+Vadia|IN|Surendranagar, Gujarat|22.49|71.54|154|0
+Vadia|IN|Narmada, Gujarat|15.59|73.51|154|0
+Vadia|IN|Surat, Gujarat|21.02|73.14|154|0
+Vadiakadu|IN|Thiruvarur, Tamil Nadu|10.41|79.59|154|0
+Vadibhesrot|IN|Tapi, Gujarat|21.17|73.56|154|0
+Vadina Gorda|IN|Mahisagar, Gujarat|23.19|73.71|154|0
+Vadisaleru|IN|East Godavari, Andhra Pradesh|17.09|81.95|154|0
+Vadivaravde|IN|Sindhudurg, Maharashtra|15.95|73.68|154|0
+Vadivelkarai|IN|Madurai, Tamil Nadu|9.92|78.06|154|0
+Vadiya|IN|Junagadh, Gujarat|21.13|70.34|154|0
+Vadiya|IN|Bhavnagar, Gujarat|21.55|71.81|154|0
+Vadiyam|IN|Karur, Tamil Nadu|10.95|78.39|154|0
+Vadiyar|IN|Udaipur, Rajasthan|24.83|73.95|154|0
+Vadiye Raibag|IN|Sangli, Maharashtra|17.31|74.40|154|0
+Vadjai|IN|Dhule, Maharashtra|20.89|74.78|154|0
+Vadjal|IN|Satara, Maharashtra|17.71|74.54|154|0
+Vadji|IN|Jalgaon, Maharashtra|20.67|75.19|154|0
+Vadkhal|IN|Raigad, Maharashtra|18.71|73.05|154|0
+Vadkhunta|IN|Bharuch, Gujarat|21.71|73.37|154|0
+Vadki|IN|Pune, Maharashtra|18.43|73.98|154|0
+Vadkui|IN|Tapi, Gujarat|21.11|73.40|154|0
+Vadla|IN|Junagadh, Gujarat|21.48|70.40|154|0
+Vadla|IN|Surendranagar, Gujarat|22.74|71.74|154|0
+Vadla|IN|Raipur, Chhattisgarh|18.63|80.22|154|0
+Vadlagudem|IN|Bhadradri Kothagudem, Telangana|17.20|80.97|154|0
+Vadlamanu|IN|Andhra Pradesh|16.70|80.70|154|0
+Vadlamudivaripalem|IN|Palnadu, Andhra Pradesh|16.20|79.94|154|0
+Vadlapudi|IN|Spsr Nellore, Andhra Pradesh|14.22|79.87|154|0
+Vadlavani Palem|IN|West Godavari, Andhra Pradesh|16.55|81.71|154|0
+Vadli|IN|Amreli, Gujarat|21.06|71.47|154|0
+Vadli|IN|Patan, Gujarat|23.85|72.05|154|0
+Vadli|IN|Jalgaon, Maharashtra|20.83|75.48|154|0
+Vadloor|IN|Siddipet, Telangana|18.33|79.04|154|0
+Vadloorbegumpet|IN|Siddipet, Telangana|18.31|79.06|154|0
+Vadluru|IN|West Godavari, Andhra Pradesh|16.78|81.65|154|0
+Vadnagar|IN|Gir Somnath, Gujarat|20.84|70.70|154|0
+Vadner BK|IN|Ahmednagar, Maharashtra|18.85|74.16|154|0
+Vadner Haveli|IN|Ahmednagar, Maharashtra|18.65|74.15|154|0
+Vadod|IN|Surendranagar, Gujarat|22.56|71.65|154|0
+Vadod|IN|Bhavnagar, Gujarat|21.91|71.75|154|0
+Vadod|IN|Ahmadabad, Gujarat|22.98|72.79|154|0
+Vadod|IN|Surat, Gujarat|21.13|72.83|154|0
+Vadodar|IN|Panch Mahals, Gujarat|22.95|73.85|154|0
+Vadodara|IN|Gandhinagar, Gujarat|23.08|72.17|154|0
+Vadodara Dodia|IN|Gir Somnath, Gujarat|20.98|70.27|154|0
+Vadodarazala|IN|Gir Somnath, Gujarat|20.82|70.52|154|0
+Vadol|IN|Kheda, Gujarat|15.59|73.13|154|0
+Vadoli|IN|Surat, Gujarat|21.40|72.93|154|0
+Vadoli|IN|Surat, Gujarat|21.12|73.11|154|0
+Vadoli Bhikeshwar|IN|Satara, Maharashtra|17.40|74.20|154|0
+Vadoli Nileshwar|IN|Satara, Maharashtra|17.30|74.14|154|0
+Vados|IN|Sindhudurg, Maharashtra|16.02|73.80|154|0
+Vadosan|IN|Mahesana, Gujarat|23.55|72.35|154|0
+Vadoth|IN|Sabar Kantha, Gujarat|23.98|73.02|154|0
+Vadpada|IN|Surat, Gujarat|21.46|73.48|154|0
+Vadpanchasara|IN|Jamnagar, Gujarat|22.23|70.16|154|0
+Vadpe|IN|Thane, Maharashtra|19.22|72.98|154|0
+Vadrad|IN|Sabar Kantha, Gujarat|23.43|72.90|154|0
+Vadral|IN|Belagavi, Karnataka|16.35|74.53|154|0
+Vadrapalem|IN|Anakapalli, Andhra Pradesh|17.91|82.99|154|0
+Vadrapalle|IN|Anakapalli, Andhra Pradesh|17.62|83.00|154|0
+Vadsala|IN|Vadodara, Gujarat|15.59|73.94|154|0
+Vadsar|IN|Gandhinagar, Gujarat|23.16|72.47|154|0
+Vadsar|IN|Vadodara, Gujarat|15.59|72.91|154|0
+Vadshetvave|IN|Raigad, Maharashtra|18.05|73.09|154|0
+Vadshinge|IN|Solapur, Maharashtra|18.09|75.52|154|0
+Vadthal|IN|Jayashankar Bhupalapally, Telangana|18.37|79.76|154|0
+Vadu|IN|Vadodara, Gujarat|15.59|72.92|154|0
+Vadugachery|IN|Nagapattinam, Tamil Nadu|10.72|79.77|154|0
+Vadugam|IN|Namakkal, Tamil Nadu|11.46|78.25|154|0
+Vadugam Muniappampalayam|IN|Namakkal, Tamil Nadu|11.47|78.23|154|0
+Vadugampadi|IN|Dindigul, Tamil Nadu|10.63|78.10|154|0
+Vadugampalayam|IN|Namakkal, Tamil Nadu|11.49|77.99|154|0
+Vadugankalipalayam|IN|Tiruppur, Tamil Nadu|10.95|77.21|154|0
+Vaduganpatti|IN|Tirunelveli, Tamil Nadu|8.76|77.60|154|0
+Vadugapalayam|IN|Tiruppur, Tamil Nadu|10.98|77.28|154|0
+Vadugapalayam|IN|Coimbatore, Tamil Nadu|10.67|76.99|154|0
+Vadugapatti|IN|Madurai, Tamil Nadu|10.00|78.11|154|0
+Vadugapatti|IN|Tenkasi, Tamil Nadu|9.32|77.44|154|0
+Vadugapatti|IN|Salem, Tamil Nadu|11.47|77.93|154|0
+Vadugapatti|IN|Erode, Tamil Nadu|11.15|77.74|154|0
+Vadugarpet|IN|Tiruchirappalli, Tamil Nadu|10.97|78.94|154|0
+Vadugasathu|IN|Tiruvannamalai, Tamil Nadu|12.73|79.61|154|0
+Vadugur|IN|Nagapattinam, Tamil Nadu|10.57|79.74|154|0
+Vadukachimadil|IN|Tirunelveli, Tamil Nadu|8.47|77.60|154|0
+Vadule BK|IN|Ahmednagar, Maharashtra|19.18|75.13|154|0
+Vadupulavancha|IN|Jayashankar Bhupalapally, Telangana|18.62|79.92|154|0
+Vaduthala Jetty|IN|Alappuzha, Kerala|9.86|76.34|154|0
+Vaduvur Thenpathi|IN|Thiruvarur, Tamil Nadu|10.69|79.35|154|0
+Vaduvur Vadapathi|IN|Thiruvarur, Tamil Nadu|10.71|79.34|154|0
+Vadva|IN|Kachchh, Gujarat|23.14|69.34|154|0
+Vadva|IN|Dohad, Gujarat|22.74|74.20|154|0
+Vadvalarana|IN|Porbandar, Gujarat|21.65|69.84|154|0
+Vadviyala|IN|Gir Somnath, Gujarat|20.89|70.97|154|0
+Vadzar|IN|Kachchh, Gujarat|23.08|69.68|154|0
+Vadzire|IN|Ahmednagar, Maharashtra|18.61|74.12|154|0
+Vadzire|IN|Nashik, Maharashtra|19.85|74.00|154|0
+Vagad|IN|Ahmadabad, Gujarat|22.38|71.87|154|0
+Vagadia NI Andhari|IN|Mahisagar, Gujarat|23.30|73.84|154|0
+Vagadiya|IN|Surendranagar, Gujarat|22.59|71.33|154|0
+Vagaikulam|IN|Madurai, Tamil Nadu|9.90|77.91|154|0
+Vagaikulam|IN|Tirunelveli, Tamil Nadu|8.91|77.63|154|0
+Vagaikulam|IN|Tenkasi, Tamil Nadu|9.15|77.63|154|0
+Vagaiyur|IN|Cuddalore, Tamil Nadu|11.42|79.03|154|0
+Vagarai|IN|Dindigul, Tamil Nadu|10.58|77.58|154|0
+Vagata Agrahara|IN|Bengaluru Rural, Karnataka|13.02|77.84|154|0
+Vagda|IN|Banas Kantha, Gujarat|24.13|72.46|154|0
+Vagdari|IN|Dungarpur, Rajasthan|23.90|73.65|154|0
+Vagdi|IN|Sabar Kantha, Gujarat|23.57|73.15|154|0
+Vagela|IN|Dohad, Gujarat|23.06|74.23|154|0
+Vaggampalli|IN|Prakasam, Andhra Pradesh|15.17|79.44|154|0
+Vaghabari|IN|Navsari, Gujarat|20.75|73.24|154|0
+Vaghada|IN|Surendranagar, Gujarat|23.07|72.63|154|0
+Vaghaldhara|IN|Valsad, Gujarat|20.72|73.00|154|0
+Vagharali|IN|Narmada, Gujarat|21.91|73.82|154|0
+Vaghas|IN|Kheda, Gujarat|15.59|73.43|154|0
+Vaghas|IN|Mahisagar, Gujarat|23.11|73.13|154|0
+Vaghasan|IN|Banas Kantha, Gujarat|24.63|71.70|154|0
+Vaghashi|IN|Anand, Gujarat|22.55|73.00|154|0
+Vaghasiya|IN|Morbi, Gujarat|22.65|70.93|154|0
+Vaghawadi|IN|Mahesana, Gujarat|23.88|72.62|154|0
+Vaghbod|IN|Panch Mahals, Gujarat|22.36|73.60|154|0
+Vaghchhipa|IN|Valsad, Gujarat|20.48|73.05|154|0
+Vaghecha|IN|Surat, Gujarat|21.22|73.17|154|0
+Vaghel|IN|Patan, Gujarat|15.59|72.72|154|0
+Vaghela|IN|Surendranagar, Gujarat|22.66|71.66|154|0
+Vaghela Derol|IN|Sabar Kantha, Gujarat|23.98|73.11|154|0
+Vagheli|IN|Narmada, Gujarat|15.59|73.18|154|0
+Vagheswari|IN|Arvalli, Gujarat|23.89|73.27|154|0
+Vaghetha|IN|Narmada, Gujarat|21.88|73.44|154|0
+Vaghjipur|IN|Kheda, Gujarat|15.59|73.61|154|0
+Vaghjipur|IN|Panch Mahals, Gujarat|22.88|73.76|154|0
+Vaghnagar|IN|Bhavnagar, Gujarat|21.10|71.81|154|0
+Vaghodia|IN|Narmada, Gujarat|21.86|73.37|154|0
+Vagholi|IN|Ahmednagar, Maharashtra|19.17|74.88|154|0
+Vaghpar|IN|Morbi, Gujarat|23.02|70.85|154|0
+Vaghrech|IN|Navsari, Gujarat|20.75|73.01|154|0
+Vaghrol|IN|Banas Kantha, Gujarat|24.29|72.34|154|0
+Vaghrota|IN|Sabar Kantha, Gujarat|23.47|72.97|154|0
+Vaghunde KH|IN|Ahmednagar, Maharashtra|18.87|74.40|154|0
+Vaghura|IN|Kachchh, Gujarat|23.01|69.80|154|0
+Vaghvan|IN|Bharuch, Gujarat|21.50|72.81|154|0
+Vagosan|IN|Patan, Gujarat|15.59|72.72|154|0
+Vagosana|IN|Gandhinagar, Gujarat|23.20|72.61|154|0
+Vaguma|IN|Chhotaudepur, Gujarat|15.59|73.30|154|0
+Vagurani|IN|Madurai, Tamil Nadu|9.96|77.79|154|0
+Vagurappampatti|IN|Dharmapuri, Tamil Nadu|12.18|78.35|154|0
+Vaguthupatti|IN|Dharmapuri, Tamil Nadu|12.03|78.29|154|0
+Vahagaon|IN|Satara, Maharashtra|17.33|74.15|154|0
+Vahai|IN|Saiha, Mizoram|22.22|92.94|154|0
+Vahal|IN|Raigad, Maharashtra|18.99|73.12|154|0
+Vahal|IN|Ratnagiri, Maharashtra|16.56|73.41|154|0
+Vahalu|IN|Bharuch, Gujarat|21.75|72.91|154|0
+Vahana|IN|Patan, Gujarat|15.59|72.97|154|0
+Vahar|IN|Surat, Gujarat|21.42|73.36|154|0
+Vaharayampalayam|IN|Coimbatore, Tamil Nadu|11.14|77.13|154|0
+Vahegaon Sal|IN|Nashik, Maharashtra|20.18|74.27|154|0
+Vaheval|IN|Surat, Gujarat|20.87|73.29|154|0
+Vahial|IN|Bharuch, Gujarat|21.80|72.79|154|0
+Vaholi|IN|Thane, Maharashtra|19.24|73.13|154|0
+Vahoor|IN|Raigad, Maharashtra|18.09|73.37|154|0
+Vahuva|IN|Patan, Gujarat|15.59|71.17|154|0
+Vaidapakkam|IN|Villupuram, Tamil Nadu|12.23|79.83|154|0
+Vaidena|IN|Bapatla, Andhra Pradesh|15.96|79.96|154|0
+Vaidhyagoundampudur|IN|Salem, Tamil Nadu|11.66|78.45|154|0
+Vaidpura|IN|Etawah, Uttar Pradesh|26.87|78.99|154|0
+Vaidyakinhi|IN|Beed, Maharashtra|18.79|75.59|154|0
+Vaidyanathanpettai|IN|Thanjavur, Tamil Nadu|10.89|79.06|154|0
+Vaidyarangadi|IN|Kozhikode, Kerala|11.18|75.91|154|0
+Vaidya Wadgaon|IN|Jalna, Maharashtra|19.79|76.32|154|0
+Vaigaidamsite|IN|Theni, Tamil Nadu|10.05|77.59|154|0
+Vaigaiproject|IN|Theni, Tamil Nadu|10.05|77.59|154|0
+Vaigaon|IN|Satara, Maharashtra|17.95|73.72|154|0
+Vaijali|IN|Nandurbar, Maharashtra|21.55|74.47|154|0
+Vaiju Babhulgaon|IN|Ahmednagar, Maharashtra|19.28|75.20|154|0
+Vaikhawtlang|IN|Champhai, Mizoram|23.89|93.37|154|0
+Vaikkara|IN|Ernakulam, Kerala|10.09|76.53|154|0
+Vaikuntham|IN|Salem, Tamil Nadu|11.52|77.94|154|0
+Vailal|IN|Sangareddy, Telangana|17.62|78.35|154|0
+Vailankanni West|IN|Nagapattinam, Tamil Nadu|10.68|79.84|154|0
+Vailobrang|IN|Anantnag, Jammu and Kashmir|34.08|74.61|154|0
+Vailpallli|IN|Yadadri Bhuvanagiri, Telangana|17.10|78.90|154|0
+Vaina|IN|Kanpur Dehat, Uttar Pradesh|26.30|79.72|154|0
+Vainaj|IN|Anand, Gujarat|22.31|72.62|154|0
+Vaindane|IN|Nandurbar, Maharashtra|21.28|74.47|154|0
+Vain Poin|IN|Tarn Taran, Punjab|31.45|74.94|154|0
+Vaippar|IN|Tuticorin, Tamil Nadu|9.01|78.23|154|0
+Vaipur|IN|Tiruvannamalai, Tamil Nadu|12.11|79.24|154|0
+Vaipur|IN|Thiruvarur, Tamil Nadu|10.82|79.69|154|0
+Vairamangalam|IN|Erode, Tamil Nadu|11.45|77.63|154|0
+Vairapalayam|IN|Erode, Tamil Nadu|11.36|77.72|154|0
+Vairapuram|IN|Villupuram, Tamil Nadu|12.31|79.66|154|0
+Vairavanangoor|IN|Virudhunagar, Tamil Nadu|9.70|78.17|154|0
+Vairavanendal|IN|Ramanathapuram, Tamil Nadu|9.37|78.80|154|0
+Vairavikulam|IN|Tirunelveli, Tamil Nadu|8.68|77.44|154|0
+Vairi Maheshpur|IN|Bahraich, Uttar Pradesh|27.54|81.65|154|0
+Vairowal Bawian|IN|Tarn Taran, Punjab|31.41|75.16|154|0
+Vaisam|IN|Aizawl, Mizoram|22.73|92.74|154|0
+Vaishakhare|IN|Thane, Maharashtra|19.35|73.60|154|0
+Vaish Kanti|IN|Kaushambi, Uttar Pradesh|25.45|81.82|154|0
+Vaishpura|IN|Bhind, Madhya Pradesh|26.20|78.92|154|0
+Vaitarna|IN|Thane, Maharashtra|19.24|73.13|154|0
+Vaithilathoppampatti|IN|Dindigul, Tamil Nadu|10.34|78.13|154|0
+Vaithilingapuram|IN|Virudhunagar, Tamil Nadu|9.48|77.61|154|0
+Vaithiswarankoil West|IN|Mayiladuthurai, Tamil Nadu|11.20|79.71|154|0
+Vaithiyanathapuram|IN|Cuddalore, Tamil Nadu|11.44|78.97|154|0
+Vaithiyanathapuram|IN|Perambalur, Tamil Nadu|11.32|79.04|154|0
+Vaithur|IN|Pudukkottai, Tamil Nadu|10.46|78.89|154|0
+Vaitin|IN|Aizawl, Mizoram|24.22|92.98|154|0
+Vaivaka|IN|Eluru, Andhra Pradesh|16.43|81.25|154|0
+Vaiyacheri|IN|Thanjavur, Tamil Nadu|10.86|79.19|154|0
+Vaiyakalathur|IN|Sivaganga, Tamil Nadu|10.19|78.60|154|0
+Vaiyapuripatti|IN|Sivaganga, Tamil Nadu|10.21|78.47|154|0
+Vaiyavur|IN|Kanchipuram, Tamil Nadu|12.84|79.72|154|0
+Vaiyur|IN|Cuddalore, Tamil Nadu|11.35|79.67|154|0
+Vajapur Juna|IN|Banas Kantha, Gujarat|24.19|71.58|154|0
+Vajarahalli|IN|Tumakuru, Karnataka|13.98|76.87|154|0
+Vajarat|IN|Sindhudurg, Maharashtra|15.90|73.70|154|0
+Vaje|IN|Raigad, Maharashtra|18.99|73.12|154|0
+Vajinepalli|IN|Jayashankar Bhupalapally, Telangana|18.56|80.00|154|0
+Vajiria|IN|Narmada, Gujarat|15.59|73.58|154|0
+Vajirkheda|IN|Nashik, Maharashtra|20.59|74.67|154|0
+Vajjal|IN|Yadgir, Karnataka|16.47|76.55|154|0
+Vajjanakurke|IN|Tumakuru, Karnataka|13.52|77.24|154|0
+Vajjarmatti|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Vajjavaripalem|IN|Spsr Nellore, Andhra Pradesh|14.15|79.85|154|0
+Vajjireddipalle|IN|Chittoor, Andhra Pradesh|13.38|79.08|154|0
+Vajpur|IN|Narmada, Gujarat|21.35|73.75|154|0
+Vajragada|IN|Anakapalli, Andhra Pradesh|17.62|82.65|154|0
+Vajralapadu|IN|Palnadu, Andhra Pradesh|16.29|79.28|154|0
+Vajrapukotturu|IN|Srikakulam, Andhra Pradesh|18.30|83.89|154|0
+Vajrapura Colony|IN|Tumakuru, Karnataka|13.28|76.72|154|0
+Vajrawad|IN|Sangli, Maharashtra|17.13|75.22|154|0
+Vajroshi|IN|Satara, Maharashtra|17.49|73.87|154|0
+Vajwanaia|IN|Banswara, Rajasthan|23.62|74.28|154|0
+Vakada|IN|Kakinada, Andhra Pradesh|16.88|82.13|154|0
+Vakaner|IN|Vadodara, Gujarat|15.59|73.12|154|0
+Vakapadu|IN|Anakapalli, Andhra Pradesh|17.45|82.84|154|0
+Vakapalle|IN|Anakapalli, Andhra Pradesh|17.93|82.95|154|0
+Vakapalli|IN|West Godavari, Andhra Pradesh|16.73|81.52|154|0
+Vakathanam South|IN|Kottayam, Kerala|9.51|76.57|154|0
+Vakatippa|IN|Konaseema, Andhra Pradesh|16.73|81.99|154|0
+Vakayad|IN|Kozhikode, Kerala|11.48|75.79|154|0
+Vakeri|IN|Wayanad, Kerala|11.70|76.23|154|0
+Vakha|IN|Banas Kantha, Gujarat|24.08|71.78|154|0
+Vakhari|IN|Satara, Maharashtra|17.98|74.44|154|0
+Vakhatpar|IN|Surendranagar, Gujarat|22.52|71.42|154|0
+Vakhatpura|IN|Banswara, Rajasthan|23.52|74.09|154|0
+Vakkad|IN|Malappuram, Kerala|10.91|75.89|154|0
+Vakkalagere|IN|Chikkamagaluru, Karnataka|13.65|76.24|154|0
+Vakkampatti|IN|Dindigul, Tamil Nadu|10.32|77.92|154|0
+Vakkanad|IN|Kollam, Kerala|8.94|76.73|154|0
+Vakkanampatti|IN|Tirupathur, Tamil Nadu|12.56|78.58|154|0
+Vakkanangundu|IN|Virudhunagar, Tamil Nadu|9.63|78.10|154|0
+Vakkethodi|IN|Malappuram, Kerala|11.11|76.11|154|0
+Vakkund|IN|Belagavi, Karnataka|15.78|74.90|154|0
+Vakkur|IN|Villupuram, Tamil Nadu|11.98|79.57|154|0
+Vakkur|IN|Cuddalore, Tamil Nadu|11.41|79.61|154|0
+Vaktana|IN|Surat, Gujarat|21.10|72.92|154|0
+Vaktapura|IN|Vadodara, Gujarat|15.59|73.78|154|0
+Vakwadi|IN|Udupi, Karnataka|13.57|74.71|154|0
+Valaballary|IN|Raichur, Karnataka|15.77|76.94|154|0
+Valabu|IN|Anakapalli, Andhra Pradesh|17.99|82.87|154|0
+Valacheri|IN|Virudhunagar, Tamil Nadu|9.76|78.26|154|0
+Valachil|IN|Dakshina Kannada, Karnataka|12.87|74.94|154|0
+Valad|IN|Gandhinagar, Gujarat|23.19|72.04|154|0
+Valada|IN|Gajapati, Odisha|18.97|83.87|154|0
+Valadar|IN|Banas Kantha, Gujarat|24.54|71.74|154|0
+Valagerahalli|IN|Hassan, Karnataka|13.07|76.27|154|0
+Valagerahalli|IN|Hassan, Karnataka|13.14|76.42|154|0
+Valagota|IN|Dohad, Gujarat|22.94|73.91|154|0
+Valai|IN|Dungarpur, Rajasthan|23.83|74.24|154|0
+Valaicheripatti|IN|Madurai, Tamil Nadu|10.28|78.36|154|0
+Valaikulam|IN|Ranipet, Tamil Nadu|13.13|79.69|154|0
+Valaiyeduppu|IN|Tiruchirappalli, Tamil Nadu|11.08|78.48|154|0
+Valaiyur|IN|Tiruchirappalli, Tamil Nadu|11.02|78.72|154|0
+Valajanagaram|IN|Ariyalur, Tamil Nadu|11.12|79.09|154|0
+Valak|IN|Surat, Gujarat|21.10|72.92|154|0
+Valakollai|IN|Cuddalore, Tamil Nadu|11.39|79.54|154|0
+Valakuzhy|IN|Pathanamthitta, Kerala|9.41|76.70|154|0
+Valalahalli|IN|Hassan, Karnataka|12.82|75.76|154|0
+Valamangalam|IN|Pudukkottai, Tamil Nadu|10.52|78.84|154|0
+Valamarkottai|IN|Thanjavur, Tamil Nadu|10.72|79.22|154|0
+V Alambalam|IN|Kallakurichi, Tamil Nadu|11.57|78.88|154|0
+Valambur|IN|Malappuram, Kerala|11.01|76.21|154|0
+Valamedu|IN|Tirupati, Andhra Pradesh|14.00|80.07|154|0
+Valamkulam|IN|Malappuram, Kerala|10.96|76.28|154|0
+Valamuru|IN|Alluri Sitharama Raju, Andhra Pradesh|17.63|81.63|154|0
+Valan|IN|Ahmednagar, Maharashtra|19.45|74.76|154|0
+Valanadu|IN|Tiruchirappalli, Tamil Nadu|10.45|78.49|154|0
+Valanadu|IN|Ramanathapuram, Tamil Nadu|9.34|78.68|154|0
+Valanai|IN|Ramanathapuram, Tamil Nadu|9.73|78.74|154|0
+Valandur|IN|Madurai, Tamil Nadu|9.95|77.87|154|0
+Valantharavai|IN|Ramanathapuram, Tamil Nadu|9.34|78.91|154|0
+Valapad Beach|IN|Thrissur, Kerala|10.40|76.10|154|0
+Valappakudi|IN|Thanjavur, Tamil Nadu|10.86|79.00|154|0
+Valappurnadu|IN|Namakkal, Tamil Nadu|11.28|78.40|154|0
+Valapuram|IN|Malappuram, Kerala|10.92|76.16|154|0
+Valar|IN|Bhavnagar, Gujarat|21.19|71.98|154|0
+Valara|IN|Idukki, Kerala|10.03|76.88|154|0
+Valaramanickam|IN|Pudukkottai, Tamil Nadu|10.11|78.92|154|0
+Valaran|IN|Sabar Kantha, Gujarat|24.11|73.12|154|0
+Valarpuram|IN|Kanchipuram, Tamil Nadu|12.95|79.94|154|0
+Valasaballeru|IN|Parvathipuram Manyam, Andhra Pradesh|18.87|83.74|154|0
+Valasai|IN|Ramanathapuram, Tamil Nadu|9.46|78.57|154|0
+Valasai|IN|Madurai, Tamil Nadu|10.03|78.10|154|0
+Valasai|IN|Tenkasi, Tamil Nadu|9.07|77.37|154|0
+Valasaiyur|IN|Salem, Tamil Nadu|11.70|78.25|154|0
+Valasakaran Vilai|IN|Tuticorin, Tamil Nadu|8.66|78.02|154|0
+Valasakkadu|IN|Cuddalore, Tamil Nadu|11.40|79.51|154|0
+Valasan|IN|Morbi, Gujarat|22.56|70.79|154|0
+Valasan|IN|Anand, Gujarat|22.55|72.88|154|0
+Valasana|IN|Mahesana, Gujarat|23.83|72.79|154|0
+Valasapakala|IN|Kakinada, Andhra Pradesh|17.00|82.25|154|0
+Valasapalle|IN|Y.S.R., Andhra Pradesh|14.63|78.52|154|0
+Valasapalle|IN|Annamayya, Andhra Pradesh|14.10|78.33|154|0
+Valasapalli|IN|Eluru, Andhra Pradesh|16.87|80.98|154|0
+Valase|IN|Chitradurga, Karnataka|14.43|76.73|154|0
+Valasi|IN|Visakhapatanam, Andhra Pradesh|18.13|82.92|154|0
+Valasiramani|IN|Tiruchirappalli, Tamil Nadu|11.13|78.36|154|0
+Valathodu|IN|Kanchipuram, Tamil Nadu|12.62|79.82|154|0
+Valathungal|IN|Kollam, Kerala|8.86|76.63|154|0
+Valathur|IN|Kanchipuram, Tamil Nadu|12.97|79.94|154|0
+Valavachanur|IN|Tiruvannamalai, Tamil Nadu|12.53|80.17|154|0
+Valavampatti|IN|Pudukkottai, Tamil Nadu|10.56|78.99|154|0
+Valavandankottai|IN|Tiruchirappalli, Tamil Nadu|10.76|78.84|154|0
+Valavandhi|IN|Tiruchirappalli, Tamil Nadu|11.02|78.49|154|0
+Valavannur|IN|Malappuram, Kerala|10.94|75.98|154|0
+Valavanthicombai|IN|Namakkal, Tamil Nadu|11.31|78.30|154|0
+Valavanthinadu|IN|Namakkal, Tamil Nadu|11.28|78.34|154|0
+Valavav|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Vala Vayal|IN|Wayanad, Kerala|11.70|76.20|154|0
+Valavupacha|IN|Kollam, Kerala|8.82|76.99|154|0
+Valawan|IN|Satara, Maharashtra|17.74|73.59|154|0
+Valayakkaranur|IN|Salem, Tamil Nadu|11.45|77.74|154|0
+Valayalkaranpudur|IN|Karur, Tamil Nadu|10.92|78.19|154|0
+Valayalkarapatti|IN|Vellore, Tamil Nadu|12.85|78.88|154|0
+Valayamadevi|IN|Cuddalore, Tamil Nadu|11.47|79.50|154|0
+Valayamadevi|IN|Salem, Tamil Nadu|11.57|78.65|154|0
+Valayambattu|IN|Tirupathur, Tamil Nadu|12.69|78.63|154|0
+Valayampattu|IN|Tiruvannamalai, Tamil Nadu|12.31|78.79|154|0
+Valayampattu|IN|Kallakurichi, Tamil Nadu|11.86|79.42|154|0
+Valayankulam|IN|Madurai, Tamil Nadu|9.81|78.10|154|0
+Valayapatti|IN|Tiruchirappalli, Tamil Nadu|10.42|78.48|154|0
+Valayapatti|IN|Dindigul, Tamil Nadu|10.63|77.86|154|0
+Valayapatti|IN|Virudhunagar, Tamil Nadu|9.32|77.67|154|0
+Valayapettai|IN|Thanjavur, Tamil Nadu|10.95|79.35|154|0
+Valayapukulam|IN|Ramanathapuram, Tamil Nadu|9.45|78.36|154|0
+Valayathur|IN|Ranipet, Tamil Nadu|12.90|79.32|154|0
+Valbhapur|IN|Karimnagar, Telangana|18.32|79.44|154|0
+Valbhapur|IN|Hanumakonda, Telangana|18.13|79.44|154|0
+Valdara|IN|Jalore, Rajasthan|25.48|72.98|154|0
+Valer|IN|Banas Kantha, Gujarat|24.49|72.09|154|0
+Valery|IN|Wayanad, Kerala|11.76|75.94|154|0
+Valetva|IN|Kheda, Gujarat|22.70|72.87|154|0
+Valgalli|IN|Uttara Kannada, Karnataka|14.41|74.44|154|0
+Valgodkalan|IN|Nizamabad, Telangana|18.61|78.43|154|0
+Valgonda|IN|Jagitial, Telangana|18.90|79.05|154|0
+Valhia|IN|Botad, Gujarat|22.30|71.86|154|0
+Valiampura|IN|Sabar Kantha, Gujarat|23.33|72.91|154|0
+Valiapoil|IN|Kasaragod, Kerala|12.21|75.21|154|0
+Valiaveli|IN|Thiruvananthapuram, Kerala|8.52|76.90|154|0
+Valiavila|IN|Thiruvananthapuram, Kerala|8.50|77.01|154|0
+Valicherla|IN|Prakasam, Andhra Pradesh|15.46|79.32|154|0
+Valillapuzha|IN|Malappuram, Kerala|11.26|76.03|154|0
+Valinda|IN|Ahmadabad, Gujarat|22.37|72.22|154|0
+Valinokkam|IN|Ramanathapuram, Tamil Nadu|9.16|78.64|154|0
+Valipalayam|IN|Erode, Tamil Nadu|11.41|77.20|154|0
+Valipatti|IN|Krishnagiri, Tamil Nadu|12.34|78.47|154|0
+Valisodanaipalayam|IN|Cuddalore, Tamil Nadu|11.69|79.72|154|0
+Valivande|IN|Sindhudurg, Maharashtra|16.38|73.51|154|0
+Valivarthipadu|IN|Krishna, Andhra Pradesh|16.46|81.02|154|0
+Valiyakavu|IN|Pathanamthitta, Kerala|9.43|76.79|154|0
+Valiyakulangara|IN|Alappuzha, Kerala|9.29|76.54|154|0
+Valiyakunnu|IN|Malappuram, Kerala|10.88|76.10|154|0
+Valiyaparamba|IN|Kasaragod, Kerala|12.15|75.14|154|0
+Valiyaparamba|IN|Kozhikode, Kerala|11.40|75.90|154|0
+Valiyaparambu|IN|Alappuzha, Kerala|9.27|76.42|154|0
+Valiyathovala|IN|Idukki, Kerala|9.80|77.13|154|0
+Valiyavelicham|IN|Kannur, Kerala|11.82|75.61|154|0
+Valiyazheekkal|IN|Alappuzha, Kerala|9.15|76.46|154|0
+Valiyode|IN|Kollam, Kerala|8.92|76.80|154|0
+Valiyora|IN|Malappuram, Kerala|11.04|75.96|154|0
+Valka Mota|IN|Kachchh, Gujarat|23.59|69.00|154|0
+Valkhad|IN|Sangli, Maharashtra|17.26|74.71|154|0
+Valki|IN|Uttara Kannada, Karnataka|14.27|74.51|154|0
+Valkkai|IN|Thiruvarur, Tamil Nadu|10.89|79.56|154|0
+Vallabhapar|IN|Kachchh, Gujarat|23.55|70.72|154|0
+Vallabhapar K|IN|Kachchh, Gujarat|23.26|70.55|154|0
+Vallabha Puram|IN|Suryapet, Telangana|17.11|79.70|154|0
+Vallabhgram|IN|Alwar, Rajasthan|27.77|76.64|154|0
+Vallabhi|IN|Khammam, Telangana|17.04|80.07|154|0
+Vallachira|IN|Thrissur, Kerala|10.45|76.23|154|0
+Vallah|IN|Amritsar, Punjab|31.63|74.94|154|0
+Vallakadavu Periyar|IN|Idukki, Kerala|9.53|77.11|154|0
+Vallakulam|IN|Ramanathapuram, Tamil Nadu|9.27|78.65|154|0
+Vallakulam|IN|Tuticorin, Tamil Nadu|8.57|77.88|154|0
+Vallalagaram|IN|Mayiladuthurai, Tamil Nadu|11.11|79.66|154|0
+Vallam|IN|Cuddalore, Tamil Nadu|11.66|79.50|154|0
+Vallam|IN|Ariyalur, Tamil Nadu|11.26|79.28|154|0
+Vallam|IN|Ramanathapuram, Tamil Nadu|9.52|78.67|154|0
+Vallam|IN|Tenkasi, Tamil Nadu|8.95|77.24|154|0
+Vallamedu|IN|Tirupati, Andhra Pradesh|13.98|80.12|154|0
+Vallam Kannamangalam|IN|Tiruvannamalai, Tamil Nadu|13.11|79.63|154|0
+Vallamkunta|IN|Jayashankar Bhupalapally, Telangana|18.59|79.72|154|0
+Vallampalli|IN|Jagitial, Telangana|18.78|78.78|154|0
+Vallampatla|IN|Rajanna Sircilla, Telangana|18.36|78.93|154|0
+Vallampatla|IN|NTR, Andhra Pradesh|16.96|80.69|154|0
+Vallam Pudur|IN|Thanjavur, Tamil Nadu|10.71|79.02|154|0
+Vallandramam|IN|Vellore, Tamil Nadu|12.90|79.01|154|0
+Vallapuram|IN|Khammam, Telangana|17.15|80.07|154|0
+Vallapuram|IN|Khammam, Telangana|17.04|80.18|154|0
+Vallapuram|IN|Suryapet, Telangana|17.09|79.87|154|0
+Vallapuram|IN|Vizianagaram, Andhra Pradesh|18.18|83.48|154|0
+Vallarigudaba|IN|Parvathipuram Manyam, Andhra Pradesh|18.71|83.53|154|0
+Vallarmala|IN|Wayanad, Kerala|11.48|76.18|154|0
+Vallarpadam|IN|Ernakulam, Kerala|10.00|76.25|154|0
+Vallat|IN|Wayanad, Kerala|11.79|75.90|154|0
+Vallathirakottai|IN|Pudukkottai, Tamil Nadu|10.31|78.91|154|0
+Vallavallan|IN|Tuticorin, Tamil Nadu|8.63|78.04|154|0
+Vallavari|IN|Pudukkottai, Tamil Nadu|10.23|79.09|154|0
+Vallavilai|IN|Kanniyakumari, Tamil Nadu|8.28|77.11|154|0
+Vallavpur|IN|Panch Mahals, Gujarat|22.91|73.41|154|0
+Vallayapalem|IN|Prakasam, Andhra Pradesh|15.50|79.67|154|0
+Valleruvaripalli|IN|Y.S.R., Andhra Pradesh|14.76|79.09|154|0
+Valliammalpuram|IN|Tirunelveli, Tamil Nadu|8.39|77.62|154|0
+Vallicode|IN|Pathanamthitta, Kerala|9.22|76.77|154|0
+Valligatla|IN|Chittoor, Andhra Pradesh|13.63|78.55|154|0
+Vallikadavu|IN|Kasaragod, Kerala|12.37|75.35|154|0
+Vallikkapatta|IN|Malappuram, Kerala|11.07|76.14|154|0
+Vallikkode|IN|Palakkad, Kerala|15.59|76.58|154|0
+Vallikkunnu|IN|Malappuram, Kerala|11.09|75.84|154|0
+Vallikkunnu North|IN|Malappuram, Kerala|11.09|75.84|154|0
+Vallimaduram|IN|Cuddalore, Tamil Nadu|11.51|78.94|154|0
+Vallimalai|IN|Vellore, Tamil Nadu|13.05|79.26|154|0
+Vallipatti|IN|Dindigul, Tamil Nadu|10.63|77.98|154|0
+Vallipattu|IN|Tirupathur, Tamil Nadu|12.64|78.65|154|0
+Vallipedu|IN|Tirupati, Andhra Pradesh|14.00|80.07|154|0
+Vallipuram|IN|Chengalpattu, Tamil Nadu|12.59|79.97|154|0
+Vallipuram|IN|Namakkal, Tamil Nadu|11.22|78.12|154|0
+Vallipurathanpalayam|IN|Erode, Tamil Nadu|11.30|77.67|154|0
+Vallivagai|IN|Tiruvannamalai, Tamil Nadu|11.61|79.17|154|0
+Vallivattam|IN|Thrissur, Kerala|10.28|76.19|154|0
+Vallivedu|IN|Tirupati, Andhra Pradesh|13.99|79.52|154|0
+Vallivilai|IN|Tuticorin, Tamil Nadu|8.54|78.06|154|0
+Valliyad|IN|Kozhikode, Kerala|11.61|75.66|154|0
+Valliyur|IN|Virudhunagar, Tamil Nadu|9.59|77.91|154|0
+Vallur|IN|Sangareddy, Telangana|17.99|77.69|154|0
+Vallur|IN|Jogulamba Gadwal, Telangana|16.01|77.90|154|0
+Vallur|IN|Tumakuru, Karnataka|14.33|77.40|154|0
+Vallur|IN|Thiruvallur, Tamil Nadu|13.25|80.26|154|0
+Vallur|IN|Thiruvarur, Tamil Nadu|10.55|79.46|154|0
+Valluripalem|IN|Krishna, Andhra Pradesh|16.37|80.77|154|0
+Valluru|IN|Anakapalli, Andhra Pradesh|17.65|83.04|154|0
+Valluru|IN|Konaseema, Andhra Pradesh|16.83|81.94|154|0
+Valluru|IN|Eluru, Andhra Pradesh|16.71|81.51|154|0
+Valluru|IN|West Godavari, Andhra Pradesh|16.56|81.83|154|0
+Valluru|IN|Vizianagaram, Andhra Pradesh|18.16|83.45|154|0
+Valluvadi|IN|Wayanad, Kerala|11.71|76.33|154|0
+Valluvambakkam|IN|Ranipet, Tamil Nadu|12.93|79.37|154|0
+Valluvambram|IN|Malappuram, Kerala|11.13|76.05|154|0
+Valluvangad|IN|Malappuram, Kerala|11.10|76.20|154|0
+Valluvangad South|IN|Malappuram, Kerala|11.09|76.22|154|0
+Vally View|IN|Tirap, Arunachal Pradesh|26.99|95.50|154|0
+Valner|IN|Bharuch, Gujarat|21.53|72.84|154|0
+Valnur|IN|Kodagu, Karnataka|12.35|75.88|154|0
+Valoriya|IN|Sirohi, Rajasthan|24.48|72.96|154|0
+Valote|IN|Ratnagiri, Maharashtra|17.98|73.25|154|0
+Valothi|IN|Chhotaudepur, Gujarat|15.59|73.59|154|0
+Valoti|IN|Navsari, Gujarat|20.80|72.98|154|0
+Valotra|IN|Porbandar, Gujarat|21.69|69.88|154|0
+Valpady|IN|Dakshina Kannada, Karnataka|13.12|75.09|154|0
+Valpore|IN|Bharuch, Gujarat|21.67|73.47|154|0
+Valpura|IN|Banas Kantha, Gujarat|23.86|71.78|154|0
+Valsad Vankal|IN|Valsad, Gujarat|20.54|73.11|154|0
+Valsang|IN|Sangli, Maharashtra|17.05|75.22|154|0
+Valtoha|IN|Firozepur, Punjab|30.95|74.94|154|0
+Valtoha|IN|Tarn Taran, Punjab|31.18|74.63|154|0
+Valudalampattu|IN|Cuddalore, Tamil Nadu|11.64|79.67|154|0
+Valudalangunam|IN|Tiruvannamalai, Tamil Nadu|13.37|80.33|154|0
+Valuj|IN|Solapur, Maharashtra|17.97|75.73|154|0
+Valuj|IN|Sangli, Maharashtra|17.26|74.71|154|0
+Valukad|IN|Bhavnagar, Gujarat|21.68|72.11|154|0
+Valukad|IN|Bhavnagar, Gujarat|21.59|71.75|154|0
+Valukkuparai|IN|Coimbatore, Tamil Nadu|10.85|76.97|154|0
+Valuna|IN|Arvalli, Gujarat|23.53|73.48|154|0
+Valuth|IN|Satara, Maharashtra|17.88|74.59|154|0
+Valuvur|IN|Mayiladuthurai, Tamil Nadu|11.05|79.64|154|0
+Valva|IN|Vadodara, Gujarat|15.59|73.49|154|0
+Valvada|IN|Valsad, Gujarat|20.30|72.93|154|0
+Valvadi|IN|Dhule, Maharashtra|20.93|74.76|154|0
+Valvan|IN|Sangli, Maharashtra|17.42|74.94|154|0
+Valvande|IN|Palghar, Maharashtra|19.91|73.01|154|0
+Valvane|IN|Ahmednagar, Maharashtra|18.86|74.39|154|0
+Valvod|IN|Anand, Gujarat|22.32|72.91|154|0
+Valwade|IN|Nashik, Maharashtra|20.52|74.66|154|0
+Vamaiya|IN|Patan, Gujarat|23.91|72.23|154|0
+Vamaj|IN|Mahesana, Gujarat|23.22|72.41|154|0
+Vamasa|IN|Dungarpur, Rajasthan|23.79|74.14|154|0
+Vamban|IN|Pudukkottai, Tamil Nadu|10.36|78.95|154|0
+Vamban Colony|IN|Pudukkottai, Tamil Nadu|10.37|78.92|154|0
+Vambarampatti|IN|Pudukkottai, Tamil Nadu|10.14|78.89|154|0
+Vami|IN|Banas Kantha, Gujarat|24.50|71.64|154|0
+Vamka|IN|Kachchh, Gujarat|23.43|70.42|154|0
+Vamleshwar|IN|Bharuch, Gujarat|21.50|72.68|154|0
+Vamoti nani|IN|Kachchh, Gujarat|23.32|69.10|154|0
+Vamukuntla|IN|Krishna, Andhra Pradesh|17.07|80.57|154|0
+Van|IN|Sirohi, Rajasthan|25.08|72.87|154|0
+Van|IN|Barwani, Madhya Pradesh|21.90|74.54|154|0
+Vana|IN|Udaipur, Rajasthan|24.61|74.15|154|0
+Vanabhangi|IN|Visakhapatanam, Andhra Pradesh|18.22|82.59|154|0
+Vanabhasingi|IN|Visakhapatanam, Andhra Pradesh|18.34|82.54|154|0
+Vanadurgapuram|IN|Chittoor, Andhra Pradesh|13.20|79.37|154|0
+Vanagala|IN|Mahesana, Gujarat|23.80|72.40|154|0
+Vanagaram|IN|Thiruvallur, Tamil Nadu|13.05|80.13|154|0
+Vanagera|IN|Koppal, Karnataka|15.75|76.19|154|0
+Vanageri|IN|Koppal, Karnataka|15.56|76.15|154|0
+Vanagiri|IN|Mayiladuthurai, Tamil Nadu|11.13|79.84|154|0
+Vanagumma|IN|Visakhapatanam, Andhra Pradesh|18.48|82.46|154|0
+Vanagur|IN|Hassan, Karnataka|12.74|75.76|154|0
+Vanahalli|IN|Vijayapura, Karnataka|16.47|76.20|154|0
+Vanakanahalli|IN|Bengaluru Urban, Karnataka|12.67|77.69|154|0
+Vanakkankadu|IN|Pudukkottai, Tamil Nadu|10.37|79.07|154|0
+Vanakkara Street|IN|Thiruvarur, Tamil Nadu|10.67|79.46|154|0
+Vanakon Ka Bera|IN|Barmer, Rajasthan|25.53|71.76|154|0
+Vanakpore|IN|Bharuch, Gujarat|21.79|73.21|154|0
+Vanala|IN|Surendranagar, Gujarat|22.44|71.92|154|0
+Vanamadevi|IN|Cuddalore, Tamil Nadu|11.73|79.67|154|0
+Vanamaladinne|IN|Chittoor, Andhra Pradesh|14.51|77.90|154|0
+Vanampattu|IN|Kallakurichi, Tamil Nadu|11.70|79.40|154|0
+Vanapadi|IN|Ranipet, Tamil Nadu|12.96|79.33|154|0
+Vanapumala|IN|Krishna, Andhra Pradesh|16.44|80.93|154|0
+Vanarasi|IN|Navsari, Gujarat|20.76|73.34|154|0
+Vanarathirayankuppam|IN|Ariyalur, Tamil Nadu|11.18|79.45|154|0
+Vanasan|IN|Patan, Gujarat|15.59|72.95|154|0
+Vanasgaon|IN|Nashik, Maharashtra|20.08|74.11|154|0
+Vanathirajapuram|IN|Mayiladuthurai, Tamil Nadu|11.09|79.59|154|0
+Vanathirayanpattinam|IN|Ariyalur, Tamil Nadu|11.16|79.34|154|0
+Vanathirayapuram|IN|Cuddalore, Tamil Nadu|11.58|79.53|154|0
+Vanavad|IN|Jamnagar, Gujarat|21.89|69.90|154|0
+Vanavanallur|IN|Ariyalur, Tamil Nadu|11.18|79.47|154|0
+Vanavasi Ashram|IN|Dehradun, Uttarakhand|30.34|77.94|154|0
+Vanbawng|IN|Saitual, Mizoram|24.04|93.05|154|0
+Vancahnagiri|IN|Hanumakonda, Telangana|17.94|79.68|154|0
+Vanch|IN|Ahmadabad, Gujarat|22.95|72.68|154|0
+Vanchangi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.37|82.18|154|0
+Vanchengpui|IN|Khawzawl, Mizoram|23.44|93.05|154|0
+Vanchhara|IN|Vadodara, Gujarat|15.59|72.82|154|0
+Vanchimala|IN|Kottayam, Kerala|9.61|76.75|154|0
+Vanchiyurattingal|IN|Thiruvananthapuram, Kerala|8.72|76.83|154|0
+Vanchula|IN|Alluri Sitharama Raju, Andhra Pradesh|17.92|82.31|154|0
+Vandal|IN|Vijayapura, Karnataka|16.41|75.89|154|0
+Vandal|IN|Sivaganga, Tamil Nadu|9.64|78.78|154|0
+Vandalaigudalur|IN|Tiruchirappalli, Tamil Nadu|10.98|78.87|154|0
+Vandamattom|IN|Idukki, Kerala|9.93|76.76|154|0
+Vandanam|IN|Khammam, Telangana|17.20|80.23|154|0
+Vandapuli|IN|Madurai, Tamil Nadu|9.77|77.74|154|0
+Vandar|IN|Udupi, Karnataka|13.52|74.85|154|0
+Vandarda|IN|Chhotaudepur, Gujarat|15.59|73.49|154|0
+Vandari|IN|Madurai, Tamil Nadu|9.78|77.73|154|0
+Vandarved|IN|Dungarpur, Rajasthan|23.59|74.06|154|0
+Vandayariruppu|IN|Thanjavur, Tamil Nadu|10.72|79.23|154|0
+Vandeli|IN|Panch Mahals, Gujarat|22.96|73.89|154|0
+Vandervela|IN|Navsari, Gujarat|20.77|73.21|154|0
+Vandevalgam|IN|Anantnag, Jammu and Kashmir|34.13|74.67|154|0
+Vandh|IN|Kachchh, Gujarat|22.81|69.54|154|0
+Vandh|IN|Narmada, Gujarat|15.59|73.42|154|0
+Vandhar|IN|Jalore, Rajasthan|24.92|72.18|154|0
+Vandhiya|IN|Kachchh, Gujarat|23.25|70.62|154|0
+Vandhiyol|IN|Arvalli, Gujarat|23.65|73.33|154|0
+Vandhol|IN|Sabar Kantha, Gujarat|24.02|73.31|154|0
+Vandiyur|IN|Madurai, Tamil Nadu|9.92|78.16|154|0
+Vandli|IN|Raichur, Karnataka|16.22|76.74|154|0
+Vandliya|IN|Amreli, Gujarat|21.79|71.30|154|0
+Vandram|IN|West Godavari, Andhra Pradesh|16.56|81.47|154|0
+Vandranthangal|IN|Vellore, Tamil Nadu|12.99|79.13|154|0
+Vandur|IN|Uttara Kannada, Karnataka|14.33|74.46|154|0
+Vanduva|IN|Parvathipuram Manyam, Andhra Pradesh|18.65|83.64|154|0
+Vanduvancheri|IN|Nagapattinam, Tamil Nadu|10.43|79.65|154|0
+Vanelim|IN|South Goa, Goa|15.55|72.20|154|0
+Vang|IN|Kachchh, Gujarat|23.51|69.41|154|0
+Vangad|IN|Dohad, Gujarat|23.22|74.07|154|0
+Vangadhra|IN|Rajkot, Gujarat|22.23|71.45|154|0
+Vangalapudi|IN|East Godavari, Andhra Pradesh|17.20|81.67|154|0
+Vangal East|IN|Karur, Tamil Nadu|11.06|78.14|154|0
+Vangallu|IN|Spsr Nellore, Andhra Pradesh|14.57|79.94|154|0
+Vangani|IN|Thane, Maharashtra|19.09|73.30|154|0
+Vangapadu|IN|Prakasam, Andhra Pradesh|15.22|79.34|154|0
+Vangapahad|IN|Hanumakonda, Telangana|18.05|79.61|154|0
+Vangapalli|IN|Raipur, Chhattisgarh|18.76|80.52|154|0
+Vangapalli|IN|Hanumakonda, Telangana|18.20|79.56|154|0
+Vangara|IN|Srikakulam, Andhra Pradesh|18.62|83.61|154|0
+Vangara|IN|Vizianagaram, Andhra Pradesh|19.13|83.62|154|0
+Vangara|IN|Vizianagaram, Andhra Pradesh|18.37|83.35|154|0
+Vangasara|IN|Alluri Sitharama Raju, Andhra Pradesh|17.87|82.42|154|0
+Vangaveedu|IN|Khammam, Telangana|16.92|80.36|154|0
+Vangchhia|IN|Champhai, Mizoram|23.20|93.33|154|0
+Vangdari|IN|Ahmednagar, Maharashtra|18.39|74.48|154|0
+Vangi|IN|Sangli, Maharashtra|17.31|74.40|154|0
+Vangipuram|IN|Guntur, Andhra Pradesh|16.13|80.39|154|0
+Vangtlang|IN|Khawzawl, Mizoram|23.36|93.18|154|0
+Vangudi|IN|Ariyalur, Tamil Nadu|11.28|79.46|154|0
+Vangule|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Vangupattu|IN|Ranipet, Tamil Nadu|13.08|79.67|154|0
+Vangur|IN|Ranipet, Tamil Nadu|12.93|79.37|154|0
+Vanguru|IN|Eluru, Andhra Pradesh|16.76|81.08|154|0
+Vanhne|IN|Aizawl, Mizoram|22.92|92.71|154|0
+Vanhode|IN|Wayanad, Kerala|11.76|75.88|154|0
+Vani|IN|Ahmadabad, Gujarat|23.17|72.58|154|0
+Vani|IN|Dhule, Maharashtra|20.92|74.87|154|0
+Vani|IN|Khargone, Madhya Pradesh|22.29|75.85|154|0
+Vani|IN|Ramanathapuram, Tamil Nadu|9.36|78.87|154|0
+Vaniad|IN|Vadodara, Gujarat|15.59|73.37|154|0
+Vaniad Kokapur|IN|Arvalli, Gujarat|23.50|73.39|154|0
+Vaniadri|IN|Chhotaudepur, Gujarat|15.59|73.57|154|0
+Vania Vada Gorada|IN|Mahisagar, Gujarat|23.23|73.73|154|0
+Vaniawada|IN|Arvalli, Gujarat|23.52|73.54|154|0
+Vanikarai|IN|Dindigul, Tamil Nadu|10.62|78.00|154|0
+Vani Khurd|IN|Nashik, Maharashtra|20.24|73.82|154|0
+Vanikunta|IN|Palnadu, Andhra Pradesh|16.21|79.78|154|0
+Vanimal|IN|Kozhikode, Kerala|11.71|75.69|154|0
+Vaninagar|IN|Kasaragod, Kerala|12.62|75.15|154|0
+Vanipakala|IN|Nalgonda, Telangana|17.18|79.05|154|0
+Vanisa Pisadi|IN|Surat, Gujarat|21.09|72.98|154|0
+Vanivilasapura|IN|Chitradurga, Karnataka|13.91|76.49|154|0
+Vaniyakudi|IN|Kanniyakumari, Tamil Nadu|8.18|77.27|154|0
+Vaniyambadi R.S|IN|Tirupathur, Tamil Nadu|12.68|78.62|154|0
+Vanjangi|IN|Srikakulam, Andhra Pradesh|18.35|83.86|154|0
+Vanjarakatte|IN|Udupi, Karnataka|13.15|74.93|154|0
+Vanjarwadi|IN|Nashik, Maharashtra|20.30|74.44|154|0
+Vanjiakhut|IN|Mahisagar, Gujarat|23.20|73.89|154|0
+Vanjikuli|IN|Kallakurichi, Tamil Nadu|11.96|78.81|154|0
+Vanjinagaram|IN|Madurai, Tamil Nadu|10.14|78.35|154|0
+Vanjinapuram|IN|Ariyalur, Tamil Nadu|11.28|79.16|154|0
+Vanjinipatti|IN|Sivaganga, Tamil Nadu|10.18|78.55|154|0
+Vanjipalayam|IN|Tiruppur, Tamil Nadu|10.90|77.46|154|0
+Vanka|IN|Tapi, Gujarat|21.51|74.24|154|0
+Vankada|IN|Morbi, Gujarat|22.88|70.97|154|0
+Vankadi|IN|Mahisagar, Gujarat|23.05|73.85|154|0
+Vankal Chikhli|IN|Navsari, Gujarat|20.75|73.01|154|0
+Vankalkunta|IN|Koppal, Karnataka|15.64|76.23|154|0
+Vankamamidi|IN|Yadadri Bhuvanagiri, Telangana|17.35|78.82|154|0
+Vankaneda|IN|Arvalli, Gujarat|23.32|73.37|154|0
+Vankaneda|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Vankaner|IN|Arvalli, Gujarat|23.73|73.28|154|0
+Vankarajukalva|IN|Anantapur, Andhra Pradesh|14.90|77.43|154|0
+Vankas|IN|Valsad, Gujarat|20.23|72.83|154|0
+Vankavarigudem|IN|Eluru, Andhra Pradesh|17.20|81.10|154|0
+Vankayalapadu|IN|Palnadu, Andhra Pradesh|16.18|80.25|154|0
+Vankayalapadu|IN|Bapatla, Andhra Pradesh|15.91|80.22|154|0
+Vankayalapalem|IN|West Godavari, Andhra Pradesh|16.54|81.57|154|0
+Vankda|IN|Sabar Kantha, Gujarat|23.95|73.38|154|0
+Vanki|IN|Kachchh, Gujarat|22.99|69.70|154|0
+Vankiya|IN|Jamnagar, Gujarat|22.55|70.38|154|0
+Vankiya|IN|Amreli, Gujarat|21.52|71.14|154|0
+Vankiya|IN|Amreli, Gujarat|21.11|71.14|154|0
+Vankiya|IN|Dohad, Gujarat|22.78|74.34|154|0
+Vankla|IN|Chhotaudepur, Gujarat|15.59|73.35|154|0
+Vankla|IN|Tapi, Gujarat|20.96|73.28|154|0
+Vankol|IN|Bharuch, Gujarat|21.73|73.37|154|0
+Vankothe|IN|Jalgaon, Maharashtra|20.85|75.31|154|0
+Vanku|IN|Kachchh, Gujarat|23.12|68.86|154|0
+Vankute|IN|Ahmednagar, Maharashtra|19.07|74.30|154|0
+Vanmala|IN|Narmada, Gujarat|15.59|73.18|154|0
+Vannaiyur|IN|Cuddalore, Tamil Nadu|11.79|79.58|154|0
+Vannampatti|IN|Dindigul, Tamil Nadu|10.32|77.87|154|0
+Vannangundu|IN|Ramanathapuram, Tamil Nadu|9.29|78.89|154|0
+Vannankulam|IN|Tiruvannamalai, Tamil Nadu|12.72|79.18|154|0
+Vannanthangal|IN|Vellore, Tamil Nadu|12.72|78.88|154|0
+Vannaram|IN|Karimnagar, Telangana|18.50|79.11|154|0
+Vannarapettai|IN|Thanjavur, Tamil Nadu|10.77|79.07|154|0
+Vannarpet|IN|The Nilgiris, Tamil Nadu|11.35|76.79|154|0
+Vannathichira|IN|Kozhikode, Kerala|11.64|75.82|154|0
+Vannayapalem|IN|Palnadu, Andhra Pradesh|16.51|80.04|154|0
+Vannel K|IN|Nizamabad, Telangana|18.94|78.19|154|0
+Vannepudi|IN|East Godavari, Andhra Pradesh|17.22|82.27|154|0
+Vanniampatti|IN|Pudukkottai, Tamil Nadu|10.30|78.85|154|0
+Vannianallur|IN|Chengalpattu, Tamil Nadu|12.27|79.92|154|0
+Vannikonendal|IN|Tirunelveli, Tamil Nadu|8.98|77.60|154|0
+Vannivedu|IN|Ranipet, Tamil Nadu|12.92|79.36|154|0
+Vannivelampatti|IN|Madurai, Tamil Nadu|9.74|77.87|154|0
+Vanniyur|IN|Kanniyakumari, Tamil Nadu|8.13|77.30|154|0
+Vannur|IN|Belagavi, Karnataka|15.97|74.82|154|0
+Vanod|IN|Surendranagar, Gujarat|23.43|71.93|154|0
+Vanoda|IN|Kheda, Gujarat|22.93|73.40|154|0
+Vanoi|IN|Kachchh, Gujarat|23.61|70.44|154|0
+Vanoli|IN|Nashik, Maharashtra|20.64|74.18|154|0
+Vanot|IN|Amreli, Gujarat|21.16|71.48|154|0
+Vanoti|IN|Kheda, Gujarat|22.77|73.18|154|0
+Vanpakkam|IN|Cuddalore, Tamil Nadu|11.79|79.67|154|0
+Vanpardi|IN|Ahmadabad, Gujarat|23.38|71.97|154|0
+Vanpuri|IN|Pune, Maharashtra|18.37|74.07|154|0
+Vansa|IN|Patan, Gujarat|15.59|72.72|154|0
+Vansadi|IN|Chandrapur, Maharashtra|19.75|79.05|154|0
+Vanshpurwa|IN|Bahraich, Uttar Pradesh|27.68|81.38|154|0
+Vanshri Nagar|IN|Kanker, Chhattisgarh|20.02|81.64|154|0
+Vansi|IN|Bharuch, Gujarat|21.73|72.88|154|0
+Vansia|IN|Dohad, Gujarat|23.08|74.01|154|0
+Vansia Kui|IN|Dohad, Gujarat|23.18|74.06|154|0
+Vansjalia|IN|Jamnagar, Gujarat|21.80|69.87|154|0
+Vanskui|IN|Surat, Gujarat|21.12|73.11|154|0
+Vanskui|IN|Tapi, Gujarat|21.12|73.14|154|0
+Vansol|IN|Banas Kantha, Gujarat|24.12|72.57|154|0
+Vansol|IN|Anand, Gujarat|22.70|73.12|154|0
+Vansoli|IN|Kheda, Gujarat|15.59|72.57|154|0
+Vansol Sundha|IN|Kheda, Gujarat|22.79|72.85|154|0
+Vansva|IN|Ahmadabad, Gujarat|23.23|72.41|154|0
+Vansva|IN|Surat, Gujarat|21.22|72.66|154|0
+Vantda Bayad|IN|Arvalli, Gujarat|23.25|73.21|154|0
+Vanthadupula|IN|Rajanna Sircilla, Telangana|18.34|78.97|154|0
+Vanthadupula|IN|Karimnagar, Telangana|18.36|79.57|154|0
+Vanthal|IN|Ahmadabad, Gujarat|22.98|72.03|154|0
+Vanthala|IN|Alluri Sitharama Raju, Andhra Pradesh|17.98|82.60|154|0
+Vantharam|IN|Parvathipuram Manyam, Andhra Pradesh|18.61|83.53|154|0
+Vantigodi|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Vantlamamidi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.99|82.73|154|0
+Vanudurru|IN|Eluru, Andhra Pradesh|16.43|81.20|154|0
+Vanugupalli|IN|Alluri Sitharama Raju, Andhra Pradesh|18.03|82.68|154|0
+Vanukuru|IN|Krishna, Andhra Pradesh|16.44|80.74|154|0
+Van Vahuar|IN|Sonbhadra, Uttar Pradesh|24.45|83.33|154|0
+Vanyavihir|IN|Nandurbar, Maharashtra|21.56|74.06|154|0
+Vanz|IN|Surat, Gujarat|21.10|72.90|154|0
+Vanzana|IN|Navsari, Gujarat|20.84|73.14|154|0
+Vanzar|IN|Arvalli, Gujarat|23.70|73.28|154|0
+Vanzau|IN|Champhai, Mizoram|23.24|93.25|154|0
+Vanzole|IN|Satara, Maharashtra|17.19|73.95|154|0
+Vanzole|IN|Ratnagiri, Maharashtra|17.09|73.66|154|0
+Vaphai|IN|Champhai, Mizoram|23.15|93.33|154|0
+Vaphgaon|IN|Pune, Maharashtra|18.85|73.85|154|0
+Vapoti|IN|Karauli, Rajasthan|26.30|76.77|154|0
+Varachhali|IN|Surat, Gujarat|21.21|72.85|154|0
+Varad|IN|Sindhudurg, Maharashtra|16.06|73.62|154|0
+Varada|IN|Sirohi, Rajasthan|25.03|72.69|154|0
+Varada|IN|Anakapalli, Andhra Pradesh|17.94|83.04|154|0
+Varadalambattu|IN|Vellore, Tamil Nadu|12.81|78.95|154|0
+Varadamoola|IN|Shivamogga, Karnataka|14.11|75.03|154|0
+Varadarajapuram|IN|Siddipet, Telangana|17.73|78.77|154|0
+Varadarajapuram|IN|West Godavari, Andhra Pradesh|16.70|81.50|154|0
+Varadarajapuram|IN|Tiruchirappalli, Tamil Nadu|10.97|78.33|154|0
+Varadarajapuram|IN|Namakkal, Tamil Nadu|11.14|78.33|154|0
+Varadareddipalli|IN|Vellore, Tamil Nadu|13.05|78.94|154|0
+Varad Bk|IN|Jalgaon, Maharashtra|21.00|75.40|154|0
+Varadhanallur|IN|Erode, Tamil Nadu|11.49|77.70|154|0
+Varadia|IN|Kachchh, Gujarat|23.11|68.95|154|0
+Varad Kh|IN|Jalgaon, Maharashtra|20.82|75.52|154|0
+Varadoor|IN|Wayanad, Kerala|11.68|76.18|154|0
+Varagali|IN|Tirupati, Andhra Pradesh|14.12|79.88|154|0
+Varagani|IN|Guntur, Andhra Pradesh|16.08|80.33|154|0
+Varagani|IN|Guntur, Andhra Pradesh|16.43|80.32|154|0
+Varaganur|IN|Tenkasi, Tamil Nadu|9.27|77.73|154|0
+Varagupadi|IN|Perambalur, Tamil Nadu|11.16|78.90|154|0
+Varagur|IN|Tiruvannamalai, Tamil Nadu|12.53|80.17|154|0
+Varagur|IN|Thanjavur, Tamil Nadu|10.84|79.00|154|0
+Varagur|IN|Perambalur, Tamil Nadu|11.25|79.04|154|0
+Varagur|IN|Ranipet, Tamil Nadu|12.90|79.32|154|0
+Varagur|IN|Salem, Tamil Nadu|11.63|78.77|154|0
+Varagur Pudur|IN|Vellore, Tamil Nadu|12.77|79.18|154|0
+Varahapatnam|IN|Eluru, Andhra Pradesh|16.54|81.25|154|0
+Varahapuram|IN|Anakapalli, Andhra Pradesh|17.87|82.91|154|0
+Varakanahalli|IN|Vijaynagar, Karnataka|14.95|76.01|154|0
+Varakara|IN|Thrissur, Kerala|10.42|76.31|154|0
+Varakavipadu|IN|Spsr Nellore, Andhra Pradesh|14.36|80.12|154|0
+Varakuppai|IN|Tiruchirappalli, Tamil Nadu|11.02|78.93|154|0
+Varal|IN|Bhavnagar, Gujarat|21.53|71.98|154|0
+Varale|IN|Pune, Maharashtra|18.75|73.69|154|0
+Varale|IN|Palghar, Maharashtra|19.66|73.14|154|0
+Varambanur|IN|Cuddalore, Tamil Nadu|11.54|79.15|154|0
+Varambetta|IN|Wayanad, Kerala|11.67|75.98|154|0
+Varana|IN|Patan, Gujarat|15.59|71.87|154|0
+Varanad|IN|Alappuzha, Kerala|9.69|76.36|154|0
+Varanavasi|IN|Ariyalur, Tamil Nadu|11.12|79.09|154|0
+Varanavasi|IN|Kanchipuram, Tamil Nadu|12.85|79.87|154|0
+Varandiavel|IN|Tuticorin, Tamil Nadu|8.60|78.06|154|0
+Varandi Moti|IN|Kachchh, Gujarat|23.07|69.04|154|0
+Varandoli|IN|Raigad, Maharashtra|18.20|73.39|154|0
+Varanga|IN|Udupi, Karnataka|13.39|75.01|154|0
+Varanjaram|IN|Kallakurichi, Tamil Nadu|11.64|79.08|154|0
+Varanwa|IN|Mulugu, Telangana|24.77|71.48|154|0
+Varap|IN|Thane, Maharashtra|19.24|73.13|154|0
+Varapalayam|IN|Erode, Tamil Nadu|11.36|77.24|154|0
+Varapetty|IN|Ernakulam, Kerala|10.01|76.63|154|0
+Varappur|IN|Pudukkottai, Tamil Nadu|10.45|78.99|154|0
+Varapur|IN|Sivaganga, Tamil Nadu|10.35|78.48|154|0
+Varapuzha Landing|IN|Ernakulam, Kerala|10.07|76.28|154|0
+Varasada|IN|Banas Kantha, Gujarat|23.98|71.66|154|0
+Varathur|IN|Chittoor, Andhra Pradesh|13.87|78.06|154|0
+Varaturu|IN|Yadadri Bhuvanagiri, Telangana|17.55|79.08|154|0
+Varavade|IN|Sindhudurg, Maharashtra|16.27|73.66|154|0
+Varavanai|IN|Karur, Tamil Nadu|10.75|78.23|154|0
+Varavani|IN|Chikkaballapura, Karnataka|13.51|77.58|154|0
+Varavila|IN|Kollam, Kerala|9.11|76.50|154|0
+Varawade|IN|Ratnagiri, Maharashtra|17.17|73.40|154|0
+Varayal|IN|Wayanad, Kerala|11.84|75.90|154|0
+Varchagal|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Varda|IN|Dungarpur, Rajasthan|23.73|73.89|154|0
+Vardade|IN|Pune, Maharashtra|18.39|73.70|154|0
+Varde|IN|Sindhudurg, Maharashtra|16.14|73.73|154|0
+Vardhane|IN|Dhule, Maharashtra|21.04|74.40|154|0
+Vardhangad|IN|Satara, Maharashtra|17.70|74.17|154|0
+Vardhavelli|IN|Karimnagar, Telangana|18.44|78.93|154|0
+Vardhe|IN|Nandurbar, Maharashtra|21.60|74.40|154|0
+Vardiya|IN|Mirzapur, Uttar Pradesh|24.68|82.73|154|0
+Vardusar|IN|Morbi, Gujarat|22.72|71.05|154|0
+Varedia|IN|Bharuch, Gujarat|21.86|73.06|154|0
+Vareli|IN|Surat, Gujarat|21.25|73.30|154|0
+Varenickal|IN|Alappuzha, Kerala|9.22|76.58|154|0
+Vareth|IN|Surat, Gujarat|21.25|73.30|154|0
+Varetha|IN|Mahesana, Gujarat|23.97|72.68|154|0
+Varethi|IN|Surat, Gujarat|21.40|73.03|154|0
+Varichikudi|IN|Karaikal, Puducherry|10.99|79.82|154|0
+Varichiyur|IN|Madurai, Tamil Nadu|9.91|78.27|154|0
+Varighedu|IN|West Godavari, Andhra Pradesh|16.74|81.62|154|0
+Varigonda|IN|Spsr Nellore, Andhra Pradesh|14.38|80.05|154|0
+Varikkapatti|IN|Karur, Tamil Nadu|10.80|78.03|154|0
+Varikol|IN|Warangal, Telangana|18.25|79.63|154|0
+Varikoli|IN|Kozhikode, Kerala|11.69|75.66|154|0
+Varikoli|IN|Ernakulam, Kerala|9.96|76.41|154|0
+Varikunta|IN|Y.S.R., Andhra Pradesh|15.05|78.87|154|0
+Varikuntapadu|IN|Spsr Nellore, Andhra Pradesh|14.54|79.38|154|0
+Varini|IN|Spsr Nellore, Andhra Pradesh|14.62|80.13|154|0
+Varinjipakkam|IN|Cuddalore, Tamil Nadu|11.82|79.53|154|0
+Varipura|IN|Dholpur, Rajasthan|26.60|77.78|154|0
+Varisam|IN|Srikakulam, Andhra Pradesh|18.15|83.62|154|0
+Variya|IN|Barmer, Rajasthan|25.75|72.11|154|0
+Variya Tagji|IN|Barmer, Rajasthan|25.77|72.09|154|0
+Variyoor|IN|Kanniyakumari, Tamil Nadu|8.14|77.56|154|0
+Varjang Jalia|IN|Rajkot, Gujarat|21.72|70.21|154|0
+Varkala South|IN|Thiruvananthapuram, Kerala|8.73|76.74|154|0
+Varkana|IN|Pali, Rajasthan|25.35|73.36|154|0
+Varkhed|IN|Ahmednagar, Maharashtra|19.59|75.14|154|0
+Varkheda|IN|Nashik, Maharashtra|20.23|73.89|154|0
+Varkheda|IN|Dhule, Maharashtra|20.92|74.81|154|0
+Varkhede BK|IN|Jalgaon, Maharashtra|20.57|74.86|154|0
+Varkole|IN|Siddipet, Telangana|18.26|79.11|154|0
+Varkund|IN|Daman, The Dadra and Nagar Haveli and Daman and Diu|20.40|72.86|154|0
+Varkute KH|IN|Pune, Maharashtra|18.11|74.92|154|0
+Varkute Malawadi|IN|Satara, Maharashtra|17.52|74.80|154|0
+Varkute Mhasvad|IN|Satara, Maharashtra|17.52|74.80|154|0
+Varlahalli|IN|Vijaynagar, Karnataka|14.98|76.23|154|0
+Varlakonda|IN|Chikkaballapura, Karnataka|13.64|77.79|154|0
+Varli|IN|Sirohi, Rajasthan|24.77|73.09|154|0
+Varli|IN|Kachchh, Gujarat|23.09|69.81|154|0
+Varman|IN|Sirohi, Rajasthan|24.60|72.47|154|0
+Varmandal|IN|Pratapgarh, Rajasthan|24.05|74.86|154|0
+Varmor|IN|Ahmadabad, Gujarat|23.36|71.90|154|0
+Varna|IN|Jamnagar, Gujarat|22.40|70.32|154|0
+Varna|IN|Ahmadabad, Gujarat|22.51|72.39|154|0
+Varna|IN|Valsad, Gujarat|20.36|73.13|154|0
+Varnala|IN|Tarn Taran, Punjab|31.23|74.69|154|0
+Varnama|IN|Vadodara, Gujarat|15.59|73.94|154|0
+Varnapuram|IN|Erode, Tamil Nadu|11.46|77.68|154|0
+Varne|IN|Satara, Maharashtra|17.59|74.11|154|0
+Varne|IN|Mahabubnagar, Telangana|16.46|77.91|154|0
+Varnoda|IN|Banas Kantha, Gujarat|24.30|72.03|154|0
+Varnoshi Tarf Panchanadi|IN|Ratnagiri, Maharashtra|17.76|73.20|154|0
+Varod|IN|Dohad, Gujarat|23.04|74.14|154|0
+Varode|IN|Palakkad, Kerala|15.59|76.38|154|0
+Varodi KH|IN|Pune, Maharashtra|18.04|73.80|154|0
+Varoke|IN|Moga, Punjab|30.79|75.20|154|0
+Varoli Talat|IN|Valsad, Gujarat|20.36|73.14|154|0
+Varor|IN|Palghar, Maharashtra|19.89|72.69|154|0
+Varoshi|IN|Satara, Maharashtra|17.88|74.59|154|0
+Varoti BK|IN|Pune, Maharashtra|18.31|73.66|154|0
+Varpada|IN|Dhule, Maharashtra|21.36|74.77|154|0
+Varpattu|IN|Pudukkottai, Tamil Nadu|10.25|78.52|154|0
+Varsada|IN|Amreli, Gujarat|21.64|71.30|154|0
+Varsada|IN|Anand, Gujarat|22.49|72.66|154|0
+Varsada|IN|Vadodara, Gujarat|15.59|73.70|154|0
+Varsai|IN|Raigad, Maharashtra|18.78|73.16|154|0
+Varsamedi|IN|Morbi, Gujarat|22.98|70.59|154|0
+Varsang|IN|Kheda, Gujarat|15.59|72.66|154|0
+Varsani|IN|Surendranagar, Gujarat|22.74|71.82|154|0
+Varsda|IN|Panch Mahals, Gujarat|22.57|73.53|154|0
+Varse|IN|Raigad, Maharashtra|18.44|73.14|154|0
+Varshi|IN|Dhule, Maharashtra|21.25|74.83|154|0
+Varshinde|IN|Ahmednagar, Maharashtra|19.43|74.46|154|0
+Varsikonda|IN|Jagitial, Telangana|18.91|78.54|154|0
+Varsila|IN|Patan, Gujarat|15.59|72.95|154|0
+Varsinghpur|IN|Dungarpur, Rajasthan|23.70|74.04|154|0
+Varsingpur|IN|Gir Somnath, Gujarat|20.84|71.00|154|0
+Varsoda|IN|Gandhinagar, Gujarat|23.43|72.74|154|0
+Varsola|IN|Kheda, Gujarat|15.59|73.20|154|0
+Varsoli|IN|Raigad, Maharashtra|18.66|72.88|154|0
+Varthagareddipatti|IN|Tuticorin, Tamil Nadu|8.63|77.91|154|0
+Varthamanathi Dam Project|IN|Dindigul, Tamil Nadu|10.36|77.46|154|0
+Varthu|IN|Arvalli, Gujarat|23.54|73.32|154|0
+Vartol|IN|Sabar Kantha, Gujarat|24.08|73.06|154|0
+Varud|IN|Satara, Maharashtra|17.65|74.37|154|0
+Varud|IN|Dhule, Maharashtra|21.19|74.85|154|0
+Varude|IN|Pune, Maharashtra|18.86|74.01|154|0
+Varude|IN|Pune, Maharashtra|18.79|74.18|154|0
+Varudi Pathar|IN|Ahmednagar, Maharashtra|19.42|74.18|154|0
+Varul|IN|Dhule, Maharashtra|21.28|74.70|154|0
+Varul|IN|Dhule, Maharashtra|21.41|74.74|154|0
+Varunji|IN|Satara, Maharashtra|17.29|74.18|154|0
+Varur|IN|Dharwad, Karnataka|15.21|75.14|154|0
+Varur BK|IN|Ahmednagar, Maharashtra|19.20|75.15|154|0
+Varushanadu|IN|Theni, Tamil Nadu|9.73|77.52|154|0
+Varvala|IN|Devbhumi Dwarka, Gujarat|22.29|68.96|154|0
+Varvatane|IN|Raigad, Maharashtra|18.15|73.07|154|0
+Varvath|IN|Valsad, Gujarat|20.28|73.25|154|0
+Varveli|IN|Ratnagiri, Maharashtra|17.48|73.19|154|0
+Varye|IN|Satara, Maharashtra|17.73|73.98|154|0
+Varye BK|IN|Pune, Maharashtra|18.32|73.88|154|0
+Varzadi|IN|Dhule, Maharashtra|21.43|74.92|154|0
+Vasa|IN|Sirohi, Rajasthan|24.62|72.98|154|0
+Vasai|IN|Jamnagar, Gujarat|22.43|69.93|154|0
+Vasai|IN|Devbhumi Dwarka, Gujarat|22.28|68.99|154|0
+Vasai|IN|Vadodara, Gujarat|15.59|73.64|154|0
+Vasalai|IN|Nandurbar, Maharashtra|21.40|74.03|154|0
+Vasalmari|IN|Yadadri Bhuvanagiri, Telangana|17.67|78.81|154|0
+Vasan|IN|Valsad, Gujarat|20.72|72.97|154|0
+Vasana|IN|Sabar Kantha, Gujarat|24.03|73.04|154|0
+Vasana|IN|Davangere, Karnataka|14.42|75.65|154|0
+Vasanadu|IN|Chittoor, Andhra Pradesh|12.75|78.34|154|0
+Vasanankuppam|IN|Cuddalore, Tamil Nadu|11.65|79.63|154|0
+Vasana Vatam|IN|Banas Kantha, Gujarat|24.32|71.81|154|0
+VasanGandevi|IN|Navsari, Gujarat|20.82|72.94|154|0
+Vasanpura|IN|Vadodara, Gujarat|15.59|73.36|154|0
+Vasan Sevada|IN|Chhotaudepur, Gujarat|15.59|73.24|154|0
+Vasantgad|IN|Satara, Maharashtra|17.30|74.09|154|0
+Vasantha|IN|Vizianagaram, Andhra Pradesh|18.10|83.26|154|0
+Vasanthakrishnapuram|IN|Villupuram, Tamil Nadu|12.06|79.22|154|0
+Vasanthanagar|IN|NTR, Andhra Pradesh|16.48|80.71|154|0
+Vasanthapur|IN|Mulugu, Telangana|18.15|79.79|154|0
+Vasanthapuram|IN|Tirupathur, Tamil Nadu|12.53|78.79|154|0
+Vasanthapuram|IN|Namakkal, Tamil Nadu|11.19|78.16|154|0
+Vasantharayanpalayam|IN|Cuddalore, Tamil Nadu|11.72|79.76|154|0
+Vasanthavada|IN|Eluru, Andhra Pradesh|16.62|81.07|154|0
+Vasantnagar|IN|Nanded, Maharashtra|18.73|77.30|154|0
+Vasant Nagar|IN|Yavatmal, Maharashtra|20.11|77.71|154|0
+Vasantpur|IN|Jamnagar, Gujarat|21.92|69.98|154|0
+Vasarda|IN|Banas Kantha, Gujarat|24.22|71.52|154|0
+Vasarkudrige|IN|Uttara Kannada, Karnataka|14.62|74.40|154|0
+Vasavadatta C F|IN|Kalaburagi, Karnataka|17.16|77.29|154|0
+Vasavappapuram|IN|Tuticorin, Tamil Nadu|8.71|77.82|154|0
+Vaseitlang|IN|Lawngtlai, Mizoram|22.39|92.61|154|0
+Vasgade|IN|Sangli, Maharashtra|16.81|74.64|154|0
+Vashala|IN|Palghar, Maharashtra|19.60|73.49|154|0
+Vashala|IN|Thane, Maharashtra|19.65|73.47|154|0
+Vasheni|IN|Raigad, Maharashtra|18.93|73.24|154|0
+Vashind E.D|IN|Thane, Maharashtra|19.41|73.26|154|0
+Vashisht|IN|Kullu, Himachal Pradesh|32.26|77.18|154|0
+Vashivali|IN|Raigad, Maharashtra|18.36|72.93|154|0
+Vasi|IN|Banas Kantha, Gujarat|24.24|72.77|154|0
+Vasia|IN|Vadodara, Gujarat|15.59|73.78|154|0
+Vasigada|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Vasili|IN|Spsr Nellore, Andhra Pradesh|14.61|79.67|154|0
+Vasistapuram|IN|Perambalur, Tamil Nadu|11.40|79.13|154|0
+Vaskhedi|IN|Dhule, Maharashtra|21.13|74.26|154|0
+Vasmar|IN|Dhule, Maharashtra|20.92|74.41|154|0
+Vasna|IN|Kheda, Gujarat|15.59|73.50|154|0
+Vasna|IN|Anand, Gujarat|22.31|72.68|154|0
+Vasna|IN|Chhotaudepur, Gujarat|15.59|73.24|154|0
+Vasna|IN|Bharuch, Gujarat|21.72|73.15|154|0
+Vasna Buzarg|IN|Kheda, Gujarat|15.59|72.66|154|0
+Vasna Chacharvadi|IN|Ahmadabad, Gujarat|23.12|72.55|154|0
+Vasnachaudhary|IN|Gandhinagar, Gujarat|23.31|72.81|154|0
+Vasna Margia|IN|Kheda, Gujarat|15.59|72.70|154|0
+Vasna Rathod|IN|Gandhinagar, Gujarat|22.95|72.10|154|0
+Vasna Sogthi|IN|Gandhinagar, Gujarat|23.12|72.95|154|0
+Vasni Kalan|IN|Udaipur, Rajasthan|24.80|74.06|154|0
+Vasnirel|IN|Arvalli, Gujarat|23.19|73.16|154|0
+Vasoj|IN|Gir Somnath, Gujarat|20.76|71.00|154|0
+Vasol|IN|Nashik, Maharashtra|20.64|74.18|154|0
+Vasole|IN|Satara, Maharashtra|17.99|73.75|154|0
+Vasoli|IN|Sindhudurg, Maharashtra|16.06|73.91|154|0
+Vasona|IN|Dadra and Nagar Haveli, The Dadra and Nagar Haveli and Daman and Diu|20.23|73.01|154|0
+Vasravi|IN|Surat, Gujarat|21.43|73.17|154|0
+Vass|IN|Udaipur, Rajasthan|24.58|73.37|154|0
+Vassa|IN|Parbhani, Maharashtra|19.52|76.83|154|0
+Vassi|IN|Dungarpur, Rajasthan|23.90|73.81|154|0
+Vastadi|IN|Surendranagar, Gujarat|22.54|71.63|154|0
+Vastana|IN|Kheda, Gujarat|22.71|72.66|154|0
+Vastare|IN|Chikkamagaluru, Karnataka|13.27|75.71|154|0
+Vasthakonduru|IN|Yadadri Bhuvanagiri, Telangana|17.50|79.35|154|0
+Vasti Khandali|IN|Bharuch, Gujarat|21.84|72.88|154|0
+Vasudevampattu|IN|Tiruvannamalai, Tamil Nadu|12.27|78.94|154|0
+Vasudevapatnam|IN|Srikakulam, Andhra Pradesh|18.46|83.75|154|0
+Vasudevapuram|IN|Y.S.R., Andhra Pradesh|14.82|78.66|154|0
+Vasuli|IN|Pune, Maharashtra|18.78|73.76|154|0
+Vasumbe|IN|Sangli, Maharashtra|17.26|74.71|154|0
+Vasunde|IN|Pune, Maharashtra|18.34|74.50|154|0
+Vasunde|IN|Ahmednagar, Maharashtra|19.06|74.29|154|0
+Vasunder Chhoti|IN|Dungarpur, Rajasthan|23.92|74.04|154|0
+Vasur|IN|Tiruvannamalai, Tamil Nadu|13.27|80.05|154|0
+Vasur|IN|Ranipet, Tamil Nadu|13.14|79.25|154|0
+Vasurna|IN|Dang, Gujarat|20.63|73.70|154|0
+Vasvel|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Vatachhad|IN|Kachchh, Gujarat|23.36|69.50|154|0
+Vatadara|IN|Anand, Gujarat|22.31|72.62|154|0
+Vataman|IN|Ahmadabad, Gujarat|22.54|72.41|154|0
+Vatambedu|IN|Tirupati, Andhra Pradesh|13.59|80.03|154|0
+Vatamjuna|IN|Banas Kantha, Gujarat|24.22|71.83|154|0
+Vatapagu|IN|Parvathipuram Manyam, Andhra Pradesh|18.63|83.71|154|0
+Vatar|IN|Valsad, Gujarat|20.43|72.90|154|0
+Vataria|IN|Bharuch, Gujarat|21.56|73.11|154|0
+Vatayam|IN|Kozhikode, Kerala|11.65|75.73|154|0
+Vatera|IN|Sirohi, Rajasthan|24.60|72.93|154|0
+Vathalai Gudalur|IN|Tiruchirappalli, Tamil Nadu|10.90|78.58|154|0
+Vathalmalai|IN|Dharmapuri, Tamil Nadu|12.12|78.15|154|0
+Vathalpur K|IN|Amreli, Gujarat|21.55|71.21|154|0
+Vathalur|IN|Chittoor, Andhra Pradesh|13.38|79.44|154|0
+Vathanakottai|IN|Pudukkottai, Tamil Nadu|10.56|78.92|154|0
+Vathangi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.53|82.25|154|0
+Vathar KH|IN|Satara, Maharashtra|17.18|74.18|154|0
+Vathar Nimbalkar|IN|Satara, Maharashtra|17.98|74.41|154|0
+Vathipatti|IN|Dindigul, Tamil Nadu|10.16|78.20|154|0
+Vathuampui|IN|Lawngtlai, Mizoram|22.23|92.69|154|0
+Vati|IN|Udaipur, Rajasthan|24.87|73.65|154|0
+Vatole|IN|Satara, Maharashtra|17.42|73.80|154|0
+Vatra|IN|Anand, Gujarat|22.31|72.62|154|0
+Vatra|IN|Gadchiroli, Maharashtra|19.28|79.97|154|0
+Vatrakgadh|IN|Arvalli, Gujarat|23.28|73.17|154|0
+Vatsalyadham|IN|Surat, Gujarat|21.20|72.82|154|0
+Vatsavalasa|IN|Srikakulam, Andhra Pradesh|18.27|84.00|154|0
+Vattakadu|IN|Salem, Tamil Nadu|11.78|78.12|154|0
+Vattakarikkakom|IN|Kollam, Kerala|8.77|77.02|154|0
+Vattakudi|IN|Thanjavur, Tamil Nadu|10.43|79.41|154|0
+Vattakunnu|IN|Kottayam, Kerala|9.55|76.63|154|0
+Vattalur|IN|Malappuram, Kerala|11.01|76.11|154|0
+Vattamthatta|IN|Kasaragod, Kerala|12.48|75.18|154|0
+Vattamuruvani|IN|Ballari, Karnataka|15.79|77.03|154|0
+Vattanam|IN|Ramanathapuram, Tamil Nadu|9.79|79.05|154|0
+Vattanathara|IN|Thrissur, Kerala|10.43|76.30|154|0
+Vattapalli|IN|Nalgonda, Telangana|16.94|78.88|154|0
+Vattaparambu|IN|Ernakulam, Kerala|10.19|76.34|154|0
+Vattappara UBC|IN|Idukki, Kerala|9.93|77.18|154|0
+Vattar|IN|Thiruvarur, Tamil Nadu|10.58|79.53|154|0
+Vattathamara|IN|Kollam, Kerala|8.78|76.92|154|0
+Vattathur|IN|Cuddalore, Tamil Nadu|11.40|79.52|154|0
+Vattavila|IN|Thiruvananthapuram, Kerala|8.37|77.11|154|0
+Vattayal Ward|IN|Alappuzha, Kerala|9.49|76.33|154|0
+Vattiamthode|IN|Kannur, Kerala|12.08|75.66|154|0
+Vattiar|IN|Idukki, Kerala|10.03|76.99|154|0
+Vattigadda|IN|Alluri Sitharama Raju, Andhra Pradesh|17.52|82.25|154|0
+Vattigudipadu|IN|Eluru, Andhra Pradesh|16.73|80.87|154|0
+Vatti Khammam Pahad|IN|Suryapet, Telangana|17.17|79.69|154|0
+Vattikode|IN|Nalgonda, Telangana|16.98|79.06|154|0
+Vattimarthi|IN|Nalgonda, Telangana|17.23|79.16|154|0
+Vattoli|IN|Kozhikode, Kerala|11.67|75.71|154|0
+Vattoli Bazar|IN|Kozhikode, Kerala|11.45|75.85|154|0
+Vattur|IN|Namakkal, Tamil Nadu|11.42|77.96|154|0
+Vattuvanahalli|IN|Dharmapuri, Tamil Nadu|12.13|77.90|154|0
+Vautha|IN|Ahmadabad, Gujarat|22.67|72.54|154|0
+Vav|IN|Bhavnagar, Gujarat|21.75|71.85|154|0
+Vav|IN|Panch Mahals, Gujarat|22.37|73.73|154|0
+Vav|IN|Navsari, Gujarat|20.66|73.07|154|0
+Vavad|IN|Kozhikode, Kerala|11.40|75.99|154|0
+Vavadade|IN|Jalgaon, Maharashtra|20.86|75.50|154|0
+Vavade|IN|Jalgaon, Maharashtra|21.07|74.92|154|0
+Vavanagaram|IN|Tenkasi, Tamil Nadu|9.03|77.27|154|0
+Vavania|IN|Morbi, Gujarat|22.98|70.59|154|0
+Vavar|IN|Palghar, Maharashtra|20.08|73.25|154|0
+Vavarda|IN|Gir Somnath, Gujarat|20.86|71.07|154|0
+Vavarhire|IN|Satara, Maharashtra|17.78|74.61|154|0
+Vavdi|IN|Rajkot, Gujarat|22.24|70.79|154|0
+Vavdi|IN|Gir Somnath, Gujarat|20.98|70.34|154|0
+Vavdi|IN|Surendranagar, Gujarat|23.06|71.51|154|0
+Vavdi|IN|Bhavnagar, Gujarat|21.53|72.15|154|0
+Vavdi|IN|Bhavnagar, Gujarat|21.76|71.77|154|0
+Vavdi|IN|Bhavnagar, Gujarat|21.90|71.80|154|0
+Vavdi|IN|Botad, Gujarat|21.95|71.48|154|0
+Vavdi|IN|Narmada, Gujarat|21.93|73.53|154|0
+Vavdi Buzarg|IN|Panch Mahals, Gujarat|22.77|73.64|154|0
+Vavdi D|IN|Amreli, Gujarat|21.82|71.18|154|0
+Vavdiroad|IN|Amreli, Gujarat|21.71|70.98|154|0
+Vavdi Station|IN|Rajkot, Gujarat|21.72|70.76|154|0
+Vavera|IN|Amreli, Gujarat|21.13|71.46|154|0
+Vaviala|IN|Narmada, Gujarat|21.80|73.52|154|0
+Vavidaimaruthur|IN|Madurai, Tamil Nadu|10.04|78.12|154|0
+Vavikole|IN|Nalgonda, Telangana|16.67|78.75|154|0
+Vavila|IN|Mahabubabad, Telangana|17.61|79.51|154|0
+Vavilala|IN|Mahabubabad, Telangana|17.60|79.89|154|0
+Vavilala|IN|Krishna, Andhra Pradesh|17.10|80.54|154|0
+Vavilavalasa|IN|Srikakulam, Andhra Pradesh|18.46|83.75|154|0
+Vavileru|IN|Spsr Nellore, Andhra Pradesh|14.52|79.57|154|0
+Vaviletipadu|IN|Prakasam, Andhra Pradesh|15.33|80.02|154|0
+Vavilla|IN|Spsr Nellore, Andhra Pradesh|14.61|80.08|154|0
+Vavilthota|IN|Chittoor, Andhra Pradesh|14.66|79.03|154|0
+Vavintaparthi|IN|Spsr Nellore, Andhra Pradesh|14.37|79.71|154|0
+Vavipalayam|IN|Tiruppur, Tamil Nadu|11.07|77.61|154|0
+Vavipalayam|IN|Tiruppur, Tamil Nadu|10.87|77.28|154|0
+Vavkulli|IN|Panch Mahals, Gujarat|22.64|73.75|154|0
+Vavli|IN|Bharuch, Gujarat|22.09|72.84|154|0
+Vavol|IN|Gandhinagar, Gujarat|23.23|72.62|154|0
+Vavoshi|IN|Raigad, Maharashtra|18.83|73.28|154|0
+Vavrath|IN|Ahmednagar, Maharashtra|19.31|74.51|154|0
+Vavveru|IN|Spsr Nellore, Andhra Pradesh|14.53|79.88|154|0
+Vawmbuk|IN|Lawngtlai, Mizoram|22.60|93.08|154|0
+Vawngzawl|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Vayad|IN|Patan, Gujarat|15.59|72.97|154|0
+Vayakkal|IN|Kollam, Kerala|8.92|76.85|154|0
+Vayala|IN|Mandi, Himachal Pradesh|31.71|76.93|154|0
+Vayalaanchal|IN|Kollam, Kerala|8.88|76.93|154|0
+Vayalada|IN|Kozhikode, Kerala|11.51|75.87|154|0
+Vayalakkavur|IN|Kanchipuram, Tamil Nadu|12.83|79.70|154|0
+Vayalalam|IN|Kannur, Kerala|11.74|75.53|154|0
+Vayalamoor|IN|Tiruvannamalai, Tamil Nadu|12.49|79.84|154|0
+Vayalapadi|IN|Perambalur, Tamil Nadu|11.34|79.12|154|0
+Vayala Parakode|IN|Pathanamthitta, Kerala|9.12|76.76|154|0
+Vayalathala|IN|Pathanamthitta, Kerala|9.34|76.77|154|0
+Vayalur|IN|Chengalpattu, Tamil Nadu|12.49|80.12|154|0
+Vayalur|IN|Cuddalore, Tamil Nadu|11.47|79.63|154|0
+Vayalur|IN|Nagapattinam, Tamil Nadu|10.97|79.53|154|0
+Vayalur|IN|Perambalur, Tamil Nadu|11.36|79.11|154|0
+Vayalur|IN|Madurai, Tamil Nadu|10.02|78.05|154|0
+Vayalur|IN|Karur, Tamil Nadu|10.86|78.60|154|0
+Vayannur|IN|Kannur, Kerala|11.87|75.70|154|0
+Vayattuparamba|IN|Kannur, Kerala|12.15|75.46|154|0
+Vaygaon|IN|Nashik, Maharashtra|20.65|74.37|154|0
+Vayikkilassery|IN|Kozhikode, Kerala|11.63|75.60|154|0
+Vayor|IN|Kachchh, Gujarat|23.42|68.70|154|0
+Vayyakallu|IN|Palnadu, Andhra Pradesh|16.04|79.88|154|0
+Vayyanam|IN|Kollam, Kerala|8.87|76.91|154|0
+Vayyattupuzha|IN|Pathanamthitta, Kerala|9.31|76.96|154|0
+Vazarda|IN|Tapi, Gujarat|21.12|73.14|154|0
+Vazare|IN|Sindhudurg, Maharashtra|15.66|73.98|154|0
+Vazhaikurichi|IN|Ariyalur, Tamil Nadu|11.07|79.37|154|0
+Vazhaithottam|IN|Erode, Tamil Nadu|11.09|77.78|154|0
+Vazhakombai|IN|Salem, Tamil Nadu|11.41|78.46|154|0
+Vazhamuttom|IN|Pathanamthitta, Kerala|9.23|76.78|154|0
+Vazhamuttom East|IN|Pathanamthitta, Kerala|9.23|76.79|154|0
+Vazhapadi|IN|Kallakurichi, Tamil Nadu|11.79|78.73|154|0
+Vazhappilly East|IN|Ernakulam, Kerala|10.01|76.58|154|0
+Vazharmangalam|IN|Alappuzha, Kerala|9.33|76.62|154|0
+Vazhavandhi|IN|Salem, Tamil Nadu|11.81|78.26|154|0
+Vazhavara|IN|Idukki, Kerala|9.80|77.06|154|0
+Vazhayur|IN|Malappuram, Kerala|11.20|75.92|154|0
+Vazhayur East|IN|Malappuram, Kerala|11.22|75.93|154|0
+Vazhenkada|IN|Malappuram, Kerala|10.93|76.30|154|0
+Vazhichal|IN|Thiruvananthapuram, Kerala|8.51|77.16|154|0
+Vazhikkadavu|IN|Malappuram, Kerala|11.38|76.34|154|0
+Vazhiyur|IN|Tiruvannamalai, Tamil Nadu|12.72|79.18|154|0
+Vazhoor East|IN|Kottayam, Kerala|9.57|76.73|154|0
+Vazhukkamparai|IN|Kanniyakumari, Tamil Nadu|8.15|77.48|154|0
+Vazhur|IN|Tiruvannamalai, Tamil Nadu|13.17|80.01|154|0
+Vazhuvadur|IN|Chengalpattu, Tamil Nadu|12.51|80.13|154|0
+Vazhu Vatta|IN|Wayanad, Kerala|11.62|76.18|154|0
+Vazrakutam|IN|Kakinada, Andhra Pradesh|17.24|82.29|154|0
+V B Puram|IN|Vizianagaram, Andhra Pradesh|17.91|83.18|154|0
+VBudur|IN|Villupuram, Tamil Nadu|11.95|79.60|154|0
+V.Ch.Gudem|IN|West Godavari, Andhra Pradesh|17.01|81.52|154|0
+Vechalam|IN|Anakapalli, Andhra Pradesh|17.87|82.97|154|0
+Vechale|IN|Satara, Maharashtra|17.69|74.00|154|0
+Vechoor|IN|Kottayam, Kerala|15.59|76.40|154|0
+Ved|IN|Dohad, Gujarat|22.65|74.02|154|0
+Veda|IN|Gandhinagar, Gujarat|23.53|72.71|154|0
+Vedach|IN|Bharuch, Gujarat|22.15|72.85|154|0
+Vedadri|IN|NTR, Andhra Pradesh|16.80|80.15|154|0
+Vedagirivaripalle|IN|Chittoor, Andhra Pradesh|13.47|79.02|154|0
+Vedakattumaduvu|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Vedakottaivilai|IN|Tuticorin, Tamil Nadu|8.39|78.01|154|0
+Vedal|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Vedal|IN|Tiruvannamalai, Tamil Nadu|12.88|79.75|154|0
+Vedalai|IN|Ramanathapuram, Tamil Nadu|9.27|79.10|154|0
+Vedampalli|IN|Gadchiroli, Maharashtra|19.42|80.25|154|0
+Vedanatham|IN|Tiruvannamalai, Tamil Nadu|12.23|79.07|154|0
+Vedanatham|IN|Virudhunagar, Tamil Nadu|9.46|78.22|154|0
+Vedanatham|IN|Tuticorin, Tamil Nadu|8.96|78.13|154|0
+Vedancha|IN|Banas Kantha, Gujarat|24.16|72.34|154|0
+Vedandavadi|IN|Tiruvannamalai, Tamil Nadu|11.61|79.17|154|0
+Vedangi|IN|West Godavari, Andhra Pradesh|16.57|81.72|154|0
+Vedangi Palem|IN|West Godavari, Andhra Pradesh|16.56|81.70|154|0
+Vedanthangal|IN|Chengalpattu, Tamil Nadu|12.61|79.76|154|0
+Vedanthapuram|IN|Eluru, Andhra Pradesh|16.94|81.35|154|0
+Vedanthapuram Agraharam|IN|Andhra Pradesh|13.36|79.25|154|0
+Veda Paliyed|IN|Gandhinagar, Gujarat|22.99|72.03|154|0
+Vedapatti|IN|Tuticorin, Tamil Nadu|9.20|78.07|154|0
+Vedapatti|IN|Coimbatore, Tamil Nadu|10.99|76.90|154|0
+Vedarampatti|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Vedaraplavu|IN|Alappuzha, Kerala|9.16|76.61|154|0
+Vedasanthur|IN|Coimbatore, Tamil Nadu|10.48|76.98|154|0
+Vedavakkam|IN|Chengalpattu, Tamil Nadu|12.51|79.88|154|0
+Vedhe|IN|Thane, Maharashtra|19.49|73.03|154|0
+Vedia|IN|Jalore, Rajasthan|25.49|72.72|154|0
+Vedicherla|IN|Spsr Nellore, Andhra Pradesh|14.17|79.90|154|0
+Vedichipalayam|IN|Karur, Tamil Nadu|10.98|78.15|154|0
+Vedipur|IN|Basti, Uttar Pradesh|26.87|82.51|154|0
+Vedira|IN|Karimnagar, Telangana|18.53|79.04|154|0
+Vedivachankoil|IN|Thiruvananthapuram, Kerala|8.43|77.04|154|0
+Vediyangadu|IN|Thiruvallur, Tamil Nadu|13.12|79.87|154|0
+Ved Ki Dhani|IN|Sikar, Rajasthan|27.55|75.31|154|0
+Vedpur|IN|Vadodara, Gujarat|15.59|73.49|154|0
+Vedsa|IN|Dungarpur, Rajasthan|23.63|73.82|154|0
+Vedukaraopally|IN|Nagarkurnool, Telangana|16.18|78.35|154|0
+Vedullacheruvu|IN|Prakasam, Andhra Pradesh|15.28|79.22|154|0
+Vedullanarava|IN|Anakapalli, Andhra Pradesh|17.72|83.15|154|0
+Vedullapalem|IN|Visakhapatanam, Andhra Pradesh|17.41|82.68|154|0
+Vedullavalasa|IN|Vizianagaram, Andhra Pradesh|17.89|83.38|154|0
+Vedullavalasa|IN|Vizianagaram, Andhra Pradesh|18.31|83.53|154|0
+Vedupar|IN|Kushi Nagar, Uttar Pradesh|26.64|84.32|154|0
+Vedurugatta|IN|Karimnagar, Telangana|18.55|79.20|154|0
+Vedurumudi|IN|Konaseema, Andhra Pradesh|16.81|81.90|154|0
+Vedurupaka|IN|East Godavari, Andhra Pradesh|17.17|81.79|154|0
+Vedurupaka|IN|Konaseema, Andhra Pradesh|16.89|82.02|154|0
+Vedurupakasavaram|IN|Konaseema, Andhra Pradesh|16.91|82.02|154|0
+Vedurupalle|IN|Visakhapatanam, Andhra Pradesh|17.56|82.46|154|0
+Veduruparthi|IN|Visakhapatanam, Andhra Pradesh|17.63|82.95|154|0
+Vedururu|IN|Y.S.R., Andhra Pradesh|14.66|78.67|154|0
+Veduruvada|IN|Vizianagaram, Andhra Pradesh|18.19|83.25|154|0
+Vedvyas|IN|Sundargarh, Odisha|22.24|84.79|154|0
+Veecharani|IN|Siddipet, Telangana|17.94|78.94|154|0
+Veedhividangan|IN|Thiruvarur, Tamil Nadu|10.86|79.58|154|0
+Veedur|IN|Villupuram, Tamil Nadu|12.07|79.60|154|0
+Veedur Dam|IN|Villupuram, Tamil Nadu|12.07|79.58|154|0
+Veeluparthi|IN|Vizianagaram, Andhra Pradesh|18.01|83.07|154|0
+Veer|IN|Raigad, Maharashtra|18.13|73.33|154|0
+Veer|IN|Ratnagiri, Maharashtra|16.56|73.41|154|0
+Veera|IN|Shivpuri, Madhya Pradesh|25.21|77.60|154|0
+Veerabhadrapuram|IN|Prakasam, Andhra Pradesh|16.06|79.25|154|0
+Veerabhadrapuram|IN|Prakasam, Andhra Pradesh|15.67|79.01|154|0
+Veerabhadrapuram|IN|West Godavari, Andhra Pradesh|16.76|81.68|154|0
+Veeraboinapally|IN|Nalgonda, Telangana|16.64|78.69|154|0
+Veerachipalayam|IN|Salem, Tamil Nadu|11.45|77.79|154|0
+Veeracholapuram|IN|Kallakurichi, Tamil Nadu|11.75|79.03|154|0
+Veeracholapuram|IN|Tiruppur, Tamil Nadu|11.00|77.65|154|0
+Veeraganahalli|IN|Tumakuru, Karnataka|13.87|76.90|154|0
+Veeraganurpatti|IN|Namakkal, Tamil Nadu|11.22|78.31|154|0
+Veeragoundanur|IN|Salem, Tamil Nadu|11.64|78.49|154|0
+Veerajimangalam|IN|Tiruppur, Tamil Nadu|10.77|77.56|154|0
+Veerakamba|IN|Dakshina Kannada, Karnataka|12.82|75.08|154|0
+Veerakanellore|IN|Chittoor, Andhra Pradesh|13.30|79.36|154|0
+Veerakaveri Rajapuram|IN|Chittoor, Andhra Pradesh|13.37|79.61|154|0
+Veerakaverirajapuram|IN|Thiruvallur, Tamil Nadu|13.11|79.91|154|0
+Veerakeralam|IN|Coimbatore, Tamil Nadu|11.01|76.91|154|0
+Veerakkal|IN|Dindigul, Tamil Nadu|10.32|77.89|154|0
+Veerakkal|IN|Salem, Tamil Nadu|11.78|77.87|154|0
+Veeralapatti|IN|Dindigul, Tamil Nadu|10.48|77.67|154|0
+Veeram|IN|Mahabubabad, Telangana|17.44|79.89|154|0
+Veeramachampatti|IN|Tiruchirappalli, Tamil Nadu|11.12|78.53|154|0
+Veeramangalam|IN|Pudukkottai, Tamil Nadu|10.12|79.09|154|0
+Veeramangalam|IN|Thiruvallur, Tamil Nadu|13.12|79.87|154|0
+Veeramangudi|IN|Thanjavur, Tamil Nadu|10.93|79.15|154|0
+Veeramanipatti|IN|Tiruchirappalli, Tamil Nadu|10.95|78.53|154|0
+Veerambakkampudur|IN|Tiruvannamalai, Tamil Nadu|12.03|79.60|154|0
+Veerambal|IN|Ramanathapuram, Tamil Nadu|9.30|78.53|154|0
+Veeram Ki Guwari|IN|Karauli, Rajasthan|26.22|76.94|154|0
+Veerammakunta|IN|Eluru, Andhra Pradesh|16.69|81.10|154|0
+Veerampalem|IN|East Godavari, Andhra Pradesh|16.99|81.96|154|0
+Veerampalem|IN|West Godavari, Andhra Pradesh|16.94|81.51|154|0
+Veerampalli|IN|Spsr Nellore, Andhra Pradesh|14.22|79.87|154|0
+Veerampattinam|IN|Pondicherry, Puducherry|11.89|79.83|154|0
+Veerampura|IN|Bharatpur, Rajasthan|27.03|77.34|154|0
+Veeramudayanatham|IN|Cuddalore, Tamil Nadu|11.44|79.52|154|0
+Veerana|IN|Jalore, Rajasthan|25.31|72.39|154|0
+Veeranahosahalli|IN|Mysuru, Karnataka|12.18|76.20|154|0
+Veeranakavu|IN|Thiruvananthapuram, Kerala|8.52|77.12|154|0
+Veeranakunnam|IN|Chengalpattu, Tamil Nadu|12.51|79.88|154|0
+Veeranam|IN|Tenkasi, Tamil Nadu|8.92|77.47|154|0
+Veeranam|IN|Salem, Tamil Nadu|11.68|78.22|154|0
+Veeranamala|IN|Chittoor, Andhra Pradesh|12.90|78.49|154|0
+Veeranampalayam|IN|Namakkal, Tamil Nadu|11.13|77.99|154|0
+Veeranampalayam|IN|Tiruppur, Tamil Nadu|10.98|77.59|154|0
+Veeranampatti|IN|Karur, Tamil Nadu|10.73|78.21|154|0
+Veeranandal|IN|Tiruvannamalai, Tamil Nadu|12.01|78.43|154|0
+Veeranandapuram|IN|Cuddalore, Tamil Nadu|11.29|79.51|154|0
+Veeranarayanam|IN|Anakapalli, Andhra Pradesh|17.87|82.82|154|0
+Veeranarayanpur|IN|Hanumakonda, Telangana|18.14|79.45|154|0
+Veeranaraynam|IN|Vizianagaram, Andhra Pradesh|18.06|83.12|154|0
+Veeranathur|IN|Thiruvallur, Tamil Nadu|13.00|79.62|154|0
+Veerannagattupalle|IN|Y.S.R., Andhra Pradesh|14.34|78.49|154|0
+Veerannana Benavalli|IN|Shivamogga, Karnataka|14.02|75.46|154|0
+Veerannapalem|IN|Bapatla, Andhra Pradesh|15.95|80.32|154|0
+Veerannapalem|IN|Eluru, Andhra Pradesh|17.21|81.29|154|0
+Veerapandi Periyanaickenpalaya|IN|Coimbatore, Tamil Nadu|11.18|76.96|154|0
+Veerapanditadagam|IN|Coimbatore, Tamil Nadu|11.08|76.85|154|0
+Veerapanenigudem|IN|Krishna, Andhra Pradesh|16.60|80.82|154|0
+Veerapatti|IN|Pudukkottai, Tamil Nadu|10.47|78.66|154|0
+Veeraperumalpuram|IN|Madurai, Tamil Nadu|9.74|78.01|154|0
+Veerappampalayam|IN|Salem, Tamil Nadu|11.60|77.85|154|0
+Veerappampalayam|IN|Erode, Tamil Nadu|11.16|77.67|154|0
+Veerappanaickenpatti|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Veerappanur|IN|Tiruvannamalai, Tamil Nadu|12.63|78.92|154|0
+Veerapuli R.F|IN|Tamil Nadu|8.33|77.40|154|0
+Veerapur|IN|Haveri, Karnataka|14.38|75.43|154|0
+Veerapur|IN|Belagavi, Karnataka|15.69|74.67|154|0
+Veerapura|IN|Bengaluru Rural, Karnataka|13.26|77.54|154|0
+Veerapuram|IN|Palnadu, Andhra Pradesh|16.56|79.78|154|0
+Veerapuram|IN|Chengalpattu, Tamil Nadu|12.55|80.10|154|0
+Veeraraghavapuram|IN|Thiruvallur, Tamil Nadu|13.06|80.08|154|0
+Veerarakkiam|IN|Karur, Tamil Nadu|10.93|78.18|154|0
+Veerareddipalli|IN|Yadadri Bhuvanagiri, Telangana|17.71|78.83|154|0
+Veerasinnnampatti|IN|Dindigul, Tamil Nadu|10.31|78.09|154|0
+Veeravalli Agraharam|IN|Anakapalli, Andhra Pradesh|17.85|82.86|154|0
+Veeravally|IN|Yadadri Bhuvanagiri, Telangana|17.49|79.01|154|0
+Veeravaram|IN|East Godavari, Andhra Pradesh|16.88|81.83|154|0
+Veeravaram|IN|Kakinada, Andhra Pradesh|17.16|82.14|154|0
+Veerawa|IN|Jalore, Rajasthan|25.01|71.64|154|0
+Veerawali|IN|Pratapgarh, Rajasthan|23.92|74.81|154|0
+Veerayatan|IN|Nalanda, Bihar|25.04|85.44|154|0
+Veerdholia|IN|Udaipur, Rajasthan|24.75|73.87|154|0
+Veerepalli|IN|Prakasam, Andhra Pradesh|15.09|79.99|154|0
+Veergaon|IN|Aurangabad, Maharashtra|19.93|74.72|154|0
+Veerichettipalli|IN|Vellore, Tamil Nadu|13.05|78.96|154|0
+Veeriruppu|IN|Tenkasi, Tamil Nadu|9.18|77.45|154|0
+Veeriyapalayam|IN|Karur, Tamil Nadu|10.86|78.32|154|0
+Veerlapalem|IN|Nalgonda, Telangana|16.68|79.64|154|0
+Veerlapalem|IN|Guntur, Andhra Pradesh|16.40|80.67|154|0
+Veernagar|IN|Hathras, Uttar Pradesh|27.66|78.11|154|0
+Veernapalli|IN|Rajanna Sircilla, Telangana|18.48|78.60|154|0
+Veerpad|IN|Kannur, Kerala|11.98|75.75|154|0
+Veerpur|IN|Kheri, Uttar Pradesh|27.99|80.30|154|0
+Veerpur|IN|Dungarpur, Rajasthan|23.65|73.53|154|0
+Veerpura|IN|Pratapgarh, Rajasthan|23.64|74.73|154|0
+Veerpura|IN|Udaipur, Rajasthan|24.23|73.95|154|0
+Veerpur Kalan|IN|Vidisha, Madhya Pradesh|24.11|77.39|154|0
+Veerraperumanallur|IN|Cuddalore, Tamil Nadu|11.76|79.50|154|0
+Veet|IN|Solapur, Maharashtra|18.38|75.11|154|0
+Veetampara|IN|Palakkad, Kerala|15.59|76.38|154|0
+Veeyannur|IN|Kanniyakumari, Tamil Nadu|8.31|77.27|154|0
+Veeyapuram|IN|Alappuzha, Kerala|9.34|76.47|154|0
+Vegadvav|IN|Morbi, Gujarat|23.05|71.23|154|0
+Vegam|IN|Navsari, Gujarat|20.87|73.02|154|0
+Vegamadagu|IN|Kolar, Karnataka|13.07|78.46|154|0
+Veganpur|IN|Panch Mahals, Gujarat|22.80|73.50|154|0
+Vegavaram|IN|Eluru, Andhra Pradesh|17.13|81.24|154|0
+Vegayampeta|IN|Konaseema, Andhra Pradesh|16.78|82.08|154|0
+Vegi|IN|Surat, Gujarat|21.37|73.06|154|0
+Vegithota|IN|East Godavari, Andhra Pradesh|17.71|81.41|154|0
+Vegivada|IN|Eluru, Andhra Pradesh|16.87|81.17|154|0
+Vegni|IN|Bharuch, Gujarat|21.69|72.71|154|0
+Vegupatti|IN|Pudukkottai, Tamil Nadu|10.27|78.57|154|0
+Vegur|IN|Spsr Nellore, Andhra Pradesh|14.53|80.05|154|0
+Vegurpalli|IN|Karimnagar, Telangana|18.47|79.29|154|0
+Vehakollai|IN|Cuddalore, Tamil Nadu|11.64|79.59|154|0
+Vehelam|IN|Bharuch, Gujarat|22.09|72.89|154|0
+Vehele|IN|Ratnagiri, Maharashtra|17.49|73.58|154|0
+Vehele|IN|Thane, Maharashtra|19.24|73.04|154|0
+Vehelgaon|IN|Nashik, Maharashtra|20.31|74.66|154|0
+Vehergaon|IN|Pune, Maharashtra|18.73|73.65|154|0
+Vehergaon|IN|Dhule, Maharashtra|21.10|74.39|154|0
+Vehlal|IN|Ahmadabad, Gujarat|23.08|72.76|154|0
+Vehlana|IN|Muzaffarnagar, Uttar Pradesh|29.43|77.69|154|0
+Vehloli|IN|Thane, Maharashtra|19.24|73.13|154|0
+Vehloli K|IN|Thane, Maharashtra|19.42|73.29|154|0
+Vejalka|IN|Ahmadabad, Gujarat|22.56|72.31|154|0
+Vejalpar|IN|Morbi, Gujarat|23.08|70.86|154|0
+Vejalpore|IN|Navsari, Gujarat|21.00|72.97|154|0
+Vejalpura|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Vejawada|IN|Patan, Gujarat|15.59|72.72|154|0
+Vejegaon|IN|Sangli, Maharashtra|17.26|74.71|154|0
+Vejelav|IN|Dohad, Gujarat|22.75|74.17|154|0
+Vejodari|IN|Bhavnagar, Gujarat|21.20|72.01|154|0
+Vejpur|IN|Arvalli, Gujarat|23.80|73.23|154|0
+Vejpur|IN|Vadodara, Gujarat|15.59|73.21|154|0
+Vekaria|IN|Ahmadabad, Gujarat|22.83|72.06|154|0
+Vekariya|IN|Junagadh, Gujarat|21.32|70.91|154|0
+Vekatapuram|IN|Prakasam, Andhra Pradesh|15.76|79.47|154|0
+Vekigonda|IN|Anantapur, Andhra Pradesh|15.32|76.97|154|0
+Vekra|IN|Mahesana, Gujarat|23.18|72.22|154|0
+Vekri|IN|Rajkot, Gujarat|21.94|70.69|154|0
+Vekri|IN|Junagadh, Gujarat|21.62|70.07|154|0
+Velabai|IN|Yavatmal, Maharashtra|19.87|79.05|154|0
+Veladikothapalem|IN|NTR, Andhra Pradesh|16.64|80.23|154|0
+Veladipatti|IN|Pudukkottai, Tamil Nadu|10.52|79.06|154|0
+Velagalaburre|IN|Kolar, Karnataka|13.26|78.17|154|0
+Velagalapaya|IN|Prakasam, Andhra Pradesh|15.77|78.93|154|0
+Velagalaponnur|IN|Tirupati, Andhra Pradesh|13.70|80.08|154|0
+Velagalavariplalem|IN|West Godavari, Andhra Pradesh|16.65|81.67|154|0
+Velagaleru|IN|NTR, Andhra Pradesh|16.65|80.61|154|0
+Velagapalli|IN|Eluru, Andhra Pradesh|16.72|81.49|154|0
+Velagapally|IN|Eluru, Andhra Pradesh|17.02|81.05|154|0
+Velagapudi|IN|Guntur, Andhra Pradesh|16.53|80.51|154|0
+Velagapudi|IN|Prakasam, Andhra Pradesh|15.32|80.04|154|0
+Velagathodu|IN|Konaseema, Andhra Pradesh|16.90|81.88|154|0
+Velagavalasa|IN|Vizianagaram, Andhra Pradesh|18.46|83.52|154|0
+Velair|IN|Hanumakonda, Telangana|18.01|79.33|154|0
+Velairpadu|IN|Eluru, Andhra Pradesh|17.53|81.17|154|0
+Velakalnatham|IN|Tirupathur, Tamil Nadu|12.55|78.47|154|0
+Velakkanatham|IN|Tiruchirappalli, Tamil Nadu|10.98|78.51|154|0
+Velala|IN|Surendranagar, Gujarat|22.77|71.25|154|0
+Velam|IN|Ranipet, Tamil Nadu|12.99|79.36|154|0
+Velamakothuru|IN|Kakinada, Andhra Pradesh|17.35|82.50|154|0
+Velamakur|IN|Anantapur, Andhra Pradesh|14.91|78.01|154|0
+Velamamidi|IN|Anakapalli, Andhra Pradesh|18.08|82.87|154|0
+Velamannoor|IN|Kollam, Kerala|8.83|76.78|154|0
+Velamb|IN|Ratnagiri, Maharashtra|17.48|73.19|154|0
+Velambur|IN|Madurai, Tamil Nadu|9.65|77.91|154|0
+Velampadi|IN|Karur, Tamil Nadu|10.70|77.86|154|0
+Velampalayam|IN|Erode, Tamil Nadu|11.17|77.75|154|0
+VelampalayamKunnathur|IN|Tiruppur, Tamil Nadu|11.17|77.75|154|0
+Velampalle|IN|Palnadu, Andhra Pradesh|16.63|79.91|154|0
+Velampalli|IN|Tirupati, Andhra Pradesh|14.30|79.67|154|0
+Velampatti|IN|Dindigul, Tamil Nadu|10.23|78.23|154|0
+Velampatti|IN|Dindigul, Tamil Nadu|10.60|77.54|154|0
+Velampatti|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Velampatti|IN|Salem, Tamil Nadu|11.75|78.32|154|0
+Velampudukudi|IN|Mayiladuthurai, Tamil Nadu|11.03|79.73|154|0
+Velampundi|IN|Tiruppur, Tamil Nadu|10.74|77.53|154|0
+Velan|IN|Gir Somnath, Gujarat|20.72|70.83|154|0
+Velanchettiyur|IN|Karur, Tamil Nadu|10.70|77.94|154|0
+Velancode|IN|Kozhikode, Kerala|11.35|76.01|154|0
+Velang|IN|Satara, Maharashtra|18.00|73.80|154|0
+Velangadu|IN|Vellore, Tamil Nadu|12.89|79.00|154|0
+Velangudi|IN|Thiruvarur, Tamil Nadu|10.71|79.81|154|0
+Velangudi|IN|Sivaganga, Tamil Nadu|10.21|78.59|154|0
+Velanilam|IN|Kottayam, Kerala|9.57|76.89|154|0
+Velanja|IN|Surat, Gujarat|21.27|72.96|154|0
+Velanjeri|IN|Thiruvallur, Tamil Nadu|13.14|79.89|154|0
+Velankattuvalasu|IN|Erode, Tamil Nadu|11.25|77.74|154|0
+Velanpore|IN|Navsari, Gujarat|20.71|73.25|154|0
+Velanpur|IN|Surat, Gujarat|20.92|73.12|154|0
+Velanthangal|IN|Villupuram, Tamil Nadu|12.27|79.27|154|0
+Velanthavalam|IN|Palakkad, Kerala|15.59|76.83|154|0
+Velanur|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Velanwada|IN|Mahisagar, Gujarat|23.29|73.84|154|0
+VelapadiArni|IN|Tiruvannamalai, Tamil Nadu|12.57|79.71|154|0
+Velappanaickenpalayam|IN|Coimbatore, Tamil Nadu|10.89|77.16|154|0
+Velappanaickenvalasu|IN|Tiruppur, Tamil Nadu|10.91|77.75|154|0
+Velapur|IN|Satara, Maharashtra|17.79|73.72|154|0
+Velapur|IN|Ahmednagar, Maharashtra|19.92|74.32|154|0
+Velarasikallipalayam|IN|Tiruppur, Tamil Nadu|11.12|77.06|154|0
+Velarasivadamalaipalayam|IN|Tiruppur, Tamil Nadu|11.10|76.96|154|0
+Velarendal|IN|Sivaganga, Tamil Nadu|9.72|78.66|154|0
+Velas|IN|Raigad, Maharashtra|18.20|72.96|154|0
+Velas|IN|Ratnagiri, Maharashtra|17.98|73.25|154|0
+Velavadar|IN|Surendranagar, Gujarat|22.79|71.43|154|0
+Velavadar|IN|Bhavnagar, Gujarat|22.05|72.02|154|0
+Velavadar|IN|Bhavnagar, Gujarat|21.48|71.52|154|0
+Velavali|IN|Y.S.R., Andhra Pradesh|14.82|78.62|154|0
+Velavapura|IN|Banas Kantha, Gujarat|24.09|72.14|154|0
+Velavarthipadu|IN|Guntur, Andhra Pradesh|16.37|80.30|154|0
+Velayampakkam|IN|Tiruvannamalai, Tamil Nadu|12.53|80.17|154|0
+Velayuthapattinam|IN|Sivaganga, Tamil Nadu|9.93|78.72|154|0
+Velayuthapuram|IN|Tuticorin, Tamil Nadu|9.12|77.68|154|0
+Velbelli|IN|Mahabubabad, Telangana|17.90|80.10|154|0
+Velchal|IN|Karimnagar, Telangana|18.49|79.06|154|0
+Velchal|IN|Jayashankar Bhupalapally, Telangana|18.42|79.63|154|0
+Veldanda|IN|Jangoan, Telangana|17.87|79.11|154|0
+Veldevi|IN|Yadadri Bhuvanagiri, Telangana|17.45|79.22|154|0
+Veldha|IN|Tapi, Gujarat|21.51|74.24|154|0
+Veldhi|IN|Karimnagar, Telangana|18.45|79.26|154|0
+Veldi|IN|Jangoan, Telangana|14.98|76.65|154|0
+Veldipadu|IN|Eluru, Andhra Pradesh|16.50|80.86|154|0
+Veldur|IN|Ratnagiri, Maharashtra|17.51|73.19|154|0
+Veldurthi|IN|Y.S.R., Andhra Pradesh|14.54|78.54|154|0
+Velduru|IN|Vizianagaram, Andhra Pradesh|18.16|83.45|154|0
+Vele|IN|Satara, Maharashtra|17.57|73.78|154|0
+Vele|IN|Satara, Maharashtra|17.73|73.88|154|0
+Vele|IN|Satara, Maharashtra|17.99|73.99|154|0
+Veleru|IN|Krishna, Andhra Pradesh|16.65|80.94|154|0
+Velganoor|IN|Mancherial, Telangana|18.94|79.13|154|0
+Velgatur|IN|Nizamabad, Telangana|18.93|78.34|154|0
+Velgatur|IN|Jagitial, Telangana|18.85|79.17|154|0
+Velgi|IN|Kumuram Bheem Asifabad, Telangana|19.45|79.39|154|0
+Velgipur|IN|Rajanna Sircilla, Telangana|18.33|78.91|154|0
+Velguem|IN|North Goa, Goa|15.99|72.29|154|0
+Velguem O|IN|North Goa, Goa|15.52|74.15|154|0
+Velhane|IN|Dhule, Maharashtra|20.78|74.90|154|0
+Veliagaram|IN|Thiruvallur, Tamil Nadu|13.34|79.44|154|0
+Velichala|IN|Suryapet, Telangana|17.48|79.52|154|0
+Velichanatham|IN|Madurai, Tamil Nadu|10.05|78.15|154|0
+Velicherla|IN|Spsr Nellore, Andhra Pradesh|14.70|80.01|154|0
+Velichikala|IN|Kollam, Kerala|8.89|76.73|154|0
+Velidanda|IN|Suryapet, Telangana|16.92|79.80|154|0
+Velidandla|IN|Y.S.R., Andhra Pradesh|14.56|78.05|154|0
+Veligandla|IN|Prakasam, Andhra Pradesh|15.64|79.42|154|0
+Veligandla|IN|Spsr Nellore, Andhra Pradesh|14.95|79.70|154|0
+Velikallu|IN|Tirupati, Andhra Pradesh|14.11|79.55|154|0
+Velikatta|IN|Siddipet, Telangana|17.99|78.90|154|0
+Velikkad|IN|Palakkad, Kerala|15.59|76.58|154|0
+Velimalai|IN|Kanniyakumari, Tamil Nadu|8.30|77.35|154|0
+Velimanam|IN|Kannur, Kerala|11.98|75.76|154|0
+Velimanna|IN|Kozhikode, Kerala|11.38|75.92|154|0
+Velimukku South|IN|Malappuram, Kerala|11.08|75.90|154|0
+Velinuthala|IN|Eluru, Andhra Pradesh|16.52|80.86|154|0
+Velivela|IN|West Godavari, Andhra Pradesh|16.50|81.66|154|0
+Velivennu|IN|West Godavari, Andhra Pradesh|16.84|81.68|154|0
+Veliyambam|IN|Wayanad, Kerala|11.73|76.19|154|0
+Veliyamcode|IN|Thiruvananthapuram, Kerala|8.45|77.10|154|0
+Veliyam West|IN|Kollam, Kerala|8.95|76.64|154|0
+Veliyanad|IN|Ernakulam, Kerala|9.89|76.43|154|0
+Veliyannur|IN|Thiruvananthapuram, Kerala|8.58|77.06|154|0
+Veliyanur|IN|Villupuram, Tamil Nadu|12.12|79.65|154|0
+Veliyur|IN|Kanchipuram, Tamil Nadu|12.83|79.70|154|0
+Velkatur|IN|Siddipet, Telangana|18.06|78.92|154|0
+Velkhedi|IN|Nandurbar, Maharashtra|21.86|74.32|154|0
+Velkur|IN|Chittoor, Andhra Pradesh|13.23|79.18|154|0
+Vella|IN|Konaseema, Andhra Pradesh|16.83|82.07|154|0
+Vellachal|IN|Malappuram, Kerala|10.91|75.92|154|0
+Vellachiparai|IN|Kanniyakumari, Tamil Nadu|8.48|77.21|154|0
+Vellad|IN|Kannur, Kerala|12.16|75.50|154|0
+Vellagavi|IN|Dindigul, Tamil Nadu|10.20|77.50|154|0
+Vellaiyammalpuram|IN|Theni, Tamil Nadu|9.81|77.43|154|0
+Vellaiyampalayam|IN|Salem, Tamil Nadu|11.54|77.93|154|0
+Vellaiyur|IN|Kallakurichi, Tamil Nadu|11.72|79.24|154|0
+Vellaiyur|IN|Salem, Tamil Nadu|11.48|78.77|154|0
+Vellakadai|IN|Salem, Tamil Nadu|11.85|78.25|154|0
+Vellakal|IN|Tenkasi, Tamil Nadu|8.93|77.39|154|0
+Vellakarai|IN|Cuddalore, Tamil Nadu|11.70|79.68|154|0
+Vellakinar|IN|Coimbatore, Tamil Nadu|11.07|76.95|154|0
+Vellakkalpatti|IN|Namakkal, Tamil Nadu|11.47|78.27|154|0
+Vellakulam|IN|Thiruvarur, Tamil Nadu|10.86|79.48|154|0
+Vellakulam|IN|Madurai, Tamil Nadu|9.70|77.97|154|0
+Vellakulam|IN|Tenkasi, Tamil Nadu|9.18|77.60|154|0
+Vellakuttai|IN|Tirupathur, Tamil Nadu|12.65|78.69|154|0
+Vellalacheruvu|IN|Bapatla, Andhra Pradesh|16.14|79.88|154|0
+Vellalagundam|IN|Salem, Tamil Nadu|11.63|78.33|154|0
+Vellalankottai|IN|Tuticorin, Tamil Nadu|9.01|77.73|154|0
+Vellalankulam|IN|Tirunelveli, Tamil Nadu|8.77|77.63|154|0
+Vellalankulam|IN|Tenkasi, Tamil Nadu|9.04|77.45|154|0
+Vellalapalayam|IN|Erode, Tamil Nadu|11.50|77.56|154|0
+Vellalapalayam Podanur|IN|Coimbatore, Tamil Nadu|10.98|77.03|154|0
+Vellalapatti|IN|Tiruchirappalli, Tamil Nadu|11.03|78.47|154|0
+Vellalapatti|IN|Tiruchirappalli, Tamil Nadu|10.67|78.32|154|0
+Vellalapatti|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Vellalapatti|IN|Salem, Tamil Nadu|11.75|78.10|154|0
+Vellalapatti|IN|Salem, Tamil Nadu|11.73|78.45|154|0
+Vellalasseri|IN|Kozhikode, Kerala|11.29|75.93|154|0
+Vellalaviduthi|IN|Pudukkottai, Tamil Nadu|10.59|79.08|154|0
+Vellalaviduthi|IN|Pudukkottai, Tamil Nadu|10.45|79.05|154|0
+Vellallur|IN|Thiruvananthapuram, Kerala|8.76|76.83|154|0
+Vellamadai|IN|Coimbatore, Tamil Nadu|11.16|77.00|154|0
+Vellamadam|IN|Tuticorin, Tamil Nadu|8.55|77.95|154|0
+Vellamadam|IN|Kanniyakumari, Tamil Nadu|8.21|77.47|154|0
+Vellamalai|IN|Coimbatore, Tamil Nadu|10.66|77.01|154|0
+Vellamalaipatti|IN|Madurai, Tamil Nadu|10.01|77.79|154|0
+Vellambi|IN|Ranipet, Tamil Nadu|12.90|79.32|154|0
+Vellamilli|IN|West Godavari, Andhra Pradesh|16.84|81.45|154|0
+Vellampalle|IN|Prakasam, Andhra Pradesh|15.94|79.42|154|0
+Vellampalli|IN|Warangal, Telangana|18.16|79.67|154|0
+Vellampalli|IN|Prakasam, Andhra Pradesh|15.64|80.01|154|0
+Vellamperambur|IN|Thanjavur, Tamil Nadu|10.84|79.06|154|0
+Vellanaikottai|IN|Tenkasi, Tamil Nadu|9.21|77.39|154|0
+Vellanaipatti|IN|Coimbatore, Tamil Nadu|11.10|77.07|154|0
+Vellanchira|IN|Thrissur, Kerala|10.32|76.30|154|0
+Vellangari|IN|Sirohi, Rajasthan|24.81|72.72|154|0
+Vellani|IN|Thrissur, Kerala|10.37|76.20|154|0
+Vellanki|IN|NTR, Andhra Pradesh|16.77|80.37|154|0
+Vellanki|IN|Visakhapatanam, Andhra Pradesh|17.88|83.39|154|0
+Vellankoil|IN|Erode, Tamil Nadu|11.37|77.45|154|0
+Vellankuli|IN|Tirunelveli, Tamil Nadu|8.69|77.49|154|0
+Vellanti|IN|Spsr Nellore, Andhra Pradesh|14.53|79.72|154|0
+Vellanur|IN|Thiruvallur, Tamil Nadu|13.15|80.08|154|0
+Vellanur|IN|Pudukkottai, Tamil Nadu|10.46|78.80|154|0
+Vellap|IN|Kasaragod, Kerala|12.14|75.16|154|0
+Vellapakkam|IN|Cuddalore, Tamil Nadu|11.78|79.70|154|0
+Vellapallam|IN|Nagapattinam, Tamil Nadu|10.52|79.84|154|0
+Vellapaneri|IN|Tirunelveli, Tamil Nadu|8.99|77.61|154|0
+Vellapatti|IN|Tamil Nadu|8.86|78.16|154|0
+Vellapatti Zamin|IN|Karur, Tamil Nadu|10.86|78.32|154|0
+Vellappara|IN|Pathanamthitta, Kerala|9.22|76.83|154|0
+Vellaputhur|IN|Chengalpattu, Tamil Nadu|12.61|79.76|154|0
+Vellar|IN|Salem, Tamil Nadu|11.89|77.97|154|0
+Vellaram|IN|Tuticorin, Tamil Nadu|8.97|78.02|154|0
+Vellaramkunnu|IN|Idukki, Kerala|9.63|77.11|154|0
+Vellarappilly South|IN|Ernakulam, Kerala|10.12|76.42|154|0
+Vellaraveli|IN|Tiruppur, Tamil Nadu|11.34|77.73|154|0
+Vellarikadu|IN|Kallakurichi, Tamil Nadu|11.88|78.76|154|0
+Vellariodai|IN|Ramanathapuram, Tamil Nadu|9.30|78.96|154|0
+Vellaripatti|IN|Madurai, Tamil Nadu|10.00|78.25|154|0
+Vellarivelli|IN|Salem, Tamil Nadu|11.60|77.79|154|0
+Vellarnaickenpalayam|IN|Salem, Tamil Nadu|11.61|77.84|154|0
+Vellarvelly|IN|Kannur, Kerala|11.90|75.71|154|0
+Vellathukottai|IN|Thiruvallur, Tamil Nadu|13.14|79.91|154|0
+Vellatoor|IN|Suryapet, Telangana|16.76|79.99|154|0
+Vellatur|IN|Y.S.R., Andhra Pradesh|14.45|78.65|154|0
+Vellavavipudur|IN|Tiruppur, Tamil Nadu|10.75|77.67|154|0
+Vellavedu|IN|Thiruvallur, Tamil Nadu|13.05|80.08|154|0
+Vellavoor|IN|Kottayam, Kerala|9.47|76.73|154|0
+Vellayamkudy|IN|Idukki, Kerala|9.77|77.10|154|0
+Vellayampatti|IN|Madurai, Tamil Nadu|10.16|78.12|154|0
+Vellayapuram|IN|Virudhunagar, Tamil Nadu|9.46|78.05|154|0
+Vellayikkode|IN|Kozhikode, Kerala|11.24|75.89|154|0
+Vellayur|IN|Malappuram, Kerala|11.15|76.29|154|0
+Velleri|IN|Tiruvannamalai, Tamil Nadu|12.57|79.71|154|0
+Velli|IN|Nandurbar, Maharashtra|21.74|74.06|154|0
+Velliambakkam|IN|Tiruvannamalai, Tamil Nadu|12.95|80.00|154|0
+Velliankadu|IN|Coimbatore, Tamil Nadu|11.22|76.82|154|0
+Vellierichal|IN|Tiruppur, Tamil Nadu|11.01|77.67|154|0
+Vellikulangara|IN|Thrissur, Kerala|10.35|76.40|154|0
+Vellikurichi|IN|Sivaganga, Tamil Nadu|9.76|78.36|154|0
+Vellila|IN|Malappuram, Kerala|11.05|76.14|154|0
+Vellimon West|IN|Kollam, Kerala|8.95|76.64|154|0
+Velliparamba|IN|Kozhikode, Kerala|11.26|75.88|154|0
+Vellitirupur|IN|Erode, Tamil Nadu|11.62|77.64|154|0
+Vellivoyalchavadi|IN|Thiruvallur, Tamil Nadu|13.22|80.24|154|0
+Velliyamattom|IN|Idukki, Kerala|9.84|76.82|154|0
+Velliyanchery|IN|Malappuram, Kerala|11.06|76.32|154|0
+Velliyur|IN|Thiruvallur, Tamil Nadu|13.27|79.89|154|0
+Vellora|IN|Kannur, Kerala|12.17|75.36|154|0
+Vellora|IN|Baleshwar, Odisha|21.75|87.16|154|0
+Vellottamparappu|IN|Erode, Tamil Nadu|11.19|77.84|154|0
+Vellulla|IN|Jagitial, Telangana|18.82|78.62|154|0
+Vellumannady|IN|Thiruvananthapuram, Kerala|8.69|76.93|154|0
+Vellunni|IN|Kannur, Kerala|11.87|75.82|154|0
+Vellupodu|IN|Spsr Nellore, Andhra Pradesh|14.69|79.90|154|0
+Vellur|IN|Tiruvannamalai, Tamil Nadu|10.38|78.81|154|0
+Vellur|IN|Ariyalur, Tamil Nadu|11.25|79.14|154|0
+Vellur|IN|Virudhunagar, Tamil Nadu|9.57|77.82|154|0
+Vellur|IN|Kannur, Kerala|12.15|75.21|154|0
+Vellur ttp|IN|Thiruvarur, Tamil Nadu|10.56|79.64|154|0
+Velmaguda|IN|Nalgonda, Telangana|16.78|79.19|154|0
+Velmakanne|IN|Nalgonda, Telangana|17.09|78.96|154|0
+Velmazala|IN|Yadadri Bhuvanagiri, Telangana|17.58|79.21|154|0
+Velmined|IN|Nalgonda, Telangana|17.19|79.09|154|0
+Veloda|IN|Patan, Gujarat|15.59|72.73|154|0
+Velom|IN|Kozhikode, Kerala|11.63|75.74|154|0
+Velom Peruvayal|IN|Kozhikode, Kerala|11.61|75.73|154|0
+Veloor|IN|Siddipet, Telangana|17.80|78.55|154|0
+Veloor|IN|Kottayam, Kerala|15.59|76.52|154|0
+Velparwa|IN|Valsad, Gujarat|20.48|72.97|154|0
+Velpucherla|IN|Y.S.R., Andhra Pradesh|14.69|78.39|154|0
+Velpucherla|IN|Eluru, Andhra Pradesh|16.78|81.03|154|0
+Velpula|IN|Y.S.R., Andhra Pradesh|14.36|78.27|154|0
+Velpulagunta|IN|Spsr Nellore, Andhra Pradesh|14.72|79.78|154|0
+Velpura|IN|Dohad, Gujarat|23.12|74.10|154|0
+Velpuru|IN|Krishna, Andhra Pradesh|16.50|80.76|154|0
+Velpuru|IN|Krishna, Andhra Pradesh|16.33|80.89|154|0
+Velpuru|IN|Palnadu, Andhra Pradesh|16.58|80.13|154|0
+Velpuru|IN|Palnadu, Andhra Pradesh|16.15|79.86|154|0
+Veltoor|IN|Sangareddy, Telangana|17.65|78.00|154|0
+Veltur|IN|Nagpur, Maharashtra|21.00|79.57|154|0
+Veltur|IN|Wanaparthy, Telangana|16.70|78.05|154|0
+Velu|IN|Pune, Maharashtra|18.36|73.86|154|0
+Velu|IN|Satara, Maharashtra|17.59|74.19|154|0
+Velugam|IN|Bharuch, Gujarat|21.86|73.26|154|0
+Velugam|IN|Dadra and Nagar Haveli, The Dadra and Nagar Haveli and Daman and Diu|20.13|72.98|154|0
+Veluganandal|IN|Tiruvannamalai, Tamil Nadu|12.49|79.44|154|0
+Velugubanda|IN|East Godavari, Andhra Pradesh|17.09|81.87|154|0
+Velugumatla|IN|Khammam, Telangana|17.23|80.21|154|0
+Velugupally|IN|Suryapet, Telangana|17.38|79.57|154|0
+Velukudi|IN|Thiruvarur, Tamil Nadu|10.72|79.55|154|0
+Velunje|IN|Nashik, Maharashtra|19.92|73.54|154|0
+Velupadam|IN|Thrissur, Kerala|10.43|76.24|154|0
+Velur|IN|Thiruvallur, Tamil Nadu|13.32|80.23|154|0
+Velur|IN|Chengalpattu, Tamil Nadu|12.27|79.92|154|0
+Velur|IN|Kallakurichi, Tamil Nadu|11.81|79.31|154|0
+Velur|IN|Perambalur, Tamil Nadu|11.19|78.79|154|0
+Velur|IN|Pudukkottai, Tamil Nadu|10.61|78.59|154|0
+Velur|IN|Tuticorin, Tamil Nadu|8.62|77.90|154|0
+Velur|IN|Salem, Tamil Nadu|11.82|78.17|154|0
+Velur ayyampalayam|IN|Tiruchirappalli, Tamil Nadu|10.94|78.49|154|0
+Velur Kalavai|IN|Ranipet, Tamil Nadu|12.75|79.42|154|0
+Veluru|IN|Palnadu, Andhra Pradesh|16.10|80.21|154|0
+Veluru|IN|Prakasam, Andhra Pradesh|15.56|79.73|154|0
+Velur West|IN|Kozhikode, Kerala|11.40|75.76|154|0
+Velva|IN|Junagadh, Gujarat|21.55|70.17|154|0
+Velva|IN|Gir Somnath, Gujarat|20.81|70.81|154|0
+Velvach|IN|Valsad, Gujarat|20.48|73.09|154|0
+Velvand|IN|Pune, Maharashtra|18.15|73.84|154|0
+Velvand|IN|Ratnagiri, Maharashtra|17.02|73.41|154|0
+Velvarkottai|IN|Dindigul, Tamil Nadu|10.41|78.07|154|0
+Velvdam|IN|NTR, Andhra Pradesh|16.76|80.66|154|0
+Velvi|IN|Ratnagiri, Maharashtra|17.86|73.21|154|0
+Vemagiri|IN|Anakapalli, Andhra Pradesh|17.49|82.83|154|0
+Vemagiri|IN|East Godavari, Andhra Pradesh|16.93|81.81|154|0
+Vemali|IN|Vizianagaram, Andhra Pradesh|18.31|83.42|154|0
+Vemanda|IN|Eluru, Andhra Pradesh|16.46|80.89|154|0
+Vemanpalli|IN|Mancherial, Telangana|19.10|79.85|154|0
+Vemardi|IN|Vadodara, Gujarat|15.59|72.94|154|0
+Vemareddigaripalle|IN|Annamayya, Andhra Pradesh|13.82|78.45|154|0
+Vemavaram|IN|NTR, Andhra Pradesh|16.93|80.27|154|0
+Vemavaram|IN|Palnadu, Andhra Pradesh|16.63|79.86|154|0
+Vemavaram|IN|Guntur, Andhra Pradesh|16.30|80.23|154|0
+Vemavaram|IN|Prakasam, Andhra Pradesh|15.42|79.65|154|0
+Vemavaramagraharam|IN|Bapatla, Andhra Pradesh|15.96|80.09|154|0
+Vemavarappadu|IN|Eluru, Andhra Pradesh|16.52|81.22|154|0
+Vembakudi|IN|Thanjavur, Tamil Nadu|10.88|79.22|154|0
+Vemballur|IN|Palakkad, Kerala|15.59|76.69|154|0
+Vembanad Kayal|IN|Alappuzha, Kerala|9.60|76.40|154|0
+Vembaneri|IN|Salem, Tamil Nadu|11.69|77.90|154|0
+Vembanpatti|IN|Pudukkottai, Tamil Nadu|10.56|79.06|154|0
+Vembanur|IN|Tiruchirappalli, Tamil Nadu|10.48|78.57|154|0
+Vembanur|IN|Kanniyakumari, Tamil Nadu|8.18|77.36|154|0
+Vembattur|IN|Sivaganga, Tamil Nadu|9.80|78.39|154|0
+Vembavur|IN|Perambalur, Tamil Nadu|11.39|78.83|154|0
+Vembi|IN|Villupuram, Tamil Nadu|12.07|79.48|154|0
+Vembi|IN|Ranipet, Tamil Nadu|12.90|79.36|154|0
+Vembuluru|IN|Tirupati, Andhra Pradesh|14.30|79.67|154|0
+Vembur|IN|Tuticorin, Tamil Nadu|9.31|78.06|154|0
+Vemireddipalle|IN|NTR, Andhra Pradesh|17.07|80.73|154|0
+Vemnoor|IN|Mahabubabad, Telangana|17.64|79.98|154|0
+Vemom|IN|Wayanad, Kerala|11.82|76.02|154|0
+Vempa|IN|West Godavari, Andhra Pradesh|16.44|81.58|154|0
+Vempadam|IN|Vizianagaram, Andhra Pradesh|18.09|83.57|154|0
+Vempadu|IN|Spsr Nellore, Andhra Pradesh|15.05|79.40|154|0
+Vempadu|IN|Visakhapatanam, Andhra Pradesh|17.39|82.66|154|0
+Vempadu|IN|West Godavari, Andhra Pradesh|16.53|81.48|154|0
+Vempahad|IN|Nalgonda, Telangana|16.83|79.39|154|0
+Vempalli|IN|Nizamabad, Telangana|18.89|78.35|154|0
+Vempalli|IN|Mancherial, Telangana|18.87|79.41|154|0
+Vempalli|IN|Kumuram Bheem Asifabad, Telangana|19.36|79.48|154|0
+Vempalli Venkatraopet|IN|Jagitial, Telangana|18.98|78.78|154|0
+Vemparala|IN|Bapatla, Andhra Pradesh|15.89|79.94|154|0
+Vempati|IN|Suryapet, Telangana|17.45|79.60|154|0
+Vempet|IN|Jagitial, Telangana|18.87|78.66|154|0
+Vempilly|IN|Ernakulam, Kerala|10.01|76.41|154|0
+Vemula|IN|Jogulamba Gadwal, Telangana|16.06|77.89|154|0
+Vemula|IN|Prakasam, Andhra Pradesh|15.65|79.64|154|0
+Vemulachedu|IN|Spsr Nellore, Andhra Pradesh|14.13|79.67|154|0
+Vemuladeevi|IN|West Godavari, Andhra Pradesh|16.34|81.70|154|0
+Vemulakurthi|IN|Jagitial, Telangana|18.96|78.60|154|0
+Vemulanarva|IN|NTR, Andhra Pradesh|16.99|80.28|154|0
+Vemulapadu|IN|Anantapur, Andhra Pradesh|15.58|77.97|154|0
+Vemulapadu|IN|Prakasam, Andhra Pradesh|15.53|79.34|154|0
+Vemulapadu|IN|Prakasam, Andhra Pradesh|15.45|79.90|154|0
+Vemulapalli|IN|Jayashankar Bhupalapally, Telangana|18.28|79.61|154|0
+Vemulapalli|IN|NTR, Andhra Pradesh|16.68|80.34|154|0
+Vemulapally|IN|Eluru, Andhra Pradesh|16.95|81.10|154|0
+Vemularai|IN|Alluri Sitharama Raju, Andhra Pradesh|17.84|81.58|154|0
+Vemulavalasa|IN|Visakhapatanam, Andhra Pradesh|17.89|83.38|154|0
+Vemulkonda|IN|Yadadri Bhuvanagiri, Telangana|17.36|79.13|154|0
+Vemulukonda|IN|Alluri Sitharama Raju, Andhra Pradesh|17.43|81.68|154|0
+Venadu|IN|Tirupati, Andhra Pradesh|14.17|79.86|154|0
+Venappara|IN|Kozhikode, Kerala|11.37|76.00|154|0
+Venasar|IN|Morbi, Gujarat|23.08|70.86|154|0
+Venavadi|IN|Pune, Maharashtra|18.14|73.82|154|0
+Venbedu|IN|Chengalpattu, Tamil Nadu|12.71|80.18|154|0
+Venchempu|IN|Kollam, Kerala|8.98|76.89|154|0
+Vencherial|IN|Nizamabad, Telangana|18.89|78.35|154|0
+Vencode|IN|Kanniyakumari, Tamil Nadu|8.26|77.19|154|0
+Vendakottai|IN|Thanjavur, Tamil Nadu|10.43|79.36|154|0
+Vendalicode|IN|Kanniyakumari, Tamil Nadu|8.35|77.31|154|0
+Vendar|IN|Kollam, Kerala|9.03|76.73|154|0
+Vendayampatti|IN|Thanjavur, Tamil Nadu|10.76|78.91|154|0
+Vendhoni|IN|Ramanathapuram, Tamil Nadu|9.54|78.63|154|0
+Vendikole|IN|Sangareddy, Telangana|17.67|78.13|154|0
+Vendodu|IN|Spsr Nellore, Andhra Pradesh|14.05|79.76|154|0
+Vendra|IN|Kakinada, Andhra Pradesh|16.89|82.08|154|0
+Vendra|IN|West Godavari, Andhra Pradesh|16.58|81.59|154|0
+Vendram|IN|Vizianagaram, Andhra Pradesh|18.18|83.34|154|0
+Vendugampalle|IN|Chittoor, Andhra Pradesh|12.75|78.34|154|0
+Venegaon|IN|Satara, Maharashtra|17.69|74.00|154|0
+Venga|IN|Kollam, Kerala|9.04|76.61|154|0
+Vengad|IN|Kannur, Kerala|11.88|75.54|154|0
+Vengadathanur|IN|Tiruchirappalli, Tamil Nadu|11.21|78.64|154|0
+Vengaikurichi|IN|Tiruchirappalli, Tamil Nadu|10.60|78.38|154|0
+Vengaipatti|IN|Sivaganga, Tamil Nadu|10.21|78.44|154|0
+Vengaivadi|IN|Kallakurichi, Tamil Nadu|11.68|79.10|154|0
+Vengalaipet|IN|Jagitial, Telangana|18.72|79.07|154|0
+Vengalam|IN|Perambalur, Tamil Nadu|11.37|78.78|154|0
+Vengalam|IN|Kozhikode, Kerala|11.35|75.74|154|0
+Vengalapatti|IN|Dindigul, Tamil Nadu|10.35|77.71|154|0
+Vengalapuram|IN|Prakasam, Andhra Pradesh|15.32|79.65|154|0
+Vengalathur|IN|Tiruvannamalai, Tamil Nadu|12.45|79.55|154|0
+Vengalayapalem|IN|Guntur, Andhra Pradesh|16.29|80.37|154|0
+Vengalayapalli|IN|Prakasam, Andhra Pradesh|15.24|79.58|154|0
+Vengalore|IN|Sivaganga, Tamil Nadu|9.99|78.85|154|0
+Vengalur|IN|Ramanathapuram, Tamil Nadu|9.54|78.50|154|0
+Vengalur|IN|Malappuram, Kerala|10.89|75.95|154|0
+Vengambur|IN|Erode, Tamil Nadu|11.11|77.88|154|0
+Vengampalle|IN|Chittoor, Andhra Pradesh|13.28|78.96|154|0
+Vengampalli|IN|Spsr Nellore, Andhra Pradesh|14.60|79.43|154|0
+Vengamukka Palem|IN|Prakasam, Andhra Pradesh|15.47|80.01|154|0
+Vengamur|IN|Villupuram, Tamil Nadu|12.06|79.36|154|0
+Vengamvaripale|IN|Annamayya, Andhra Pradesh|13.57|78.67|154|0
+Vengandur|IN|Villupuram, Tamil Nadu|12.22|79.55|154|0
+Vengandur|IN|Villupuram, Tamil Nadu|11.99|79.43|154|0
+Vengani|IN|Palghar, Maharashtra|19.83|72.70|154|0
+Venganur|IN|Cuddalore, Tamil Nadu|11.44|79.03|154|0
+Venganur|IN|Perambalur, Tamil Nadu|11.40|78.78|154|0
+Venganur|IN|Ariyalur, Tamil Nadu|10.97|79.03|154|0
+Vengaon|IN|Raigad, Maharashtra|18.92|73.32|154|0
+Vengapakkam|IN|Chengalpattu, Tamil Nadu|12.55|80.14|154|0
+Vengapuram Agraharam|IN|Parvathipuram Manyam, Andhra Pradesh|18.62|83.52|154|0
+Vengarai|IN|Thanjavur, Tamil Nadu|10.43|79.20|154|0
+Vengarai|IN|Namakkal, Tamil Nadu|11.14|77.93|154|0
+Vengarai East|IN|Thanjavur, Tamil Nadu|10.43|79.21|154|0
+Vengaram|IN|Tiruvannamalai, Tamil Nadu|12.03|79.60|154|0
+Vengasandra|IN|Kolar, Karnataka|13.00|78.41|154|0
+Vengathanam|IN|Kottayam, Kerala|9.60|76.83|154|0
+Vengeri|IN|Kozhikode, Kerala|11.30|75.80|154|0
+Vengili|IN|Tirupathur, Tamil Nadu|12.85|78.80|154|0
+Vengipalayam|IN|Salem, Tamil Nadu|11.42|77.84|154|0
+Vengipalayam|IN|Tiruppur, Tamil Nadu|10.89|77.46|154|0
+Vengodu|IN|Kallakurichi, Tamil Nadu|11.88|78.73|154|0
+Vengola|IN|Ernakulam, Kerala|10.06|76.46|154|0
+Vengola West|IN|Ernakulam, Kerala|10.07|76.45|154|0
+Vengoor|IN|Kollam, Kerala|8.92|76.82|154|0
+Vengur|IN|Kallakurichi, Tamil Nadu|11.90|79.19|154|0
+Vengur|IN|Tiruchirappalli, Tamil Nadu|10.82|78.77|154|0
+Vengwapet|IN|Nirmal, Telangana|19.12|78.31|154|0
+Veni|IN|Buldhana, Maharashtra|19.98|76.52|154|0
+Veni|IN|Yavatmal, Maharashtra|20.65|78.15|154|0
+Venigandla|IN|Guntur, Andhra Pradesh|16.35|80.48|154|0
+Veni Kasba|IN|Yavatmal, Maharashtra|20.65|78.15|154|0
+Veniveerapura|IN|Ballari, Karnataka|15.20|76.80|154|0
+Venja|IN|Dungarpur, Rajasthan|23.69|73.70|154|0
+Venjamangudalur|IN|Karur, Tamil Nadu|10.82|78.00|154|0
+Venkadambu|IN|Thiruvananthapuram, Kerala|8.34|77.11|154|0
+Venkalgudda|IN|Chitradurga, Karnataka|14.01|76.82|154|0
+Venkampeta|IN|Srikakulam, Andhra Pradesh|18.53|83.63|154|0
+Venkannapalem|IN|Spsr Nellore, Andhra Pradesh|14.17|79.90|154|0
+Venkannapalem|IN|Spsr Nellore, Andhra Pradesh|14.22|79.87|154|0
+Venkanpochampad|IN|Nirmal, Telangana|19.20|78.52|154|0
+Venkasambra|IN|Yadgir, Karnataka|16.61|77.38|154|0
+Venkatabhyripuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.69|83.31|154|0
+Venkatachalampalli|IN|Prakasam, Andhra Pradesh|15.83|79.61|154|0
+Venkatachalapuram|IN|Tiruchirappalli, Tamil Nadu|11.25|78.52|154|0
+Venkatachalapuram|IN|Theni, Tamil Nadu|9.92|77.47|154|0
+Venkatachalapuram|IN|Virudhunagar, Tamil Nadu|9.37|77.91|154|0
+Venkatadampatti|IN|Krishnagiri, Tamil Nadu|12.26|78.49|154|0
+Venkatadri|IN|Medchal Malkajgiri, Telangana|17.41|78.64|154|0
+Venkatadri Agaram|IN|Villupuram, Tamil Nadu|11.88|79.55|154|0
+Venkatadrihalli|IN|Dharmapuri, Tamil Nadu|12.11|78.29|154|0
+Venkatadripalem|IN|Nalgonda, Telangana|16.85|79.53|154|0
+Venkatadripalem|IN|Prakasam, Andhra Pradesh|16.05|79.22|154|0
+Venkatadripet|IN|Jangoan, Telangana|17.94|79.32|154|0
+Venkatagiri|IN|Khammam, Telangana|17.20|80.12|154|0
+Venkatagirikote|IN|Bengaluru Rural, Karnataka|13.32|77.75|154|0
+Venkataipalli|IN|Karimnagar, Telangana|18.57|78.99|154|0
+Venkataipally|IN|Telangana|17.85|78.52|154|0
+Venkatakrishnapuram|IN|Guntur, Andhra Pradesh|16.30|80.54|154|0
+Venkatakrishnapuram|IN|Eluru, Andhra Pradesh|16.94|81.23|154|0
+Venkatakulam|IN|Pudukkottai, Tamil Nadu|10.32|78.93|154|0
+Venkatampalli|IN|Anantapur, Andhra Pradesh|14.58|77.48|154|0
+Venkatampalli|IN|Anantapur, Andhra Pradesh|15.17|77.41|154|0
+Venkatampatti|IN|Tenkasi, Tamil Nadu|8.86|77.42|154|0
+Venkatampet|IN|Nalgonda, Telangana|16.72|78.92|154|0
+Venkatampeta|IN|Spsr Nellore, Andhra Pradesh|14.83|79.34|154|0
+Venkatampettai|IN|Kallakurichi, Tamil Nadu|11.78|78.89|154|0
+Venkatampettai|IN|Cuddalore, Tamil Nadu|11.62|79.60|154|0
+Venkatanagaram|IN|Visakhapatanam, Andhra Pradesh|17.29|82.58|154|0
+Venkatanagaram|IN|East Godavari, Andhra Pradesh|17.06|81.76|154|0
+Venkatapalem|IN|Guntur, Andhra Pradesh|16.51|80.55|154|0
+Venkatapathipalem|IN|Visakhapatanam, Andhra Pradesh|17.55|83.08|154|0
+Venkatapathi Rajuvaripet|IN|Chittoor, Andhra Pradesh|13.37|79.61|154|0
+Venkatapathy Nagar|IN|Chittoor, Andhra Pradesh|13.61|79.35|154|0
+Venkatapur|IN|Siddipet, Telangana|18.08|78.77|154|0
+Venkatapur|IN|Sangareddy, Telangana|17.65|77.96|154|0
+Venkatapur|IN|Sangareddy, Telangana|17.64|77.77|154|0
+Venkatapur|IN|Siddipet, Telangana|18.06|78.96|154|0
+Venkatapur|IN|Nizamabad, Telangana|18.77|78.40|154|0
+Venkatapur|IN|Nirmal, Telangana|19.07|78.36|154|0
+Venkatapur|IN|Mancherial, Telangana|18.99|79.16|154|0
+Venkatapur|IN|Mancherial, Telangana|19.07|79.63|154|0
+Venkatapur|IN|Peddapalli, Telangana|18.66|79.81|154|0
+Venkatapur|IN|Rajanna Sircilla, Telangana|18.37|78.74|154|0
+Venkatapur|IN|Jagitial, Telangana|18.83|78.75|154|0
+Venkatapur|IN|Hanumakonda, Telangana|17.89|79.51|154|0
+Venkatapur|IN|Hanumakonda, Telangana|18.10|79.62|154|0
+Venkatapur|IN|Hanumakonda, Telangana|17.57|79.66|154|0
+Venkatapur|IN|Mulugu, Telangana|18.25|80.00|154|0
+Venkatapur|IN|Jayashankar Bhupalapally, Telangana|18.24|79.67|154|0
+Venkatapur|IN|Prakasam, Andhra Pradesh|15.75|79.64|154|0
+Venkatapur|IN|Gadag, Karnataka|15.35|75.86|154|0
+Venkatapur|IN|Kalaburagi, Karnataka|17.28|77.41|154|0
+Venkatapur|IN|Belagavi, Karnataka|16.29|75.09|154|0
+Venkatapura|IN|Tumakuru, Karnataka|14.01|77.37|154|0
+Venkatapura|IN|Chikkaballapura, Karnataka|13.28|77.82|154|0
+Venkatapura|IN|Chikkaballapura, Karnataka|13.74|78.07|154|0
+Venkatapura|IN|Chitradurga, Karnataka|14.85|76.83|154|0
+Venkatapura|IN|Vijaynagar, Karnataka|15.33|76.52|154|0
+Venkatapuram|IN|Warangal, Telangana|17.99|79.80|154|0
+Venkatapuram|IN|Bhadradri Kothagudem, Telangana|17.76|80.78|154|0
+Venkatapuram|IN|Bhadradri Kothagudem, Telangana|18.03|80.56|154|0
+Venkatapuram|IN|Khammam, Telangana|17.16|80.08|154|0
+Venkatapuram|IN|Khammam, Telangana|17.14|80.79|154|0
+Venkatapuram|IN|Mahabubabad, Telangana|18.05|80.73|154|0
+Venkatapuram|IN|Anantapur, Andhra Pradesh|14.70|77.72|154|0
+Venkatapuram|IN|Y.S.R., Andhra Pradesh|14.42|78.22|154|0
+Venkatapuram|IN|NTR, Andhra Pradesh|16.84|80.26|154|0
+Venkatapuram|IN|NTR, Andhra Pradesh|16.85|80.55|154|0
+Venkatapuram|IN|Eluru, Andhra Pradesh|16.52|81.27|154|0
+Venkatapuram|IN|Prakasam, Andhra Pradesh|15.23|79.39|154|0
+Venkatapuram|IN|Bapatla, Andhra Pradesh|15.79|80.04|154|0
+Venkatapuram|IN|Spsr Nellore, Andhra Pradesh|14.38|79.73|154|0
+Venkatapuram|IN|Visakhapatanam, Andhra Pradesh|17.76|83.21|154|0
+Venkatapuram|IN|Anakapalli, Andhra Pradesh|17.44|82.83|154|0
+Venkatapuram|IN|Visakhapatanam, Andhra Pradesh|17.51|82.63|154|0
+Venkatapuram|IN|Srikakulam, Andhra Pradesh|18.70|84.23|154|0
+Venkatapuram|IN|Srikakulam, Andhra Pradesh|18.75|84.38|154|0
+Venkatapuram|IN|Srikakulam, Andhra Pradesh|18.21|83.69|154|0
+Venkata Puram|IN|West Godavari, Andhra Pradesh|16.53|81.69|154|0
+Venkatapuram|IN|Kanchipuram, Tamil Nadu|12.73|79.94|154|0
+Venkatapuram|IN|Ranipet, Tamil Nadu|12.90|79.32|154|0
+Venkatapur Haveli|IN|Hanumakonda, Telangana|17.92|79.66|154|0
+Venkataraipur|IN|Ganjam, Odisha|19.26|84.89|154|0
+Venkatarajakuppam|IN|Thiruvallur, Tamil Nadu|13.34|79.44|154|0
+Venkataramapuram|IN|Y.S.R., Andhra Pradesh|14.85|79.06|154|0
+Venkataraopalli|IN|Jayashankar Bhupalapally, Telangana|18.46|79.60|154|0
+Venkataraopalli|IN|Spsr Nellore, Andhra Pradesh|14.63|79.64|154|0
+Venkatarayanadoddi|IN|Ramanagara, Karnataka|12.54|77.33|154|0
+Venkatarayapuram|IN|Tirunelveli, Tamil Nadu|8.45|77.84|154|0
+Venkatareddipalli|IN|Anantapur, Andhra Pradesh|14.81|78.01|154|0
+Venkatareddypalle|IN|Prakasam, Andhra Pradesh|16.14|79.39|154|0
+Venkatasamudram|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Venkatasamudram|IN|Tirupathur, Tamil Nadu|12.80|78.69|154|0
+Venkatasamudram|IN|Dharmapuri, Tamil Nadu|11.91|78.37|154|0
+Venkatasettipalli|IN|Y.S.R., Andhra Pradesh|14.66|79.04|154|0
+Venkatasrikottai|IN|Dindigul, Tamil Nadu|10.16|77.79|154|0
+Venkatayapalem|IN|Khammam, Telangana|17.24|80.22|154|0
+Venkatayapalem|IN|Palnadu, Andhra Pradesh|16.64|80.04|154|0
+Venkatayapalem|IN|Konaseema, Andhra Pradesh|16.78|82.06|154|0
+Venkatayapalem|IN|West Godavari, Andhra Pradesh|17.07|81.62|154|0
+Venkatenahalli|IN|Dharmapuri, Tamil Nadu|12.12|78.20|154|0
+Venkatesapuram|IN|Tiruchirappalli, Tamil Nadu|11.15|78.58|154|0
+Venkatesapuram|IN|Krishnagiri, Tamil Nadu|12.76|77.86|154|0
+Venkateshwarlapalli|IN|Warangal, Telangana|18.25|79.59|154|0
+Venkatesupalem|IN|Spsr Nellore, Andhra Pradesh|14.95|80.00|154|0
+Venkate swara Nagar|IN|Nalgonda, Telangana|16.97|78.73|154|0
+Venkateswara Puram|IN|Y.S.R., Andhra Pradesh|14.41|78.98|154|0
+Venkateswarapuram|IN|Prakasam, Andhra Pradesh|15.42|79.65|154|0
+Venkateswarapuram|IN|Tenkasi, Tamil Nadu|8.86|77.47|154|0
+Venkateswarapuram|IN|Tuticorin, Tamil Nadu|9.15|77.70|154|0
+Venkatgiri|IN|Koppal, Karnataka|15.46|76.45|154|0
+Venkatipete|IN|Hassan, Karnataka|13.06|75.84|154|0
+Venkatpallam|IN|Malkangiri, Odisha|18.23|82.06|154|0
+Venkatpuram|IN|Yadadri Bhuvanagiri, Telangana|17.64|78.87|154|0
+Venkatramannagudem|IN|West Godavari, Andhra Pradesh|16.88|81.45|154|0
+Venkatramapuram|IN|Suryapet, Telangana|17.03|79.96|154|0
+Venkatramapuram|IN|West Godavari, Andhra Pradesh|16.66|81.75|154|0
+Venkatraopalli|IN|Peddapalli, Telangana|18.53|79.24|154|0
+Venkatraopet|IN|Mancherial, Telangana|18.88|79.20|154|0
+Venkatraopet|IN|Rajanna Sircilla, Telangana|18.43|78.97|154|0
+Venkatraopet|IN|Bhadradri Kothagudem, Telangana|18.09|80.72|154|0
+Venkatreddypally|IN|Mahabubnagar, Telangana|16.87|77.90|154|0
+Venkatropet|IN|Jagitial, Telangana|18.82|78.60|154|0
+Venkatropet|IN|Jagitial, Telangana|18.81|78.75|154|0
+Venkayakalva|IN|Y.S.R., Andhra Pradesh|14.67|78.11|154|0
+Venkepally|IN|Suryapet, Telangana|17.35|79.64|154|0
+Venkeswaraswamygutta|IN|Jangoan, Telangana|17.91|79.33|154|0
+Venkitapuram|IN|Coimbatore, Tamil Nadu|11.05|77.07|154|0
+Venkittankurichi|IN|Ramanathapuram, Tamil Nadu|9.49|78.59|154|0
+Venkode|IN|Thiruvananthapuram, Kerala|8.59|76.97|154|0
+Venkolla|IN|Kollam, Kerala|8.83|77.02|154|0
+Venkulam|IN|Thiruvananthapuram, Kerala|8.77|76.69|154|0
+Venkupalem|IN|Prakasam, Andhra Pradesh|15.23|79.80|154|0
+Venkupalem|IN|Anakapalli, Andhra Pradesh|17.72|82.97|154|0
+Venkupalle|IN|Y.S.R., Andhra Pradesh|14.86|78.63|154|0
+Venkurinji|IN|Pathanamthitta, Kerala|9.45|76.86|154|0
+Venmanachery|IN|Nagapattinam, Tamil Nadu|10.59|79.75|154|0
+Venmankondan|IN|Ariyalur, Tamil Nadu|11.12|79.24|154|0
+Venmony|IN|Idukki, Kerala|9.98|76.87|154|0
+Vennached|IN|Mahabubnagar, Telangana|16.96|77.77|154|0
+Vennalapalem|IN|Anakapalli, Andhra Pradesh|17.61|83.09|154|0
+Vennamalai|IN|Karur, Tamil Nadu|10.99|78.07|154|0
+Vennamangalam|IN|Thanjavur, Tamil Nadu|10.81|78.97|154|0
+Vennampalli|IN|Peddapalli, Telangana|18.53|79.50|154|0
+Vennampalli|IN|Karimnagar, Telangana|18.24|79.32|154|0
+Vennaram|IN|Mahabubabad, Telangana|17.40|80.11|154|0
+Vennavada|IN|Spsr Nellore, Andhra Pradesh|14.66|79.52|154|0
+Vennavalkudi|IN|Pudukkottai, Tamil Nadu|10.22|78.91|154|0
+Vennavalli|IN|Khammam, Telangana|17.07|80.50|154|0
+Vennavasal|IN|Thiruvarur, Tamil Nadu|10.76|79.49|154|0
+Venne|IN|Visakhapatanam, Andhra Pradesh|18.05|83.26|154|0
+Venneervaikkal|IN|Ramanathapuram, Tamil Nadu|9.37|78.53|154|0
+Vennelb|IN|Nizamabad, Telangana|18.85|78.38|154|0
+Venniar Estate|IN|Theni, Tamil Nadu|9.64|77.35|154|0
+Venniyur|IN|Malappuram, Kerala|11.01|75.95|154|0
+Vennupusalapalli|IN|Anantapur, Andhra Pradesh|15.11|77.60|154|0
+Vennuru|IN|Prakasam, Andhra Pradesh|15.38|79.92|154|0
+Venpakal|IN|Thiruvananthapuram, Kerala|8.53|77.04|154|0
+Venpura|IN|Mahesana, Gujarat|23.58|72.02|154|0
+Venthanpatti|IN|Pudukkottai, Tamil Nadu|10.24|78.52|154|0
+Venture|IN|Kollam, Kerala|9.00|77.11|154|0
+Venturu|IN|Konaseema, Andhra Pradesh|16.80|82.01|154|0
+Venugopalapuram|IN|Suryapet, Telangana|17.11|79.85|154|0
+Venugopalapuram|IN|Srikakulam, Andhra Pradesh|18.61|84.24|154|0
+Venugumatla|IN|Jagitial, Telangana|18.83|79.09|154|0
+Venumbaka|IN|Tirupati, Andhra Pradesh|13.79|80.11|154|0
+Venuthanapalle|IN|Chittoor, Andhra Pradesh|13.39|79.14|154|0
+Veo|IN|East Kameng, Arunachal Pradesh|27.43|93.13|154|0
+Veo|IN|East Kameng, Arunachal Pradesh|27.25|93.09|154|0
+Vepakuntla|IN|Khammam, Telangana|17.31|80.07|154|0
+Vepalagadda|IN|Bhadradri Kothagudem, Telangana|17.64|80.80|154|0
+Vepalagadda|IN|Bhadradri Kothagudem, Telangana|17.50|80.58|154|0
+Vepalaparthy|IN|Anantapur, Andhra Pradesh|14.62|76.76|154|0
+Vepanapalle|IN|Chittoor, Andhra Pradesh|13.16|79.04|154|0
+Vepancheri|IN|Chengalpattu, Tamil Nadu|12.51|79.88|154|0
+Vepanjeri|IN|Chittoor, Andhra Pradesh|13.23|79.18|154|0
+Veparala|IN|Y.S.R., Andhra Pradesh|14.86|78.36|154|0
+Vepinapi|IN|Spsr Nellore, Andhra Pradesh|14.20|79.53|154|0
+Veppadi|IN|Salem, Tamil Nadu|11.40|78.65|154|0
+Veppalai|IN|Vellore, Tamil Nadu|13.05|79.26|154|0
+Veppalnatham|IN|Tirupathur, Tamil Nadu|12.53|78.46|154|0
+Veppalodai|IN|Tuticorin, Tamil Nadu|8.96|78.16|154|0
+Veppambattu|IN|Thiruvallur, Tamil Nadu|13.12|80.00|154|0
+Veppambattu|IN|Tiruvannamalai, Tamil Nadu|12.49|79.44|154|0
+Veppambattu|IN|Vellore, Tamil Nadu|12.81|79.12|154|0
+Veppampatti|IN|Madurai, Tamil Nadu|9.81|77.72|154|0
+Veppampatti|IN|Dharmapuri, Tamil Nadu|12.00|78.53|154|0
+Veppampattiypudur|IN|Namakkal, Tamil Nadu|11.38|78.08|154|0
+Veppampoondi|IN|Salem, Tamil Nadu|11.53|78.77|154|0
+Veppancheri|IN|Thiruvarur, Tamil Nadu|10.48|79.62|154|0
+Veppangulam|IN|Sivaganga, Tamil Nadu|9.95|78.72|154|0
+Veppankulam|IN|Thanjavur, Tamil Nadu|10.47|79.37|154|0
+Veppankulam|IN|Tuticorin, Tamil Nadu|8.89|77.81|154|0
+Veppankuppam|IN|Vellore, Tamil Nadu|12.78|78.88|154|0
+Veppanuthu|IN|Madurai, Tamil Nadu|9.90|77.84|154|0
+Veppilaimuthampatti|IN|Dharmapuri, Tamil Nadu|11.91|78.36|154|0
+Veppilaipatti|IN|Namakkal, Tamil Nadu|11.58|78.35|154|0
+Veppur|IN|Vellore, Tamil Nadu|12.93|78.92|154|0
+Veppurchekkadi|IN|Tiruvannamalai, Tamil Nadu|12.01|78.43|154|0
+Vepur|IN|Mahabubnagar, Telangana|16.84|77.79|154|0
+Vera|IN|Anand, Gujarat|22.40|72.90|154|0
+Veraiyur|IN|Tiruvannamalai, Tamil Nadu|12.09|79.13|154|0
+Verakui|IN|Surat, Gujarat|21.38|73.20|154|0
+Veral|IN|Ratnagiri, Maharashtra|17.73|73.46|154|0
+Veral|IN|Sindhudurg, Maharashtra|16.16|73.54|154|0
+Veratia|IN|Jamnagar, Gujarat|22.37|70.35|154|0
+Veravali Budruk|IN|Ratnagiri, Maharashtra|16.83|73.63|154|0
+Veravali Khurd|IN|Ratnagiri, Maharashtra|16.83|73.63|154|0
+Veraval Moti|IN|Jamnagar, Gujarat|22.29|70.06|154|0
+Verdhinenivaripalem|IN|Prakasam, Andhra Pradesh|15.35|79.74|154|0
+Verdiha|IN|Jaunpur, Uttar Pradesh|26.58|82.55|154|0
+Verha|IN|Amravati, Maharashtra|20.98|78.03|154|0
+Veribhavada|IN|Valsad, Gujarat|20.41|73.26|154|0
+Verisinampatti|IN|Karur, Tamil Nadu|10.75|77.88|154|0
+Veriyappur|IN|Dindigul, Tamil Nadu|10.52|77.79|154|0
+Verkilambi|IN|Kanniyakumari, Tamil Nadu|8.30|77.29|154|0
+Verkoli|IN|Palakkad, Kerala|15.59|76.83|154|0
+Verle|IN|Sindhudurg, Maharashtra|16.00|73.95|154|0
+Vernerpur|IN|Hailakandi, Assam|24.56|92.64|154|0
+Veroda|IN|South Goa, Goa|15.53|73.30|154|0
+Veroor|IN|Kottayam, Kerala|9.47|76.54|154|0
+Veruli Kh|IN|Jalgaon, Maharashtra|20.71|75.39|154|0
+Verwara|IN|Sirohi, Rajasthan|24.84|72.98|154|0
+Vesa|IN|Banas Kantha, Gujarat|24.02|72.48|154|0
+Vesania|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Veshvi|IN|Raigad, Maharashtra|18.66|72.89|154|0
+Vetal Bambarde|IN|Sindhudurg, Maharashtra|16.06|73.70|154|0
+Vetale|IN|Pune, Maharashtra|18.95|73.79|154|0
+Vetamamidi|IN|Alluri Sitharama Raju, Andhra Pradesh|17.43|82.00|154|0
+Vetane|IN|Satara, Maharashtra|17.65|74.37|154|0
+Vetarbond|IN|Karimganj, Assam|24.50|92.43|154|0
+Vetazangalapalem|IN|Visakhapatanam, Andhra Pradesh|17.70|82.95|154|0
+Vethajipuram|IN|Tiruvannamalai, Tamil Nadu|12.67|79.28|154|0
+Veti|IN|Palghar, Maharashtra|19.91|72.98|154|0
+Vetore|IN|Sindhudurg, Maharashtra|15.91|73.65|154|0
+Vetoshi|IN|Ratnagiri, Maharashtra|17.09|73.35|154|0
+Vetrayuni Appapuram|IN|Palnadu, Andhra Pradesh|15.92|79.77|154|0
+Vetrilaiyurani|IN|Virudhunagar, Tamil Nadu|9.39|77.82|154|0
+Vettackal|IN|Alappuzha, Kerala|9.73|76.30|154|0
+Vettamangalam|IN|Karur, Tamil Nadu|11.04|77.95|154|0
+Vettambadi|IN|Namakkal, Tamil Nadu|11.23|78.20|154|0
+Vettampara|IN|Ernakulam, Kerala|10.15|76.64|154|0
+Vettangudi|IN|Mayiladuthurai, Tamil Nadu|11.27|79.80|154|0
+Vettanur|IN|Pudukkottai, Tamil Nadu|10.10|79.13|154|0
+Vettapattu|IN|Tirupathur, Tamil Nadu|12.57|78.52|154|0
+Vettathur|IN|Malappuram, Kerala|11.01|76.30|154|0
+Vettayankinar|IN|Erode, Tamil Nadu|11.32|77.46|154|0
+Vettiarvettu|IN|Ariyalur, Tamil Nadu|11.25|79.43|154|0
+Vettickal|IN|Ernakulam, Kerala|9.90|76.42|154|0
+Vetticode|IN|Alappuzha, Kerala|9.17|76.58|154|0
+Vettikadu|IN|Thanjavur, Tamil Nadu|10.55|79.21|154|0
+Vettilappara|IN|Malappuram, Kerala|11.27|76.09|154|0
+Vettilappara|IN|Thrissur, Kerala|10.30|76.63|154|0
+Vettiperumalagaram|IN|Kallakurichi, Tamil Nadu|11.66|78.88|154|0
+Vettithitta|IN|Kollam, Kerala|9.05|76.92|154|0
+Vettiyantholuvam|IN|Tiruvannamalai, Tamil Nadu|12.73|79.61|154|0
+Vettiyar|IN|Alappuzha, Kerala|9.23|76.61|154|0
+Vettiyara|IN|Thiruvananthapuram, Kerala|8.80|76.78|154|0
+Vettiyur|IN|Ariyalur, Tamil Nadu|11.01|79.04|154|0
+Vettom|IN|Malappuram, Kerala|10.88|75.91|154|0
+Vettompallippuram|IN|Malappuram, Kerala|10.85|76.27|154|0
+Vettoor|IN|Thiruvananthapuram, Kerala|8.72|76.73|154|0
+Vettukulam|IN|Ramanathapuram, Tamil Nadu|9.65|78.90|154|0
+Vettur Kumbazha|IN|Pathanamthitta, Kerala|9.26|76.83|154|0
+Vettuvakottai|IN|Thanjavur, Tamil Nadu|10.47|79.19|154|0
+Vettuvanam|IN|Vellore, Tamil Nadu|12.90|78.92|154|0
+Vettuvapalayam|IN|Tiruppur, Tamil Nadu|11.22|77.23|154|0
+Vetukuru|IN|Alluri Sitharama Raju, Andhra Pradesh|17.60|81.74|154|0
+Veur|IN|Palghar, Maharashtra|19.70|72.78|154|0
+Vevji|IN|Palghar, Maharashtra|20.14|72.80|154|0
+Vhaspet|IN|Sangli, Maharashtra|17.27|75.60|154|0
+Vhel|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Vibhalapuram|IN|Suryapet, Telangana|17.20|79.86|154|0
+Vibhapar|IN|Jamnagar, Gujarat|22.48|70.09|154|0
+Vibhapar|IN|Kachchh, Gujarat|23.22|69.38|154|0
+Vibharintapadu|IN|NTR, Andhra Pradesh|16.64|80.19|154|0
+Vibhuthalli|IN|Vijayapura, Karnataka|17.10|76.17|154|0
+Vibhutwadi|IN|Sangli, Maharashtra|17.42|74.94|154|0
+Vicharpur Nawagaon|IN|Rajnandgaon, Chhattisgarh|21.40|80.79|154|0
+Vichchur|IN|Pudukkottai, Tamil Nadu|10.50|79.07|154|0
+Vichhavad|IN|Junagadh, Gujarat|21.45|70.74|154|0
+Vichitra Nagar|IN|Kheri, Uttar Pradesh|28.55|80.44|154|0
+Vichoda Bu|IN|Chandrapur, Maharashtra|20.00|79.25|154|0
+Vichoor|IN|Thiruvallur, Tamil Nadu|13.20|80.22|154|0
+Vichori|IN|Amravati, Maharashtra|21.19|77.86|154|0
+Victoria Mission|IN|Pashchim Champaran, Bihar|26.65|84.53|154|0
+Victoriyaganj|IN|Hardoi, Uttar Pradesh|27.27|80.30|154|0
+Vida|IN|Beed, Maharashtra|18.82|75.93|154|0
+Vidaiyur|IN|Thiruvallur, Tamil Nadu|13.14|79.91|154|0
+Vidaj|IN|Mahesana, Gujarat|23.25|72.30|154|0
+Vidani|IN|Satara, Maharashtra|17.98|74.41|154|0
+Vidathakulam|IN|Madurai, Tamil Nadu|9.81|78.03|154|0
+Vidayalkaruppur|IN|Thiruvarur, Tamil Nadu|10.87|79.45|154|0
+Vidh|IN|Kachchh, Gujarat|22.97|69.08|154|0
+Vidhani|IN|Jaipur, Rajasthan|26.77|75.88|154|0
+Vidhyapeeth|IN|Rudra Prayag, Uttarakhand|30.58|79.15|154|0
+Vidhyawari|IN|Pali, Rajasthan|25.27|73.57|154|0
+Vidi|IN|Kachchh, Gujarat|23.08|69.99|154|0
+Vidul|IN|Yavatmal, Maharashtra|19.60|77.69|154|0
+Vidurashwatha|IN|Chikkaballapura, Karnataka|13.67|77.50|154|0
+Vidur Kuti|IN|Bijnor, Uttar Pradesh|29.29|78.11|154|0
+Vidyanagar|IN|Eluru, Andhra Pradesh|16.76|81.11|154|0
+Vidyanagara|IN|Bengaluru Urban, Karnataka|13.16|77.66|154|0
+Vidyapeeth|IN|Hanumangarh, Rajasthan|29.64|74.28|154|0
+Vidyapith|IN|Deoghar, Jharkhand|24.55|86.82|154|0
+Vidyaranyapura|IN|Chikkamagaluru, Karnataka|13.42|75.25|154|0
+Vidyaranyapuri|IN|Karimnagar, Telangana|18.42|79.14|154|0
+Vidyashram|IN|Jalpaiguri, West Bengal|26.56|89.01|154|0
+Vignasanthe|IN|Tumakuru, Karnataka|13.17|76.56|154|0
+Vigodi|IN|Kachchh, Gujarat|23.50|69.09|154|0
+Vihal|IN|Solapur, Maharashtra|18.39|75.06|154|0
+Vihan|IN|Surat, Gujarat|21.21|73.07|154|0
+Vihapur|IN|Sangli, Maharashtra|17.29|74.33|154|0
+Vihar|IN|Gandhinagar, Gujarat|23.55|72.65|154|0
+Vihe|IN|Satara, Maharashtra|17.34|74.06|154|0
+Vihe Vasahat|IN|Satara, Maharashtra|17.34|74.06|154|0
+Vihigaon|IN|Thane, Maharashtra|19.65|73.47|154|0
+Vihigaon|IN|Buldhana, Maharashtra|20.52|76.06|154|0
+Vihigaon|IN|Amravati, Maharashtra|21.11|77.33|154|0
+Vihirgaon|IN|Nagpur, Maharashtra|21.08|79.16|154|0
+Vihirgaon|IN|Gadchiroli, Maharashtra|20.38|79.43|154|0
+Vihirgaon|IN|Gondia, Maharashtra|21.36|79.90|154|0
+Vihirgaon|IN|Chandrapur, Maharashtra|19.68|79.67|154|0
+Vihirgaon|IN|Chandrapur, Maharashtra|19.73|79.45|154|0
+Vihirgaon Bardya|IN|Gondia, Maharashtra|21.36|79.90|154|0
+Vihirgoan|IN|Gadchiroli, Maharashtra|20.06|80.18|154|0
+Vihokhu|IN|Dimapur, Nagaland|25.87|93.87|154|0
+Vihoor|IN|Raigad, Maharashtra|18.36|72.93|154|0
+Vijaeepur|IN|Fatehpur, Uttar Pradesh|25.92|80.81|154|0
+Vijai|IN|Madhubani, Bihar|26.45|85.91|154|0
+Vijaikaf|IN|Kushi Nagar, Uttar Pradesh|26.74|83.74|154|0
+Vijaliya|IN|Surendranagar, Gujarat|22.65|71.17|154|0
+Vijapasar|IN|Kachchh, Gujarat|23.34|70.44|154|0
+Vijapur|IN|Junagadh, Gujarat|21.45|70.47|154|0
+Vijapurda|IN|Mahesana, Gujarat|23.60|72.16|154|0
+Vijaya Achampadu|IN|Tirunelveli, Tamil Nadu|8.41|77.83|154|0
+Vijayagiri|IN|Kannur, Kerala|12.20|75.51|154|0
+Vijayakarisalkulam|IN|Virudhunagar, Tamil Nadu|9.35|77.79|154|0
+Vijayamanagaram|IN|Cuddalore, Tamil Nadu|11.59|79.31|154|0
+Vijayapar|IN|Kachchh, Gujarat|23.61|70.45|154|0
+Vijayapathi|IN|Tirunelveli, Tamil Nadu|8.22|77.74|154|0
+Vijayapura|IN|Alwar, Rajasthan|27.48|76.30|154|0
+Vijayapuram|IN|Chittoor, Andhra Pradesh|13.27|79.70|154|0
+Vijayapuri|IN|Tuticorin, Tamil Nadu|9.13|77.90|154|0
+Vijayaraghava Mudaliar Chatram|IN|Tirunelveli, Tamil Nadu|8.70|77.77|154|0
+Vijaya Raghavapuram|IN|Suryapet, Telangana|17.06|79.81|154|0
+Vijayaraghavapuram|IN|Thrissur, Kerala|10.29|76.32|154|0
+Vijayaramapuram|IN|Vizianagaram, Andhra Pradesh|18.51|83.52|154|0
+Vijayaramapuram|IN|Tuticorin, Tamil Nadu|8.43|77.92|154|0
+Vijayaramarajupeta|IN|Anakapalli, Andhra Pradesh|17.85|82.88|154|0
+Vijayarayudupalem|IN|Kakinada, Andhra Pradesh|16.83|82.12|154|0
+Vijayeepur|IN|Jaunpur, Uttar Pradesh|26.58|82.47|154|0
+Vijayganj Mandi|IN|Dewas, Madhya Pradesh|22.96|76.05|154|0
+Vijaygaram|IN|Betul, Madhya Pradesh|21.68|77.74|154|0
+Vijay Garh|IN|Jhansi, Uttar Pradesh|25.25|79.06|154|0
+Vijaygarh|IN|Bundi, Rajasthan|26.22|74.10|154|0
+Vijaygiri|IN|Ranchi, Jharkhand|22.96|85.83|154|0
+Vijaygopal|IN|Wardha, Maharashtra|20.62|78.34|154|0
+Vijayhat|IN|Banka, Bihar|24.03|86.30|154|0
+Vijaylaxmi Nagar|IN|Bhadradri Kothagudem, Telangana|17.61|80.31|154|0
+Vijay Nagar|IN|Balrampur, Uttar Pradesh|27.44|82.59|154|0
+Vijaynagar|IN|Raigarh, Chhattisgarh|22.69|83.36|154|0
+Vijaynagar|IN|Balrampur, Chhattisgarh|23.78|83.55|154|0
+Vijaynagar|IN|Belagavi, Karnataka|16.32|74.74|154|0
+Vijay Nagliya|IN|Bulandshahr, Uttar Pradesh|28.15|78.35|154|0
+Vijaypur|IN|Kangra, Himachal Pradesh|31.90|76.61|154|0
+Vijaypur|IN|Guna, Madhya Pradesh|24.49|77.17|154|0
+Vijaypura|IN|Etawah, Uttar Pradesh|26.81|78.90|154|0
+Vijaypura|IN|Karauli, Rajasthan|26.84|77.10|154|0
+Vijaypura|IN|Sikar, Rajasthan|27.46|75.56|154|0
+Vijaypura|IN|Patna, Bihar|25.60|85.13|154|0
+Vijaypur Sisawan|IN|Shravasti, Uttar Pradesh|27.54|81.82|154|0
+Vijjeswaram|IN|West Godavari, Andhra Pradesh|16.91|81.70|154|0
+Vijlasan|IN|Banas Kantha, Gujarat|24.06|72.89|154|0
+Vijli|IN|Chhotaudepur, Gujarat|15.59|74.06|154|0
+Vijoynagar|IN|Changlang, Arunachal Pradesh|27.14|95.74|154|0
+Vijoypur|IN|Changlang, Arunachal Pradesh|27.51|95.98|154|0
+Vijra Pura|IN|Mau, Uttar Pradesh|26.18|82.91|154|0
+Vikaliya|IN|Botad, Gujarat|21.71|71.61|154|0
+Vikarampur|IN|Chhatarpur, Madhya Pradesh|24.45|80.48|154|0
+Vikaspalli|IN|Gadchiroli, Maharashtra|19.78|80.17|154|0
+Vikhale|IN|Satara, Maharashtra|17.46|74.62|154|0
+Vikhale|IN|Satara, Maharashtra|17.87|74.19|154|0
+Vikharan|IN|Jalgaon, Maharashtra|20.93|75.36|154|0
+Vikharan|IN|Nandurbar, Maharashtra|21.45|74.36|154|0
+Vikharni|IN|Nashik, Maharashtra|20.03|74.43|154|0
+Vikhran|IN|Dhule, Maharashtra|21.29|74.62|154|0
+Vikkirallapeta|IN|Prakasam, Andhra Pradesh|15.29|79.92|154|0
+Vikkirapandiyam|IN|Thiruvarur, Tamil Nadu|10.89|79.53|154|0
+Vikramam|IN|Thanjavur, Tamil Nadu|10.47|79.42|154|0
+Vikramangalam|IN|Madurai, Tamil Nadu|10.01|77.92|154|0
+Vikram Baug|IN|Raigad, Maharashtra|18.55|72.93|154|0
+Vikramgarh|IN|Ratlam, Madhya Pradesh|23.76|75.55|154|0
+Vikrampur|IN|Agra, Uttar Pradesh|26.91|78.61|154|0
+Vikrampur|IN|Ashoknagar, Madhya Pradesh|24.66|78.16|154|0
+Vikrampur|IN|Dindori, Madhya Pradesh|23.23|81.50|154|0
+Vikrampur|IN|Rajnandgaon, Chhattisgarh|21.49|80.90|154|0
+Vikrampuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.81|83.45|154|0
+Vikrapandiyam|IN|Thiruvarur, Tamil Nadu|10.87|79.58|154|0
+Vikravandi RS|IN|Villupuram, Tamil Nadu|12.05|79.54|154|0
+Vilacheri|IN|Madurai, Tamil Nadu|9.89|78.06|154|0
+Vilad|IN|Ahmednagar, Maharashtra|19.15|74.71|154|0
+Vilagam|IN|Cuddalore, Tamil Nadu|11.38|79.58|154|0
+Vilagam|IN|Thiruvarur, Tamil Nadu|10.58|79.51|154|0
+Vilakethi|IN|Erode, Tamil Nadu|11.14|77.77|154|0
+Vilakkode|IN|Kannur, Kerala|11.97|75.70|154|0
+Vilakkottur|IN|Kannur, Kerala|11.76|75.65|154|0
+Vilakkupara|IN|Kollam, Kerala|8.96|76.99|154|0
+Vilakkur|IN|Kallakurichi, Tamil Nadu|11.72|79.08|154|0
+Vilakkuvattom|IN|Kollam, Kerala|9.03|76.94|154|0
+Vilakudy|IN|Kollam, Kerala|9.03|76.87|154|0
+Vilam|IN|Chandrapur, Maharashtra|20.63|79.73|154|0
+Vilamal|IN|Thiruvarur, Tamil Nadu|10.78|79.61|154|0
+Vilambar|IN|Kallakurichi, Tamil Nadu|11.70|78.98|154|0
+Vilambur|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Vilampatti|IN|Virudhunagar, Tamil Nadu|9.43|77.75|154|0
+Vilandai|IN|Kallakurichi, Tamil Nadu|11.97|79.15|154|0
+Vilangad|IN|Kozhikode, Kerala|11.77|75.76|154|0
+Vilangadupakkam|IN|Thiruvallur, Tamil Nadu|13.19|80.19|154|0
+Vilangamudi|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Vilanganur|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Vilangattur|IN|Sivaganga, Tamil Nadu|9.84|78.82|154|0
+Vilangu|IN|Ernakulam, Kerala|10.06|76.42|154|0
+Vilangudi|IN|Thanjavur, Tamil Nadu|10.92|79.10|154|0
+Vilangudi|IN|Ariyalur, Tamil Nadu|11.12|79.20|154|0
+Vilangulathur|IN|Ramanathapuram, Tamil Nadu|9.39|78.53|154|0
+Vilankulam|IN|Thanjavur, Tamil Nadu|10.20|79.23|154|0
+Vilankurichi|IN|Coimbatore, Tamil Nadu|10.98|76.79|154|0
+Vilanthara Jn|IN|Kollam, Kerala|9.03|76.63|154|0
+Vilanthida Samudram|IN|Mayiladuthurai, Tamil Nadu|11.25|79.73|154|0
+Vilanur|IN|Pudukkottai, Tamil Nadu|10.03|79.08|154|0
+Vilapakkam|IN|Tiruvannamalai, Tamil Nadu|12.19|79.41|154|0
+Vilapatti|IN|Pudukkottai, Tamil Nadu|10.56|78.71|154|0
+Vilappilsala|IN|Thiruvananthapuram, Kerala|8.52|77.03|154|0
+Vilar|IN|Thanjavur, Tamil Nadu|10.73|79.16|154|0
+Vilarasampatti|IN|Erode, Tamil Nadu|11.34|77.67|154|0
+Vilaripalayam|IN|Salem, Tamil Nadu|11.60|78.41|154|0
+Vilasagar|IN|Karimnagar, Telangana|18.38|79.51|154|0
+Vilasagar|IN|Jayashankar Bhupalapally, Telangana|18.64|79.85|154|0
+Vilasagar|IN|Rajanna Sircilla, Telangana|18.47|78.97|154|0
+Vilaspur Satara|IN|Satara, Maharashtra|17.67|74.02|154|0
+Vilathupatti|IN|Pudukkottai, Tamil Nadu|10.44|78.72|154|0
+Vilathur|IN|Thiruvarur, Tamil Nadu|10.85|79.34|154|0
+Vilathur|IN|Ramanathapuram, Tamil Nadu|9.52|78.54|154|0
+Vilathur|IN|Palakkad, Kerala|15.59|75.92|154|0
+Vilavade|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Vilavoorkonam|IN|Kollam, Kerala|8.84|76.77|154|0
+Vilayannur|IN|Palakkad, Kerala|15.59|76.50|154|0
+Vilayat|IN|Bharuch, Gujarat|21.77|72.88|154|0
+Vilayat Kalan|IN|Katni, Madhya Pradesh|23.71|80.67|154|0
+Vilayil|IN|Malappuram, Kerala|11.21|76.00|154|0
+Vilayodi|IN|Palakkad, Kerala|15.59|76.71|154|0
+Vilayur West|IN|Palakkad, Kerala|15.59|76.08|154|0
+Vile|IN|Raigad, Maharashtra|18.38|73.34|154|0
+Vilegaon|IN|Washim, Maharashtra|20.59|77.47|154|0
+Vilholi|IN|Nashik, Maharashtra|19.92|73.71|154|0
+Viligram|IN|Puri, Odisha|20.08|86.04|154|0
+Vilkos|IN|Palghar, Maharashtra|19.64|73.11|154|0
+Villa Baijju|IN|Gurdaspur, Punjab|31.66|75.34|154|0
+Village Tugalkabad|IN|South, Delhi|28.51|77.26|154|0
+Villgam|IN|Kupwara, Jammu and Kashmir|34.47|74.14|154|0
+Villiambakkam|IN|Chengalpattu, Tamil Nadu|12.75|79.93|154|0
+Villipalayam|IN|Namakkal, Tamil Nadu|11.20|78.03|154|0
+Villipathiri|IN|Virudhunagar, Tamil Nadu|9.59|77.99|154|0
+Villiseri|IN|Tuticorin, Tamil Nadu|9.04|77.78|154|0
+Villiyanallur|IN|Cuddalore, Tamil Nadu|11.47|79.73|154|0
+Villiyanallur|IN|Mayiladuthurai, Tamil Nadu|11.17|79.63|154|0
+Villiyanallur|IN|Mayiladuthurai, Tamil Nadu|11.09|79.56|154|0
+Villumala|IN|Kollam, Kerala|8.91|77.07|154|0
+Villupanur|IN|Virudhunagar, Tamil Nadu|9.53|77.71|154|0
+Vilochavarm|IN|Peddapalli, Telangana|18.68|79.65|154|0
+Viloda|IN|Chandrapur, Maharashtra|20.26|79.25|154|0
+Vilpatti|IN|Dindigul, Tamil Nadu|10.27|77.50|154|0
+Viltigarh|IN|Firozabad, Uttar Pradesh|24.22|79.24|154|0
+Viludonpalayam|IN|Vellore, Tamil Nadu|13.05|78.91|154|0
+Vilukkam|IN|Villupuram, Tamil Nadu|12.26|79.55|154|0
+Vilundamavadi|IN|Nagapattinam, Tamil Nadu|10.59|79.83|154|0
+Vilvade|IN|Sindhudurg, Maharashtra|15.86|73.86|154|0
+Vilwandi|IN|Nashik, Maharashtra|19.74|73.55|154|0
+Vilye|IN|Ratnagiri, Maharashtra|16.66|73.52|154|0
+Vimacoundanpalayam|IN|Pondicherry, Puducherry|11.94|79.80|154|0
+Vimalagiri|IN|Idukki, Kerala|9.89|76.98|154|0
+Vimalanagar|IN|Wayanad, Kerala|11.81|75.96|154|0
+Vina|IN|Kheda, Gujarat|22.54|72.60|154|0
+Vinagadapa|IN|NTR, Andhra Pradesh|16.95|80.57|154|0
+Vinayakapuram|IN|Bhadradri Kothagudem, Telangana|17.24|81.13|154|0
+Vinayakpur|IN|Mainpuri, Uttar Pradesh|27.45|78.46|154|0
+Vinayakpur|IN|Durg, Chhattisgarh|21.05|81.26|154|0
+Vinchhan|IN|Ahmadabad, Gujarat|23.07|72.20|154|0
+Vinchhivadi|IN|Banas Kantha, Gujarat|24.59|71.94|154|0
+Vinchhiya|IN|Ahmadabad, Gujarat|22.93|72.29|154|0
+Vinchur|IN|Solapur, Maharashtra|17.52|75.72|154|0
+Vinchur|IN|Dhule, Maharashtra|20.72|74.86|154|0
+Vinchuri dalvi|IN|Nashik, Maharashtra|19.85|73.86|154|0
+Vindhyavasi|IN|Vizianagaram, Andhra Pradesh|18.37|83.34|154|0
+Vindur|IN|Tirupati, Andhra Pradesh|14.16|79.83|154|0
+Vinjamur|IN|Mahabubnagar, Telangana|16.77|77.71|154|0
+Vinjanampadu|IN|Guntur, Andhra Pradesh|16.31|80.44|154|0
+Vinjanampadu|IN|Bapatla, Andhra Pradesh|16.03|80.19|154|0
+Vinjapalli|IN|Siddipet, Telangana|18.20|79.09|154|0
+Vinjapur|IN|Ranga Reddy, Telangana|17.30|78.59|154|0
+Vinjaram|IN|Eluru, Andhra Pradesh|16.52|81.21|154|0
+Vinjaram|IN|Eluru, Andhra Pradesh|17.53|81.17|154|0
+Vinjhan|IN|Kachchh, Gujarat|23.10|69.02|154|0
+Vinnakota|IN|Krishna, Andhra Pradesh|16.37|81.09|154|0
+Vinnamala|IN|Spsr Nellore, Andhra Pradesh|14.17|79.85|154|0
+Vinnamangalam|IN|Tirupathur, Tamil Nadu|12.74|78.69|154|0
+Vinnamangalamarni|IN|Tiruvannamalai, Tamil Nadu|12.73|79.61|154|0
+Vinnapalli|IN|Erode, Tamil Nadu|11.42|77.19|154|0
+Vinnavadi|IN|Tiruvannamalai, Tamil Nadu|12.69|79.52|154|0
+Vinoa Puri|IN|Azamgarh, Uttar Pradesh|26.18|82.91|154|0
+Vinobaniketan|IN|Thiruvananthapuram, Kerala|8.63|77.08|154|0
+Vinobapuri|IN|Rudra Prayag, Uttarakhand|30.41|79.09|154|0
+Vinobha Nagar|IN|Bhadradri Kothagudem, Telangana|17.38|80.47|154|0
+Vinod Khurd|IN|Kota, Rajasthan|24.97|76.25|154|0
+Vinodpur|IN|Mainpuri, Uttar Pradesh|24.16|79.15|154|0
+Vintoz|IN|Panch Mahals, Gujarat|22.41|73.46|154|0
+Vintoz|IN|Vadodara, Gujarat|15.59|73.36|154|0
+Vinzalpar|IN|Devbhumi Dwarka, Gujarat|22.15|69.60|154|0
+Vinzivad|IN|Rajkot, Gujarat|21.78|70.93|154|0
+Vinzol|IN|Ahmadabad, Gujarat|22.95|72.64|154|0
+Vinzol|IN|Kheda, Gujarat|22.73|73.11|154|0
+Vinzuvada|IN|Ahmadabad, Gujarat|23.07|72.27|154|0
+Viparpur|IN|Dholpur, Rajasthan|26.79|77.88|154|0
+Viphoma|IN|Kohima, Nagaland|25.82|93.99|154|0
+Vippalamadaka|IN|Khammam, Telangana|17.19|80.36|154|0
+Vippalapadu|IN|Eluru, Andhra Pradesh|17.03|81.32|154|0
+Vipparla|IN|Palnadu, Andhra Pradesh|16.55|80.18|154|0
+Vipparla|IN|Palnadu, Andhra Pradesh|16.30|79.94|154|0
+Vipparlapalle|IN|Palnadu, Andhra Pradesh|16.19|79.96|154|0
+Vira|IN|Kachchh, Gujarat|22.94|69.99|154|0
+Virahampuri|IN|Kasganj, Uttar Pradesh|27.83|78.73|154|0
+Virai|IN|Chandrapur, Maharashtra|20.00|79.72|154|0
+Virakkan|IN|Thanjavur, Tamil Nadu|11.08|79.44|154|0
+Virakset|IN|Valsad, Gujarat|20.25|73.40|154|0
+Virali|IN|Satara, Maharashtra|17.50|74.70|154|0
+Viralimayanpatti|IN|Dindigul, Tamil Nadu|10.08|77.80|154|0
+Viralipatti|IN|Dindigul, Tamil Nadu|10.11|77.73|154|0
+Viralipatti|IN|Dindigul, Tamil Nadu|10.44|77.99|154|0
+Viralipattipudur|IN|Perambalur, Tamil Nadu|11.13|78.73|154|0
+Viraliyur|IN|Coimbatore, Tamil Nadu|11.00|76.78|154|0
+Viralur|IN|Tiruvannamalai, Tamil Nadu|12.19|79.41|154|0
+Viralur|IN|Pudukkottai, Tamil Nadu|10.60|78.60|154|0
+Viramalai|IN|Krishnagiri, Tamil Nadu|12.34|78.33|154|0
+Viramanickam|IN|Tuticorin, Tamil Nadu|8.58|78.05|154|0
+Viramdad|IN|Devbhumi Dwarka, Gujarat|22.17|69.55|154|0
+Virampur|IN|Banas Kantha, Gujarat|24.31|72.77|154|0
+Viramur|IN|Villupuram, Tamil Nadu|12.02|79.42|154|0
+Viranam|IN|Villupuram, Tamil Nadu|11.83|79.65|154|0
+Viranamur|IN|Villupuram, Tamil Nadu|12.33|79.52|154|0
+Virane|IN|Nashik, Maharashtra|20.55|74.53|154|0
+Virani Gadh|IN|Kachchh, Gujarat|23.12|69.37|154|0
+Virani Nani|IN|Kachchh, Gujarat|23.60|68.89|154|0
+Viraniya|IN|Mahisagar, Gujarat|23.07|73.60|154|0
+Virat|IN|Dungarpur, Rajasthan|23.68|73.89|154|0
+Virathan Budruk|IN|Palghar, Maharashtra|19.55|72.79|154|0
+Virathi|IN|Sonbhadra, Uttar Pradesh|24.65|83.16|154|0
+Virattipathu|IN|Madurai, Tamil Nadu|9.93|78.08|154|0
+Viravada|IN|Sabar Kantha, Gujarat|23.61|73.04|154|0
+Viravada|IN|Kakinada, Andhra Pradesh|17.10|82.19|154|0
+Viraval|IN|Navsari, Gujarat|20.96|72.93|154|0
+Virayankottai|IN|Thanjavur, Tamil Nadu|10.26|79.25|154|0
+Virdel|IN|Dhule, Maharashtra|21.32|74.70|154|0
+Virdi|IN|Junagadh, Gujarat|21.18|70.39|154|0
+Virdi|IN|Amreli, Gujarat|21.36|71.55|154|0
+Virdi|IN|Ahmadabad, Gujarat|22.63|72.50|154|0
+Virgaon|IN|Ahmednagar, Maharashtra|19.62|74.06|154|0
+Virgaon|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Viricode|IN|Kanniyakumari, Tamil Nadu|8.22|77.32|154|0
+Viring|IN|Tarn Taran, Punjab|31.44|75.07|154|0
+Viriyur|IN|Kallakurichi, Tamil Nadu|11.89|78.96|154|0
+Virjai|IN|Vadodara, Gujarat|15.59|73.32|154|0
+Virjoli|IN|Raigad, Maharashtra|18.34|73.08|154|0
+Virkhandi|IN|Nagpur, Maharashtra|20.79|79.48|154|0
+Virk Kalan|IN|Bathinda, Punjab|30.25|74.76|154|0
+Virk Khurd|IN|Bathinda, Punjab|30.24|74.74|154|0
+Virkudi|IN|Nagapattinam, Tamil Nadu|10.82|79.65|154|0
+Virmade|IN|Satara, Maharashtra|17.81|73.97|154|0
+Virol|IN|Anand, Gujarat|22.54|72.72|154|0
+Virol|IN|Anand, Gujarat|22.51|72.74|154|0
+Virol|IN|Dohad, Gujarat|22.64|73.85|154|0
+Virondha|IN|Dholpur, Rajasthan|26.78|77.93|154|0
+Virparda|IN|Morbi, Gujarat|22.92|70.58|154|0
+Virpar M|IN|Morbi, Gujarat|23.08|70.40|154|0
+Virpor|IN|Tapi, Gujarat|20.97|73.31|154|0
+Virpore|IN|Narmada, Gujarat|21.86|73.46|154|0
+Virpur|IN|Junagadh, Gujarat|21.42|70.62|154|0
+Virpur|IN|Gir Somnath, Gujarat|21.07|70.55|154|0
+Virpur|IN|Amreli, Gujarat|21.76|71.39|154|0
+Virpur|IN|Amreli, Gujarat|21.25|71.24|154|0
+Virpur|IN|Chhotaudepur, Gujarat|15.59|73.48|154|0
+Virpur|IN|Surat, Gujarat|21.31|73.02|154|0
+Virpur|IN|Tapi, Gujarat|21.12|73.40|154|0
+Vir R.S|IN|Chandrapur, Maharashtra|19.82|79.62|154|0
+Virsani|IN|Nanded, Maharashtra|19.43|77.73|154|0
+Virshet|IN|Nashik, Maharashtra|20.59|73.81|154|0
+Virshi|IN|Bhandara, Maharashtra|21.11|80.04|154|0
+Virshi|IN|Amravati, Maharashtra|21.03|77.61|154|0
+Virsinghpur|IN|Kanpur Nagar, Uttar Pradesh|26.23|80.30|154|0
+Virsinghpur|IN|Kheri, Uttar Pradesh|27.89|81.21|154|0
+Virsoda|IN|Mahesana, Gujarat|23.44|72.19|154|0
+Virta|IN|Mahesana, Gujarat|23.70|72.30|154|0
+Virubhotlapalli|IN|Spsr Nellore, Andhra Pradesh|14.44|79.39|154|0
+Viruda|IN|Cuttack, Odisha|20.52|85.53|154|0
+Virudasampatti|IN|Salem, Tamil Nadu|11.80|77.90|154|0
+Virugavur|IN|Kallakurichi, Tamil Nadu|11.69|79.05|154|0
+Virul|IN|Wardha, Maharashtra|20.72|78.37|154|0
+Virul Ronghe|IN|Amravati, Maharashtra|20.84|78.08|154|0
+Virumandampalayam|IN|Tiruppur, Tamil Nadu|11.21|77.42|154|0
+Viruna|IN|Banas Kantha, Gujarat|24.44|72.22|154|0
+Virupakshi|IN|Kolar, Karnataka|13.14|78.37|154|0
+Virupakshi|IN|Cuddalore, Tamil Nadu|11.57|79.62|154|0
+Virupakshipura|IN|Ramanagara, Karnataka|12.58|77.23|154|0
+Virupapalli|IN|Anantapur, Andhra Pradesh|14.55|77.03|154|0
+Virupapur|IN|Raichur, Karnataka|15.77|76.94|154|0
+Virupasamudra|IN|Tumakuru, Karnataka|14.01|77.10|154|0
+Virupatchi|IN|Dindigul, Tamil Nadu|10.47|77.70|154|0
+Viruppasandiram|IN|Krishnagiri, Tamil Nadu|12.72|78.17|154|0
+Virur Gadegaon|IN|Chandrapur, Maharashtra|19.86|79.13|154|0
+Viruthalaipatti|IN|Dindigul, Tamil Nadu|10.58|77.94|154|0
+Virvade|IN|Solapur, Maharashtra|17.81|75.64|154|0
+Virvadrka|IN|Morbi, Gujarat|23.06|70.68|154|0
+Virval|IN|Valsad, Gujarat|20.59|73.15|154|0
+Virvav|IN|Morbi, Gujarat|22.56|70.68|154|0
+Visadala|IN|Guntur, Andhra Pradesh|16.36|80.33|154|0
+Visalayankottai|IN|Sivaganga, Tamil Nadu|9.98|78.74|154|0
+Visalur|IN|Thanjavur, Tamil Nadu|10.90|79.41|154|0
+Visaman|IN|Rajkot, Gujarat|22.40|70.44|154|0
+Visanam|IN|Namakkal, Tamil Nadu|11.23|78.13|154|0
+Visanvel|IN|Junagadh, Gujarat|21.03|70.27|154|0
+Visapur|IN|Satara, Maharashtra|17.67|74.36|154|0
+Visapur|IN|Ratnagiri, Maharashtra|17.75|73.19|154|0
+Visapur|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Visapur|IN|Chandrapur, Maharashtra|19.88|79.33|154|0
+Visatpur|IN|Mahesana, Gujarat|23.26|72.22|154|0
+Visavada|IN|Porbandar, Gujarat|21.77|69.45|154|0
+Visavadi|IN|Surendranagar, Gujarat|23.34|71.73|154|0
+Vishalakshi Ammal Samudram|IN|Tiruchirappalli, Tamil Nadu|11.15|78.52|154|0
+Vishalpur|IN|Ahmadabad, Gujarat|22.91|72.49|154|0
+Vishnampettai|IN|Thanjavur, Tamil Nadu|10.87|78.95|154|0
+Vishnia Dak Bunglow|IN|Mandsaur, Madhya Pradesh|24.15|75.21|154|0
+Vishnoharpur|IN|Gonda, Uttar Pradesh|26.86|82.11|154|0
+Vishnoiyon Ka Tala|IN|Barmer, Rajasthan|25.62|71.17|154|0
+Vishnora|IN|Amravati, Maharashtra|21.25|77.87|154|0
+Vishnumangalam|IN|Kozhikode, Kerala|11.71|75.68|154|0
+Vishnupur|IN|Gadchiroli, Maharashtra|20.16|80.25|154|0
+Vishnupura|IN|Kheda, Gujarat|15.59|73.16|154|0
+Vishnupuram|IN|Thiruvarur, Tamil Nadu|10.94|79.56|154|0
+Vishnupuri|IN|Pune, Maharashtra|18.76|73.46|154|0
+Vishnupuri|IN|Nanded, Maharashtra|19.11|77.29|154|0
+Vishnuwadi|IN|Belagavi, Karnataka|16.82|74.94|154|0
+Vishol|IN|Mahesana, Gujarat|23.86|72.33|154|0
+Vishrampura|IN|Vadodara, Gujarat|15.59|72.92|154|0
+Vishroli|IN|Amravati, Maharashtra|21.35|77.76|154|0
+Vishunpura|IN|Chandauli, Uttar Pradesh|25.28|83.12|154|0
+Vishvanath|IN|Dhule, Maharashtra|20.99|74.87|154|0
+Vishvi|IN|Buldhana, Maharashtra|20.15|76.57|154|0
+Vishwamangalam|IN|Sabar Kantha, Gujarat|23.54|73.00|154|0
+Vishwanathanahally|IN|Chitradurga, Karnataka|13.96|76.20|154|0
+Vishwanathapura|IN|Bengaluru Rural, Karnataka|13.27|77.65|154|0
+Vishwanathpur|IN|Sant Kabeer Nagar, Uttar Pradesh|26.67|83.00|154|0
+VISM College|IN|Gwalior, Madhya Pradesh|26.21|78.15|154|0
+Visnoda|IN|Dholpur, Rajasthan|26.66|77.80|154|0
+Visnoor|IN|Jangoan, Telangana|17.63|79.41|154|0
+Visoor|IN|Cuddalore, Tamil Nadu|11.62|79.78|154|0
+Visora|IN|Gadchiroli, Maharashtra|20.63|80.00|154|0
+Visranthipuram|IN|East Godavari, Andhra Pradesh|17.16|82.06|154|0
+Visundhara|IN|Bulandshahr, Uttar Pradesh|28.50|77.90|154|0
+Visunpur Tantanwa|IN|Balrampur, Uttar Pradesh|27.52|82.65|154|0
+Viswagudi|IN|Perambalur, Tamil Nadu|11.33|78.78|154|0
+Viswambalsamudram|IN|Tiruchirappalli, Tamil Nadu|11.25|78.48|154|0
+Viswanadhapuram|IN|Prakasam, Andhra Pradesh|15.96|79.40|154|0
+Viswanadhapuram|IN|Parvathipuram Manyam, Andhra Pradesh|18.53|83.18|154|0
+Viswanatham|IN|Virudhunagar, Tamil Nadu|9.43|77.80|154|0
+Viswanathapalli|IN|Khammam, Telangana|17.48|80.30|154|0
+Viswanathaperi|IN|Tenkasi, Tamil Nadu|9.32|77.42|154|0
+Viswanathapur|IN|Jangoan, Telangana|17.84|79.37|154|0
+Viswanathapur|IN|Warangal, Telangana|17.96|79.76|154|0
+Viswanathapuram|IN|Y.S.R., Andhra Pradesh|14.77|78.76|154|0
+Viswanathapuri|IN|Karur, Tamil Nadu|10.95|78.01|154|0
+Viswanoor|IN|Sivaganga, Tamil Nadu|9.71|78.63|154|0
+Viswema|IN|Kohima, Nagaland|25.56|94.14|154|0
+Visweswarayanagar|IN|Visakhapatanam, Andhra Pradesh|17.70|83.20|154|0
+Vita|IN|Parbhani, Maharashtra|19.08|76.48|154|0
+Vitai|IN|Dhule, Maharashtra|20.87|74.33|154|0
+Vitalapur|IN|Jogulamba Gadwal, Telangana|16.05|77.73|154|0
+Vitave|IN|Nashik, Maharashtra|20.32|74.26|154|0
+Vitchur|IN|Kanchipuram, Tamil Nadu|12.73|79.94|154|0
+Vithala|IN|Yavatmal, Maharashtra|20.11|77.71|154|0
+Vithalapuram|IN|Narayanpet, Telangana|17.05|77.53|154|0
+Vithalpur|IN|Gir Somnath, Gujarat|20.86|70.80|154|0
+Vithalwadi|IN|Pune, Maharashtra|18.63|74.17|154|0
+Vithe|IN|Ahmednagar, Maharashtra|19.52|73.92|154|0
+Vithewadi|IN|Nashik, Maharashtra|20.59|74.20|154|0
+Vithlpura|IN|Ahmadabad, Gujarat|22.99|72.20|154|0
+Vithnera|IN|Khargone, Madhya Pradesh|21.80|75.68|154|0
+Vithoda|IN|Mahesana, Gujarat|23.92|72.55|154|0
+Vithodar|IN|Banas Kantha, Gujarat|24.43|72.19|154|0
+Vitholi|IN|Washim, Maharashtra|20.10|77.59|154|0
+V.I.T. Kotri|IN|Sehore, Madhya Pradesh|23.08|76.85|154|0
+Vitlampalli|IN|Anantapur, Andhra Pradesh|14.60|77.07|154|0
+Vitner|IN|Jalgaon, Maharashtra|20.84|75.55|154|0
+Vitorkaliani|IN|Karbi Anglong, Assam|26.18|93.66|154|0
+Vittalapur|IN|Siddipet, Telangana|18.23|78.86|154|0
+Vittalapura|IN|Tumakuru, Karnataka|13.08|76.76|154|0
+Vittalapura|IN|Ballari, Karnataka|15.08|76.75|154|0
+Vittalapuram|IN|Prakasam, Andhra Pradesh|15.75|79.87|154|0
+Vittal Mudnoor|IN|Dakshina Kannada, Karnataka|12.78|75.13|154|0
+Vittamrajupalle|IN|Palnadu, Andhra Pradesh|16.07|79.77|154|0
+Vittaneri|IN|Sivaganga, Tamil Nadu|9.84|78.59|154|0
+Vittilapuram|IN|Chengalpattu, Tamil Nadu|12.51|80.13|154|0
+Vittilapuram|IN|Tuticorin, Tamil Nadu|8.69|77.83|154|0
+Vittukatti|IN|Thiruvarur, Tamil Nadu|10.55|79.63|154|0
+Vivekananda Pally|IN|Jalpaiguri, West Bengal|26.56|88.74|154|0
+Vivekanandapur|IN|24 Paraganas South, West Bengal|22.52|88.26|154|0
+Vivekanandapuram|IN|Kanniyakumari, Tamil Nadu|8.10|77.53|154|0
+Vivekanandapuram|IN|Coimbatore, Tamil Nadu|11.25|76.88|154|0
+Vivekanandnagar|IN|Ahmadabad, Gujarat|22.95|72.67|154|0
+Viveka Nand Nagar|IN|Kanker, Chhattisgarh|20.16|80.46|154|0
+Vivek Nagar|IN|West Siang, Arunachal Pradesh|28.98|94.48|154|0
+Vivek Nagar|IN|West Siang, Arunachal Pradesh|28.15|94.79|154|0
+Vivek Vihar|IN|Papum Pare, Arunachal Pradesh|27.08|93.60|154|0
+Viwara|IN|Akola, Maharashtra|20.47|76.84|154|0
+Viyyakurissi|IN|Palakkad, Kerala|15.59|76.58|154|0
+Viyyammapeta|IN|Vizianagaram, Andhra Pradesh|17.91|83.18|154|0
+Vizalapuram|IN|Chittoor, Andhra Pradesh|12.75|78.34|154|0
+Vizhapallam|IN|Ariyalur, Tamil Nadu|11.25|79.40|154|0
+Vizhikithode|IN|Kottayam, Kerala|9.51|76.81|154|0
+Vizhithiyur|IN|Karaikal, Puducherry|10.91|79.77|154|0
+Vizhunthaiyambalam|IN|Kanniyakumari, Tamil Nadu|8.24|77.19|154|0
+Vizinigiri|IN|Visakhapatanam, Andhra Pradesh|18.07|83.24|154|0
+Vizora|IN|Akola, Maharashtra|20.65|77.12|154|0
+V. Juttada|IN|Visakhapatanam, Andhra Pradesh|17.82|83.23|154|0
+V.K.N.Kandigai|IN|Thiruvallur, Tamil Nadu|13.17|79.62|154|0
+V.Kongarapatti|IN|Salem, Tamil Nadu|11.97|78.15|154|0
+VKothapalle|IN|Y.S.R., Andhra Pradesh|14.37|78.32|154|0
+V.K. Ramavaram|IN|Bhadradri Kothagudem, Telangana|17.56|80.78|154|0
+V K Rayapuram|IN|Kakinada, Andhra Pradesh|17.01|82.19|154|0
+Vk.Reddigudem|IN|West Godavari, Andhra Pradesh|17.24|81.58|154|0
+V. K. Town|IN|Zunheboto, Nagaland|26.18|94.41|154|0
+V.Lakshmipuram|IN|Pudukkottai, Tamil Nadu|10.49|78.91|154|0
+V Mamandur|IN|Kallakurichi, Tamil Nadu|11.52|78.90|154|0
+VMathur|IN|Villupuram, Tamil Nadu|11.97|79.61|154|0
+VMathur|IN|Villupuram, Tamil Nadu|12.10|79.36|154|0
+VMuthulingapuram|IN|Virudhunagar, Tamil Nadu|9.49|77.88|154|0
+VNallalam|IN|Villupuram, Tamil Nadu|12.13|79.47|154|0
+VNerkunam|IN|Villupuram, Tamil Nadu|11.98|79.66|154|0
+Vobbangi|IN|Parvathipuram Manyam, Andhra Pradesh|18.79|83.75|154|0
+Voblapur|IN|Rajanna Sircilla, Telangana|18.36|78.91|154|0
+Vodagudem|IN|Mulugu, Telangana|18.22|80.53|154|0
+Voddanahalu|IN|Davangere, Karnataka|13.99|76.00|154|0
+Voddugudem|IN|Khammam, Telangana|17.57|80.23|154|0
+Vodilnala|IN|Dakshina Kannada, Karnataka|12.96|75.25|154|0
+Vodur|IN|Tirupati, Andhra Pradesh|14.10|79.92|154|0
+Voduru|IN|West Godavari, Andhra Pradesh|16.49|81.87|154|0
+Voipodi|IN|Erode, Tamil Nadu|11.19|77.53|154|0
+Vojilirajupalem|IN|Spsr Nellore, Andhra Pradesh|14.15|79.87|154|0
+Vokbual|IN|Churachandpur, Manipur|24.24|93.56|154|0
+Vokey|IN|Kulgam, Jammu and Kashmir|33.89|74.24|154|0
+Vokkaleri|IN|Kolar, Karnataka|13.07|78.04|154|0
+Volageranahalli|IN|Kolar, Karnataka|13.27|78.11|154|0
+Volagerepura|IN|Tumakuru, Karnataka|12.92|76.93|154|0
+Volalu|IN|Dakshina Kannada, Karnataka|12.85|75.31|154|0
+Vommali Jagannadhapuram|IN|Anakapalli, Andhra Pradesh|17.85|82.77|154|0
+Vommangi|IN|Kakinada, Andhra Pradesh|17.26|82.22|154|0
+Vommaravilli|IN|Srikakulam, Andhra Pradesh|18.34|84.12|154|0
+Vommavaram|IN|Anakapalli, Andhra Pradesh|17.46|82.78|154|0
+Vommi|IN|Srikakulam, Andhra Pradesh|18.45|83.65|154|0
+Vommi|IN|Vizianagaram, Andhra Pradesh|18.17|83.49|154|0
+Vondh|IN|Kachchh, Gujarat|23.30|70.40|154|0
+Vondhada|IN|Kachchh, Gujarat|23.36|70.40|154|0
+Voni|IN|Parvathipuram Manyam, Andhra Pradesh|18.63|83.77|154|0
+Vonkuluru|IN|Srikakulam, Andhra Pradesh|18.75|84.49|154|0
+Vontareddipalli|IN|Anantapur, Andhra Pradesh|14.36|77.26|154|0
+Vontiangadi|IN|Kodagu, Karnataka|12.26|75.83|154|0
+Vontimamidi|IN|Kakinada, Andhra Pradesh|17.22|82.47|154|0
+Vontithatipalli|IN|Y.S.R., Andhra Pradesh|14.48|78.93|154|0
+Vootapalli|IN|Vizianagaram, Andhra Pradesh|18.43|83.45|154|0
+Vootla|IN|Sangareddy, Telangana|17.63|78.31|154|0
+Vootukuru|IN|Khammam, Telangana|17.48|80.30|154|0
+Vootupalle|IN|Chittoor, Andhra Pradesh|13.63|78.86|154|0
+Voppangi|IN|Vizianagaram, Andhra Pradesh|19.01|83.62|154|0
+Voppicherla|IN|Palnadu, Andhra Pradesh|16.44|79.70|154|0
+Vora|IN|Narmada, Gujarat|15.59|72.88|154|0
+Vora Kotda|IN|Rajkot, Gujarat|21.89|70.78|154|0
+Vora Samni|IN|Bharuch, Gujarat|21.79|72.88|154|0
+Voravakallu|IN|Palnadu, Andhra Pradesh|16.59|80.16|154|0
+Vorkadi|IN|Kasaragod, Kerala|12.75|74.95|154|0
+Votehole Project|IN|Hassan, Karnataka|13.05|75.92|154|0
+Votka|IN|Jajapur, Odisha|20.84|86.18|154|0
+Vovar|IN|Kachchh, Gujarat|22.96|69.86|154|0
+Vowalthothi|IN|Tuticorin, Tamil Nadu|9.25|78.09|154|0
+Vowalthottam|IN|Madurai, Tamil Nadu|9.96|78.25|154|0
+Voyalanallur|IN|Thiruvallur, Tamil Nadu|13.07|80.04|154|0
+Voyalur|IN|Thiruvallur, Tamil Nadu|13.30|80.25|154|0
+VParangini|IN|Villupuram, Tamil Nadu|12.06|79.69|154|0
+V.Periyapatti|IN|Tiruchirappalli, Tamil Nadu|10.65|78.30|154|0
+V.P.R.Puram|IN|Thiruvallur, Tamil Nadu|13.12|79.87|154|0
+V.Pudur|IN|Sivaganga, Tamil Nadu|10.32|78.48|154|0
+V . Puthur|IN|Villupuram, Tamil Nadu|11.96|79.26|154|0
+V.P.V.Kothapalle|IN|Chittoor, Andhra Pradesh|13.58|79.00|154|0
+V.Ramannapalem|IN|East Godavari, Andhra Pradesh|17.33|81.75|154|0
+Vrindavan Colony|IN|Kozhikode, Kerala|11.26|75.83|154|0
+V.R.Kota|IN|Prakasam, Andhra Pradesh|15.11|79.79|154|0
+V R Palem|IN|Visakhapatanam, Andhra Pradesh|18.05|83.27|154|0
+VSalai|IN|Villupuram, Tamil Nadu|12.07|79.55|154|0
+V Sarabhavaram|IN|Anakapalli, Andhra Pradesh|17.75|82.63|154|0
+VSathanur|IN|Villupuram, Tamil Nadu|12.03|79.52|154|0
+VSKKurumbapatti|IN|Dindigul, Tamil Nadu|10.33|78.13|154|0
+VS Mill|IN|Gopalganj, Bihar|26.57|84.35|154|0
+Vulapalli|IN|East Godavari, Andhra Pradesh|16.92|82.02|154|0
+Vullibhadra|IN|Parvathipuram Manyam, Andhra Pradesh|18.73|83.53|154|0
+Vundurru|IN|West Godavari, Andhra Pradesh|16.67|81.50|154|0
+Vungarada|IN|Srikakulam, Andhra Pradesh|18.46|83.75|154|0
+Vunguturu|IN|Palnadu, Andhra Pradesh|16.49|80.36|154|0
+Vunuguntapalem|IN|Tirupati, Andhra Pradesh|14.00|80.07|154|0
+Vupparapalem|IN|Palnadu, Andhra Pradesh|16.10|79.79|154|0
+Vutukuru|IN|NTR, Andhra Pradesh|17.02|80.43|154|0
+Vutukuru|IN|Palnadu, Andhra Pradesh|16.57|80.20|154|0
+Vuyyalawada|IN|Mahabubabad, Telangana|17.42|80.12|154|0
+Vuyyalawada|IN|Prakasam, Andhra Pradesh|15.22|78.89|154|0
+V.Vedapatti|IN|Tuticorin, Tamil Nadu|8.99|78.13|154|0
+Vyad|IN|Washim, Maharashtra|19.98|76.91|154|0
+Vyadhar|IN|Narmada, Gujarat|15.59|73.42|154|0
+Vyahad BK|IN|Chandrapur, Maharashtra|20.10|79.93|154|0
+Vyahali|IN|Satara, Maharashtra|17.96|73.84|154|0
+Vyahali|IN|Pune, Maharashtra|18.11|75.03|154|0
+Vyajawadi|IN|Satara, Maharashtra|17.87|73.90|154|0
+Vyala|IN|Akola, Maharashtra|20.67|76.88|154|0
+Vyankatapura|IN|Gadchiroli, Maharashtra|19.28|79.97|154|0
+Vyankatpura|IN|Vadodara, Gujarat|15.59|73.52|154|0
+Vyara Antoli|IN|Vadodara, Gujarat|15.59|73.52|154|0
+Vyasanakere|IN|Vijaynagar, Karnataka|15.18|76.38|154|0
+Vyasapuram|IN|Thiruvallur, Tamil Nadu|13.17|79.75|154|0
+Vyasda|IN|Panch Mahals, Gujarat|22.64|72.57|154|0
+Vyas Kongera|IN|Raipur, Chhattisgarh|20.22|81.54|154|0
+Vyaval|IN|Tapi, Gujarat|21.51|74.24|154|0
+Vyhad Khurd|IN|Chandrapur, Maharashtra|20.08|79.91|154|0
+Vykuntapuram|IN|Palnadu, Andhra Pradesh|16.57|80.41|154|0
+Vyoli Islamabad|IN|Unnao, Uttar Pradesh|27.01|80.18|154|0
+Vyrancode|IN|Malappuram, Kerala|10.85|76.27|154|0
+Vysombhagom|IN|Alappuzha, Kerala|9.41|76.38|154|0

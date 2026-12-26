@@ -1,0 +1,522 @@
+Yaarlipura|IN|Jaipur, Rajasthan|26.98|75.76|154|0
+Yaba|IN|Kurung Kumey, Arunachal Pradesh|27.49|93.37|154|0
+Yabab|IN|Tawang, Arunachal Pradesh|27.33|91.42|154|0
+Yabaratti|IN|Belagavi, Karnataka|16.53|74.97|154|0
+Yacharam|IN|Nalgonda, Telangana|16.83|79.26|154|0
+Yachavaram|IN|Tirupati, Andhra Pradesh|13.79|79.92|154|0
+Yachem|IN|Longleng, Nagaland|26.52|94.72|154|0
+Yachuli|IN|Lower Subansiri, Arunachal Pradesh|27.51|93.79|154|0
+Yadaganahalli|IN|Kolar, Karnataka|13.54|78.26|154|0
+Yadagirigutta|IN|Yadadri Bhuvanagiri, Telangana|17.59|78.94|154|0
+Yadahalli|IN|Bagalkot, Karnataka|16.35|75.62|154|0
+Yadahalli|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Yadaladaku|IN|Tumakuru, Karnataka|13.89|76.92|154|0
+Yadamaranahalli|IN|Ramanagara, Karnataka|12.43|77.38|154|0
+Yadapura|IN|Hassan, Karnataka|13.26|76.13|154|0
+Yadaram|IN|Kamareddy, Telangana|18.32|78.34|154|0
+Yadavalli|IN|Prakasam, Andhra Pradesh|15.47|79.53|154|0
+Yadavalli|IN|Prakasam, Andhra Pradesh|15.91|79.07|154|0
+Yadavanahalli|IN|Bengaluru Urban, Karnataka|12.79|77.75|154|0
+Yadavanahalli|IN|Hassan, Karnataka|13.22|76.36|154|0
+Yadavanne|IN|Tumakuru, Karnataka|12.92|76.93|154|0
+Yadavnagar|IN|Chatra, Jharkhand|24.30|84.64|154|0
+Yadavole|IN|West Godavari, Andhra Pradesh|17.06|81.47|154|0
+Yadavpur|IN|Ambedkar Nagar, Uttar Pradesh|26.56|82.40|154|0
+Yadavpur|IN|Dhanbad, Jharkhand|23.80|86.43|154|0
+Yadavpur Dukhharan|IN|Gopalganj, Bihar|26.57|84.35|154|0
+Yadgarpally|IN|Nalgonda, Telangana|16.89|79.57|154|0
+Yadgud|IN|Belagavi, Karnataka|16.32|74.60|154|0
+Yadhalli|IN|Bagalkot, Karnataka|16.19|75.62|154|0
+Yadhavapuram|IN|Nagapattinam, Tamil Nadu|10.41|79.84|154|0
+Yadika|IN|Vizianagaram, Andhra Pradesh|18.33|83.52|154|0
+Yadlapur|IN|Raichur, Karnataka|16.36|77.35|154|0
+Yadlapur|IN|Yadgir, Karnataka|16.88|77.31|154|0
+Yadrav|IN|Belagavi, Karnataka|16.52|74.73|154|0
+Yadur|IN|Belagavi, Karnataka|16.57|74.65|154|0
+Yadwad|IN|Dharwad, Karnataka|15.56|75.00|154|0
+Yadyadimathyadi|IN|Udupi, Karnataka|13.58|74.80|154|0
+Yagapur|IN|Kalaburagi, Karnataka|16.92|77.11|154|0
+Yagapuram|IN|Tiruchirappalli, Tamil Nadu|10.42|78.43|154|0
+Yagavakote|IN|Chikkaballapura, Karnataka|13.49|78.16|154|0
+Yagrung|IN|East Siang, Arunachal Pradesh|28.02|95.23|154|0
+Yaguvapalli|IN|Tumakuru, Karnataka|14.33|77.40|154|0
+Yairipok Tulihal|IN|Kangpokpi, Manipur|24.68|94.04|154|0
+Yajang C|IN|Mokokchung, Nagaland|26.66|94.51|154|0
+Yakamuru|IN|Krishna, Andhra Pradesh|16.36|80.83|154|0
+Yakasiri|IN|Spsr Nellore, Andhra Pradesh|14.17|79.85|154|0
+Yakkanahalli|IN|Davangere, Karnataka|14.30|75.77|154|0
+Yakkara|IN|Palakkad, Kerala|15.59|76.82|154|0
+Yakkundi|IN|Belagavi, Karnataka|15.86|75.02|154|0
+Yaklaspur|IN|Gadag, Karnataka|15.31|75.88|154|0
+Yakli Sullung|IN|East Kameng, Arunachal Pradesh|27.46|93.12|154|0
+Yakmai|IN|Vikarabad, Telangana|17.18|77.37|154|0
+Yakootganj|IN|Kasganj, Uttar Pradesh|27.83|78.80|154|0
+Yakootganj|IN|Barabanki, Uttar Pradesh|26.93|81.20|154|0
+Yakubpur|IN|Jhajjar, Haryana|28.64|76.64|154|0
+Yakubpur|IN|Auraiya, Uttar Pradesh|26.77|79.72|154|0
+Yal|IN|Baramulla, Jammu and Kashmir|34.12|74.52|154|0
+Yalagach|IN|Haveri, Karnataka|14.87|75.51|154|0
+Yalagalawadi|IN|Tumakuru, Karnataka|12.95|77.10|154|0
+Yalamanchili|IN|Srikakulam, Andhra Pradesh|18.54|84.01|154|0
+Yalanadu|IN|Chitradurga, Karnataka|13.61|76.47|154|0
+Yalawatti|IN|Haveri, Karnataka|14.87|75.14|154|0
+Yalgod|IN|Vijayapura, Karnataka|16.74|76.31|154|0
+Yalgur|IN|Vijayapura, Karnataka|16.33|75.93|154|0
+Yalivigi|IN|Haveri, Karnataka|15.04|75.40|154|0
+Yaliwal|IN|Dharwad, Karnataka|15.17|75.19|154|0
+Yallampalli|IN|Chikkaballapura, Karnataka|13.74|77.84|154|0
+Yallatti|IN|Bagalkot, Karnataka|16.50|75.29|154|0
+Yalpi|IN|Ballari, Karnataka|15.09|77.06|154|0
+Yalsar|IN|Sikar, Rajasthan|27.79|75.13|154|0
+Yalwar|IN|Vijayapura, Karnataka|16.69|76.15|154|0
+Yamagarni|IN|Belagavi, Karnataka|16.45|74.36|154|0
+Yamanur|IN|Dharwad, Karnataka|15.54|75.31|154|0
+Yamapur|IN|Jagitial, Telangana|18.94|78.62|154|0
+Yamarru|IN|Guntur, Andhra Pradesh|16.18|80.39|154|0
+Yamasandhi|IN|Hassan, Karnataka|13.22|75.82|154|0
+Yamavaram|IN|Y.S.R., Andhra Pradesh|14.70|78.36|154|0
+Yambatnal|IN|Vijayapura, Karnataka|16.82|75.92|154|0
+Yambem Laxmi Bazar|IN|Kangpokpi, Manipur|24.69|94.07|154|0
+Yamcha|IN|Nizamabad, Telangana|18.86|77.97|154|0
+Yamgarwadi|IN|Sangli, Maharashtra|17.19|74.76|154|0
+Yamhon|IN|Wokha, Nagaland|26.12|94.05|154|0
+Yamkeshwar|IN|Pauri Garhwal, Uttarakhand|29.89|78.67|154|0
+Yamki|IN|Narayanpet, Telangana|16.38|77.77|154|0
+Yampha|IN|Wokha, Nagaland|25.98|93.96|154|0
+Yamunapul|IN|Tehri Garhwal, Uttarakhand|30.52|77.84|154|0
+Yanagundi|IN|Kalaburagi, Karnataka|16.90|77.45|154|0
+Yanalapalli|IN|West Godavari, Andhra Pradesh|16.76|81.50|154|0
+Yanamadala|IN|Bapatla, Andhra Pradesh|16.01|80.14|154|0
+Yanambilel|IN|Bhadradri Kothagudem, Telangana|17.61|80.70|154|0
+Yanampalli|IN|Nizamabad, Telangana|18.63|78.25|154|0
+Yandagandi|IN|Konaseema, Andhra Pradesh|16.77|81.98|154|0
+Yandamuru|IN|Kakinada, Andhra Pradesh|16.84|82.12|154|0
+Yandigeri|IN|Bagalkot, Karnataka|16.04|75.54|154|0
+Yangada|IN|Vizianagaram, Andhra Pradesh|18.35|82.88|154|0
+Yangangpokpi|IN|Imphal East, Manipur|24.91|94.12|154|0
+Yangfo|IN|East Kameng, Arunachal Pradesh|27.45|93.84|154|0
+Yangkang|IN|Changlang, Arunachal Pradesh|27.12|95.69|154|0
+Yangkhullen|IN|Senapati, Manipur|25.35|94.20|154|0
+Yangli|IN|Tuensang, Nagaland|26.21|94.66|154|0
+Yangmakum Pambu|IN|Kalimpong, West Bengal|27.06|88.47|154|0
+Yangoulen|IN|Tengnoupal, Manipur|24.25|93.90|154|0
+Yangsey|IN|East Kameng, Arunachal Pradesh|27.17|92.51|154|0
+Yangte|IN|Kurung Kumey, Arunachal Pradesh|27.49|93.37|154|0
+Yangtey|IN|West District, Sikkim|27.29|88.27|154|0
+Yangthang|IN|West District, Sikkim|27.28|88.23|154|0
+Yangyang|IN|South District, Sikkim|27.29|88.42|154|0
+Yankanchi|IN|Vijayapura, Karnataka|16.87|76.35|154|0
+Yankanchi|IN|Bagalkot, Karnataka|15.91|75.68|154|0
+Yanmangandla|IN|Mahabubnagar, Telangana|16.84|78.15|154|0
+Yannu|IN|Mon, Nagaland|26.87|95.17|154|0
+Yaongyimsen|IN|Mokokchung, Nagaland|26.57|94.69|154|0
+Yapadinne|IN|Jogulamba Gadwal, Telangana|15.98|77.74|154|0
+Yapak-II|IN|Kurung Kumey, Arunachal Pradesh|27.54|93.22|154|0
+Yapaladinni|IN|Raichur, Karnataka|16.29|77.52|154|0
+Yapalguda|IN|Adilabad, Telangana|19.65|78.61|154|0
+Yapalparvi|IN|Raichur, Karnataka|15.90|76.89|154|0
+Yaqoobganj|IN|Bareilly, Uttar Pradesh|28.78|79.50|154|0
+Yaqubpur|IN|Amroha, Uttar Pradesh|28.84|78.37|154|0
+Yara|IN|Kurukshetra, Haryana|29.97|76.83|154|0
+Yarabalu|IN|Vijaynagar, Karnataka|14.67|75.92|154|0
+Yaradammanahalli|IN|Ballari, Karnataka|14.96|76.63|154|0
+Yaradpalli|IN|Karimnagar, Telangana|18.35|79.31|154|0
+Yaraganahalu|IN|Davangere, Karnataka|14.17|75.54|154|0
+Yaragoppa|IN|Bagalkot, Karnataka|15.89|75.66|154|0
+Yaragudri|IN|Belagavi, Karnataka|16.28|75.13|154|0
+Yardal|IN|Belagavi, Karnataka|15.78|74.80|154|0
+Yargal|IN|Vijayapura, Karnataka|16.96|76.38|154|0
+Yargal|IN|Vijayapura, Karnataka|16.25|76.19|154|0
+Yarik|IN|Kurung Kumey, Arunachal Pradesh|28.02|93.35|154|0
+Yarkee|IN|Ambedkar Nagar, Uttar Pradesh|26.47|82.69|154|0
+Yar Nagar|IN|Sehore, Madhya Pradesh|22.88|77.58|154|0
+Yarnagudem|IN|West Godavari, Andhra Pradesh|17.00|81.50|154|0
+Yarnal|IN|Vijayapura, Karnataka|16.63|75.83|154|0
+Yarnal|IN|Belagavi, Karnataka|16.18|74.61|154|0
+Yaroo|IN|Kupwara, Jammu and Kashmir|34.27|74.30|154|0
+Yarou Bomdiar|IN|Imphal West, Manipur|24.75|93.85|154|0
+Yarramavaripalli|IN|Kolar, Karnataka|13.53|78.31|154|0
+Yarrow Meitram|IN|Imphal West, Manipur|24.73|93.84|154|0
+Yarzarvi|IN|Belagavi, Karnataka|15.96|74.95|154|0
+Yarzeri|IN|Vijayapura, Karnataka|16.31|76.07|154|0
+Yashwantnagar|IN|Kanker, Chhattisgarh|20.17|80.25|154|0
+Yatakal|IN|Anantapur, Andhra Pradesh|14.55|77.03|154|0
+Yatanhalli|IN|Gadag, Karnataka|15.25|75.43|154|0
+Yathalur|IN|Tirupati, Andhra Pradesh|13.99|79.52|154|0
+Yathavakilla|IN|Suryapet, Telangana|16.81|79.79|154|0
+Yatnal|IN|Vijayapura, Karnataka|16.99|75.58|154|0
+Yatong|IN|Anjaw, Arunachal Pradesh|28.06|96.63|154|0
+Yauhan|IN|Fatehpur, Uttar Pradesh|25.93|80.81|154|0
+Yavagal|IN|Gadag, Karnataka|15.70|75.52|154|0
+Yavakapady|IN|Kodagu, Karnataka|12.24|75.65|154|0
+Yavali|IN|Solapur, Maharashtra|17.93|75.30|154|0
+Yavluj|IN|Kolhapur, Maharashtra|16.76|74.06|154|0
+Yawali|IN|Solapur, Maharashtra|17.82|75.65|154|0
+Yawali|IN|Yavatmal, Maharashtra|20.39|78.13|154|0
+Yawali Dongar|IN|Amravati, Maharashtra|21.41|78.04|154|0
+Yawardi|IN|Washim, Maharashtra|20.53|77.61|154|0
+Y B Agraharam|IN|Visakhapatanam, Andhra Pradesh|17.49|82.45|154|0
+Yeachnal|IN|Raichur, Karnataka|16.18|76.44|154|0
+Yealing|IN|Lohit, Arunachal Pradesh|27.51|95.54|154|0
+Yechali|IN|Gadchiroli, Maharashtra|19.39|80.29|154|0
+Yedabettu|IN|Udupi, Karnataka|13.48|74.71|154|0
+Yedakadu|IN|The Nilgiris, Tamil Nadu|11.30|76.64|154|0
+Yedakulapalli|IN|Sangareddy, Telangana|17.71|77.78|154|0
+Yedamakot|IN|Gondia, Maharashtra|21.34|79.84|154|0
+Yedamangala|IN|Dakshina Kannada, Karnataka|12.72|75.44|154|0
+Yedamoge|IN|Udupi, Karnataka|13.73|74.94|154|0
+Yedampalli|IN|Gadchiroli, Maharashtra|19.12|80.19|154|0
+Yedappalli|IN|The Nilgiris, Tamil Nadu|11.38|76.81|154|0
+Yedaruru|IN|Kolar, Karnataka|13.25|78.27|154|0
+Yedbid|IN|Nirmal, Telangana|19.01|78.00|154|0
+Yeddaldoddi|IN|Raichur, Karnataka|15.81|76.91|154|0
+Yeddanapudi|IN|Bapatla, Andhra Pradesh|16.00|80.17|154|0
+Yeddoni|IN|Koppal, Karnataka|15.69|76.24|154|0
+Yeddumailaram|IN|Sangareddy, Telangana|17.49|78.12|154|0
+Yedehalli|IN|Shivamogga, Karnataka|13.99|75.77|154|0
+Yedemachindra|IN|Sangli, Maharashtra|17.14|74.28|154|0
+Yedga|IN|Kalaburagi, Karnataka|17.23|77.27|154|0
+Yedgaon|IN|Pune, Maharashtra|19.16|73.99|154|0
+Yediapur|IN|Koppal, Karnataka|15.51|76.07|154|0
+Yedihalli|IN|Vijaynagar, Karnataka|14.70|75.84|154|0
+Yedira|IN|Mahabubnagar, Telangana|16.74|78.06|154|0
+Yedjigalamane|IN|Shivamogga, Karnataka|14.14|74.99|154|0
+Yedlapalli|IN|Jayashankar Bhupalapally, Telangana|18.62|79.85|154|0
+Yedsi|IN|Hingoli, Maharashtra|19.47|77.37|154|0
+Yedthadi|IN|Udupi, Karnataka|13.50|74.77|154|0
+Yedthare|IN|Udupi, Karnataka|13.85|74.63|154|0
+Yedugundlapadu|IN|Prakasam, Andhra Pradesh|15.56|80.05|154|0
+Yedur|IN|Shivamogga, Karnataka|13.68|75.09|154|0
+Yedurulanka|IN|Konaseema, Andhra Pradesh|16.71|82.21|154|0
+Yeganur|IN|Raichur, Karnataka|16.26|77.35|154|0
+Yegaon|IN|Ratnagiri, Maharashtra|17.53|73.52|154|0
+Yegaon|IN|Gondia, Maharashtra|20.73|80.02|154|0
+Yegulavada|IN|Vizianagaram, Andhra Pradesh|18.94|83.64|154|0
+Yehemi|IN|Zunheboto, Nagaland|26.15|94.61|154|0
+Yehlegaon Solanke|IN|Hingoli, Maharashtra|19.60|77.08|154|0
+Yekamba|IN|Washim, Maharashtra|20.21|76.95|154|0
+Yekkar|IN|Dakshina Kannada, Karnataka|13.02|74.87|154|0
+Yekodi|IN|Gondia, Maharashtra|21.45|80.02|154|0
+Yekodi|IN|Bhandara, Maharashtra|21.09|80.00|154|0
+Yelabara|IN|Yavatmal, Maharashtra|20.14|78.31|154|0
+Yelachigere|IN|Tumakuru, Karnataka|13.34|77.23|154|0
+Yelagalavanka|IN|Anantapur, Andhra Pradesh|14.53|77.07|154|0
+Yelagatta|IN|Raichur, Karnataka|16.26|76.73|154|0
+Yelagere|IN|Shivamogga, Karnataka|14.49|75.25|154|0
+Yelagiri Hills|IN|Tirupathur, Tamil Nadu|12.59|78.63|154|0
+Yelagodu|IN|Chitradurga, Karnataka|14.38|76.29|154|0
+Yelagondahalli|IN|Kolar, Karnataka|13.10|78.30|154|0
+Yelagunda|IN|Hassan, Karnataka|13.15|76.11|154|0
+Yelahanka|IN|Hassan, Karnataka|13.16|75.97|154|0
+Yelajith|IN|Udupi, Karnataka|13.84|74.70|154|0
+Yelakeli|IN|Wardha, Maharashtra|20.84|78.71|154|0
+Yelanadu|IN|Tumakuru, Karnataka|13.33|76.39|154|0
+Yelangalpatti|IN|Dharmapuri, Tamil Nadu|12.32|78.01|154|0
+Yelapane|IN|Ahmednagar, Maharashtra|18.65|74.68|154|0
+Yelapgonda|IN|Medak, Telangana|18.03|78.00|154|0
+Yelapur|IN|Sangli, Maharashtra|18.97|73.15|154|0
+Yelavatti|IN|Gadag, Karnataka|15.25|75.49|154|0
+Yelavi|IN|Sangli, Maharashtra|17.04|74.51|154|0
+Yelbak|IN|Karimnagar, Telangana|18.41|79.33|154|0
+Yelbunchi|IN|Koppal, Karnataka|15.79|76.03|154|0
+Yelda|IN|Beed, Maharashtra|18.81|76.35|154|0
+Yeldurthy|IN|Medak, Telangana|17.91|78.37|154|0
+Yelechaganahalli|IN|Hassan, Karnataka|12.73|76.22|154|0
+Yelegaon|IN|Hingoli, Maharashtra|19.59|77.45|154|0
+Yelegaon Gawali|IN|Hingoli, Maharashtra|19.55|77.29|154|0
+Yelegere|IN|Chikkaballapura, Karnataka|13.60|77.73|154|0
+Yelehole|IN|Davangere, Karnataka|14.46|75.68|154|0
+Yelekadakalu|IN|Tumakuru, Karnataka|12.82|77.03|154|0
+Yelekyathanahalli|IN|Bengaluru Rural, Karnataka|13.30|77.27|154|0
+Yelerampura|IN|Tumakuru, Karnataka|13.66|77.46|154|0
+Yelesandra|IN|Kolar, Karnataka|12.90|78.16|154|0
+Yelethotadahalli|IN|Ramanagara, Karnataka|12.51|77.19|154|0
+Yelgaon|IN|Satara, Maharashtra|17.29|74.18|154|0
+Yelgaon|IN|Buldhana, Maharashtra|20.48|76.20|154|0
+Yelgi|IN|Yadgir, Karnataka|16.69|76.50|154|0
+Yelgod|IN|Kalaburagi, Karnataka|16.85|76.63|154|0
+Yelgoi|IN|Sangareddy, Telangana|17.77|77.64|154|0
+Yelgoi|IN|Sangareddy, Telangana|18.07|77.67|154|0
+Yelhar|IN|Yadgir, Karnataka|16.71|77.32|154|0
+Yeli|IN|Ahmednagar, Maharashtra|19.32|75.54|154|0
+Yelihadalgi|IN|Belagavi, Karnataka|16.77|75.20|154|0
+Yelimanoli|IN|Belagavi, Karnataka|16.27|74.58|154|0
+Yelisirur|IN|Gadag, Karnataka|15.28|75.60|154|0
+Yeliv|IN|Satara, Maharashtra|17.65|74.37|154|0
+Yeliyur|IN|Bengaluru Rural, Karnataka|13.27|77.77|154|0
+Yeliyur|IN|Hassan, Karnataka|12.99|76.33|154|0
+Yelkatta|IN|Nalgonda, Telangana|17.16|79.10|154|0
+Yelkatte|IN|Hanumakonda, Telangana|17.60|79.63|154|0
+Yelki|IN|Hingoli, Maharashtra|19.58|77.39|154|0
+Yelkur|IN|Jogulamba Gadwal, Telangana|16.10|77.76|154|0
+Yelkur|IN|Tumakuru, Karnataka|13.82|77.46|154|0
+Yelkurthy|IN|Hanumakonda, Telangana|17.97|79.44|154|0
+Yellabotharam|IN|Karimnagar, Telangana|18.21|79.37|154|0
+Yelladakere|IN|Chitradurga, Karnataka|13.79|76.57|154|0
+Yellaigudem|IN|Mahabubabad, Telangana|17.83|79.88|154|0
+Yellakonda|IN|Vikarabad, Telangana|17.44|78.04|154|0
+Yellamalai|IN|The Nilgiris, Tamil Nadu|11.44|76.45|154|0
+Yellambalase|IN|Chikkamagaluru, Karnataka|13.57|76.11|154|0
+Yellamb Bhrahmanath|IN|Beed, Maharashtra|19.10|75.48|154|0
+Yellambghat|IN|Beed, Maharashtra|18.79|75.83|154|0
+Yellamkunta|IN|Nizamabad, Telangana|18.50|78.16|154|0
+Yellampalle Santhagate|IN|Chittoor, Andhra Pradesh|14.22|77.93|154|0
+Yellamula|IN|Jangoan, Telangana|15.46|77.97|154|0
+Yellanda|IN|Telangana|17.79|79.59|154|0
+Yellapalli|IN|Nirmal, Telangana|19.10|78.34|154|0
+Yellappagonda|IN|Kamareddy, Telangana|18.32|78.34|154|0
+Yellapur|IN|Chandrapur, Maharashtra|19.66|78.97|154|0
+Yellapur|IN|Medak, Telangana|18.03|78.20|154|0
+Yellapur|IN|Jagitial, Telangana|18.68|79.11|154|0
+Yellapur|IN|Hanumakonda, Telangana|18.08|79.50|154|0
+Yellapuvanipalem|IN|Visakhapatanam, Andhra Pradesh|17.74|83.22|154|0
+Yellaram|IN|Gadchiroli, Maharashtra|19.02|80.23|154|0
+Yellaram|IN|Kumuram Bheem Asifabad, Telangana|19.38|79.27|154|0
+Yellareddiguda|IN|Nalgonda, Telangana|17.16|79.21|154|0
+Yellareddypalli|IN|Kamareddy, Telangana|18.17|78.26|154|0
+Yellareddypet|IN|Siddipet, Telangana|18.03|78.76|154|0
+Yellavaram|IN|Alluri Sitharama Raju, Andhra Pradesh|17.42|82.03|154|0
+Yellavathula|IN|Nandyal, Andhra Pradesh|15.34|78.61|154|0
+Yellayapalem|IN|Spsr Nellore, Andhra Pradesh|14.54|79.95|154|0
+Yellore|IN|Tirupati, Andhra Pradesh|13.98|80.12|154|0
+Yellunki|IN|Yadadri Bhuvanagiri, Telangana|17.29|79.02|154|0
+Yellupalle|IN|Prakasam, Andhra Pradesh|15.42|78.89|154|0
+Yellur|IN|Udupi, Karnataka|13.18|74.80|154|0
+Yellur|IN|Belagavi, Karnataka|15.78|74.52|154|0
+Yellutla|IN|Kamareddy, Telangana|18.19|78.01|154|0
+Yellutla|IN|Anantapur, Andhra Pradesh|14.62|77.63|154|0
+Yelmakanna|IN|Medak, Telangana|17.92|78.23|154|0
+Yelmal|IN|Nizamabad, Telangana|18.83|78.16|154|0
+Yelmal|IN|Nirmal, Telangana|19.05|78.41|154|0
+Yelmamidi|IN|Kalaburagi, Karnataka|17.56|77.27|154|0
+Yelmarmangewadi|IN|Solapur, Maharashtra|17.40|75.11|154|0
+Yelnoor|IN|Latur, Maharashtra|18.13|76.75|154|0
+Yelparhatti|IN|Belagavi, Karnataka|16.57|74.95|154|0
+Yelsangi|IN|Kalaburagi, Karnataka|17.39|76.46|154|0
+Yelsetti|IN|Yadgir, Karnataka|16.69|77.36|154|0
+Yelubenchi|IN|Ballari, Karnataka|15.25|76.73|154|0
+Yelurpatti|IN|Tiruchirappalli, Tamil Nadu|11.03|78.28|154|0
+Yeluru|IN|Kakinada, Andhra Pradesh|17.25|82.15|154|0
+Yeluvanampatti|IN|Dindigul, Tamil Nadu|10.13|77.68|154|0
+Yelvadikavur|IN|Uttara Kannada, Karnataka|13.97|74.57|154|0
+Yelvan|IN|Ratnagiri, Maharashtra|16.69|73.76|154|0
+Yelvawthy|IN|Ranga Reddy, Telangana|17.42|78.13|154|0
+Yelvi|IN|Sangli, Maharashtra|17.13|75.22|154|0
+Yelwar|IN|Kalaburagi, Karnataka|16.89|76.75|154|0
+Yemmedoddi|IN|Chikkamagaluru, Karnataka|13.52|75.89|154|0
+Yemmemadu|IN|Kodagu, Karnataka|12.32|75.65|154|0
+Yempad|IN|Yadgir, Karnataka|16.85|77.28|154|0
+Yenagandla|IN|Medak, Telangana|17.92|78.09|154|0
+Yenagurthy|IN|Siddipet, Telangana|18.15|78.60|154|0
+Yenamalachintala|IN|Y.S.R., Andhra Pradesh|14.19|77.81|154|0
+Yenapur|IN|Gadchiroli, Maharashtra|19.81|79.83|154|0
+Yenda|IN|Prakasam, Andhra Pradesh|19.45|78.73|154|0
+Yendada|IN|Visakhapatanam, Andhra Pradesh|17.78|83.36|154|0
+Yendapalli|IN|Kakinada, Andhra Pradesh|17.10|82.33|154|0
+Yendapalli|IN|Eluru, Andhra Pradesh|17.06|81.09|154|0
+Yendayar|IN|Kottayam, Kerala|9.62|76.89|154|0
+Yendlapally|IN|Suryapet, Telangana|17.20|79.54|154|0
+Yendluru|IN|Prakasam, Andhra Pradesh|15.56|79.97|154|0
+Yenegur|IN|Osmanabad, Maharashtra|17.86|76.48|154|0
+Yenekal|IN|Dakshina Kannada, Karnataka|12.65|75.58|154|0
+Yenere|IN|Pune, Maharashtra|19.17|73.82|154|0
+Yengal|IN|Rajanna Sircilla, Telangana|18.52|78.77|154|0
+Yengalkheda|IN|Gadchiroli, Maharashtra|20.54|80.30|154|0
+Yenigadale|IN|Chikkaballapura, Karnataka|13.62|78.08|154|0
+Yenikoni|IN|Nagpur, Maharashtra|21.44|78.58|154|0
+Yeniye BK|IN|Pune, Maharashtra|18.98|73.68|154|0
+Yenjalagere|IN|Tumakuru, Karnataka|13.89|76.92|154|0
+Yenke|IN|Satara, Maharashtra|17.27|74.09|154|0
+Yenkemuri|IN|Sangareddy, Telangana|18.14|77.63|154|0
+Yenkheda|IN|Betul, Madhya Pradesh|21.63|77.97|154|0
+Yenkipalli|IN|Vikarabad, Telangana|17.15|77.64|154|0
+Yenkul|IN|Satara, Maharashtra|17.56|74.58|154|0
+Yenmur|IN|Dakshina Kannada, Karnataka|12.68|75.43|154|0
+Yennaram|IN|Vikarabad, Telangana|17.43|77.75|154|0
+Yennaram|IN|Yadadri Bhuvanagiri, Telangana|17.30|79.17|154|0
+Yennegere|IN|Ramanagara, Karnataka|13.09|77.30|154|0
+Yennehole|IN|Udupi, Karnataka|13.30|74.99|154|0
+Yennekoppa|IN|Shivamogga, Karnataka|14.54|75.21|154|0
+Yenniwadgera|IN|Yadgir, Karnataka|16.30|76.32|154|0
+Yenoli Mal|IN|Chandrapur, Maharashtra|20.52|79.56|154|0
+Yenpe|IN|Satara, Maharashtra|17.29|74.18|154|0
+Yentem|IN|Imphal East, Manipur|24.97|94.43|154|0
+Yentiganahalli|IN|Bengaluru Rural, Karnataka|13.06|77.35|154|0
+Yenugonda|IN|Mahabubnagar, Telangana|16.76|78.04|154|0
+Yenuguvanilanka|IN|West Godavari, Andhra Pradesh|16.42|81.69|154|0
+Yenumalapadi|IN|Chikkaballapura, Karnataka|13.61|78.19|154|0
+Yenumulachennampalli|IN|Anantapur, Andhra Pradesh|14.62|77.31|154|0
+Yenumuladoddi|IN|Anantapur, Andhra Pradesh|14.45|77.24|154|0
+Yenus|IN|Betul, Madhya Pradesh|21.75|78.19|154|0
+Yenwa|IN|Nagpur, Maharashtra|21.34|78.60|154|0
+Yeoli|IN|Gadchiroli, Maharashtra|20.05|79.99|154|0
+Yeota|IN|Beed, Maharashtra|18.81|75.99|154|0
+Yeota|IN|Washim, Maharashtra|20.51|77.59|154|0
+Yeota|IN|Washim, Maharashtra|20.09|76.93|154|0
+Yeota|IN|Amravati, Maharashtra|21.14|77.49|154|0
+Yeoti|IN|Solapur, Maharashtra|17.81|75.64|154|0
+Yeoti|IN|Osmanabad, Maharashtra|18.19|76.06|154|0
+Yeoti|IN|Osmanabad, Maharashtra|18.01|76.07|154|0
+Yeoti|IN|Satara, Maharashtra|17.20|74.07|154|0
+Yeoti|IN|Nanded, Maharashtra|18.62|77.41|154|0
+Yeoti|IN|Washim, Maharashtra|20.02|77.00|154|0
+Yepalasingaram|IN|Suryapet, Telangana|16.89|79.87|154|0
+Yepilagunta|IN|Spsr Nellore, Andhra Pradesh|14.78|79.32|154|0
+Yepur|IN|Spsr Nellore, Andhra Pradesh|14.29|79.47|154|0
+Yerad|IN|Satara, Maharashtra|17.38|73.90|154|0
+Yeradakatte|IN|Tumakuru, Karnataka|13.72|77.24|154|0
+Yeragam|IN|Srikakulam, Andhra Pradesh|18.30|83.89|154|0
+Yeraganalu|IN|Hassan, Karnataka|13.10|76.34|154|0
+Yeraguppi|IN|Dharwad, Karnataka|15.31|75.31|154|0
+Yeraih Cheruvu|IN|West Godavari, Andhra Pradesh|16.70|81.70|154|0
+Yerakannapalem|IN|Visakhapatanam, Andhra Pradesh|17.58|82.61|154|0
+Yerala|IN|Wardha, Maharashtra|20.44|78.75|154|0
+Yeralwadi|IN|Satara, Maharashtra|17.55|74.50|154|0
+Yeranda|IN|Akola, Maharashtra|20.61|77.14|154|0
+Yeranda|IN|Washim, Maharashtra|20.29|77.17|154|0
+Yerandgaon|IN|Amravati, Maharashtra|20.77|77.87|154|0
+Yerandgaon|IN|Yavatmal, Maharashtra|20.12|78.00|154|0
+Yerandi Dev|IN|Gondia, Maharashtra|20.87|80.07|154|0
+Yerandi Tidka|IN|Gondia, Maharashtra|20.87|80.07|154|0
+Yeravale|IN|Satara, Maharashtra|18.12|73.89|154|0
+Yerazerla|IN|Prakasam, Andhra Pradesh|15.45|80.01|154|0
+Yerba|IN|Kurung Kumey, Arunachal Pradesh|27.57|93.34|154|0
+Yerdav|IN|Ratnagiri, Maharashtra|16.75|73.78|154|0
+Yerdona|IN|Raichur, Karnataka|16.22|76.56|154|0
+Yerdoni|IN|Koppal, Karnataka|15.56|76.68|154|0
+Yerebudhihal|IN|Dharwad, Karnataka|15.20|75.38|154|0
+Yerehalli|IN|Ramanagara, Karnataka|12.80|77.26|154|0
+Yergal|IN|Kalaburagi, Karnataka|17.13|77.04|154|0
+Yergaon|IN|Chandrapur, Maharashtra|19.95|79.68|154|0
+Yergatla|IN|Nizamabad, Telangana|18.84|78.51|154|0
+Yergavhan|IN|Chandrapur, Maharashtra|19.69|79.05|154|0
+Yergawhan|IN|Chandrapur, Maharashtra|19.86|79.41|154|0
+Yergera|IN|Koppal, Karnataka|15.84|76.01|154|0
+Yergi|IN|Maharashtra|18.45|77.56|154|0
+Yergol|IN|Kalaburagi, Karnataka|16.90|77.07|154|0
+Yeribeleri|IN|Gadag, Karnataka|15.59|75.61|154|0
+Yerigonal|IN|Koppal, Karnataka|16.00|76.01|154|0
+Yerihanchinal|IN|Koppal, Karnataka|15.48|75.85|154|0
+Yerikollu|IN|Spsr Nellore, Andhra Pradesh|14.84|79.58|154|0
+Yerikoppa|IN|Dharwad, Karnataka|15.40|75.00|154|0
+Yerjerla|IN|Mahabubabad, Telangana|17.46|79.95|154|0
+Yerkaram|IN|Suryapet, Telangana|17.23|79.57|154|0
+Yerla|IN|Amravati, Maharashtra|21.32|78.00|154|0
+Yerlapady|IN|Udupi, Karnataka|13.26|74.89|154|0
+Yerli|IN|Bhandara, Maharashtra|21.42|79.77|154|0
+Yerli|IN|Buldhana, Maharashtra|20.83|76.46|154|0
+Yermada|IN|Gondia, Maharashtra|21.46|80.22|154|0
+Yermana|IN|Gadchiroli, Maharashtra|19.39|80.29|154|0
+Yerola|IN|Latur, Maharashtra|18.83|74.38|154|0
+Yerphale|IN|Satara, Maharashtra|17.38|73.90|154|0
+Yerrabalem|IN|Guntur, Andhra Pradesh|16.46|80.57|154|0
+Yerrabalem|IN|Prakasam, Andhra Pradesh|15.56|79.02|154|0
+Yerrabally|IN|Nalgonda, Telangana|16.90|79.39|154|0
+Yerrabelligudem|IN|Mahabubabad, Telangana|17.64|79.72|154|0
+Yerraboduthanda|IN|Khammam, Telangana|17.38|80.36|154|0
+Yerraboinapalli|IN|Khammam, Telangana|17.20|80.55|154|0
+Yerrabommalu|IN|Alluri Sitharama Raju, Andhra Pradesh|17.83|82.44|154|0
+Yerragolla Pahad|IN|Jangoan, Telangana|17.61|79.12|154|0
+Yerragudipadu|IN|Y.S.R., Andhra Pradesh|14.62|78.61|154|0
+Yerragunta|IN|Anantapur, Andhra Pradesh|14.39|77.47|154|0
+Yerragunta|IN|Anantapur, Andhra Pradesh|15.06|76.59|154|0
+Yerraguntapally|IN|Eluru, Andhra Pradesh|16.77|81.49|154|0
+Yerraguntla|IN|Anantapur, Andhra Pradesh|14.83|77.52|154|0
+Yerraguntlapadu|IN|Guntur, Andhra Pradesh|16.34|80.19|154|0
+Yerraguntlapalle|IN|Y.S.R., Andhra Pradesh|14.74|78.59|154|0
+Yerraigudem|IN|Bhadradri Kothagudem, Telangana|17.64|80.44|154|0
+Yerramalapalle|IN|Y.S.R., Andhra Pradesh|14.48|78.46|154|0
+Yerramalla|IN|West Godavari, Andhra Pradesh|16.84|81.43|154|0
+Yerrampalli|IN|Anantapur, Andhra Pradesh|14.56|77.03|154|0
+Yerrampally|IN|Eluru, Andhra Pradesh|17.02|81.05|154|0
+Yerrampeta|IN|Eluru, Andhra Pradesh|17.10|81.56|154|0
+Yerramreddypalem|IN|Alluri Sitharama Raju, Andhra Pradesh|17.51|81.89|154|0
+Yerramsettivaripalem|IN|Andhra Pradesh|16.43|81.69|154|0
+Yerramsettyvaripalle|IN|Prakasam, Andhra Pradesh|15.28|79.00|154|0
+Yerramukkam|IN|Srikakulam, Andhra Pradesh|18.88|84.58|154|0
+Yerramvaripalem|IN|Bapatla, Andhra Pradesh|15.92|80.24|154|0
+Yerrapahad|IN|Suryapet, Telangana|17.37|79.72|154|0
+Yerrapalem|IN|Bapatla, Andhra Pradesh|15.73|80.21|154|0
+Yerrapalli|IN|Hanumakonda, Telangana|18.03|79.35|154|0
+Yerraram|IN|Nalgonda, Telangana|16.60|78.84|154|0
+Yerravaram|IN|Anakapalli, Andhra Pradesh|17.60|82.96|154|0
+Yerravaram|IN|Kakinada, Andhra Pradesh|17.22|82.12|154|0
+Yerrepalle|IN|Chittoor, Andhra Pradesh|14.22|77.93|154|0
+Yerugatla|IN|Khammam, Telangana|17.24|80.73|154|0
+Yerur|IN|Chandrapur, Maharashtra|19.98|79.18|154|0
+Yerur|IN|Tirupati, Andhra Pradesh|14.13|79.86|154|0
+Yeruvada|IN|Alluri Sitharama Raju, Andhra Pradesh|17.67|81.82|154|0
+Yesgaon|IN|Nashik, Maharashtra|20.55|74.53|154|0
+Yesgaon|IN|Ahmednagar, Maharashtra|19.94|74.49|154|0
+Yesgaon|IN|Aurangabad, Maharashtra|20.24|74.40|154|0
+Yesgaon|IN|Aurangabad, Maharashtra|20.05|75.18|154|0
+Yeshvanthapura|IN|Kolar, Karnataka|13.02|77.90|154|0
+Yesurna|IN|Amravati, Maharashtra|21.10|77.50|154|0
+Yeswantapur|IN|Jangoan, Telangana|17.73|79.20|154|0
+Yetala|IN|Nanded, Maharashtra|18.94|77.80|154|0
+Yetavakili|IN|Chittoor, Andhra Pradesh|14.51|77.90|154|0
+Yetgaon|IN|Sangli, Maharashtra|17.29|74.33|154|0
+Yethadka|IN|Kasaragod, Kerala|12.60|75.12|154|0
+Yethnaram|IN|Jayashankar Bhupalapally, Telangana|18.57|80.15|154|0
+Yethonda|IN|Nizamabad, Telangana|18.62|77.82|154|0
+Yetteri|IN|Chittoor, Andhra Pradesh|13.23|79.18|154|0
+Yettinabudihal|IN|Ballari, Karnataka|15.24|76.90|154|0
+Yettinahalli|IN|Haveri, Karnataka|14.51|75.38|154|0
+Yettinbail|IN|Uttara Kannada, Karnataka|14.50|74.42|154|0
+Yetturallapadu|IN|Srikakulam, Andhra Pradesh|18.47|84.11|154|0
+Yetur|IN|Spsr Nellore, Andhra Pradesh|14.38|79.73|154|0
+Yevateshwar|IN|Satara, Maharashtra|17.73|73.79|154|0
+Yevishe|IN|Zunheboto, Nagaland|26.13|94.66|154|0
+Yevti|IN|Buldhana, Maharashtra|19.93|76.44|154|0
+Yewoor|IN|Yadgir, Karnataka|16.73|76.61|154|0
+Y G Peta|IN|Visakhapatanam, Andhra Pradesh|17.73|82.58|154|0
+Y.Hosakote|IN|Kolar, Karnataka|13.32|78.13|154|0
+Yibuk|IN|East Siang, Arunachal Pradesh|28.27|94.51|154|0
+Yidagur|IN|Chikkaballapura, Karnataka|13.64|77.45|154|0
+Yikhum|IN|Wokha, Nagaland|26.15|94.22|154|0
+Yimpang|IN|Tuensang, Nagaland|26.27|94.96|154|0
+Yingku|IN|East Siang, Arunachal Pradesh|28.26|94.53|154|0
+Yisemyong|IN|Mokokchung, Nagaland|26.40|94.60|154|0
+Y.Kaggallu|IN|Ballari, Karnataka|15.12|77.06|154|0
+Y Kothapalle|IN|Y.S.R., Andhra Pradesh|14.71|78.15|154|0
+Y.Laxmipuram|IN|Prakasam, Andhra Pradesh|15.61|79.94|154|0
+Y. Mallapura|IN|Chikkamagaluru, Karnataka|13.54|76.12|154|0
+Yogichaura|IN|Sonbhadra, Uttar Pradesh|24.12|82.73|154|0
+Yogong|IN|West Siang, Arunachal Pradesh|28.21|94.52|154|0
+Yoji Yora|IN|West Siang, Arunachal Pradesh|28.16|94.80|154|0
+Yoljharer|IN|Kangra, Himachal Pradesh|32.16|76.20|154|0
+Yollongripam|IN|West Kameng, Arunachal Pradesh|26.57|92.10|154|0
+Yom|IN|Lower Subansiri, Arunachal Pradesh|27.46|93.55|154|0
+Yomcha|IN|West Siang, Arunachal Pradesh|28.13|94.57|154|0
+Yomcha H.Q|IN|West Siang, Arunachal Pradesh|28.75|94.34|154|0
+Yongphang|IN|Longleng, Nagaland|26.45|94.84|154|0
+Yongshei|IN|Longleng, Nagaland|26.56|94.78|154|0
+Yongyak|IN|Longleng, Nagaland|26.59|94.81|154|0
+Yorda|IN|Kurung Kumey, Arunachal Pradesh|27.57|93.43|154|0
+Yordhanapuram|IN|Ernakulam, Kerala|10.19|76.43|154|0
+Yorkum|IN|Lower Subansiri, Arunachal Pradesh|27.48|93.56|154|0
+Yorteng|IN|Upper Siang, Arunachal Pradesh|28.53|95.35|154|0
+Yorubami|IN|Phek, Nagaland|25.74|94.34|154|0
+Youdhisthirpatti|IN|Azamgarh, Uttar Pradesh|26.18|82.91|154|0
+Yourbung|IN|Imphal East, Manipur|24.87|94.03|154|0
+Yousufnagar|IN|Jagitial, Telangana|18.86|78.67|154|0
+Y Rama Puram|IN|Anantapur, Andhra Pradesh|14.72|77.19|154|0
+Y.S.Banzar|IN|Khammam, Telangana|17.14|80.73|154|0
+Y S Hadagali|IN|Gadag, Karnataka|15.72|75.53|154|0
+Y S R Puram|IN|Visakhapatanam, Andhra Pradesh|18.23|83.10|154|0
+Y.T.Cheruvu|IN|Anantapur, Andhra Pradesh|15.10|77.45|154|0
+Yugrajpur|IN|Kaushambi, Uttar Pradesh|25.38|81.51|154|0
+Yuksom|IN|West District, Sikkim|27.37|88.22|154|0
+Yulla|IN|Kinnaur, Himachal Pradesh|31.56|77.95|154|0
+Yumlam|IN|Kurung Kumey, Arunachal Pradesh|27.53|93.27|154|0
+Yumnam Huidrom|IN|Imphal West, Manipur|24.65|93.90|154|0
+Yumnam Khunou|IN|Imphal East, Manipur|24.90|93.98|154|0
+Yunis Wahipora|IN|Kupwara, Jammu and Kashmir|34.27|74.30|154|0
+Yunus Nagar|IN|Kendrapara, Odisha|20.66|86.85|154|0
+Yupia|IN|Papum Pare, Arunachal Pradesh|27.14|93.72|154|0
+Yurbaltik|IN|Kargil, Ladakh|34.84|76.28|154|0
+Yurembam|IN|Imphal West, Manipur|24.76|93.90|154|0
+Yurnath|IN|Lahul and Spiti, Himachal Pradesh|32.57|77.04|154|0
+Yuron|IN|Dibang Valley, Arunachal Pradesh|28.44|95.50|154|0
+Yusufpur Darewal|IN|Jalandhar, Punjab|31.04|75.71|154|0
+Yusuf Wadgaon|IN|Beed, Maharashtra|18.63|76.11|154|0

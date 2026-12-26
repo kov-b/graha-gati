@@ -1,0 +1,195 @@
+Zab|IN|Dohad, Gujarat|22.62|73.94|154|0
+Zab|IN|Surat, Gujarat|21.30|73.23|154|0
+Zaboka|IN|Mon, Nagaland|26.93|95.14|154|0
+Zabu|IN|Dohad, Gujarat|22.67|74.16|154|0
+Zada|IN|Amravati, Maharashtra|20.79|78.27|154|0
+Zadakla|IN|Bhavnagar, Gujarat|21.37|71.62|154|0
+Zadegaon|IN|Buldhana, Maharashtra|20.79|76.68|154|0
+Zadgaon|IN|Yavatmal, Maharashtra|20.42|78.52|154|0
+Zadgaon Gosavi|IN|Wardha, Maharashtra|20.68|78.60|154|0
+Zadi|IN|Nashik, Maharashtra|20.42|74.42|154|0
+Zadiyana|IN|Surendranagar, Gujarat|23.44|71.74|154|0
+Zadsi|IN|Wardha, Maharashtra|20.86|78.64|154|0
+Zafar Manzil|IN|Aligarh, Uttar Pradesh|27.95|78.47|154|0
+Zafarpur|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Zafarpur|IN|24 Paraganas North, West Bengal|22.38|88.45|154|0
+Zafarpur Mahawan|IN|Kaushambi, Uttar Pradesh|25.45|81.82|154|0
+Zaffarpur|IN|Ambala, Haryana|30.32|77.23|154|0
+Zaffarwal|IN|Gurdaspur, Punjab|31.92|75.33|154|0
+Zahirabad|IN|Sabar Kantha, Gujarat|23.61|72.95|154|0
+Zainuddinpur|IN|Ambedkar Nagar, Uttar Pradesh|26.54|82.83|154|0
+Zak|IN|Narmada, Gujarat|21.50|73.50|154|0
+Zakatkhana|IN|Bilaspur, Himachal Pradesh|31.28|76.71|154|0
+Zakhar|IN|Jamnagar, Gujarat|22.36|69.77|154|0
+Zakkepalligudur|IN|Spsr Nellore, Andhra Pradesh|14.75|79.89|154|0
+Zakkulanekkalam|IN|Krishna, Andhra Pradesh|16.54|80.75|154|0
+Zaliya|IN|Gondia, Maharashtra|21.56|80.26|154|0
+Zalki|IN|Vijayapura, Karnataka|17.25|75.80|154|0
+Zalki.B|IN|Kalaburagi, Karnataka|17.45|76.43|154|0
+Zalki K|IN|Kalaburagi, Karnataka|17.45|76.48|154|0
+Zalmor|IN|Banas Kantha, Gujarat|24.09|71.87|154|0
+Zaloora|IN|Baramulla, Jammu and Kashmir|34.41|74.37|154|0
+Zalutola|IN|Gondia, Maharashtra|21.46|80.19|154|0
+Zamaitha|IN|Jaunpur, Uttar Pradesh|26.58|82.47|154|0
+Zamar|IN|Surendranagar, Gujarat|22.82|71.76|154|0
+Zamin Athur|IN|Karur, Tamil Nadu|10.68|78.02|154|0
+Zamin Budur|IN|Chengalpattu, Tamil Nadu|12.34|80.03|154|0
+Zamin Degree|IN|Munger, Bihar|25.37|86.47|154|0
+Zamindevarkulam|IN|Tuticorin, Tamil Nadu|9.11|77.71|154|0
+Zamin Elampalli|IN|Namakkal, Tamil Nadu|11.22|77.88|154|0
+Zamin Katghar|IN|Azamgarh, Uttar Pradesh|26.09|83.00|154|0
+Zaminkollangondan|IN|Virudhunagar, Tamil Nadu|9.40|77.52|154|0
+Zamin Kottampatti|IN|Coimbatore, Tamil Nadu|10.59|77.01|154|0
+Zamin Paiyanur|IN|Chengalpattu, Tamil Nadu|12.64|80.19|154|0
+Zamin Suthamalli|IN|Ariyalur, Tamil Nadu|11.12|79.24|154|0
+Zamipur|IN|Unnao, Uttar Pradesh|26.25|80.82|154|0
+Zamkola|IN|Yavatmal, Maharashtra|20.06|78.95|154|0
+Zamkoli|IN|Nagpur, Maharashtra|20.73|79.19|154|0
+Zammalamadaka|IN|Palnadu, Andhra Pradesh|16.51|79.44|154|0
+Zammalamadaka|IN|Prakasam, Andhra Pradesh|15.91|79.88|154|0
+Zammavaram|IN|Spsr Nellore, Andhra Pradesh|14.72|79.72|154|0
+Zampodad|IN|Junagadh, Gujarat|21.52|70.25|154|0
+Zampodad|IN|Surendranagar, Gujarat|22.74|71.78|154|0
+Zamrala|IN|Botad, Gujarat|22.10|71.84|154|0
+Zamuang|IN|Aizawl, Mizoram|24.10|92.40|154|0
+Zandala|IN|Patan, Gujarat|15.59|72.33|154|0
+Zandpur|IN|Kangra, Himachal Pradesh|32.06|76.62|154|0
+Zangalapalli|IN|Tirupati, Andhra Pradesh|13.79|79.92|154|0
+Zangatihal|IN|Belagavi, Karnataka|16.25|74.72|154|0
+Zangkham|IN|Mon, Nagaland|26.80|95.16|154|0
+Zangla|IN|Kargil, Ladakh|33.67|76.88|154|0
+Zanjmer|IN|Bhavnagar, Gujarat|21.18|72.06|154|0
+Zankhari|IN|Tapi, Gujarat|21.11|73.40|154|0
+Zankharia|IN|Panch Mahals, Gujarat|22.47|73.52|154|0
+Zanlawn|IN|Kolasib, Mizoram|23.98|92.72|154|0
+Zanu|IN|Ahmadabad, Gujarat|23.02|72.69|154|0
+Zanzad|IN|Vadodara, Gujarat|15.59|73.26|154|0
+Zanzarka|IN|Ahmadabad, Gujarat|23.05|72.25|154|0
+Zanzarva|IN|Ahmadabad, Gujarat|23.03|72.29|154|0
+Zanziya|IN|Gondia, Maharashtra|21.35|80.20|154|0
+Zanzva panai|IN|Sabar Kantha, Gujarat|24.11|73.05|154|0
+Zanzwad|IN|Satara, Maharashtra|17.92|73.66|154|0
+Zaonger|IN|Kiphire, Nagaland|25.86|94.88|154|0
+Zap|IN|Palghar, Maharashtra|19.84|73.28|154|0
+Zapade|IN|Ratnagiri, Maharashtra|16.86|73.55|154|0
+Zapthi Lingareddypalli|IN|Siddipet, Telangana|18.01|78.69|154|0
+Zapthi Shivnoor|IN|Medak, Telangana|18.07|78.43|154|0
+Zapti Nacharam|IN|Siddipet, Telangana|17.97|78.86|154|0
+Zara|IN|Maharajganj, Uttar Pradesh|27.48|83.46|154|0
+Zara|IN|Hingoli, Maharashtra|19.65|77.38|154|0
+Zarada|IN|Parvathipuram Manyam, Andhra Pradesh|18.84|83.73|154|0
+Zarda|IN|Arvalli, Gujarat|23.55|73.52|154|0
+Zare|IN|Solapur, Maharashtra|18.33|75.14|154|0
+Zare|IN|Sangli, Maharashtra|17.38|74.93|154|0
+Zarebambar Vasahat|IN|Sindhudurg, Maharashtra|15.80|74.06|154|0
+Zarekathi|IN|Ahmednagar, Maharashtra|19.50|74.44|154|0
+Zare Wadi|IN|Ratnagiri, Maharashtra|17.02|73.41|154|0
+Zari|IN|Palghar, Maharashtra|20.12|72.92|154|0
+Zari|IN|Latur, Maharashtra|18.10|76.26|154|0
+Zari|IN|Parbhani, Maharashtra|19.32|76.45|154|0
+Zariawadi|IN|Narmada, Gujarat|21.92|73.73|154|0
+Zari Buzarg|IN|Dohad, Gujarat|22.68|74.36|154|0
+ZariChikhli|IN|Navsari, Gujarat|20.67|73.24|154|0
+Zaridungarda|IN|Dang, Gujarat|20.63|73.70|154|0
+Zarifnagar|IN|Sambhal, Uttar Pradesh|28.15|78.64|154|0
+ZariVansda|IN|Navsari, Gujarat|20.78|73.23|154|0
+Zarkona|IN|Baksa, Assam|26.61|91.58|154|0
+Zarnawadi|IN|Narmada, Gujarat|21.61|73.56|154|0
+Zaroli|IN|Valsad, Gujarat|20.24|72.90|154|0
+Zarpada|IN|Gondia, Maharashtra|20.80|79.99|154|0
+Zarpara|IN|Kachchh, Gujarat|22.84|69.65|154|0
+Zaru|IN|Kachchh, Gujarat|23.20|70.00|154|0
+Zarwad|IN|Nashik, Maharashtra|19.89|73.53|154|0
+Zarwani|IN|Narmada, Gujarat|21.81|73.71|154|0
+Zashinagar|IN|Gondia, Maharashtra|20.89|80.21|154|0
+Zatala|IN|Yavatmal, Maharashtra|19.99|78.34|154|0
+Zavame|IN|Phek, Nagaland|25.51|94.31|154|0
+Zawan|IN|Srinagar, Jammu and Kashmir|34.13|74.67|154|0
+Zawlpui|IN|Aizawl, Mizoram|23.04|92.34|154|0
+Zawngin|IN|Saitual, Mizoram|23.90|93.02|154|0
+Zawngling|IN|Saiha, Mizoram|22.27|93.04|154|0
+Zazam|IN|Patan, Gujarat|15.59|72.33|154|0
+Z.Bhavaram|IN|Kakinada, Andhra Pradesh|16.84|82.10|154|0
+Zeenabadu|IN|Alluri Sitharama Raju, Andhra Pradesh|18.01|82.96|154|0
+Zeera Basti|IN|Ballia, Uttar Pradesh|25.79|84.14|154|0
+Zekhada|IN|Patan, Gujarat|15.59|72.33|154|0
+Zelengphai|IN|Kangpokpi, Manipur|25.06|94.06|154|0
+Zeloma|IN|Phek, Nagaland|25.52|94.34|154|0
+Zenal|IN|Banas Kantha, Gujarat|24.33|72.04|154|0
+Zende Anjan|IN|Dhule, Maharashtra|21.52|74.96|154|0
+Zenhang Lamka|IN|Jiribam, Manipur|24.35|93.70|154|0
+Zephenyu|IN|Kohima, Nagaland|25.94|94.22|154|0
+Zer|IN|Chhotaudepur, Gujarat|15.59|73.30|154|0
+Zera|IN|Prayagraj, Uttar Pradesh|25.45|81.83|154|0
+Zerjitagadh|IN|Dohad, Gujarat|22.91|74.10|154|0
+Zethan|IN|Baramulla, Jammu and Kashmir|34.31|74.32|154|0
+Zezra|IN|Ahmadabad, Gujarat|23.04|72.71|154|0
+Zhadima|IN|Kohima, Nagaland|25.80|94.06|154|0
+Zianganj|IN|Purnia, Bihar|25.78|87.48|154|0
+Zikrakheda|IN|Dewas, Madhya Pradesh|22.69|76.25|154|0
+Zilariya|IN|Rajkot, Gujarat|22.46|70.61|154|0
+Zilasu|IN|Chamoli, Uttarakhand|30.41|79.32|154|0
+Zilbodi|IN|Chandrapur, Maharashtra|20.61|79.86|154|0
+Zilkabad|IN|Saran, Bihar|25.96|85.01|154|0
+Zilpa|IN|Nagpur, Maharashtra|21.34|78.68|154|0
+Zilpi|IN|Amravati, Maharashtra|21.46|76.81|154|0
+Zilvana|IN|Patan, Gujarat|15.59|71.87|154|0
+Zimela|IN|Gadchiroli, Maharashtra|19.28|80.09|154|0
+Zinavari|IN|Devbhumi Dwarka, Gujarat|22.02|69.93|154|0
+Zindapur|IN|Gaya, Bihar|24.69|84.94|154|0
+Zindpura|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Zingpuring|IN|Upper Subansiri, Arunachal Pradesh|28.19|94.23|154|0
+Zinjri|IN|Junagadh, Gujarat|21.61|70.19|154|0
+Zinkdi|IN|Kachchh, Gujarat|23.34|69.80|154|0
+Zinkiyali|IN|Morbi, Gujarat|22.95|70.83|154|0
+Zinzar|IN|Ahmadabad, Gujarat|22.74|72.34|154|0
+Zinzari|IN|Panch Mahals, Gujarat|22.53|73.67|154|0
+Zinza Vadar Mota|IN|Botad, Gujarat|22.05|71.74|154|0
+Zinzavadar Nana|IN|Botad, Gujarat|22.01|71.69|154|0
+Zinzuda|IN|Surendranagar, Gujarat|22.39|71.10|154|0
+Zinzuda|IN|Morbi, Gujarat|22.91|70.55|154|0
+Zinzva|IN|Sabar Kantha, Gujarat|23.46|72.94|154|0
+Zinzwa|IN|Mahisagar, Gujarat|23.21|73.75|154|0
+Zion|IN|Dima Hasao, Assam|24.46|92.84|154|0
+Zirad|IN|Raigad, Maharashtra|18.76|72.88|154|0
+Zirdo|IN|West Siang, Arunachal Pradesh|27.54|94.51|154|0
+Zitkiri|IN|Hamirpur, Uttar Pradesh|25.84|79.57|154|0
+Z.Medapadu|IN|Konaseema, Andhra Pradesh|16.91|81.90|154|0
+ZMelur|IN|Ariyalur, Tamil Nadu|11.25|79.40|154|0
+Zobawk|IN|Aizawl, Mizoram|22.86|92.82|154|0
+Zodga|IN|Buldhana, Maharashtra|20.93|76.19|154|0
+Zodga|IN|Washim, Maharashtra|20.56|77.55|154|0
+Zodga|IN|Akola, Maharashtra|20.47|77.18|154|0
+Zodin|IN|Lunglei, Mizoram|22.91|92.48|154|0
+Zohmun|IN|Aizawl, Mizoram|24.28|92.95|154|0
+Zohnuai|IN|Lunglei, Mizoram|22.90|92.76|154|0
+Zokhawthar|IN|Champhai, Mizoram|23.36|93.38|154|0
+Zolambe|IN|Sindhudurg, Maharashtra|15.83|73.95|154|0
+Zombadi|IN|Ratnagiri, Maharashtra|17.49|73.33|154|0
+Zonekareng|IN|Dhemaji, Assam|27.83|95.22|154|0
+Zoom|IN|West District, Sikkim|27.14|88.26|154|0
+Zoor|IN|Almora, Uttarakhand|29.60|79.66|154|0
+Zorawarpura|IN|Ganganagar, Rajasthan|29.76|73.45|154|0
+Zote e|IN|Champhai, Mizoram|23.49|93.34|154|0
+Zote S|IN|Serchhip, Mizoram|23.22|92.80|154|0
+Zotinga|IN|Buldhana, Maharashtra|20.07|76.36|154|0
+Zoupi|IN|Chandel, Manipur|24.30|93.87|154|0
+Zouzangtek|IN|Kangpokpi, Manipur|24.66|93.63|154|0
+Zoz|IN|Chhotaudepur, Gujarat|15.59|73.90|154|0
+Z Ragampeta|IN|Kakinada, Andhra Pradesh|17.16|82.04|154|0
+Zuangtui|IN|Aizawl, Mizoram|23.76|92.74|154|0
+Zubza|IN|Kohima, Nagaland|25.71|94.04|154|0
+Zudvali|IN|Gir Somnath, Gujarat|20.89|70.99|154|0
+Zuketsa|IN|Phek, Nagaland|25.54|94.24|154|0
+Zulakallu|IN|Palnadu, Andhra Pradesh|16.44|79.79|154|0
+Zummad|IN|Nandurbar, Maharashtra|21.74|74.30|154|0
+Zundal|IN|Ahmadabad, Gujarat|23.14|72.58|154|0
+Zundala|IN|Rajkot, Gujarat|21.84|71.08|154|0
+Zunzurwad|IN|Belagavi, Karnataka|16.60|75.24|154|0
+Zura|IN|Kachchh, Gujarat|23.43|69.62|154|0
+Zurhama|IN|Kupwara, Jammu and Kashmir|34.51|74.17|154|0
+Zurkheda|IN|Jalgaon, Maharashtra|21.06|75.39|154|0
+Zutlibari|IN|Dibrugarh, Assam|27.34|95.35|154|0
+Zuvvaladinne|IN|Spsr Nellore, Andhra Pradesh|14.79|80.07|154|0
+Zuvvaleru|IN|Prakasam, Andhra Pradesh|15.64|79.59|154|0
+Zuvvigunta|IN|Prakasam, Andhra Pradesh|15.44|79.72|154|0

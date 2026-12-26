@@ -1,0 +1,227 @@
+#!/usr/bin/env node
+// Can everybody use the page? Every screen of dist/, in light and dark, on a phone and on a laptop:
+//   npm run build && npm run screens                           all of it, three minutes
+//   npm run screens -- --size phone --theme dark --only first,ask
+// axe-core looks for what a screen reader, a keyboard or weak eyes would stumble over. Beside it: one h1 on each screen, no text
+// under 13 pixels, and nothing wider than a small phone. The script serves the folder itself and gives a fixed answer in Claude's
+// place: it needs no key, asks nobody and costs nothing.
+// GG_CHROME=/path/to/chrome takes another browser than Playwright's own.
+/* global window, document, getComputedStyle, NodeFilter -- the callbacks given to page.evaluate run in the page */
+import AxeBuilder from '@axe-core/playwright';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { dirname, extname, join, normalize } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
+import { chromium } from 'playwright';
+
+const SITE = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
+if (!existsSync(join(SITE, 'index.html'))) throw new Error('no dist/: run `npm run build` first');
+const { values: asked } = parseArgs({
+  options: { size: { type: 'string' }, theme: { type: 'string' }, only: { type: 'string' } },
+});
+const SIZES = {
+  phone: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
+  wide: { viewport: { width: 1366, height: 850 } },
+};
+const TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.woff2': 'font/woff2',
+};
+/** what the Ask service would send, with everything that an answer can have around it */
+const ANSWER = {
+  answer:
+    'Your 10th house, the one about work, is Taurus. Its ruler Venus sits in the 12th house, so tradition ties your work to what happens behind the scenes [c:abcdef12].',
+  sources: [
+    {
+      id: 'abcdef12',
+      title: 'The Brihat Jataka of Varaha Mihira',
+      chapter: 'Livelihood',
+      heading: '',
+      verse: '10.1',
+    },
+  ],
+  steps: ['The classical texts for “lord of the tenth house”'],
+  outcome: 'answered',
+  ai_generated: true,
+  disclaimer: 'AI-generated. Answers are written by a language model and can be wrong.',
+  receipt: {
+    checked: 3,
+    positions: 4,
+    corrected: true,
+    left_out: 1,
+    by_engine: false,
+    requests: 2,
+    input_tokens: 5200,
+    output_tokens: 180,
+    cost_usd: 0.0013,
+    seconds: 4.4,
+  },
+};
+const server = createServer((request, response) => {
+  if (request.url.startsWith('/api/')) {
+    response.writeHead(200, { 'content-type': 'application/json' });
+    return void response.end(JSON.stringify(ANSWER));
+  }
+  const path = normalize(join(SITE, decodeURIComponent(new URL(request.url, 'http://here').pathname)));
+  const file = existsSync(path) && statSync(path).isDirectory() ? join(path, 'index.html') : path;
+  const found = file.startsWith(SITE) && existsSync(file);
+  response.writeHead(found ? 200 : 404, { 'content-type': TYPES[extname(file)] ?? 'text/html; charset=utf-8' });
+  response.end(readFileSync(found ? file : join(SITE, 'missing.html')));
+});
+await new Promise((ready) => server.listen(0, '127.0.0.1', ready));
+const HERE = `http://127.0.0.1:${server.address().port}`;
+
+const press = (selector) => async (page) => {
+  await page.evaluate((s) => document.querySelector(s).click(), selector);
+};
+const tab = (name) => ({ at: '/', kept: { mode: 'transits' }, go: press(`[data-tab="${name}"]`) });
+const part = (id) => ({ at: '/?example=1', go: press(`[data-ksec="${id}"]`) });
+const SCREENS = {
+  first: { at: '/' },
+  moving: { at: '/', moves: true }, // for whoever has not asked for less motion: words that fade in must be readable, too
+  today: { at: '/', kept: { mode: 'transits' } },
+  almanac: tab('panchang'),
+  month: tab('month'),
+  events: {
+    ...tab('events'),
+    go: async (page) => {
+      await tab('events').go(page);
+      await page.locator('.ev-row').first().waitFor(); // the year is worked out first
+    },
+  },
+  find: tab('find'),
+  mine: tab('natal'),
+  birth: { at: '/', kept: { mode: 'kundali' } },
+  ask: { at: '/?example=1' },
+  answer: {
+    at: '/',
+    go: async (page) => {
+      await page.locator('.fv-ask').click();
+      await page.locator('#kAskLog .an-foot').waitFor();
+    },
+  },
+  details: {
+    at: '/',
+    go: async (page) => {
+      await SCREENS.answer.go(page);
+      await page.evaluate(() => document.querySelectorAll('#kAsk details').forEach((fold) => (fold.open = true)));
+    },
+  },
+  time: { at: '/', kept: { mode: 'transits' }, go: press('.dock-tog') },
+  ...Object.fromEntries(
+    [
+      'kOverview',
+      'kChart',
+      'kCompare',
+      'kPlanets',
+      'kDasha',
+      'kLedger',
+      'kGochara',
+      'kYear',
+      'kRemedies',
+      'kMatch',
+      'kFamily',
+    ].map((id) => [id, part(id)]),
+  ),
+  place: { at: '/', go: press('#locBtn') },
+  settings: { at: '/', go: press('#settingsBtn') },
+  glossary: { at: '/', go: press('#glossBtn') },
+  about: { at: '/about/' },
+  terms: { at: '/terms/' },
+  privacy: { at: '/privacy/' },
+  credits: { at: '/credits/' },
+  missing: { at: '/nowhere' },
+};
+
+/** what axe has no rule for */
+const look = () => {
+  const seen = (node) => node.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+  const open = document.querySelector('dialog[open]') ?? document.body;
+  const headings = [...document.querySelectorAll('h1')].filter(seen).map((h) => h.textContent.trim());
+  const small = new Map();
+  const words = document.createTreeWalker(open, NodeFilter.SHOW_TEXT);
+  while (words.nextNode()) {
+    const node = words.currentNode.parentElement;
+    if (!words.currentNode.data.trim() || !seen(node) || node.closest('svg, canvas, [aria-hidden="true"], sup, sub'))
+      continue;
+    const size = parseFloat(getComputedStyle(node).fontSize);
+    if (size < 12.95)
+      small.set(`${node.tagName.toLowerCase()}.${node.className || node.parentElement.className} ${size}px`, 1);
+  }
+  return { headings, small: [...small.keys()], wide: document.documentElement.scrollWidth - window.innerWidth };
+};
+
+let failed = 0;
+const say = (where, what) => {
+  failed += 1;
+  console.log(`FAIL ${where}: ${what}`);
+};
+const browser = await chromium.launch({
+  args: ['--no-proxy-server'],
+  ...(process.env.GG_CHROME && { executablePath: process.env.GG_CHROME }),
+});
+const sizes = asked.size ? asked.size.split(',') : Object.keys(SIZES);
+const themes = asked.theme ? asked.theme.split(',') : ['dark', 'light'];
+const names = asked.only ? asked.only.split(',') : Object.keys(SCREENS);
+const visit = async (context, theme, { at, kept = {}, go, moves }) => {
+  const page = await context.newPage();
+  if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto(`${HERE}/robots.txt`);
+  const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
+  await page.evaluate((s) => sessionStorage.setItem('graha-gati:v2', JSON.stringify(s)), state);
+  await page.goto(HERE + at, { waitUntil: 'load' });
+  if (existsSync(join(SITE, at, 'index.html')) || at.startsWith('/?')) await page.waitForTimeout(600);
+  await go?.(page);
+  await page.waitForTimeout(moves ? 3000 : 500);
+  return page;
+};
+await Promise.all(
+  sizes.flatMap((size) =>
+    themes.map(async (theme) => {
+      const context = await browser.newContext({ ...SIZES[size], reducedMotion: 'reduce' });
+      for (const name of names) {
+        const where = `${name} (${size}, ${theme})`;
+        try {
+          const page = await visit(context, theme, SCREENS[name]);
+          const { violations } = await new AxeBuilder({ page }).analyze();
+          for (const v of violations)
+            say(
+              where,
+              `${v.impact} ${v.id} at ${v.nodes.length}: ${v.nodes
+                .slice(0, 3)
+                .map((n) => n.target.join(' '))
+                .join(' | ')}`,
+            );
+          const { headings, small, wide } = await page.evaluate(look);
+          if (headings.length !== 1) say(where, `${headings.length} h1: ${headings.join(' | ')}`);
+          if (small.length) say(where, `text under 13 px: ${small.slice(0, 12).join(', ')}`);
+          if (wide > 0) say(where, `${wide} px wider than the window`);
+          if (size === 'phone') {
+            await page.setViewportSize({ width: 320, height: 640 });
+            await page.waitForTimeout(150);
+            const more = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+            if (more > 0) say(where, `${more} px wider than a window of 320`);
+          }
+          await page.close();
+        } catch (error) {
+          say(where, String(error).split('\n')[0]);
+        }
+      }
+      await context.close();
+    }),
+  ),
+);
+await browser.close();
+server.close();
+console.log(
+  failed ? `${failed} to repair` : `ok: ${names.length} screens, ${sizes.join(' and ')}, ${themes.join(' and ')}`,
+);
+process.exitCode = failed ? 1 : 0;

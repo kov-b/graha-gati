@@ -1,0 +1,36 @@
+{
+  "n": 61728,
+  "n2d": 2309,
+  "yoga": [
+    104, 327, 143, 13, 252, 9, 16, 488, 250, 21, 96, 62, 163, 14, 2, 124, 76, 15, 25, 116, 52, 11, 338, 375, 92, 137,
+    2062
+  ],
+  "named": {
+    "0": ["Lubdhaka", "Sirius"],
+    "1": ["Agastya", "Canopus"],
+    "2": ["Swati", "Arcturus"],
+    "3": ["", "Alpha Centauri"],
+    "4": ["Abhijit", "Vega"],
+    "5": ["Brahmahridaya", "Capella"],
+    "6": ["", "Rigel"],
+    "8": ["", "Achernar"],
+    "9": ["Ardra", "Betelgeuse"],
+    "11": ["Shravana", "Altair"],
+    "13": ["Rohini", "Aldebaran"],
+    "14": ["Chitra", "Spica"],
+    "15": ["Jyeshtha", "Antares"],
+    "16": ["Punarvasu", "Pollux"],
+    "19": ["", "Deneb"],
+    "21": ["Magha", "Regulus"],
+    "33": ["Angiras", "Alioth"],
+    "36": ["Kratu", "Dubhe"],
+    "38": ["Marichi", "Alkaid"],
+    "46": ["Dhruva", "Polaris"],
+    "69": ["Vasishtha", "Mizar"],
+    "80": ["Pulaha", "Merak"],
+    "85": ["Pulastya", "Phecda"],
+    "143": ["Krittika", "Pleiades"],
+    "237": ["Atri", "Megrez"],
+    "514": ["Arundhati", "Alcor"]
+  }
+}

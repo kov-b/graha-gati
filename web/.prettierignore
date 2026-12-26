@@ -1,0 +1,9 @@
+dist
+public
+package-lock.json
+src/ui/words
+tests/**/*recorded.json
+# large, old and dense: left as they are, so that a change to them shows as one
+src/ui/split
+page/classic.css
+page/index.html

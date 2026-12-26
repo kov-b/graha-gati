@@ -1,0 +1,373 @@
+/* The first visit (ADR 0138): what this is, beside the sky's wheel or above it on a phone, and the seal under an answer. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto; /* from the question to its answer without a blink, where the browser can */
+  }
+}
+.fv {
+  position: absolute;
+  z-index: 4;
+  left: max(28px, 50vw - 610px);
+  top: calc((100% - var(--mh)) / 2);
+  width: min(540px, 42vw);
+  display: grid;
+  gap: 18px;
+  color: #f5efe3;
+  /* it fades as the page scrolls, and then leaves: a button nobody sees must not ask */
+  --gone: calc(clamp(0, (var(--lp, 0) - 0.42) * 999, 1) * -200vw);
+  transform: translate(var(--gone), -50%) translateY(calc(var(--lp, 0) * -12vh));
+  opacity: clamp(0, calc(1 - var(--lp, 0) * 2.4), 1);
+}
+.fv:has(:focus-visible) {
+  --gone: 0px; /* reached with the keyboard */
+  opacity: 1;
+}
+/* what stands outside is not scrolled into it when it gets the focus */
+.land .land-stage {
+  overflow: clip;
+}
+/* the Moon may stand right behind the words */
+.fv::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -70px -90px;
+  background: radial-gradient(closest-side, rgba(6, 7, 26, 0.86) 55%, rgba(6, 7, 26, 0));
+}
+.fv p {
+  margin: 0;
+  text-wrap: pretty;
+}
+.fv .land-title {
+  font-size: clamp(44px, 4.9vw, 76px);
+}
+.fv-lead {
+  font: 500 clamp(16px, 1.35vw, 18.5px) / 1.5 var(--f-ui);
+  color: rgba(245, 239, 227, 0.94);
+}
+/* it looks like what it is: a question that is already typed */
+.fv-ask {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 60px;
+  padding: 7px 7px 7px 20px;
+  border: 1px solid rgba(243, 208, 138, 0.55);
+  border-radius: 30px;
+  background: rgba(8, 10, 32, 0.78);
+  box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.8);
+  color: #fff8e6;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.fv-q {
+  flex: 1;
+  font: 600 16px/1.3 var(--f-ui);
+  text-wrap: balance;
+}
+.fv-go {
+  flex: none;
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 23px;
+  background: linear-gradient(180deg, #f7dc9b, #e3b04b);
+  color: #1b1430;
+  font: 700 15.5px/1 var(--f-ui);
+  white-space: pre;
+}
+.fv-ask:hover {
+  border-color: #f3d08a;
+  box-shadow:
+    0 0 0 4px rgba(243, 208, 138, 0.16),
+    0 14px 40px -12px rgba(0, 0, 0, 0.8);
+}
+.fv-ask:focus-visible {
+  outline: 3px solid #f3d08a;
+  outline-offset: 4px;
+}
+.fv > .fv-own {
+  font: 500 15px/1.5 var(--f-ui);
+  color: rgba(245, 239, 227, 0.94);
+}
+.fv-note {
+  font: 400 13.5px/1.55 var(--f-ui);
+  color: rgba(245, 239, 227, 0.84);
+}
+.fv > :is(.fv-own, .fv-note) a {
+  color: #f3d08a;
+}
+@media (pointer: coarse) {
+  .fv-note a,
+  .fv-own a,
+  .an-foot a {
+    padding-block: 15px; /* a finger's 44px; the lines stay where they are */
+  }
+  #kAsk .k-seeds .pill,
+  .an-foot > summary,
+  .an-words > summary {
+    min-height: 44px;
+  }
+}
+/* words that don't fit (first.js), or a visitor who wants no motion: the sky grows with the words and scrolls away */
+.land.fv-tall .land-pin {
+  height: auto;
+}
+.land.fv-tall .land-stage {
+  --lp: 0;
+  position: relative;
+  top: 0;
+}
+.land.fv-tall .land-stage,
+body.rm .land .land-stage {
+  --mh: 0px;
+  height: max(min(80vh, 760px), var(--fv-h, 0px) + 215px);
+}
+/* side by side: the wheel makes room and keeps its own words in the middle; scrolling brings it back to the centre */
+@media (min-width: 1000px) {
+  .land .land-wheel {
+    left: calc(73% - var(--lp, 0) * 23%);
+    width: min(72vh, 47vw);
+  }
+  .land .land-hero {
+    left: 46%;
+    right: 0;
+  }
+  .land .land-hero .land-title {
+    font-size: clamp(34px, 3.5vw, 54px);
+  }
+  .land .land-hero .land-sub {
+    margin-top: 10px;
+    font-size: 13.5px;
+  }
+  /* the names of the planets in the sky stay out of the words, until those have gone */
+  .land .land-sky .sh-ov {
+    -webkit-mask-image: linear-gradient(90deg, rgb(0 0 0 / var(--lp, 0)) 45%, #000 50%);
+    mask-image: linear-gradient(90deg, rgb(0 0 0 / var(--lp, 0)) 45%, #000 50%);
+  }
+  /* what "Transits" and "Kundali" are, in the page's own words */
+  body .mode-seg.big .ms-t small {
+    display: block;
+    font-size: 13px;
+    opacity: 1;
+  }
+}
+.land .land-cue {
+  display: none; /* it would stand on the name of a planet or of the rising sign */
+}
+/* one under the other: the words, and below them the wheel, rising */
+@media (max-width: 999px) {
+  .fv {
+    left: 0;
+    right: 0;
+    top: 0;
+    width: auto;
+    max-width: 620px;
+    margin-inline: auto;
+    padding: clamp(14px, 3.4vh, 56px) 20px 0;
+    gap: clamp(11px, 1.8vh, 20px);
+    transform: translate(var(--gone), calc(var(--lp, 0) * -12vh));
+  }
+  .fv::before {
+    inset: 0 -40px -40px;
+    background: linear-gradient(rgba(6, 7, 26, 0.72) 80%, rgba(6, 7, 26, 0));
+  }
+  .fv .land-title {
+    font-size: clamp(33px, 10.3vw, 72px);
+  }
+  .fv-lead {
+    font-size: clamp(15px, 2.4vw, 18.5px);
+    line-height: 1.45;
+  }
+  .fv-ask {
+    padding-left: 18px;
+    gap: 10px;
+  }
+  .fv-q {
+    font-size: clamp(14.5px, 4vw, 16.5px);
+  }
+  .fv-go {
+    padding: 0 16px;
+  }
+  .fv-note {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .land .land-wheel {
+    --r: min(47vw, 40vh);
+    width: calc(2 * var(--r));
+    top: calc(
+      (1 - var(--lp, 0)) * max(100% - var(--mh) + 4vw, var(--fv-h, 0px) + var(--r) + 10px) + var(--lp, 0) * 47%
+    );
+  }
+  .land .land-hero {
+    display: none;
+  }
+  /* the sky's own names, buttons and credit come when the words have gone */
+  .land .land-sky .sh-ov {
+    opacity: clamp(0, calc((var(--lp, 0) - 0.4) * 5), 1);
+  }
+  .land .land-sky .sh-act,
+  .land .land-sky .sh-credit {
+    left: 0;
+    right: 0;
+    transform: translateY(calc(clamp(0, (0.5 - var(--lp, 0)) * 99, 1) * 260px));
+    transition: transform 0.35s var(--ease-out);
+  }
+  .land .land-sky .sh-act {
+    bottom: calc(var(--inb) + var(--mh) + 52px);
+    justify-content: center;
+  }
+  .land .land-sky .sh-credit {
+    bottom: calc(var(--inb) + var(--mh) + 12px);
+    width: 190px;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .sh-cr-long {
+    display: none;
+  }
+  .land .land-sky .sh-act:focus-within,
+  .land.fv-tall .land-sky :is(.sh-act, .sh-credit),
+  body.rm .land .land-sky :is(.sh-act, .sh-credit) {
+    transform: none;
+  }
+  /* there they stand below the arc, not on it */
+  .land.fv-tall .land-wheel,
+  body.rm .land .land-wheel {
+    -webkit-mask-image: linear-gradient(#000 45px, transparent 80px);
+    mask-image: linear-gradient(#000 45px, transparent 80px);
+  }
+}
+@media (max-width: 360px) {
+  .fv-go span {
+    display: none;
+  }
+}
+/* the first view is a night sky by day too: its planets in the colours of the night */
+:root[data-gg-theme='light'] .land {
+  --c-su: #f6a03b;
+  --c-mo: #e4e9f7;
+  --c-ma: #f26b5e;
+  --c-me: #4ed1a0;
+  --c-ju: #f5cf5a;
+  --c-ve: #f3a8dd;
+  --c-sa: #8ca1f7;
+  --c-ra: #b39ee6;
+  --c-ke: #d9ae86;
+}
+/* "Night vision" is all red, as the sky already is there */
+:root[data-gg-theme='red'] .land :is(.fv, .land-wheel, .land-hero) {
+  filter: grayscale(1) sepia(1) hue-rotate(-50deg) saturate(6) brightness(0.8);
+}
+#kAskLog:focus {
+  outline: none; /* put there by the page, not by the visitor (first.js) */
+}
+/* how an answer was made, folded away under it: one line, and the rest after a tap */
+.an-foot,
+.an-words {
+  max-width: 68ch;
+  font: 400 14.5px/1.55 var(--f-ui);
+  color: var(--fg-2);
+}
+.an-foot > summary,
+.an-words > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  min-height: 36px;
+  cursor: pointer;
+  list-style: none;
+}
+.an-foot > summary::-webkit-details-marker,
+.an-words > summary::-webkit-details-marker {
+  display: none;
+}
+.an-seal::before {
+  content: '';
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background: var(--good);
+  -webkit-mask: var(--tick) center / contain no-repeat;
+  mask: var(--tick) center / contain no-repeat;
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill-rule='evenodd' d='M10 0a10 10 0 1 0 0 20 10 10 0 0 0 0-20m5.3 6.9-6.4 7.4-4.2-3.9 1.4-1.5 2.7 2.5 5-5.8z'/%3E%3C/svg%3E");
+}
+.an-seal > span:first-of-type {
+  font-weight: 600;
+  color: var(--fg);
+}
+.an-do,
+.an-words > summary {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.an-do::before {
+  content: '·';
+  margin-right: 8px;
+  color: var(--fg-3);
+}
+.an-foot p,
+.an-list,
+.an-words dl {
+  margin: 0 0 10px;
+  padding: 0;
+}
+.an-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+  list-style: none;
+}
+.an-list b,
+.an-words dt {
+  font-weight: 600;
+  color: var(--fg);
+}
+.an-foot .an-is {
+  font-size: 13.5px;
+  color: var(--fg-3);
+}
+.an-foot a {
+  color: var(--link);
+}
+.an-words dl {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+}
+.an-words dd {
+  margin: 0;
+}
+.k-seeds .fv-own {
+  flex-basis: 100%;
+  margin: 6px 0 0;
+  font: 400 14px/1.5 var(--f-ui);
+  color: var(--fg-2);
+}
+.k-seeds .fv-own a {
+  color: var(--link);
+}
+.k-seeds .fv-trap {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  padding-top: 4px;
+  font-size: 13.5px;
+}
+
+/* the words are there at once: no cover over them while the rest loads (ADR 0144) */
+html.first-visit .splash {
+  display: none;
+}
+
+/* "Today in the sky" stood above nothing until one of the two halves was chosen: the large interface hides the day's cards till then */
+body.mode-choose.front #pstrip {
+  display: grid !important;
+}

@@ -1,0 +1,41 @@
+Qabar Wala|IN|Sri Muktsar Sahib, Punjab|30.30|74.37|154|0
+Qadarchawk|IN|Budaun, Uttar Pradesh|28.04|79.12|154|0
+Qadarganj|IN|Bareilly, Uttar Pradesh|28.96|79.70|154|0
+Qadarwala|IN|Moga, Punjab|30.95|75.14|154|0
+Qadian Wali|IN|Jalandhar, Punjab|31.24|75.63|154|0
+Qadrabad|IN|Sambhal, Uttar Pradesh|28.07|78.76|154|0
+Qadrabad|IN|Bijnor, Uttar Pradesh|19.29|78.44|154|0
+Qaimoh|IN|Kulgam, Jammu and Kashmir|33.74|75.14|154|0
+Qasbiyar|IN|Pulwama, Jammu and Kashmir|33.81|74.81|154|0
+Qasimpur|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Qazi Mohalla|IN|Budaun, Uttar Pradesh|28.04|79.13|154|0
+Qazipura|IN|Moradabad, Uttar Pradesh|28.83|78.77|154|0
+Qazi Sarai Urf Kankar Sarai|IN|Amroha, Uttar Pradesh|28.90|78.47|154|0
+Qaziwala|IN|Bijnor, Uttar Pradesh|29.42|78.10|154|0
+Qila Hakima|IN|Sangrur, Punjab|30.32|75.72|154|0
+Qila Lal Singh|IN|Gurdaspur, Punjab|31.88|75.17|154|0
+Qilla Kavi Santokh|IN|Tarn Taran, Punjab|31.47|74.87|154|0
+Quadirabad|IN|Siddharth Nagar, Uttar Pradesh|27.20|82.65|154|0
+Quarsi|IN|Aligarh, Uttar Pradesh|27.91|78.11|154|0
+Queelakhal|IN|Rudra Prayag, Uttarakhand|30.41|78.93|154|0
+Queralla|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Queralli|IN|Bageshwar, Uttarakhand|29.84|79.78|154|0
+Querim|IN|South Goa, Goa|15.46|73.99|154|0
+Querim|IN|North Goa, Goa|15.64|73.22|154|0
+Querim|IN|North Goa, Goa|15.29|75.96|154|0
+Quibang|IN|Anjaw, Arunachal Pradesh|27.58|96.40|154|0
+Quila Nau|IN|Faridkot, Punjab|30.65|74.74|154|0
+Quilashapur|IN|Jangoan, Telangana|14.90|76.59|154|0
+Quilmuqam|IN|Bandipora, Jammu and Kashmir|34.44|74.57|154|0
+Quinal|IN|Shimla, Himachal Pradesh|31.21|77.41|154|0
+Quiranpani|IN|North Goa, Goa|15.70|73.71|154|0
+Quitarh|IN|Pithoragarh, Uttarakhand|29.50|80.28|154|0
+Quiti GDS|IN|Pithoragarh, Uttarakhand|29.99|80.14|154|0
+Qumaspur|IN|Sonipat, Haryana|28.96|77.08|154|0
+Qusba Ichauli|IN|Barabanki, Uttar Pradesh|26.98|81.59|154|0
+Qutabagarh|IN|North West, Delhi|28.80|77.04|154|0
+Qutabpur|IN|Hisar, Haryana|29.13|75.78|154|0
+Qutbullahpur|IN|Ranga Reddy, Telangana|17.38|78.64|154|0
+Qutubnagar|IN|Sitapur, Uttar Pradesh|27.43|80.53|154|0
+Qutubpur|IN|Saharanpur, Uttar Pradesh|30.03|77.33|154|0
+Qyampur|IN|Barabanki, Uttar Pradesh|26.87|81.68|154|0

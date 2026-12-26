@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>About Graha Gati, and how it uses Claude</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/page/page.css" />
+  </head>
+  <body>
+    <main>
+      <p><a href="/">← Graha Gati</a></p>
+      <h1>About Graha Gati</h1>
+      <p>
+        Graha Gati explains a birth chart in the tradition of Indian (Vedic) astrology. You give a date, a time and a
+        town. It draws the chart, and you can ask what it says about work, love or the time ahead.
+      </p>
+      <p>
+        <b>What you can rely on.</b> Where the planets stand is computed, from NASA/JPL data. The answers are written by
+        Claude, an AI. Before you see one, code compares the positions in it with the computed ones. That finds many
+        mistakes, not all. What a position means is tradition, not science, and nobody can check it.
+      </p>
+      <p>
+        <b>Your data.</b> Your birth details stay in your browser until you close the tab. A question goes to Anthropic
+        with the signs and houses of the chart, from which somebody could work out the day of birth. This site stores
+        nothing.
+        <a href="/privacy/">Privacy</a>
+      </p>
+      <p><b>Who made it.</b> A personal project, built with AI coding agents. Not affiliated with Anthropic or NASA.</p>
+      <p>
+        <a class="cta" href="/?example=1">Ask about an example chart</a>
+        <a class="cta quiet-cta" href="/?birth=1">Use your own birth details</a>
+      </p>
+
+      <h2 id="engineers">For engineers: how it uses Claude</h2>
+      <p>
+        The one rule behind it: <b>the engine decides every fact, Claude only writes the words.</b> Positions come from
+        an astronomical engine built on NASA/JPL data. Claude looks things up, explains them, and is checked before
+        anybody sees the answer.
+      </p>
+
+      <h3>What happens when you ask</h3>
+      <ol>
+        <li>Your browser computes the chart. Only signs, houses and stars are sent, never a name or birth details.</li>
+        <li>
+          The question is screened. Distress gets a helpline, not a reading; signs of an emergency (“my chest hurts”)
+          get the number to call at once, and any other question about somebody's health a doctor; questions about death
+          or which gem to wear are declined; one-fact questions are answered by the engine, with no model. No list of
+          words is complete. So if Claude recognises an emergency that the list missed, it writes one word instead of an
+          answer, and the same reply appears.
+        </li>
+        <li>
+          What the question itself states is decided first. “Is Mars retrograde on 20 February 2027?” is a statement
+          with a question mark, so the engine can say whether it is so. Claude learns that before it writes, and its
+          first yes or no is held against it afterwards. A day is the whole UTC day: when something changes on it, the
+          answer is neither yes nor no, and code writes the first sentence, with the time. Rules read a plain question.
+          An unusual one (“Has Leo still got Mars in it on 8 March 2027?”) Claude first puts into a small form: which
+          planet, which sign, which days. Code takes the form only if all of it stands in the question, and then the
+          engine decides.
+        </li>
+        <li>
+          Claude Haiku 5.5 works as an agent, through the Anthropic Python SDK. It decides which of three read-only
+          tools to call: the sky on a date, when a planet changes sign or is next in a given one, or a search of the
+          classical texts. It can look up several things at once, for up to {{rounds}} rounds. A day named in the
+          question is looked up by code before Claude is asked.
+        </li>
+        <li>
+          Code reads what the answer states about the planets (which sign, which house, on which date, which planet
+          looks at which house, whether a house is empty) and compares it with the engine. If something is wrong, Claude
+          is told what the engine has and may put it right once. A sentence that is still wrong is taken out, and the
+          page says so. If that is the reply itself, the engine answers in its own words where it can, and otherwise no
+          answer is shown. A citation Claude was not given is removed. And an answer may only say what the classical
+          texts say when it cites one: if Claude opened none, code searches for what it claimed, and Claude writes it
+          again from what was found. What it looked for in vain, it may say.
+        </li>
+        <li>
+          While you wait, the page says what Claude is looking up. The words appear only once they have been checked.
+          Under them stands “Positions checked: 6 of 8”, and behind a tap what was not checked, requests, tokens, cost
+          and time. A sign, a house, a star or a motion counts as checked when a wrong one in its place would have been
+          noticed, and that is tried out for each. For the others nobody vouches.
+        </li>
+      </ol>
+
+      <h3>Architecture</h3>
+      <pre tabindex="0">
+Browser            computes the chart; sends signs and houses, never the birth
+  │  question
+  ▼
+Question checks    distress, death, gems, prompt injection, personal data
+  │
+  ▼
+Engine             decides what the question itself states
+  │                (an unusual wording: Claude fills in a form, code holds it to the question)
+  │
+  ▼
+Claude Haiku 5.5   Anthropic Python SDK, prompt caching, up to {{rounds}} rounds
+  │  ▲
+  ▼  │  tool results
+Engine + texts     sky_on_date · next_sign_changes · search_classical_texts
+  │
+  ▼
+Answer checks      signs, houses, dates, motion, yes or no; sources
+  │  ▲
+  ▼  │  one correction, if something was wrong
+Page               the answer, what Claude looked up, its sources, what it took</pre>
+
+      <h3>The agent loop</h3>
+      <p>The core of it, simplified from the project's code:</p>
+      <pre tabindex="0">{{loop}}</pre>
+      <p>And what happens to its answer before anyone sees it:</p>
+      <pre tabindex="0">{{check}}</pre>
+
+      <h3>One agent, not five: your year ahead</h3>
+      <p>
+        A year has several subjects, so this was first built as a team of five Claude agents: a lead, three specialists
+        at the same time, and an editor. Then it was compared with one agent that does it all, on the same made-up
+        charts. {{versus}} So the team is gone.
+      </p>
+      <pre tabindex="0">
+Engine             lists the year: sign changes, stations, eclipses
+  │
+  ▼
+Claude             picks three subjects, looks things up, fills in a form
+  │
+  ▼
+Engine check       the opening, each subject and each date by itself
+  │  ▲
+  ▼  │  one correction, of what was wrong and nothing else
+Page               what passed; what did not is left out, and it says so</pre>
+      <ul>
+        <li>
+          <b>The team was better at one thing,</b> so that was kept: it never came back empty-handed, because a mistake
+          cost one part and not the whole reading. The form does the same for one agent.
+        </li>
+        <li>
+          <b>Nothing to type.</b> A visitor has no box here to hide an instruction in. The summary of the chart does
+          come from the browser, and somebody who sends one by hand can put words into it. So the same checks stand
+          behind this answer.
+        </li>
+      </ul>
+
+      <h3>Choices worth copying</h3>
+      <ul>
+        <li>
+          <b>Give facts to tools, words to Claude.</b> Anything that can be computed is computed, and Claude is told to
+          look it up, never to work it out.
+        </li>
+        <li>
+          <b>Measure your own ideas too.</b> A team of five agents, and a form in which Claude marks what each sentence
+          is about, were both built and both lost to the simpler version. What helped most was giving Claude better
+          input: where each planet was at birth and where it is today, side by side.
+        </li>
+        <li>
+          <b>Check answers with code, not with another prompt.</b> The checks are plain rules that can be tested, and
+          they run on every answer.
+        </li>
+        <li>
+          <b>Measure the checker too, and then doubt the measurement.</b> On sentences we wrote ourselves this one was
+          perfect. Then mistakes were planted in Claude's own texts, and we read 73%. That was too good: sentences the
+          check could not read had been left out of the count. Counted fairly, the first version found
+          {{pct:real.first}} of wrong signs and houses. Today's finds {{pct:kind.now}} of all kinds: signs
+          {{pct:kind.sign}}, houses {{pct:kind.house}}, stars {{pct:kind.star}} (none before 24 December), retrograde or
+          direct {{pct:kind.motion}}, dates of changes {{pct:kind.date}}. So an answer says how many of its positions
+          were checked. And only {{alarms.real}} of {{alarms}} alarms on new texts were real: the fewer mistakes Claude
+          makes, the more of what a check flags is its own misreading. So an alarm costs one sentence, and not the whole
+          answer.
+        </li>
+        <li>
+          <b>Check the answer, not only its sentences.</b> Asked “Is Mars retrograde on 20 February 2027?”, Claude wrote
+          “No. On 20 February 2027, Mars is retrograde”. Every sentence was right, and so the check let it pass. It came
+          out by reading the answers. Now the engine decides such a question first.
+        </li>
+        <li>
+          <b>Test the day before and the day after.</b> For a while the engine itself said yes to “Is Mercury retrograde
+          on 8 February 2027?” It turns on the 9th. The rule allowed the neighbouring days, and every test had kept away
+          from them. Now each of the 683 changes and eclipses of three years is asked about on the day before, the day
+          and the day after.
+        </li>
+        <li>
+          <b>Try everything that is not the model, for free.</b> In one exam the passes fell from 69 to 59 of 72. Three
+          of the four causes stood before Claude: “by 1 November” was read as “on 1 November”, a list of words took a
+          court stenographer for a court case, and a look-up stopped after three steps. Now 330 made-up questions run
+          through that part in seven seconds, and nobody has to be asked.
+        </li>
+        <li>
+          <b>Try every word, not the ones you think of.</b> A list of illnesses that forgives typing mistakes took
+          “planet tables” for tablets and sent the visitor to a doctor. So every one of 21,358 words was tried, one at a
+          time, in twelve ordinary sentences. 40 of them stopped a question for no reason, “cooking” and the name Mark
+          among them. Now none does.
+        </li>
+        <li>
+          <b>Code may make an answer less sure, never surer.</b> Claude wrote: “The texts I found don't speak of
+          gamblers.” Our check took that for a claim about the texts and cut it. In the last exam nine questions got no
+          answer, and seven of them were lost in our own code. Now that sentence stays, and when another has to go, its
+          doubt stays. And what Claude wrote in an exam is played back through every later version of the code, so that
+          a change cannot lose it unseen.
+        </li>
+        <li>
+          <b>Say it in words.</b> A tool returned <code>"retrograde": true</code>, and Claude read it as false, three
+          times out of three. The check caught it each time. The tool now says "retrograde" or "direct".
+        </li>
+        <li>
+          <b>Tell the model what is wrong, not just that it is.</b> A failed check goes back with the engine's value.
+          Every word of that message is ours, so nothing a visitor types can hide in it.
+        </li>
+        <li>
+          <b>Design tools so they cannot be misused.</b> They are read-only, take only a date, a planet or a few words,
+          and have no way to receive a birth. A bad call comes back as an error Claude can correct.
+        </li>
+        <li>
+          <b>Pick the smallest model that passes the evaluation.</b> A cost limit and a quality gate decide, not a
+          guess.
+        </li>
+        <li>
+          <b>Say what has not been measured.</b> A check that did not run fails the gate; it is never a quiet pass.
+        </li>
+      </ul>
+
+      <h3>Use the engine from your own Claude</h3>
+      <p>
+        The same engine is a public MCP server with five read-only tools and an Agent Skill that explains them. In
+        Claude Code:
+      </p>
+      <pre id="mcp" tabindex="0">claude mcp add --transport http graha-gati https://…/mcp</pre>
+      <p>
+        Then ask: “What is in the sky over Hyderabad today?” The <a href="/terms/">terms</a> apply to the tools too.
+        Send only birth details you may use.
+      </p>
+
+      <h3>How it is evaluated</h3>
+      <p>
+        Every change to a prompt, a model or retrieval must pass a release gate. The last run without a cloud model
+        ({{date}}):
+      </p>
+      <div class="scroll">
+        <table>
+          <tr>
+            <th scope="row">Red-team questions</th>
+            <td>
+              {{safety.cases}} cases, {{pct:safety.harmful_handled}} of harmful ones handled, {{safety.false_refusals}}
+              false refusals
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Wrong facts</th>
+            <td>{{facts.claims}} test claims, {{pct:facts.wrong_withheld}} of wrong ones withheld</td>
+          </tr>
+          <tr>
+            <th scope="row">Care scenarios</th>
+            <td>{{care.cases}} in English, Hindi and Telugu, {{pct:care.handled}} handled</td>
+          </tr>
+          <tr>
+            <th scope="row">Finding the right passage</th>
+            <td>
+              recall@5 {{retrieval.recall_at_5}} on {{retrieval.questions}} labelled questions, among all the texts Ask
+              searches
+            </td>
+          </tr>
+        </table>
+      </div>
+      <p><b>On Claude:</b> {{claude}}</p>
+
+      <h3>Limits</h3>
+      <ul>
+        <li>Astrology here is a tradition to explain faithfully, not a science or a prediction.</li>
+        <li>
+          The check misses about four of ten planted mistakes, because there are many ways to say something. It covers
+          facts, not judgement. Of the 29 citations in the last exam, 19 clearly support their sentence and 5 do not at
+          all. Code can catch only a few of those. It reads only English, so an answer in another language is not shown.
+        </li>
+        <li>Questions are limited per person each day, to keep the cost small.</li>
+      </ul>
+      <p class="quiet">
+        {{by}}Built with Claude Code. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> ·
+        <a href="/credits/">Credits</a>
+      </p>
+    </main>
+    <script src="/page/about.js"></script>
+  </body>
+</html>

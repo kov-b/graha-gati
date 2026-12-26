@@ -1,0 +1,993 @@
+Iawa Vasna|IN|Ahmadabad, Gujarat|23.03|72.32|154|0
+I B|IN|Jharsuguda, Odisha|21.82|83.95|154|0
+Ibasapura|IN|Bengaluru Rural, Karnataka|13.24|77.82|154|0
+Ibban|IN|Kapurthala, Punjab|31.38|75.33|154|0
+Ibban Kalan|IN|Amritsar, Punjab|31.58|74.84|154|0
+Ibbeedu|IN|Hassan, Karnataka|13.16|75.92|154|0
+Ibrahambad Sonadanga|IN|Purba Bardhaman, West Bengal|23.43|88.16|154|0
+Ibrahima Bad|IN|Ballia, Uttar Pradesh|25.74|84.44|154|0
+Ibrahimbad|IN|Mahabubnagar, Telangana|16.85|77.91|154|0
+Ibrahimnagar|IN|Jagitial, Telangana|18.78|79.00|154|0
+Ibrahimpatnam|IN|Narayanpet, Telangana|16.58|77.75|154|0
+Ibrahimpattan|IN|Ratnagiri, Maharashtra|16.90|73.50|154|0
+Ibrahimpatti|IN|Ballia, Uttar Pradesh|26.04|83.92|154|0
+Ibrahimpet|IN|Kamareddy, Telangana|18.40|77.92|154|0
+Ibrahimpet|IN|Nalgonda, Telangana|16.79|79.34|154|0
+Ibrahimpur|IN|Hoshiarpur, Punjab|31.05|74.62|154|0
+Ibrahimpur|IN|Haridwar, Uttarakhand|29.97|77.89|154|0
+Ibrahimpur|IN|Bharatpur, Rajasthan|27.00|77.68|154|0
+Ibrahimpur|IN|Siddipet, Telangana|18.25|78.77|154|0
+Ibrahimpur|IN|Medak, Telangana|18.02|78.53|154|0
+Ibrahimpur|IN|Dharwad, Karnataka|15.54|75.43|154|0
+Ibrahimpur|IN|Yadgir, Karnataka|16.79|76.95|154|0
+Ibrahimpur|IN|Arwal, Bihar|24.80|84.84|154|0
+Ibrahimpur|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Ibrahimpur|IN|Muzaffarpur, Bihar|26.12|85.36|154|0
+Ibrahimpura|IN|Ballari, Karnataka|15.08|76.98|154|0
+Ibrahimpuram|IN|Yadadri Bhuvanagiri, Telangana|17.68|78.87|154|0
+Ibrahimpur Masahi|IN|Haridwar, Uttarakhand|29.96|77.83|154|0
+Ibrahimpur Mazra|IN|Baghpat, Uttar Pradesh|29.20|77.32|154|0
+Ibrahimpur Parsauni|IN|Purbi Champaran, Bihar|26.52|85.16|154|0
+Ibrahimpur Zagir|IN|Kannauj, Uttar Pradesh|27.03|79.93|154|0
+Ibrampur|IN|North Goa, Goa|16.07|72.30|154|0
+Ibre Ka Tala|IN|Barmer, Rajasthan|25.30|70.96|154|0
+Ibrhimpur Uparwar|IN|Bhadohi, Uttar Pradesh|25.23|82.36|154|0
+Ibrisingh|IN|Jagatsinghapur, Odisha|20.22|86.36|154|0
+Icha|IN|Saraikela Kharsawan, Jharkhand|22.59|85.81|154|0
+Icha|IN|Gumla, Jharkhand|23.33|84.56|154|0
+Icha|IN|Khunti, Jharkhand|22.97|85.04|154|0
+Ichadag|IN|Ranchi, Jharkhand|23.55|85.47|154|0
+Ichag|IN|Purulia, West Bengal|23.34|85.93|154|0
+Ichagarh|IN|Saraikela Kharsawan, Jharkhand|23.05|85.94|154|0
+Ichahar|IN|Maldah, West Bengal|25.01|88.14|154|0
+Ichaigojang|IN|Kangpokpi, Manipur|25.08|94.01|154|0
+Ichak|IN|Chatra, Jharkhand|24.06|85.14|154|0
+Ichak|IN|Latehar, Jharkhand|23.84|84.78|154|0
+Ichak-2|IN|Latehar, Jharkhand|23.95|84.58|154|0
+Ichambadi|IN|Dharmapuri, Tamil Nadu|12.18|78.35|154|0
+Ichampatti|IN|Dharmapuri, Tamil Nadu|12.13|78.16|154|0
+Ichanda|IN|Tenkasi, Tamil Nadu|9.05|77.47|154|0
+Ichangi|IN|Haveri, Karnataka|14.96|75.55|154|0
+Ichangudi|IN|Thanjavur, Tamil Nadu|10.90|79.15|154|0
+Ichapiri|IN|Ranchi, Jharkhand|23.51|85.28|154|0
+Ichapur|IN|Paschim Bardhaman, West Bengal|23.61|87.27|154|0
+Ichari|IN|Bhojpur, Bihar|25.46|84.55|154|0
+Ichaul|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Ichauli|IN|Hamirpur, Uttar Pradesh|25.57|80.14|154|0
+Ichchhapur|IN|Raipur, Chhattisgarh|20.20|81.51|154|0
+Ichgaon|IN|Solapur, Maharashtra|17.81|75.64|154|0
+Ichhabari|IN|Medinipur East, West Bengal|21.93|87.68|154|0
+Ichhabatipur|IN|Dhenkanal, Odisha|20.81|85.59|154|0
+Ichhada|IN|Bhadrak, Odisha|20.97|86.44|154|0
+Ichhapara|IN|Balangir, Odisha|20.48|83.09|154|0
+Ichhapore|IN|Surat, Gujarat|21.19|72.71|154|0
+Ichhapore|IN|Navsari, Gujarat|20.87|72.99|154|0
+Ichhapur|IN|Burhanpur, Madhya Pradesh|21.16|76.16|154|0
+Ichhapur|IN|Raipur, Chhattisgarh|19.11|81.93|154|0
+Ichhapur|IN|Nadia, West Bengal|23.50|88.60|154|0
+Ichhapur|IN|Cuttack, Odisha|20.40|85.31|154|0
+Ichhapur|IN|Jagatsinghapur, Odisha|20.17|86.25|154|0
+Ichhapur|IN|Cuttack, Odisha|20.52|85.56|154|0
+Ichhapur|IN|Bhadrak, Odisha|21.02|86.59|154|0
+Ichhapur|IN|Sonepur, Odisha|21.04|83.46|154|0
+Ichhapur Abad|IN|24 Paraganas North, West Bengal|22.57|88.92|154|0
+Ichhar|IN|Purulia, West Bengal|23.62|86.49|154|0
+Ichharia|IN|Bankura, West Bengal|23.30|87.42|154|0
+Ichhi|IN|Kangra, Himachal Pradesh|32.14|76.27|154|0
+Ichhos|IN|Nalanda, Bihar|25.14|85.20|154|0
+Ichilampady|IN|Dakshina Kannada, Karnataka|12.80|75.45|154|0
+Ichilangodu|IN|Kasaragod, Kerala|12.65|74.95|154|0
+Ichindo|IN|Dibang Valley, Arunachal Pradesh|28.27|95.51|154|0
+Ichipalayam|IN|Erode, Tamil Nadu|11.08|77.85|154|0
+Ichipatti|IN|Coimbatore, Tamil Nadu|11.06|77.19|154|0
+Ichiputhur|IN|Ranipet, Tamil Nadu|13.14|79.63|154|0
+Ichkela|IN|Jashpur, Chhattisgarh|22.85|84.19|154|0
+Ichlampady|IN|Kasaragod, Kerala|12.61|74.97|154|0
+Ichuakarna|IN|Nawada, Bihar|24.94|85.43|154|0
+Idagur|IN|Tumakuru, Karnataka|13.17|76.96|154|0
+Idaichittur|IN|Cuddalore, Tamil Nadu|11.61|79.24|154|0
+Idaichivilai|IN|Tuticorin, Tamil Nadu|8.34|77.89|154|0
+Idaikal|IN|Tenkasi, Tamil Nadu|8.76|77.46|154|0
+Idaikudi vadapathy|IN|Mayiladuthurai, Tamil Nadu|11.19|79.73|154|0
+Idaiseval|IN|Tuticorin, Tamil Nadu|9.08|77.79|154|0
+Idaiyanvilai|IN|Tuticorin, Tamil Nadu|8.33|77.87|154|0
+Idaiyarkadu|IN|Tuticorin, Tamil Nadu|8.63|77.91|154|0
+Idaiyathur|IN|Pudukkottai, Tamil Nadu|10.35|78.58|154|0
+Idaiyiruppu|IN|Thanjavur, Tamil Nadu|10.86|79.27|154|0
+Idaiyur|IN|Pudukkottai, Tamil Nadu|9.88|79.07|154|0
+Idakkadom|IN|Kollam, Kerala|8.96|76.72|154|0
+Ida Kondaplli|IN|NTR, Andhra Pradesh|16.62|80.54|154|0
+Idalahonda|IN|Belagavi, Karnataka|15.70|74.52|154|0
+Idamadaka|IN|Y.S.R., Andhra Pradesh|14.94|78.61|154|0
+Idamakallu|IN|Prakasam, Andhra Pradesh|15.28|78.97|154|0
+Idamalayar|IN|Ernakulam, Kerala|10.21|76.71|154|0
+Idamattom|IN|Kottayam, Kerala|9.70|76.72|154|0
+Idambadal|IN|Ramanathapuram, Tamil Nadu|9.26|78.68|154|0
+Idana|IN|Udaipur, Rajasthan|24.32|74.08|154|0
+Idangankottai Keelaiyur|IN|Thiruvarur, Tamil Nadu|10.70|79.38|154|0
+Idanganni|IN|Ariyalur, Tamil Nadu|11.10|79.39|154|0
+Idapanur|IN|Raichur, Karnataka|15.97|77.40|154|0
+Idapattu|IN|Villupuram, Tamil Nadu|12.42|79.25|154|0
+Ida Pida|IN|Osmanabad, Maharashtra|18.29|75.44|154|0
+Idar|IN|Mayurbhanj, Odisha|21.87|86.89|154|0
+Idara|IN|Prakasam, Andhra Pradesh|15.91|79.81|154|0
+Idatam|IN|Visakhapatanam, Andhra Pradesh|17.28|82.53|154|0
+Idayamelur|IN|Sivaganga, Tamil Nadu|9.91|78.46|154|0
+Idayankulam|IN|Tirunelveli, Tamil Nadu|8.59|77.58|154|0
+Idayathi|IN|Thanjavur, Tamil Nadu|10.41|79.17|154|0
+Iddalgi|IN|Bagalkot, Karnataka|16.17|76.05|154|0
+Iddampalli|IN|Nalgonda, Telangana|16.73|78.78|154|0
+Idgal|IN|Belagavi, Karnataka|15.95|75.37|154|0
+Idgaon|IN|Jalgaon, Maharashtra|21.13|75.54|154|0
+Idhata|IN|Banas Kantha, Gujarat|24.46|71.57|154|0
+Idigarai|IN|Coimbatore, Tamil Nadu|11.12|76.97|154|0
+Idilpur|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Idimepalli|IN|Spsr Nellore, Andhra Pradesh|14.29|79.94|154|0
+Idinjamala|IN|Idukki, Kerala|9.82|77.07|154|0
+Idinjar|IN|Thiruvananthapuram, Kerala|8.75|77.07|154|0
+Idivilagi|IN|Ramanathapuram, Tamil Nadu|9.25|78.37|154|0
+Idiyanal|IN|Kottayam, Kerala|9.80|76.66|154|0
+Idjepal|IN|Raipur, Chhattisgarh|18.64|81.82|154|0
+Idkidu|IN|Dakshina Kannada, Karnataka|12.80|75.14|154|0
+Idloor|IN|Yadgir, Karnataka|16.61|77.46|154|0
+Idoli|IN|Jalna, Maharashtra|19.59|76.37|154|0
+Idra|IN|Chittorgarh, Rajasthan|24.59|74.26|154|0
+Idrakpur|IN|Nadia, West Bengal|23.45|88.35|154|0
+Idrishpur|IN|Baghpat, Uttar Pradesh|29.17|77.36|154|0
+Idu|IN|Udupi, Karnataka|13.14|75.15|154|0
+Iduhatti|IN|The Nilgiris, Tamil Nadu|11.46|76.78|154|0
+Idukuda|IN|Nalgonda, Telangana|16.98|79.06|154|0
+Idulagudem|IN|Eluru, Andhra Pradesh|16.69|80.84|154|0
+Idulavalasa|IN|Srikakulam, Andhra Pradesh|18.42|84.05|154|0
+Iduli|IN|Lower Dibang Valley, Arunachal Pradesh|28.05|95.73|154|0
+Idumbavanam|IN|Thiruvarur, Tamil Nadu|10.42|79.60|154|0
+Idupur|IN|Prakasam, Andhra Pradesh|15.80|79.29|154|0
+Idurkunhady|IN|Udupi, Karnataka|13.75|74.78|154|0
+Iduvani|IN|Shivamogga, Karnataka|14.20|74.85|154|0
+Idwada|IN|Chhattisgarh|19.06|80.96|154|0
+Iew Rambrai|IN|West Jaintia Hills, Meghalaya|25.64|91.37|154|0
+Igaduru|IN|Anantapur, Andhra Pradesh|15.01|78.01|154|0
+Igalapadu|IN|Prakasam, Andhra Pradesh|15.71|79.57|154|0
+Iggalur|IN|Ramanagara, Karnataka|12.48|77.14|154|0
+Igoo|IN|Leh Ladakh, Ladakh|33.83|77.86|154|0
+Igoor|IN|Hassan, Karnataka|12.79|75.83|154|0
+Igoor|IN|Davangere, Karnataka|14.45|76.01|154|0
+Igriya|IN|Khargone, Madhya Pradesh|21.54|75.89|154|0
+Iguvarpalayam|IN|Thiruvallur, Tamil Nadu|13.42|80.03|154|0
+Ihinli|IN|Dibang Valley, Arunachal Pradesh|28.33|95.38|154|0
+Ijairong|IN|Noney, Manipur|24.89|93.69|154|0
+Ijara|IN|Baramulla, Jammu and Kashmir|34.16|74.25|154|0
+Ijara|IN|Champawat, Uttarakhand|29.45|80.02|154|0
+Ijarilakmapur|IN|Haveri, Karnataka|14.81|75.39|154|0
+Ijeri|IN|Kalaburagi, Karnataka|16.91|76.70|154|0
+Ijjaluru|IN|Alluri Sitharama Raju, Andhra Pradesh|17.64|81.56|154|0
+Ijura Bujurg|IN|Fatehpur, Uttar Pradesh|25.84|81.20|154|0
+Ikara|IN|Datia, Madhya Pradesh|25.66|78.54|154|0
+Ikarani|IN|Jorhat, Assam|26.27|94.08|154|0
+Ikarchala|IN|Dinajpur Uttar, West Bengal|26.14|88.02|154|0
+Ikaurapur|IN|Auraiya, Uttar Pradesh|26.50|79.56|154|0
+Ikh Khera|IN|Budaun, Uttar Pradesh|28.26|78.80|154|0
+Ikida|IN|Baleshwar, Odisha|21.74|87.30|154|0
+Ikiesingram|IN|Peren, Nagaland|25.47|93.46|154|0
+Ikil|IN|Jehanabad, Bihar|25.21|84.99|154|0
+Ikishe|IN|Dimapur, Nagaland|25.86|93.75|154|0
+Ikkanur|IN|Chitradurga, Karnataka|13.94|76.79|154|0
+Ikkarai Boluvampatti|IN|Coimbatore, Tamil Nadu|10.97|76.80|154|0
+Ikkaraikosikurichi|IN|Tiruchirappalli, Tamil Nadu|10.36|78.40|154|0
+Ikkarainegamam|IN|Erode, Tamil Nadu|11.51|77.22|154|0
+Ikkaraithathapalli|IN|Erode, Tamil Nadu|11.48|77.17|154|0
+Ikkurru|IN|Palnadu, Andhra Pradesh|16.22|80.00|154|0
+Ikkurthi|IN|Yadadri Bhuvanagiri, Telangana|17.60|79.07|154|0
+Iklama|IN|Raisen, Madhya Pradesh|22.95|77.87|154|0
+Iklehdi|IN|Hapur, Uttar Pradesh|28.73|77.78|154|0
+Iklera|IN|Bharatpur, Rajasthan|27.50|77.38|154|0
+Iklera|IN|Baran, Rajasthan|25.02|76.53|154|0
+Iklera|IN|Rajgarh, Madhya Pradesh|23.50|76.82|154|0
+Iklod|IN|Sheopur, Madhya Pradesh|26.02|77.33|154|0
+Ikodiya|IN|Ashoknagar, Madhya Pradesh|24.55|77.47|154|0
+Ikodiya|IN|Guna, Madhya Pradesh|24.93|77.29|154|0
+Ikolaha|IN|Ludhiana, Punjab|30.70|76.16|154|0
+Ikona|IN|Sambhal, Uttar Pradesh|28.26|78.40|154|0
+Ikonda|IN|Amroha, Uttar Pradesh|28.83|78.46|154|0
+Ikpana|IN|Sagar, Madhya Pradesh|23.90|78.64|154|0
+Ikra|IN|Birbhum, West Bengal|23.82|87.64|154|0
+Ikrah|IN|Paschim Bardhaman, West Bengal|23.69|87.11|154|0
+Ikra Hazrapur|IN|Birbhum, West Bengal|23.82|87.64|154|0
+Ikran|IN|Bharatpur, Rajasthan|27.21|77.61|154|0
+Ikri|IN|Budaun, Uttar Pradesh|28.04|79.13|154|0
+Ikrotia|IN|Alwar, Rajasthan|27.94|76.73|154|0
+Iktasa|IN|Jhalawar, Rajasthan|24.48|76.30|154|0
+Ilahibagh|IN|Gorakhpur, Uttar Pradesh|26.76|83.37|154|0
+Ilahipur|IN|Hooghly, West Bengal|22.74|88.35|154|0
+Ilaiyur|IN|Thiruvarur, Tamil Nadu|10.84|79.47|154|0
+Ilaiyur|IN|Ariyalur, Tamil Nadu|11.23|79.31|154|0
+Ilakolanu|IN|East Godavari, Andhra Pradesh|17.04|81.95|154|0
+Ilal|IN|Bagalkot, Karnataka|15.91|75.93|154|0
+Ilamanur|IN|Madurai, Tamil Nadu|9.90|78.22|154|0
+Ilamba|IN|Thiruvananthapuram, Kerala|8.69|76.85|154|0
+Ilambuvanam|IN|Tuticorin, Tamil Nadu|9.14|77.95|154|0
+Ilanchirai|IN|Kanniyakumari, Tamil Nadu|8.18|77.38|154|0
+Ilanchiyam|IN|Thiruvananthapuram, Kerala|8.72|77.07|154|0
+Ilandaikudam|IN|Ariyalur, Tamil Nadu|10.93|79.06|154|0
+Ilandaikulam|IN|Virudhunagar, Tamil Nadu|9.66|77.72|154|0
+Ilandaikuli|IN|Perambalur, Tamil Nadu|11.26|79.00|154|0
+Ilangadu|IN|Thanjavur, Tamil Nadu|10.45|79.44|154|0
+Ilanganathapuram|IN|Tuticorin, Tamil Nadu|8.47|77.97|154|0
+Ilangarkudi|IN|Thanjavur, Tamil Nadu|10.93|79.23|154|0
+Ilanjembur|IN|Ramanathapuram, Tamil Nadu|9.32|78.54|154|0
+Ilanthila|IN|Dakshina Kannada, Karnataka|12.85|75.26|154|0
+Ilapakurru|IN|West Godavari, Andhra Pradesh|16.51|81.83|154|0
+Ilaparru|IN|Krishna, Andhra Pradesh|16.56|81.06|154|0
+Ilaparru|IN|West Godavari, Andhra Pradesh|16.65|81.81|154|0
+Ilapavuluru|IN|Prakasam, Andhra Pradesh|15.68|79.92|154|0
+Ilappally|IN|Idukki, Kerala|9.77|76.85|154|0
+Ilaprolu|IN|NTR, Andhra Pradesh|16.60|80.56|154|0
+Ilapuram|IN|Mulugu, Telangana|18.34|80.43|154|0
+Ilavampatti|IN|Salem, Tamil Nadu|11.68|77.93|154|0
+Ilavaripalle|IN|Chittoor, Andhra Pradesh|14.22|77.93|154|0
+Ilavelangal|IN|Tuticorin, Tamil Nadu|8.93|77.83|154|0
+Ilayanagaram|IN|Tirupathur, Tamil Nadu|12.71|78.62|154|0
+Ilayaperumanallur|IN|Ariyalur, Tamil Nadu|11.22|79.46|154|0
+Ilayathakudi|IN|Sivaganga, Tamil Nadu|10.20|78.65|154|0
+Ildek Reserve|IN|West Garo Hills, Meghalaya|25.87|90.97|154|0
+Illal|IN|Bagalkot, Karnataka|16.18|75.70|154|0
+Illalur|IN|Chengalpattu, Tamil Nadu|12.71|80.15|154|0
+Illambakapalli|IN|Ernakulam, Kerala|10.15|76.49|154|0
+Illami|IN|Pakur, Jharkhand|24.64|87.81|154|0
+Illanthakunta|IN|Karimnagar, Telangana|18.29|79.50|154|0
+Illaspur|IN|Medinipur East, West Bengal|24.36|87.80|154|0
+Illeng|IN|Tamenglong, Manipur|24.71|93.91|154|0
+Illia|IN|Chandauli, Uttar Pradesh|25.28|83.12|154|0
+Illichira|IN|Alappuzha, Kerala|9.30|76.33|154|0
+Illippakulam|IN|Alappuzha, Kerala|9.14|76.55|154|0
+Illuppaiyurani|IN|Tuticorin, Tamil Nadu|9.18|77.88|154|0
+Illuppakudi|IN|Sivaganga, Tamil Nadu|10.06|78.81|154|0
+Illuppapalayam|IN|Coimbatore, Tamil Nadu|11.34|77.00|154|0
+Illuppur|IN|Thiruvallur, Tamil Nadu|13.14|79.89|154|0
+Illupur|IN|Thiruvallur, Tamil Nadu|13.14|79.91|154|0
+Illur|IN|Y.S.R., Andhra Pradesh|14.74|78.51|154|0
+Illuru|IN|Khammam, Telangana|16.92|80.36|154|0
+Illuru|IN|Anantapur, Andhra Pradesh|15.38|77.51|154|0
+Ilne|IN|Ratnagiri, Maharashtra|17.86|73.15|154|0
+Iloo|IN|Purulia, West Bengal|23.30|85.88|154|0
+Ilra|IN|Gaya, Bihar|24.69|84.94|154|0
+Ilsara|IN|Purba Bardhaman, West Bengal|23.11|88.08|154|0
+Iluppaikudi|IN|Perambalur, Tamil Nadu|11.14|79.00|154|0
+Iluppaithandalam|IN|Ranipet, Tamil Nadu|13.08|79.67|154|0
+Iluppaiyur|IN|Ariyalur, Tamil Nadu|11.24|79.12|154|0
+Iluppaiyur|IN|Virudhunagar, Tamil Nadu|9.47|78.25|154|0
+Iluppakorai|IN|Thanjavur, Tamil Nadu|10.91|79.18|154|0
+Iluppanatham|IN|Salem, Tamil Nadu|11.52|78.76|154|0
+Iluppili|IN|Namakkal, Tamil Nadu|11.36|78.01|154|0
+Iluppur|IN|Mayiladuthurai, Tamil Nadu|11.02|79.76|154|0
+Iluppur|IN|Nagapattinam, Tamil Nadu|10.74|79.73|154|0
+Iluru|IN|Krishna, Andhra Pradesh|16.27|80.83|154|0
+Ilye|IN|Sindhudurg, Maharashtra|16.36|73.40|154|0
+Imadpatti|IN|Madhubani, Bihar|26.26|86.08|154|0
+Imadpur|IN|Bhojpur, Bihar|25.22|84.49|154|0
+Imalaiya|IN|Katni, Madhya Pradesh|23.61|80.27|154|0
+Imalia|IN|Datia, Madhya Pradesh|25.67|78.46|154|0
+Imalia Gangi|IN|Pilibhit, Uttar Pradesh|28.26|79.78|154|0
+Imalikhera|IN|Haridwar, Uttarakhand|29.93|77.90|154|0
+Imaliya|IN|Bhopal, Madhya Pradesh|23.34|77.44|154|0
+Imaliya|IN|Chhatarpur, Madhya Pradesh|25.06|79.44|154|0
+Imaliya|IN|Jehanabad, Bihar|25.28|85.09|154|0
+Imaliya Sultanpur|IN|Sitapur, Uttar Pradesh|27.53|80.90|154|0
+Imalo|IN|Jaunpur, Uttar Pradesh|26.36|81.88|154|0
+Imampet|IN|Suryapet, Telangana|17.09|79.65|154|0
+Imamuddipur|IN|24 Paraganas South, West Bengal|21.96|88.29|154|0
+Imangala|IN|Kodagu, Karnataka|12.21|75.83|154|0
+Imarakunte|IN|Kolar, Karnataka|13.37|78.28|154|0
+Imdapura|IN|Vijaynagar, Karnataka|14.68|76.47|154|0
+Imilia|IN|Chandauli, Uttar Pradesh|25.28|83.38|154|0
+Imilia|IN|Bahraich, Uttar Pradesh|27.14|81.97|154|0
+Imiliarupi|IN|Gonda, Uttar Pradesh|27.12|82.10|154|0
+Imiliha|IN|Siddharth Nagar, Uttar Pradesh|27.19|83.12|154|0
+Imiliya|IN|Hamirpur, Uttar Pradesh|25.66|79.91|154|0
+Imiliya|IN|Jalaun, Uttar Pradesh|25.97|79.32|154|0
+Imiliya Buzurg|IN|Jalaun, Uttar Pradesh|26.01|79.46|154|0
+Imiliya Manpur|IN|Sitapur, Uttar Pradesh|27.30|81.13|154|0
+Imirtha|IN|Rohtas, Bihar|25.26|84.25|154|0
+Imlaha|IN|Chhatarpur, Madhya Pradesh|24.73|79.98|154|0
+Imlai|IN|Jabalpur, Madhya Pradesh|23.30|80.02|154|0
+Imlai|IN|Jabalpur, Madhya Pradesh|23.20|80.26|154|0
+Imlia Kondar|IN|Balrampur, Uttar Pradesh|27.60|82.66|154|0
+Imlidol|IN|Damoh, Madhya Pradesh|23.30|79.54|154|0
+Imligaon|IN|Sultanpur, Uttar Pradesh|26.27|82.47|154|0
+Imligaon Chupi|IN|Amethi, Uttar Pradesh|26.37|81.80|154|0
+Imligohan|IN|Mandla, Madhya Pradesh|22.78|80.44|154|0
+Imliha|IN|Barabanki, Uttar Pradesh|26.87|81.68|154|0
+Imlikheda|IN|Chhindwara, Madhya Pradesh|22.00|78.94|154|0
+Imliya|IN|Bijnor, Uttar Pradesh|29.06|78.30|154|0
+Imliya|IN|Morena, Madhya Pradesh|26.40|77.89|154|0
+Imliya Gurdayal|IN|Gonda, Uttar Pradesh|27.14|81.90|154|0
+Imlota|IN|Charki Dadri, Haryana|28.59|76.27|154|0
+Immadicheruvu|IN|Prakasam, Andhra Pradesh|15.31|79.28|154|0
+Immareddipalli|IN|Chikkaballapura, Karnataka|13.40|78.12|154|0
+Impui Hindu|IN|Dima Hasao, Assam|25.18|93.11|154|0
+Imratpur|IN|Amroha, Uttar Pradesh|28.90|78.46|154|0
+Imsambal|IN|West Garo Hills, Meghalaya|25.90|90.94|154|0
+Inagallu|IN|Bapatla, Andhra Pradesh|16.04|80.29|154|0
+Inagalur|IN|Y.S.R., Andhra Pradesh|14.54|78.27|154|0
+Inaj|IN|Gir Somnath, Gujarat|20.98|70.42|154|0
+Inamadugu|IN|Spsr Nellore, Andhra Pradesh|14.51|80.02|154|0
+Inamanamelluru|IN|Prakasam, Andhra Pradesh|15.61|80.09|154|0
+Inamattur|IN|Ariyalur, Tamil Nadu|11.11|79.14|154|0
+Inam Dhamni|IN|Sangli, Maharashtra|16.81|74.57|154|0
+Inamgaon|IN|Pune, Maharashtra|18.83|74.38|154|0
+Inamhongal|IN|Belagavi, Karnataka|15.63|75.07|154|0
+Inamkarisalkulam|IN|Virudhunagar, Tamil Nadu|9.48|77.63|154|0
+Inamkariyandal|IN|Tiruvannamalai, Tamil Nadu|12.23|79.07|154|0
+Inamkovilpatti|IN|Tenkasi, Tamil Nadu|9.32|77.46|154|0
+Inamkulathur|IN|Tiruchirappalli, Tamil Nadu|10.71|78.55|154|0
+Inamponnambalapatti|IN|Tiruchirappalli, Tamil Nadu|10.53|78.25|154|0
+Inampuliyur|IN|Tiruchirappalli, Tamil Nadu|10.81|78.56|154|0
+Inamreddiapatti|IN|Virudhunagar, Tamil Nadu|9.51|77.93|154|0
+Inapur|IN|Krishna, Andhra Pradesh|16.25|80.83|154|0
+Inarabaran|IN|Banka, Bihar|24.98|87.36|154|0
+Inarwa Bazar|IN|Pashchim Champaran, Bihar|27.14|84.68|154|0
+Inarwa Phulwar|IN|Purbi Champaran, Bihar|26.73|85.04|154|0
+Inayathukkanpatti|IN|Thanjavur, Tamil Nadu|10.72|79.12|154|0
+Inayati|IN|Karauli, Rajasthan|26.34|76.74|154|0
+Inayat Nagar|IN|Sitapur, Uttar Pradesh|27.65|80.48|154|0
+Inayatpur|IN|Barabanki, Uttar Pradesh|26.70|81.34|154|0
+Inayatpur|IN|Saran, Bihar|27.07|77.54|154|0
+Inayatpur|IN|Samastipur, Bihar|25.61|85.49|154|0
+Incha|IN|Hingoli, Maharashtra|19.78|77.09|154|0
+Inchageri|IN|Vijayapura, Karnataka|17.11|75.69|154|0
+Inchaguda|IN|Mahabubabad, Telangana|17.98|80.04|154|0
+Inchakundu|IN|Thrissur, Kerala|10.30|76.28|154|0
+Inchal|IN|Belagavi, Karnataka|15.87|74.84|154|0
+Inchamudi|IN|Thrissur, Kerala|10.42|76.18|154|0
+Inchathotty|IN|Ernakulam, Kerala|10.09|76.74|154|0
+Inchavila|IN|Kollam, Kerala|8.95|76.61|154|0
+Inchencherupalli|IN|Mulugu, Telangana|18.21|79.87|154|0
+Incherla|IN|Mulugu, Telangana|18.22|79.98|154|0
+Inchhapuri|IN|Gurugram, Haryana|28.27|76.74|154|0
+Inchiyani|IN|Kottayam, Kerala|9.54|76.86|154|0
+Inchola|IN|Kendujhar, Odisha|21.11|86.25|154|0
+Incholi|IN|Meerut, Uttar Pradesh|29.05|77.81|154|0
+Incholi|IN|Muzaffarnagar, Uttar Pradesh|29.27|77.61|154|0
+Inchudi|IN|Baleshwar, Odisha|21.35|86.89|154|0
+Inda Chhoi|IN|Fatehabad, Haryana|29.72|75.90|154|0
+Indagaon|IN|Gariyaband, Chhattisgarh|21.50|81.50|154|0
+Indalawadi|IN|Bengaluru Urban, Karnataka|12.69|77.73|154|0
+Indali|IN|Jhunjhunu, Rajasthan|28.10|75.50|154|0
+Indalo|IN|Kendrapara, Odisha|20.45|86.32|154|0
+Indalwai|IN|Nizamabad, Telangana|18.54|78.22|154|0
+Indamara|IN|Rajnandgaon, Chhattisgarh|21.11|80.95|154|0
+Indankulam|IN|Sivaganga, Tamil Nadu|9.70|78.65|154|0
+Indanpalli|IN|Mancherial, Telangana|19.15|78.94|154|0
+Indanur|IN|Vikarabad, Telangana|17.06|77.51|154|0
+Indapamau|IN|Auraiya, Uttar Pradesh|26.75|79.55|154|0
+Indapur|IN|Osmanabad, Maharashtra|18.57|76.02|154|0
+Indara|IN|Lucknow, Uttar Pradesh|27.08|80.90|154|0
+Indaram|IN|Mancherial, Telangana|18.82|79.53|154|0
+Indargi|IN|Koppal, Karnataka|15.44|76.32|154|0
+Indauli|IN|Ballia, Uttar Pradesh|26.15|83.83|154|0
+Indaur|IN|Buxar, Bihar|25.40|84.00|154|0
+Indaut|IN|Nawada, Bihar|25.31|85.30|154|0
+Indavara|IN|Chikkamagaluru, Karnataka|13.33|75.75|154|0
+Indavati|IN|Ratnagiri, Maharashtra|16.83|73.68|154|0
+Indave|IN|Dhule, Maharashtra|21.23|74.45|154|0
+Indawar|IN|Nagaur, Rajasthan|26.57|73.93|154|0
+Indemau|IN|Unnao, Uttar Pradesh|26.32|80.72|154|0
+Indergarh|IN|Moga, Punjab|30.91|75.31|154|0
+Indergarh|IN|Hanumangarh, Rajasthan|29.91|74.32|154|0
+Inderial|IN|Yadadri Bhuvanagiri, Telangana|17.35|78.82|154|0
+Inderpura|IN|Hamirpur, Uttar Pradesh|25.85|79.72|154|0
+Inderpura|IN|Churu, Rajasthan|28.45|75.00|154|0
+Inderpura|IN|Jhunjhunu, Rajasthan|27.76|75.46|154|0
+Inderpura|IN|Hanumangarh, Rajasthan|29.80|74.26|154|0
+Inderpur Bhalya|IN|Mau, Uttar Pradesh|25.96|83.69|154|0
+Inderwa|IN|Koderma, Jharkhand|24.44|85.53|154|0
+Inderwara|IN|Pali, Rajasthan|25.56|73.48|154|0
+Indeypur|IN|Shahjahanpur, Uttar Pradesh|27.88|79.91|154|0
+Indhani|IN|Kumuram Bheem Asifabad, Telangana|19.47|79.23|154|0
+Indhawadi|IN|East Nimar, Madhya Pradesh|22.23|76.26|154|0
+Indianur|IN|Malappuram, Kerala|10.99|76.04|154|0
+Indipur|IN|Dhenkanal, Odisha|20.67|85.53|154|0
+Indipurdeuli|IN|Puri, Odisha|19.98|85.73|154|0
+Indiramma Colony GP|IN|Chittoor, Andhra Pradesh|13.61|78.96|154|0
+Indira Nagar|IN|Kozhikode, Kerala|11.76|75.77|154|0
+Indiravanam|IN|Tiruvannamalai, Tamil Nadu|12.73|79.61|154|0
+Indir Mewat|IN|Nuh, Haryana|28.25|77.07|154|0
+Indi Road|IN|Vijayapura, Karnataka|17.21|75.92|154|0
+Indlacheruvu|IN|Prakasam, Andhra Pradesh|15.81|79.45|154|0
+Indloor|IN|Nalgonda, Telangana|17.06|79.42|154|0
+Indokh|IN|Ujjain, Madhya Pradesh|23.71|75.76|154|0
+Indokha|IN|Nagaur, Rajasthan|27.11|74.51|154|0
+Indokia|IN|Tonk, Rajasthan|26.17|75.63|154|0
+Indoli|IN|Tonk, Rajasthan|26.24|75.31|154|0
+Indoli|IN|Satara, Maharashtra|17.29|74.18|154|0
+Indong|IN|Jalpaiguri, West Bengal|26.93|88.81|154|0
+Indora|IN|Dungarpur, Rajasthan|23.96|73.98|154|0
+Indore|IN|Bharuch, Gujarat|21.90|73.24|154|0
+Indore|IN|Nashik, Maharashtra|20.20|73.83|154|0
+Indori|IN|Kabirdham, Chhattisgarh|21.95|81.36|154|0
+Indoure Khera|IN|Bulandshahr, Uttar Pradesh|28.25|78.21|154|0
+Indpalsar|IN|Bikaner, Rajasthan|27.96|74.19|154|0
+Indpay|IN|Jamui, Bihar|24.90|86.22|154|0
+Indpur|IN|Kangra, Himachal Pradesh|32.15|75.73|154|0
+Indpura|IN|Alwar, Rajasthan|27.26|76.58|154|0
+Indra|IN|Junagadh, Gujarat|21.59|70.11|154|0
+Indrad|IN|Mahesana, Gujarat|23.30|72.41|154|0
+Indrad|IN|Vadodara, Gujarat|15.59|73.52|154|0
+Indragada|IN|Kandhamal, Odisha|19.92|84.51|154|0
+Indrakaran|IN|Sangareddy, Telangana|17.52|78.15|154|0
+Indrakhi|IN|Ganjam, Odisha|19.20|84.81|154|0
+Indral|IN|Panch Mahals, Gujarat|22.37|73.51|154|0
+Indral|IN|Chhotaudepur, Gujarat|15.59|73.40|154|0
+Indran|IN|Arvalli, Gujarat|23.13|73.32|154|0
+Indrana|IN|Barmer, Rajasthan|25.65|72.42|154|0
+Indranagar|IN|Nainital, Uttarakhand|29.20|79.53|154|0
+Indra Nagar|IN|Jodhpur, Rajasthan|26.89|72.45|154|0
+Indranaj|IN|Anand, Gujarat|22.50|72.61|154|0
+Indrani|IN|Murshidabad, West Bengal|24.13|88.02|154|0
+Indrapala|IN|24 Paraganas South, West Bengal|22.32|88.42|154|0
+Indrapur|IN|Gorakhpur, Uttar Pradesh|27.18|83.76|154|0
+Indrapur|IN|24 Paraganas South, West Bengal|21.66|88.40|154|0
+Indrapur|IN|Sundargarh, Odisha|22.41|84.65|154|0
+Indrapur|IN|Sundargarh, Odisha|21.72|84.88|154|0
+Indrapura|IN|Gandhinagar, Gujarat|22.89|72.42|154|0
+Indrapur Barhara|IN|Purnia, Bihar|26.04|87.24|154|0
+Indrar|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Indrarukh|IN|Kanpur Dehat, Uttar Pradesh|26.41|79.86|154|0
+Indrathana|IN|Yavatmal, Maharashtra|20.46|77.85|154|0
+Indrauli|IN|Sitapur, Uttar Pradesh|27.53|80.90|154|0
+Indrauli|IN|Bharatpur, Rajasthan|27.70|77.23|154|0
+Indravarna|IN|Narmada, Gujarat|21.87|73.66|154|0
+Indrawakhi|IN|Etawah, Uttar Pradesh|26.64|79.30|154|0
+Indrawara|IN|Samastipur, Bihar|25.86|85.78|154|0
+Indresham|IN|Sangareddy, Telangana|17.57|78.26|154|0
+Indroda|IN|Gandhinagar, Gujarat|23.21|72.66|154|0
+Indroi|IN|Barmer, Rajasthan|25.74|71.41|154|0
+Indroka|IN|Jodhpur, Rajasthan|26.44|72.91|154|0
+Inds0|IN|Ballia, Uttar Pradesh|25.99|83.85|154|0
+Indugula|IN|Nalgonda, Telangana|16.98|79.58|154|0
+Indugupalli|IN|Kakinada, Andhra Pradesh|17.45|82.52|154|0
+Indukur|IN|Y.S.R., Andhra Pradesh|14.53|78.47|154|0
+Indukuru|IN|Alluri Sitharama Raju, Andhra Pradesh|17.25|81.80|154|0
+Indupial|IN|Siddipet, Telangana|17.92|78.56|154|0
+Indupur|IN|Deoria, Uttar Pradesh|27.63|83.29|154|0
+Indupur|IN|Spsr Nellore, Andhra Pradesh|14.69|80.06|154|0
+Indupur|IN|Mayurbhanj, Odisha|21.87|85.81|154|0
+Indupur|IN|Rayagada, Odisha|19.24|83.84|154|0
+Indur|IN|Vikarabad, Telangana|17.36|77.58|154|0
+Induri|IN|Pune, Maharashtra|18.73|73.65|154|0
+Indurkhi|IN|Bhind, Madhya Pradesh|26.34|78.87|154|0
+Indurth|IN|Peddapalli, Telangana|18.41|79.50|154|0
+Indurthi|IN|Karimnagar, Telangana|18.22|79.14|154|0
+Indurthi|IN|Nalgonda, Telangana|16.50|78.96|154|0
+Indus|IN|Birbhum, West Bengal|23.78|87.81|154|0
+Industrial Estate|IN|Nainital, Uttarakhand|29.14|79.52|154|0
+Industrial Estate|IN|Hanumakonda, Telangana|18.00|79.59|154|0
+Industrial Estate|IN|Y.S.R., Andhra Pradesh|14.45|78.84|154|0
+Industrial Estate|IN|Dimapur, Nagaland|25.90|93.69|154|0
+Induvasi|IN|Jogulamba Gadwal, Telangana|16.04|77.53|154|0
+Indwar|IN|Umaria, Madhya Pradesh|23.99|81.20|154|0
+Inem|IN|Tamenglong, Manipur|25.16|93.48|154|0
+Ingaladahal|IN|Chitradurga, Karnataka|14.22|76.40|154|0
+Ingalagi|IN|Bagalkot, Karnataka|16.33|75.29|154|0
+Ingalahalli|IN|Dharwad, Karnataka|15.41|75.31|154|0
+Ingaleshwar|IN|Vijayapura, Karnataka|16.68|76.00|154|0
+Ingalgaon|IN|Belagavi, Karnataka|16.78|75.03|154|0
+Ingalgeri|IN|Vijayapura, Karnataka|16.42|76.20|154|0
+Ingalgi|IN|Solapur, Maharashtra|17.68|75.89|154|0
+Ingalgi|IN|Dharwad, Karnataka|15.12|75.23|154|0
+Ingalgi|IN|Vijayapura, Karnataka|16.85|76.07|154|0
+Ingalgi|IN|Vijayapura, Karnataka|17.22|76.02|154|0
+Ingalgi|IN|Belagavi, Karnataka|15.80|74.93|154|0
+Ingalgondi|IN|Haveri, Karnataka|14.43|75.44|154|0
+Ingali|IN|Belagavi, Karnataka|16.57|74.76|154|0
+Ingilipakalanka|IN|Eluru, Andhra Pradesh|16.55|81.13|154|0
+Inginathi|IN|Ganjam, Odisha|19.88|84.61|154|0
+Inglun|IN|Pune, Maharashtra|19.19|73.71|154|0
+Inglun|IN|Pune, Maharashtra|18.70|73.60|154|0
+Ingoli|IN|Ahmadabad, Gujarat|22.61|72.48|154|0
+Ingorala|IN|Bhavnagar, Gujarat|21.83|71.68|154|0
+Ingorala|IN|Botad, Gujarat|21.89|71.49|154|0
+Ingorala Bhad|IN|Amreli, Gujarat|21.66|71.48|154|0
+Ingoraladand|IN|Amreli, Gujarat|21.66|71.48|154|0
+Ingoralaj|IN|Amreli, Gujarat|21.83|71.68|154|0
+Ingoria|IN|Ujjain, Madhya Pradesh|23.14|75.56|154|0
+Ingosa Raipur|IN|Bhind, Madhya Pradesh|26.59|78.58|154|0
+Ingrodi|IN|Surendranagar, Gujarat|22.97|71.81|154|0
+Ingrul|IN|Sangli, Maharashtra|17.01|74.11|154|0
+Ingsaw|IN|Ri Bhoi, Meghalaya|25.78|92.10|154|0
+Ingua|IN|Banda, Uttar Pradesh|25.55|80.95|154|0
+Ingui|IN|Jalaun, Uttar Pradesh|26.20|79.17|154|0
+Ingui|IN|Datia, Madhya Pradesh|25.98|78.65|154|0
+Ingur|IN|Erode, Tamil Nadu|11.21|77.58|154|0
+Inguri Bazar|IN|Deoria, Uttar Pradesh|26.57|83.77|154|0
+Ingurri|IN|Etawah, Uttar Pradesh|26.69|79.12|154|0
+Ingurthy|IN|Warangal, Telangana|17.67|79.80|154|0
+Inimerla|IN|Prakasam, Andhra Pradesh|15.09|79.46|154|0
+Injabav|IN|Satara, Maharashtra|17.71|74.54|154|0
+Injampalli|IN|Erode, Tamil Nadu|11.21|77.82|154|0
+Injamur|IN|Nalgonda, Telangana|16.85|78.81|154|0
+Injar|IN|Virudhunagar, Tamil Nadu|9.49|77.71|154|0
+Injaram|IN|Kakinada, Andhra Pradesh|16.73|82.17|154|0
+Injari|IN|Visakhapatanam, Andhra Pradesh|18.17|82.39|154|0
+Injeram|IN|Raipur, Chhattisgarh|17.88|81.39|154|0
+Injidi|IN|Anugul, Odisha|21.20|85.30|154|0
+Injikollai|IN|Thanjavur, Tamil Nadu|10.87|79.46|154|0
+Injikudi|IN|Thiruvarur, Tamil Nadu|10.94|79.66|154|0
+Injimedu|IN|Tiruvannamalai, Tamil Nadu|12.55|79.42|154|0
+Injore|IN|Arwal, Bihar|25.16|84.62|154|0
+Injuarampur|IN|Kanpur Dehat, Uttar Pradesh|26.59|79.74|154|0
+Inkarabandha|IN|Anugul, Odisha|20.74|85.12|154|0
+Inkriyala|IN|Yadadri Bhuvanagiri, Telangana|17.41|78.76|154|0
+Inna|IN|Udupi, Karnataka|13.13|74.84|154|0
+Innadu|IN|Kallakurichi, Tamil Nadu|11.83|78.68|154|0
+Innambur|IN|Thanjavur, Tamil Nadu|10.98|79.34|154|0
+Innanje|IN|Udupi, Karnataka|13.25|74.77|154|0
+Innao|IN|Namsai, Arunachal Pradesh|27.57|96.09|154|0
+Innungur|IN|Karur, Tamil Nadu|10.85|78.49|154|0
+Inorahosahalli|IN|Kolar, Karnataka|12.99|78.16|154|0
+Inrawa|IN|Purbi Champaran, Bihar|26.85|84.79|154|0
+Insa|IN|Namsai, Arunachal Pradesh|27.42|96.12|154|0
+Insanpally|IN|Siddipet, Telangana|18.08|78.83|154|0
+INS Kalinga|IN|Visakhapatanam, Andhra Pradesh|17.86|83.41|154|0
+Insuli|IN|Sindhudurg, Maharashtra|15.86|73.80|154|0
+Insura|IN|Hooghly, West Bengal|22.39|88.39|154|0
+Intada|IN|Barmer, Rajasthan|25.48|71.07|154|0
+Intaha|IN|Bahraich, Uttar Pradesh|27.75|81.46|154|0
+Intai|IN|Balrampur, Uttar Pradesh|27.36|82.50|154|0
+Intai Abdullah|IN|Balrampur, Uttar Pradesh|27.15|82.38|154|0
+Intali|IN|Udaipur, Rajasthan|24.68|74.13|154|0
+Intali Pal|IN|Udaipur, Rajasthan|24.03|73.91|154|0
+Int Gaon|IN|Lucknow, Uttar Pradesh|26.79|80.76|154|0
+Inthemgaon|IN|Tinsukia, Assam|27.39|95.63|154|0
+Intikanne|IN|Warangal, Telangana|17.72|79.87|154|0
+Intkhedi|IN|Raisen, Madhya Pradesh|23.18|77.97|154|0
+Intoli|IN|Alwar, Rajasthan|27.14|76.77|154|0
+Intva|IN|Arvalli, Gujarat|23.61|73.52|154|0
+Intvaya|IN|Gir Somnath, Gujarat|20.95|70.97|154|0
+Inukurthi|IN|Spsr Nellore, Andhra Pradesh|14.29|79.73|154|0
+Inumella|IN|Palnadu, Andhra Pradesh|16.29|79.83|154|0
+Inumetla|IN|Palnadu, Andhra Pradesh|16.38|79.98|154|0
+Inunganur|IN|Karur, Tamil Nadu|10.69|77.83|154|0
+Inupamula|IN|Nalgonda, Telangana|17.16|79.45|154|0
+Inzhala|IN|Wardha, Maharashtra|20.65|78.49|154|0
+Inzori|IN|Washim, Maharashtra|20.39|77.51|154|0
+Iong-u-Lang|IN|West Jaintia Hills, Meghalaya|25.54|92.52|154|0
+I.Pangidi|IN|West Godavari, Andhra Pradesh|17.02|81.65|154|0
+Ipingo|IN|Dibang Valley, Arunachal Pradesh|28.33|95.49|154|0
+Iploda|IN|Arvalli, Gujarat|23.44|73.49|154|0
+I.Polavaram|IN|Alluri Sitharama Raju, Andhra Pradesh|17.41|81.80|154|0
+Ippadi|IN|Tumakuru, Karnataka|12.95|77.10|154|0
+Ippagunta|IN|Prakasam, Andhra Pradesh|15.23|79.78|154|0
+Ippala Singaram|IN|Bhadradri Kothagudem, Telangana|17.94|80.80|154|0
+Ippalavalasa|IN|Vizianagaram, Andhra Pradesh|18.34|83.50|154|0
+Ippanapadu|IN|Konaseema, Andhra Pradesh|16.90|81.92|154|0
+Ippatam|IN|Guntur, Andhra Pradesh|16.43|80.62|154|0
+Ippatla|IN|Y.S.R., Andhra Pradesh|14.43|78.18|154|0
+Ippatur|IN|Mahabubnagar, Telangana|16.84|78.15|154|0
+Ippepally|IN|Sangareddy, Telangana|17.64|77.50|154|0
+Ippili|IN|Srikakulam, Andhra Pradesh|18.29|83.91|154|0
+I.P.S Gwalior|IN|Gwalior, Madhya Pradesh|26.14|78.11|154|0
+Ipuru|IN|Spsr Nellore, Andhra Pradesh|14.32|79.92|154|0
+IqbalPura|IN|Tikamgarh, Madhya Pradesh|24.97|78.70|154|0
+Iqbalpur Urf Kamelpor|IN|Amroha, Uttar Pradesh|28.95|78.26|154|0
+Ira|IN|Pauri Garhwal, Uttarakhand|29.92|78.83|154|0
+Ira|IN|Dakshina Kannada, Karnataka|12.82|75.00|154|0
+Irachi|IN|Tuticorin, Tamil Nadu|9.09|77.92|154|0
+Iradapalle|IN|Alluri Sitharama Raju, Andhra Pradesh|18.08|82.61|154|0
+Iragaon|IN|Kanker, Chhattisgarh|20.31|81.04|154|0
+Iragi|IN|Visakhapatanam, Andhra Pradesh|18.36|83.05|154|0
+Irah|IN|Almora, Uttarakhand|29.64|79.43|154|0
+Irai|IN|Rajnandgaon, Chhattisgarh|20.78|81.19|154|0
+Irai|IN|Jashpur, Chhattisgarh|23.18|83.99|154|0
+Irakam|IN|Tirupati, Andhra Pradesh|13.59|80.03|154|0
+Irakasandra|IN|Tumakuru, Karnataka|13.44|76.91|154|0
+Irakasandra|IN|Tumakuru, Karnataka|13.52|77.24|154|0
+Irakbutta|IN|Kanker, Chhattisgarh|20.15|80.15|154|0
+Irakhal|IN|Pauri Garhwal, Uttarakhand|29.96|78.87|154|0
+Irali|IN|Sangli, Maharashtra|17.05|74.97|154|0
+Irang|IN|Kangpokpi, Manipur|25.35|94.11|154|0
+Irani|IN|Chamoli, Uttarakhand|30.29|79.56|154|0
+Irani|IN|Azamgarh, Uttar Pradesh|12.17|77.11|154|0
+Iranikulam|IN|Thrissur, Kerala|10.21|76.27|154|0
+Iraniyur|IN|Sivaganga, Tamil Nadu|10.18|78.63|154|0
+Iranyasidhi|IN|Chengalpattu, Tamil Nadu|12.45|80.00|154|0
+Irapadu|IN|Srikakulam, Andhra Pradesh|18.67|83.95|154|0
+Iras|IN|Bhilwara, Rajasthan|25.65|74.57|154|0
+Iraura Chaubey Pur|IN|Mau, Uttar Pradesh|26.18|82.91|154|0
+Iravalli|IN|Hassan, Karnataka|13.20|75.80|154|0
+Irba|IN|Ranchi, Jharkhand|23.46|85.44|154|0
+Irde|IN|Dakshina Kannada, Karnataka|12.68|75.17|154|0
+Iregaon|IN|Nanded, Maharashtra|19.43|78.03|154|0
+Irengbam|IN|Bishnupur, Manipur|24.70|93.79|154|0
+Irengnaga|IN|Kangpokpi, Manipur|24.85|93.77|154|0
+Irenia|IN|Karauli, Rajasthan|26.72|76.96|154|0
+Irenipuram|IN|Kanniyakumari, Tamil Nadu|8.28|77.20|154|0
+Irgampalli|IN|Chikkaballapura, Karnataka|13.54|78.13|154|0
+Irgaon|IN|Beed, Maharashtra|19.10|75.83|154|0
+Irga RS|IN|Lohardaga, Jharkhand|23.42|84.78|154|0
+Iridi|IN|Vizianagaram, Andhra Pradesh|19.04|83.65|154|0
+Irikipenta|IN|Chittoor, Andhra Pradesh|13.55|78.50|154|0
+Irilbung|IN|Imphal East, Manipur|24.77|93.98|154|0
+Irimbakachola|IN|Palakkad, Kerala|10.84|76.58|154|0
+Irimbalasseri|IN|Palakkad, Kerala|10.40|76.30|154|0
+Irinavu|IN|Kannur, Kerala|11.96|75.32|154|0
+Irinchayam|IN|Thiruvananthapuram, Kerala|8.62|76.98|154|0
+Iringallur|IN|Kozhikode, Kerala|11.24|75.98|154|0
+Iringallur|IN|Malappuram, Kerala|11.04|75.99|154|0
+Iringannur|IN|Kozhikode, Kerala|11.71|75.61|154|0
+Iringath|IN|Kozhikode, Kerala|11.53|75.66|154|0
+Iringattiri|IN|Malappuram, Kerala|11.10|76.31|154|0
+Iringavur|IN|Malappuram, Kerala|10.92|75.96|154|0
+Irivallur|IN|Kozhikode, Kerala|11.35|75.83|154|0
+Iriveri|IN|Kannur, Kerala|11.87|75.48|154|0
+Iriya|IN|Kasaragod, Kerala|12.39|75.17|154|0
+Iriyanni|IN|Kasaragod, Kerala|12.49|75.13|154|0
+Iriyur|IN|Kallakurichi, Tamil Nadu|11.60|79.00|154|0
+Irkona|IN|Purba Bardhaman, West Bengal|23.32|87.66|154|0
+Irla|IN|Osmanabad, Maharashtra|18.19|76.06|154|0
+Irladinne|IN|Wanaparthy, Telangana|16.38|77.77|154|0
+Irlapadu|IN|Palnadu, Andhra Pradesh|16.19|80.11|154|0
+Irlapadu|IN|Palnadu, Andhra Pradesh|16.17|79.83|154|0
+Irlapadu|IN|Spsr Nellore, Andhra Pradesh|14.70|79.30|154|0
+Irlapudi|IN|Khammam, Telangana|17.78|81.08|154|0
+Irle|IN|Solapur, Maharashtra|17.93|75.30|154|0
+Irli BK|IN|Bhandara, Maharashtra|20.79|79.64|154|0
+IRNagar|IN|Muzaffarpur, Bihar|26.00|85.59|154|0
+Irnapalli|IN|Kalaburagi, Karnataka|17.07|77.39|154|0
+Iroisemaba|IN|Imphal West, Manipur|24.81|93.89|154|0
+Irom Meijrao|IN|Imphal West, Manipur|24.71|93.89|154|0
+Irong Chessabal|IN|Kakching, Manipur|24.62|93.88|154|0
+Irongmara Bazar|IN|Cachar, Assam|24.69|92.75|154|0
+Irong Tangkhul|IN|Kangpokpi, Manipur|24.65|94.12|154|0
+Irong Thokchom|IN|Thoubal, Manipur|24.60|93.93|154|0
+Irong Umang Khunou|IN|Kakching, Manipur|24.65|93.92|154|0
+Iroopara|IN|Thiruvananthapuram, Kerala|8.61|76.91|154|0
+Irpa|IN|Bastar, Chhattisgarh|19.02|81.85|154|0
+Irpala|IN|Medinipur West, West Bengal|22.73|87.68|154|0
+Irrenar|IN|Chhattisgarh|18.75|81.03|154|0
+Irripaka|IN|Kakinada, Andhra Pradesh|17.24|82.09|154|0
+Irsalagundam|IN|Prakasam, Andhra Pradesh|15.53|79.52|154|0
+Irsulapuram|IN|Mahabubabad, Telangana|18.05|80.73|154|0
+Irudayampattu|IN|Kallakurichi, Tamil Nadu|12.02|78.99|154|0
+Irudhayapuram|IN|Ramanathapuram, Tamil Nadu|9.60|78.85|154|0
+Irugaiyur|IN|Ariyalur, Tamil Nadu|11.08|79.34|154|0
+Irugalur|IN|Salem, Tamil Nadu|11.53|77.96|154|0
+Irugalur|IN|Erode, Tamil Nadu|11.37|77.27|154|0
+Iruguvoi|IN|Chittoor, Andhra Pradesh|13.35|79.63|154|0
+Irukkangudi|IN|Virudhunagar, Tamil Nadu|9.34|77.99|154|0
+Irukkur|IN|Namakkal, Tamil Nadu|11.15|77.97|154|0
+Irulakurichi|IN|Cuddalore, Tamil Nadu|11.64|79.39|154|0
+Irulappapuram|IN|Kanniyakumari, Tamil Nadu|8.16|77.44|154|0
+Irulneeki|IN|Thiruvarur, Tamil Nadu|10.65|79.56|154|0
+Irumathur|IN|Dharmapuri, Tamil Nadu|12.12|78.15|154|0
+Irumbadi|IN|Madurai, Tamil Nadu|10.05|77.94|154|0
+Irumbai|IN|Villupuram, Tamil Nadu|12.01|79.79|154|0
+Irumbanadu|IN|Pudukkottai, Tamil Nadu|10.05|79.00|154|0
+Irumbedu|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Irumbedu|IN|Tiruvannamalai, Tamil Nadu|12.95|80.00|154|0
+Irumbilikurichi|IN|Ariyalur, Tamil Nadu|11.20|79.23|154|0
+Irumborai|IN|Coimbatore, Tamil Nadu|11.35|77.09|154|0
+Irumbuli|IN|Chengalpattu, Tamil Nadu|12.35|80.00|154|0
+Irumbulicheri|IN|Chengalpattu, Tamil Nadu|12.60|80.06|154|0
+Irumbuliyur|IN|Chengalpattu, Tamil Nadu|12.90|80.08|154|0
+Irumbuthalai|IN|Thanjavur, Tamil Nadu|10.83|79.27|154|0
+Irumbuzhi|IN|Malappuram, Kerala|11.08|76.10|154|0
+Irumpanangadu|IN|Kollam, Kerala|8.99|76.72|154|0
+Irumpayam|IN|Kottayam, Kerala|9.78|76.45|154|0
+Irunapattu|IN|Tirupathur, Tamil Nadu|12.53|78.68|154|0
+Irundai|IN|Kallakurichi, Tamil Nadu|11.80|79.38|154|0
+Irungur|IN|Ranipet, Tamil Nadu|12.69|79.52|154|0
+Irunjirai|IN|Virudhunagar, Tamil Nadu|9.63|78.33|154|0
+Iruppali|IN|Salem, Tamil Nadu|11.66|77.84|154|0
+Iruppu|IN|Cuddalore, Tamil Nadu|11.52|79.59|154|0
+Iruthalam|IN|Krishnagiri, Tamil Nadu|12.59|77.83|154|0
+Iruvail|IN|Dakshina Kannada, Karnataka|12.99|75.01|154|0
+Iruvappapuram|IN|Tuticorin, Tamil Nadu|8.70|78.08|154|0
+Iruvetti|IN|Malappuram, Kerala|11.18|76.07|154|0
+Iruwada|IN|Srikakulam, Andhra Pradesh|18.61|83.53|154|0
+Irvathur|IN|Udupi, Karnataka|13.15|75.02|154|0
+Isad|IN|Parbhani, Maharashtra|18.91|76.77|154|0
+Isai Gopalpur|IN|Mainpuri, Uttar Pradesh|27.22|78.33|154|0
+Isaka Damerla|IN|Spsr Nellore, Andhra Pradesh|14.99|79.55|154|0
+Isakalapalem|IN|Srikakulam, Andhra Pradesh|18.95|84.63|154|0
+Isakapalem|IN|Spsr Nellore, Andhra Pradesh|14.54|79.88|154|0
+Isala Thakkallapalli|IN|Peddapalli, Telangana|18.72|79.38|154|0
+Isali|IN|Pali, Rajasthan|25.57|73.65|154|0
+Isali|IN|Virudhunagar, Tamil Nadu|9.62|78.27|154|0
+Isambari|IN|Amravati, Maharashtra|21.48|78.22|154|0
+Isampur Danda|IN|Sambhal, Uttar Pradesh|28.13|78.52|154|0
+Isanpur|IN|Surat, Gujarat|21.46|73.28|154|0
+Isanpur|IN|Jajapur, Odisha|20.70|86.30|154|0
+Isanpurdodia|IN|Gandhinagar, Gujarat|23.11|72.91|154|0
+Isanpurmota|IN|Gandhinagar, Gujarat|22.26|72.19|154|0
+Isanthimangalam|IN|Kanniyakumari, Tamil Nadu|8.25|77.46|154|0
+Isapur|IN|Bulandshahr, Uttar Pradesh|28.51|77.79|154|0
+Isapur|IN|Chandrapur, Maharashtra|19.70|79.18|154|0
+Isapur Baheria|IN|Budaun, Uttar Pradesh|28.00|79.01|154|0
+Isapur Khurd|IN|Nagpur, Maharashtra|21.90|78.93|154|0
+Isapur Sunwari|IN|Sambhal, Uttar Pradesh|29.04|78.75|154|0
+Isari|IN|Arvalli, Gujarat|23.64|73.46|154|0
+Isarpitha Patti|IN|Ballia, Uttar Pradesh|26.03|83.97|154|0
+Isarthuni|IN|Ratlam, Madhya Pradesh|23.33|75.03|154|0
+Isarva|IN|Banas Kantha, Gujarat|24.04|71.75|154|0
+Isarvada|IN|Anand, Gujarat|22.49|72.66|154|0
+Isarwas Dangiyan|IN|Udaipur, Rajasthan|24.16|74.05|154|0
+Isauli|IN|Etah, Uttar Pradesh|27.37|78.38|154|0
+Isauli|IN|Amethi, Uttar Pradesh|26.38|81.80|154|0
+Isavali|IN|Ratnagiri, Maharashtra|16.83|73.68|154|0
+Ishabpur|IN|Barpeta, Assam|26.27|90.51|154|0
+Ishadpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Ishakpur|IN|Birbhum, West Bengal|23.82|87.80|154|0
+Isham|IN|Baramulla, Jammu and Kashmir|34.08|73.96|154|0
+Ishampur|IN|Kannauj, Uttar Pradesh|27.03|79.49|154|0
+Ishanagar|IN|Rampur, Uttar Pradesh|28.61|79.17|154|0
+Ishana Vihar|IN|Coimbatore, Tamil Nadu|10.98|76.74|154|0
+Ishanpore|IN|Surat, Gujarat|21.46|73.28|154|0
+Ishanpur|IN|Pratapgarh, Uttar Pradesh|21.25|81.37|154|0
+Ishapur|IN|Jaunpur, Uttar Pradesh|26.33|82.36|154|0
+Ishapur|IN|Azamgarh, Uttar Pradesh|26.07|82.57|154|0
+Ishapur|IN|Begusarai, Bihar|25.42|86.13|154|0
+Ishapur Katara|IN|Bharatpur, Rajasthan|27.23|77.17|154|0
+Ishaq|IN|Kurukshetra, Haryana|29.98|76.59|154|0
+Isharapura|IN|Bhojpur, Bihar|25.70|84.38|154|0
+Ishara Purbi|IN|Etah, Uttar Pradesh|27.38|78.82|154|0
+Isharmand|IN|Rajsamand, Rajasthan|25.59|74.03|154|0
+Isharwal|IN|Bhiwani, Haryana|28.72|75.77|154|0
+Ishavariya|IN|Rajkot, Gujarat|22.03|71.20|154|0
+Ishavariya|IN|Amreli, Gujarat|21.63|71.26|154|0
+Isherwal|IN|Jalandhar, Punjab|31.39|75.25|154|0
+Ishlampur|IN|Sahebganj, Jharkhand|24.86|87.77|154|0
+Ishmail Pur|IN|Bulandshahr, Uttar Pradesh|28.47|77.75|154|0
+Ishmilepur|IN|Vaishali, Bihar|25.69|85.24|154|0
+Ishneya I|IN|Upper Subansiri, Arunachal Pradesh|28.27|93.12|154|0
+Ishra|IN|Sirohi, Rajasthan|24.73|72.81|154|0
+Ishra|IN|Rajkot, Gujarat|21.74|70.28|154|0
+Ishrauli|IN|Saran, Bihar|25.93|84.83|154|0
+Ishrol|IN|Barmer, Rajasthan|25.50|71.41|154|0
+Ishtahari|IN|Udhampur, Jammu and Kashmir|33.31|75.06|154|0
+Ishwardaspur|IN|Rae Bareli, Uttar Pradesh|26.23|81.24|154|0
+Ishwaria|IN|Jamnagar, Gujarat|22.00|69.99|154|0
+Ishwaria|IN|Porbandar, Gujarat|21.68|69.95|154|0
+Ishwariya|IN|Rajkot, Gujarat|22.28|70.62|154|0
+Ishwariya|IN|Bhavnagar, Gujarat|21.72|71.79|154|0
+Ishwarpura|IN|Baran, Rajasthan|25.29|76.53|154|0
+Ishwarpur Sain|IN|Hardoi, Uttar Pradesh|27.07|80.13|154|0
+Ishwarwara|IN|Sitapur, Uttar Pradesh|27.82|80.61|154|0
+Isiya|IN|Rae Bareli, Uttar Pradesh|26.48|81.06|154|0
+I.S.Jagannadhapuram|IN|Eluru, Andhra Pradesh|17.00|81.35|154|0
+Iskapalem|IN|Spsr Nellore, Andhra Pradesh|14.32|79.92|154|0
+Iskil|IN|Jhansi, Uttar Pradesh|25.75|79.12|154|0
+Iskilla|IN|Yadadri Bhuvanagiri, Telangana|17.30|79.17|154|0
+Islamnagar|IN|Saharanpur, Uttar Pradesh|29.84|77.40|154|0
+Islamnagar|IN|Sitapur, Uttar Pradesh|27.43|80.53|154|0
+Islam Nagar|IN|Bhopal, Madhya Pradesh|23.35|77.42|154|0
+Islamnagar|IN|Jamui, Bihar|24.94|85.91|154|0
+Islampeta|IN|Visakhapatanam, Andhra Pradesh|17.59|83.16|154|0
+Islampur|IN|Gurdaspur, Punjab|32.13|75.31|154|0
+Islampur|IN|Hamirpur, Uttar Pradesh|25.87|80.87|154|0
+Islampur|IN|Barabanki, Uttar Pradesh|26.66|81.49|154|0
+Islampur|IN|Bharuch, Gujarat|21.98|72.64|154|0
+Islampur|IN|Solapur, Maharashtra|17.81|74.84|154|0
+Islampur|IN|Belagavi, Karnataka|16.05|74.57|154|0
+Islampur|IN|Purba Bardhaman, West Bengal|23.61|88.19|154|0
+Islampur|IN|Medinipur East, West Bengal|21.71|87.65|154|0
+Islampur|IN|Tinsukia, Assam|27.91|95.76|154|0
+Islampura|IN|Patan, Gujarat|15.59|72.43|154|0
+Islampur Ghasauli|IN|Shamli, Uttar Pradesh|29.29|77.24|154|0
+Ismaila|IN|Rohtak, Haryana|28.67|76.75|154|0
+Ismaila|IN|Gonda, Uttar Pradesh|27.03|82.53|154|0
+Ismailganj|IN|Prayagraj, Uttar Pradesh|25.54|81.87|154|0
+Ismailpur|IN|Kannauj, Uttar Pradesh|27.12|79.73|154|0
+Ismailpur|IN|Barabanki, Uttar Pradesh|27.04|81.17|154|0
+Ismailpur|IN|Bijnor, Uttar Pradesh|29.14|78.31|154|0
+Ismailpur|IN|Alwar, Rajasthan|27.77|76.70|154|0
+Ismailpur|IN|Maldah, West Bengal|25.01|88.14|154|0
+Ismailpur|IN|Gaya, Bihar|24.67|84.77|154|0
+Ismailpur|IN|Bhagalpur, Bihar|25.37|86.22|154|0
+Ismela|IN|Saran, Bihar|25.77|85.03|154|0
+Isnapur|IN|Sangareddy, Telangana|17.54|78.20|154|0
+Isok|IN|Bishnupur, Manipur|24.68|93.85|154|0
+Isoli|IN|Buldhana, Maharashtra|20.40|76.47|154|0
+Ispur|IN|Una, Himachal Pradesh|31.50|76.18|154|0
+I.S.Raghavapuram|IN|Eluru, Andhra Pradesh|17.03|81.48|154|0
+Israin|IN|Madhepura, Bihar|25.93|86.79|154|0
+Isramon Ka Tala|IN|Barmer, Rajasthan|26.00|71.50|154|0
+Israuli|IN|Barabanki, Uttar Pradesh|27.20|81.21|154|0
+Israuli|IN|Gorakhpur, Uttar Pradesh|26.45|83.53|154|0
+Israuli|IN|Deoria, Uttar Pradesh|26.18|83.87|154|0
+Isroda|IN|Alwar, Rajasthan|27.99|76.81|154|0
+Isrojiwadi|IN|Kamareddy, Telangana|18.38|78.34|154|0
+Isrota|IN|Alwar, Rajasthan|27.32|77.04|154|0
+Isrul|IN|Buldhana, Maharashtra|20.15|76.12|154|0
+Issanagar|IN|Kamareddy, Telangana|18.18|78.51|154|0
+Issapalli|IN|Nizamabad, Telangana|18.80|78.24|154|0
+Issarwadi|IN|Aurangabad, Maharashtra|19.56|75.44|154|0
+Issauta|IN|Prayagraj, Uttar Pradesh|25.30|81.81|154|0
+Issewal|IN|Ludhiana, Punjab|30.90|75.70|154|0
+Issipet|IN|Jayashankar Bhupalapally, Telangana|18.28|79.65|154|0
+Issur|IN|Shivamogga, Karnataka|14.21|75.34|154|0
+Istari|IN|Gondia, Maharashtra|20.85|80.46|154|0
+Isthalapuram|IN|Suryapet, Telangana|17.28|79.70|154|0
+Isukapalli|IN|Kakinada, Andhra Pradesh|17.11|82.28|154|0
+Isukatripuravaram|IN|Prakasam, Andhra Pradesh|16.09|79.51|154|0
+Isukkalikatteri|IN|Tiruvannamalai, Tamil Nadu|12.12|79.15|154|0
+Isur|IN|Sultanpur, Uttar Pradesh|26.20|82.28|154|0
+Isur|IN|Chengalpattu, Tamil Nadu|12.60|79.95|154|0
+Isurallapalli|IN|Anantapur, Andhra Pradesh|15.26|77.63|154|0
+Isurwara|IN|Sagar, Madhya Pradesh|23.93|78.55|154|0
+Iswal|IN|Udaipur, Rajasthan|24.73|73.62|154|0
+Iswaramurtipalayam|IN|Namakkal, Tamil Nadu|11.57|78.40|154|0
+Iswarchandrapur|IN|Nadia, West Bengal|23.75|88.47|154|0
+Iswardahajalpai|IN|Medinipur East, West Bengal|22.13|88.05|154|0
+Iswarigacha|IN|24 Paraganas North, West Bengal|22.85|88.57|154|0
+Iswaripur|IN|24 Paraganas South, West Bengal|22.42|88.63|154|0
+Iswarnagar|IN|Anugul, Odisha|21.42|85.21|154|0
+Iswarpur|IN|Jajapur, Odisha|20.83|86.54|154|0
+Iswarpur|IN|Baleshwar, Odisha|21.66|87.38|154|0
+Iswarpur|IN|Baleshwar, Odisha|21.35|86.72|154|0
+Itaberia|IN|Medinipur East, West Bengal|22.00|87.67|154|0
+Itaberia|IN|Nadia, West Bengal|23.37|88.58|154|0
+Itada|IN|Jalore, Rajasthan|24.77|71.99|154|0
+Itadi|IN|Arvalli, Gujarat|23.47|73.20|154|0
+Itagarh|IN|Saraikela Kharsawan, Jharkhand|22.80|86.20|154|0
+Itagi|IN|Haveri, Karnataka|14.55|75.67|154|0
+Itagi|IN|Gadag, Karnataka|14.96|75.72|154|0
+Itagi|IN|Gadag, Karnataka|15.74|75.82|154|0
+Itagi|IN|Koppal, Karnataka|15.45|75.97|154|0
+Itagi|IN|Kalaburagi, Karnataka|17.17|76.54|154|0
+Itagi|IN|Vijayapura, Karnataka|16.38|75.98|154|0
+Itagoria|IN|Birbhum, West Bengal|23.93|87.60|154|0
+Itahara|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Itahari|IN|Saharsa, Bihar|25.88|86.60|154|0
+Itahari|IN|Madhepura, Bihar|25.93|86.79|154|0
+Itahiya|IN|Jalaun, Uttar Pradesh|26.20|79.44|154|0
+Itahua Chandauli|IN|Deoria, Uttar Pradesh|26.29|83.92|154|0
+Itailiya|IN|Hamirpur, Uttar Pradesh|25.80|79.20|154|0
+Itailly|IN|Auraiya, Uttar Pradesh|26.77|79.38|154|0
+Itaily|IN|Fatehpur, Uttar Pradesh|25.91|81.17|154|0
+Itain|IN|Panna, Madhya Pradesh|24.25|79.87|154|0
+Itakhola|IN|Sonitpur, Assam|26.80|92.97|154|0
+Itakhuli|IN|Jorhat, Assam|26.44|94.15|154|0
+Itakhuli|IN|Dibrugarh, Assam|27.10|95.22|154|0
+Itakla|IN|Bharuch, Gujarat|21.57|73.25|154|0
+Itakudar|IN|Saraikela Kharsawan, Jharkhand|22.70|85.93|154|0
+Ital|IN|Dinajpur Uttar, West Bengal|25.22|88.77|154|0
+Itala|IN|Banswara, Rajasthan|23.29|74.32|154|0
+Italva|IN|Surat, Gujarat|21.08|72.99|154|0
+Italva|IN|Navsari, Gujarat|20.92|72.96|154|0
+Itam|IN|Gumla, Jharkhand|22.75|84.84|154|0
+Itamundia|IN|Mayurbhanj, Odisha|21.78|86.67|154|0
+Itar|IN|Rajnandgaon, Chhattisgarh|21.41|80.84|154|0
+Itar|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Itara|IN|Hardoi, Uttar Pradesh|27.64|80.17|154|0
+Itarhian|IN|Buxar, Bihar|25.34|84.00|154|0
+Itari|IN|Sitapur, Uttar Pradesh|27.71|80.90|154|0
+Itaria|IN|Botad, Gujarat|21.97|71.42|154|0
+Itariya|IN|East Nimar, Madhya Pradesh|21.59|76.13|154|0
+Itarshi|IN|Sehore, Madhya Pradesh|22.61|77.75|154|0
+Itasagar|IN|Jamui, Bihar|24.92|86.09|154|0
+Itasang Bhadwa|IN|Nalanda, Bihar|25.27|85.55|154|0
+Itau Dhura|IN|Bareilly, Uttar Pradesh|28.63|79.80|154|0
+Itauli|IN|Unnao, Uttar Pradesh|26.43|80.60|154|0
+Itaura|IN|Hamirpur, Uttar Pradesh|25.99|79.52|154|0
+Itaura|IN|Ayodhya, Uttar Pradesh|26.70|82.17|154|0
+Itaura|IN|Barabanki, Uttar Pradesh|26.87|81.68|154|0
+Itaura|IN|Pratapgarh, Uttar Pradesh|21.45|81.37|154|0
+Itaura Dori Pur|IN|Mau, Uttar Pradesh|25.86|83.52|154|0
+Itauri|IN|Ambedkar Nagar, Uttar Pradesh|26.32|83.00|154|0
+Itauri|IN|Sitapur, Uttar Pradesh|27.50|80.99|154|0
+Itauwa|IN|Sitapur, Uttar Pradesh|27.58|80.58|154|0
+Itauwa|IN|Kheri, Uttar Pradesh|28.12|80.30|154|0
+Itavadi|IN|Sabar Kantha, Gujarat|23.91|73.29|154|0
+Itawa|IN|Muzaffarnagar, Uttar Pradesh|29.23|77.47|154|0
+Itawa|IN|Jaipur, Rajasthan|26.01|75.10|154|0
+Itawa|IN|Dohad, Gujarat|22.83|74.39|154|0
+Itawa|IN|Saran, Bihar|25.80|84.95|154|0
+Itawadi|IN|Khargone, Madhya Pradesh|22.23|75.57|154|0
+Itawakalan|IN|Ratlam, Madhya Pradesh|23.22|75.14|154|0
+Itawakhurd|IN|Ratlam, Madhya Pradesh|23.33|75.03|154|0
+Itawalakha|IN|Nagaur, Rajasthan|27.06|74.72|154|0
+Itawali|IN|Morena, Madhya Pradesh|26.31|77.91|154|0
+Itayal|IN|Jhansi, Uttar Pradesh|25.24|79.14|154|0
+Itaye|IN|Jaunpur, Uttar Pradesh|25.66|82.36|154|0
+Itbahara|IN|Basti, Uttar Pradesh|26.91|82.57|154|0
+Itdiya|IN|Bhilwara, Rajasthan|25.83|74.81|154|0
+Itendra Charnan|IN|Pali, Rajasthan|25.36|73.31|154|0
+Itendra Mertiyan|IN|Pali, Rajasthan|25.54|73.30|154|0
+Itera|IN|Alwar, Rajasthan|27.41|76.94|154|0
+Itgi|IN|Raichur, Karnataka|16.40|77.07|154|0
+Ithalar|IN|The Nilgiris, Tamil Nadu|11.34|76.65|154|0
+Itham|IN|Imphal East, Manipur|24.76|94.19|154|0
+Ithapudi|IN|Kakinada, Andhra Pradesh|16.80|82.14|154|0
+Ithar|IN|Darbhanga, Bihar|25.86|85.78|154|0
+Ithara|IN|Bhadohi, Uttar Pradesh|25.31|82.27|154|0
+Ithari|IN|Munger, Bihar|25.31|86.55|154|0
+Ithat|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Ithavaram|IN|NTR, Andhra Pradesh|16.74|80.30|154|0
+Ithithanam|IN|Kottayam, Kerala|9.49|76.55|154|0
+Ithrajpalle|IN|Karimnagar, Telangana|18.51|79.22|154|0
+Ithrana|IN|Dehradun, Uttarakhand|30.11|78.30|154|0
+Itia|IN|Sitapur, Uttar Pradesh|28.80|79.03|154|0
+ITI Almora|IN|Almora, Uttarakhand|29.69|79.87|154|0
+Iti Araku|IN|Visakhapatanam, Andhra Pradesh|18.33|82.88|154|0
+Iti Bastar|IN|Raipur, Chhattisgarh|19.12|81.56|154|0
+Itigullapadu|IN|Y.S.R., Andhra Pradesh|14.95|78.89|154|0
+Itihasa|IN|West Singhbhum, Jharkhand|22.75|85.62|154|0
+Itikalakota|IN|West Godavari, Andhra Pradesh|17.28|81.56|154|0
+Itikalapalli|IN|Warangal, Telangana|17.99|79.91|154|0
+Itikalapalli|IN|Jangoan, Telangana|17.77|79.07|154|0
+Itikanellore|IN|Chittoor, Andhra Pradesh|13.55|78.50|154|0
+Itikayalapalli|IN|East Godavari, Andhra Pradesh|17.23|81.79|154|0
+Itikyal|IN|Mancherial, Telangana|18.89|79.22|154|0
+Itikyal|IN|Jagitial, Telangana|18.92|78.78|154|0
+Itikyala|IN|Siddipet, Telangana|17.76|78.78|154|0
+Itipur|IN|Khordha, Odisha|20.20|85.84|154|0
+ITISiddikpur|IN|Jaunpur, Uttar Pradesh|26.33|82.33|154|0
+Itkal|IN|Osmanabad, Maharashtra|18.01|76.07|154|0
+Itkal|IN|Kalaburagi, Karnataka|16.91|77.39|154|0
+Itkhola|IN|Cachar, Assam|24.84|92.81|154|0
+Itki Antargaon|IN|Amravati, Maharashtra|21.01|77.31|154|0
+Itkur|IN|Osmanabad, Maharashtra|18.57|76.02|154|0
+Itkyala|IN|Jogulamba Gadwal, Telangana|16.06|77.89|154|0
+Itkyalapad|IN|Jogulamba Gadwal, Telangana|15.97|77.99|154|0
+Itlamamidipalli|IN|Vizianagaram, Andhra Pradesh|18.51|83.31|154|0
+Itm|IN|Gwalior, Madhya Pradesh|26.14|78.21|154|0
+Itma|IN|Gwalior, Madhya Pradesh|25.88|78.06|154|0
+Itma|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Itma|IN|Rewa, Madhya Pradesh|24.54|81.30|154|0
+Itma|IN|Sundargarh, Odisha|22.14|84.23|154|0
+Itmadi|IN|Khagaria, Bihar|25.50|86.80|154|0
+Itmanaditeer|IN|Satna, Madhya Pradesh|24.58|80.83|154|0
+Itmaria|IN|Bhilwara, Rajasthan|25.54|74.79|154|0
+Itnal|IN|Belagavi, Karnataka|16.39|74.94|154|0
+Itola|IN|Bharuch, Gujarat|21.93|72.82|154|0
+Itola RS|IN|Vadodara, Gujarat|15.59|73.94|154|0
+Itoli|IN|Parbhani, Maharashtra|19.65|76.81|154|0
+Itoura|IN|Katni, Madhya Pradesh|23.21|80.28|154|0
+Itra|IN|Kanpur Nagar, Uttar Pradesh|26.56|80.22|154|0
+Itriya|IN|Rohtas, Bihar|25.31|84.04|154|0
+Itrra|IN|Kanpur Nagar, Uttar Pradesh|26.15|80.24|154|0
+Ittamgaon|IN|Amravati, Maharashtra|21.36|78.18|154|0
+Ittangihal|IN|Vijayapura, Karnataka|16.89|75.66|154|0
+Ittige|IN|Davangere, Karnataka|14.11|75.90|154|0
+Ittigihal|IN|Ballari, Karnataka|15.64|77.11|154|0
+Ittigi Muddapura|IN|Ballari, Karnataka|15.45|76.71|154|0
+Ittigudi|IN|Vijaynagar, Karnataka|14.73|75.85|154|0
+Ittiyampatti|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Ittmadu|IN|Ramanagara, Karnataka|12.76|77.41|154|0
+Itukula Pahad|IN|Nalgonda, Telangana|17.27|79.48|154|0
+Itunda|IN|Bhilwara, Rajasthan|25.62|75.40|154|0
+Itwa|IN|Sagar, Madhya Pradesh|24.27|78.57|154|0
+Itwa|IN|Munger, Bihar|25.26|86.40|154|0
+Itwa|IN|Purbi Champaran, Bihar|26.36|84.75|154|0
+Itwa Bartwalia|IN|Siwan, Bihar|26.16|84.41|154|0
+Itwad|IN|Vadodara, Gujarat|15.59|73.34|154|0
+Itwai|IN|Tapi, Gujarat|21.51|74.15|154|0
+Itwakungai|IN|Basti, Uttar Pradesh|26.87|82.51|154|0
+Itwan|IN|Chitrakoot, Uttar Pradesh|25.17|81.20|154|0
+Itwan|IN|Gaya, Bihar|24.69|84.94|154|0
+Itwan|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Itwan Dundela|IN|Chitrakoot, Uttar Pradesh|25.18|81.20|154|0
+Itwankala|IN|Panna, Madhya Pradesh|24.57|80.18|154|0
+Itwan Khas|IN|Panna, Madhya Pradesh|24.53|80.15|154|0
+Itwa Shivnagar|IN|Darbhanga, Bihar|25.95|86.14|154|0
+Itwaya|IN|Barmer, Rajasthan|25.51|72.20|154|0
+Ityal|IN|Kumuram Bheem Asifabad, Telangana|19.22|79.61|154|0
+IVadipatti|IN|Dindigul, Tamil Nadu|10.62|77.75|154|0
+Ivanagi|IN|Vijayapura, Karnataka|16.54|75.98|154|0
+Ivani|IN|Kalaburagi, Karnataka|17.21|77.04|154|0
+Iverkala East|IN|Kollam, Kerala|9.07|76.72|154|0
+Ivnagar|IN|Junagadh, Gujarat|21.48|70.43|154|0
+Iyarpur|IN|24 Paraganas South, West Bengal|22.30|88.30|154|0
+Iythala|IN|Pathanamthitta, Kerala|9.38|76.79|154|0
+Iyyad|IN|Kozhikode, Kerala|11.42|75.87|154|0
+Iyyampalayam|IN|Tiruchirappalli, Tamil Nadu|11.10|78.54|154|0
+Iyyangode|IN|Kozhikode, Kerala|11.69|75.65|154|0
+Izara|IN|Purbi Champaran, Bihar|26.50|84.62|154|0
+Izatgaon Bk|IN|Nanded, Maharashtra|18.99|77.59|154|0
+Izora|IN|Osmanabad, Maharashtra|18.23|76.06|154|0
+Izor Bara|IN|Purbi Champaran, Bihar|26.52|85.15|154|0
+Izra|IN|Vaishali, Bihar|25.69|85.24|154|0
+Izra|IN|Madhubani, Bihar|25.91|86.30|154|0
+Izzar|IN|Chamoli, Uttarakhand|30.36|79.19|154|0
+Izzatpur|IN|Aligarh, Uttar Pradesh|27.96|78.28|154|0

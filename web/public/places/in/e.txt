@@ -1,0 +1,715 @@
+Eachalabeedu|IN|Hassan, Karnataka|12.70|75.87|154|0
+Eachanari|IN|Coimbatore, Tamil Nadu|10.92|76.98|154|0
+Eachaneri|IN|Chittoor, Andhra Pradesh|13.28|78.96|154|0
+Eachangal|IN|Tirupathur, Tamil Nadu|12.68|78.58|154|0
+Eachankottai|IN|Thanjavur, Tamil Nadu|10.65|79.17|154|0
+Eara North|IN|Alappuzha, Kerala|9.49|76.50|154|0
+Easalpatti|IN|Dharmapuri, Tamil Nadu|12.13|78.16|154|0
+Easgaon Camp|IN|Kumuram Bheem Asifabad, Telangana|19.36|79.53|154|0
+Easgaon V|IN|Kumuram Bheem Asifabad, Telangana|19.38|79.53|154|0
+East Badanavadi|IN|Tirupathur, Tamil Nadu|12.46|78.48|154|0
+East Bishnupur|IN|24 Paraganas North, West Bengal|22.91|88.78|154|0
+Eastgangavaram|IN|Prakasam, Andhra Pradesh|15.71|79.84|154|0
+East Gonagudem|IN|East Godavari, Andhra Pradesh|17.09|81.91|154|0
+Eastkattakindapalli|IN|Prakasam, Andhra Pradesh|15.14|79.37|154|0
+East Lokaram|IN|Khammam, Telangana|17.23|80.52|154|0
+East Matasar|IN|Barmer, Rajasthan|25.80|71.60|154|0
+East Pandavarmangalam|IN|Tuticorin, Tamil Nadu|9.14|77.86|154|0
+East Pendam|IN|Pakyong, Sikkim|27.20|88.56|154|0
+East Sakunibala|IN|Coochbehar, West Bengal|26.39|89.41|154|0
+East Thavittupalayam|IN|Karur, Tamil Nadu|11.09|78.00|154|0
+East Udayrajpur|IN|24 Paraganas North, West Bengal|22.70|88.47|154|0
+East Veerayapalem|IN|Prakasam, Andhra Pradesh|15.76|79.74|154|0
+East Vipparru|IN|West Godavari, Andhra Pradesh|16.72|81.73|154|0
+East Yedavally|IN|Eluru, Andhra Pradesh|16.98|81.26|154|0
+Ebbanad|IN|The Nilgiris, Tamil Nadu|11.49|76.77|154|0
+Ebo|IN|Upper Subansiri, Arunachal Pradesh|28.17|94.50|154|0
+Ebs Hisar|IN|Hisar, Haryana|29.51|75.45|154|0
+Ebya|IN|Upper Subansiri, Arunachal Pradesh|28.22|93.59|154|0
+Echagatta|IN|Chitradurga, Karnataka|14.09|76.28|154|0
+Echaghatta|IN|Davangere, Karnataka|14.35|76.02|154|0
+Echambadi|IN|Thiruvallur, Tamil Nadu|13.34|79.44|154|0
+Echarikata Balijan|IN|Majuli, Assam|27.14|94.11|154|0
+Echchome|IN|Wayanad, Kerala|11.70|76.04|154|0
+Echhey|IN|Kalimpong, West Bengal|27.08|88.52|154|0
+Echhvada|IN|Surendranagar, Gujarat|23.40|71.89|154|0
+Echoor|IN|Kanchipuram, Tamil Nadu|12.85|79.87|154|0
+Echur|IN|Tiruvannamalai, Tamil Nadu|12.45|79.55|154|0
+Econampet|IN|Palnadu, Andhra Pradesh|16.58|79.39|154|0
+Edachakai|IN|Kasaragod, Kerala|12.17|75.16|154|0
+Edacheri North|IN|Kozhikode, Kerala|11.69|75.61|154|0
+Edadidukki|IN|Idukki, Kerala|9.75|76.86|154|0
+Edagali|IN|Spsr Nellore, Andhra Pradesh|14.23|79.97|154|0
+Edaikkal|IN|Kallakurichi, Tamil Nadu|11.67|79.27|154|0
+Edaiyathur|IN|Pudukkottai, Tamil Nadu|10.06|79.20|154|0
+Edaiyur|IN|Chengalpattu, Tamil Nadu|12.60|80.06|154|0
+Edaiyur|IN|Cuddalore, Tamil Nadu|11.52|79.30|154|0
+Edakadathy|IN|Kottayam, Kerala|9.43|76.91|154|0
+Edakiam|IN|Mayiladuthurai, Tamil Nadu|11.01|79.57|154|0
+Edakkad|IN|Pathanamthitta, Kerala|9.10|76.66|154|0
+Edakkad West Hill|IN|Kozhikode, Kerala|11.25|75.79|154|0
+Edakkalpadi|IN|Tiruppur, Tamil Nadu|10.74|77.53|154|0
+Edakkara Quilandy|IN|Kozhikode, Kerala|11.33|75.84|154|0
+Edakkattuvayal|IN|Ernakulam, Kerala|9.87|76.44|154|0
+Edakkom|IN|Kannur, Kerala|12.15|75.40|154|0
+Edakkunnam|IN|Kottayam, Kerala|9.55|76.84|154|0
+Edakode|IN|Thiruvananthapuram, Kerala|8.67|76.84|154|0
+Edakulam|IN|Thrissur, Kerala|10.33|76.22|154|0
+Edakulam|IN|Pathanamthitta, Kerala|9.35|76.80|154|0
+Edakulangara|IN|Kollam, Kerala|9.07|76.54|154|0
+Edalakudy|IN|Kanniyakumari, Tamil Nadu|8.16|77.45|154|0
+Edalgarhi|IN|Mathura, Uttar Pradesh|27.47|77.69|154|0
+Edalpur|IN|Hathras, Uttar Pradesh|27.60|78.05|154|0
+Edamalakudi|IN|Idukki, Kerala|10.20|76.96|154|0
+Edamanal|IN|Mayiladuthurai, Tamil Nadu|11.25|79.80|154|0
+Edamaruku|IN|Kottayam, Kerala|9.74|76.76|154|0
+Edamulackal|IN|Kollam, Kerala|8.92|76.89|154|0
+Edanad|IN|Alappuzha, Kerala|9.33|76.63|154|0
+Edanad|IN|Kollam, Kerala|8.86|76.74|154|0
+Edanganasalai|IN|Salem, Tamil Nadu|11.62|78.01|154|0
+Edangimangalam|IN|Tiruchirappalli, Tamil Nadu|10.92|78.86|154|0
+Edapalayam|IN|Thiruvallur, Tamil Nadu|13.19|80.11|154|0
+Edapalayam|IN|Villupuram, Tamil Nadu|11.91|79.26|154|0
+Edapalayam|IN|Kollam, Kerala|8.96|77.13|154|0
+Edapalli|IN|Bijapur, Chhattisgarh|19.01|81.02|154|0
+Edapally North|IN|Ernakulam, Kerala|10.04|76.30|154|0
+Edapariyaram|IN|Pathanamthitta, Kerala|9.29|76.74|154|0
+Edapatta|IN|Malappuram, Kerala|11.06|76.31|154|0
+Edappadi|IN|Salem, Tamil Nadu|11.45|78.64|154|0
+Edappady|IN|Kottayam, Kerala|9.70|76.72|154|0
+Edappallycotta|IN|Kollam, Kerala|9.01|76.54|154|0
+Edappavoor|IN|Pathanamthitta, Kerala|9.36|76.76|154|0
+Edappulinadu|IN|Namakkal, Tamil Nadu|11.37|78.36|154|0
+Edapuzha|IN|Kannur, Kerala|12.00|75.78|154|0
+Edara|IN|Eluru, Andhra Pradesh|16.73|80.75|154|0
+Edaravaripalli|IN|Prakasam, Andhra Pradesh|15.42|79.38|154|0
+Edasmeta|IN|Chhattisgarh|18.91|81.11|154|0
+Edathala North|IN|Ernakulam, Kerala|10.07|76.38|154|0
+Edathanttukara|IN|Palakkad, Kerala|11.01|76.35|154|0
+Edathanur|IN|Tiruvannamalai, Tamil Nadu|12.01|78.43|154|0
+Edathara|IN|Kollam, Kerala|8.84|76.90|154|0
+Edathitta|IN|Pathanamthitta, Kerala|9.20|76.77|154|0
+Edavaka|IN|Wayanad, Kerala|11.80|76.03|154|0
+Edavalli|IN|Khammam, Telangana|17.28|80.18|154|0
+Edavalli|IN|Suryapet, Telangana|17.31|79.67|154|0
+Edavalli|IN|Palnadu, Andhra Pradesh|16.10|80.07|154|0
+Edavally|IN|Narayanpet, Telangana|16.57|77.55|154|0
+Edavally|IN|Eluru, Andhra Pradesh|17.01|81.19|154|0
+Edavarad|IN|Kozhikode, Kerala|11.59|75.73|154|0
+Edavaramba|IN|Kannur, Kerala|12.29|75.42|154|0
+Edavattom|IN|Kottayam, Kerala|9.78|76.45|154|0
+Edavetty|IN|Idukki, Kerala|9.89|76.74|154|0
+Edavoor|IN|Ernakulam, Kerala|10.17|76.47|154|0
+Edayakurichi|IN|Ariyalur, Tamil Nadu|11.32|79.27|154|0
+Edayam|IN|Kollam, Kerala|8.94|76.86|154|0
+Edayambudur|IN|Kanchipuram, Tamil Nadu|12.68|79.90|154|0
+Edayansathu|IN|Vellore, Tamil Nadu|12.87|79.12|154|0
+Edayapalayam|IN|Coimbatore, Tamil Nadu|11.04|76.92|154|0
+Edayapatti|IN|Salem, Tamil Nadu|11.75|78.49|154|0
+Edayar|IN|Ariyalur, Tamil Nadu|11.20|79.23|154|0
+Edayar|IN|Ernakulam, Kerala|9.87|76.55|154|0
+Edayaramula West|IN|Pathanamthitta, Kerala|9.32|76.68|154|0
+Edayarickapuzha|IN|Kottayam, Kerala|9.51|76.71|154|0
+Edayarkuppam|IN|Cuddalore, Tamil Nadu|11.75|79.60|154|0
+Edayarpalayam|IN|Coimbatore, Tamil Nadu|11.04|76.92|154|0
+Edayathangudi|IN|Ariyalur, Tamil Nadu|11.02|79.11|154|0
+Edayathimangalam|IN|Tiruchirappalli, Tamil Nadu|10.85|78.80|154|0
+Edayattur|IN|Malappuram, Kerala|11.07|76.25|154|0
+Edayur|IN|Malappuram, Kerala|10.93|76.10|154|0
+Edayur North|IN|Malappuram, Kerala|10.92|76.10|154|0
+Eddulapalli|IN|Anantapur, Andhra Pradesh|15.09|77.60|154|0
+Edelbera|IN|East Singhbum, Jharkhand|22.59|86.47|154|0
+Edenthar|IN|Aizawl, Mizoram|23.75|92.72|154|0
+Edewali|IN|Jaisalmer, Rajasthan|26.76|69.71|154|0
+Edgikalan|IN|Kamareddy, Telangana|18.39|77.60|154|0
+Edicharlapalli|IN|Mulugu, Telangana|18.30|80.56|154|0
+Edigapalle|IN|Chittoor, Andhra Pradesh|14.10|78.33|154|0
+Edilin|IN|Dibang Valley, Arunachal Pradesh|28.39|96.02|154|0
+Edilpur|IN|Azamgarh, Uttar Pradesh|26.18|82.91|154|0
+Edira|IN|Mulugu, Telangana|18.10|80.87|154|0
+Edirkottai|IN|Virudhunagar, Tamil Nadu|9.37|77.72|154|0
+Edivanna|IN|Malappuram, Kerala|11.18|76.26|154|0
+Edkapalli|IN|Chhattisgarh|19.15|80.66|154|0
+Edla|IN|Chatra, Jharkhand|24.31|85.24|154|0
+Edlurapadu|IN|Prakasam, Andhra Pradesh|15.22|79.83|154|0
+Ed Manji|IN|Barmer, Rajasthan|25.54|71.78|154|0
+Ednad|IN|Kasaragod, Kerala|12.60|74.99|154|0
+Edneer|IN|Kasaragod, Kerala|12.52|75.07|154|0
+Edoor|IN|Thiruvallur, Tamil Nadu|13.46|80.04|154|0
+E D Peta|IN|Visakhapatanam, Andhra Pradesh|17.58|82.55|154|0
+Edrakpur|IN|Birbhum, West Bengal|24.45|87.83|154|0
+Edrana|IN|Banas Kantha, Gujarat|24.01|72.43|154|0
+Ed Sindhari|IN|Barmer, Rajasthan|25.57|71.96|154|0
+Edubadu|IN|Bapatla, Andhra Pradesh|16.05|80.25|154|0
+Edulabad|IN|Medchal Malkajgiri, Telangana|17.42|78.71|154|0
+Edulamaddali|IN|Krishna, Andhra Pradesh|16.40|80.94|154|0
+Edulapalli|IN|Mahabubabad, Telangana|17.98|80.09|154|0
+Edulapally|IN|Sangareddy, Telangana|17.72|77.73|154|0
+Edulapoosalapalli|IN|Mahabubabad, Telangana|17.64|80.00|154|0
+Edullacheruvu|IN|Khammam, Telangana|17.35|80.01|154|0
+Edullaguda|IN|Yadadri Bhuvanagiri, Telangana|17.38|78.97|154|0
+Eduloor|IN|Nalgonda, Telangana|17.24|79.31|154|0
+Edumalai|IN|Tiruchirappalli, Tamil Nadu|11.05|78.72|154|0
+Edumudi|IN|Prakasam, Andhra Pradesh|15.73|80.17|154|0
+Edunuthala|IN|Jangoan, Telangana|17.57|79.49|154|0
+Eduppukulam|IN|Palakkad, Kerala|10.74|76.83|154|0
+Edupugallu|IN|Krishna, Andhra Pradesh|16.46|80.75|154|0
+Edupuram|IN|Srikakulam, Andhra Pradesh|19.12|84.69|154|0
+Edurallapalli|IN|East Godavari, Andhra Pradesh|17.66|81.01|154|0
+Eduru|IN|Spsr Nellore, Andhra Pradesh|14.39|80.12|154|0
+Eduru|IN|West Godavari, Andhra Pradesh|16.67|81.60|154|0
+Edurur|IN|Anantapur, Andhra Pradesh|15.08|77.49|154|0
+Eduthanur|IN|Kallakurichi, Tamil Nadu|11.96|79.03|154|0
+Eduthavainatham|IN|Kallakurichi, Tamil Nadu|11.81|78.83|154|0
+Eduthukatti|IN|Mayiladuthurai, Tamil Nadu|11.00|79.79|154|0
+Edwan|IN|Palghar, Maharashtra|19.60|72.83|154|0
+Edwardpet|IN|Palnadu, Andhra Pradesh|16.33|79.93|154|0
+Eekon|IN|Jalaun, Uttar Pradesh|26.33|79.39|154|0
+Eera|IN|Shimla, Himachal Pradesh|30.91|77.65|154|0
+Eetampar|IN|Bijapur, Chhattisgarh|19.01|81.03|154|0
+Eeton|IN|Jalaun, Uttar Pradesh|26.32|79.33|154|0
+Effa|IN|East Kameng, Arunachal Pradesh|27.30|92.54|154|0
+Eganivayal|IN|Pudukkottai, Tamil Nadu|10.13|79.17|154|0
+Egapuram|IN|Salem, Tamil Nadu|11.62|77.97|154|0
+Egara|IN|Paschim Bardhaman, West Bengal|23.59|87.12|154|0
+Egattur|IN|Thiruvallur, Tamil Nadu|13.11|79.88|154|0
+Eggur|IN|Krishnagiri, Tamil Nadu|12.25|78.63|154|0
+Eghara|IN|Rohtas, Bihar|25.06|84.17|154|0
+Egopara|IN|West Garo Hills, Meghalaya|25.84|90.30|154|0
+Eguagre|IN|North Garo Hills, Meghalaya|25.83|90.67|154|0
+Eguna|IN|Gaya, Bihar|24.72|84.86|154|0
+Eguvacherlopalle|IN|Prakasam, Andhra Pradesh|15.91|79.09|154|0
+Eguvanelatur|IN|Y.S.R., Andhra Pradesh|14.76|78.99|154|0
+Eguvaramapuram|IN|Y.S.R., Andhra Pradesh|15.15|78.90|154|0
+Ehiapur|IN|Purba Bardhaman, West Bengal|23.69|87.95|154|0
+Ehkeli|IN|Chhattisgarh|19.01|81.05|154|0
+Ehunnu|IN|Kohima, Nagaland|25.97|94.27|154|0
+Eintkhedi|IN|Bhopal, Madhya Pradesh|23.35|77.42|154|0
+Eithan|IN|Dehradun, Uttarakhand|30.94|77.85|154|0
+Eja|IN|Hardoi, Uttar Pradesh|27.44|79.96|154|0
+Ekagharia|IN|Anugul, Odisha|21.04|85.16|154|0
+Ekah|IN|Jaisalmer, Rajasthan|27.11|71.87|154|0
+Ekail|IN|Ballia, Uttar Pradesh|25.99|83.84|154|0
+Ekal|IN|Barmer, Rajasthan|24.99|71.07|154|0
+Ekalbara|IN|Chhotaudepur, Gujarat|15.59|72.93|154|0
+Ekalduna|IN|Dhar, Madhya Pradesh|22.64|75.47|154|0
+Ekal Gudda|IN|Amritsar, Punjab|31.51|75.07|154|0
+Ekali|IN|Mirzapur, Uttar Pradesh|25.04|82.98|154|0
+Ekalpar|IN|Jaisalmer, Rajasthan|27.24|70.35|154|0
+Ekalpur|IN|Ganjam, Odisha|19.67|84.39|154|0
+Ekal Singha|IN|Ajmer, Rajasthan|25.99|74.74|154|0
+Ekalva|IN|Patan, Gujarat|15.59|72.72|154|0
+Ekamba|IN|Jashpur, Chhattisgarh|23.13|83.87|154|0
+Ekamba|IN|Nabarangpur, Odisha|19.65|82.44|154|0
+Ekamba|IN|Begusarai, Bihar|25.42|86.13|154|0
+Ekamba Nishara|IN|Purnia, Bihar|25.98|87.58|154|0
+Ekambaranallur|IN|Ranipet, Tamil Nadu|12.93|79.37|154|0
+Ekambe|IN|Satara, Maharashtra|17.70|74.17|154|0
+Ekanampet|IN|Kanchipuram, Tamil Nadu|12.80|79.77|154|0
+Ekanapuram|IN|Kanchipuram, Tamil Nadu|12.97|79.94|154|0
+Ekangerdih|IN|Nalanda, Bihar|25.21|85.25|154|0
+Ekari|IN|Etawah, Uttar Pradesh|26.65|79.13|154|0
+Ekarjuna|IN|Chandrapur, Maharashtra|20.22|79.02|154|0
+Ekarool|IN|Kozhikode, Kerala|11.44|75.88|154|0
+Ekarukhi|IN|Medinipur West, West Bengal|22.69|87.77|154|0
+Ekashi|IN|Munger, Bihar|25.29|86.57|154|0
+Ekatali|IN|Dhenkanal, Odisha|20.88|85.88|154|0
+Ekatara|IN|Kalahandi, Odisha|20.22|83.45|154|0
+Ekauna|IN|Deoria, Uttar Pradesh|26.73|83.29|154|0
+Ekauna|IN|Bhojpur, Bihar|25.52|84.65|154|0
+Ekauna Dubauli|IN|Buxar, Bihar|25.66|84.17|154|0
+Ekauni|IN|Bhadohi, Uttar Pradesh|25.45|82.46|154|0
+Ekauni|IN|Buxar, Bihar|25.53|84.13|154|0
+Ekborna|IN|Maldah, West Bengal|25.06|88.14|154|0
+Ekchari Khawas|IN|Bhagalpur, Bihar|24.62|84.92|154|0
+Ekchinti|IN|Yadgir, Karnataka|16.53|76.95|154|0
+Ekdal|IN|Cuttack, Odisha|20.41|85.13|154|0
+Ekdala|IN|Fatehpur, Uttar Pradesh|25.95|80.78|154|0
+Ekdanga|IN|Patna, Bihar|25.39|85.70|154|0
+Ekdangi|IN|Basti, Uttar Pradesh|26.86|82.41|154|0
+Ekdangwa|IN|Siddharth Nagar, Uttar Pradesh|27.37|83.15|154|0
+Ekdara|IN|Ahmednagar, Maharashtra|19.64|73.81|154|0
+Ekdara|IN|Amravati, Maharashtra|21.43|78.39|154|0
+Ekdari|IN|Sonbhadra, Uttar Pradesh|24.20|83.25|154|0
+Ekdari|IN|Purbi Champaran, Bihar|26.83|85.00|154|0
+Ekderwa|IN|Gopalganj, Bihar|26.57|84.35|154|0
+Ekeenpur|IN|Jagitial, Telangana|18.80|78.70|154|0
+E.Keeranur|IN|Cuddalore, Tamil Nadu|11.45|79.12|154|0
+Ekelbara|IN|Vadodara, Gujarat|15.59|72.92|154|0
+Eket|IN|Karauli, Rajasthan|26.25|76.65|154|0
+Ekgharwa|IN|Shravasti, Uttar Pradesh|27.78|82.05|154|0
+Ekghoria Khanqua|IN|Murshidabad, West Bengal|24.06|87.89|154|0
+Ekhathha|IN|Madhubani, Bihar|26.26|86.16|154|0
+Ekhatpur|IN|Solapur, Maharashtra|17.48|75.15|154|0
+Ekhoo|IN|Solan, Himachal Pradesh|30.90|77.10|154|0
+Ekkakudi|IN|Ramanathapuram, Tamil Nadu|9.35|78.75|154|0
+Ekke|IN|Upper Subansiri, Arunachal Pradesh|28.25|94.36|154|0
+Eklahare|IN|Jalgaon, Maharashtra|21.14|74.92|154|0
+Ekla Mishraulia|IN|Deoria, Uttar Pradesh|26.73|83.29|154|0
+Eklara|IN|Sabar Kantha, Gujarat|23.75|72.81|154|0
+Eklara|IN|Nanded, Maharashtra|18.64|77.53|154|0
+Eklara|IN|Buldhana, Maharashtra|20.35|76.25|154|0
+Eklara|IN|Kamareddy, Telangana|18.42|77.65|154|0
+Ekla Rasulpur|IN|Meerut, Uttar Pradesh|28.99|77.90|154|0
+Eklaspur|IN|Peddapalli, Telangana|18.65|79.68|154|0
+Eklaspur|IN|Karimnagar, Telangana|18.25|79.28|154|0
+Eklaspur|IN|Jogulamba Gadwal, Telangana|16.05|77.64|154|0
+Eklera|IN|Amreli, Gujarat|21.63|71.48|154|0
+Eklera|IN|Surat, Gujarat|21.12|72.88|154|0
+Eklera Mataji|IN|Dewas, Madhya Pradesh|23.16|76.38|154|0
+Eklingpura|IN|Chittorgarh, Rajasthan|24.79|75.73|154|0
+Ekma|IN|Sant Kabeer Nagar, Uttar Pradesh|26.79|83.08|154|0
+Ekma|IN|Sundargarh, Odisha|22.30|84.31|154|0
+Ekma|IN|Supaul, Bihar|26.13|86.61|154|0
+Ekmamidi|IN|Vikarabad, Telangana|17.41|77.89|154|0
+Ekma Nautan|IN|Saran, Bihar|25.97|84.54|154|0
+Eknaur|IN|Etawah, Uttar Pradesh|26.61|79.15|154|0
+Ekori|IN|Nabarangpur, Odisha|19.40|82.33|154|0
+E.Kottapatty|IN|Madurai, Tamil Nadu|9.96|77.79|154|0
+Ekpaharia Sayedpur|IN|Murshidabad, West Bengal|24.06|87.89|154|0
+Ekra|IN|Purulia, West Bengal|23.15|86.09|154|0
+Ekrabari|IN|Udalguri, Assam|26.59|91.99|154|0
+Ekrah|IN|Saharsa, Bihar|25.88|86.60|154|0
+Ekraha|IN|Purnia, Bihar|25.95|87.10|154|0
+Ekrama|IN|Sheikhpura, Bihar|25.07|85.90|154|0
+Ekrasi|IN|Buxar, Bihar|25.52|84.29|154|0
+Ekri|IN|Meerut, Uttar Pradesh|29.10|77.58|154|0
+Ekrukha|IN|Hingoli, Maharashtra|19.33|77.04|154|0
+Ekrukhe|IN|Solapur, Maharashtra|17.82|75.65|154|0
+Ekrukhe|IN|Ahmednagar, Maharashtra|19.71|74.54|154|0
+Eksal|IN|Bharuch, Gujarat|21.70|72.80|154|0
+Eksar|IN|Saran, Bihar|26.02|84.50|154|0
+Eksare|IN|Satara, Maharashtra|17.97|73.84|154|0
+Eksarwa|IN|Maharajganj, Uttar Pradesh|27.16|83.68|154|0
+Ekshiv|IN|Solapur, Maharashtra|18.01|74.75|154|0
+Ekta|IN|Bharatpur, Rajasthan|27.12|77.46|154|0
+Ekta|IN|Dholpur, Rajasthan|26.81|77.64|154|0
+Ektali|IN|Mayurbhanj, Odisha|21.91|86.09|154|0
+Ektali|IN|Jharsuguda, Odisha|21.87|84.00|154|0
+Ektara|IN|Madhubani, Bihar|26.64|85.98|154|0
+Ektarpur|IN|Medinipur East, West Bengal|22.66|88.06|154|0
+Ektuni|IN|Aurangabad, Maharashtra|19.75|75.58|154|0
+Ekurga|IN|Latur, Maharashtra|18.51|76.85|154|0
+Ekurga|IN|Osmanabad, Maharashtra|17.86|76.48|154|0
+Ekwari|IN|Bhojpur, Bihar|25.29|84.59|154|0
+Ela|IN|Jharkhand|22.71|84.92|154|0
+Elabans|IN|Mainpuri, Uttar Pradesh|27.46|78.42|154|0
+Elachi|IN|Mandsaur, Madhya Pradesh|23.88|76.20|154|0
+Elad|IN|Malappuram, Kerala|10.90|76.26|154|0
+Elaganar|IN|Kanchipuram, Tamil Nadu|12.61|79.76|154|0
+Elagiri|IN|Tirupathur, Tamil Nadu|12.54|78.59|154|0
+Elagiri|IN|Dharmapuri, Tamil Nadu|12.13|78.16|154|0
+Elajanerkuthi|IN|Coochbehar, West Bengal|26.24|89.33|154|0
+Elakad|IN|Kottayam, Kerala|10.35|76.37|154|0
+Elakamon|IN|Thiruvananthapuram, Kerala|8.79|76.72|154|0
+Elakamonkizhakkepuram|IN|Thiruvananthapuram, Kerala|8.79|76.73|154|0
+Elakatur|IN|Chittoor, Andhra Pradesh|13.38|79.68|154|0
+Elakkad|IN|Palakkad, Kerala|10.85|76.52|154|0
+Elakollur|IN|Pathanamthitta, Kerala|9.25|76.83|154|0
+Elakurichi|IN|Ariyalur, Tamil Nadu|10.96|79.16|154|0
+Elamadu|IN|Kollam, Kerala|8.90|76.83|154|0
+Elamanam|IN|Tiruchirappalli, Tamil Nadu|10.49|78.28|154|0
+Elamanchili|IN|Srikakulam, Andhra Pradesh|18.52|84.15|154|0
+Elamanchipadu|IN|Spsr Nellore, Andhra Pradesh|14.57|79.97|154|0
+Elambalur|IN|Perambalur, Tamil Nadu|11.27|78.88|154|0
+Elamdesom|IN|Idukki, Kerala|9.86|76.80|154|0
+Elamkadu|IN|Kottayam, Kerala|9.63|76.90|154|0
+Elampally|IN|Kottayam, Kerala|9.59|76.71|154|0
+Elampara|IN|Kannur, Kerala|11.93|75.51|154|0
+Elampazhannur|IN|Kollam, Kerala|8.87|76.87|154|0
+Elana|IN|Jalore, Rajasthan|25.40|72.39|154|0
+Elanagar|IN|Namakkal, Tamil Nadu|11.31|78.05|154|0
+Elandakuttai|IN|Namakkal, Tamil Nadu|11.41|77.78|154|0
+Elaneerkundram|IN|Tiruvannamalai, Tamil Nadu|12.27|78.76|154|0
+Elangadu TPL|IN|Thanjavur, Tamil Nadu|10.84|78.93|154|0
+Elangaicheri|IN|Ariyalur, Tamil Nadu|11.24|79.19|154|0
+Elangkhangpokpi|IN|Thoubal, Manipur|24.61|94.06|154|0
+Elangot|IN|Kannur, Kerala|11.75|75.60|154|0
+Elangunni|IN|Tiruvannamalai, Tamil Nadu|11.35|77.17|154|0
+Elankulam|IN|Tirunelveli, Tamil Nadu|8.43|77.73|154|0
+Elanthikara|IN|Ernakulam, Kerala|10.17|76.27|154|0
+Elanthur East|IN|Pathanamthitta, Kerala|9.28|76.74|154|0
+Elanthur Pariyaram|IN|Pathanamthitta, Kerala|9.30|76.75|154|0
+Elappupara|IN|Pathanamthitta, Kerala|9.20|76.84|154|0
+Elathur|IN|Dakshina Kannada, Karnataka|13.08|74.83|154|0
+Elathur|IN|Tiruvannamalai, Tamil Nadu|12.46|79.02|154|0
+Elathur|IN|Mayiladuthurai, Tamil Nadu|11.26|79.65|154|0
+Elathur Chettipalayam|IN|Erode, Tamil Nadu|11.40|77.30|154|0
+Elavadai|IN|Dharmapuri, Tamil Nadu|12.15|78.38|154|0
+Elavamalai|IN|Erode, Tamil Nadu|11.46|77.66|154|0
+Elavambadi|IN|Vellore, Tamil Nadu|12.88|79.03|154|0
+Elavampatti|IN|Tirupathur, Tamil Nadu|12.45|78.55|154|0
+Elavanatham|IN|Erode, Tamil Nadu|11.13|77.74|154|0
+Elavanthi|IN|Tiruppur, Tamil Nadu|10.92|77.30|154|0
+Elavanur|IN|Thiruvarur, Tamil Nadu|10.49|79.46|154|0
+Elavanur|IN|Karur, Tamil Nadu|10.84|77.90|154|0
+Elavattom|IN|Thiruvananthapuram, Kerala|8.67|77.03|154|0
+Elavur|IN|Thiruvallur, Tamil Nadu|13.47|80.11|154|0
+Elavuvilai|IN|Kanniyakumari, Tamil Nadu|8.28|77.22|154|0
+Elayalur|IN|Mayiladuthurai, Tamil Nadu|11.08|79.72|154|0
+Elayampalayam|IN|Namakkal, Tamil Nadu|11.36|77.95|154|0
+Elayanarkuppam|IN|Kallakurichi, Tamil Nadu|11.98|79.02|154|0
+Elayankanni|IN|Tiruvannamalai, Tamil Nadu|12.53|80.17|154|0
+Elchireddipalli|IN|Bhadradri Kothagudem, Telangana|17.93|80.82|154|0
+Elchuru|IN|Bapatla, Andhra Pradesh|16.08|79.92|154|0
+Electric Veng|IN|Dima Hasao, Assam|24.73|92.84|154|0
+Elegoan|IN|Nirmal, Telangana|19.06|77.92|154|0
+Elephanta Caves Po|IN|Mumbai, Maharashtra|18.94|72.84|154|0
+Elephant Flat|IN|West Kameng, Arunachal Pradesh|27.53|92.35|154|0
+Elerithattu|IN|Kasaragod, Kerala|12.33|75.31|154|0
+Eletipadu|IN|West Godavari, Andhra Pradesh|16.69|81.74|154|0
+Elettil|IN|Kozhikode, Kerala|11.40|75.91|154|0
+Elgur|IN|Hanumakonda, Telangana|17.88|79.74|154|0
+Elgur Station|IN|Warangal, Telangana|17.86|79.74|154|0
+Elicode|IN|Kollam, Kerala|9.01|76.90|154|0
+Eligandla|IN|Narayanpet, Telangana|16.59|77.67|154|0
+Elikattoor|IN|Kollam, Kerala|9.05|76.89|154|0
+Elikulam|IN|Kottayam, Kerala|9.73|76.71|154|0
+Eliminedu|IN|Ranga Reddy, Telangana|17.14|78.59|154|0
+Elinje|IN|Dakshina Kannada, Karnataka|13.09|74.87|154|0
+Elinjipra|IN|Thrissur, Kerala|10.34|76.39|154|0
+Elivada|IN|Alluri Sitharama Raju, Andhra Pradesh|17.69|81.78|154|0
+Elkurthy|IN|Hanumakonda, Telangana|17.99|79.75|154|0
+Ellaboni|IN|Medinipur West, West Bengal|22.43|87.30|154|0
+Ellaigramam|IN|Kallakurichi, Tamil Nadu|11.79|79.21|154|0
+Ellakallu|IN|Idukki, Kerala|10.00|77.07|154|0
+Ellamanchili Lanka|IN|West Godavari, Andhra Pradesh|16.49|81.81|154|0
+Ellamanda|IN|Palnadu, Andhra Pradesh|16.18|80.05|154|0
+Ellampalle|IN|Y.S.R., Andhra Pradesh|14.73|78.77|154|0
+Ellampalle Kothuru|IN|Chittoor, Andhra Pradesh|14.22|77.93|154|0
+Ellamrajupalle|IN|Chittoor, Andhra Pradesh|13.23|79.18|154|0
+Ellapalayam|IN|Coimbatore, Tamil Nadu|11.20|77.06|154|0
+Ellapudayampatti|IN|Dharmapuri, Tamil Nadu|12.05|78.48|154|0
+Ellapuram|IN|Eluru, Andhra Pradesh|16.84|80.99|154|0
+Ellare|IN|Udupi, Karnataka|13.38|74.98|154|0
+Elleri|IN|Cuddalore, Tamil Nadu|11.41|79.54|154|0
+Ellimullumplackal|IN|Pathanamthitta, Kerala|9.25|76.90|154|0
+Ellora Caves|IN|Aurangabad, Maharashtra|20.02|75.16|154|0
+Ellumannam|IN|Wayanad, Kerala|11.79|75.95|154|0
+Ellumpuram|IN|Idukki, Kerala|9.81|76.75|154|0
+Elluvila|IN|Thiruvananthapuram, Kerala|8.41|77.18|154|0
+Elmela|IN|Sangareddy, Telangana|17.48|78.24|154|0
+Elmidi|IN|Raipur, Chhattisgarh|18.57|80.56|154|0
+Elopa|IN|Lower Dibang Valley, Arunachal Pradesh|28.20|95.86|154|0
+Elrampattu|IN|Villupuram, Tamil Nadu|11.94|79.25|154|0
+Elumathur|IN|Erode, Tamil Nadu|11.19|77.77|154|0
+Elumedu|IN|Cuddalore, Tamil Nadu|11.77|79.62|154|0
+Elumnyu|IN|Wokha, Nagaland|25.67|94.11|154|0
+Elumur|IN|Perambalur, Tamil Nadu|11.29|78.99|154|0
+Elur|IN|Namakkal, Tamil Nadu|11.36|78.11|154|0
+Elur|IN|Coimbatore, Tamil Nadu|10.84|77.01|154|0
+Elutchur|IN|Kanchipuram, Tamil Nadu|12.78|80.02|154|0
+Eluthur|IN|Cuddalore, Tamil Nadu|11.44|79.01|154|0
+Eluvankottai|IN|Sivaganga, Tamil Nadu|9.95|78.77|154|0
+Eluvanur|IN|Ramanathapuram, Tamil Nadu|9.50|78.36|154|0
+Eluvaraimukki|IN|Tuticorin, Tamil Nadu|8.51|77.95|154|0
+Elvangargudi|IN|Thiruvarur, Tamil Nadu|10.78|79.62|154|0
+Elvi|IN|Nirmal, Telangana|19.03|77.87|154|0
+Emakkalapuram|IN|Dindigul, Tamil Nadu|10.27|78.06|154|0
+Emakkalnatham|IN|Krishnagiri, Tamil Nadu|12.53|78.20|154|0
+Emaliya Lanji|IN|Damoh, Madhya Pradesh|23.82|79.43|154|0
+Emangiri|IN|South Garo Hills, Meghalaya|25.36|90.60|154|0
+Emangre|IN|South Garo Hills, Meghalaya|25.36|90.60|154|0
+Emankulam|IN|Tirunelveli, Tamil Nadu|8.46|77.70|154|0
+Emappalli|IN|Namakkal, Tamil Nadu|11.33|77.83|154|0
+Emappur|IN|Villupuram, Tamil Nadu|11.88|79.38|154|0
+Embalam|IN|Tiruvannamalai, Tamil Nadu|12.49|79.84|154|0
+Embalam|IN|Pondicherry, Puducherry|11.88|79.71|154|0
+Emdi|IN|Rajsamand, Rajasthan|25.03|73.91|154|0
+E.Meenakshipuram|IN|Tenkasi, Tamil Nadu|8.95|77.42|154|0
+Emiya|IN|Dibang Valley, Arunachal Pradesh|28.40|95.50|154|0
+Emlai|IN|Damoh, Madhya Pradesh|23.83|79.44|154|0
+Emmajigudem|IN|Palnadu, Andhra Pradesh|16.58|79.95|154|0
+Emmamparamba|IN|Kozhikode, Kerala|11.52|75.89|154|0
+Emmampoondi|IN|Erode, Tamil Nadu|11.32|77.31|154|0
+Emmenatha|IN|Kolar, Karnataka|13.10|78.41|154|0
+Emrkandigai|IN|Thiruvallur, Tamil Nadu|13.17|79.47|154|0
+Emur|IN|Karur, Tamil Nadu|10.91|78.11|154|0
+Ena|IN|Surat, Gujarat|21.09|72.98|154|0
+Enadi|IN|Thanjavur, Tamil Nadu|10.47|79.28|154|0
+Enadi|IN|Kottayam, Kerala|9.80|76.40|154|0
+Enagali|IN|Khammam, Telangana|16.80|80.53|154|0
+Enai|IN|Saran, Bihar|25.76|84.67|154|0
+Enamadala|IN|Eluru, Andhra Pradesh|16.79|80.80|154|0
+Enamadala|IN|Guntur, Andhra Pradesh|16.23|80.33|154|0
+Enamadurru|IN|West Godavari, Andhra Pradesh|16.49|81.53|154|0
+Enambakkam|IN|Thiruvallur, Tamil Nadu|13.14|79.91|154|0
+Enanalloor|IN|Ernakulam, Kerala|10.00|76.63|154|0
+Enathi|IN|Sivaganga, Tamil Nadu|9.84|78.31|154|0
+Enathikarambai|IN|Thanjavur, Tamil Nadu|10.31|79.14|154|0
+Enathimangalam|IN|Villupuram, Tamil Nadu|11.90|79.39|154|0
+Enathirimangalam|IN|Cuddalore, Tamil Nadu|11.86|79.49|154|0
+Enayam|IN|Kanniyakumari, Tamil Nadu|8.22|77.18|154|0
+Enayamputhenthurai|IN|Kanniyakumari, Tamil Nadu|8.22|77.18|154|0
+Enayetpur|IN|Maldah, West Bengal|25.16|88.34|154|0
+Enayetpur|IN|24 Paraganas South, West Bengal|22.25|88.33|154|0
+Endal|IN|Tiruvannamalai, Tamil Nadu|12.78|79.82|154|0
+Endal|IN|Kallakurichi, Tamil Nadu|11.91|79.02|154|0
+Endal|IN|Jajapur, Odisha|20.85|85.96|154|0
+Endapuli|IN|Theni, Tamil Nadu|10.13|77.55|154|0
+Endar|IN|Shivpuri, Madhya Pradesh|25.01|77.73|154|0
+Endergota|IN|Valsad, Gujarat|20.67|72.99|154|0
+Endhal|IN|Navsari, Gujarat|20.85|73.06|154|0
+Endiyur|IN|Villupuram, Tamil Nadu|12.21|79.69|154|0
+Endore|IN|Ashoknagar, Madhya Pradesh|24.83|77.88|154|0
+Endori|IN|Bhind, Madhya Pradesh|26.52|78.32|154|0
+Endrapalle|IN|Prakasam, Andhra Pradesh|16.11|79.32|154|0
+Endriyal|IN|Kamareddy, Telangana|18.28|78.23|154|0
+Endroy|IN|Palnadu, Andhra Pradesh|16.51|80.38|154|0
+Endugumpalem|IN|Palnadu, Andhra Pradesh|16.20|80.13|154|0
+Endwa|IN|Sawai Madhopur, Rajasthan|26.18|76.52|154|0
+Engal|IN|Warangal, Telangana|17.82|79.75|154|0
+Engan|IN|Thiruvarur, Tamil Nadu|10.81|79.54|154|0
+Engarsingi|IN|Gajapati, Odisha|19.00|84.32|154|0
+Engilageri|IN|Kodagu, Karnataka|12.27|75.86|154|0
+Englan|IN|Wokha, Nagaland|26.17|94.25|154|0
+English|IN|Siwan, Bihar|26.24|84.16|154|0
+Engolin|IN|Dibang Valley, Arunachal Pradesh|28.34|95.32|154|0
+Engpalli|IN|Raipur, Chhattisgarh|18.52|80.76|154|0
+Enhoor|IN|Chhattisgarh|20.06|80.90|154|0
+Enigi|IN|Vijaynagar, Karnataka|15.14|76.08|154|0
+Enigi Basapura|IN|Vijaynagar, Karnataka|15.11|76.08|154|0
+Enikapadu|IN|Prakasam, Andhra Pradesh|15.51|79.87|154|0
+Enikepadu|IN|NTR, Andhra Pradesh|16.51|80.70|154|0
+Enisarpura|IN|Patna, Bihar|25.59|85.12|154|0
+Enjar|IN|Surendranagar, Gujarat|23.14|71.29|154|0
+Enkapalli|IN|Jayashankar Bhupalapally, Telangana|18.69|80.07|154|0
+Ennai|IN|Pudukkottai, Tamil Nadu|10.50|78.60|154|0
+Ennamangalam|IN|Erode, Tamil Nadu|11.64|77.59|154|0
+Ennanagaram|IN|Cuddalore, Tamil Nadu|11.42|79.67|154|0
+Ennegolpudur|IN|Krishnagiri, Tamil Nadu|12.52|78.21|154|0
+Enoli|IN|Kalaburagi, Karnataka|17.50|77.44|154|0
+Entai Rampur|IN|Balrampur, Uttar Pradesh|27.19|82.45|154|0
+Entwan|IN|Aurangabad, Bihar|19.88|75.34|154|0
+Enubamula|IN|Suryapet, Telangana|17.22|79.67|154|0
+Enugupalem|IN|Palnadu, Andhra Pradesh|16.02|79.82|154|0
+Enugutuni|IN|Anakapalli, Andhra Pradesh|17.57|82.88|154|0
+Enusonai|IN|Krishnagiri, Tamil Nadu|12.73|77.83|154|0
+Eojnagar|IN|24 Paraganas North, West Bengal|22.71|88.72|154|0
+Epigunta|IN|Eluru, Andhra Pradesh|17.10|81.08|154|0
+E.Pudupatti|IN|Namakkal, Tamil Nadu|11.38|78.09|154|0
+Erabamundi|IN|Barpeta, Assam|26.33|91.01|154|0
+Erabanka|IN|Jajapur, Odisha|20.76|86.29|154|0
+Erachakulam|IN|Kanniyakumari, Tamil Nadu|8.23|77.43|154|0
+Erachapadi|IN|Tiruppur, Tamil Nadu|10.74|77.53|154|0
+Erada|IN|Bhadrak, Odisha|21.09|86.61|154|0
+Eradighalpani|IN|Karbi Anglong, Assam|25.84|93.42|154|0
+Eragaon|IN|Kondagaon, Chhattisgarh|19.20|81.93|154|0
+Erahanahalli|IN|Erode, Tamil Nadu|11.72|76.96|154|0
+Eraharam|IN|Thanjavur, Tamil Nadu|10.99|79.36|154|0
+Erai|IN|Datia, Madhya Pradesh|25.73|78.33|154|0
+Eraiyanur|IN|Villupuram, Tamil Nadu|12.20|79.66|154|0
+Eraiyur|IN|Villupuram, Tamil Nadu|12.06|79.65|154|0
+Eraiyur|IN|Tiruvannamalai, Tamil Nadu|12.27|78.94|154|0
+Eraiyur|IN|Perambalur, Tamil Nadu|11.17|78.89|154|0
+Erakbhatti|IN|Chhattisgarh|19.66|81.23|154|0
+Erakondampatti|IN|Salem, Tamil Nadu|11.84|77.95|154|0
+Eral|IN|Panch Mahals, Gujarat|22.60|72.57|154|0
+Eral|IN|Purba Bardhaman, West Bengal|23.42|87.63|154|0
+Eralibill|IN|Dimapur, Nagaland|25.89|93.78|154|0
+Eraligool|IN|Karimganj, Assam|24.68|92.34|154|0
+Eramala|IN|Kozhikode, Kerala|11.68|75.60|154|0
+Eramam Desom|IN|Kannur, Kerala|12.16|75.26|154|0
+Eramangalam|IN|Kozhikode, Kerala|11.43|75.80|154|0
+Eramathoor|IN|Alappuzha, Kerala|9.31|76.53|154|0
+Erameshlow Gaon|IN|Dibrugarh, Assam|27.27|94.89|154|0
+Eramnar|IN|Raipur, Chhattisgarh|18.79|80.82|154|0
+Eranch|IN|Cuttack, Odisha|20.25|86.06|154|0
+Erandeshwar|IN|Parbhani, Maharashtra|19.30|76.96|154|0
+Erandgaon|IN|Nashik, Maharashtra|20.55|74.53|154|0
+Erandgaon Jeur|IN|Nashik, Maharashtra|20.03|74.43|154|0
+Erandi|IN|Panch Mahals, Gujarat|22.80|73.72|154|0
+Erandoli|IN|Ahmednagar, Maharashtra|18.84|74.63|154|0
+Erangattur|IN|Erode, Tamil Nadu|11.53|77.46|154|0
+Eranhikkal|IN|Kozhikode, Kerala|11.32|75.78|154|0
+Eranhikode|IN|Malappuram, Kerala|11.23|76.16|154|0
+Eranhimangad|IN|Malappuram, Kerala|11.31|76.21|154|0
+Eranji|IN|Kallakurichi, Tamil Nadu|11.60|79.17|154|0
+Eranli|IN|Dibang Valley, Arunachal Pradesh|28.35|95.48|154|0
+Eranpally|IN|Vikarabad, Telangana|17.15|77.59|154|0
+Eranthangal|IN|Vellore, Tamil Nadu|12.89|79.21|154|0
+Erasakkanayakanur|IN|Theni, Tamil Nadu|9.79|77.40|154|0
+Erasanayakkanpatti|IN|Pudukkottai, Tamil Nadu|10.64|78.59|154|0
+Erasinampalayam|IN|Tiruppur, Tamil Nadu|10.84|77.74|154|0
+Eraspalli|IN|Nizamabad, Telangana|18.53|77.62|154|0
+Erathuvadakara|IN|Kottayam, Kerala|9.48|76.73|154|0
+Erattakulam Alathur|IN|Palakkad, Kerala|10.68|76.50|154|0
+Erattayar North|IN|Idukki, Kerala|9.81|77.11|154|0
+Eravakkad|IN|Palakkad, Kerala|10.79|76.05|154|0
+Eravancherry|IN|Nagapattinam, Tamil Nadu|10.77|79.71|154|0
+Eravangudi|IN|Ariyalur, Tamil Nadu|11.28|79.43|154|0
+Eravankara|IN|Alappuzha, Kerala|9.25|76.58|154|0
+Eravannur|IN|Kozhikode, Kerala|11.35|75.87|154|0
+Eravarpatti|IN|Madurai, Tamil Nadu|10.05|77.87|154|0
+Eravathur|IN|Thrissur, Kerala|10.19|76.28|154|0
+Eravattur|IN|Kozhikode, Kerala|11.57|75.73|154|0
+Eravimangalam|IN|Malappuram, Kerala|10.94|76.24|154|0
+Eravimangalam|IN|Kottayam, Kerala|9.82|76.54|154|0
+Eravipudurkadai|IN|Kanniyakumari, Tamil Nadu|8.29|77.26|154|0
+Eraviputhur|IN|Kanniyakumari, Tamil Nadu|8.17|77.50|154|0
+Eravuchira|IN|Kottayam, Kerala|9.52|76.59|154|0
+Erayamkudi|IN|Thrissur, Kerala|10.45|76.30|154|0
+Erayangadu|IN|Vellore, Tamil Nadu|12.92|79.00|154|0
+Erayangudi|IN|Nagapattinam, Tamil Nadu|10.67|79.74|154|0
+Erbong|IN|Puri, Odisha|19.94|86.08|154|0
+Erda|IN|Porbandar, Gujarat|21.54|69.86|154|0
+Erdandi|IN|Jagitial, Telangana|18.95|78.56|154|0
+Erdang Natra|IN|Kendrapara, Odisha|20.65|86.48|154|0
+Erdanur|IN|Sangareddy, Telangana|17.61|78.16|154|0
+Erenda|IN|Medinipur East, West Bengal|21.93|87.59|154|0
+Erendei|IN|Kendujhar, Odisha|21.60|85.93|154|0
+Erendra|IN|Ganjam, Odisha|19.45|84.62|154|0
+Erezha North|IN|Alappuzha, Kerala|9.23|76.53|154|0
+Erezha South|IN|Alappuzha, Kerala|9.21|76.53|154|0
+Ergoda|IN|Jhargram, West Bengal|22.48|86.86|154|0
+Eriam|IN|Kannur, Kerala|12.14|75.38|154|0
+Eriamara|IN|Medinipur West, West Bengal|22.82|87.24|154|0
+Eriangalgi|IN|Ballari, Karnataka|15.26|76.84|154|0
+Erickavu|IN|Alappuzha, Kerala|9.27|76.43|154|0
+Erikichedu|IN|Jogulamba Gadwal, Telangana|16.09|77.55|154|0
+Erikulam|IN|Kasaragod, Kerala|12.31|75.16|154|0
+Erikutti|IN|Vellore, Tamil Nadu|12.93|78.73|154|0
+Eripudur|IN|Vellore, Tamil Nadu|12.85|78.96|154|0
+Eripurakarai|IN|Thanjavur, Tamil Nadu|10.33|79.38|154|0
+Eriyur|IN|Tiruvannamalai, Tamil Nadu|12.75|78.91|154|0
+Eriyur Amirthi|IN|Tiruvannamalai, Tamil Nadu|12.65|78.99|154|0
+Erka Bherka|IN|Hardoi, Uttar Pradesh|27.19|80.56|154|0
+Erki|IN|Gaya, Bihar|25.23|84.67|154|0
+Erki|IN|Aurangabad, Bihar|24.75|84.37|154|0
+Erkudi Achampathu|IN|Madurai, Tamil Nadu|9.94|78.07|154|0
+Erla|IN|Kondagaon, Chhattisgarh|19.23|81.48|154|0
+Erlampalle|IN|Chittoor, Andhra Pradesh|14.22|77.93|154|0
+Erli Khandar|IN|Bhandara, Maharashtra|20.94|79.70|154|0
+Ermur|IN|Raipur, Chhattisgarh|19.21|81.38|154|0
+Ernapuram|IN|Namakkal, Tamil Nadu|11.25|78.10|154|0
+Eroali|IN|Murshidabad, West Bengal|24.16|87.94|154|0
+Eroor South|IN|Ernakulam, Kerala|9.97|76.34|154|0
+Eroor West|IN|Ernakulam, Kerala|9.96|76.33|154|0
+Erpanar|IN|Kanker, Chhattisgarh|19.80|80.44|154|0
+Errabalem|IN|Prakasam, Andhra Pradesh|16.19|79.49|154|0
+Erraballe|IN|Y.S.R., Andhra Pradesh|14.42|78.22|154|0
+Erraballi|IN|Siddipet, Telangana|17.76|78.75|154|0
+Errabore|IN|Raipur, Chhattisgarh|17.98|81.44|154|0
+Erracheruvupalle|IN|Chittoor, Andhra Pradesh|13.38|79.08|154|0
+Erragudi|IN|Y.S.R., Andhra Pradesh|14.19|77.81|154|0
+Erragudi|IN|Ballari, Karnataka|15.27|77.09|154|0
+Errakot|IN|Bastar, Chhattisgarh|19.05|81.88|154|0
+Erramadu|IN|NTR, Andhra Pradesh|17.11|80.60|154|0
+Erramanaickenpatti|IN|Dindigul, Tamil Nadu|10.48|77.59|154|0
+Erramaraju Palle|IN|Chittoor, Andhra Pradesh|13.42|79.35|154|0
+Errampatti|IN|Madurai, Tamil Nadu|10.08|78.09|154|0
+Erranahalli|IN|Dharmapuri, Tamil Nadu|12.32|78.01|154|0
+Errandlapalle|IN|Chittoor, Andhra Pradesh|13.20|78.91|154|0
+Errapalle|IN|Y.S.R., Andhra Pradesh|14.80|78.64|154|0
+Errapeyanahalli|IN|Dharmapuri, Tamil Nadu|12.13|78.12|154|0
+Errasigalahalli|IN|Dharmapuri, Tamil Nadu|12.52|78.21|154|0
+Erravaram|IN|Suryapet, Telangana|16.93|79.93|154|0
+Erripalle|IN|Y.S.R., Andhra Pradesh|14.45|78.28|154|0
+Erthan|IN|Surat, Gujarat|21.27|72.71|154|0
+Eru|IN|Navsari, Gujarat|20.92|72.91|154|0
+Erudukotta|IN|Krishnagiri, Tamil Nadu|12.44|77.81|154|0
+Erukattur|IN|Thiruvarur, Tamil Nadu|10.74|79.56|154|0
+Erukkambattu|IN|Vellore, Tamil Nadu|12.95|78.68|154|0
+Erukkancheri|IN|Chennai, Tamil Nadu|13.11|80.22|154|0
+Erukkanthurai|IN|Tirunelveli, Tamil Nadu|8.24|77.63|154|0
+Erukkattanchery|IN|Mayiladuthurai, Tamil Nadu|11.04|79.83|154|0
+Erukkur|IN|Mayiladuthurai, Tamil Nadu|11.28|79.72|154|0
+Erukulagudem|IN|Karimnagar, Telangana|18.27|79.37|154|0
+Eruli|IN|Nadia, West Bengal|23.17|88.68|154|0
+Erumaipatti|IN|Salem, Tamil Nadu|11.56|77.92|154|0
+Erumaivetti|IN|Tiruvannamalai, Tamil Nadu|12.27|78.76|154|0
+Erumaivettipalayam|IN|Thiruvallur, Tamil Nadu|13.22|80.11|154|0
+Erumalainayakanpatti|IN|Theni, Tamil Nadu|10.13|77.63|154|0
+Erumamunda|IN|Malappuram, Kerala|11.36|76.22|154|0
+Erumanur|IN|Cuddalore, Tamil Nadu|11.54|79.29|154|0
+Erumapalayam|IN|Salem, Tamil Nadu|11.63|78.17|154|0
+Erumapramattom|IN|Kottayam, Kerala|10.35|76.37|154|0
+Erumarpatti|IN|Madurai, Tamil Nadu|9.90|77.77|154|0
+Erumbukadu|IN|Kanniyakumari, Tamil Nadu|8.15|77.39|154|0
+Erumbur|IN|Tiruvannamalai, Tamil Nadu|12.45|79.55|154|0
+Erumbur|IN|Cuddalore, Tamil Nadu|11.46|79.52|154|0
+Erumpoondi|IN|Tiruvannamalai, Tamil Nadu|13.37|80.33|154|0
+Erupalli|IN|Dharmapuri, Tamil Nadu|12.13|77.90|154|0
+Erupmalla|IN|Vikarabad, Telangana|17.12|77.76|154|0
+Eruva|IN|Alappuzha, Kerala|9.19|76.50|154|0
+Eruvapalem|IN|Y.S.R., Andhra Pradesh|14.85|78.61|154|0
+Eruvassi|IN|Kannur, Kerala|12.08|75.56|154|0
+Eruvatty|IN|Kannur, Kerala|11.81|75.52|154|0
+Eruvattychapparapadava|IN|Kannur, Kerala|12.17|75.41|154|0
+Eruvelipattu|IN|Villupuram, Tamil Nadu|11.84|79.43|154|0
+Ervada|IN|Surendranagar, Gujarat|23.42|71.87|154|0
+Ervadi|IN|Nagapattinam, Tamil Nadu|10.91|79.73|154|0
+Ervadi pethampatti|IN|Salem, Tamil Nadu|11.56|78.11|154|0
+Erwar|IN|Chhattisgarh|19.08|81.61|154|0
+Esaipet|IN|Kamareddy, Telangana|18.36|78.45|154|0
+Esanakorai|IN|Tiruchirappalli, Tamil Nadu|10.85|78.80|154|0
+Esayanur|IN|Ranipet, Tamil Nadu|12.85|79.42|154|0
+Eshwarahalli|IN|Chikkamagaluru, Karnataka|13.27|75.97|154|0
+Esso|IN|Upper Subansiri, Arunachal Pradesh|28.17|94.54|154|0
+Estapur|IN|Gadchiroli, Maharashtra|19.45|80.01|154|0
+Eswarakandanallur|IN|Kallakurichi, Tamil Nadu|11.75|79.43|154|0
+Eswaramadharam|IN|Khammam, Telangana|17.21|79.89|154|0
+Eswrawaka|IN|Tirupati, Andhra Pradesh|13.93|80.04|154|0
+Eta|IN|Ganganagar, Rajasthan|29.16|74.17|154|0
+Eta|IN|Banas Kantha, Gujarat|24.17|71.53|154|0
+Eta|IN|Aurangabad, Maharashtra|20.27|75.13|154|0
+Etalin Bridge Point|IN|Dibang Valley, Arunachal Pradesh|28.36|95.52|154|0
+Etalin H.Q|IN|Dibang Valley, Arunachal Pradesh|28.37|95.52|154|0
+Etamogra|IN|Medinipur East, West Bengal|22.25|88.11|154|0
+Etapalam|IN|Palakkad, Kerala|11.29|75.79|154|0
+Etepal|IN|Dantewada, Chhattisgarh|18.83|80.76|154|0
+Ethai Bazar|IN|Bishnupur, Manipur|24.43|93.83|154|0
+Ethakovil|IN|Theni, Tamil Nadu|10.00|77.62|154|0
+Ethar|IN|Bhind, Madhya Pradesh|26.56|78.67|154|0
+Ethe|IN|Khunti, Jharkhand|23.00|85.01|154|0
+Ethelbari Crossing|IN|Alipurduar, West Bengal|26.71|89.09|154|0
+Ethilodu|IN|Dindigul, Tamil Nadu|10.11|77.88|154|0
+E. Thimmasandra|IN|Chikkaballapura, Karnataka|13.62|77.95|154|0
+Ethirajupalli|IN|Y.S.R., Andhra Pradesh|14.78|79.04|154|0
+Ethora|IN|Paschim Bardhaman, West Bengal|23.72|86.89|154|0
+Etikheda|IN|Gondia, Maharashtra|20.88|79.99|154|0
+Etmadpur|IN|Meerut, Uttar Pradesh|28.96|77.88|154|0
+Etoor|IN|Suryapet, Telangana|17.43|79.43|154|0
+Etore|IN|Murshidabad, West Bengal|24.10|88.25|154|0
+Etpal|IN|Raipur, Chhattisgarh|18.83|80.76|154|0
+Etta|IN|Ranchi, Jharkhand|23.34|85.31|154|0
+Ettankulam|IN|Tirunelveli, Tamil Nadu|8.87|77.62|154|0
+Ettikulam|IN|Kannur, Kerala|12.01|75.21|154|0
+Ettimadai|IN|Coimbatore, Tamil Nadu|10.89|76.91|154|0
+Ettimangalam|IN|Madurai, Tamil Nadu|10.06|78.32|154|0
+Ettipatti|IN|Krishnagiri, Tamil Nadu|12.20|78.62|154|0
+Ettithope|IN|Idukki, Kerala|9.84|77.10|154|0
+Ettivadi|IN|Tiruvannamalai, Tamil Nadu|11.75|79.76|154|0
+Ettivayal|IN|Ramanathapuram, Tamil Nadu|9.38|78.74|154|0
+Ettukudi|IN|Nagapattinam, Tamil Nadu|10.61|79.72|154|0
+Ettukudukka|IN|Kannur, Kerala|12.20|75.23|154|0
+Etur|IN|Mulugu, Telangana|18.34|80.43|154|0
+Etur|IN|Y.S.R., Andhra Pradesh|14.60|78.67|154|0
+Eturu|IN|NTR, Andhra Pradesh|16.63|80.30|154|0
+Evur|IN|Tiruchirappalli, Tamil Nadu|10.93|78.52|154|0
+Evur|IN|Alappuzha, Kerala|9.23|76.48|154|0
+Exservicemens Colony|IN|Thiruvananthapuram, Kerala|8.76|77.03|154|0
+Extension Trg Centre|IN|Kollam, Kerala|8.98|76.77|154|0
+Eyum|IN|Upper Subansiri, Arunachal Pradesh|28.22|94.05|154|0
+Eyyakunam|IN|Villupuram, Tamil Nadu|12.31|79.35|154|0
+Eyyal|IN|Villupuram, Tamil Nadu|12.41|79.33|154|0
+Eyyalur|IN|Cuddalore, Tamil Nadu|11.19|79.52|154|0
+Eyyanur|IN|Kallakurichi, Tamil Nadu|11.62|79.06|154|0
+Ezengo|IN|Dibang Valley, Arunachal Pradesh|28.22|95.38|154|0
+Ezhacherry|IN|Kottayam, Kerala|9.82|76.54|154|0
+Ezhakadavu|IN|Alappuzha, Kerala|9.26|76.53|154|0
+Ezhakkaranad|IN|Ernakulam, Kerala|9.92|76.44|154|0
+Ezhakkaranadu South|IN|Ernakulam, Kerala|9.92|76.44|154|0
+Ezhallur|IN|Idukki, Kerala|9.95|76.73|154|0
+Ezhattumugham|IN|Ernakulam, Kerala|10.28|76.42|154|0
+Ezhikkara|IN|Ernakulam, Kerala|10.11|76.23|154|0
+Ezhilode|IN|Kannur, Kerala|12.09|75.25|154|0
+Ezhilur|IN|Thiruvarur, Tamil Nadu|10.54|79.60|154|0
+Ezhiyam Vattathra Mala Mukku|IN|Kollam, Kerala|8.88|76.90|154|0
+Ezhukunvayal|IN|Idukki, Kerala|9.82|77.12|154|0
+Ezhumanthuruth|IN|Kottayam, Kerala|9.82|76.54|154|0
+Ezhumuttom|IN|Idukki, Kerala|9.92|76.76|154|0
+Ezhupathekkar|IN|Malappuram, Kerala|11.18|76.36|154|0
+Ezhupunna|IN|Alappuzha, Kerala|9.82|76.31|154|0
+Ezhupunna South|IN|Alappuzha, Kerala|9.82|76.31|154|0
+Ezhuvanthala|IN|Palakkad, Kerala|10.40|76.30|154|0

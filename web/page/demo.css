@@ -1,0 +1,495 @@
+/* The page's own additions, and what it hides of the large interface. */
+[data-offline], /* the offline copy */
+.set-row:has([data-vault-sync]), /* a copy in a claude.ai account */
+#vaultStatus {
+  display: none !important;
+}
+#kAsk .demo-terms {
+  margin: 0;
+}
+.demo-link {
+  text-decoration: none;
+}
+/* the links follow the skin: gold, violet, vermilion, and only red at night */
+#foot .hint a,
+#kAsk .demo-terms a {
+  color: var(--link);
+}
+/* "Set location" is a button: a long place name may be cut, these two words may not */
+.top-in > .top-actions > .loc-btn.unset {
+  flex: none;
+}
+@media (max-width: 480px) {
+  .demo-wide,
+  body.mode-kundali .top-actions .demo-link {
+    display: none; /* one word, and none beside a chart's name: Ask is a section of the chart */
+  }
+}
+/* between the tabs and the edge there is just room for one word */
+@media (min-width: 1181px) and (max-width: 1360px) {
+  .demo-wide {
+    display: none;
+  }
+}
+@media (min-width: 1181px) and (max-width: 1270px) {
+  .top-in > .top-actions > .loc-btn.unset {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+  .top-in > .top-actions > .loc-btn.unset span {
+    display: none;
+  }
+}
+
+/* the row of tabs scrolls, and would cut a frame around one of them */
+#tabBar :focus-visible,
+.tabs .seg :focus-visible,
+.subnav :focus-visible {
+  outline-offset: -3px !important; /* the large interface's own rule has it, too */
+}
+/* it names the chart that was open before, which isn't the one being entered */
+body:has(#natalForm) #pageIntroS {
+  display: none;
+}
+/* what a chart will hold stood before the form that makes one: on a phone two screens of it (ADR 0144) */
+body.lvl-1 .panel:has(+ .panel #natalForm) {
+  display: none;
+}
+/* a beginner's birth form (ADR 0144): the rest is behind one button (demo.js), and all there from the second level on */
+.demo-more-row,
+body.lvl-1 .panel:has(> #natalForm) .eyebrow {
+  display: none;
+}
+body.lvl-1 #natalForm:not(.all) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 560px;
+  gap: 16px;
+  .demo-more-row {
+    display: block;
+  }
+  .field:has(#n-label) {
+    grid-column: 1 / -1;
+  }
+  > .note:not(#n-err, #n-ut, .n-india),
+  .field:has(#n-lat, #n-lon, #n-tz, #n-grade, #n-src, #n-clk) {
+    display: none;
+  }
+}
+
+/* ---------- for a stranger (ADR 0146) ---------- */
+/* quieter words are still words: a step more contrast than the large interface gives them, by day and by night */
+:root[data-gg-theme='dark'] {
+  --fg-3: #b9bbdb;
+  --fg-4: #a3a7cb;
+}
+:root[data-gg-theme='light'] {
+  --fg-3: #4b4574;
+  --fg-4: #57517f;
+  --good: #0b6a49;
+  --warn: #a35200;
+  --c-su: #974a07;
+  --c-ma: #b02c2c;
+  --c-me: #0a6b46;
+  --c-ju: #725500;
+  --c-ve: #9b2c79;
+}
+.south .sn .hno,
+.ym-card.quiet {
+  opacity: 1 !important;
+}
+.rb-seg .rb-t {
+  color: var(--fg);
+}
+/* and nothing to read under 13 pixels: what is a share of a small size, and what is set elsewhere */
+small,
+.cal-nat {
+  font-size: max(13px, 0.86em);
+}
+/* the first thing a keyboard reaches */
+.skip {
+  position: fixed;
+  left: 12px;
+  top: 8px;
+  z-index: 200;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: #f3d08a;
+  color: #1b1430;
+  font: 600 15px/1.2 var(--f-ui);
+  transform: translateY(-80px);
+}
+.skip:focus {
+  transform: none;
+}
+#main:focus {
+  outline: none;
+}
+.mh-name {
+  color: inherit;
+  text-decoration: none;
+}
+/* the title of a screen is its one h1 now, and looks as it did */
+.page-intro h1 {
+  margin: 0;
+  padding-bottom: 0.14em; /* room for a "y" */
+  font: 600 clamp(38px, 4.4vw, 58px) / 1.05 var(--f-display);
+  background: var(--gold-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root[data-gg-theme='manuscript'] .page-intro h1 {
+  color: var(--accent-text);
+  background: none;
+}
+.page-intro {
+  padding: clamp(18px, 3.4vh, 34px) 0 0;
+}
+.page-intro::before {
+  content: none;
+}
+.page-intro p {
+  margin-top: 8px;
+  color: var(--fg-2);
+  text-wrap: balance;
+}
+
+/* the stars behind the page are decoration, and words stand on them */
+.cosmos canvas {
+  opacity: 0.45;
+}
+/* one kind of card: a quiet surface. No line of light on its edge, and no box inside the box */
+.panel::before {
+  display: none;
+}
+.panel {
+  box-shadow: none;
+}
+#specialBody .spec li:not(.none),
+.ks-card .ks-card,
+.panel .stat {
+  border-color: transparent;
+}
+
+/* the time bar covered what stood under it. Now it is a line in the page, and opens there */
+.tabs {
+  justify-content: space-between !important;
+  align-items: center;
+  gap: 4px 16px;
+}
+.level-note {
+  margin-left: auto;
+}
+#dock {
+  position: static;
+  width: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+#dock:not(.mini) {
+  flex: 1 1 100%;
+  order: 1;
+  padding: 10px;
+  background: var(--glass);
+}
+#dock .dock-in {
+  display: grid;
+  grid-template: none;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: none;
+  gap: 10px;
+  max-width: none;
+  padding: 0;
+}
+#dock .dock-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+#dock .dock-bottom {
+  display: grid;
+  gap: 8px 16px;
+}
+#dock :is(.seg, .ribbon, .date-in, .time-row, .ctrls) {
+  grid-area: auto;
+}
+#dock .ctrls {
+  flex-wrap: wrap;
+}
+#dock .dock-tog {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: auto;
+  min-height: 32px;
+  max-width: none;
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--fg-3);
+  font: 500 13.5px/1.3 var(--f-ui);
+  cursor: pointer;
+}
+/* which moment is shown stands in the bar at the top already */
+#dock .dt-when {
+  display: none;
+}
+#dock .dt-do {
+  color: var(--accent-text);
+  font-weight: 600;
+}
+#dock .dock-tog:hover .dt-do {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#dock.mini :is(.seg, .ribbon, .date-in, .dock-bottom) {
+  display: none;
+}
+.set-link {
+  min-height: 32px;
+}
+main.wrap {
+  padding-bottom: calc(var(--bnav-h, 0px) + 32px);
+}
+
+/* the day at a glance and what is up tonight are for everybody; tables of positions wait for the second level */
+body.lvl-1
+  :is(
+    #stripPanel,
+    #skyChart,
+    .conv,
+    .tsens,
+    .t-vargottama,
+    .kp-str,
+    .ks-pc .ks-bar,
+    [data-hk='ics-month'],
+    [data-hk='ics-remind'],
+    [data-hk='share-today']
+  ),
+#week1 {
+  display: none !important;
+}
+.ft-more {
+  margin-top: 18px;
+}
+.ft-more > summary {
+  min-height: 44px;
+  padding: 11px 0;
+  cursor: pointer;
+  color: var(--link);
+}
+
+/* ---------- Ask: the answer is the biggest thing on it ---------- */
+#kAsk .k-ask {
+  border: 0;
+  background: none;
+  overflow: visible;
+}
+#kAskLog {
+  padding: 6px 0 0;
+  max-height: none;
+  overflow: visible;
+}
+#kAsk .k-msg {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+#kAsk .k-msg.u {
+  margin-top: 30px;
+}
+#kAsk .k-msg.u:first-child {
+  margin-top: 8px;
+}
+#kAsk .k-msg .who {
+  margin: 0 0 6px;
+  font: 500 13px/1.4 var(--f-ui);
+  color: var(--fg-3);
+}
+#kAsk .k-msg.u p {
+  max-width: 60ch;
+  font: 600 16px/1.45 var(--f-ui);
+  color: var(--fg-2);
+}
+#kAsk .k-msg:not(.u) {
+  margin-top: 18px;
+}
+#kAsk .k-msg .bd {
+  max-width: 68ch;
+}
+#kAsk .k-msg .bd:focus {
+  outline: none !important; /* put there by the page, to go on reading from (first.js) */
+}
+#kAsk .k-msg:not(.u) .bd > p {
+  margin: 0 0 14px;
+  font: 400 18px/1.62 var(--f-ui);
+  color: var(--fg);
+  text-wrap: pretty;
+}
+/* what was asked is answered in its first sentences */
+#kAsk .k-msg:not(.u) .bd:has(> .an-foot) > p:first-child {
+  font-size: 21px;
+  line-height: 1.5;
+}
+#kAsk .k-seeds {
+  gap: 8px;
+  margin-top: 22px;
+  padding: 0;
+}
+#kAsk .k-seeds .pill {
+  height: auto;
+  min-height: 36px;
+  font-size: 14px;
+}
+#kAsk .k-askbar {
+  margin-top: 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+#kAsk .k-askbar input {
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 24px;
+  border-color: var(--line-3, var(--line-2));
+  font-size: 16px;
+}
+#kAsk .k-askbar .btn {
+  min-height: 48px;
+  padding-inline: 22px;
+  border-radius: 24px;
+}
+#kAsk .demo-terms {
+  padding: 10px 0 0;
+  max-width: 72ch;
+  font-size: 13.5px;
+  color: var(--fg-3);
+}
+/* what the line under the box says already; and a box to tick that has nothing to do here (ask.js sends no such wish) */
+#kAsk > .note,
+#kAsk .k-askopt .mu-chk,
+body.lvl-1 #kAsk .k-askopt {
+  display: none;
+}
+#kAsk .k-sent {
+  margin-top: 14px;
+}
+#kAsk .k-sent summary {
+  min-height: 32px;
+  padding: 6px 0;
+  font-size: 13.5px;
+}
+
+/* a form somebody fills in once, with a thumb */
+#natalForm :is(input, select) {
+  height: 46px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+#natalForm label {
+  margin-bottom: 2px;
+  font-size: 14px;
+  color: var(--fg-2);
+}
+/* the small tag stood on the picture beside it; until when something lasts is said below anyway */
+.pcard .pc-when {
+  display: none;
+}
+
+.btn {
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  #kAsk .k-askbar input {
+    min-width: 120px;
+  }
+  #kAsk .k-askbar .btn {
+    padding-inline: 16px;
+  }
+}
+
+/* the day in words grows bright as one scrolls to it; before that it can be read as well */
+.land-say .w {
+  opacity: calc(0.62 + var(--k, 0) * 0.38);
+}
+
+/* the nine planets, for a beginner: which sign, and which way. The stars and the next change come with the next level */
+body.lvl-1 {
+  .row-main :is(.c-nakw, .c-nak, .c-next),
+  .thead > :is(:nth-child(5), :nth-child(8)) {
+    display: none;
+  }
+  .row-main,
+  .thead {
+    grid-template-columns: 30px minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .row-main .mo {
+    width: auto;
+    min-width: 0;
+    padding: 2px 9px;
+    white-space: nowrap;
+    font: 500 13px/1.4 var(--f-ui);
+  }
+}
+@media (max-width: 999px) {
+  body.lvl-1 .row-main {
+    grid-template-areas: 'chip name pos mo';
+    grid-template-columns: 30px minmax(0, 1fr) auto minmax(84px, auto);
+    align-items: center;
+  }
+  body.lvl-1 .row-main .c-deg {
+    display: none;
+  }
+}
+#deeper {
+  padding: 18px 22px;
+  border-style: solid;
+}
+.td-foot {
+  margin-inline: 0;
+}
+
+.ev-cats .pill small {
+  opacity: 1;
+}
+/* what is over is told by its date, and not by words that fade */
+.ev-row.past {
+  opacity: 1;
+}
+
+@media (max-width: 360px) {
+  .bnav {
+    padding-inline: 2px;
+  }
+  .bnav button {
+    padding-inline: 0;
+  }
+  .bnav button span {
+    overflow: visible;
+    letter-spacing: -0.03em;
+    white-space: nowrap;
+  }
+  .mh-lat {
+    gap: 7px;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+  }
+}
+
+/* no summary that names the birth: this service never receives one */
+[data-ask-scope='full'] {
+  display: none !important;
+}

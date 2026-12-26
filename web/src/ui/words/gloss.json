@@ -1,0 +1,951 @@
+{
+  "GLOSS_EN": {
+    "tithipravesha": "Tithi Pravesha and Narayana dasha",
+    "muhurta21": "Muhurta by event (21 doshas)",
+    "rectification": "Birth-time rectification",
+    "remedies": "Remedies",
+    "prashna": "Prashna (horary)",
+    "kp": "KP: sub lords, significators, horary",
+    "upagraha": "Upagrahas, special lagnas, Bhrigu Bindu",
+    "matching": "Matching (Ashtakoota, poruthams, Manglik)",
+    "ayanamsa": "Ayanamsa (precession offset)",
+    "graha": "Planets (graha)",
+    "rashi": "Sign (rashi)",
+    "nakshatra": "Star and quarter (nakshatra, pada)",
+    "dignity": "Dignity (exalted, own sign, debilitated…)",
+    "asta": "Combust (asta)",
+    "vargottama": "Vargottama",
+    "gandanta": "Gandanta",
+    "yuddha": "Planetary war and same-sign (yuddha, yuti)",
+    "drishti": "Aspects (drishti)",
+    "tithi": "Lunar day, yogam, karanam (tithi, yoga, karana)",
+    "masa": "Lunar month (masa)",
+    "vara": "Weekday from sunrise (vara)",
+    "rahukalam": "Rahu kalam, Yamagandam, Gulika kalam",
+    "abhijit": "Abhijit and Brahma muhurtam",
+    "hora": "Planetary hours (hora)",
+    "lagna": "Ascendant (lagna)",
+    "tarabala": "Tarabalam and Chandrabalam",
+    "sadesati": "Elinati Shani (Sade Sati), Ardhashtama, Ashtama",
+    "gochara": "Transit results from the Moon (gochara, vedha, murthi, kakshya)",
+    "varga": "Divisional charts and retrograde shadow",
+    "dasha": "Vimshottari periods (dasha)",
+    "ashtakavarga": "Ashtakavarga points",
+    "grahana": "Eclipse (grahana)",
+    "notes": "Astrologer's notes (how a transit is judged)",
+    "houses": "Houses and the double transit",
+    "lords": "Period lords (dasha nathas)",
+    "ahead": "Key transits ahead",
+    "specials": "Special days: festivals, vratas and how their dates are fixed",
+    "sbc": "Sarvatobhadra chakra (vedha on your points)",
+    "kota": "Kota chakra (the fort)",
+    "skychart": "Sky as a chart (prashna chart of the moment)",
+    "choghadiya": "Choghadiya and the lagna table",
+    "muhurta": "Good days for an activity (muhurta)",
+    "dayyoga": "Day yogas and cautions (Siddha, Amrita, Tripushkara, Dagdha, Panchaka…)",
+    "moudhyam": "Combustion periods (moudhyam) and planetary meetings",
+    "latta": "Latta (the kick of a transiting planet)",
+    "varshaphal": "Year chart (Varshaphal, Tajika)",
+    "yogini": "Yogini periods",
+    "chara": "Chara periods (Jaimini) and karakas",
+    "sudarshana": "Sudarshana chakra",
+    "bhava": "Bhava chalit (house cusps)",
+    "shadbala": "Shadbala (six-fold strength)",
+    "pakshi": "Pancha Pakshi (the five birds)",
+    "gowri": "Gowri panchangam",
+    "alerts": "Alerts and reminders",
+    "yogakaraka": "Functional benefics and malefics (yogakaraka)",
+    "nabhasa": "Yogas and the Nabhasa yogas",
+    "avastha": "Avasthas (states of the planets)",
+    "argala": "Karakas, arudha padas and argala (Jaimini)",
+    "pinda": "Ashtakavarga reductions and shodhya pinda",
+    "dosha": "Doshas (Mangal, Kaal Sarpa, Grahan and others)",
+    "ask": "Ask about this chart",
+    "power": "Transit power (when the slow planets press on your chart)",
+    "goodday": "Good days: how a day is scored"
+  },
+  "GLOSS": [
+    [
+      "ayanamsa",
+      "Ayanamsa",
+      "अयनांश",
+      "The angle between the tropical zodiac (tied to the equinox) and the sidereal zodiac (tied to the stars). Lahiri, the Indian government standard, places 0° Mesha opposite the star Chitra. It grows about 50″ a year, so the header value slowly rises as you scrub forward. Settings offer the other ayanamsas in common use — Krishnamurti (KP), Raman, Yukteshwar and Bhasin — which differ from Lahiri by a fixed amount, so every position shifts by exactly that amount when you switch."
+    ],
+    [
+      "graha",
+      "Graha",
+      "ग्रह",
+      "The nine movers of Jyotisha: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn and the two lunar nodes Rahu and Ketu. The nodes are not bodies but the points where the Moon's orbit crosses the ecliptic; they always sit exactly opposite each other and move backward."
+    ],
+    [
+      "rashi",
+      "Rashi",
+      "राशि",
+      "One of twelve 30° signs of the sidereal zodiac, from Mesha to Meena. Rashi drishti (aspects) and houses in this page are counted sign to sign."
+    ],
+    [
+      "nakshatra",
+      "Nakshatra and pada",
+      "नक्षत्र",
+      "Twenty-seven lunar mansions of 13°20′ each, from Ashwini to Revati. Each is split into four padas of 3°20′. The star lord is the nakshatra's Vimshottari ruler; the sub lord divides the nakshatra further in the same proportions (Krishnamurti Paddhati)."
+    ],
+    [
+      "dignity",
+      "Dignity",
+      "बल",
+      "How comfortable a graha is in its rashi: Uccha (exalted), Moolatrikona, Swakshetra (own sign), Mitra (friend's sign), Sama (neutral), Shatru (enemy's sign) and Neecha (debilitated). The detail panel shows the distance to the exact exaltation degree."
+    ],
+    [
+      "asta",
+      "Asta (combustion)",
+      "अस्त",
+      "A planet too close to the Sun to be seen: Moon within 12°, Mars 17°, Mercury 14° (12° when retrograde), Jupiter 11°, Venus 10° (8° retrograde), Saturn 15°."
+    ],
+    [
+      "vargottama",
+      "Vargottama",
+      "वर्गोत्तम",
+      "The graha occupies the same rashi in the birth-chart division (D1) and the navamsa (D9)."
+    ],
+    [
+      "gandanta",
+      "Gandanta",
+      "गण्डान्त",
+      "The junctions where a water sign meets a fire sign: Meena–Mesha, Karka–Simha and Vrischika–Dhanu. Marked within 3°20′ on either side, the last pada of Revati, Ashlesha and Jyeshtha and the first of Ashwini, Magha and Mula."
+    ],
+    [
+      "yuddha",
+      "Graha yuddha and yuti",
+      "ग्रहयुद्ध",
+      "Yuddha (planetary war) is flagged when two of Mars, Mercury, Jupiter, Venus and Saturn are within 1° of each other. Yuti simply means two grahas share a rashi; \"close to\" lists any within 3°."
+    ],
+    [
+      "drishti",
+      "Drishti",
+      "दृष्टि",
+      "Rashi aspects: every graha sees the 7th sign from itself; Mars also sees the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th. Nodal aspects vary by tradition and are not shown."
+    ],
+    [
+      "tithi",
+      "Tithi, yoga, karana",
+      "तिथि",
+      "Tithi: the Moon's distance ahead of the Sun in 12° steps, 30 to a lunar month, 15 in each paksha. Yoga: the sum of the Sun's and Moon's longitudes in 13°20′ steps, 27 in all; nine of them are avoided for new starts (Vishkambha, Atiganda, Shula, Ganda, Vyaghata, Vajra, Vyatipata, Parigha and Vaidhriti), and this page marks those in red. Karana: half a tithi; seven movable karanas repeat, and four fixed ones sit at the month's ends. Vishti, also called Bhadra, is the one avoided."
+    ],
+    [
+      "masa",
+      "Masa (lunar month)",
+      "मास",
+      "Amanta months run from one Amavasya to the next and are named after the sankranti that falls inside them; a month with no sankranti is an adhika (extra) month. Purnimanta months, used in north India, end at Purnima, so the Krishna paksha carries the next month's name."
+    ],
+    [
+      "vara",
+      "Vara",
+      "वार",
+      "The weekday of the panchang, which begins at sunrise rather than midnight. Before sunrise the vara is still the previous day's."
+    ],
+    [
+      "rahukalam",
+      "Rahu kalam, Yamaganda, Gulika",
+      "राहुकाल",
+      "Daylight from sunrise to sunset is cut into eight equal parts. The part that is Rahu kalam depends on the weekday (Monday 2nd, Tuesday 7th, Wednesday 5th, Thursday 6th, Friday 4th, Saturday 3rd, Sunday 8th); Yamaganda and Gulika use their own weekday tables."
+    ],
+    [
+      "abhijit",
+      "Abhijit and Brahma muhurta",
+      "अभिजित्",
+      "Daylight is also divided into fifteen muhurtas; the eighth, straddling solar noon, is Abhijit. Brahma muhurta is the 96 minutes before sunrise, ending 48 minutes before it."
+    ],
+    [
+      "power",
+      "Transit power",
+      "गोचर बल",
+      "How hard the slow planets press on your chart on each day. Saturn, Jupiter, Rahu, Ketu and Mars are measured against your ascendant, Moon, Sun and natal planets: a conjunction counts most, an opposition a little less, and each planet's special aspects (Mars on the 4th and 8th, Jupiter on the 5th and 9th, Saturn on the 3rd and 10th, counted by degree) less again, all within a few degrees. A planet standing still at its station counts 1.4 times. An eclipse within 5° of a natal point counts too. Jupiter's contacts are drawn above the line as supportive, the others below as testing. Each contact is one stretch from the day it comes within orb to the day it leaves; a retrograde loop can bring the same contact back two or three times. This is a page-made measure of emphasis built from classical ideas, not a classical formula, and it says where to look, not what will happen."
+    ],
+    [
+      "goodday",
+      "Good days",
+      "शुभ दिन",
+      "Each day is scored the way a muhurta is chosen, with the same weights as Find › Good days for an activity: the Moon's star at sunrise (favoured stars add 3), the lunar day (favoured tithis add 2; Rikta tithis take 3, Amavasya 4), the weekday, the almanac's auspicious yogas (Siddha, Amrita Siddhi, Sarvartha Siddhi, Ravi yoga) and cautions (Dagdha, Visha, Mrityu, Yamaghanta, Gandamoola, Bhadra, Panchaka and the rest), eclipses, adhika masa, and, with a birth chart, your tarabalam (good taras add 2, the others take 3) and the Moon from your birth Moon (Chandrashtama takes 4). A score of 5 or more is a good day, −2 or less one to go gently with, and the rest neutral; in the months checked that marked about a quarter of days each way, more for the stricter activities. Choosing an activity uses that activity's own stars, tithis and weekdays."
+    ],
+    [
+      "hora",
+      "Hora",
+      "होरा",
+      "Planetary hours: twelve from sunrise to sunset and twelve from sunset to the next sunrise, so their length changes with the season. The first hora belongs to the weekday's lord and the sequence then runs Sun, Venus, Mercury, Moon, Saturn, Jupiter, Mars."
+    ],
+    [
+      "lagna",
+      "Lagna",
+      "लग्न",
+      "The sidereal degree rising on the eastern horizon at a given place and moment. It cycles through the zodiac once a day, so it needs your coordinates and clock time."
+    ],
+    [
+      "tarabala",
+      "Tarabala and chandrabala",
+      "ताराबल",
+      "Tarabala counts the transit Moon's nakshatra from your janma (birth) nakshatra in a cycle of nine: Janma, Sampat, Vipat, Kshema, Pratyari, Sadhaka, Vadha, Mitra, Ati-mitra; Sampat, Kshema, Sadhaka, Mitra and Ati-mitra are counted favourable. Chandrabala is the transit Moon's house from your janma rashi; 1, 3, 6, 7, 10 and 11 are favourable, 4, 8 and 12 unfavourable."
+    ],
+    [
+      "sadesati",
+      "Sade Sati, Ardhashtama, Ashtama Shani",
+      "साढ़े साती",
+      "Saturn's transit through the 12th, 1st and 2nd houses from the natal Moon, about seven and a half years in all. The 4th house transit is Ardhashtama Shani and the 8th is Ashtama Shani. Because Saturn retrogrades, a phase can start, pause and resume."
+    ],
+    [
+      "dasha",
+      "Vimshottari dasha",
+      "विंशोत्तरी दशा",
+      "A 120-year cycle of nine planetary periods: Ketu 7, Venus 20, Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17 years. It starts from the lord of the janma nakshatra, with the first period shortened by how far the Moon had travelled through that nakshatra at birth. Each mahadasha (MD) is subdivided in the same proportions into antardashas (AD), and each of those into pratyantar dashas (PD)."
+    ],
+    [
+      "ashtakavarga",
+      "Ashtakavarga",
+      "अष्टकवर्ग",
+      "A point system from Parashara. For each of the seven grahas, eight contributors (the seven grahas and the lagna of the birth chart) each mark certain houses from their own positions as favourable. The bindus a graha has in a rashi (0 to 8) is its bhinnashtakavarga there; the total across the seven grahas is the sarvashtakavarga (SAV), 337 points over the twelve signs, so 28 per sign is average."
+    ],
+    [
+      "gochara",
+      "Gochara and vedha",
+      "गोचर",
+      "Transit results counted from the natal Moon (Brihat Samhita): the Sun is favourable in the 3rd, 6th, 10th and 11th houses; the Moon in 1, 3, 6, 7, 10, 11; Mars and Saturn in 3, 6, 11; Mercury in 2, 4, 6, 8, 10, 11; Jupiter in 2, 5, 7, 9, 11; Venus in 1, 2, 3, 4, 5, 8, 9, 11, 12. Rahu and Ketu are taken as favourable in 3, 6, 11 (the text names only the seven grahas). Each favourable house has a paired vedha house; a planet sitting there obstructs the result. Only the seven grahas obstruct, and the Sun and Saturn do not obstruct each other, nor do the Moon and Mercury. My transits judges the obstruction at the moment shown; the Kundali's Gochara section judges each stay in a sign, counting an obstruction that holds for at least half of it, and says where the moment differs. Murthi nirnaya grades a slow planet's sign entry by where the Moon stood from the natal Moon at that moment: 1, 6, 11 Swarna (gold); 2, 5, 9 Rajata (silver); 3, 7, 10 Tamra (copper); 4, 8, 12 Loha (iron). Chandrashtama is the transit Moon in the 8th sign from the natal Moon. Kakshya divides each sign into eight parts of 3°45′ ruled by Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon and Lagna; a transit gains when the kakshya lord contributed an ashtakavarga point there."
+    ],
+    [
+      "varga",
+      "Divisional charts (vargas)",
+      "वर्ग",
+      "Parashara's subdivisions of each sign: D2 hora (halves, Sun's and Moon's), D3 drekkana (thirds), D4 chaturthamsa, D7 saptamsa, D9 navamsa (ninths), D10 dasamsa, D12 dwadasamsa, D16 shodasamsa, D20 vimsamsa, D24 chaturvimsamsa, D27 bhamsa, D30 trimsamsa (unequal parts ruled by Mars, Saturn, Jupiter, Mercury, Venus) and D60 shashtiamsa. A planet in the same sign in D1 and a varga is vargottama there. Counting own, moolatrikona or exalted placements across the ten dasavarga charts gives the amsa grades Parijata (2), Uttama (3), Gopura (4), Simhasana (5), Paravata (6), Devaloka (7), Brahmaloka (8) and beyond. A retrograde loop is bracketed by the two stations; the shadow zone is the stretch of degrees the planet covers three times."
+    ],
+    [
+      "grahana",
+      "Grahana (eclipse)",
+      "ग्रहण",
+      "Solar eclipses happen at Amavasya and lunar eclipses at Purnima when the Sun and Moon are close to Rahu or Ketu. Every eclipse carries the moment of greatest eclipse and the sidereal degree it falls on; with a location set, the page also works out whether it is visible from there — for a solar eclipse the local first and last contact, the maximum and how much of the Sun is covered (from the Besselian elements, as the eclipse almanacs do), for a lunar eclipse which phases fall with the Moon above the horizon and whether it rises or sets during the eclipse. The rituals follow visibility: sutak (grahana kala) is observed only where the eclipse can be seen — from four praharas (twelve hours) before a solar eclipse begins and three praharas (nine hours) before a lunar one, counted to the umbral first contact; a penumbral lunar eclipse carries no sutak."
+    ],
+    [
+      "varshaphal",
+      "Varshaphal (Tajika year chart)",
+      "वर्षफल",
+      "The annual horoscope of the Tajika school: the chart of the moment each year when the Sun returns to its natal sidereal degree (varsha pravesha), cast for the place of birth or of residence. The Muntha is the birth ascendant carried forward one sign a year — its house from the year ascendant sets the year's tone (1st, 2nd, 3rd, 5th, 9th, 10th, 11th good; 4th, 6th, 7th, 8th, 12th hard). Five office-bearers claim the year: the lords of the Muntha, of the birth ascendant and of the year ascendant, the trirashi lord (fire signs Sun by day and Jupiter by night; earth Venus/Moon; air Saturn/Mercury; water Mars), and the lord of the Sun's sign in a day chart or the Moon's in a night chart. The one that aspects the year ascendant in the Tajika manner (3rd, 5th, 9th, 11th friendly; 1st, 4th, 7th, 10th inimical; 2nd, 6th, 8th, 12th no aspect) with the most five-fold strength (panchavargeeya bala: sign, exaltation, hadda, drekkana and navamsa, up to 20 rupas) becomes the year lord, the Moon being passed over as too mild unless very strong. Sahams are sensitive points formed from three positions (Punya = Moon − Sun + ascendant by day, reversed by night; a sign is added when the ascendant does not lie between the two), and the Mudda dasha runs the Vimshottari order through the year, starting from the star of the birth star plus the completed years."
+    ],
+    [
+      "yogini",
+      "Yogini dasha",
+      "योगिनी दशा",
+      "A 36-year cycle of eight periods named for the yoginis: Mangala (Moon, 1 year), Pingala (Sun, 2), Dhanya (Jupiter, 3), Bhramari (Mars, 4), Bhadrika (Mercury, 5), Ulka (Saturn, 6), Siddha (Venus, 7) and Sankata (Rahu, 8). The first period comes from the birth star: add three to its number, divide by eight and the remainder names the yogini; the balance at birth follows the Moon's progress through the star. Dhanya, Bhadrika, Siddha and Mangala are read as easy, Pingala and Bhramari mixed, Ulka and Sankata hard. Widely used in north India as a cross-check on Vimshottari."
+    ],
+    [
+      "chara",
+      "Chara dasha and chara karakas",
+      "चर दशा",
+      "Jaimini's sign-based periods, in K. N. Rao's reckoning: the dasha runs from the ascendant sign forward through the zodiac when the ascendant is Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius and backward for the other six. A sign's years are the count from it to the sign holding its lord (forward or backward by the same rule), less one; twelve if the lord is in the sign itself; one more if the lord is exalted, one less if debilitated. Scorpio (Mars and Ketu) and Aquarius (Saturn and Rahu) take the stronger of their two lords, or the one outside the sign. Sub-periods start from the sign next to the dasha sign and end with the dasha sign itself. The chara karakas rank the seven planets by degree within their signs: Atmakaraka (self), Amatyakaraka (career), Bhratrikaraka, Matrikaraka, Putrakaraka, Gnatikaraka and Darakaraka (spouse)."
+    ],
+    [
+      "sudarshana",
+      "Sudarshana chakra",
+      "सुदर्शन चक्र",
+      "Three wheels of twelve houses drawn one inside the other — from the ascendant, from the Moon and from the Sun — read together: a house is strong when it is well placed from all three. Its dasha gives each year of life one house, the first year the first house, the thirteenth year the first again, and divides the year into twelve months moving one house each, so the same house is lit from all three wheels at once. The page marks the house of the current year and month on every wheel, with the natal planets sitting there and the planets transiting them now."
+    ],
+    [
+      "bhava",
+      "Bhava chalit (house cusps)",
+      "भाव चलित",
+      "The rashi chart counts houses sign by sign; the bhava chart measures them from the actual ascendant and meridian degrees. Sripati (Porphyry) trisects the arcs between the ascendant, the nadir, the descendant and the meridian to place the cusps (bhava madhya), and each house runs from the midpoint before its cusp to the midpoint after it (the sandhis). Placidus, used by the KP school, divides the diurnal semi-arcs in time instead. A planet near a boundary can fall in a different house from its rashi position — the \"shift\" the chalit chart exists to catch. Equal houses simply take 30° from the ascendant degree."
+    ],
+    [
+      "shadbala",
+      "Shadbala",
+      "षड्बल",
+      "Parashara's six-fold strength of the seven planets, in shashtiamsas (60 to a rupa). Sthana bala: exaltation strength, the seven-varga dignities, odd/even sign, kendra placement and drekkana. Dig bala: distance from the weak point — Sun and Mars strongest at the 10th cusp, Moon and Venus at the 4th, Mercury and Jupiter at the ascendant, Saturn at the 7th. Kala bala: day/night strength, paksha (lunar phase), tribhaga (third of day or night), the lords of the year, month, weekday and hora, and ayana bala from the declination. Chesta bala: the motional strength from the mean and true positions. Naisargika: the fixed natural order Sun, Moon, Venus, Jupiter, Mercury, Mars, Saturn. Drik bala: the aspects received, benefic aspects adding and malefic subtracting. Each planet has a minimum it should reach (Sun 6.5 rupas, Moon 6, Mars 5, Mercury 7, Jupiter 6.5, Venus 5.5, Saturn 5); Ishta and Kashta phala weigh the good and ill a planet can do from its exaltation and motional strengths."
+    ],
+    [
+      "pakshi",
+      "Pancha Pakshi",
+      "पञ्च पक्षी",
+      "The Tamil five-bird timing system: every person is a Vulture, Owl, Crow, Cock or Peacock by birth star and fortnight (the assignment reverses between the bright and dark halves), and through each day and night the five birds pass in turn through Ruling, Eating, Walking, Sleeping and Weakest. Day and night are each cut into five yamas, and each yama into five parts of unequal length whose activities rotate with the weekday and the fortnight. Your own bird Ruling or Eating marks the best stretches for beginnings; its Weakest part is avoided; the birds in power at the same time are your friends or enemies by the fixed tables."
+    ],
+    [
+      "gowri",
+      "Gowri panchangam",
+      "गौरी पञ्चाङ्ग",
+      "The Tamil daily muhurta table: eight parts of the day from sunrise and eight of the night from sunset, each named for its quality — Udhayam (rising), Amirtham (nectar, the best), Laabam (gain), Dhanam (wealth), Sugam (comfort) are good; Rogam (illness), Sooram (theft, loss) and Visham (poison) are avoided. The order of the eight names is fixed for each weekday, separately for day and night."
+    ],
+    [
+      "alerts",
+      "Alerts and reminders",
+      "सूचना",
+      "A personal event feed built from the engines behind this page: Chandrashtama windows, the Moon in your birth star, sign entries of the slow planets, stations, exact hits on your natal degrees, eclipses (optionally only those visible from your location), the start of new periods, Sade Sati phase changes, festivals and your star and tithi days. Switch each rule on or off and set how far ahead to look. A single-file page cannot ring a phone by itself, so the feed exports as a calendar file with a reminder attached to every event; import it once and your calendar does the alerting. While the page is open in a browser that allows it, the same alerts can also be shown as notifications."
+    ],
+    [
+      "notes",
+      "How a transit is judged",
+      "गोचर फल",
+      "Jyotisha reads a moment in layers, and the notes follow that order. First the Vimshottari period: its lord's natal house and the houses it rules say which matters are live, and the sub-period lord's relation to it (a 6/8 or 2/12 relation is inharmonious, 1/5/9 or 3/11 easy) colours the stretch. Then the slow transits: Jupiter and Saturn are counted from the natal Moon for gochara results and from the ascendant for the houses they occupy and aspect; a transit is sharpest when it also has ashtakavarga support and stands within a degree of a natal point. The double transit — a house that Jupiter and Saturn both occupy or aspect — is the timing signature most astrologers demand before predicting an event, the period lords having promised it. The Moon supplies the day's texture through tarabala and chandrabala, and eclipses near natal degrees mark the months around them."
+    ],
+    [
+      "houses",
+      "Houses (bhava) and the double transit",
+      "भाव",
+      "The twelve houses are counted from the ascendant (or, as a second frame, from the Moon). 1 self and body, 2 wealth and speech, 3 siblings and effort, 4 home and mother, 5 children and intellect, 6 debts and disease, 7 spouse and partnerships, 8 hidden matters, sudden change and inheritance, 9 fortune and father, 10 career and status, 11 gains, 12 losses and liberation. A house is activated in transit when a planet occupies it, when its lord is well placed, or when a planet aspects it by rashi drishti (every planet sees the 7th from itself; Mars also the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th). Jupiter and Saturn together touching the same house — by occupation or aspect — is the double transit."
+    ],
+    [
+      "lords",
+      "Period lords",
+      "दशानाथ",
+      "The lord of a running Vimshottari period delivers the matters of the house it occupies in the birth chart and of the houses it rules from the ascendant, coloured by its dignity, its nakshatra lord and, at the time in question, its transit. Rahu and Ketu own no sign, so they act through the lord of the sign they occupy and through any planet joined with them. When the sub-period lord stands in the 6th or 8th from the major lord, the sub-period is usually read as strained."
+    ],
+    [
+      "specials",
+      "Festivals, vratas and special days",
+      "पर्व · व्रत",
+      "Annual festivals are fixed by the amanta lunar month (named after the sankranti that falls inside it) and the tithi, read at the moment the tradition asks for: sunrise for most, midday for Vinayaka Chavithi, Rama Navami and Akshaya Tritiya, the afternoon for Vijaya Dasami and Mahalaya Amavasya, dusk for Deepavali, Dhanteras, Karthika Pournami and Pradosham, and midnight for Maha Shivaratri and Krishna Janmashtami. A tithi that begins after one sunrise and ends before the next still gets its day. Weekday coincidences raise a day's rank: Amavasya on a Monday is Somavati, on a Saturday Shani Amavasya; Trayodasi at dusk on a Saturday is Shani Pradosham; Ashtami on a Wednesday is Budha Ashtami, Saptami on a Sunday Bhanu Saptami, Chavithi on a Tuesday Angaraka Chaturthi. A festival whose named star also falls that day (Rohini on Janmashtami or Akshaya Tritiya, Punarvasu on Rama Navami, Sravana on Vijaya Dasami) is marked as its strongest form. In an adhika (extra) month the annual festivals wait for the nija month. Your own star birthday is the Moon in your birth star during your birth month; when the birth tithi falls on the same day the coincidence is prized."
+    ],
+    [
+      "dayyoga",
+      "Day yogas and cautions",
+      "दिन योग",
+      "Combinations of weekday, tithi and the Moon's star that the muhurta texts single out. Auspicious: Amrita Siddhi and Sarvartha Siddhi (weekday + star), Guru Pushya and Ravi Pushya (Thursday or Sunday with the Moon in Pushya), Siddha yoga (Nanda tithis on Friday, Bhadra on Wednesday, Jaya on Tuesday, Rikta on Saturday, Purna on Thursday), Ravi yoga (the Moon's star 4th, 6th, 9th, 10th, 13th or 20th from the Sun's), and the Pushkara yogas — a Bhadra tithi on a Sunday, Tuesday or Saturday with the Moon in Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttarashadha or Purvabhadra (Tripushkara, results repeat three times) or in Mrigashira, Chitra or Dhanishta (Dwipushkara, twice). Cautions: Dagdha tithi (Sun 12, Mon 11, Tue 5, Wed 3, Thu 6, Fri 8, Sat 9), Hutashana and Visha yogas (other weekday–tithi pairs), Krakacha (weekday number and tithi adding to 13), Mrityu and Yamaghanta yogas (weekday–star pairs; Mrityu yoga is a combination tradition treats as inauspicious, not a prediction), Gandamoola (Moon in Ashwini, Ashlesha, Magha, Jyeshtha, Mula or Revati), Panchaka (Moon in Kumbha or Meena, from the second half of Dhanishta to the end of Revati), the Vyatipata and Vaidhriti yogas, and Bhadra (the Vishti karana). The tithi is the one at sunrise."
+    ],
+    [
+      "moudhyam",
+      "Moudhyam and planetary meetings",
+      "मौढ्य",
+      "A planet too close to the Sun is combust — asta, or moudhyam in the Telugu almanac: Mercury within 14° (12° when retrograde), Venus 10° (8°), Mars 17°, Jupiter 11°, Saturn 15°. Guru moudhyam and Shukra moudhyam are the stretches no marriage or house-warming muhurta is fixed in, so almanacs print their start and end. A planetary meeting is the exact moment two planets share a degree (conjunction) or stand at a set angle; the great conjunction of Jupiter and Saturn every twenty years, Jupiter with Rahu (Guru Chandala) and Mars with Saturn are the ones astrologers watch."
+    ],
+    [
+      "latta",
+      "Latta",
+      "लत्ता",
+      "The kick of a transiting planet on a nakshatra: the Sun strikes the 12th star ahead of the one it occupies, Mars the 3rd, Jupiter the 6th and Saturn the 8th; the Moon strikes the 22nd star counted backward, Mercury the 7th, Venus the 5th and Rahu the 9th. When the struck star is a person's birth star the day is avoided for beginnings, and the transit is read as harsher."
+    ],
+    [
+      "sbc",
+      "Sarvatobhadra chakra",
+      "सर्वतोभद्र चक्र",
+      "The all-round chakra of Narapati Jayacharya, the classical transit device of Jyotisha. A 9×9 grid: the 28 nakshatras (with Abhijit) around the border, Krittika at the top of the east side and running clockwise; the sixteen vowels on the diagonals, dealt clockwise from the north-east; the twenty name consonants of the avakahada scheme on the second ring; the twelve signs on the third, Taurus at the top of the east side; and the tithi groups Nanda, Bhadra, Jaya, Rikta and Purna in the centre with the weekdays that share their nature. A planet in a border star pierces (vedha) every cell on the straight line across the grid from it and on the two diagonals. Vedha by Jupiter, Venus, an unafflicted Mercury or the bright Moon supports the cell; by the Sun, Mars, Saturn, Rahu, Ketu or the dark Moon it harms. The cells that matter for a person are the birth star, the Moon sign and ascendant, the birth tithi group, the birth weekday and the first letter of the name; several malefic vedhas on them at once mark a difficult stretch, and the tradition grades them from quarrels through loss to danger. Some schools weight the three lines by motion — a planet at mean speed through the front line, a fast one to the left, a retrograde one to the right — the chakra here shows all three."
+    ],
+    [
+      "kota",
+      "Kota chakra",
+      "कोट चक्र",
+      "The fort chakra, used for the timing of danger, illness, defeat and their opposites. The 28 stars are counted from the birth star and laid on four concentric walls: Bahya the outer wall, Prakara the rampart, Madhya the inner court and Stambha the pillar. Each quarter of seven stars runs inward along a corner (the 1st star at the outer corner, the 4th at the pillar) — the entry path — and back out along a side — the exit path. Malefics (Sun, Mars, Saturn, Rahu, Ketu) inside the fort, or advancing inward along an entry path, are besiegers; benefics inside are defenders. The Kota Swami, lord of the Moon sign, and the Kota Pala, lord of the navamsa of the birth star, are the commander and the guard: with them inside and the benefics on the walls the fort holds, with them outside and malefics within it falls. Forward-moving planets travel inward on an entry path and outward on an exit path; retrograde planets and the nodes the other way."
+    ],
+    [
+      "skychart",
+      "Sky as a chart",
+      "प्रश्न कुण्डली",
+      "The horoscope of the moment itself: the nine planets as they stand now, with the sign rising at your location as the ascendant. Cast for the instant a question is asked it is the prashna chart; cast for an event, a mundane chart. Without a location the rising sign is unknown, so the South and East styles show the signs alone and the North style counts houses from the Moon."
+    ],
+    [
+      "choghadiya",
+      "Choghadiya and the lagna table",
+      "चौघड़िया",
+      "Choghadiya divides daylight into eight equal parts and the night into eight more, each ruled by a planet and named for its nature: Amrit (Moon), Shubh (Jupiter), Labh (Mercury) and Char (Venus) are good; Udveg (Sun), Rog (Mars) and Kaal (Saturn) are avoided. The day's first part belongs to the weekday's planet and the sequence follows the hora order; the night's first part belongs to the planet of the fifth weekday from it. It is the everyday muhurta system of Gujarat, Rajasthan and much of the north; the south prefers Rahu kalam, Yamagandam and Gulika kalam. The lagna table lists the times at which each sign rises at your place through the day."
+    ],
+    [
+      "muhurta",
+      "Good days for an activity",
+      "मुहूर्त",
+      "A first sieve for electing a day, on the rules of the muhurta texts: each activity has its favoured stars, tithis and weekdays (marriage in Rohini, Mrigashira, Magha, Uttara Phalguni, Hasta, Swati, Anuradha, Mula, Uttarashadha, Uttara Bhadrapada or Revati, for instance); Rikta tithis, Amavasya, the burnt tithis and the weekday–star doshas count against a day; the auspicious day yogas count for it; and, with a birth chart saved, the person's tarabala and chandrabala are weighed in. Marriage and house-warming are also withheld while Jupiter or Venus is combust and in an adhika month. The score ranks days for a closer look — the hour, the lagna and the family's own customs still decide."
+    ],
+    [
+      "yogakaraka",
+      "Yogakaraka and functional malefics",
+      "योगकारक",
+      "Parashara grades the planets for each ascendant by the houses they own (BPHS ch. 34 in the Sharma edition): lords of the trines (5th and 9th) are benefic, lords of the 3rd, 6th and 11th malefic, lords of angles neutral, and a planet that owns both an angle and a trine is the yogakaraka, the one that raises the chart. A natural benefic owning bad houses turns malefic in function, a natural malefic owning good ones turns benefic. The Kundali half lists the roles for the chart's ascendant; they sit on top of the natural benefic and malefic status and the dignity of each planet."
+    ],
+    [
+      "nabhasa",
+      "Yogas and the Nabhasa yogas",
+      "नाभस योग",
+      "A yoga is a combination that gives a result of its own. The Kundali half checks the Pancha Mahapurusha yogas (Ruchaka, Bhadra, Hamsa, Malavya, Sasa: a planet in its own or exalted sign in an angle), Gaja Kesari, the lunar yogas Sunapha, Anapha, Durudhura and Kemadruma, Adhi, Amala, Budhaditya, Chandra-Mangala, Guru Chandala, raja yogas from the lords of angles and trines, dhana yogas from the wealth lords, the Vipareeta yogas Harsha, Sarala and Vimala, and neecha bhanga. The thirty-two Nabhasa yogas describe the shape of the whole chart — all planets in movable, fixed or dual signs (Rajju, Musala, Nala), in angles (Kamala), in a run of consecutive houses (Yupa, Shara, Shakti, Danda, Nauka, Kuta, Chhatra, Chapa, Ardha Chandra), in alternate houses (Chakra, Samudra) or spread over a given number of signs (Gola to Vallaki) — and Parashara says they act through the whole life without waiting for a period."
+    ],
+    [
+      "avastha",
+      "Avasthas",
+      "अवस्था",
+      "The states of a planet in Parashara's avastha chapter. Baladi: infant, youth, adult, old or dead by the degree within the sign (forward in odd signs, reversed in even), giving a quarter, half, full, little or almost no result. Jagradadi: awake in own or exalted sign, dreaming in a friend's or neutral sign, asleep in an enemy's or debilitation. Deeptadi: radiant, at ease, delighted, peaceful, dejected, distressed, combust, debilitated by dignity and company. Lajjitadi: ashamed (in the 5th with a node, Sun, Saturn or Mars), proud (exalted or moolatrikona), hungry (enemy's sign or company), thirsty (watery sign under malefic aspect), delighted (friend's sign or company), agitated (with the Sun under malefic aspect). Sayanadi: twelve postures — lying, sitting, hand on the eye, shining, going, coming, in assembly, arriving, eating, eager to dance, delighted, asleep — from a count that multiplies the planet's star number, its serial number and its navamsa, then adds the birth star, the ghatis elapsed since sunrise and the ascendant sign."
+    ],
+    [
+      "argala",
+      "Karakas, arudhas and argala",
+      "अर्गला",
+      "Parashara's sign-based (Jaimini) tools. Chara karakas rank the planets by their degree within the sign, Rahu counted from the end of its sign: Atmakaraka (self), Amatyakaraka (career), Bhratrikaraka, Matrikaraka, Pitrikaraka, Putrakaraka, Gnatikaraka and Darakaraka (spouse). The Karakamsa is the navamsa sign of the Atmakaraka, read for the soul's direction (ch. 35). Arudha padas project each house onto the sign as far from the lord as the lord is from the house, moving ten signs on when the pada would fall in the house itself or its 7th; the Arudha lagna shows how the person appears in the world and the Upapada (A12) the marriage. Argala is intervention: planets in the 2nd, 4th and 11th from a house or planet (the 5th secondarily, malefics also from the 3rd) act on it, and planets in the 12th, 10th, 3rd (or 9th) obstruct that intervention when they outnumber the intervening planets."
+    ],
+    [
+      "pinda",
+      "Ashtakavarga reductions and pindas",
+      "शोध्य पिण्ड",
+      "The ashtakavarga points are refined in two reductions (BPHS ch. 69–71, Sharma edition). Trikona: in each trine of signs, the points common to all three are removed — if any of the three has no points the trine is left alone, if all three are equal they all become zero. Ekadhipatya: the two signs of one lord (Cancer and Leo are exempt) are settled by occupation: both unoccupied — equal points become zero, unequal become the smaller; one occupied — if it has as many points or more the unoccupied sign is cleared, otherwise the smaller is subtracted from the larger; both occupied — no change. The reduced points multiplied by the sign values (Aries 7, Taurus 10, Gemini 8, Cancer 4, Leo 10, Virgo 5, Libra 7, Scorpio 8, Sagittarius 9, Capricorn 5, Aquarius 11, Pisces 12) give the rasi pinda; those in the signs the seven planets occupy, multiplied by Sun 5, Moon 5, Mars 8, Mercury 5, Jupiter 10, Venus 7, Saturn 5, give the graha pinda; their sum, the shodhya pinda, is used to time the results of each planet's transits."
+    ],
+    [
+      "dosha",
+      "Doshas",
+      "दोष",
+      "The afflictions people ask about first. Mangal (Kuja) dosha: Mars in the 1st, 2nd, 4th, 7th, 8th or 12th from the ascendant, the Moon or Venus, softened when Mars is in its own or exaltation sign or a sign of Jupiter, when Jupiter aspects or joins it, or when Saturn holds the 7th. Kaal Sarpa: all seven planets hemmed on one side of the Rahu–Ketu axis. Grahan: the Sun or Moon in one sign with a node, Jupiter in the same sign being the usual antidote. Shrapit: Saturn with Rahu. Angarak: Mars with a node. Sade Sati: Saturn's present transit of the 12th, 1st or 2nd from the natal Moon, with Ardhashtama (4th) and Ashtama (8th) noted. A present dosha is a weight the rest of the chart may lift, not a sentence."
+    ],
+    [
+      "matching",
+      "Kundali matching (Ashtakoota and the ten poruthams)",
+      "मेलापक",
+      "Two charts are compared through the Moon of each: its sign, star and pada. The North Indian Ashtakoota gives 36 points over eight kootas (Varna 1, Vashya 2, Tara 3, Yoni 4, Graha Maitri 5, Gana 6, Bhakoot 7, Nadi 8). The South Indian Dashakoota reads ten poruthams, also weighted to 36 in software, where Rajju (the same body-limb group) and Vedha (thirteen paired stars) disqualify whatever the points. Sources disagree on four of the tables (Varna, Vashya, Yoni and the direction of Gana), so the app offers named presets and prints the rule used in every row. Drik Panchang caps the verdict when Bhakoot fails and treats a failed Nadi as overriding the score; both are shown before the total. Manglik is checked from the ascendant, the Moon and Venus with the listed cancellations. Several kootas count from the bride to the groom, so swapping the roles can change the result."
+    ],
+    [
+      "kp",
+      "Krishnamurti Paddhati (KP)",
+      "कृष्णमूर्ति पद्धति",
+      "K. S. Krishnamurti's system treats every house cusp and planet like the Moon: each degree has a sign lord, a star (nakshatra) lord, and a sub lord found by cutting the star into nine parts in proportion to the Vimshottari years (Ketu 7, Venus 20, Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17 of 120), starting from the star's own lord; the sub-sub lord repeats the cut inside the sub. Houses run cusp to cusp on Placidus cusps with the KP ayanamsa. A planet signifies a house at four strengths: A, planets in the stars of the occupants; B, the occupants; C, planets in the stars of the owner; D, the owner. The sub lord of a cusp decides whether its matter is promised. Ruling planets are the day lord and the sign, star and sub lords of the ascendant and the Moon at the moment of judgment. In horary the querent names a number from 1 to 249: the 243 subs, six of which straddle a sign boundary and are counted twice; the ascendant is fixed at that sub and the rest of the chart is cast for the moment and place of judgment."
+    ],
+    [
+      "upagraha",
+      "Upagrahas and special lagnas",
+      "उपग्रह",
+      "Upagrahas are sensitive points rather than bodies. Five follow from the Sun by fixed arcs (Dhuma = Sun + 133°20′, Vyatipata = 360° − Dhuma, Parivesha = Vyatipata + 180°, Indrachapa = 360° − Parivesha, Upaketu = Indrachapa + 16°40′; BPHS ch. 25, paraphrased). Five more are the ascendant at a part of the day or night: the daylight (or night) is cut into eight, the parts ruled in weekday order from the day's lord (by night from the fifth lord), the eighth left without a lord; Kala, Mrityu, Ardhaprahara, Yamaghantaka and Gulika fall in the parts of the Sun, Mars, Mercury, Jupiter and Saturn, Mandi in the middle of Saturn's part here. The special lagnas advance from the Sun's place at sunrise: Bhava lagna one sign per two hours, Hora lagna one per hour, Ghati lagna one per 24 minutes, Pranapada one per six minutes. Sree lagna adds the fraction of the Moon's star already crossed, scaled to the circle, to the ascendant; Indu lagna counts from the Moon by the kalas of the ninth lords. Bhrigu Bindu is the midpoint of the Moon and Rahu."
+    ],
+    [
+      "rectification",
+      "Birth-time rectification",
+      "जन्म समय शोधन",
+      "Adjusting a recorded birth time until the chart agrees with checks that depend on the minute. Pranapada, a point that moves one sign every six minutes, is expected in a supportive house from the Moon (1, 2, 4, 5, 7, 9, 10, 11) and, in the navamsa, in a trine or the 7th from the Moon. Kunda, the ascendant longitude multiplied by 81, is expected to fall in the birth star or in the star of the ascendant lord. Dated life events are compared with the periods running at each candidate time. These are working rules from JHora-school practice, not proofs; confirm the birthplace and the time zone first."
+    ],
+    [
+      "remedies",
+      "Remedies (upaya)",
+      "उपाय",
+      "The classical prescriptions for a planet: its gemstone (Ruby for the Sun, Pearl for the Moon, Red coral for Mars, Emerald for Mercury, Yellow sapphire for Jupiter, Diamond for Venus, Blue sapphire for Saturn, Hessonite for Rahu, Cat's eye for Ketu), its beej mantra, and its weekday and hora. The rule the texts share is to strengthen only functional benefics for the ascendant; a stone for a functional malefic is not advised. Graha Gati records the tradition and links each entry to the chart factor that raised it. It gives no japa counts or donation lists, sells nothing, and never presents a remedy as a cure for illness."
+    ],
+    [
+      "prashna",
+      "Prashna (horary)",
+      "प्रश्न",
+      "A chart cast for the moment a question is judged, where the astrologer is. Prasna Marga (Kerala, 1649) is the fullest classical text; its Ashtamangala procedure fixes an Arudha sign physically, with cowries, so the app takes the Arudha as an entry. KP horary instead fixes the ascendant from a number between 1 and 249."
+    ],
+    [
+      "muhurta21",
+      "Muhurta by event and the 21 doshas",
+      "मुहूर्त",
+      "Electing a moment for a particular undertaking. Each event has its stars, tithis, weekdays and rising signs, and conditions on the chart of the moment (for a marriage, an empty 7th house, Mars not in the 8th, Venus not in the 6th). B. V. Raman's Muhurtha (ch. 5) lists 21 great flaws to avoid, among them Panchanga Suddhi (bad tithi, star, yoga or Bhadra), the Sun within 16 ghatis of changing sign, malefics hemming the ascendant, the Moon in the 6th, 8th or 12th or joined by a planet, bad muhurtas of the day, junctions (gandanta), Venus in the 6th, Mars in the 8th, the 8th sign from the person's ascendant rising, a malefic navamsa rising, Vyatipata and Vaidhriti; and 11 antidotes, the strongest being Venus, Mercury or Jupiter in the ascendant. Travel adds Disha-shoola: no departure east on Saturday or Monday, north on Tuesday or Wednesday, south on Thursday, west on Friday or Sunday, until 8, 12, 22 or 15 ghatis after sunrise."
+    ],
+    [
+      "tithipravesha",
+      "Tithi Pravesha and Narayana dasha",
+      "तिथि प्रवेश",
+      "Tithi Pravesha is the annual chart for the moment the Sun is again in its birth sign and the Moon again stands at the birth distance from it, the same tithi to the arc-second. In Sanjay Rath's method it is cast for the birthplace and the planet ruling the hora at that moment is the king of the year. Narayana dasha is a sign dasha from Jaimini's tradition: it starts from the stronger of the ascendant and the 7th, moves through consecutive signs from a movable sign, every sixth sign from a fixed one and the kendras in turn from a dual one, forward or backward by the footedness of the 9th, and gives each sign the years counted from it to its lord, less one."
+    ],
+    [
+      "ask",
+      "Ask about this chart",
+      "प्रश्न",
+      "The Ask box in the Kundali half sends the whole computed chart — positions, houses and lords, dignities, strengths, ashtakavarga, yogas, doshas, avasthas, karakas, the running periods and the transit window chosen in Gochara — to Claude with each question, so the answer is tied to these exact positions. It works when the page is opened on claude.ai, uses the reader's own account after asking once, and keeps no memory between visits. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and it is told never to predict lifespan."
+    ],
+    [
+      "ahead",
+      "Key transits ahead",
+      "आगामी गोचर",
+      "The events an astrologer marks on a calendar for a chart: sign entries of Jupiter, Saturn, Rahu, Ketu and Mars, with the house each enters from the natal Moon and from the ascendant and — for the slow planets — the murthi of the entry; stations, where a planet turns retrograde or direct and stays almost still on one degree for weeks (flagged when that degree is a natal point); the slow planets entering the star of a natal point; eclipses, flagged when they fall within 5° of a natal point or its opposite; and the start of each new major and sub-period."
+    ]
+  ],
+  "GLOSS_L10N": {
+    "te": {
+      "ayanamsa": [
+        "అయనాంశ",
+        "సాయన రాశిచక్రం (విషువత్తుకు కట్టుబడినది), నిరయన రాశిచక్రం (నక్షత్రాలకు కట్టుబడినది) మధ్య ఉన్న కోణం. భారత ప్రభుత్వ ప్రమాణమైన లాహిరి (Lahiri) 0° మేషాన్ని చిత్త నక్షత్రానికి ఎదురుగా ఉంచుతుంది. ఇది ఏడాదికి సుమారు 50″ పెరుగుతుంది, కాబట్టి మీరు సమయాన్ని ముందుకు జరుపుతున్న కొద్దీ పైభాగంలో చూపే విలువ నెమ్మదిగా పెరుగుతుంది. సెట్టింగ్స్‌లో సాధారణంగా వాడే ఇతర అయనాంశలు కూడా ఉన్నాయి — కృష్ణమూర్తి (KP), రామన్ (Raman), యుక్తేశ్వర్ (Yukteshwar), భాసిన్ (Bhasin). ఇవి లాహిరి నుంచి ఒక స్థిరమైన మొత్తంతో తేడా ఉంటాయి, కాబట్టి మార్చినప్పుడు ప్రతి స్థానం సరిగ్గా అంతే జరుగుతుంది."
+      ],
+      "graha": [
+        "గ్రహాలు",
+        "జ్యోతిషంలో కదిలే తొమ్మిది గ్రహాలు: రవి, చంద్రుడు, కుజుడు, బుధుడు, గురువు, శుక్రుడు, శని, ఇంకా రెండు చంద్ర పాతాలు (nodes) రాహువు, కేతువు. ఈ పాతాలు ఖగోళ వస్తువులు కావు, చంద్రుని కక్ష్య క్రాంతివృత్తాన్ని దాటే బిందువులు; ఇవి ఎప్పుడూ సరిగ్గా ఒకదానికొకటి ఎదురుగా ఉంటాయి, వెనక్కి కదులుతాయి."
+      ],
+      "rashi": [
+        "రాశి",
+        "నిరయన రాశిచక్రంలోని పన్నెండు 30° రాశులలో ఒకటి, మేషం నుంచి మీనం వరకు. ఈ పేజీలో రాశి దృష్టులు, భావాలు రాశి నుంచి రాశికి లెక్కిస్తారు."
+      ],
+      "nakshatra": [
+        "నక్షత్రం · పాదం",
+        "ఒక్కొక్కటి 13°20′ ఉండే ఇరవై ఏడు చాంద్ర మండలాలు, అశ్విని నుంచి రేవతి వరకు. ప్రతి నక్షత్రాన్ని 3°20′ చొప్పున నాలుగు పాదాలుగా విభజిస్తారు. నక్షత్రాధిపతి (star lord) అంటే ఆ నక్షత్రానికి వింశోత్తరి అధిపతి; ఉప అధిపతి (sub lord) ఆ నక్షత్రాన్ని అవే నిష్పత్తులలో ఇంకా విభజిస్తుంది (కృష్ణమూర్తి పద్ధతి)."
+      ],
+      "dignity": [
+        "గ్రహ స్థితి బలం (ఉచ్ఛ, స్వక్షేత్రం, నీచ…)",
+        "ఒక గ్రహం తానున్న రాశిలో ఎంత సౌకర్యంగా ఉందో: ఉచ్ఛ, మూలత్రికోణం, స్వక్షేత్రం (సొంత రాశి), మిత్ర క్షేత్రం (మిత్రుని రాశి), సమ (తటస్థం), శత్రు క్షేత్రం (శత్రువు రాశి), నీచ. వివరాల ప్యానెల్ కచ్చితమైన ఉచ్ఛ డిగ్రీకి ఉన్న దూరాన్ని చూపుతుంది."
+      ],
+      "asta": [
+        "అస్తంగతం",
+        "రవికి మరీ దగ్గరగా ఉండి కనిపించని గ్రహం: చంద్రుడు 12° లోపు, కుజుడు 17°, బుధుడు 14° (వక్రంలో ఉన్నప్పుడు 12°), గురువు 11°, శుక్రుడు 10° (వక్రంలో 8°), శని 15°."
+      ],
+      "vargottama": ["వర్గోత్తమం", "గ్రహం జన్మ కుండలి విభాగం (D1) లోనూ నవాంశ (D9) లోనూ ఒకే రాశిలో ఉండటం."],
+      "gandanta": [
+        "గండాంతం",
+        "జల రాశి అగ్ని రాశిని కలిసే సంధులు: మీనం–మేషం, కర్కాటకం–సింహం, వృశ్చికం–ధనుస్సు. రెండు వైపులా 3°20′ లోపు గుర్తిస్తారు — అంటే రేవతి, ఆశ్లేష, జ్యేష్ఠల చివరి పాదం, అశ్విని, మఖ, మూలల మొదటి పాదం."
+      ],
+      "yuddha": [
+        "గ్రహ యుద్ధం, యుతి",
+        "కుజుడు, బుధుడు, గురువు, శుక్రుడు, శనిలలో ఏ రెండైనా ఒకదానికొకటి 1° లోపు ఉన్నప్పుడు గ్రహ యుద్ధంగా గుర్తిస్తారు. యుతి అంటే కేవలం రెండు గ్రహాలు ఒకే రాశిలో ఉండటం; \"దగ్గరగా\" అనే జాబితా 3° లోపు ఉన్న వాటిని చూపుతుంది."
+      ],
+      "drishti": [
+        "దృష్టి",
+        "రాశి దృష్టులు: ప్రతి గ్రహం తన నుంచి 7వ రాశిని చూస్తుంది; కుజుడు అదనంగా 4వ, 8వ రాశులను, గురువు 5వ, 9వ రాశులను, శని 3వ, 10వ రాశులను చూస్తారు. రాహు కేతువుల దృష్టులు సంప్రదాయాన్ని బట్టి మారతాయి, అందుకే వాటిని చూపించలేదు."
+      ],
+      "tithi": [
+        "తిథి, యోగం, కరణం",
+        "తిథి: రవి కంటే చంద్రుడు ఎంత ముందున్నాడో ఆ దూరం, 12° చొప్పున అడుగులు; ఒక చాంద్ర మాసానికి 30, ప్రతి పక్షంలో 15. యోగం: రవి, చంద్రుల రేఖాంశాల మొత్తం, 13°20′ చొప్పున అడుగులు, మొత్తం 27; వీటిలో తొమ్మిదింటిని కొత్త పనుల ప్రారంభానికి వర్జిస్తారు (విష్కంభం, అతిగండం, శూలం, గండం, వ్యాఘాతం, వజ్రం, వ్యతీపాతం, పరిఘం, వైధృతి), ఈ పేజీ వాటిని ఎరుపు రంగులో చూపుతుంది. కరణం: తిథిలో సగం; ఏడు చర కరణాలు మళ్లీ మళ్లీ వస్తాయి, నాలుగు స్థిర కరణాలు మాసం అంచుల వద్ద ఉంటాయి. వర్జించేది భద్ర అని కూడా పిలిచే విష్టి కరణం."
+      ],
+      "masa": [
+        "మాసం",
+        "అమాంత మాసాలు ఒక అమావాస్య నుంచి తర్వాతి అమావాస్య వరకు ఉంటాయి, వాటి లోపల వచ్చే సంక్రమణం పేరుతో పిలుస్తారు; సంక్రమణం లేని మాసం అధిక మాసం. ఉత్తర భారతదేశంలో వాడే పూర్ణిమాంత మాసాలు పూర్ణిమతో ముగుస్తాయి, కాబట్టి కృష్ణ పక్షానికి తర్వాతి మాసం పేరు వస్తుంది."
+      ],
+      "vara": [
+        "వారం (సూర్యోదయం నుంచి)",
+        "పంచాంగంలోని వారం, ఇది అర్ధరాత్రి నుంచి కాకుండా సూర్యోదయం నుంచి మొదలవుతుంది. సూర్యోదయానికి ముందు వారం ఇంకా ముందు రోజుదే."
+      ],
+      "rahukalam": [
+        "రాహు కాలం, యమగండం, గుళిక కాలం",
+        "సూర్యోదయం నుంచి సూర్యాస్తమయం వరకు ఉన్న పగటి సమయాన్ని ఎనిమిది సమాన భాగాలుగా విభజిస్తారు. వీటిలో ఏ భాగం రాహు కాలమో వారాన్ని బట్టి ఉంటుంది (సోమవారం 2వ, మంగళవారం 7వ, బుధవారం 5వ, గురువారం 6వ, శుక్రవారం 4వ, శనివారం 3వ, ఆదివారం 8వ భాగం); యమగండం, గుళిక కాలాలకు వాటి సొంత వార పట్టికలు ఉన్నాయి."
+      ],
+      "abhijit": [
+        "అభిజిత్, బ్రహ్మ ముహూర్తం",
+        "పగటి సమయాన్ని పదిహేను ముహూర్తాలుగా కూడా విభజిస్తారు; సూర్యుడు నడినెత్తిన ఉండే మధ్యాహ్న సమయాన్ని (solar noon) ఆవరించి ఉండే ఎనిమిదవ ముహూర్తం అభిజిత్. బ్రహ్మ ముహూర్తం సూర్యోదయానికి 96 నిమిషాల ముందు మొదలై, సూర్యోదయానికి 48 నిమిషాల ముందు ముగుస్తుంది."
+      ],
+      "power": [
+        "గోచార బలం (మందగ్రహాలు మీ కుండలిపై ఒత్తిడి తెచ్చినప్పుడు)",
+        "ప్రతి రోజు నెమ్మదిగా కదిలే గ్రహాలు మీ కుండలిపై ఎంత గట్టిగా ఒత్తిడి తెస్తున్నాయో. శని, గురువు, రాహువు, కేతువు, కుజుడు — వీటిని మీ లగ్నం, చంద్రుడు, రవి, జన్మ గ్రహాలతో పోల్చి కొలుస్తారు: యుతి (conjunction) అన్నిటికంటే ఎక్కువ లెక్కకు వస్తుంది, ఎదురుగా ఉండటం (opposition) కొంచెం తక్కువ, ప్రతి గ్రహపు విశేష దృష్టులు (కుజుడు 4వ, 8వ; గురువు 5వ, 9వ; శని 3వ, 10వ — డిగ్రీల ప్రకారం లెక్కించి) ఇంకా తక్కువ; అన్నీ కొన్ని డిగ్రీల పరిధిలోనే. స్తంభన స్థితిలో (station) నిలిచి ఉన్న గ్రహం 1.4 రెట్లు లెక్కకు వస్తుంది. ఒక జన్మ బిందువుకు 5° లోపు జరిగే గ్రహణం కూడా లెక్కలోకి వస్తుంది. గురువు సంబంధాలను గీతకు పైన సహాయకమైనవిగా, మిగతావాటిని గీతకు కింద పరీక్షించేవిగా చూపిస్తారు. ప్రతి సంబంధం, అది పరిధిలోకి (orb) వచ్చిన రోజు నుంచి వదిలిపోయే రోజు వరకు ఒకే విస్తీర్ణం; వక్ర గమనం వల్ల అదే సంబంధం రెండు మూడు సార్లు తిరిగి రావచ్చు. ఇది సంప్రదాయ భావనల ఆధారంగా ఈ పేజీ రూపొందించిన ప్రాధాన్యత కొలమానం, సంప్రదాయ సూత్రం కాదు; ఇది ఎక్కడ దృష్టి పెట్టాలో చెబుతుంది, ఏమి జరుగుతుందో కాదు."
+      ],
+      "goodday": [
+        "మంచి రోజులు: ఒక రోజుకు స్కోరు ఎలా ఇస్తారు",
+        "ముహూర్తం ఎంచుకునే పద్ధతిలోనే ప్రతి రోజుకూ స్కోరు ఇస్తారు, వెతకండి › ఒక పనికి మంచి రోజులు లో ఉన్న అవే బరువులతో: సూర్యోదయ సమయంలో చంద్రుని నక్షత్రం (అనుకూల నక్షత్రాలు 3 కలుపుతాయి), తిథి (అనుకూల తిథులు 2 కలుపుతాయి; రిక్త తిథులు 3 తగ్గిస్తాయి, అమావాస్య 4), వారం, పంచాంగంలోని శుభ యోగాలు (సిద్ధ, అమృత సిద్ధి, సర్వార్థ సిద్ధి, రవి యోగం), జాగ్రత్త యోగాలు (దగ్ధ, విష, మృత్యు, యమఘంట, గండమూల, భద్ర, పంచకం మొదలైనవి), గ్రహణాలు, అధిక మాసం, ఇంకా జన్మ కుండలి ఉంటే మీ తారాబలం (మంచి తారలు 2 కలుపుతాయి, మిగతావి 3 తగ్గిస్తాయి), మీ జన్మ చంద్రుని నుంచి చంద్రుడు (చంద్రాష్టమం 4 తగ్గిస్తుంది). 5 లేదా అంతకంటే ఎక్కువ స్కోరు ఉంటే మంచి రోజు, −2 లేదా అంతకంటే తక్కువ ఉంటే నెమ్మదిగా, జాగ్రత్తగా నడుచుకోవాల్సిన రోజు, మిగతావి తటస్థం; పరిశీలించిన నెలల్లో దీని వల్ల సుమారు నాలుగో వంతు రోజులు ఒక వైపు, నాలుగో వంతు మరో వైపు గుర్తించబడ్డాయి, కఠిన నియమాలున్న పనులకు ఇంకా ఎక్కువ. ఒక పనిని ఎంచుకుంటే ఆ పనికి సంబంధించిన సొంత నక్షత్రాలు, తిథులు, వారాలనే వాడతారు."
+      ],
+      "hora": [
+        "హోర",
+        "గ్రహ హోరలు: సూర్యోదయం నుంచి సూర్యాస్తమయం వరకు పన్నెండు, సూర్యాస్తమయం నుంచి మరుసటి సూర్యోదయం వరకు పన్నెండు, కాబట్టి వాటి నిడివి ఋతువును బట్టి మారుతుంది. మొదటి హోర ఆ వారాధిపతిది, తర్వాత క్రమం రవి, శుక్రుడు, బుధుడు, చంద్రుడు, శని, గురువు, కుజుడు."
+      ],
+      "lagna": [
+        "లగ్నం",
+        "ఒక నిర్దిష్ట ప్రదేశంలో, ఒక నిర్దిష్ట క్షణంలో తూర్పు క్షితిజంపై ఉదయిస్తున్న నిరయన డిగ్రీ. ఇది రోజుకు ఒకసారి రాశిచక్రం మొత్తం తిరుగుతుంది, కాబట్టి దీనికి మీ అక్షాంశ రేఖాంశాలు, గడియారం సమయం అవసరం."
+      ],
+      "tarabala": [
+        "తారాబలం, చంద్రబలం",
+        "తారాబలం గోచార చంద్రుని నక్షత్రాన్ని మీ జన్మ నక్షత్రం నుంచి తొమ్మిది చొప్పున చక్రంలో లెక్కిస్తుంది: జన్మ, సంపత్, విపత్, క్షేమ, ప్రత్యక్, సాధన, నైధన, మిత్ర, పరమ మిత్ర; వీటిలో సంపత్, క్షేమ, సాధన, మిత్ర, పరమ మిత్ర అనుకూలమైనవిగా లెక్కిస్తారు. చంద్రబలం అంటే మీ జన్మ రాశి నుంచి గోచార చంద్రుడు ఉన్న భావం; 1, 3, 6, 7, 10, 11 అనుకూలం, 4, 8, 12 ప్రతికూలం."
+      ],
+      "sadesati": [
+        "ఏలినాటి శని, అర్ధాష్టమ శని, అష్టమ శని",
+        "జన్మ చంద్రుని నుంచి 12వ, 1వ, 2వ భావాలలో శని గోచారం, మొత్తం సుమారు ఏడున్నర సంవత్సరాలు. 4వ భావంలో గోచారం అర్ధాష్టమ శని, 8వ భావంలో అష్టమ శని. శని వక్రించడం వల్ల ఒక ఘట్టం మొదలై, ఆగి, మళ్లీ కొనసాగవచ్చు."
+      ],
+      "dasha": [
+        "వింశోత్తరి దశ",
+        "తొమ్మిది గ్రహ దశల 120 సంవత్సరాల చక్రం: కేతువు 7, శుక్రుడు 20, రవి 6, చంద్రుడు 10, కుజుడు 7, రాహువు 18, గురువు 16, శని 19, బుధుడు 17 సంవత్సరాలు. ఇది జన్మ నక్షత్రాధిపతి నుంచి మొదలవుతుంది; పుట్టినప్పుడు చంద్రుడు ఆ నక్షత్రంలో ఎంత దూరం ప్రయాణించాడో అంత మేరకు మొదటి దశ తగ్గుతుంది. ప్రతి మహాదశ (MD) అవే నిష్పత్తులలో అంతర్దశలుగా (AD), ప్రతి అంతర్దశ ప్రత్యంతర దశలుగా (PD) విభజించబడుతుంది."
+      ],
+      "ashtakavarga": [
+        "అష్టకవర్గ బిందువులు",
+        "పరాశరుని నుంచి వచ్చిన బిందు విధానం. ఏడు గ్రహాలలో ప్రతి దానికీ, ఎనిమిది దాతలు (ఏడు గ్రహాలు, జన్మ కుండలి లగ్నం) ఒక్కొక్కటి తమ తమ స్థానాల నుంచి కొన్ని భావాలను అనుకూలమైనవిగా గుర్తిస్తాయి. ఒక గ్రహానికి ఒక రాశిలో ఉన్న బిందువులు (0 నుంచి 8) అక్కడ దాని భిన్నాష్టకవర్గం; ఏడు గ్రహాల మొత్తం సర్వాష్టకవర్గం (SAV), పన్నెండు రాశులలో కలిపి 337 బిందువులు, కాబట్టి రాశికి 28 సగటు."
+      ],
+      "gochara": [
+        "చంద్రుని నుంచి గోచార ఫలాలు (గోచారం, వేధ, మూర్తి, కక్ష్య)",
+        "జన్మ చంద్రుని నుంచి లెక్కించే గోచార ఫలాలు (బృహత్ సంహిత): రవి 3వ, 6వ, 10వ, 11వ భావాలలో అనుకూలం; చంద్రుడు 1, 3, 6, 7, 10, 11 లో; కుజుడు, శని 3, 6, 11 లో; బుధుడు 2, 4, 6, 8, 10, 11 లో; గురువు 2, 5, 7, 9, 11 లో; శుక్రుడు 1, 2, 3, 4, 5, 8, 9, 11, 12 లో. రాహు కేతువులను 3, 6, 11 లో అనుకూలంగా తీసుకుంటారు (గ్రంథం ఏడు గ్రహాలను మాత్రమే పేర్కొంటుంది). ప్రతి అనుకూల భావానికి జతగా ఒక వేధ భావం ఉంటుంది; అక్కడ ఒక గ్రహం ఉంటే ఆ ఫలానికి అడ్డు వస్తుంది. ఏడు గ్రహాలు మాత్రమే వేధ కలిగిస్తాయి; రవి, శని ఒకదానికొకటి వేధ కలిగించవు, చంద్రుడు, బుధుడు కూడా అంతే. నా గోచారం చూపిన క్షణంలోని వేధను పరిగణిస్తుంది; కుండలిలోని గోచారం విభాగం ఒక రాశిలో గ్రహం ఉండే ప్రతి కాలాన్నీ పరిగణిస్తుంది, ఆ కాలంలో కనీసం సగం పాటు నిలిచే వేధను లెక్కలోకి తీసుకుంటుంది, క్షణంలోని ఫలితం ఎక్కడ భిన్నంగా ఉందో చెబుతుంది. మూర్తి నిర్ణయం ఒక మందగ్రహం రాశి ప్రవేశాన్ని, ఆ క్షణంలో చంద్రుడు జన్మ చంద్రుని నుంచి ఎక్కడ ఉన్నాడో దాన్ని బట్టి వర్గీకరిస్తుంది: 1, 6, 11 స్వర్ణ (బంగారం); 2, 5, 9 రజత (వెండి); 3, 7, 10 తామ్ర (రాగి); 4, 8, 12 లోహ (ఇనుము). చంద్రాష్టమం అంటే జన్మ చంద్రుని నుంచి 8వ రాశిలో గోచార చంద్రుడు. కక్ష్య ప్రతి రాశిని 3°45′ చొప్పున ఎనిమిది భాగాలుగా విభజిస్తుంది, వాటి అధిపతులు వరుసగా శని, గురువు, కుజుడు, రవి, శుక్రుడు, బుధుడు, చంద్రుడు, లగ్నం; ఆ కక్ష్యాధిపతి అక్కడ అష్టకవర్గ బిందువు ఇచ్చి ఉంటే గోచారానికి లాభం చేకూరుతుంది."
+      ],
+      "varga": [
+        "వర్గ చక్రాలు, వక్ర ఛాయ",
+        "ప్రతి రాశికి పరాశరుడు చెప్పిన ఉప విభాగాలు: D2 హోర (సగాలు, రవిది, చంద్రునిది), D3 ద్రేక్కాణం (మూడో వంతులు), D4 చతుర్థాంశ, D7 సప్తాంశ, D9 నవాంశ (తొమ్మిదో వంతులు), D10 దశాంశ, D12 ద్వాదశాంశ, D16 షోడశాంశ, D20 వింశాంశ, D24 చతుర్వింశాంశ, D27 భాంశ, D30 త్రింశాంశ (కుజుడు, శని, గురువు, బుధుడు, శుక్రుడు అధిపతులైన అసమాన భాగాలు), D60 షష్ట్యంశ. D1 లోనూ ఒక వర్గంలోనూ ఒకే రాశిలో ఉన్న గ్రహం ఆ వర్గంలో వర్గోత్తమం. పది దశవర్గ చక్రాలలో స్వక్షేత్ర, మూలత్రికోణ లేదా ఉచ్ఛ స్థానాలను లెక్కిస్తే అంశ శ్రేణులు వస్తాయి: పారిజాతం (2), ఉత్తమం (3), గోపురం (4), సింహాసనం (5), పారావతం (6), దేవలోకం (7), బ్రహ్మలోకం (8), ఆపైవి. వక్ర గమన వలయం రెండు స్తంభనల (stations) మధ్య ఉంటుంది; ఛాయ ప్రాంతం (shadow zone) అంటే గ్రహం మూడుసార్లు దాటే డిగ్రీల విస్తీర్ణం."
+      ],
+      "grahana": [
+        "గ్రహణం",
+        "రవి, చంద్రులు రాహువు లేదా కేతువుకు దగ్గరగా ఉన్నప్పుడు అమావాస్య నాడు సూర్య గ్రహణం, పూర్ణిమ నాడు చంద్ర గ్రహణం జరుగుతాయి. ప్రతి గ్రహణానికీ గరిష్ఠ గ్రహణ క్షణం, అది పడే నిరయన డిగ్రీ ఉంటాయి; ప్రదేశం సెట్ చేసి ఉంటే, అక్కడి నుంచి అది కనిపిస్తుందో లేదో కూడా పేజీ లెక్కిస్తుంది — సూర్య గ్రహణానికి స్థానిక మొదటి, చివరి స్పర్శ, గరిష్ఠ సమయం, సూర్యబింబం ఎంత మేరకు కప్పబడుతుందో (గ్రహణ పంచాంగాలు చేసినట్లే బెస్సెలియన్ మూలకాల (Besselian elements) నుంచి); చంద్ర గ్రహణానికి ఏ దశలు చంద్రుడు క్షితిజం పైన ఉన్నప్పుడు జరుగుతాయో, గ్రహణ సమయంలో చంద్రుడు ఉదయిస్తాడో అస్తమిస్తాడో. ఆచారాలు దృశ్యతను అనుసరిస్తాయి: సూతకం (గ్రహణ కాలం) గ్రహణం కనిపించే చోట మాత్రమే పాటిస్తారు — సూర్య గ్రహణం మొదలయ్యే ముందు నాలుగు ప్రహరలు (పన్నెండు గంటలు), చంద్ర గ్రహణానికి ముందు మూడు ప్రహరలు (తొమ్మిది గంటలు), ప్రచ్ఛాయ (umbral) మొదటి స్పర్శ వరకు లెక్కించి; ఉపచ్ఛాయ (penumbral) చంద్ర గ్రహణానికి సూతకం ఉండదు."
+      ],
+      "varshaphal": [
+        "వర్ష కుండలి (వర్షఫలం, తాజిక)",
+        "తాజిక పద్ధతిలో వార్షిక జాతకం: ప్రతి ఏడాది రవి తన జన్మ నిరయన డిగ్రీకి తిరిగి వచ్చే క్షణపు కుండలి (వర్ష ప్రవేశం), జన్మ స్థలానికి గానీ నివాస స్థలానికి గానీ వేస్తారు. ముంథా అంటే జన్మ లగ్నాన్ని ఏడాదికి ఒక రాశి చొప్పున ముందుకు జరిపినది — వర్ష లగ్నం నుంచి అది ఉన్న భావం ఆ ఏడాది స్వభావాన్ని నిర్ణయిస్తుంది (1వ, 2వ, 3వ, 5వ, 9వ, 10వ, 11వ మంచివి; 4వ, 6వ, 7వ, 8వ, 12వ కష్టమైనవి). ఐదుగురు పదవీధారులు ఆ ఏడాది కోసం పోటీ పడతారు: ముంథా అధిపతి, జన్మ లగ్నాధిపతి, వర్ష లగ్నాధిపతి, త్రిరాశి అధిపతి (అగ్ని రాశులకు పగలు రవి, రాత్రి గురువు; భూ రాశులకు శుక్రుడు/చంద్రుడు; వాయు రాశులకు శని/బుధుడు; జల రాశులకు కుజుడు), పగటి కుండలిలో రవి ఉన్న రాశి అధిపతి లేదా రాత్రి కుండలిలో చంద్రుడు ఉన్న రాశి అధిపతి. వీరిలో తాజిక పద్ధతిలో వర్ష లగ్నాన్ని చూస్తూ (3వ, 5వ, 9వ, 11వ మిత్ర దృష్టి; 1వ, 4వ, 7వ, 10వ శత్రు దృష్టి; 2వ, 6వ, 8వ, 12వ దృష్టి లేదు) పంచవర్గీయ బలం (రాశి, ఉచ్ఛ, హద్ద, ద్రేక్కాణం, నవాంశ, గరిష్ఠంగా 20 రూపాలు) ఎక్కువగా ఉన్నవారు వర్షేశుడు అవుతారు; చంద్రుడు చాలా బలంగా ఉంటే తప్ప, మరీ మృదువైనవాడని చంద్రుని పక్కన పెడతారు. సహమలు మూడు స్థానాల నుంచి ఏర్పడే సున్నిత బిందువులు (పుణ్య సహమ = పగలు చంద్రుడు − రవి + లగ్నం, రాత్రి తిరగబడుతుంది; లగ్నం ఆ రెండింటి మధ్య లేనప్పుడు ఒక రాశి కలుపుతారు); ముద్దా దశ వింశోత్తరి క్రమాన్ని ఏడాది పొడవునా నడుపుతుంది, జన్మ నక్షత్రానికి పూర్తయిన సంవత్సరాలు కలిపితే వచ్చే నక్షత్రం నుంచి మొదలవుతుంది."
+      ],
+      "yogini": [
+        "యోగినీ దశలు",
+        "యోగినుల పేర్లతో ఉన్న ఎనిమిది దశల 36 సంవత్సరాల చక్రం: మంగళ (చంద్రుడు, 1 సంవత్సరం), పింగళ (రవి, 2), ధాన్య (గురువు, 3), భ్రామరి (కుజుడు, 4), భద్రిక (బుధుడు, 5), ఉల్క (శని, 6), సిద్ధ (శుక్రుడు, 7), సంకట (రాహువు, 8). మొదటి దశ జన్మ నక్షత్రం నుంచి వస్తుంది: దాని సంఖ్యకు మూడు కలిపి, ఎనిమిదితో భాగిస్తే వచ్చే శేషం యోగినిని సూచిస్తుంది; పుట్టినప్పుడు మిగిలిన దశ ఆ నక్షత్రంలో చంద్రుని పురోగతిని బట్టి ఉంటుంది. ధాన్య, భద్రిక, సిద్ధ, మంగళ సులభమైనవిగా, పింగళ, భ్రామరి మిశ్రమంగా, ఉల్క, సంకట కష్టమైనవిగా చదువుతారు. ఉత్తర భారతదేశంలో వింశోత్తరిని సరిచూసుకునే పద్ధతిగా విస్తృతంగా వాడతారు."
+      ],
+      "chara": [
+        "చర దశ (జైమిని), కారకాలు",
+        "జైమిని రాశి ఆధారిత దశలు, కె. ఎన్. రావు (K. N. Rao) లెక్క ప్రకారం: లగ్నం మేషం, వృషభం, మిథునం, తుల, వృశ్చికం లేదా ధనుస్సు అయితే దశ లగ్న రాశి నుంచి రాశిచక్రంలో ముందుకు, మిగతా ఆరు లగ్నాలకు వెనక్కి నడుస్తుంది. ఒక రాశి సంవత్సరాలు అంటే ఆ రాశి నుంచి దాని అధిపతి ఉన్న రాశి వరకు లెక్క (అదే నియమం ప్రకారం ముందుకు లేదా వెనక్కి), అందులో ఒకటి తక్కువ; అధిపతి అదే రాశిలో ఉంటే పన్నెండు; అధిపతి ఉచ్ఛలో ఉంటే ఒకటి ఎక్కువ, నీచలో ఉంటే ఒకటి తక్కువ. వృశ్చికం (కుజుడు, కేతువు), కుంభం (శని, రాహువు) తమ ఇద్దరు అధిపతులలో బలమైనవారిని, లేదా ఆ రాశి బయట ఉన్నవారిని తీసుకుంటాయి. అంతర్దశలు దశ రాశికి తర్వాతి రాశి నుంచి మొదలై దశ రాశితోనే ముగుస్తాయి. చర కారకాలు ఏడు గ్రహాలను వాటి రాశులలోని డిగ్రీల ప్రకారం వరుసలో పెడతాయి: ఆత్మకారకుడు (స్వయం), అమాత్యకారకుడు (వృత్తి), భ్రాతృకారకుడు, మాతృకారకుడు, పుత్రకారకుడు, జ్ఞాతికారకుడు, దారకారకుడు (జీవిత భాగస్వామి)."
+      ],
+      "sudarshana": [
+        "సుదర్శన చక్రం",
+        "ఒకదాని లోపల ఒకటి గీసిన పన్నెండు భావాల మూడు చక్రాలు — లగ్నం నుంచి, చంద్రుని నుంచి, రవి నుంచి — వీటిని కలిపి చదువుతారు: మూడింటి నుంచీ బాగా ఉన్నప్పుడు ఒక భావం బలంగా ఉంటుంది. దీని దశ జీవితంలో ప్రతి సంవత్సరానికి ఒక భావాన్ని ఇస్తుంది, మొదటి సంవత్సరానికి మొదటి భావం, పదమూడవ సంవత్సరానికి మళ్లీ మొదటి భావం; సంవత్సరాన్ని పన్నెండు నెలలుగా విభజించి, ఒక్కో నెలకు ఒక్కో భావం ముందుకు జరుగుతుంది, కాబట్టి అదే భావం మూడు చక్రాలలోనూ ఒకేసారి వెలుగుతుంది. పేజీ ప్రతి చక్రంలోనూ ప్రస్తుత సంవత్సరం, నెల భావాన్ని, అక్కడ ఉన్న జన్మ గ్రహాలతో, ఇప్పుడు వాటిపై గోచరిస్తున్న గ్రహాలతో సహా గుర్తిస్తుంది."
+      ],
+      "bhava": [
+        "భావ చలిత (భావ స్ఫుటాలు)",
+        "రాశి కుండలి భావాలను రాశి చొప్పున లెక్కిస్తుంది; భావ కుండలి వాటిని అసలు లగ్న, దశమ (meridian) డిగ్రీల నుంచి కొలుస్తుంది. శ్రీపతి (Sripati, Porphyry) పద్ధతి లగ్నం, పాతాళం (nadir), సప్తమం (descendant), దశమం (meridian) మధ్య ఉన్న చాపాలను మూడు సమాన భాగాలుగా చేసి భావ మధ్యాలను నిర్ణయిస్తుంది, ప్రతి భావం దాని మధ్యానికి ముందున్న మధ్యబిందువు నుంచి తర్వాతి మధ్యబిందువు వరకు ఉంటుంది (సంధులు). KP పద్ధతివారు వాడే ప్లాసిడస్ (Placidus) దీనికి బదులు దినార్ధ చాపాలను (diurnal semi-arcs) కాలం ప్రకారం విభజిస్తుంది. సరిహద్దు దగ్గర ఉన్న గ్రహం తన రాశి స్థానానికి భిన్నమైన భావంలో పడవచ్చు — చలిత కుండలి పట్టుకోవడానికే ఉన్న \"మార్పు\" (shift) ఇదే. సమ భావ పద్ధతి (Equal houses) లగ్న డిగ్రీ నుంచి నేరుగా 30° చొప్పున తీసుకుంటుంది."
+      ],
+      "shadbala": [
+        "షడ్బలం",
+        "పరాశరుడు చెప్పిన ఏడు గ్రహాల ఆరు విధాల బలం, షష్ట్యంశలలో (ఒక రూపానికి 60). స్థాన బలం: ఉచ్ఛ బలం, సప్తవర్గ స్థితి బలాలు, ఓజ/యుగ్మ రాశి, కేంద్ర స్థితి, ద్రేక్కాణం. దిగ్బలం: బలహీన బిందువు నుంచి దూరం — రవి, కుజుడు 10వ భావ మధ్యంలో, చంద్రుడు, శుక్రుడు 4వ దానిలో, బుధుడు, గురువు లగ్నంలో, శని 7వ దానిలో అత్యంత బలంగా ఉంటారు. కాల బలం: పగలు/రాత్రి బలం, పక్షం (చంద్ర కళ), త్రిభాగం (పగలు లేదా రాత్రిలో మూడో వంతు), వర్ష, మాస, వార, హోర అధిపతులు, క్రాంతి (declination) నుంచి వచ్చే అయన బలం. చేష్టా బలం: మధ్యమ, స్ఫుట స్థానాల నుంచి వచ్చే గమన బలం. నైసర్గిక బలం: స్థిరమైన సహజ క్రమం రవి, చంద్రుడు, శుక్రుడు, గురువు, బుధుడు, కుజుడు, శని. దృగ్బలం: పొందిన దృష్టులు, శుభ దృష్టులు కలుస్తాయి, పాప దృష్టులు తీసివేయబడతాయి. ప్రతి గ్రహం చేరాల్సిన కనీస బలం ఉంటుంది (రవి 6.5 రూపాలు, చంద్రుడు 6, కుజుడు 5, బుధుడు 7, గురువు 6.5, శుక్రుడు 5.5, శని 5); ఇష్ట, కష్ట ఫలాలు ఒక గ్రహం తన ఉచ్ఛ, చేష్టా బలాల నుంచి చేయగల మంచి చెడులను తూకం వేస్తాయి."
+      ],
+      "pakshi": [
+        "పంచ పక్షి (ఐదు పక్షులు)",
+        "తమిళ సంప్రదాయపు ఐదు పక్షుల కాల గణన విధానం: ప్రతి వ్యక్తి జన్మ నక్షత్రం, పక్షం ప్రకారం రాబందు, గుడ్లగూబ, కాకి, కోడిపుంజు లేదా నెమలి అవుతారు (శుక్ల, కృష్ణ పక్షాల మధ్య ఈ కేటాయింపు తారుమారవుతుంది); ప్రతి పగలు, రాత్రి అంతటా ఈ ఐదు పక్షులు వంతుల వారీగా పాలన, భోజనం, నడక, నిద్ర, క్షీణత అనే స్థితుల గుండా వెళ్తాయి. పగలు, రాత్రి ఒక్కొక్కటీ ఐదు యామాలుగా, ప్రతి యామం సమానం కాని ఐదు భాగాలుగా విభజించబడతాయి; ఆ భాగాల క్రియలు వారం, పక్షంతో పాటు మారుతూ తిరుగుతాయి. మీ సొంత పక్షి పాలనలో గానీ భోజనంలో గానీ ఉన్న సమయాలు ప్రారంభాలకు ఉత్తమమైనవి; దాని క్షీణత భాగాన్ని వదిలేస్తారు; అదే సమయంలో అధికారంలో ఉన్న పక్షులు నిర్ణీత పట్టికల ప్రకారం మీకు మిత్రులు లేదా శత్రువులు."
+      ],
+      "gowri": [
+        "గౌరీ పంచాంగం",
+        "తమిళ దైనందిన ముహూర్త పట్టిక: సూర్యోదయం నుంచి పగటిని ఎనిమిది భాగాలుగా, సూర్యాస్తమయం నుంచి రాత్రిని ఎనిమిది భాగాలుగా విభజిస్తారు; ప్రతి భాగానికి దాని స్వభావాన్ని బట్టి పేరు — ఉదయం (ఉదయించడం), అమిర్తం (అమృతం, అన్నిటికంటే ఉత్తమం), లాభం (లబ్ధి), ధనం (సంపద), సుగం (సౌఖ్యం) మంచివి; రోగం (వ్యాధి), శూరం (దొంగతనం, నష్టం), విషం (విషం) వదిలేస్తారు. ఈ ఎనిమిది పేర్ల క్రమం ప్రతి వారానికీ నిర్ణీతంగా ఉంటుంది, పగలుకూ రాత్రికీ వేర్వేరుగా."
+      ],
+      "alerts": [
+        "హెచ్చరికలు, రిమైండర్లు",
+        "ఈ పేజీ వెనుక ఉన్న గణన యంత్రాల నుంచి తయారయ్యే వ్యక్తిగత సంఘటనల జాబితా: చంద్రాష్టమ సమయాలు, మీ జన్మ నక్షత్రంలో చంద్రుడు, మందగతి గ్రహాల రాశి ప్రవేశాలు, స్తంభనలు, మీ జన్మ డిగ్రీలను గ్రహాలు సరిగ్గా తాకడం, గ్రహణాలు (కావాలంటే మీ ప్రదేశం నుంచి కనిపించేవి మాత్రమే), కొత్త దశల ప్రారంభం, ఏలినాటి శని దశ మార్పులు, పండుగలు, మీ నక్షత్రం, తిథి రోజులు. ప్రతి నియమాన్ని ఆన్ లేదా ఆఫ్ చేయండి, ఎంత ముందు వరకు చూడాలో నిర్ణయించండి. ఒకే ఫైల్‌గా ఉన్న పేజీ తనంతట తానుగా ఫోన్‌ను మోగించలేదు, అందుకే ఈ జాబితా ప్రతి సంఘటనకూ ఒక రిమైండర్ జతచేసిన క్యాలెండర్ ఫైల్‌గా ఎగుమతి అవుతుంది; దాన్ని ఒకసారి దిగుమతి చేసుకుంటే హెచ్చరికల పని మీ క్యాలెండరే చేస్తుంది. అనుమతించే బ్రౌజర్‌లో పేజీ తెరిచి ఉన్నంత సేపు, ఇవే హెచ్చరికలను నోటిఫికేషన్లుగా కూడా చూపించవచ్చు."
+      ],
+      "notes": [
+        "జ్యోతిష్కుని గమనికలు (గోచారాన్ని ఎలా అంచనా వేస్తారు)",
+        "జ్యోతిషం ఒక క్షణాన్ని పొరలు పొరలుగా చదువుతుంది, ఈ గమనికలు అదే క్రమాన్ని అనుసరిస్తాయి. మొదట వింశోత్తరి దశ: దశానాథుడు ఉన్న జన్మ భావం, అతను అధిపతిగా ఉన్న భావాలు ఏ విషయాలు ప్రస్తుతం క్రియాశీలంగా ఉన్నాయో చెబుతాయి, అంతర్దశా నాథునికి దానితో ఉన్న సంబంధం (6/8 లేదా 2/12 సంబంధం అననుకూలం, 1/5/9 లేదా 3/11 సులువైనది) ఆ కాలానికి రంగు ఇస్తుంది. తర్వాత మందగతి గోచారాలు: గోచార ఫలితాల కోసం గురువు, శనిని జన్మ చంద్రుని నుంచి లెక్కిస్తారు, వారు ఉండే, చూసే భావాల కోసం లగ్నం నుంచి లెక్కిస్తారు; ఒక గోచారానికి అష్టకవర్గ బలం కూడా ఉండి, అది ఒక జన్మ స్థానానికి ఒక డిగ్రీ లోపల నిలిచినప్పుడు అత్యంత తీవ్రంగా ఉంటుంది. ద్వంద్వ గోచారం — గురువు, శని ఇద్దరూ ఆక్రమించే లేదా చూసే భావం — దశానాథులు ఒక సంఘటనను వాగ్దానం చేసిన తర్వాత, దాన్ని ఊహించే ముందు చాలా మంది జ్యోతిష్కులు కోరే కాల సూచన. చంద్రుడు తారాబలం, చంద్రబలం ద్వారా ఆ రోజు స్వభావాన్ని అందిస్తాడు, జన్మ డిగ్రీల దగ్గర జరిగే గ్రహణాలు వాటి చుట్టూ ఉన్న నెలలను గుర్తిస్తాయి."
+      ],
+      "houses": [
+        "భావాలు, ద్వంద్వ గోచారం",
+        "పన్నెండు భావాలను లగ్నం నుంచి (లేదా రెండో చట్రంగా, చంద్రుని నుంచి) లెక్కిస్తారు. 1 స్వయం, శరీరం; 2 ధనం, వాక్కు; 3 సోదరులు, ప్రయత్నం; 4 ఇల్లు, తల్లి; 5 సంతానం, బుద్ధి; 6 అప్పులు, వ్యాధి; 7 జీవిత భాగస్వామి, భాగస్వామ్యాలు; 8 రహస్య విషయాలు, ఆకస్మిక మార్పు, వారసత్వం; 9 భాగ్యం, తండ్రి; 10 వృత్తి, హోదా; 11 లాభాలు; 12 నష్టాలు, మోక్షం. గోచారంలో ఒక భావం ఉత్తేజితమయ్యేది: ఒక గ్రహం అందులో ఉన్నప్పుడు, దాని అధిపతి మంచి స్థానంలో ఉన్నప్పుడు, లేదా ఒక గ్రహం రాశి దృష్టితో దాన్ని చూసినప్పుడు (ప్రతి గ్రహం తన నుంచి 7వ దాన్ని చూస్తుంది; కుజుడు 4వ, 8వ వాటిని కూడా, గురువు 5వ, 9వ, శని 3వ, 10వ). గురువు, శని ఇద్దరూ కలిసి ఒకే భావాన్ని — ఆక్రమణ ద్వారా గానీ దృష్టి ద్వారా గానీ — తాకడమే ద్వంద్వ గోచారం."
+      ],
+      "lords": [
+        "దశానాథులు",
+        "నడుస్తున్న వింశోత్తరి దశ అధిపతి జన్మ కుండలిలో తాను ఉన్న భావపు విషయాలనూ, లగ్నం నుంచి తాను అధిపతిగా ఉన్న భావాల విషయాలనూ అందిస్తాడు; అతని ఉచ్చ-నీచ స్థితి, అతని నక్షత్రాధిపతి, పరిశీలిస్తున్న సమయంలో అతని గోచారం వాటికి రంగు ఇస్తాయి. రాహువు, కేతువుకు సొంత రాశి లేదు, కాబట్టి వారు తాము ఉన్న రాశి అధిపతి ద్వారా, తమతో కలిసిన ఏ గ్రహం ద్వారానైనా పనిచేస్తారు. అంతర్దశా నాథుడు మహాదశా నాథుని నుంచి 6వ లేదా 8వ స్థానంలో ఉన్నప్పుడు, ఆ అంతర్దశను సాధారణంగా ఒత్తిడితో కూడినదిగా చదువుతారు."
+      ],
+      "specials": [
+        "ప్రత్యేక దినాలు: పండుగలు, వ్రతాలు, వాటి తేదీలు ఎలా నిర్ణయిస్తారు",
+        "వార్షిక పండుగలను అమాంత చాంద్రమాసం (దానిలో పడే సంక్రమణం పేరు మీద ఆ మాసానికి పేరు) మరియు తిథి ద్వారా నిర్ణయిస్తారు; ఆ తిథిని సంప్రదాయం కోరిన క్షణంలో చూస్తారు: చాలా పండుగలకు సూర్యోదయం, వినాయక చవితి, రామ నవమి, అక్షయ తృతీయలకు మధ్యాహ్నం, విజయ దశమి, మహాలయ అమావాస్యలకు అపరాహ్ణం, దీపావళి, ధన త్రయోదశి, కార్తీక పౌర్ణమి, ప్రదోషాలకు సంధ్యా సమయం, మహా శివరాత్రి, కృష్ణ జన్మాష్టమిలకు అర్ధరాత్రి. ఒక సూర్యోదయం తర్వాత మొదలై తర్వాతి సూర్యోదయానికి ముందే ముగిసే తిథికి కూడా దాని రోజు దక్కుతుంది. వారంతో కలయికలు ఒక రోజు స్థాయిని పెంచుతాయి: సోమవారం అమావాస్య సోమవతి, శనివారం అయితే శని అమావాస్య; శనివారం సంధ్యా సమయంలో త్రయోదశి శని ప్రదోషం; బుధవారం అష్టమి బుధాష్టమి, ఆదివారం సప్తమి భాను సప్తమి, మంగళవారం చవితి అంగారక చతుర్థి. పండుగకు చెప్పిన నక్షత్రం కూడా అదే రోజు పడితే (జన్మాష్టమి లేదా అక్షయ తృతీయ నాడు రోహిణి, రామ నవమి నాడు పునర్వసు, విజయ దశమి నాడు శ్రవణం) దాన్ని ఆ పండుగ యొక్క అత్యంత బలమైన రూపంగా గుర్తిస్తారు. అధిక మాసంలో వార్షిక పండుగలు నిజ మాసం కోసం ఆగుతాయి. మీ నక్షత్ర పుట్టినరోజు అంటే మీ జన్మ మాసంలో చంద్రుడు మీ జన్మ నక్షత్రంలో ఉండే రోజు; అదే రోజు జన్మ తిథి కూడా పడితే ఆ కలయికను విశేషంగా భావిస్తారు."
+      ],
+      "dayyoga": [
+        "దిన యోగాలు, జాగ్రత్తలు (సిద్ధ, అమృత, త్రిపుష్కర, దగ్ధ, పంచకం…)",
+        "ముహూర్త గ్రంథాలు ప్రత్యేకంగా పేర్కొనే వారం, తిథి, చంద్ర నక్షత్రాల కలయికలు. శుభమైనవి: అమృత సిద్ధి, సర్వార్థ సిద్ధి (వారం + నక్షత్రం), గురు పుష్య, రవి పుష్య (గురువారం లేదా ఆదివారం, చంద్రుడు పుష్యమిలో), సిద్ధ యోగం (శుక్రవారం నంద తిథులు, బుధవారం భద్ర, మంగళవారం జయ, శనివారం రిక్త, గురువారం పూర్ణ), రవి యోగం (చంద్ర నక్షత్రం రవి నక్షత్రం నుంచి 4వ, 6వ, 9వ, 10వ, 13వ లేదా 20వది), పుష్కర యోగాలు — ఆదివారం, మంగళవారం లేదా శనివారం భద్ర తిథి, చంద్రుడు కృత్తిక, పునర్వసు, ఉత్తర, విశాఖ, ఉత్తరాషాఢ లేదా పూర్వాభాద్రలో ఉంటే (త్రిపుష్కరం, ఫలితాలు మూడుసార్లు పునరావృతం) లేదా మృగశిర, చిత్త లేదా ధనిష్ఠలో ఉంటే (ద్విపుష్కరం, రెండుసార్లు). జాగ్రత్తలు: దగ్ధ తిథి (ఆది 12, సోమ 11, మంగళ 5, బుధ 3, గురు 6, శుక్ర 8, శని 9), హుతాశన, విష యోగాలు (ఇతర వారం–తిథి జతలు), క్రకచ (వారం సంఖ్య, తిథి కలిపి 13 అయితే), మృత్యు, యమఘంట యోగాలు (వారం–నక్షత్రం జతలు; మృత్యు యోగం సంప్రదాయం అశుభంగా భావించే కలయిక, ఇది జోస్యం కాదు), గండమూల (చంద్రుడు అశ్విని, ఆశ్లేష, మఖ, జ్యేష్ఠ, మూల లేదా రేవతిలో), పంచకం (చంద్రుడు కుంభం లేదా మీనంలో, ధనిష్ఠ రెండో సగం నుంచి రేవతి చివరి వరకు), వ్యతీపాతం, వైధృతి యోగాలు, భద్ర (విష్టి కరణం). తిథి అంటే సూర్యోదయ సమయంలో ఉన్న తిథి."
+      ],
+      "moudhyam": [
+        "మౌఢ్యం, గ్రహ సమాగమాలు",
+        "రవికి మరీ దగ్గరగా ఉన్న గ్రహం అస్తంగతం అవుతుంది — అస్తం, లేదా తెలుగు పంచాంగంలో మౌఢ్యం: బుధుడు 14° లోపు (వక్రంలో ఉంటే 12°), శుక్రుడు 10° (8°), కుజుడు 17°, గురువు 11°, శని 15°. గురు మౌఢ్యం, శుక్ర మౌఢ్యం కాలాల్లో వివాహం, గృహప్రవేశం ముహూర్తాలు పెట్టరు, అందుకే పంచాంగాలు వాటి ప్రారంభం, ముగింపు ముద్రిస్తాయి. గ్రహ సమాగమం అంటే రెండు గ్రహాలు ఒకే డిగ్రీలో ఉండే (యుతి) లేదా ఒక నిర్ణీత కోణంలో నిలిచే ఖచ్చితమైన క్షణం; ప్రతి ఇరవై ఏళ్లకు జరిగే గురు–శని మహా యుతి, గురువు రాహువుతో (గురు చండాల), కుజుడు శనితో — ఇవే జ్యోతిష్కులు గమనించేవి."
+      ],
+      "latta": [
+        "లత్త (గోచార గ్రహపు తన్ను)",
+        "గోచార గ్రహం ఒక నక్షత్రాన్ని తన్నడం: రవి తాను ఉన్న నక్షత్రం నుంచి ముందుకు 12వ నక్షత్రాన్ని తంతాడు, కుజుడు 3వది, గురువు 6వది, శని 8వది; చంద్రుడు వెనక్కి లెక్కించిన 22వ నక్షత్రాన్ని తంతాడు, బుధుడు 7వది, శుక్రుడు 5వది, రాహువు 9వది. తన్నబడిన నక్షత్రం ఒక వ్యక్తి జన్మ నక్షత్రం అయితే ఆ రోజును ప్రారంభాలకు వదిలేస్తారు, ఆ గోచారాన్ని మరింత కఠినంగా చదువుతారు."
+      ],
+      "sbc": [
+        "సర్వతోభద్ర చక్రం (మీ స్థానాలపై వేధ)",
+        "నరపతి జయచర్య రచించిన సర్వతోముఖ చక్రం, జ్యోతిషంలో సంప్రదాయ గోచార సాధనం. 9×9 గ్రిడ్: 28 నక్షత్రాలు (అభిజిత్‌తో కలిపి) అంచు చుట్టూ, తూర్పు వైపు పైభాగంలో కృత్తికతో మొదలై సవ్య దిశలో సాగుతాయి; పదహారు అచ్చులు కర్ణాలపై, ఈశాన్యం నుంచి సవ్య దిశలో పంచుతారు; అవకహడ చక్రంలోని ఇరవై నామ హల్లులు రెండో వలయంలో; పన్నెండు రాశులు మూడో వలయంలో, తూర్పు వైపు పైభాగంలో వృషభం; నంద, భద్ర, జయ, రిక్త, పూర్ణ తిథి వర్గాలు మధ్యలో, వాటి స్వభావం కలిగిన వారాలతో పాటు. అంచు నక్షత్రంలో ఉన్న గ్రహం దాని నుంచి గ్రిడ్ అడ్డంగా సాగే సరళ రేఖ మీది, రెండు కర్ణాల మీది ప్రతి గడినీ వేధిస్తుంది (వేధ). గురువు, శుక్రుడు, పీడితం కాని బుధుడు లేదా శుక్ల చంద్రుని వేధ ఆ గడికి బలం ఇస్తుంది; రవి, కుజుడు, శని, రాహువు, కేతువు లేదా కృష్ణ చంద్రుని వేధ హాని చేస్తుంది. ఒక వ్యక్తికి ముఖ్యమైన గడులు: జన్మ నక్షత్రం, చంద్ర రాశి, లగ్నం, జన్మ తిథి వర్గం, జన్మ వారం, పేరులోని మొదటి అక్షరం; వాటిపై ఒకేసారి అనేక పాప వేధలు ఉంటే అది కష్టకాలాన్ని సూచిస్తుంది, సంప్రదాయం వాటిని కలహాల నుంచి నష్టం మీదుగా ప్రమాదం వరకు శ్రేణీకరిస్తుంది. కొన్ని సంప్రదాయాలు మూడు రేఖలకు గతిని బట్టి ప్రాధాన్యం ఇస్తాయి — సగటు వేగంతో ఉన్న గ్రహం ముందు రేఖ ద్వారా, వేగంగా ఉన్నది ఎడమ వైపుకు, వక్రంలో ఉన్నది కుడి వైపుకు — ఇక్కడి చక్రం మూడింటినీ చూపిస్తుంది."
+      ],
+      "kota": [
+        "కోట చక్రం (దుర్గం)",
+        "కోట చక్రం — ప్రమాదం, వ్యాధి, ఓటమి, వాటి వ్యతిరేకాల కాల నిర్ణయానికి వాడతారు. 28 నక్షత్రాలను జన్మ నక్షత్రం నుంచి లెక్కించి నాలుగు ఏకకేంద్ర గోడలపై ఉంచుతారు: బాహ్య (బయటి గోడ), ప్రాకార (ప్రాకారం), మధ్య (లోపలి ప్రాంగణం), స్తంభ (స్తంభం). ఏడు నక్షత్రాల ప్రతి పావు భాగం ఒక మూల వెంట లోపలికి (1వ నక్షత్రం బయటి మూలలో, 4వది స్తంభం వద్ద) — ఇది ప్రవేశ మార్గం — ఒక పక్క వెంట తిరిగి బయటికి — నిష్క్రమణ మార్గం — సాగుతుంది. కోట లోపల ఉన్న, లేదా ప్రవేశ మార్గం వెంట లోపలికి వస్తున్న పాప గ్రహాలు (రవి, కుజుడు, శని, రాహువు, కేతువు) ముట్టడిదారులు; లోపల ఉన్న శుభ గ్రహాలు రక్షకులు. చంద్ర రాశి అధిపతి అయిన కోట స్వామి, జన్మ నక్షత్రపు నవాంశ అధిపతి అయిన కోట పాలుడు సేనాధిపతి, కాపలాదారు: వారు లోపల ఉండి శుభ గ్రహాలు గోడలపై ఉంటే కోట నిలుస్తుంది, వారు బయట ఉండి పాప గ్రహాలు లోపల ఉంటే కోట పడిపోతుంది. ముందుకు నడిచే గ్రహాలు ప్రవేశ మార్గంలో లోపలికి, నిష్క్రమణ మార్గంలో బయటికి ప్రయాణిస్తాయి; వక్ర గ్రహాలు, రాహు కేతువులు దీనికి వ్యతిరేకంగా."
+      ],
+      "skychart": [
+        "ఆకాశమే కుండలి (ఈ క్షణపు ప్రశ్న కుండలి)",
+        "ఈ క్షణానికే వేసిన జాతకం: నవగ్రహాలు ఇప్పుడు ఉన్నట్లుగా, మీ ప్రదేశంలో ఉదయిస్తున్న రాశి లగ్నంగా. ఒక ప్రశ్న అడిగిన క్షణానికి వేస్తే అది ప్రశ్న కుండలి; ఒక సంఘటనకు వేస్తే, మేదినీ (లౌకిక) కుండలి. ప్రదేశం లేకపోతే ఉదయ రాశి తెలియదు, అందుకే దక్షిణ, తూర్పు శైలులు రాశులను మాత్రమే చూపిస్తాయి, ఉత్తర శైలి చంద్రుని నుంచి భావాలను లెక్కిస్తుంది."
+      ],
+      "choghadiya": [
+        "చౌఘడియ, లగ్న పట్టిక",
+        "చౌఘడియ పగటిని ఎనిమిది సమాన భాగాలుగా, రాత్రిని మరో ఎనిమిది భాగాలుగా విభజిస్తుంది; ప్రతి భాగాన్ని ఒక గ్రహం పాలిస్తుంది, దాని స్వభావాన్ని బట్టి పేరు ఉంటుంది: అమృత్ (చంద్రుడు), శుభ్ (గురువు), లాభ్ (బుధుడు), చర్ (శుక్రుడు) మంచివి; ఉద్వేగ్ (రవి), రోగ్ (కుజుడు), కాల్ (శని) వదిలేస్తారు. పగటి మొదటి భాగం ఆ వారపు గ్రహానిది, క్రమం హోర క్రమాన్ని అనుసరిస్తుంది; రాత్రి మొదటి భాగం ఆ వారం నుంచి ఐదవ వారపు గ్రహానిది. ఇది గుజరాత్, రాజస్థాన్, ఉత్తర భారతంలో చాలా ప్రాంతాల రోజువారీ ముహూర్త విధానం; దక్షిణాది రాహు కాలం, యమగండం, గుళిక కాలాన్ని ఇష్టపడుతుంది. లగ్న పట్టిక రోజంతా మీ ప్రదేశంలో ప్రతి రాశి ఉదయించే సమయాలను చూపిస్తుంది."
+      ],
+      "muhurta": [
+        "ఒక పనికి మంచి రోజులు (ముహూర్తం)",
+        "ముహూర్త గ్రంథాల నియమాల ప్రకారం రోజును ఎంచుకోవడానికి మొదటి జల్లెడ: ప్రతి పనికి దానికి అనుకూలమైన నక్షత్రాలు, తిథులు, వారాలు ఉంటాయి (ఉదాహరణకు వివాహానికి రోహిణి, మృగశిర, మఖ, ఉత్తర, హస్త, స్వాతి, అనూరాధ, మూల, ఉత్తరాషాఢ, ఉత్తరాభాద్ర లేదా రేవతి); రిక్త తిథులు, అమావాస్య, దగ్ధ తిథులు, వారం–నక్షత్ర దోషాలు రోజుకు ప్రతికూలంగా లెక్కకు వస్తాయి; శుభ దిన యోగాలు అనుకూలంగా లెక్కకు వస్తాయి; జన్మ కుండలి భద్రపరిచి ఉంటే, ఆ వ్యక్తి తారాబలం, చంద్రబలం కూడా పరిగణిస్తారు. గురువు లేదా శుక్రుడు అస్తంగతంలో ఉన్నప్పుడు, అధిక మాసంలో కూడా వివాహం, గృహప్రవేశం నిలిపివేస్తారు. ఈ స్కోరు రోజులను దగ్గరగా పరిశీలించడానికి వరుసలో పెడుతుంది — సమయం, లగ్నం, కుటుంబపు సొంత ఆచారాలే ఇంకా నిర్ణయిస్తాయి."
+      ],
+      "yogakaraka": [
+        "లగ్న రీత్యా శుభ, పాప గ్రహాలు (యోగకారకుడు)",
+        "పరాశరుడు ప్రతి లగ్నానికి గ్రహాలను అవి అధిపతులుగా ఉన్న భావాలను బట్టి శ్రేణీకరిస్తాడు (బృహత్ పరాశర హోరా శాస్త్రం (BPHS), అధ్యాయం 34, శర్మ ప్రచురణ): త్రికోణాధిపతులు (5వ, 9వ) శుభులు, 3వ, 6వ, 11వ భావాధిపతులు పాపులు, కేంద్రాధిపతులు తటస్థులు, ఒక కేంద్రానికీ ఒక త్రికోణానికీ అధిపతి అయిన గ్రహం యోగకారకుడు — కుండలిని ఉన్నతికి తెచ్చేవాడు. చెడు భావాలకు అధిపతి అయిన సహజ శుభ గ్రహం లగ్న రీత్యా పాప గ్రహం అవుతుంది, మంచి భావాలకు అధిపతి అయిన సహజ పాప గ్రహం లగ్న రీత్యా శుభ గ్రహం అవుతుంది. కుండలి విభాగం ఆ కుండలి లగ్నానికి ఈ పాత్రలను జాబితా చేస్తుంది; ఇవి సహజ శుభ, పాప స్వభావం మీద, ప్రతి గ్రహపు ఉచ్చ-నీచ స్థితి మీద అదనంగా వర్తిస్తాయి."
+      ],
+      "nabhasa": [
+        "యోగాలు, నాభస యోగాలు",
+        "యోగం అంటే తనదైన ఫలితాన్ని ఇచ్చే గ్రహ కలయిక. కుండలి విభాగం పరిశీలించేవి: పంచ మహాపురుష యోగాలు (రుచక, భద్ర, హంస, మాలవ్య, శశ: ఒక గ్రహం కేంద్రంలో స్వక్షేత్రంలో గానీ ఉచ్చలో గానీ), గజకేసరి, చాంద్ర యోగాలు సునఫా, అనఫా, దురుధుర, కేమద్రుమ, అధి, అమల, బుధాదిత్య, చంద్ర-మంగళ, గురు చండాల, కేంద్ర త్రికోణాధిపతుల నుంచి రాజయోగాలు, ధనాధిపతుల నుంచి ధన యోగాలు, విపరీత యోగాలు హర్ష, సరళ, విమల, నీచ భంగం. ముప్పై రెండు నాభస యోగాలు మొత్తం కుండలి ఆకారాన్ని వర్ణిస్తాయి — అన్ని గ్రహాలు చర, స్థిర లేదా ద్విస్వభావ రాశుల్లో (రజ్జు, ముసల, నల), కేంద్రాల్లో (కమల), వరుస భావాల్లో (యూప, శర, శక్తి, దండ, నౌక, కూట, ఛత్ర, చాప, అర్ధచంద్ర), ఒకటి విడిచి ఒకటి భావాల్లో (చక్ర, సముద్ర) లేదా నిర్ణీత సంఖ్యలో రాశుల మీద పరచుకుని (గోళ నుంచి వల్లకి వరకు) — ఇవి దశ కోసం ఎదురుచూడకుండా జీవితాంతం పనిచేస్తాయని పరాశరుడు చెబుతాడు."
+      ],
+      "avastha": [
+        "అవస్థలు (గ్రహాల స్థితులు)",
+        "పరాశరుని అవస్థాధ్యాయంలో చెప్పిన గ్రహ స్థితులు. బాలాది: రాశిలోని డిగ్రీని బట్టి శిశువు, యువకుడు, పెద్దవాడు, వృద్ధుడు లేదా మృతుడు (బేసి రాశుల్లో ముందుకు, సరి రాశుల్లో వెనక్కి), వరుసగా పావు, సగం, పూర్తి, కొద్ది లేదా దాదాపు శూన్య ఫలితం ఇస్తాయి. జాగ్రదాది: స్వక్షేత్రంలో లేదా ఉచ్చలో మేల్కొని, మిత్ర లేదా సమ రాశిలో కలగంటూ, శత్రు రాశిలో లేదా నీచలో నిద్రలో. దీప్తాది: ఉచ్చ-నీచ స్థితి, సహవాసాన్ని బట్టి ప్రకాశవంతం, సుఖంగా, ఆనందంగా, ప్రశాంతం, దీనంగా, బాధలో, అస్తంగతం, నీచలో. లజ్జితాది: సిగ్గుపడిన (5వ భావంలో రాహువు లేదా కేతువు, రవి, శని లేదా కుజునితో), గర్వించిన (ఉచ్చ లేదా మూలత్రికోణం), ఆకలిగొన్న (శత్రు రాశి లేదా శత్రు సాహచర్యం), దాహంగొన్న (పాప దృష్టిలో ఉన్న జల రాశి), ఆనందించిన (మిత్ర రాశి లేదా మిత్ర సాహచర్యం), క్షోభించిన (పాప దృష్టిలో రవితో). శయనాది: పన్నెండు భంగిమలు — పడుకుని, కూర్చుని, కంటిపై చేయి, ప్రకాశిస్తూ, వెళ్తూ, వస్తూ, సభలో, చేరుకుంటూ, భోజనం చేస్తూ, నాట్యానికి ఉత్సాహంగా, ఆనందంగా, నిద్రలో — గ్రహపు నక్షత్ర సంఖ్య, దాని క్రమ సంఖ్య, దాని నవాంశను గుణించి, తర్వాత జన్మ నక్షత్రం, సూర్యోదయం నుంచి గడిచిన ఘటికలు, లగ్న రాశిని కలిపే లెక్క నుంచి వస్తాయి."
+      ],
+      "argala": [
+        "కారకాలు, ఆరూఢ పదాలు, అర్గళ (జైమిని)",
+        "పరాశరుని రాశి ఆధారిత (జైమిని) సాధనాలు. చర కారకాలు గ్రహాలను రాశిలోని వాటి డిగ్రీని బట్టి క్రమపరుస్తాయి, రాహువును తన రాశి చివర నుంచి లెక్కిస్తారు: ఆత్మకారకుడు (స్వయం), అమాత్యకారకుడు (వృత్తి), భ్రాతృకారకుడు, మాతృకారకుడు, పితృకారకుడు, పుత్రకారకుడు, జ్ఞాతికారకుడు, దారాకారకుడు (జీవిత భాగస్వామి). కారకాంశ అంటే ఆత్మకారకుని నవాంశ రాశి, ఆత్మ దిశ కోసం దీన్ని చదువుతారు (అధ్యాయం 35). ఆరూఢ పదాలు ప్రతి భావాన్ని, అధిపతి ఆ భావం నుంచి ఎంత దూరంలో ఉన్నాడో అధిపతి నుంచి అంతే దూరంలో ఉన్న రాశిపై ప్రక్షేపిస్తాయి; పదం ఆ భావంలోనే గానీ దాని 7వ దానిలో గానీ పడితే పది రాశులు ముందుకు జరుపుతారు; ఆరూఢ లగ్నం ఆ వ్యక్తి లోకానికి ఎలా కనిపిస్తారో, ఉపపదం (A12) వివాహాన్ని చూపిస్తాయి. అర్గళ అంటే జోక్యం: ఒక భావం లేదా గ్రహం నుంచి 2వ, 4వ, 11వ స్థానాల్లోని గ్రహాలు (ద్వితీయంగా 5వది, పాప గ్రహాలు 3వ దాని నుంచి కూడా) దానిపై ప్రభావం చూపుతాయి, 12వ, 10వ, 3వ (లేదా 9వ) స్థానాల్లోని గ్రహాలు జోక్యం చేసుకునే గ్రహాల కంటే ఎక్కువ సంఖ్యలో ఉన్నప్పుడు ఆ జోక్యాన్ని అడ్డుకుంటాయి."
+      ],
+      "pinda": [
+        "అష్టకవర్గ శోధనలు, శోధ్య పిండం",
+        "అష్టకవర్గ బిందువులను రెండు శోధనల్లో శుద్ధి చేస్తారు (BPHS అధ్యాయాలు 69–71, శర్మ ప్రచురణ). త్రికోణ శోధన: ప్రతి త్రికోణ రాశుల సమూహంలో, మూడింటిలోనూ ఉమ్మడిగా ఉన్న బిందువులను తీసివేస్తారు — మూడింటిలో ఏదైనా ఒకదానిలో బిందువులు లేకపోతే ఆ త్రికోణాన్ని అలాగే వదిలేస్తారు, మూడూ సమానమైతే అన్నీ సున్నా అవుతాయి. ఏకాధిపత్య శోధన: ఒకే అధిపతికి చెందిన రెండు రాశులను (కర్కాటకం, సింహం మినహాయింపు) ఆక్రమణను బట్టి సరిచేస్తారు: రెండూ ఖాళీగా ఉంటే — సమాన బిందువులు సున్నా అవుతాయి, అసమానమైతే రెండూ చిన్న సంఖ్య అవుతాయి; ఒకటి ఆక్రమితమైతే — దానికి సమానంగా లేదా ఎక్కువగా బిందువులు ఉంటే ఖాళీ రాశిని సున్నా చేస్తారు, లేకపోతే పెద్దదాని నుంచి చిన్నదాన్ని తీసివేస్తారు; రెండూ ఆక్రమితమైతే — మార్పు లేదు. శోధించిన బిందువులను రాశి గుణకాలతో (మేషం 7, వృషభం 10, మిథునం 8, కర్కాటకం 4, సింహం 10, కన్య 5, తుల 7, వృశ్చికం 8, ధనుస్సు 9, మకరం 5, కుంభం 11, మీనం 12) గుణిస్తే రాశి పిండం వస్తుంది; ఏడు గ్రహాలు ఉన్న రాశుల్లోని బిందువులను రవి 5, చంద్రుడు 5, కుజుడు 8, బుధుడు 5, గురువు 10, శుక్రుడు 7, శని 5 తో గుణిస్తే గ్రహ పిండం వస్తుంది; వీటి మొత్తం అయిన శోధ్య పిండాన్ని ప్రతి గ్రహపు గోచార ఫలితాల కాల నిర్ణయానికి వాడతారు."
+      ],
+      "dosha": [
+        "దోషాలు (కుజ, కాల సర్ప, గ్రహణ మొదలైనవి)",
+        "ప్రజలు ముందుగా అడిగే దోషాలు. కుజ (మంగళ) దోషం: లగ్నం, చంద్రుడు లేదా శుక్రుని నుంచి 1వ, 2వ, 4వ, 7వ, 8వ లేదా 12వ స్థానంలో కుజుడు; కుజుడు స్వక్షేత్రంలో, ఉచ్చ రాశిలో లేదా గురువు రాశిలో ఉన్నప్పుడు, గురువు దాన్ని చూసినప్పుడు లేదా కలిసినప్పుడు, లేదా శని 7వ స్థానంలో ఉన్నప్పుడు ఇది తగ్గుతుంది. కాల సర్ప: ఏడు గ్రహాలూ రాహు–కేతు అక్షానికి ఒకే వైపున బంధించబడి ఉండటం. గ్రహణ: రవి లేదా చంద్రుడు రాహువు లేదా కేతువుతో ఒకే రాశిలో ఉండటం; అదే రాశిలో గురువు ఉండటం సాధారణ విరుగుడు. శ్రాపిత: శని రాహువుతో. అంగారక: కుజుడు రాహువు లేదా కేతువుతో. ఏలినాటి శని: జన్మ చంద్రుని నుంచి 12వ, 1వ లేదా 2వ రాశిలో శని ప్రస్తుత గోచారం; అర్ధాష్టమ (4వ), అష్టమ (8వ) శని కూడా గుర్తిస్తారు. ఉన్న దోషం ఒక భారం, కుండలిలోని మిగతా అంశాలు దాన్ని తగ్గించవచ్చు — అది శిక్షా తీర్పు కాదు."
+      ],
+      "matching": [
+        "జాతక పొంతన (అష్టకూట, పొరుత్తాలు, మాంగ్లిక్)",
+        "రెండు జాతకాలను ఒక్కొక్కరి చంద్రుని ద్వారా పోలుస్తారు: దాని రాశి, నక్షత్రం, పాదం. ఉత్తర భారత అష్టకూట విధానం ఎనిమిది కూటాలపై 36 పాయింట్లు ఇస్తుంది (వర్ణ 1, వశ్య 2, తార 3, యోని 4, గ్రహ మైత్రి 5, గణ 6, భకూట 7, నాడి 8). దక్షిణ భారత దశకూట విధానం పది పొరుత్తాలను చూస్తుంది, సాఫ్ట్‌వేర్‌లో వీటికి కూడా 36కి బరువు ఇస్తారు; ఇందులో రజ్జు (ఒకే శరీర భాగ వర్గం), వేధ (పదమూడు జత నక్షత్రాలు) పాయింట్లు ఎన్ని ఉన్నా అనర్హం చేస్తాయి. నాలుగు పట్టికలపై (వర్ణ, వశ్య, యోని, గణ దిశ) మూలాలు విభేదిస్తాయి, అందుకే ఈ యాప్ పేరున్న ప్రీసెట్లను అందిస్తుంది, ప్రతి వరుసలో వాడిన నియమాన్ని ముద్రిస్తుంది. భకూట విఫలమైనప్పుడు దృక్ పంచాంగ్ (Drik Panchang) తీర్పుకు పరిమితి విధిస్తుంది, విఫలమైన నాడిని స్కోరును మించినదిగా పరిగణిస్తుంది; ఈ రెండూ మొత్తానికి ముందే చూపిస్తారు. మాంగ్లిక్ (కుజ దోషం) లగ్నం, చంద్రుడు, శుక్రుని నుంచి, పేర్కొన్న రద్దులతో సహా పరిశీలిస్తారు. అనేక కూటాలు వధువు నుంచి వరునికి లెక్కిస్తాయి, అందుకే పాత్రలు మార్చితే ఫలితం మారవచ్చు."
+      ],
+      "kp": [
+        "KP: ఉప అధిపతులు, సూచకులు, ప్రశ్న",
+        "కె. ఎస్. కృష్ణమూర్తి (K. S. Krishnamurti) విధానం ప్రతి భావ సంధినీ, గ్రహాన్నీ చంద్రుని లాగే చూస్తుంది: ప్రతి డిగ్రీకి ఒక రాశ్యాధిపతి, ఒక నక్షత్రాధిపతి, ఒక ఉప అధిపతి ఉంటారు; నక్షత్రాన్ని వింశోత్తరి సంవత్సరాల నిష్పత్తిలో (120లో కేతువు 7, శుక్రుడు 20, రవి 6, చంద్రుడు 10, కుజుడు 7, రాహువు 18, గురువు 16, శని 19, బుధుడు 17) తొమ్మిది భాగాలుగా, ఆ నక్షత్రపు సొంత అధిపతి నుంచి మొదలుపెట్టి విభజిస్తే ఉప అధిపతి వస్తాడు; ఉప-ఉప అధిపతి కోసం ఆ ఉప భాగంలోనే అదే విభజనను పునరావృతం చేస్తారు. KP అయనాంశతో ప్లాసిడస్ (Placidus) భావ సంధులపై భావాలు ఒక సంధి నుంచి మరో సంధి వరకు ఉంటాయి. ఒక గ్రహం ఒక భావాన్ని నాలుగు బలాలలో సూచిస్తుంది: A, ఆ భావంలో ఉన్న గ్రహాల నక్షత్రాల్లో ఉన్న గ్రహాలు; B, ఆ భావంలో ఉన్న గ్రహాలు; C, భావాధిపతి నక్షత్రాల్లో ఉన్న గ్రహాలు; D, భావాధిపతి. ఒక భావ సంధి ఉప అధిపతి ఆ భావ విషయం వాగ్దానం చేయబడిందో లేదో నిర్ణయిస్తాడు. పాలక గ్రహాలు అంటే తీర్పు చెప్పే క్షణంలో వారాధిపతి, లగ్నం, చంద్రుని రాశి, నక్షత్ర, ఉప అధిపతులు. ప్రశ్న (హోరరీ) విధానంలో ప్రశ్నకర్త 1 నుంచి 249 వరకు ఒక సంఖ్య చెబుతారు: 243 ఉప భాగాలు, వాటిలో ఆరు ఒక రాశి సరిహద్దును దాటి ఉంటాయి కాబట్టి రెండుసార్లు లెక్కిస్తారు; లగ్నాన్ని ఆ ఉప భాగం వద్ద స్థిరం చేసి, మిగతా కుండలిని తీర్పు చెప్పే క్షణానికి, ప్రదేశానికి వేస్తారు."
+      ],
+      "upagraha": [
+        "ఉపగ్రహాలు, ప్రత్యేక లగ్నాలు, భృగు బిందువు",
+        "ఉపగ్రహాలు ఖగోళ వస్తువులు కావు, సున్నితమైన బిందువులు. ఐదు ఉపగ్రహాలు రవి నుంచి నిర్ణీత చాపాల ద్వారా వస్తాయి (ధూమ = రవి + 133°20′, వ్యతీపాత = 360° − ధూమ, పరివేష = వ్యతీపాత + 180°, ఇంద్రచాప = 360° − పరివేష, ఉపకేతు = ఇంద్రచాప + 16°40′; BPHS అధ్యాయం 25, భావానువాదం). మరో ఐదు అంటే పగలు లేదా రాత్రిలోని ఒక భాగంలో ఉన్న లగ్నం: పగటిని (లేదా రాత్రిని) ఎనిమిది భాగాలుగా విభజిస్తారు, ఆ భాగాలను ఆ రోజు అధిపతి నుంచి వార క్రమంలో పాలిస్తారు (రాత్రి అయితే ఐదవ అధిపతి నుంచి), ఎనిమిదవ భాగానికి అధిపతి ఉండడు; కాల, మృత్యు, అర్ధప్రహర, యమఘంటక, గుళిక వరుసగా రవి, కుజుడు, బుధుడు, గురువు, శని భాగాల్లో పడతాయి, ఇక్కడ మాంది శని భాగం మధ్యలో ఉంటుంది. ప్రత్యేక లగ్నాలు సూర్యోదయ సమయంలో రవి ఉన్న స్థానం నుంచి ముందుకు సాగుతాయి: భావ లగ్నం రెండు గంటలకు ఒక రాశి, హోర లగ్నం గంటకు ఒక రాశి, ఘటి లగ్నం 24 నిమిషాలకు ఒక రాశి, ప్రాణపదం ఆరు నిమిషాలకు ఒక రాశి. శ్రీ లగ్నం చంద్రుడు తన నక్షత్రంలో ఇప్పటికే దాటిన భాగాన్ని వృత్తానికి అనుపాతంగా పెంచి లగ్నానికి కలుపుతుంది; ఇందు లగ్నం తొమ్మిదవ అధిపతుల కళల ద్వారా చంద్రుని నుంచి లెక్కిస్తుంది. భృగు బిందువు చంద్రుడు, రాహువుల మధ్య బిందువు."
+      ],
+      "rectification": [
+        "జనన సమయ సవరణ",
+        "నమోదైన జనన సమయాన్ని, నిమిషంపై ఆధారపడే పరీక్షలతో కుండలి సరిపోయే వరకు సర్దుబాటు చేయడం. ఆరు నిమిషాలకు ఒక రాశి కదిలే ప్రాణపదం చంద్రుని నుంచి అనుకూల భావంలో (1, 2, 4, 5, 7, 9, 10, 11), నవాంశలో చంద్రుని నుంచి త్రికోణంలో గానీ 7వ దానిలో గానీ ఉండాలని ఆశిస్తారు. కుండ — లగ్న రేఖాంశాన్ని 81తో గుణించినది — జన్మ నక్షత్రంలో గానీ లగ్నాధిపతి నక్షత్రంలో గానీ పడాలని ఆశిస్తారు. తేదీలున్న జీవిత సంఘటనలను ప్రతి అభ్యర్థి సమయానికి నడుస్తున్న దశలతో పోలుస్తారు. ఇవి JHora సంప్రదాయ ఆచరణ నుంచి వచ్చిన పని నియమాలు, రుజువులు కావు; ముందుగా జన్మస్థలాన్ని, టైమ్ జోన్‌ను నిర్ధారించుకోండి."
+      ],
+      "remedies": [
+        "పరిహారాలు",
+        "ఒక గ్రహానికి సంప్రదాయ నిర్దేశాలు: దాని రత్నం (రవికి కెంపు, చంద్రునికి ముత్యం, కుజునికి ఎర్ర పగడం, బుధునికి పచ్చ, గురువుకు పుష్యరాగం, శుక్రునికి వజ్రం, శనికి నీలం, రాహువుకు గోమేధికం, కేతువుకు వైఢూర్యం), దాని బీజ మంత్రం, దాని వారం, హోర. గ్రంథాలన్నీ పంచుకునే నియమం: లగ్న రీత్యా శుభ గ్రహాలను మాత్రమే బలపరచాలి; లగ్న రీత్యా పాప గ్రహానికి రత్నం సూచించదగినది కాదు. గ్రహ గతి (Graha Gati) సంప్రదాయాన్ని నమోదు చేసి, ప్రతి అంశాన్నీ దాన్ని లేవనెత్తిన కుండలి అంశంతో అనుసంధానిస్తుంది. ఇది జప సంఖ్యలు గానీ దాన జాబితాలు గానీ ఇవ్వదు, ఏమీ అమ్మదు, ఏ పరిహారాన్నీ వ్యాధికి చికిత్సగా ఎప్పుడూ చూపించదు."
+      ],
+      "prashna": [
+        "ప్రశ్న (హోరరీ)",
+        "జ్యోతిష్కుడు ఉన్న చోట, ఒక ప్రశ్నను పరిశీలించే క్షణానికి వేసిన కుండలి. ప్రశ్న మార్గం (కేరళ, 1649) అత్యంత సంపూర్ణమైన సంప్రదాయ గ్రంథం; దాని అష్టమంగల విధానం గవ్వలతో భౌతికంగా ఒక ఆరూఢ రాశిని నిర్ణయిస్తుంది, అందుకే ఈ యాప్ ఆరూఢాన్ని ఒక ఇన్‌పుట్‌గా తీసుకుంటుంది. KP ప్రశ్న విధానం బదులుగా 1 నుంచి 249 మధ్య ఒక సంఖ్య నుంచి లగ్నాన్ని నిర్ణయిస్తుంది."
+      ],
+      "muhurta21": [
+        "కార్యాన్ని బట్టి ముహూర్తం (21 దోషాలు)",
+        "ఒక నిర్దిష్ట కార్యానికి క్షణాన్ని ఎంచుకోవడం. ప్రతి కార్యానికి దాని నక్షత్రాలు, తిథులు, వారాలు, ఉదయ లగ్నాలు ఉంటాయి, ఆ క్షణపు కుండలిపై షరతులు ఉంటాయి (వివాహానికి: ఖాళీ 7వ భావం, 8వ భావంలో కుజుడు లేకపోవడం, 6వ భావంలో శుక్రుడు లేకపోవడం). బి. వి. రామన్ (B. V. Raman) రచించిన ముహూర్త (Muhurtha) (అధ్యాయం 5) నివారించాల్సిన 21 మహా దోషాలను పేర్కొంటుంది, వాటిలో: పంచాంగ శుద్ధి (చెడు తిథి, నక్షత్రం, యోగం లేదా భద్ర), రవి రాశి మారడానికి 16 ఘటికల లోపు ఉండటం, లగ్నాన్ని పాప గ్రహాలు చుట్టుముట్టడం, చంద్రుడు 6వ, 8వ లేదా 12వ భావంలో ఉండటం లేదా ఒక గ్రహంతో కలిసి ఉండటం, ఆ రోజులోని చెడు ముహూర్తాలు, సంధులు (గండాంతం), 6వ భావంలో శుక్రుడు, 8వ భావంలో కుజుడు, వ్యక్తి లగ్నం నుంచి 8వ రాశి ఉదయించడం, పాప నవాంశ ఉదయించడం, వ్యతీపాతం, వైధృతి; అలాగే 11 విరుగుడులు, వాటిలో బలమైనది లగ్నంలో శుక్రుడు, బుధుడు లేదా గురువు ఉండటం. ప్రయాణానికి దిశా శూల కూడా వర్తిస్తుంది: శనివారం లేదా సోమవారం తూర్పుకు, మంగళవారం లేదా బుధవారం ఉత్తరానికి, గురువారం దక్షిణానికి, శుక్రవారం లేదా ఆదివారం పడమరకు బయలుదేరకూడదు — సూర్యోదయం తర్వాత 8, 12, 22 లేదా 15 ఘటికలు గడిచే వరకు."
+      ],
+      "tithipravesha": [
+        "తిథి ప్రవేశం, నారాయణ దశ",
+        "తిథి ప్రవేశం అంటే రవి మళ్లీ తన జన్మ రాశిలో ఉండి, చంద్రుడు మళ్లీ రవి నుంచి జన్మ సమయపు దూరంలోనే — ఆర్క్-సెకను వరకు అదే తిథిలో — నిలిచే క్షణానికి వేసే వార్షిక కుండలి. సంజయ్ రథ్ (Sanjay Rath) పద్ధతిలో దీన్ని జన్మస్థలానికి వేస్తారు, ఆ క్షణంలో హోరను పాలించే గ్రహం ఆ సంవత్సరపు రాజు. నారాయణ దశ జైమిని సంప్రదాయానికి చెందిన రాశి దశ: ఇది లగ్నం, 7వ భావం — రెండింటిలో బలమైనదాని నుంచి మొదలవుతుంది; చర రాశి నుంచి అయితే వరుస రాశుల గుండా, స్థిర రాశి నుంచి అయితే ప్రతి ఆరో రాశి గుండా, ద్విస్వభావ రాశి నుంచి అయితే కేంద్రాల గుండా వంతుల వారీగా సాగుతుంది; 9వ రాశి పాదత్వాన్ని బట్టి ముందుకు లేదా వెనక్కి; ప్రతి రాశికి దాని నుంచి దాని అధిపతి వరకు లెక్కించిన సంవత్సరాల్లో ఒకటి తగ్గించి ఇస్తుంది."
+      ],
+      "ask": [
+        "ఈ కుండలి గురించి అడగండి",
+        "కుండలి విభాగంలోని 'అడగండి' పెట్టె, లెక్కించిన మొత్తం కుండలిని — స్థానాలు, భావాలు, అధిపతులు, ఉచ్చ-నీచ స్థితులు, బలాలు, అష్టకవర్గం, యోగాలు, దోషాలు, అవస్థలు, కారకాలు, నడుస్తున్న దశలు, గోచారం విభాగంలో ఎంచుకున్న గోచార కాలవ్యవధి — ప్రతి ప్రశ్నతో పాటు Claudeకి పంపుతుంది, కాబట్టి సమాధానం సరిగ్గా ఈ స్థానాలకే ముడిపడి ఉంటుంది. పేజీని claude.aiలో తెరిచినప్పుడు ఇది పనిచేస్తుంది, ఒకసారి అడిగిన తర్వాత పాఠకుని సొంత ఖాతాను వాడుతుంది, సందర్శనల మధ్య ఏమీ గుర్తుంచుకోదు. సమాధానాలు పరాశరి శైలిలో రూపొందించిన వచనం: తప్పు కూడా కాగల అధ్యయన సహాయకం, తీర్పు కాదు; ఆయుష్షును ఎప్పుడూ ఊహించవద్దని దానికి చెప్పబడింది."
+      ],
+      "ahead": [
+        "రాబోయే ముఖ్య గోచారాలు",
+        "ఒక కుండలి కోసం జ్యోతిష్కుడు క్యాలెండర్‌లో గుర్తు పెట్టే సంఘటనలు: గురువు, శని, రాహువు, కేతువు, కుజుల రాశి ప్రవేశాలు — ప్రతి ఒక్కటి జన్మ చంద్రుని నుంచి, లగ్నం నుంచి ఏ భావంలోకి ప్రవేశిస్తుందో, మందగతి గ్రహాలకు ఆ ప్రవేశపు మూర్తితో సహా; స్తంభనలు — ఒక గ్రహం వక్రంగా లేదా మార్గిగా మారి వారాల తరబడి దాదాపు ఒకే డిగ్రీపై నిలిచే సమయాలు (ఆ డిగ్రీ ఒక జన్మ స్థానం అయితే గుర్తిస్తారు); మందగతి గ్రహాలు ఒక జన్మ స్థానపు నక్షత్రంలోకి ప్రవేశించడం; గ్రహణాలు — ఒక జన్మ స్థానానికి లేదా దాని ఎదురు బిందువుకు 5° లోపు పడితే గుర్తిస్తారు; ప్రతి కొత్త మహాదశ, అంతర్దశ ప్రారంభం."
+      ]
+    },
+    "hi": {
+      "ayanamsa": [
+        "अयनांश (अयन-चलन का अंतर)",
+        "सायन राशिचक्र (विषुव से बंधा) और निरयण राशिचक्र (तारों से बंधा) के बीच का कोण। भारत सरकार का मानक, लाहिड़ी (Lahiri), 0° मेष को चित्रा तारे के ठीक विपरीत रखता है। यह हर साल लगभग 50″ बढ़ता है, इसलिए समय को आगे खिसकाने पर ऊपर (हेडर में) दिखने वाला मान धीरे-धीरे बढ़ता जाता है। सेटिंग्स में प्रचलित अन्य अयनांश भी हैं — कृष्णमूर्ति (KP), रमन (Raman), युक्तेश्वर (Yukteshwar) और भसीन (Bhasin) — जो लाहिड़ी से एक निश्चित मात्रा में अलग हैं, इसलिए इन्हें बदलने पर हर स्थिति ठीक उतनी ही खिसक जाती है।"
+      ],
+      "graha": [
+        "ग्रह",
+        "ज्योतिष के नौ गतिमान ग्रह: सूर्य, चंद्र, मंगल, बुध, गुरु, शुक्र, शनि और दो चंद्र-पात राहु और केतु। राहु-केतु कोई पिंड नहीं हैं, बल्कि वे बिंदु हैं जहाँ चंद्रमा की कक्षा क्रांतिवृत्त को काटती है; ये हमेशा एक-दूसरे के ठीक आमने-सामने रहते हैं और उल्टी दिशा में चलते हैं।"
+      ],
+      "rashi": [
+        "राशि",
+        "निरयण राशिचक्र की 30° की बारह राशियों में से एक, मेष से मीन तक। इस पेज पर राशि दृष्टि और भाव राशि-दर-राशि गिने जाते हैं।"
+      ],
+      "nakshatra": [
+        "नक्षत्र और पद",
+        "13°20′ के सत्ताईस चंद्र-नक्षत्र, अश्विनी से रेवती तक। हर नक्षत्र 3°20′ के चार पदों में बँटा है। नक्षत्र स्वामी उस नक्षत्र का विंशोत्तरी स्वामी है; उप-स्वामी (sub lord) नक्षत्र को इसी अनुपात में और आगे बाँटता है (कृष्णमूर्ति पद्धति)।"
+      ],
+      "dignity": [
+        "राशिगत स्थिति (उच्च, स्वराशि, नीच…)",
+        "कोई ग्रह जिस राशि में है, वहाँ कितना सहज है: उच्च, मूलत्रिकोण, स्वक्षेत्र (स्वराशि), मित्र (मित्र की राशि), सम (तटस्थ), शत्रु (शत्रु की राशि) और नीच। विवरण पैनल में ठीक उच्च अंश तक की दूरी दिखती है।"
+      ],
+      "asta": [
+        "अस्त",
+        "सूर्य के इतना पास कि ग्रह दिखाई न दे: चंद्र 12° के भीतर, मंगल 17°, बुध 14° (वक्री हो तो 12°), गुरु 11°, शुक्र 10° (वक्री 8°), शनि 15°।"
+      ],
+      "vargottama": ["वर्गोत्तम", "ग्रह जन्म कुंडली वाले वर्ग (D1) और नवांश (D9) में एक ही राशि में होता है।"],
+      "gandanta": [
+        "गंडांत",
+        "वे संधियाँ जहाँ जल राशि अग्नि राशि से मिलती है: मीन–मेष, कर्क–सिंह और वृश्चिक–धनु। इसे दोनों ओर 3°20′ के भीतर चिह्नित किया जाता है, यानी रेवती, आश्लेषा और ज्येष्ठा का अंतिम पद और अश्विनी, मघा और मूल का पहला पद।"
+      ],
+      "yuddha": [
+        "ग्रह युद्ध और युति",
+        "जब मंगल, बुध, गुरु, शुक्र और शनि में से कोई दो ग्रह एक-दूसरे से 1° के भीतर हों, तो ग्रह युद्ध दिखाया जाता है। युति का अर्थ बस इतना है कि दो ग्रह एक ही राशि में हैं; \"पास में\" 3° के भीतर वाले सभी ग्रह बताता है।"
+      ],
+      "drishti": [
+        "दृष्टि",
+        "राशि दृष्टि: हर ग्रह अपने से 7वीं राशि को देखता है; मंगल 4थी और 8वीं को भी, गुरु 5वीं और 9वीं को, शनि 3री और 10वीं को। राहु-केतु की दृष्टि परंपरा के अनुसार अलग-अलग मानी जाती है, इसलिए वह नहीं दिखाई जाती।"
+      ],
+      "tithi": [
+        "तिथि, योग, करण",
+        "तिथि: चंद्रमा सूर्य से कितना आगे है, 12° के चरणों में; एक चांद्र मास में 30, हर पक्ष में 15। योग: सूर्य और चंद्र के भोगांशों का जोड़, 13°20′ के चरणों में, कुल 27; इनमें से नौ नए काम शुरू करने के लिए टाले जाते हैं (विष्कुम्भ, अतिगण्ड, शूल, गण्ड, व्याघात, वज्र, व्यतीपात, परिघ और वैधृति), और यह पेज इन्हें लाल रंग में दिखाता है। करण: आधी तिथि; सात चर करण बार-बार दोहराते हैं, और चार स्थिर करण मास के छोरों पर आते हैं। विष्टि, जिसे भद्रा भी कहते हैं, वह करण है जिसे टाला जाता है।"
+      ],
+      "masa": [
+        "मास",
+        "अमांत मास एक अमावस्या से अगली अमावस्या तक चलते हैं और उनका नाम उस संक्रांति पर रखा जाता है जो उनके भीतर पड़ती है; जिस मास में कोई संक्रांति न हो, वह अधिक (अतिरिक्त) मास होता है। उत्तर भारत में प्रचलित पूर्णिमांत मास पूर्णिमा पर समाप्त होते हैं, इसलिए कृष्ण पक्ष पर अगले मास का नाम होता है।"
+      ],
+      "vara": [
+        "वार (सूर्योदय से)",
+        "पंचांग का वार, जो आधी रात से नहीं बल्कि सूर्योदय से शुरू होता है। सूर्योदय से पहले वार अभी भी पिछले दिन का ही रहता है।"
+      ],
+      "rahukalam": [
+        "राहु काल, यमगंड, गुलिक काल",
+        "सूर्योदय से सूर्यास्त तक के दिन को आठ बराबर भागों में बाँटा जाता है। कौन-सा भाग राहु काल होगा, यह वार पर निर्भर है (सोमवार 2रा, मंगलवार 7वाँ, बुधवार 5वाँ, गुरुवार 6ठा, शुक्रवार 4था, शनिवार 3रा, रविवार 8वाँ); यमगंड और गुलिक काल की अपनी-अपनी वार तालिकाएँ हैं।"
+      ],
+      "abhijit": [
+        "अभिजित और ब्रह्म मुहूर्त",
+        "दिन को पंद्रह मुहूर्तों में भी बाँटा जाता है; आठवाँ मुहूर्त, जो सूर्य के मध्याह्न के दोनों ओर फैला होता है, अभिजित है। ब्रह्म मुहूर्त सूर्योदय से पहले के 96 मिनट हैं, जो सूर्योदय से 48 मिनट पहले समाप्त होते हैं।"
+      ],
+      "power": [
+        "गोचर शक्ति (जब धीमे ग्रह आपकी कुंडली पर दबाव डालते हैं)",
+        "हर दिन धीमे ग्रह आपकी कुंडली पर कितना दबाव डालते हैं। शनि, गुरु, राहु, केतु और मंगल को आपके लग्न, चंद्र, सूर्य और जन्म के ग्रहों के सापेक्ष मापा जाता है: युति सबसे अधिक गिनी जाती है, प्रतियुति (आमने-सामने) उससे थोड़ी कम, और हर ग्रह की विशेष दृष्टियाँ (मंगल की 4थी और 8वीं, गुरु की 5वीं और 9वीं, शनि की 3री और 10वीं, अंशों से गिनी गईं) उससे भी कम, ये सब कुछ ही अंशों के भीतर। अपने स्तंभन बिंदु (station) पर ठहरा हुआ ग्रह 1.4 गुना गिना जाता है। किसी जन्म-बिंदु से 5° के भीतर पड़ने वाला ग्रहण भी गिना जाता है। गुरु के संपर्क रेखा के ऊपर सहायक के रूप में दिखाए जाते हैं, बाकी नीचे परीक्षा लेने वाले के रूप में। हर संपर्क एक ही अवधि है — जिस दिन वह दायरे (orb) में आता है, उस दिन से जिस दिन बाहर जाता है, उस दिन तक; वक्री चक्र के कारण वही संपर्क दो या तीन बार लौट सकता है। यह शास्त्रीय विचारों से बना, इस पेज का अपना ज़ोर मापने का तरीका है, कोई शास्त्रीय सूत्र नहीं, और यह बताता है कि कहाँ ध्यान दें, यह नहीं कि क्या होगा।"
+      ],
+      "goodday": [
+        "शुभ दिन: दिन को अंक कैसे मिलते हैं",
+        "हर दिन को उसी तरह अंक दिए जाते हैं जैसे मुहूर्त चुना जाता है, और वही भार लगते हैं जो खोजें › किसी काम के लिए शुभ दिन में: सूर्योदय के समय चंद्रमा का नक्षत्र (अनुकूल नक्षत्र 3 जोड़ते हैं), तिथि (अनुकूल तिथियाँ 2 जोड़ती हैं; रिक्ता तिथियाँ 3 घटाती हैं, अमावस्या 4), वार, पंचांग के शुभ योग (सिद्ध, अमृत सिद्धि, सर्वार्थ सिद्धि, रवि योग) और सावधानियाँ (दग्ध, विष, मृत्यु, यमघंट, गंडमूल, भद्रा, पंचक आदि), ग्रहण, अधिक मास, और जन्म कुंडली होने पर आपका ताराबल (शुभ तारा 2 जोड़ती हैं, बाकी 3 घटाती हैं) और जन्म चंद्र से चंद्रमा की स्थिति (चंद्राष्टम 4 घटाता है)। 5 या उससे अधिक अंक वाला दिन शुभ है, −2 या उससे कम वाला दिन संभलकर चलने का, और बाकी सामान्य; जिन महीनों की जाँच की गई, उनमें इससे लगभग एक-चौथाई दिन हर ओर चिह्नित हुए, और सख़्त कामों के लिए इससे ज़्यादा। कोई काम चुनने पर उस काम के अपने नक्षत्र, तिथियाँ और वार इस्तेमाल होते हैं।"
+      ],
+      "hora": [
+        "होरा",
+        "ग्रहों के घंटे: सूर्योदय से सूर्यास्त तक बारह और सूर्यास्त से अगले सूर्योदय तक बारह, इसलिए इनकी लंबाई मौसम के साथ बदलती है। पहली होरा वार के स्वामी की होती है और फिर क्रम चलता है: सूर्य, शुक्र, बुध, चंद्र, शनि, गुरु, मंगल।"
+      ],
+      "lagna": [
+        "लग्न",
+        "किसी स्थान और क्षण पर पूर्वी क्षितिज पर उदित हो रहा निरयण अंश। यह दिन में एक बार पूरे राशिचक्र का चक्कर लगाता है, इसलिए इसके लिए आपके निर्देशांक और घड़ी का समय चाहिए।"
+      ],
+      "tarabala": [
+        "ताराबल और चंद्रबल",
+        "ताराबल में गोचर चंद्रमा के नक्षत्र को आपके जन्म नक्षत्र से नौ के चक्र में गिना जाता है: जन्म, सम्पत, विपत, क्षेम, प्रत्यरि, साधक, वध, मित्र, अति मित्र; सम्पत, क्षेम, साधक, मित्र और अति मित्र अनुकूल माने जाते हैं। चंद्रबल आपकी जन्म राशि से गोचर चंद्रमा का भाव है; 1, 3, 6, 7, 10 और 11 अनुकूल हैं, 4, 8 और 12 प्रतिकूल।"
+      ],
+      "sadesati": [
+        "साढ़ेसाती (एलिनाटि शनि), अर्धाष्टम, अष्टम",
+        "जन्म चंद्र से 12वें, 1ले और 2रे भाव में शनि का गोचर, कुल मिलाकर लगभग साढ़े सात वर्ष। 4थे भाव का गोचर अर्धाष्टम शनि है और 8वें का अष्टम शनि। शनि वक्री होता है, इसलिए कोई चरण शुरू होकर रुक सकता है और फिर दोबारा चल सकता है।"
+      ],
+      "dasha": [
+        "विंशोत्तरी दशा",
+        "नौ ग्रह-दशाओं का 120 वर्ष का चक्र: केतु 7, शुक्र 20, सूर्य 6, चंद्र 10, मंगल 7, राहु 18, गुरु 16, शनि 19, बुध 17 वर्ष। यह जन्म नक्षत्र के स्वामी से शुरू होता है, और पहली दशा उतनी छोटी हो जाती है जितना चंद्रमा जन्म के समय उस नक्षत्र में आगे बढ़ चुका था। हर महादशा (MD) इसी अनुपात में अंतर्दशाओं (AD) में बँटती है, और हर अंतर्दशा प्रत्यंतर दशाओं (PD) में।"
+      ],
+      "ashtakavarga": [
+        "अष्टकवर्ग बिंदु",
+        "पराशर से आई एक अंक प्रणाली। सात ग्रहों में से हर एक के लिए आठ योगदाता (सात ग्रह और जन्म कुंडली का लग्न) अपनी-अपनी स्थिति से कुछ निश्चित भावों को अनुकूल चिह्नित करते हैं। किसी राशि में किसी ग्रह के बिंदु (0 से 8) वहाँ उसका भिन्नाष्टकवर्ग हैं; सातों ग्रहों का कुल योग सर्वाष्टकवर्ग (SAV) है, बारह राशियों में 337 बिंदु, इसलिए प्रति राशि 28 औसत है।"
+      ],
+      "gochara": [
+        "चंद्र से गोचर फल (गोचर, वेध, मूर्ति, कक्ष्या)",
+        "जन्म चंद्र से गिने गए गोचर फल (बृहत् संहिता): सूर्य 3रे, 6ठे, 10वें और 11वें भाव में अनुकूल है; चंद्र 1, 3, 6, 7, 10, 11 में; मंगल और शनि 3, 6, 11 में; बुध 2, 4, 6, 8, 10, 11 में; गुरु 2, 5, 7, 9, 11 में; शुक्र 1, 2, 3, 4, 5, 8, 9, 11, 12 में। राहु और केतु को 3, 6, 11 में अनुकूल माना गया है (ग्रंथ केवल सात ग्रहों के नाम देता है)। हर अनुकूल भाव का एक जोड़ीदार वेध भाव होता है; वहाँ बैठा ग्रह फल में बाधा डालता है। केवल सात ग्रह ही बाधा डालते हैं, और सूर्य व शनि एक-दूसरे को बाधा नहीं देते, न ही चंद्र और बुध। मेरा गोचर दिखाए गए क्षण पर बाधा को आँकता है; कुंडली का गोचर भाग किसी राशि में हर ठहराव को आँकता है, उस बाधा को गिनते हुए जो उस ठहराव के कम से कम आधे समय तक बनी रहे, और बताता है कि क्षण वाला आकलन कहाँ अलग है। मूर्ति निर्णय किसी धीमे ग्रह के राशि प्रवेश को इस आधार पर श्रेणी देता है कि उस क्षण चंद्रमा जन्म चंद्र से कहाँ था: 1, 6, 11 स्वर्ण (सोना); 2, 5, 9 रजत (चाँदी); 3, 7, 10 ताम्र (ताँबा); 4, 8, 12 लौह (लोहा)। चंद्राष्टम का अर्थ है गोचर चंद्रमा का जन्म चंद्र से 8वीं राशि में होना। कक्ष्या हर राशि को 3°45′ के आठ भागों में बाँटती है, जिनके स्वामी शनि, गुरु, मंगल, सूर्य, शुक्र, बुध, चंद्र और लग्न हैं; गोचर तब बल पाता है जब कक्ष्या स्वामी ने वहाँ अष्टकवर्ग बिंदु दिया हो।"
+      ],
+      "varga": [
+        "वर्ग कुंडलियाँ और वक्री छाया",
+        "हर राशि के पराशर द्वारा बताए गए उप-विभाग: D2 होरा (आधे भाग, सूर्य और चंद्र के), D3 द्रेष्काण (तिहाई), D4 चतुर्थांश, D7 सप्तांश, D9 नवांश (नौवें भाग), D10 दशमांश, D12 द्वादशांश, D16 षोडशांश, D20 विंशांश, D24 चतुर्विंशांश, D27 भांश, D30 त्रिंशांश (असमान भाग, जिनके स्वामी मंगल, शनि, गुरु, बुध, शुक्र हैं) और D60 षष्ट्यंश। D1 और किसी वर्ग में एक ही राशि में बैठा ग्रह उस वर्ग में वर्गोत्तम है। दस दशवर्ग कुंडलियों में स्वराशि, मूलत्रिकोण या उच्च स्थितियों को गिनने से अंश श्रेणियाँ मिलती हैं: पारिजात (2), उत्तम (3), गोपुर (4), सिंहासन (5), पारावत (6), देवलोक (7), ब्रह्मलोक (8) और इससे आगे। वक्री चक्र दो स्तंभन बिंदुओं के बीच घिरा होता है; छाया क्षेत्र अंशों का वह हिस्सा है जिसे ग्रह तीन बार पार करता है।"
+      ],
+      "grahana": [
+        "ग्रहण",
+        "सूर्य ग्रहण अमावस्या को और चंद्र ग्रहण पूर्णिमा को तब होते हैं जब सूर्य और चंद्र राहु या केतु के पास हों। हर ग्रहण के साथ परम ग्रहण का क्षण और वह निरयण अंश दिया जाता है जिस पर वह पड़ता है; स्थान तय होने पर यह पेज यह भी निकालता है कि वहाँ से ग्रहण दिखेगा या नहीं — सूर्य ग्रहण के लिए स्थानीय पहला और अंतिम स्पर्श, परम ग्रहण और सूर्य का कितना भाग ढका होगा (बेसेलियन (Besselian) तत्वों से, जैसे ग्रहण पंचांग करते हैं), चंद्र ग्रहण के लिए कौन-से चरण चंद्रमा के क्षितिज के ऊपर रहते हुए पड़ते हैं और क्या चंद्रमा ग्रहण के दौरान उदय या अस्त होता है। अनुष्ठान दृश्यता के अनुसार चलते हैं: सूतक (ग्रहण काल) केवल वहीं माना जाता है जहाँ ग्रहण दिख सके — सूर्य ग्रहण शुरू होने से चार प्रहर (बारह घंटे) पहले से और चंद्र ग्रहण से तीन प्रहर (नौ घंटे) पहले से, प्रच्छाया के पहले स्पर्श तक गिनकर; उपच्छाया चंद्र ग्रहण में कोई सूतक नहीं होता।"
+      ],
+      "varshaphal": [
+        "वर्ष कुंडली (वर्षफल, ताजिक)",
+        "ताजिक पद्धति की वार्षिक कुंडली: हर वर्ष उस क्षण की कुंडली जब सूर्य अपने जन्म के निरयण अंश पर लौटता है (वर्ष प्रवेश), जो जन्म स्थान या निवास स्थान के लिए बनाई जाती है। मुंथा जन्म लग्न है जो हर साल एक राशि आगे बढ़ता है — वर्ष लग्न से इसका भाव साल का स्वर तय करता है (1ला, 2रा, 3रा, 5वाँ, 9वाँ, 10वाँ, 11वाँ शुभ; 4था, 6ठा, 7वाँ, 8वाँ, 12वाँ कठिन)। पाँच पदाधिकारी वर्ष के स्वामी होने का दावा करते हैं: मुंथा का स्वामी, जन्म लग्न का स्वामी और वर्ष लग्न का स्वामी, त्रिराशि स्वामी (अग्नि राशियाँ दिन में सूर्य और रात में गुरु; पृथ्वी शुक्र/चंद्र; वायु शनि/बुध; जल मंगल), और दिन की कुंडली में सूर्य की राशि का स्वामी या रात की कुंडली में चंद्र की राशि का। इनमें से जो ताजिक रीति से वर्ष लग्न पर दृष्टि डाले (3रे, 5वें, 9वें, 11वें पर मित्र दृष्टि; 1ले, 4थे, 7वें, 10वें पर शत्रु दृष्टि; 2रे, 6ठे, 8वें, 12वें पर कोई दृष्टि नहीं) और जिसका पंचवर्गीय बल (राशि, उच्च, हद्दा, द्रेष्काण और नवांश, अधिकतम 20 रूप) सबसे अधिक हो, वह वर्षेश बनता है; चंद्र को बहुत कोमल मानकर छोड़ दिया जाता है, जब तक वह बहुत बलवान न हो। सहम तीन स्थितियों से बने संवेदनशील बिंदु हैं (पुण्य = चंद्र − सूर्य + लग्न दिन में, रात में उल्टा; जब लग्न उन दोनों के बीच न हो तो एक राशि जोड़ी जाती है), और मुद्दा दशा विंशोत्तरी क्रम को पूरे वर्ष में चलाती है, जो जन्म नक्षत्र में पूरे हुए वर्ष जोड़ने पर मिलने वाले नक्षत्र से शुरू होती है।"
+      ],
+      "yogini": [
+        "योगिनी दशा",
+        "आठ दशाओं का 36 वर्ष का चक्र, जिनके नाम योगिनियों पर हैं: मंगला (चंद्र, 1 वर्ष), पिंगला (सूर्य, 2), धान्या (गुरु, 3), भ्रामरी (मंगल, 4), भद्रिका (बुध, 5), उल्का (शनि, 6), सिद्धा (शुक्र, 7) और संकटा (राहु, 8)। पहली दशा जन्म नक्षत्र से आती है: उसकी संख्या में तीन जोड़ें, आठ से भाग दें, और शेषफल योगिनी का नाम बताता है; जन्म के समय शेष दशा नक्षत्र में चंद्रमा की प्रगति के अनुसार निकलती है। धान्या, भद्रिका, सिद्धा और मंगला सहज, पिंगला और भ्रामरी मिश्रित, उल्का और संकटा कठिन मानी जाती हैं। उत्तर भारत में विंशोत्तरी की पुष्टि के लिए इसका व्यापक प्रयोग होता है।"
+      ],
+      "chara": [
+        "चर दशा (जैमिनी) और कारक",
+        "जैमिनी की राशि-आधारित दशाएँ, के. एन. राव (K. N. Rao) की गणना के अनुसार: जब लग्न मेष, वृषभ, मिथुन, तुला, वृश्चिक या धनु हो तो दशा लग्न राशि से राशिचक्र में आगे की ओर चलती है, और बाकी छह के लिए पीछे की ओर। किसी राशि के वर्ष उस राशि से उसके स्वामी वाली राशि तक की गिनती (इसी नियम से आगे या पीछे) में से एक घटाकर मिलते हैं; यदि स्वामी उसी राशि में हो तो बारह; स्वामी उच्च हो तो एक अधिक, नीच हो तो एक कम। वृश्चिक (मंगल और केतु) और कुंभ (शनि और राहु) अपने दोनों स्वामियों में से बलवान को लेते हैं, या उसे जो राशि से बाहर हो। अंतर्दशाएँ दशा राशि की अगली राशि से शुरू होकर स्वयं दशा राशि पर समाप्त होती हैं। चर कारक सात ग्रहों को उनकी राशियों के भीतर अंशों के अनुसार क्रम देते हैं: आत्मकारक (स्वयं), अमात्यकारक (करियर), भ्रातृकारक, मातृकारक, पुत्रकारक, ज्ञातिकारक और दाराकारक (जीवनसाथी)।"
+      ],
+      "sudarshana": [
+        "सुदर्शन चक्र",
+        "बारह भावों के तीन चक्र, एक के भीतर एक बने हुए — लग्न से, चंद्र से और सूर्य से — जिन्हें साथ मिलाकर पढ़ा जाता है: कोई भाव तब बलवान है जब वह तीनों से अच्छी स्थिति में हो। इसकी दशा जीवन के हर वर्ष को एक भाव देती है, पहले वर्ष को पहला भाव, तेरहवें वर्ष को फिर पहला, और वर्ष को बारह महीनों में बाँटती है जो हर बार एक भाव आगे बढ़ते हैं, ताकि एक ही भाव तीनों चक्रों पर एक साथ प्रकाशित हो। यह पेज हर चक्र पर चालू वर्ष और महीने का भाव चिह्नित करता है, साथ में वहाँ बैठे जन्म के ग्रह और अभी उन पर गोचर कर रहे ग्रह भी।"
+      ],
+      "bhava": [
+        "भाव चलित (भाव मध्य)",
+        "राशि कुंडली भावों को राशि-दर-राशि गिनती है; भाव कुंडली उन्हें वास्तविक लग्न और मध्याकाश (दशम) के अंशों से मापती है। श्रीपति (Sripati) पद्धति, जिसे पोर्फिरी (Porphyry) भी कहते हैं, लग्न, पाताल, सप्तम बिंदु और मध्याकाश के बीच के चापों को तीन-तीन भागों में बाँटकर भाव मध्य तय करती है, और हर भाव अपने मध्य से पहले के मध्यबिंदु से लेकर उसके बाद के मध्यबिंदु तक चलता है (संधियाँ)। KP पद्धति में प्रयुक्त प्लेसिडस (Placidus) इसके बजाय दैनिक अर्ध-चापों को समय के हिसाब से बाँटता है। किसी सीमा के पास का ग्रह अपनी राशि स्थिति से अलग भाव में पड़ सकता है — यही वह \"खिसकाव\" है जिसे पकड़ने के लिए चलित कुंडली बनी है। समान भाव पद्धति बस लग्न के अंश से 30° के भाव लेती है।"
+      ],
+      "shadbala": [
+        "षड्बल (छह प्रकार का बल)",
+        "पराशर द्वारा बताया गया सात ग्रहों का छह प्रकार का बल, षष्ट्यंशों में (एक रूप में 60)। स्थान बल: उच्च बल, सप्तवर्ग में राशिगत स्थिति, सम/विषम राशि, केंद्र स्थिति और द्रेष्काण। दिग् बल: निर्बल बिंदु से दूरी — सूर्य और मंगल 10वें भाव मध्य पर सबसे बलवान, चंद्र और शुक्र 4थे पर, बुध और गुरु लग्न पर, शनि 7वें पर। काल बल: दिन/रात का बल, पक्ष (चंद्र कला), त्रिभाग (दिन या रात का तिहाई), वर्ष, मास, वार और होरा के स्वामी, और क्रांति से अयन बल। चेष्टा बल: मध्यम और स्पष्ट स्थितियों से निकला गति बल। नैसर्गिक बल: स्थिर प्राकृतिक क्रम सूर्य, चंद्र, शुक्र, गुरु, बुध, मंगल, शनि। दृक् बल: प्राप्त दृष्टियाँ, शुभ दृष्टि जोड़ती है और पाप दृष्टि घटाती है। हर ग्रह का एक न्यूनतम है जिस तक उसे पहुँचना चाहिए (सूर्य 6.5 रूप, चंद्र 6, मंगल 5, बुध 7, गुरु 6.5, शुक्र 5.5, शनि 5); इष्ट और कष्ट फल उच्च बल और चेष्टा बल से आँकते हैं कि ग्रह कितना शुभ और अशुभ कर सकता है।"
+      ],
+      "pakshi": [
+        "पंच पक्षी (पाँच पक्षी)",
+        "तमिल परंपरा की पाँच-पक्षी समय-पद्धति: जन्म नक्षत्र और पक्ष के अनुसार हर व्यक्ति गिद्ध, उल्लू, कौआ, मुर्गा या मोर होता है (शुक्ल और कृष्ण पक्ष में यह बँटवारा उलट जाता है), और हर दिन और रात में पाँचों पक्षी बारी-बारी से शासन, भोजन, गमन, शयन और क्षीणता की अवस्था से गुज़रते हैं। दिन और रात दोनों को पाँच-पाँच यामों में बाँटा जाता है, और हर याम को असमान लंबाई के पाँच भागों में, जिनकी क्रियाएँ वार और पक्ष के साथ बदलती रहती हैं। आपका अपना पक्षी जब शासन या भोजन में हो, वह समय नए काम शुरू करने के लिए सबसे अच्छा माना जाता है; उसका क्षीणता वाला भाग टाला जाता है; उसी समय सत्ता में रहने वाले पक्षी निश्चित तालिकाओं के अनुसार आपके मित्र या शत्रु होते हैं।"
+      ],
+      "gowri": [
+        "गौरी पंचांगम",
+        "तमिल परंपरा की दैनिक मुहूर्त तालिका: सूर्योदय से दिन के आठ भाग और सूर्यास्त से रात के आठ भाग, हर भाग का नाम उसके गुण पर — उदयम (उदय), अमिर्तम (अमृत, सबसे श्रेष्ठ), लाबम (लाभ), धनम (धन), सुगम (सुख) शुभ हैं; रोगम (रोग), सूरम (चोरी, हानि) और विषम (विष) टाले जाते हैं। आठों नामों का क्रम हर वार के लिए निश्चित है, दिन और रात के लिए अलग-अलग।"
+      ],
+      "alerts": [
+        "अलर्ट और रिमाइंडर",
+        "इस पेज के पीछे चलने वाली गणनाओं से बनी एक निजी घटना-सूची: चंद्राष्टम की अवधियाँ, आपके जन्म नक्षत्र में चंद्र, धीमे ग्रहों का राशि प्रवेश, ग्रहों का स्तंभन (ठहराव), आपके जन्म-अंशों पर सटीक स्पर्श, ग्रहण (चाहें तो केवल वे जो आपके स्थान से दिखें), नई दशाओं का आरंभ, साढ़ेसाती के चरण बदलना, त्योहार और आपके नक्षत्र व तिथि वाले दिन। हर नियम को चालू या बंद करें और तय करें कि कितना आगे तक देखना है। एक-फ़ाइल वाला पेज अपने-आप फ़ोन पर घंटी नहीं बजा सकता, इसलिए यह सूची एक कैलेंडर फ़ाइल के रूप में एक्सपोर्ट होती है जिसमें हर घटना के साथ रिमाइंडर जुड़ा होता है; इसे एक बार इम्पोर्ट कर लें, फिर अलर्ट देने का काम आपका कैलेंडर करेगा। जब तक पेज किसी ऐसे ब्राउज़र में खुला है जो इसकी अनुमति देता है, यही अलर्ट नोटिफ़िकेशन के रूप में भी दिखाए जा सकते हैं।"
+      ],
+      "notes": [
+        "ज्योतिषी की टिप्पणियाँ (गोचर कैसे परखा जाता है)",
+        "ज्योतिष किसी क्षण को परतों में पढ़ता है, और ये टिप्पणियाँ उसी क्रम में चलती हैं। पहले विंशोत्तरी दशा: उसके स्वामी का जन्म-कुंडली में भाव और जिन भावों का वह स्वामी है, वे बताते हैं कि कौन-से विषय सक्रिय हैं, और अंतर्दशा स्वामी का उससे संबंध (6/8 या 2/12 का संबंध असामंजस्यपूर्ण, 1/5/9 या 3/11 सहज) उस अवधि का रंग तय करता है। फिर धीमे ग्रहों का गोचर: गोचर फल के लिए गुरु और शनि को जन्म चंद्र से गिना जाता है, और जिन भावों में वे बैठते हैं और जिन पर दृष्टि डालते हैं उनके लिए लग्न से; कोई गोचर तब सबसे तीखा होता है जब उसे अष्टकवर्ग का समर्थन भी हो और वह किसी जन्म-बिंदु से एक अंश के भीतर हो। दोहरा गोचर — ऐसा भाव जिसमें गुरु और शनि दोनों बैठे हों या दोनों की दृष्टि हो — वह समय-संकेत है जिसे अधिकांश ज्योतिषी किसी घटना की भविष्यवाणी से पहले ज़रूरी मानते हैं, बशर्ते दशा स्वामियों ने उसका वादा किया हो। दिन का स्वभाव चंद्र ताराबल और चंद्रबल के ज़रिए देता है, और जन्म-अंशों के पास पड़ने वाले ग्रहण अपने आसपास के महीनों को चिह्नित करते हैं।"
+      ],
+      "houses": [
+        "भाव और दोहरा गोचर",
+        "बारह भाव लग्न से गिने जाते हैं (या, दूसरे संदर्भ के रूप में, चंद्र से)। 1 स्वयं और शरीर, 2 धन और वाणी, 3 भाई-बहन और पराक्रम, 4 घर और माता, 5 संतान और बुद्धि, 6 ऋण और रोग, 7 जीवनसाथी और साझेदारी, 8 गुप्त बातें, अचानक परिवर्तन और विरासत, 9 भाग्य और पिता, 10 करियर और प्रतिष्ठा, 11 लाभ, 12 हानि और मोक्ष। गोचर में कोई भाव तब सक्रिय होता है जब कोई ग्रह उसमें बैठा हो, जब उसका स्वामी अच्छी स्थिति में हो, या जब कोई ग्रह राशि दृष्टि से उसे देखे (हर ग्रह अपने से 7वें को देखता है; मंगल 4थे और 8वें को भी, गुरु 5वें और 9वें को, शनि 3रे और 10वें को)। गुरु और शनि का एक साथ एक ही भाव को छूना — स्थिति से या दृष्टि से — दोहरा गोचर कहलाता है।"
+      ],
+      "lords": [
+        "दशा स्वामी (दशानाथ)",
+        "चल रही विंशोत्तरी दशा का स्वामी जन्म-कुंडली में जिस भाव में बैठा है उसके विषय, और लग्न से जिन भावों का वह स्वामी है उनके विषय देता है; इन पर उसकी राशिगत स्थिति, उसके नक्षत्र स्वामी और संबंधित समय पर उसके गोचर का रंग चढ़ता है। राहु और केतु किसी राशि के स्वामी नहीं हैं, इसलिए वे जिस राशि में बैठे हैं उसके स्वामी के ज़रिए और अपने साथ युति वाले किसी भी ग्रह के ज़रिए फल देते हैं। जब अंतर्दशा स्वामी महादशा स्वामी से 6ठे या 8वें में हो, तो वह अंतर्दशा आम तौर पर तनावपूर्ण मानी जाती है।"
+      ],
+      "specials": [
+        "विशेष दिन: त्योहार, व्रत और उनकी तिथियाँ कैसे तय होती हैं",
+        "वार्षिक त्योहार अमांत चांद्र मास (जिसका नाम उसके भीतर पड़ने वाली संक्रांति के अनुसार होता है) और तिथि से तय होते हैं, और तिथि उसी क्षण की ली जाती है जो परंपरा माँगती है: अधिकांश के लिए सूर्योदय, विनायक चविथि, राम नवमी और अक्षय तृतीया के लिए मध्याह्न, विजयादशमी और महालय अमावस्या के लिए अपराह्न, दीपावली, धनतेरस, कार्तिक पूर्णिमा और प्रदोष के लिए संध्या, और महाशिवरात्रि व कृष्ण जन्माष्टमी के लिए मध्यरात्रि। जो तिथि एक सूर्योदय के बाद शुरू होकर अगले सूर्योदय से पहले समाप्त हो जाए, उसे भी उसका दिन मिलता है। वार का संयोग दिन का महत्व बढ़ा देता है: सोमवार की अमावस्या सोमवती है, शनिवार की शनि अमावस्या; शनिवार को संध्या के समय त्रयोदशी शनि प्रदोष है; बुधवार की अष्टमी बुध अष्टमी, रविवार की सप्तमी भानु सप्तमी, मंगलवार की चतुर्थी अंगारक चतुर्थी। जिस त्योहार का नामित नक्षत्र भी उसी दिन पड़े (जन्माष्टमी या अक्षय तृतीया पर रोहिणी, राम नवमी पर पुनर्वसु, विजयादशमी पर श्रवण), उसे उसका सबसे प्रबल रूप माना जाता है। अधिक (अतिरिक्त) मास में वार्षिक त्योहार निज मास की प्रतीक्षा करते हैं। आपका अपना नक्षत्र-जन्मदिन वह दिन है जब आपके जन्म मास में चंद्र आपके जन्म नक्षत्र में हो; जब जन्म तिथि भी उसी दिन पड़े तो यह संयोग विशेष मूल्यवान माना जाता है।"
+      ],
+      "dayyoga": [
+        "दिन के योग और सावधानियाँ (सिद्ध, अमृत, त्रिपुष्कर, दग्ध, पंचक…)",
+        "वार, तिथि और चंद्र नक्षत्र के वे संयोग जिन्हें मुहूर्त ग्रंथ विशेष रूप से गिनाते हैं। शुभ: अमृत सिद्धि और सर्वार्थ सिद्धि (वार + नक्षत्र), गुरु पुष्य और रवि पुष्य (गुरुवार या रविवार और चंद्र पुष्य में), सिद्ध योग (शुक्रवार को नंदा तिथियाँ, बुधवार को भद्रा, मंगलवार को जया, शनिवार को रिक्ता, गुरुवार को पूर्णा), रवि योग (चंद्र का नक्षत्र सूर्य के नक्षत्र से 4था, 6ठा, 9वाँ, 10वाँ, 13वाँ या 20वाँ), और पुष्कर योग — रविवार, मंगलवार या शनिवार को भद्रा तिथि और चंद्र कृत्तिका, पुनर्वसु, उत्तरा फाल्गुनी, विशाखा, उत्तराषाढ़ा या पूर्वा भाद्रपद में (त्रिपुष्कर, फल तीन बार दोहराता है) या मृगशिरा, चित्रा या धनिष्ठा में (द्विपुष्कर, दो बार)। सावधानियाँ: दग्ध तिथि (रवि 12, सोम 11, मंगल 5, बुध 3, गुरु 6, शुक्र 8, शनि 9), हुताशन और विष योग (वार–तिथि के अन्य जोड़े), क्रकच (वार की संख्या और तिथि का जोड़ 13), मृत्यु और यमघंट योग (वार–नक्षत्र के जोड़े; मृत्यु योग वह संयोग है जिसे परंपरा अशुभ मानती है, यह कोई भविष्यवाणी नहीं), गंडमूल (चंद्र अश्विनी, आश्लेषा, मघा, ज्येष्ठा, मूल या रेवती में), पंचक (चंद्र कुंभ या मीन में, धनिष्ठा के उत्तरार्ध से रेवती के अंत तक), व्यतीपात और वैधृति योग, और भद्रा (विष्टि करण)। तिथि वही ली जाती है जो सूर्योदय के समय हो।"
+      ],
+      "moudhyam": [
+        "अस्त काल (मौढ्यम) और ग्रहों का मिलन",
+        "सूर्य के बहुत निकट आया ग्रह अस्त होता है — तेलुगु पंचांग में इसे मौढ्यम कहते हैं: बुध 14° के भीतर (वक्री होने पर 12°), शुक्र 10° (8°), मंगल 17°, गुरु 11°, शनि 15°। गुरु मौढ्यम और शुक्र मौढ्यम वे अवधियाँ हैं जिनमें विवाह या गृह प्रवेश का कोई मुहूर्त तय नहीं किया जाता, इसलिए पंचांग इनका आरंभ और अंत छापते हैं। ग्रहों का मिलन वह सटीक क्षण है जब दो ग्रह एक ही अंश पर हों (युति) या किसी निश्चित कोण पर खड़े हों; हर बीस वर्ष में होने वाली गुरु और शनि की महायुति, गुरु के साथ राहु (गुरु चांडाल) और शनि के साथ मंगल — इन पर ज्योतिषी विशेष नज़र रखते हैं।"
+      ],
+      "latta": [
+        "लत्ता (गोचर ग्रह की लात)",
+        "किसी नक्षत्र पर गोचर ग्रह की लात: सूर्य जिस नक्षत्र में है उससे आगे के 12वें नक्षत्र पर प्रहार करता है, मंगल 3रे पर, गुरु 6ठे पर और शनि 8वें पर; चंद्र पीछे की ओर गिने गए 22वें नक्षत्र पर प्रहार करता है, बुध 7वें पर, शुक्र 5वें पर और राहु 9वें पर। जब प्रहार वाला नक्षत्र किसी व्यक्ति का जन्म नक्षत्र हो, तो वह दिन नए काम शुरू करने के लिए टाला जाता है, और गोचर को अधिक कठोर माना जाता है।"
+      ],
+      "sbc": [
+        "सर्वतोभद्र चक्र (आपके बिंदुओं पर वेध)",
+        "नरपति जयाचार्य का सर्वतोभद्र (चारों ओर वाला) चक्र, ज्योतिष का शास्त्रीय गोचर उपकरण। 9×9 का ग्रिड: किनारे पर 28 नक्षत्र (अभिजित सहित), पूर्व भुजा के ऊपर कृत्तिका और वहाँ से घड़ी की दिशा में; विकर्णों पर सोलह स्वर, उत्तर-पूर्व से घड़ी की दिशा में बाँटे गए; दूसरे घेरे पर अवकहड़ा पद्धति के बीस नाम-व्यंजन; तीसरे घेरे पर बारह राशियाँ, पूर्व भुजा के ऊपर वृषभ; और केंद्र में नंदा, भद्रा, जया, रिक्ता और पूर्णा तिथि-समूह, उनके स्वभाव वाले वारों के साथ। किनारे के किसी नक्षत्र में बैठा ग्रह अपने सामने ग्रिड के आर-पार सीधी रेखा पर और दोनों विकर्णों पर पड़ने वाले हर खाने को बेधता (वेध) है। गुरु, शुक्र, अपीड़ित बुध या शुक्ल पक्ष के चंद्र का वेध उस खाने को सहारा देता है; सूर्य, मंगल, शनि, राहु, केतु या कृष्ण पक्ष के चंद्र का वेध हानि करता है। किसी व्यक्ति के लिए महत्वपूर्ण खाने हैं: जन्म नक्षत्र, चंद्र राशि और लग्न, जन्म तिथि का समूह, जन्म का वार और नाम का पहला अक्षर; इन पर एक साथ कई पाप वेध कठिन समय दिखाते हैं, और परंपरा इन्हें झगड़े से लेकर हानि और फिर संकट तक श्रेणियों में बाँटती है। कुछ परंपराएँ तीनों रेखाओं को गति के अनुसार महत्व देती हैं — औसत गति वाला ग्रह सामने की रेखा से, तेज़ ग्रह बाईं ओर, वक्री ग्रह दाईं ओर — यहाँ चक्र तीनों दिखाता है।"
+      ],
+      "kota": [
+        "कोट चक्र (किला)",
+        "किले वाला चक्र, जिसका उपयोग संकट, रोग, पराजय और इनके विपरीत फलों का समय जानने के लिए होता है। 28 नक्षत्र जन्म नक्षत्र से गिने जाते हैं और चार संकेंद्रित दीवारों पर रखे जाते हैं: बाह्य यानी बाहरी दीवार, प्राकार यानी परकोटा, मध्य यानी भीतरी आँगन और स्तंभ यानी खंभा। सात नक्षत्रों का हर चौथाई भाग एक कोने के साथ भीतर की ओर चलता है (1ला नक्षत्र बाहरी कोने पर, 4था स्तंभ पर) — यह प्रवेश मार्ग है — और फिर एक भुजा के साथ बाहर लौटता है — यह निकास मार्ग है। किले के भीतर, या किसी प्रवेश मार्ग पर भीतर की ओर बढ़ते पाप ग्रह (सूर्य, मंगल, शनि, राहु, केतु) घेराबंदी करने वाले हैं; भीतर बैठे शुभ ग्रह रक्षक हैं। कोट स्वामी, यानी चंद्र राशि का स्वामी, और कोट पाल, यानी जन्म नक्षत्र के नवांश का स्वामी, सेनापति और पहरेदार हैं: ये भीतर हों और शुभ ग्रह दीवारों पर, तो किला टिका रहता है; ये बाहर हों और पाप ग्रह भीतर, तो किला गिर जाता है। मार्गी ग्रह प्रवेश मार्ग पर भीतर की ओर और निकास मार्ग पर बाहर की ओर चलते हैं; वक्री ग्रह और राहु-केतु उलटी दिशा में।"
+      ],
+      "skychart": [
+        "आकाश की कुंडली (इस क्षण की प्रश्न कुंडली)",
+        "स्वयं इस क्षण की कुंडली: नौ ग्रह जैसे अभी स्थित हैं, और आपके स्थान पर उदित हो रही राशि लग्न के रूप में। प्रश्न पूछे जाने के क्षण के लिए बनाई जाए तो यह प्रश्न कुंडली है; किसी घटना के लिए बनाई जाए तो मेदिनी (मुंडेन) कुंडली। स्थान के बिना उदित राशि ज्ञात नहीं होती, इसलिए दक्षिण और पूर्व शैली केवल राशियाँ दिखाती हैं और उत्तर शैली भाव चंद्र से गिनती है।"
+      ],
+      "choghadiya": [
+        "चौघड़िया और लग्न तालिका",
+        "चौघड़िया दिन के उजाले को आठ बराबर भागों में और रात को और आठ भागों में बाँटता है, हर भाग किसी ग्रह के अधीन और अपने स्वभाव के अनुसार नामित: अमृत (चंद्र), शुभ (गुरु), लाभ (बुध) और चर (शुक्र) अच्छे हैं; उद्वेग (सूर्य), रोग (मंगल) और काल (शनि) टाले जाते हैं। दिन का पहला भाग वार के ग्रह का होता है और क्रम होरा क्रम के अनुसार चलता है; रात का पहला भाग उस वार से पाँचवें वार के ग्रह का होता है। यह गुजरात, राजस्थान और उत्तर भारत के बड़े हिस्से की रोज़मर्रा की मुहूर्त पद्धति है; दक्षिण में राहु काल, यमगंड और गुलिक काल को प्राथमिकता दी जाती है। लग्न तालिका बताती है कि आपके स्थान पर दिन भर में हर राशि किस समय उदित होती है।"
+      ],
+      "muhurta": [
+        "किसी काम के लिए शुभ दिन (मुहूर्त)",
+        "मुहूर्त ग्रंथों के नियमों पर आधारित, दिन चुनने की पहली छलनी: हर काम के अपने अनुकूल नक्षत्र, तिथियाँ और वार होते हैं (उदाहरण के लिए, विवाह रोहिणी, मृगशिरा, मघा, उत्तरा फाल्गुनी, हस्त, स्वाति, अनुराधा, मूल, उत्तराषाढ़ा, उत्तरा भाद्रपद या रेवती में); रिक्ता तिथियाँ, अमावस्या, दग्ध तिथियाँ और वार–नक्षत्र दोष दिन के विरुद्ध गिने जाते हैं; शुभ दिन-योग उसके पक्ष में गिने जाते हैं; और जन्म कुंडली सहेजी हो तो व्यक्ति का ताराबल और चंद्रबल भी तौला जाता है। जब गुरु या शुक्र अस्त हो, और अधिक मास में भी, विवाह और गृह प्रवेश रोके जाते हैं। स्कोर दिनों को बारीकी से देखने के लिए क्रम देता है — सटीक समय, लग्न और परिवार के अपने रीति-रिवाज ही अंतिम निर्णय करते हैं।"
+      ],
+      "yogakaraka": [
+        "कार्यात्मक शुभ और पाप ग्रह (योगकारक)",
+        "पराशर हर लग्न के लिए ग्रहों को उनके स्वामित्व वाले भावों के अनुसार श्रेणी देते हैं (BPHS यानी बृहत् पराशर होरा शास्त्र, अध्याय 34, शर्मा संस्करण): त्रिकोण (5वें और 9वें) के स्वामी शुभ, 3रे, 6ठे और 11वें के स्वामी पाप, केंद्रों के स्वामी तटस्थ, और जो ग्रह एक केंद्र और एक त्रिकोण दोनों का स्वामी हो वह योगकारक है, जो कुंडली को ऊँचा उठाता है। अशुभ भावों का स्वामी नैसर्गिक शुभ ग्रह कार्य में पाप बन जाता है, और शुभ भावों का स्वामी नैसर्गिक पाप ग्रह कार्य में शुभ। कुंडली वाला भाग कुंडली के लग्न के लिए ये भूमिकाएँ सूचीबद्ध करता है; ये हर ग्रह की नैसर्गिक शुभ-पाप स्थिति और उसकी राशिगत स्थिति के ऊपर जुड़ती हैं।"
+      ],
+      "nabhasa": [
+        "योग और नाभस योग",
+        "योग ग्रहों का ऐसा संयोग है जो अपना अलग फल देता है। कुंडली वाला भाग इनकी जाँच करता है: पंच महापुरुष योग (रुचक, भद्र, हंस, मालव्य, शश: कोई ग्रह केंद्र में अपनी या उच्च राशि में), गजकेसरी, चंद्र योग सुनफा, अनफा, दुरुधरा और केमद्रुम, अधि, अमला, बुधादित्य, चंद्र-मंगल, गुरु चांडाल, केंद्र और त्रिकोण के स्वामियों से बने राज योग, धन भावों के स्वामियों से बने धन योग, विपरीत योग हर्ष, सरल और विमल, और नीच भंग। बत्तीस नाभस योग पूरी कुंडली के आकार का वर्णन करते हैं — सभी ग्रह चर, स्थिर या द्विस्वभाव राशियों में (रज्जु, मुसल, नल), केंद्रों में (कमल), लगातार भावों की शृंखला में (यूप, शर, शक्ति, दंड, नौका, कूट, छत्र, चाप, अर्धचंद्र), एकांतर भावों में (चक्र, समुद्र) या किसी निश्चित संख्या की राशियों में फैले हुए (गोल से वल्लकी तक) — और पराशर कहते हैं कि ये किसी दशा की प्रतीक्षा किए बिना पूरे जीवन फल देते हैं।"
+      ],
+      "avastha": [
+        "अवस्थाएँ (ग्रहों की स्थितियाँ)",
+        "पराशर के अवस्था अध्याय में बताई गई ग्रह की अवस्थाएँ। बालादि: राशि के भीतर अंश के अनुसार बाल, कुमार, युवा, वृद्ध या मृत (विषम राशियों में सीधे क्रम में, सम राशियों में उलटे), जो क्रमशः चौथाई, आधा, पूरा, थोड़ा या लगभग कोई फल नहीं देते। जाग्रदादि: अपनी या उच्च राशि में जाग्रत, मित्र या सम राशि में स्वप्न, शत्रु राशि या नीच में सुषुप्त। दीप्तादि: राशिगत स्थिति और संगति के अनुसार तेजस्वी, सहज, प्रसन्न, शांत, उदास, पीड़ित, अस्त, नीच। लज्जितादि: लज्जित (5वें में किसी पात यानी राहु या केतु, सूर्य, शनि या मंगल के साथ), गर्वित (उच्च या मूलत्रिकोण), क्षुधित (शत्रु राशि या शत्रु की संगति), तृषित (जल राशि में, पाप दृष्टि के नीचे), मुदित (मित्र राशि या मित्र की संगति), क्षोभित (सूर्य के साथ, पाप दृष्टि के नीचे)। शयनादि: बारह मुद्राएँ — लेटा हुआ, बैठा हुआ, आँख पर हाथ, चमकता हुआ, जाता हुआ, आता हुआ, सभा में, पहुँचता हुआ, भोजन करता हुआ, नाचने को उत्सुक, प्रसन्न, सोया हुआ — जो एक गणना से निकलती हैं: ग्रह के नक्षत्र की संख्या, उसकी क्रम संख्या और उसके नवांश को गुणा करके, फिर उसमें जन्म नक्षत्र, सूर्योदय से बीती घटियाँ और लग्न राशि जोड़कर।"
+      ],
+      "argala": [
+        "कारक, आरूढ़ पद और अर्गला (जैमिनी)",
+        "पराशर के राशि-आधारित (जैमिनी) उपकरण। चर कारक ग्रहों को राशि के भीतर उनके अंश के अनुसार क्रम देते हैं, राहु को उसकी राशि के अंत से गिना जाता है: आत्मकारक (स्वयं), अमात्यकारक (करियर), भ्रातृकारक, मातृकारक, पितृकारक, पुत्रकारक, ज्ञातिकारक और दारकारक (जीवनसाथी)। कारकांश आत्मकारक की नवांश राशि है, जिसे आत्मा की दिशा के लिए पढ़ा जाता है (अध्याय 35)। आरूढ़ पद हर भाव को उस राशि पर प्रक्षेपित करते हैं जो स्वामी से उतनी ही दूर हो जितना स्वामी भाव से है; यदि पद स्वयं उसी भाव में या उससे 7वें में पड़े तो उसे दस राशि आगे बढ़ा दिया जाता है; आरूढ़ लग्न दिखाता है कि व्यक्ति दुनिया को कैसा दिखता है और उपपद (A12) विवाह को। अर्गला हस्तक्षेप है: किसी भाव या ग्रह से 2रे, 4थे और 11वें में बैठे ग्रह (गौण रूप से 5वें में, और पाप ग्रह 3रे से भी) उस पर प्रभाव डालते हैं, और 12वें, 10वें, 3रे (या 9वें) में बैठे ग्रह उस हस्तक्षेप को रोकते हैं जब उनकी संख्या हस्तक्षेप करने वाले ग्रहों से अधिक हो।"
+      ],
+      "pinda": [
+        "अष्टकवर्ग शोधन और शोध्य पिंड",
+        "अष्टकवर्ग के बिंदु दो शोधनों में परिष्कृत किए जाते हैं (BPHS अध्याय 69–71, शर्मा संस्करण)। त्रिकोण शोधन: राशियों के हर त्रिकोण में, तीनों में साझा बिंदु हटा दिए जाते हैं — यदि तीनों में से किसी में कोई बिंदु न हो तो उस त्रिकोण को वैसा ही छोड़ दिया जाता है, यदि तीनों बराबर हों तो सभी शून्य हो जाते हैं। एकाधिपत्य शोधन: एक ही स्वामी की दो राशियों का (कर्क और सिंह को छूट है) निपटारा ग्रहों की स्थिति से होता है: दोनों खाली — बराबर बिंदु शून्य हो जाते हैं, असमान बिंदु छोटी संख्या के बराबर हो जाते हैं; एक में ग्रह — यदि उसमें बराबर या अधिक बिंदु हों तो खाली राशि शून्य कर दी जाती है, अन्यथा बड़े में से छोटा घटा दिया जाता है; दोनों में ग्रह — कोई बदलाव नहीं। शोधित बिंदुओं को राशि गुणकों (मेष 7, वृषभ 10, मिथुन 8, कर्क 4, सिंह 10, कन्या 5, तुला 7, वृश्चिक 8, धनु 9, मकर 5, कुंभ 11, मीन 12) से गुणा करने पर राशि पिंड मिलता है; सात ग्रह जिन राशियों में बैठे हैं उनके बिंदुओं को सूर्य 5, चंद्र 5, मंगल 8, बुध 5, गुरु 10, शुक्र 7, शनि 5 से गुणा करने पर ग्रह पिंड; इनका योग, शोध्य पिंड, हर ग्रह के गोचर फलों का समय तय करने में प्रयोग होता है।"
+      ],
+      "dosha": [
+        "दोष (मंगल, काल सर्प, ग्रहण और अन्य)",
+        "वे पीड़ाएँ जिनके बारे में लोग सबसे पहले पूछते हैं। मंगल (कुज) दोष: लग्न, चंद्र या शुक्र से 1ले, 2रे, 4थे, 7वें, 8वें या 12वें में मंगल; यह नरम पड़ता है जब मंगल अपनी या उच्च राशि में या गुरु की राशि में हो, जब गुरु उसे देखे या उसके साथ हो, या जब शनि 7वें में हो। काल सर्प: सातों ग्रह राहु–केतु अक्ष के एक ही ओर घिरे हों। ग्रहण दोष: सूर्य या चंद्र किसी पात (राहु या केतु) के साथ एक राशि में; उसी राशि में गुरु का होना इसका सामान्य उपाय माना जाता है। श्रापित: शनि के साथ राहु। अंगारक: मंगल के साथ राहु या केतु। साढ़ेसाती: जन्म चंद्र से 12वें, 1ले या 2रे में शनि का वर्तमान गोचर, साथ में अर्धाष्टम (4था) और अष्टम (8वाँ) भी दर्ज किए जाते हैं। मौजूद दोष एक बोझ है जिसे बाकी कुंडली हल्का कर सकती है, कोई अंतिम फ़ैसला नहीं।"
+      ],
+      "matching": [
+        "मिलान (अष्टकूट, पोरुत्तम, मांगलिक)",
+        "दो कुंडलियों की तुलना हर एक के चंद्र के ज़रिए की जाती है: उसकी राशि, नक्षत्र और पद। उत्तर भारतीय अष्टकूट आठ कूटों में 36 गुण देता है (वर्ण 1, वश्य 2, तारा 3, योनि 4, ग्रह मैत्री 5, गण 6, भकूट 7, नाड़ी 8)। दक्षिण भारतीय दशकूट दस पोरुत्तम देखता है, जिन्हें सॉफ़्टवेयर में 36 पर ही तौला जाता है, और जहाँ रज्जु (शरीर-अंग का एक ही समूह) और वेध (तेरह जोड़ीदार नक्षत्र) गुण कितने भी हों, मिलान को अयोग्य कर देते हैं। चार तालिकाओं (वर्ण, वश्य, योनि और गण की दिशा) पर स्रोतों में मतभेद है, इसलिए ऐप नामित प्रीसेट देता है और हर पंक्ति में प्रयुक्त नियम छापता है। द्रिक पंचांग (Drik Panchang) भकूट विफल होने पर निर्णय की एक सीमा बाँध देता है और विफल नाड़ी को अंकों से ऊपर मानता है; दोनों बातें कुल योग से पहले दिखाई जाती हैं। मांगलिक की जाँच लग्न, चंद्र और शुक्र से, बताए गए परिहारों के साथ की जाती है। कई कूट वधू से वर की ओर गिने जाते हैं, इसलिए भूमिकाएँ बदलने से परिणाम बदल सकता है।"
+      ],
+      "kp": [
+        "KP: उप-स्वामी, कार्येश, प्रश्न",
+        "के. एस. कृष्णमूर्ति (K. S. Krishnamurti) की पद्धति हर भाव-संधि (कस्प) और ग्रह को चंद्र की तरह देखती है: हर अंश का एक राशि स्वामी, एक नक्षत्र स्वामी और एक उप-स्वामी (सब लॉर्ड) होता है; उप-स्वामी नक्षत्र को विंशोत्तरी वर्षों के अनुपात में नौ भागों में काटकर निकाला जाता है (120 में से केतु 7, शुक्र 20, सूर्य 6, चंद्र 10, मंगल 7, राहु 18, गुरु 16, शनि 19, बुध 17), नक्षत्र के अपने स्वामी से शुरू करके; उप-उप स्वामी इसी कटाव को उप-भाग के भीतर दोहराता है। भाव प्लेसिडस (Placidus) कस्पों पर KP अयनांश के साथ एक कस्प से दूसरे कस्प तक चलते हैं। कोई ग्रह किसी भाव का कार्येश चार स्तरों की शक्ति से होता है: A, भाव में बैठे ग्रहों के नक्षत्रों में स्थित ग्रह; B, भाव में बैठे ग्रह; C, भाव स्वामी के नक्षत्रों में स्थित ग्रह; D, भाव स्वामी। किसी कस्प का उप-स्वामी तय करता है कि उसके विषय का वादा है या नहीं। शासक ग्रह (रूलिंग प्लैनेट) हैं निर्णय के क्षण का दिन स्वामी, और लग्न व चंद्र के राशि, नक्षत्र और उप-स्वामी। प्रश्न (होररी) में प्रश्नकर्ता 1 से 249 के बीच कोई संख्या बताता है: 243 उप-भाग, जिनमें से छह राशि सीमा के दोनों ओर फैले हैं और दो बार गिने जाते हैं; लग्न उसी उप-भाग पर स्थिर कर दिया जाता है और बाकी कुंडली निर्णय के क्षण और स्थान के लिए बनाई जाती है।"
+      ],
+      "upagraha": [
+        "उपग्रह, विशेष लग्न, भृगु बिंदु",
+        "उपग्रह पिंड नहीं, बल्कि संवेदनशील बिंदु हैं। पाँच उपग्रह सूर्य से निश्चित चापों पर निकलते हैं (धूम = सूर्य + 133°20′, व्यतीपात = 360° − धूम, परिवेष = व्यतीपात + 180°, इंद्रचाप = 360° − परिवेष, उपकेतु = इंद्रचाप + 16°40′; BPHS अध्याय 25, भावानुवाद)। पाँच और उपग्रह दिन या रात के किसी भाग का लग्न हैं: दिन का उजाला (या रात) आठ भागों में काटा जाता है, इन भागों के स्वामी दिन के स्वामी से वार क्रम में चलते हैं (रात में पाँचवें स्वामी से), आठवाँ भाग बिना स्वामी के रहता है; काल, मृत्यु, अर्धप्रहर, यमघंटक और गुलिक सूर्य, मंगल, बुध, गुरु और शनि के भागों में पड़ते हैं, और यहाँ मांदी शनि के भाग के मध्य में ली गई है। विशेष लग्न सूर्योदय के समय सूर्य की स्थिति से आगे बढ़ते हैं: भाव लग्न हर दो घंटे में एक राशि, होरा लग्न हर घंटे एक, घटी लग्न हर 24 मिनट में एक, प्राणपद हर छह मिनट में एक। श्री लग्न में चंद्र अपने नक्षत्र का जितना भाग पार कर चुका है, उस भिन्न को पूरे वृत्त के पैमाने पर बढ़ाकर लग्न में जोड़ा जाता है; इंदु लग्न चंद्र से, नवम स्वामियों की कलाओं के अनुसार गिना जाता है। भृगु बिंदु चंद्र और राहु का मध्य-बिंदु है।"
+      ],
+      "rectification": [
+        "जन्म समय शोधन",
+        "दर्ज जन्म समय को तब तक समायोजित करना जब तक कुंडली उन जाँचों से मेल न खाए जो मिनट पर निर्भर करती हैं। प्राणपद, एक बिंदु जो हर छह मिनट में एक राशि आगे बढ़ता है, उससे अपेक्षा की जाती है कि वह चंद्र से किसी सहायक भाव (1, 2, 4, 5, 7, 9, 10, 11) में हो और नवांश में चंद्र से त्रिकोण या 7वें में हो। कुंड, यानी लग्न के भोगांश को 81 से गुणा करने पर मिला मान, उससे अपेक्षा की जाती है कि वह जन्म नक्षत्र में या लग्न स्वामी के नक्षत्र में पड़े। तारीख वाली जीवन घटनाओं की तुलना हर संभावित समय पर चल रही दशाओं से की जाती है। ये JHora परंपरा के व्यवहार से निकले कामकाजी नियम हैं, प्रमाण नहीं; पहले जन्म स्थान और टाइम ज़ोन की पुष्टि करें।"
+      ],
+      "remedies": [
+        "उपाय",
+        "किसी ग्रह के लिए शास्त्रीय उपाय: उसका रत्न (सूर्य के लिए माणिक्य, चंद्र के लिए मोती, मंगल के लिए लाल मूँगा, बुध के लिए पन्ना, गुरु के लिए पुखराज, शुक्र के लिए हीरा, शनि के लिए नीलम, राहु के लिए गोमेद, केतु के लिए लहसुनिया), उसका बीज मंत्र, और उसका वार और होरा। ग्रंथों में साझा नियम यह है कि केवल लग्न के कार्यात्मक शुभ ग्रहों को ही बल दिया जाए; कार्यात्मक पाप ग्रह के लिए रत्न की सलाह नहीं दी जाती। ग्रह गति (Graha Gati) परंपरा को दर्ज करता है और हर प्रविष्टि को कुंडली के उस कारक से जोड़ता है जिसके कारण वह आई। यह न जप संख्या देता है न दान सूचियाँ, कुछ नहीं बेचता, और किसी उपाय को कभी रोग के इलाज के रूप में प्रस्तुत नहीं करता।"
+      ],
+      "prashna": [
+        "प्रश्न (होररी)",
+        "उस क्षण के लिए बनाई गई कुंडली जब किसी प्रश्न पर निर्णय किया जाता है, उस स्थान के लिए जहाँ ज्योतिषी है। प्रश्न मार्ग (Prasna Marga; केरल, 1649) सबसे विस्तृत शास्त्रीय ग्रंथ है; उसकी अष्टमंगल विधि आरूढ़ राशि को भौतिक रूप से, कौड़ियों से, तय करती है, इसलिए ऐप आरूढ़ को एक इनपुट के रूप में लेता है। KP प्रश्न इसके बजाय लग्न को 1 से 249 के बीच की एक संख्या से तय करता है।"
+      ],
+      "muhurta21": [
+        "घटना के अनुसार मुहूर्त (21 दोष)",
+        "किसी विशेष कार्य के लिए क्षण चुनना। हर घटना के अपने नक्षत्र, तिथियाँ, वार और उदित राशियाँ होती हैं, और उस क्षण की कुंडली पर कुछ शर्तें (विवाह के लिए खाली 7वाँ भाव, मंगल 8वें में नहीं, शुक्र 6ठे में नहीं)। बी. वी. रमन (B. V. Raman) की पुस्तक Muhurtha (अध्याय 5) बचने योग्य 21 बड़े दोष गिनाती है, जिनमें हैं पंचांग शुद्धि (अशुभ तिथि, नक्षत्र, योग या भद्रा), सूर्य का राशि बदलने से 16 घटी के भीतर होना, पाप ग्रहों द्वारा लग्न को घेरना, चंद्र 6ठे, 8वें या 12वें में या किसी ग्रह के साथ, दिन के अशुभ मुहूर्त, संधियाँ (गंडांत), शुक्र 6ठे में, मंगल 8वें में, व्यक्ति के लग्न से 8वीं राशि का उदय, पाप नवांश का उदय, व्यतीपात और वैधृति; और 11 परिहार, जिनमें सबसे प्रबल है लग्न में शुक्र, बुध या गुरु। यात्रा में दिशा-शूल भी जुड़ता है: शनिवार या सोमवार को पूर्व, मंगलवार या बुधवार को उत्तर, गुरुवार को दक्षिण, शुक्रवार या रविवार को पश्चिम की ओर प्रस्थान नहीं, जब तक सूर्योदय के बाद 8, 12, 22 या 15 घटी न बीत जाएँ।"
+      ],
+      "tithipravesha": [
+        "तिथि प्रवेश और नारायण दशा",
+        "तिथि प्रवेश वह वार्षिक कुंडली है जो उस क्षण के लिए बनती है जब सूर्य फिर से अपनी जन्म राशि में हो और चंद्र फिर से उससे जन्म के समय वाली दूरी पर हो — वही तिथि, आर्क-सेकंड तक सटीक। संजय रथ (Sanjay Rath) की विधि में इसे जन्म स्थान के लिए बनाया जाता है और उस क्षण की होरा का स्वामी ग्रह वर्ष का राजा होता है। नारायण दशा जैमिनी परंपरा की एक राशि दशा है: यह लग्न और 7वें में से जो बलवान हो वहाँ से शुरू होती है; चर राशि से शुरू हो तो लगातार राशियों से, स्थिर राशि से हो तो हर छठी राशि से, और द्विस्वभाव राशि से हो तो बारी-बारी केंद्रों से गुज़रती है; 9वें की राशि विषमपद है या समपद, इसके अनुसार आगे या पीछे की ओर चलती है; और हर राशि को उतने वर्ष देती है जितनी राशियाँ उससे उसके स्वामी तक गिनी जाएँ, उसमें से एक कम।"
+      ],
+      "ask": [
+        "इस कुंडली के बारे में पूछें",
+        "कुंडली वाले भाग का 'पूछें' बॉक्स पूरी गणना की हुई कुंडली — ग्रह स्थितियाँ, भाव और स्वामी, राशिगत स्थितियाँ, बल, अष्टकवर्ग, योग, दोष, अवस्थाएँ, कारक, चल रही दशाएँ और गोचर भाग में चुनी गई समय-सीमा — हर प्रश्न के साथ Claude को भेजता है, ताकि उत्तर इन्हीं सटीक स्थितियों से जुड़ा रहे। यह तब काम करता है जब पेज claude.ai पर खोला गया हो, एक बार पूछने के बाद पाठक के अपने अकाउंट का उपयोग करता है, और दो विज़िट के बीच कुछ याद नहीं रखता। उत्तर पाराशरी शैली में तैयार किया गया पाठ होते हैं: अध्ययन में मदद का साधन जो गलत भी हो सकता है, कोई अंतिम निर्णय नहीं, और इसे निर्देश दिया गया है कि वह कभी आयु की भविष्यवाणी न करे।"
+      ],
+      "ahead": [
+        "आगे के मुख्य गोचर",
+        "वे घटनाएँ जिन्हें ज्योतिषी किसी कुंडली के लिए कैलेंडर पर चिह्नित करता है: गुरु, शनि, राहु, केतु और मंगल का राशि प्रवेश, साथ में यह कि हर ग्रह जन्म चंद्र से और लग्न से किस भाव में प्रवेश करता है और — धीमे ग्रहों के लिए — प्रवेश की मूर्ति; स्तंभन, जब कोई ग्रह वक्री या मार्गी होता है और हफ़्तों तक लगभग एक ही अंश पर ठहरा रहता है (वह अंश जन्म-बिंदु हो तो चिह्नित); धीमे ग्रहों का किसी जन्म-बिंदु के नक्षत्र में प्रवेश; ग्रहण, जो किसी जन्म-बिंदु या उसके ठीक सामने वाले बिंदु से 5° के भीतर पड़ें तो चिह्नित; और हर नई महादशा और अंतर्दशा का आरंभ।"
+      ]
+    }
+  }
+}
