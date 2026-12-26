@@ -23,7 +23,7 @@ checked, the reading is not.
 
 An earlier exam was published as 63 of 72. It was really 40: [the exams and their history](docs/exams.md). That is why there is an [exam auditor](exam-auditor/README.md),
 which looks for such faults in any AI application's test. Measured on 36 locked exams, Claude alone found more faults (21 of 21, the auditor 17). The auditor's own agent accused no sound exam;
-all its false alarms came from our own fixed checks.
+every accusation of a sound one came from our own fixed checks. What was changed after that isn't measured yet.
 
 ## Run it
 

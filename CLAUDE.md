@@ -6,6 +6,7 @@ Read `docs/how-it-works.md` first. It takes five minutes.
 ## Commands
 
 - `make setup`: once. Packages, the search model, the search index
+- The Skill `verify` (`.claude/skills/verify`) says which check proves which change. Use it after every change
 - `make check`: everything the automatic checks run. Free. Run it before you say something works
 - `make gate`: after any change of a prompt, a rule, the model or the search
 - `make run`: the service at http://localhost:8080. Without a key a stand-in answers
