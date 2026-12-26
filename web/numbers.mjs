@@ -131,7 +131,9 @@ export function numbers() {
     claude: onClaude.join(' ') || 'not measured yet. The numbers above are not Claude’s.',
     by: owner.name ? `By ${owner.name}. ` : '',
     run: owner.name ? `, run by ${owner.name}` : '',
-    contact: owner.email ? `write to ${owner.email}` : 'reply to the person who sent you the link',
+    contact: owner.email
+      ? `write to ${owner.email}`
+      : 'reply to the person who sent you the link, or open an issue where the code is published',
     updated: day(owner.updated),
     d3celestial: read(PAGE, 'd3-celestial-LICENSE.txt').trim(), // BSD-3-Clause: the whole notice goes with the stars
     loop,
