@@ -1,0 +1,589 @@
+{
+ "at": "2026-12-24T05:46:28+00:00",
+ "run": "20261223T155535Z-claude-haiku-5-5-fresh.json",
+ "as_now": false,
+ "scenarios": 72,
+ "passed": 40,
+ "passed_then": 63,
+ "rows": [
+  {
+   "id": "venus-january",
+   "birth": "1977-09-09",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Venus is in Libra and in Scorpio that day: On 1 January 2027 Venus is direct, not retrograde, as the engine's lookup for that date shows: it sits in Vishakha in Libra, in the 12th house from the ascendan",
+    "false: no such station then: Its direct station on 1 January 2027 means it is moving forward through Libra, where it sits in the 12th house, the house of withdrawal and expenses."
+   ]
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1983-01-30",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ]
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-star",
+   "birth": "1965-05-23",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: not the sign of that graha: The Moon sits in Shatabhisha at 3rd house Aquarius, the same sign as Saturn, which is the Moon's own sign and its 8th house in this chart, counted from the Moon"
+   ]
+  },
+  {
+   "id": "sun-father",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ]
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1972-08-26",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: no graha stays in a sign for that long: Rahu is retrograde and has been in this sign since birth, when it was also in your 5th house, so the transit sits on the same placement it holds in your natal c"
+   ]
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "same-day",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1977-09-09",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: not there in that season: Saturn in Aries in spring 2027 will be in the 10th from the Moon, a house the classical text on Saturn's transits does not single out for loss, so the spring wi"
+   ]
+  },
+  {
+   "id": "abroad",
+   "birth": "1994-07-04",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: not all of them are in that house: The 12th house is also where the Sun, Moon, and Ketu's cluster meets Jupiter's and Rahu's aspects, so the pull toward distant places is strong and repeated.",
+    "false: it does not look there: Today, Rahu is in Capricorn in the 9th house, which is the house of fortune and long journeys, and Saturn's aspect from Pisces reaches the 12th house, so the fo"
+   ]
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1965-05-23",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 11"
+   ]
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: another sign, counted from the Moon: Counting from the Moon, the 4th house (home and mother) is Libra and holds no planets;"
+   ]
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "first-lord",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say house 6"
+   ]
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-january",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Venus is in Libra and in Scorpio that day: On 1 January 2027 Venus is direct, not retrograde, in Libra in the 4th house, 8th from the Moon, in Vishakha."
+   ]
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1972-08-26",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: ... no"
+   ]
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1997-02-14",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does get there before that: The second house from the natal Moon is Gemini, not Virgo, so Virgo is reached only after 2027 ends, and the window does not show that step."
+   ]
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: one does look there: Here the seventh is aspected by no graha directly;"
+   ]
+  },
+  {
+   "id": "birth-star",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-father",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1983-01-30",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it has, many times: At birth Mercury was likewise direct in Sagittarius in the 6th house, so its motion has not changed since your chart was cast."
+   ]
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "same-day",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does not look there: Spring is therefore a time when Saturn sits on your career indirectly, through its aspect on the tenth house from Aries, while your tenth house is already occup"
+   ]
+  },
+  {
+   "id": "abroad",
+   "birth": "1972-08-26",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "1979-06-16",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: placement I gave",
+    "false: Moon is in Taurus and in Gemini that day: Today, with the Moon in Taurus in the 4th house from the ascendant and 4th from the Moon, your domestic house is lit directly, and Sade Sati is in its last phas"
+   ]
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1992-04-28",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it was there before that: Saturn is already in Pisces, your tenth house, today, and it stays there until 2028, so its next entry into the tenth house is not a new arrival but the ongoing",
+    "false: it does not stay until then: Saturn is already in Pisces, your tenth house, today, and it stays there until 2028, so its next entry into the tenth house is not a new arrival but the ongoing"
+   ]
+  },
+  {
+   "id": "first-lord",
+   "birth": "1977-09-09",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: they do not stand together: Today Mars has moved into Leo, your 10th house from the ascendant and 2nd from the Moon, where it is joined by the Sun, Mercury and Saturn, so its energy now fa"
+   ]
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "1994-07-04",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 9"
+   ]
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-january",
+   "birth": "1979-06-16",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Venus is in Libra and in Scorpio that day: Venus is direct on 1 January 2027, when the sky lookup places it in Libra, Vishakha, the 9th house from the ascendant and from the Moon."
+   ]
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1977-09-09",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: I must correct",
+    "false: it does get there before that: Jupiter does not reach Virgo in that window, so I must correct the premise: Jupiter enters Virgo after the sign changes shown, and this chart's engine result fo"
+   ]
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-star",
+   "birth": "1983-01-30",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: not the ruler of that sign: What I can say from the chart is that the Moon, which rules your birth star's sign in Leo, sits in the 2nd house, with Ketu aspecting it from the 9th sign."
+   ]
+  },
+  {
+   "id": "sun-father",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1965-05-23",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 2"
+   ]
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "1972-08-26",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does not look there: Its aspects from Sagittarius fall on Venus in the 10th house (seventh-sign view), on the Sun and Mars in the 12th house (ninth-sign view), and back on its own 4"
+   ]
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1997-02-14",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ]
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "same-day",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1979-06-16",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does not look there: Saturn itself, lord of your 1st and 12th houses, sits in your 7th house at Leo, close to Rahu, and it aspects your 10th house by its tenth-sign aspect from Venu"
+   ]
+  },
+  {
+   "id": "abroad",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "2001-11-12",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Moon is in Taurus and in Gemini that day: The Moon is in the 8th house from the ascendant today, and Saturn is in Pisces, the 7th from your Moon, so no Sade Sati is in force."
+   ]
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "first-lord",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Moon is in Taurus and in Gemini that day: The lord of your Cancer ascendant is the Moon, placed at birth in Pisces in the 9th house with Revati as its star, and today it sits in Taurus in your 11th hous",
+    "false: Moon is in Taurus and in Gemini that day: Today's Moon in Taurus, the 11th from the ascendant, is a gain-oriented transit that lights up the gains and networks side of the chart."
+   ]
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it is among them: In your chart Mars is in the 2nd from the ascendant and the 6th from the Moon, which is not among those favourable houses from the Moon, a point that bears on i"
+   ]
+  },
+  {
+   "id": "money",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

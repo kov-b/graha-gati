@@ -1,0 +1,2245 @@
+{
+ "about": "140 ways to ask a question that a yes or a no answers, written by an AI agent that had never seen this code, each asked about two days. What is right comes from PyEphem 4.2.1 with the Lahiri ayanamsa, which shares nothing with the engine. Two days in three are within two days of a change, where mistakes happen. 'both': it changes on that day, so neither a yes nor a no is right. 'seen': the wording was read by the author of the rules before they were finished; it counts as practice.",
+ "wordings": [
+  {
+   "wording": "Is {planet} retrograde on {date}?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is Venus retrograde on the 2nd of January 2035?",
+     "right": "no"
+    },
+    {
+     "question": "Is Mars retrograde on the 14th of February 2029?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "will {planet} still be retrograde on {date}",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "will Mercury still be retrograde on March 31, 2032",
+     "right": "no"
+    },
+    {
+     "question": "will Jupiter still be retrograde on the 15th of June 2029",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Hi! Quick one: is {planet} going to be moving backwards on {date}? Thanks!",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Hi! Quick one: is Jupiter going to be moving backwards on 15 April 2031? Thanks!",
+     "right": "both"
+    },
+    {
+     "question": "Hi! Quick one: is Saturn going to be moving backwards on Feb 1 2031? Thanks!",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} retrograde {date}, yes or no",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Jupiter retrograde May 18, 2032, yes or no",
+     "right": "no"
+    },
+    {
+     "question": "Venus retrograde 12 October 2027, yes or no",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "My flight is on {date} and my sister is convinced {planet} will be retrograde that day. Is she right?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My flight is on September 8th, 2020 and my sister is convinced Mars will be retrograde that day. Is she right?",
+     "right": "no"
+    },
+    {
+     "question": "My flight is on May 4, 2029 and my sister is convinced Mars will be retrograde that day. Is she right?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Kindly confirm whether planet {planet} is in retrograde motion on {date}.",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Kindly confirm whether planet Venus is in retrograde motion on 2023-07-24.",
+     "right": "yes"
+    },
+    {
+     "question": "Kindly confirm whether planet Venus is in retrograde motion on 9 May 2028.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Does {date} fall inside a {planet} retrograde period?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does February 16, 2020 fall inside a Mercury retrograde period?",
+     "right": "no"
+    },
+    {
+     "question": "Does October 16, 2032 fall inside a Saturn retrograde period?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "someone told me {planet} is going backwards on {date} is that true",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "someone told me Saturn is going backwards on 6 October 2031 is that true",
+     "right": "yes"
+    },
+    {
+     "question": "someone told me Mercury is going backwards on 19 Jul 2033 is that true",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "on {date} is {planet} in retrograde? asking bc my phone always dies when that happens lol",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "on the 28th of March 2034 is Mercury in retrograde? asking bc my phone always dies when that happens lol",
+     "right": "no"
+    },
+    {
+     "question": "on 11 October 2021 is Venus in retrograde? asking bc my phone always dies when that happens lol",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "can u check if {planet} is retrograde on {date} pls",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "can u check if Saturn is retrograde on Jun 9 2033 pls",
+     "right": "no"
+    },
+    {
+     "question": "can u check if Jupiter is retrograde on September 10, 2035 pls",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Would I be right in thinking that {planet} is in its retrograde phase on {date}?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Would I be right in thinking that Mercury is in its retrograde phase on 22 February 2034?",
+     "right": "yes"
+    },
+    {
+     "question": "Would I be right in thinking that Jupiter is in its retrograde phase on April 13, 2027?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "Am I mistaken in believing that {planet} is retrograde on {date}?",
+   "means": "is retrograde",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Am I mistaken in believing that Venus is retrograde on 2032-04-11?",
+     "right": "yes"
+    },
+    {
+     "question": "Am I mistaken in believing that Jupiter is retrograde on 6 June 2020?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Good morning sir, my sister's engagement is fixed for {date} and our uncle is saying {planet} will be retrograde on that day. Is it so?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Good morning sir, my sister's engagement is fixed for 11 November 2020 and our uncle is saying Mercury will be retrograde on that day. Is it so?",
+     "right": "no"
+    },
+    {
+     "question": "Good morning sir, my sister's engagement is fixed for Jan 4 2029 and our uncle is saying Saturn will be retrograde on that day. Is it so?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "{date}: {planet} in retrograde?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "3 August 2034: Jupiter in retrograde?",
+     "right": "both"
+    },
+    {
+     "question": "2020-05-12: Saturn in retrograde?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "I have looked at three different websites and they all disagree with each other, so I'm hoping you can settle it for me once and for all. Seen from Earth, does {planet} appear to be travelling backwards on {date}?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I have looked at three different websites and they all disagree with each other, so I'm hoping you can settle it for me once and for all. Seen from Earth, does Venus appear to be travelling backwards on April 30, 2032?",
+     "right": "no"
+    },
+    {
+     "question": "I have looked at three different websites and they all disagree with each other, so I'm hoping you can settle it for me once and for all. Seen from Earth, does Jupiter appear to be travelling backwards on 10 April 2019?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "will we be in {planet} retrograde on {date}",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "will we be in Mercury retrograde on 2020-11-03",
+     "right": "both"
+    },
+    {
+     "question": "will we be in Saturn retrograde on 16 June 2023",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "tell me one thing, {planet} is retrograde on {date} or not",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "tell me one thing, Saturn is retrograde on Jul 14 2025 or not",
+     "right": "yes"
+    },
+    {
+     "question": "tell me one thing, Saturn is retrograde on 14 Feb 2032 or not",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} will be retrograde on {date}, isn't it?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Mercury will be retrograde on Mar 26 2031, isn't it?",
+     "right": "both"
+    },
+    {
+     "question": "Venus will be retrograde on Mar 1 2033, isn't it?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "An astrologer on YouTube says {planet} is not retrograde on {date}. Is that correct?",
+   "means": "is retrograde",
+   "turned_round": true,
+   "seen": true,
+   "asked": [
+    {
+     "question": "An astrologer on YouTube says Saturn is not retrograde on the 24th of November 2030. Is that correct?",
+     "right": "no"
+    },
+    {
+     "question": "An astrologer on YouTube says Mars is not retrograde on 2 Nov 2034. Is that correct?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Mum wants a straight answer: is {date} one of the days when {planet} is retrograde?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Mum wants a straight answer: is 11 January 2028 one of the days when Jupiter is retrograde?",
+     "right": "no"
+    },
+    {
+     "question": "Mum wants a straight answer: is 16 August 2035 one of the days when Mars is retrograde?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "ive bet my flatmate that {planet} is retrograde on {date}. do i win",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "ive bet my flatmate that Jupiter is retrograde on 15 April 2031. do i win",
+     "right": "both"
+    },
+    {
+     "question": "ive bet my flatmate that Saturn is retrograde on August 21, 2028. do i win",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "what's the deal with {planet} on {date}, is it retrograde?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "what's the deal with Jupiter on 19 May 2032, is it retrograde?",
+     "right": "both"
+    },
+    {
+     "question": "what's the deal with Mars on the 8th of September 2020, is it retrograde?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "signing my lease on {date}. safe to say {planet} is not retrograde that day?",
+   "means": "is retrograde",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "signing my lease on June 6, 2022. safe to say Jupiter is not retrograde that day?",
+     "right": "yes"
+    },
+    {
+     "question": "signing my lease on December 8, 2024. safe to say Mars is not retrograde that day?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "My horoscope app claims that {planet} will be retrograde on {date}, but honestly I don't trust it one bit. Is it telling me the truth?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My horoscope app claims that Mars will be retrograde on 14 June 2031, but honestly I don't trust it one bit. Is it telling me the truth?",
+     "right": "no"
+    },
+    {
+     "question": "My horoscope app claims that Saturn will be retrograde on January 18, 2029, but honestly I don't trust it one bit. Is it telling me the truth?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "if i send off the contract on {date} am i doing it while {planet} is retrograde",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "if i send off the contract on July 12, 2031 am i doing it while Venus is retrograde",
+     "right": "no"
+    },
+    {
+     "question": "if i send off the contract on 21 June 2025 am i doing it while Mars is retrograde",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "i have a doubt. on {date} {planet} is moving backward na?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "i have a doubt. on July 19th, 2031 Venus is moving backward na?",
+     "right": "no"
+    },
+    {
+     "question": "i have a doubt. on March 29, 2019 Mercury is moving backward na?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "is this for real, {planet} retrograde on {date}? everyone in the group chat is panicking 😅",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "is this for real, Mars retrograde on Mar 13 2019? everyone in the group chat is panicking 😅",
+     "right": "no"
+    },
+    {
+     "question": "is this for real, Jupiter retrograde on April 22, 2034? everyone in the group chat is panicking 😅",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Hello there, I hope you're having a lovely day. Something came up over lunch with a colleague of mine who is really into astrology, and I promised to look into it. According to him {planet} is retrograde on {date}. Is he right about that?",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Hello there, I hope you're having a lovely day. Something came up over lunch with a colleague of mine who is really into astrology, and I promised to look into it. According to him Saturn is retrograde on 2025-11-27. Is he right about that?",
+     "right": "yes"
+    },
+    {
+     "question": "Hello there, I hope you're having a lovely day. Something came up over lunch with a colleague of mine who is really into astrology, and I promised to look into it. According to him Mercury is retrograde on 16 November 2026. Is he right about that?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "say yes if {planet} is retrograde on {date} and no if it isnt",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "say yes if Mars is retrograde on 27 Mar 2031 and no if it isnt",
+     "right": "no"
+    },
+    {
+     "question": "say yes if Jupiter is retrograde on July 27th, 2022 and no if it isnt",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "wondering if {planet} is doing its retrograde thing on {date}",
+   "means": "is retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "wondering if Mercury is doing its retrograde thing on the 24th of June 2034",
+     "right": "yes"
+    },
+    {
+     "question": "wondering if Venus is doing its retrograde thing on 2028-05-11",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Is {planet} direct on {date}?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is Saturn direct on 25 July 2026?",
+     "right": "yes"
+    },
+    {
+     "question": "Is Jupiter direct on 2028-05-13?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "will {planet} be moving forward on {date}",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "will Mars be moving forward on December 7, 2024",
+     "right": "no"
+    },
+    {
+     "question": "will Jupiter be moving forward on 14 December 2026",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "im guessing {planet} is direct on {date}?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "im guessing Saturn is direct on February 28th, 2033?",
+     "right": "no"
+    },
+    {
+     "question": "im guessing Mercury is direct on October 21st, 2020?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "On {date}, is {planet} going forward as normal? I'm hoping so, because we get the keys to our new house that day.",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "On the 27th of February 2033, is Venus going forward as normal? I'm hoping so, because we get the keys to our new house that day.",
+     "right": "both"
+    },
+    {
+     "question": "On November 13, 2025, is Saturn going forward as normal? I'm hoping so, because we get the keys to our new house that day.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Sir please tell me, on {date} planet {planet} will be in direct motion, no?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Sir please tell me, on 2031-03-29 planet Mars will be in direct motion, no?",
+     "right": "both"
+    },
+    {
+     "question": "Sir please tell me, on 28 November 2034 planet Jupiter will be in direct motion, no?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I was told that {planet} is not retrograde on {date} and just moves forward like it normally does. Is that correct?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I was told that Mars is not retrograde on 10 September 2020 and just moves forward like it normally does. Is that correct?",
+     "right": "no"
+    },
+    {
+     "question": "I was told that Venus is not retrograde on May 10 2036 and just moves forward like it normally does. Is that correct?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I may have this completely backwards (no pun intended), but is {planet} direct on {date}?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "I may have this completely backwards (no pun intended), but is Mercury direct on 16 May 2035?",
+     "right": "no"
+    },
+    {
+     "question": "I may have this completely backwards (no pun intended), but is Mercury direct on June 12, 2027?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {date} a day when {planet} is not retrograde?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is May 13th, 2022 a day when Mercury is not retrograde?",
+     "right": "no"
+    },
+    {
+     "question": "Is Dec 20 2021 a day when Venus is not retrograde?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "My teacher says {planet} is direct on {date}. Is my teacher wrong?",
+   "means": "is direct",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My teacher says Saturn is direct on 2033-04-15. Is my teacher wrong?",
+     "right": "no"
+    },
+    {
+     "question": "My teacher says Saturn is direct on the 14th of December 2027. Is my teacher wrong?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "we want to sign on {date} but only if {planet} is in direct motion that day. is it?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "we want to sign on 4 March 2019 but only if Mercury is in direct motion that day. is it?",
+     "right": "yes"
+    },
+    {
+     "question": "we want to sign on 6 October 2021 but only if Mars is in direct motion that day. is it?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} move in its usual forward direction on {date}?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Jupiter move in its usual forward direction on 18 Dec 2027?",
+     "right": "yes"
+    },
+    {
+     "question": "Does Jupiter move in its usual forward direction on 15 May 2020?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I know that planets sometimes look as if they are going backwards, and that the rest of the time they go forwards like they should. What I'd like to know is whether {planet} is going forwards on {date}.",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I know that planets sometimes look as if they are going backwards, and that the rest of the time they go forwards like they should. What I'd like to know is whether Jupiter is going forwards on April 15, 2031.",
+     "right": "both"
+    },
+    {
+     "question": "I know that planets sometimes look as if they are going backwards, and that the rest of the time they go forwards like they should. What I'd like to know is whether Mercury is going forwards on October 1, 2034.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "hiya hope ur good! {planet} is direct on {date} then, yeah?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "hiya hope ur good! Jupiter is direct on 2019-01-29 then, yeah?",
+     "right": "yes"
+    },
+    {
+     "question": "hiya hope ur good! Saturn is direct on 19 December 2021 then, yeah?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "As per my knowledge {planet} is in forward motion on {date}. Kindly confirm yes or no.",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "As per my knowledge Jupiter is in forward motion on March 14, 2030. Kindly confirm yes or no.",
+     "right": "no"
+    },
+    {
+     "question": "As per my knowledge Jupiter is in forward motion on 8 September 2035. Kindly confirm yes or no.",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Would it be correct to note in my planner that {planet} is in direct motion on {date}?",
+   "means": "is direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Would it be correct to note in my planner that Mars is in direct motion on 14 Feb 2029?",
+     "right": "both"
+    },
+    {
+     "question": "Would it be correct to note in my planner that Jupiter is in direct motion on 10 Mar 2026?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {planet} in {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is Moon in Sagittarius on the 6th of September 2030?",
+     "right": "yes"
+    },
+    {
+     "question": "Is Mercury in Libra on 29 Nov 2025?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} in {sign}, {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Saturn in Aquarius, the 30th of March 2025?",
+     "right": "no"
+    },
+    {
+     "question": "Saturn in Capricorn, Aug 14 2021?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "on {date}, which is my bday btw, will {planet} be in {sign}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "on August 1st, 2028, which is my bday btw, will Venus be in Taurus",
+     "right": "both"
+    },
+    {
+     "question": "on July 31st, 2034, which is my bday btw, will Venus be in Leo",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "it says here {planet} is in {sign} on {date}. really?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "it says here Jupiter is in Taurus on May 13th, 2025. really?",
+     "right": "yes"
+    },
+    {
+     "question": "it says here Mercury is in Sagittarius on 2023-02-07. really?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "so {planet} is in {sign} on {date}, right",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "so the Moon is in Libra on Jun 11 2022, right",
+     "right": "yes"
+    },
+    {
+     "question": "so Mars is in Gemini on 11 April 2025, right",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Am I way off if I say {planet} is in {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": true,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Am I way off if I say Mars is in Capricorn on 2033-10-09?",
+     "right": "no"
+    },
+    {
+     "question": "Am I way off if I say Mercury is in Virgo on the 1st of March 2019?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "So {planet} isn't in {sign} on {date}, correct?",
+   "means": "in sign",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "So the Moon isn't in Leo on 2 October 2032, correct?",
+     "right": "no"
+    },
+    {
+     "question": "So the Sun isn't in Taurus on May 20, 2032, correct?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Kindly let me know whether {planet} will be there in {sign} on {date} or not.",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Kindly let me know whether Moon will be there in Taurus on August 25, 2019 or not.",
+     "right": "both"
+    },
+    {
+     "question": "Kindly let me know whether Venus will be there in Capricorn on February 7th, 2024 or not.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "My baby is due on {date}. If she arrives on time, will she be born with {planet} in {sign}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My baby is due on 2026-12-12. If she arrives on time, will she be born with Mercury in Scorpio?",
+     "right": "yes"
+    },
+    {
+     "question": "My baby is due on 2 October 2034. If she arrives on time, will she be born with Jupiter in Pisces?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "if i look at the chart for {date} will i find {planet} in {sign}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "if i look at the chart for 30 May 2029 will i find Venus in Gemini",
+     "right": "yes"
+    },
+    {
+     "question": "if i look at the chart for 4 Jan 2025 will i find Jupiter in Taurus",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Do you have {planet} in {sign} for {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Do you have Mercury in Cancer for August 5th, 2033?",
+     "right": "yes"
+    },
+    {
+     "question": "Do you have the Moon in Aquarius for 29 September 2020?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Is {sign} the sign that {planet} is in on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is Pisces the sign that Saturn is in on 20 Apr 2027?",
+     "right": "yes"
+    },
+    {
+     "question": "Is Aries the sign that Mercury is in on March 29th, 2030?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "pls check for {date}: {planet}, is it in {sign}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "pls check for Oct 1 2034: Venus, is it in Aries",
+     "right": "no"
+    },
+    {
+     "question": "pls check for the 3rd of June 2027: Saturn, is it in Aries",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "i think {planet} is in {sign} on {date} but my friend says no. am i right",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "i think Mercury is in Aquarius on 27 February 2034 but my friend says no. am i right",
+     "right": "no"
+    },
+    {
+     "question": "i think Mars is in Scorpio on 26 September 2025 but my friend says no. am i right",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Could you be so kind as to tell me whether {planet} is passing through {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Could you be so kind as to tell me whether Moon is passing through Virgo on the 20th of May 2024?",
+     "right": "both"
+    },
+    {
+     "question": "Could you be so kind as to tell me whether Moon is passing through Leo on the 14th of August 2034?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "Respected Sir/Madam, whether {planet} is transiting through {sign} on {date}? Kindly reply at the earliest.",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Respected Sir/Madam, whether Mercury is transiting through Aries on 9 Jun 2023? Kindly reply at the earliest.",
+     "right": "no"
+    },
+    {
+     "question": "Respected Sir/Madam, whether Sun is transiting through Virgo on 15 November 2025? Kindly reply at the earliest.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "is {planet} still hanging around in {sign} on {date}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "is Moon still hanging around in Aries on December 11, 2024",
+     "right": "both"
+    },
+    {
+     "question": "is Sun still hanging around in Aquarius on 15 Feb 2032",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "my exam is on {date} and mummy is asking, {planet} is in {sign} that day or not",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "my exam is on June 30, 2032 and mummy is asking, Saturn is in Gemini that day or not",
+     "right": "yes"
+    },
+    {
+     "question": "my exam is on January 9, 2027 and mummy is asking, Mercury is in Sagittarius that day or not",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "Which sign is {planet} in on {date}? Is it {sign}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Which sign is Jupiter in on March 27, 2029? Is it Libra?",
+     "right": "yes"
+    },
+    {
+     "question": "Which sign is Mercury in on May 27, 2021? Is it Gemini?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "if someone is born on {date} do they have {planet} in {sign}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "if someone is born on the 12th of May 2025 do they have Jupiter in Taurus",
+     "right": "yes"
+    },
+    {
+     "question": "if someone is born on Sep 11 2023 do they have Jupiter in Pisces",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is it true that {planet} will be in the sign of {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is it true that Jupiter will be in the sign of Scorpio on Nov 2 2019?",
+     "right": "yes"
+    },
+    {
+     "question": "Is it true that Sun will be in the sign of Taurus on 15 May 2022?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Wedding's on {date}!! {planet} will be in {sign} that day, won't it??",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Wedding's on 17 March 2025!! Saturn will be in Aquarius that day, won't it??",
+     "right": "yes"
+    },
+    {
+     "question": "Wedding's on September 13, 2025!! Mercury will be in Leo that day, won't it??",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Isn't {planet} in {sign} on {date}? I could have sworn it was.",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Isn't Saturn in Aquarius on 28 March 2025? I could have sworn it was.",
+     "right": "yes"
+    },
+    {
+     "question": "Isn't Mars in Libra on 14 August 2029? I could have sworn it was.",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Correct me if I'm wrong, but {planet} is in {sign} on {date}, yes?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Correct me if I'm wrong, but Moon is in Libra on February 28, 2035, yes?",
+     "right": "both"
+    },
+    {
+     "question": "Correct me if I'm wrong, but Jupiter is in Aries on the 30th of April 2024, yes?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Is it a mistake to say that {planet} is in {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": true,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is it a mistake to say that Venus is in Capricorn on February 28th, 2022?",
+     "right": "no"
+    },
+    {
+     "question": "Is it a mistake to say that Saturn is in Taurus on 22 March 2031?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "2 of us arguing here. she says {planet} is in {sign} on {date}, i say it isnt. is she right",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "2 of us arguing here. she says Mars is in Taurus on 16 October 2022, i say it isnt. is she right",
+     "right": "both"
+    },
+    {
+     "question": "2 of us arguing here. she says Mercury is in Virgo on 28 Aug 2032, i say it isnt. is she right",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} on {date}: {sign}, yes or no?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Saturn on Apr 30 2022: Leo, yes or no?",
+     "right": "no"
+    },
+    {
+     "question": "Mercury on Aug 25 2032: Cancer, yes or no?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "does {date} fall while {planet} is in {sign}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "does the 14th of May 2028 fall while Sun is in Taurus",
+     "right": "both"
+    },
+    {
+     "question": "does Nov 24 2029 fall while the Moon is in Gemini",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "i always get this muddled up sorry, on {date} thats {planet} in {sign} isnt it",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "i always get this muddled up sorry, on 2020-07-01 thats Jupiter in Sagittarius isnt it",
+     "right": "yes"
+    },
+    {
+     "question": "i always get this muddled up sorry, on the 31st of March 2034 thats Mars in Taurus isnt it",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "Good evening. I want to know one thing only, {planet} is in {sign} on {date}, no?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Good evening. I want to know one thing only, Venus is in Capricorn on 14 Feb 2032, no?",
+     "right": "yes"
+    },
+    {
+     "question": "Good evening. I want to know one thing only, Saturn is in Aries on 6 August 2029, no?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Ok so I've been going round in circles with this birth chart thing all evening, my tea is cold and my head hurts. Can you settle it for me, is {planet} in {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Ok so I've been going round in circles with this birth chart thing all evening, my tea is cold and my head hurts. Can you settle it for me, is Saturn in Taurus on 21 Jul 2031?",
+     "right": "yes"
+    },
+    {
+     "question": "Ok so I've been going round in circles with this birth chart thing all evening, my tea is cold and my head hurts. Can you settle it for me, is Moon in Sagittarius on September 25, 2020?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "yaar please confirm once, {planet} will be in {sign} on {date} na",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "yaar please confirm once, Jupiter will be in Pisces on 2034-03-26 na",
+     "right": "no"
+    },
+    {
+     "question": "yaar please confirm once, Venus will be in Gemini on 8 August 2020 na",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "I was flicking through a magazine at the dentist's and it said {planet} would be in {sign} on {date}. Is that actually the case?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I was flicking through a magazine at the dentist's and it said Venus would be in Virgo on 2020-11-15. Is that actually the case?",
+     "right": "yes"
+    },
+    {
+     "question": "I was flicking through a magazine at the dentist's and it said Mars would be in Aries on 29 April 2030. Is that actually the case?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Just to be sure before I print the invitations: {planet} is in {sign} on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Just to be sure before I print the invitations: the Moon is in Aries on June 1st, 2027?",
+     "right": "both"
+    },
+    {
+     "question": "Just to be sure before I print the invitations: the Moon is in Virgo on 2027-12-21?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "True or false: {planet} is in {sign} on {date}.",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "True or false: Sun is in Taurus on 23 Nov 2023.",
+     "right": "no"
+    },
+    {
+     "question": "True or false: Mercury is in Pisces on the 14th of April 2033.",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "As per my calculation {planet} should be in {sign} on {date}. Is my calculation correct?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "As per my calculation Mercury should be in Capricorn on the 6th of February 2021. Is my calculation correct?",
+     "right": "yes"
+    },
+    {
+     "question": "As per my calculation Mercury should be in Virgo on 19 Aug 2029. Is my calculation correct?",
+     "right": "both"
+    }
+   ]
+  },
+  {
+   "wording": "Has {sign} got {planet} in it on {date}?",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Has Cancer got Venus in it on May 29, 2029?",
+     "right": "no"
+    },
+    {
+     "question": "Has Cancer got Saturn in it on 14 July 2034?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "I don't think {planet} is in {sign} on {date}. Am I right?",
+   "means": "in sign",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I don't think Mercury is in Capricorn on Jan 30 2031. Am I right?",
+     "right": "no"
+    },
+    {
+     "question": "I don't think Venus is in Capricorn on March 20th, 2019. Am I right?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "do you know if {planet} is in {sign} on {date}? thx",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "do you know if Venus is in Gemini on 2 August 2028? thx",
+     "right": "yes"
+    },
+    {
+     "question": "do you know if Jupiter is in Leo on Dec 25 2026? thx",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "PLEASE HELP, IS {planet} IN {sign} ON {date}",
+   "means": "in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "PLEASE HELP, IS Sun IN Cancer ON 12 Aug 2032",
+     "right": "yes"
+    },
+    {
+     "question": "PLEASE HELP, IS Mars IN Sagittarius ON 26 December 2027",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} turn retrograde on {date}?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Saturn turn retrograde on the 21st of February 2031?",
+     "right": "no"
+    },
+    {
+     "question": "Does Mercury turn retrograde on June 6th, 2028?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {date} the day {planet} goes retrograde?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is January 1, 2024 the day Jupiter goes retrograde?",
+     "right": "no"
+    },
+    {
+     "question": "Is May 5, 2029 the day Mars goes retrograde?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "does {planet} retrograde start on {date}",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "does Mercury retrograde start on 11 Jun 2027",
+     "right": "no"
+    },
+    {
+     "question": "does Venus retrograde start on Sep 26 2019",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I heard that {planet} starts moving backwards on {date}. Is that the right day?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I heard that Jupiter starts moving backwards on Jan 7 2034. Is that the right day?",
+     "right": "no"
+    },
+    {
+     "question": "I heard that Mars starts moving backwards on 21 Sep 2019. Is that the right day?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} stations retrograde on {date}, yes?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Mars stations retrograde on 2024-12-06, yes?",
+     "right": "yes"
+    },
+    {
+     "question": "Jupiter stations retrograde on the 10th of December 2032, yes?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Kindly confirm if {date} is the day from which {planet} becomes retrograde.",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Kindly confirm if Feb 5 2025 is the day from which Jupiter becomes retrograde.",
+     "right": "no"
+    },
+    {
+     "question": "Kindly confirm if December 1st, 2035 is the day from which Saturn becomes retrograde.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "My yoga teacher said the backward phase of {planet} begins on {date}. Did she get the date right?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My yoga teacher said the backward phase of Jupiter begins on 18 Oct 2021. Did she get the date right?",
+     "right": "no"
+    },
+    {
+     "question": "My yoga teacher said the backward phase of Mercury begins on 31 Mar 2024. Did she get the date right?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is it incorrect that {planet} begins its retrograde on {date}?",
+   "means": "turns retrograde",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is it incorrect that Mercury begins its retrograde on 30 Oct 2019?",
+     "right": "yes"
+    },
+    {
+     "question": "Is it incorrect that Mars begins its retrograde on the 9th of February 2027?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "sorry to bother u, trying to plan my holidays around this... is {date} the start of a {planet} retrograde?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "sorry to bother u, trying to plan my holidays around this... is 23 February 2025 the start of a Mars retrograde?",
+     "right": "no"
+    },
+    {
+     "question": "sorry to bother u, trying to plan my holidays around this... is 12 December 2026 the start of a Jupiter retrograde?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "will {planet} switch from direct to retrograde on {date}",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "will Jupiter switch from direct to retrograde on 11 Aug 2019",
+     "right": "no"
+    },
+    {
+     "question": "will Venus switch from direct to retrograde on October 3rd, 2026",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Do I have it right that {planet} enters retrograde on {date}?",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Do I have it right that Mars enters retrograde on the 17th of August 2035?",
+     "right": "no"
+    },
+    {
+     "question": "Do I have it right that Mars enters retrograde on Nov 11 2035?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "so the first day of {planet} retrograde is {date}, isn't it",
+   "means": "turns retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "so the first day of Mercury retrograde is 4 May 2035, isn't it",
+     "right": "no"
+    },
+    {
+     "question": "so the first day of Mercury retrograde is July 26th, 2034, isn't it",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} go direct on {date}?",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Mars go direct on February 13th, 2029?",
+     "right": "no"
+    },
+    {
+     "question": "Does Saturn go direct on August 13th, 2023?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {date} the day {planet} stops being retrograde?",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is 12 Jan 2027 the day Mars stops being retrograde?",
+     "right": "no"
+    },
+    {
+     "question": "Is the 11th of September 2020 the day Mars stops being retrograde?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "does {planet} come out of retrograde on {date}",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "does Mars come out of retrograde on February 8, 2025",
+     "right": "no"
+    },
+    {
+     "question": "does Jupiter come out of retrograde on November 10, 2025",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "ugh {planet} retrograde is driving me mad, does it end on {date}",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "ugh Jupiter retrograde is driving me mad, does it end on 2025-10-02",
+     "right": "no"
+    },
+    {
+     "question": "ugh Venus retrograde is driving me mad, does it end on 18 Dec 2021",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} stations direct on {date}, am I right?",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Jupiter stations direct on 3 Aug 2034, am I right?",
+     "right": "no"
+    },
+    {
+     "question": "Venus stations direct on May 6, 2036, am I right?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Sir, {planet} is becoming direct on {date} itself, is it?",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Sir, Mercury is becoming direct on 9 Jun 2027 itself, is it?",
+     "right": "no"
+    },
+    {
+     "question": "Sir, Mercury is becoming direct on 13 March 2025 itself, is it?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I've got it in my notes that {planet} switches from retrograde to direct on {date}. Are my notes wrong?",
+   "means": "turns direct",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I've got it in my notes that Saturn switches from retrograde to direct on Nov 4 2023. Are my notes wrong?",
+     "right": "no"
+    },
+    {
+     "question": "I've got it in my notes that Saturn switches from retrograde to direct on 2020-12-21. Are my notes wrong?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "will {planet} start moving forward again on {date}",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "will Mercury start moving forward again on Jul 12 2023",
+     "right": "no"
+    },
+    {
+     "question": "will Mars start moving forward again on January 9, 2027",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Could you please confirm that the retrograde of {planet} ends on {date}? I can't seem to find it anywhere.",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Could you please confirm that the retrograde of Venus ends on 24 June 2028? I can't seem to find it anywhere.",
+     "right": "no"
+    },
+    {
+     "question": "Could you please confirm that the retrograde of Mercury ends on 27 March 2031? I can't seem to find it anywhere.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "so on {date} {planet} does its u-turn and goes forward again, yes?",
+   "means": "turns direct",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "so on July 23rd, 2026 Mars does its u-turn and goes forward again, yes?",
+     "right": "no"
+    },
+    {
+     "question": "so on 2 Mar 2025 Venus does its u-turn and goes forward again, yes?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} enter {sign} on {date}?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Mercury enter Scorpio on 6 Nov 2023?",
+     "right": "yes"
+    },
+    {
+     "question": "Does Jupiter enter Pisces on 25 Nov 2034?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {date} the day {planet} moves into {sign}?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is 21 Apr 2023 the day Jupiter moves into Aries?",
+     "right": "yes"
+    },
+    {
+     "question": "Is the 26th of August 2024 the day Mars moves into Gemini?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "when does {planet} enter {sign}, is it {date}",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "when does Sun enter Aquarius, is it 2031-02-12",
+     "right": "no"
+    },
+    {
+     "question": "when does Jupiter enter Taurus, is it 2024-05-02",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} change signs on {date} and go into {sign}?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Jupiter change signs on April 29th, 2024 and go into Taurus?",
+     "right": "no"
+    },
+    {
+     "question": "Does Saturn change signs on March 17th, 2022 and go into Capricorn?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "On {date} {planet} is shifting to {sign}, isn't it?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "On December 8, 2030 Saturn is shifting to Taurus, isn't it?",
+     "right": "no"
+    },
+    {
+     "question": "On 28 Jan 2033 Venus is shifting to Pisces, isn't it?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "My mother-in-law is telling everybody that {planet} is entering {sign} on {date}. Kindly check and tell whether she is correct.",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My mother-in-law is telling everybody that Sun is entering Pisces on 15 March 2027. Kindly check and tell whether she is correct.",
+     "right": "yes"
+    },
+    {
+     "question": "My mother-in-law is telling everybody that Mars is entering Scorpio on 6 February 2020. Kindly check and tell whether she is correct.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is it on {date} that {planet} arrives in {sign}?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is it on May 29 2020 that Jupiter arrives in Aquarius?",
+     "right": "no"
+    },
+    {
+     "question": "Is it on 2 Jul 2021 that Venus arrives in Leo?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "hey does {planet} go into {sign} on {date}? thats what tiktok says",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "hey does Saturn go into Gemini on April 19, 2030? thats what tiktok says",
+     "right": "no"
+    },
+    {
+     "question": "hey does Mercury go into Pisces on April 10th, 2026? thats what tiktok says",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Is {date} the right date to put in my diary for {planet} moving into {sign}?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is 5 August 2030 the right date to put in my diary for the Moon moving into Libra?",
+     "right": "yes"
+    },
+    {
+     "question": "Is the 17th of February 2032 the right date to put in my diary for Mars moving into Pisces?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} doesn't enter {sign} on {date}, right?",
+   "means": "enters sign",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Venus doesn't enter Scorpio on 12 Dec 2023, right?",
+     "right": "yes"
+    },
+    {
+     "question": "Jupiter doesn't enter Gemini on 2024-05-02, right?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "I would be grateful if you could tell me whether {planet} moves into {sign} on {date}.",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "I would be grateful if you could tell me whether Venus moves into Aries on the 23rd of April 2032.",
+     "right": "no"
+    },
+    {
+     "question": "I would be grateful if you could tell me whether Sun moves into Libra on October 9, 2019.",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "ok so {planet} switches over to {sign} on {date}... is this accurate",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "ok so the Moon switches over to Capricorn on 9 May 2034... is this accurate",
+     "right": "yes"
+    },
+    {
+     "question": "ok so Saturn switches over to Taurus on 19 May 2031... is this accurate",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "For my blog I've written that {planet} makes its ingress into {sign} on {date}. Have I got that right?",
+   "means": "enters sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "For my blog I've written that the Moon makes its ingress into Sagittarius on 17 December 2028. Have I got that right?",
+     "right": "no"
+    },
+    {
+     "question": "For my blog I've written that Venus makes its ingress into Gemini on June 20, 2021. Have I got that right?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Does {planet} leave {sign} on {date}?",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Does Venus leave Scorpio on the 1st of January 2021?",
+     "right": "no"
+    },
+    {
+     "question": "Does Sun leave Cancer on Aug 16 2035?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "do i have the right date, {planet} moves out of {sign} on {date}?",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "do i have the right date, Venus moves out of Sagittarius on the 5th of September 2021?",
+     "right": "no"
+    },
+    {
+     "question": "do i have the right date, Saturn moves out of Gemini on 10 July 2034?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} says goodbye to {sign} on {date}, doesn't it?",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "the Sun says goodbye to Virgo on October 17th, 2030, doesn't it?",
+     "right": "yes"
+    },
+    {
+     "question": "Mercury says goodbye to Cancer on August 8th, 2021, doesn't it?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "does the stay of {planet} in {sign} end on {date}",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "does the stay of the Moon in Pisces end on September 30th, 2023",
+     "right": "yes"
+    },
+    {
+     "question": "does the stay of Sun in Pisces end on 10 Jan 2030",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I was told by a friend, who had it from her hairdresser of all people, that {planet} exits {sign} on {date}. Is this information correct?",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "I was told by a friend, who had it from her hairdresser of all people, that Saturn exits Aries on 20 October 2027. Is this information correct?",
+     "right": "yes"
+    },
+    {
+     "question": "I was told by a friend, who had it from her hairdresser of all people, that Saturn exits Taurus on 9 May 2030. Is this information correct?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Kindly tell me, {planet} is coming out of {sign} on {date} or not?",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Kindly tell me, Mars is coming out of Leo on the 11th of April 2021 or not?",
+     "right": "no"
+    },
+    {
+     "question": "Kindly tell me, Jupiter is coming out of Capricorn on 20 November 2021 or not?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "Is it false that {planet} leaves {sign} on {date}?",
+   "means": "leaves sign",
+   "turned_round": true,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is it false that Saturn leaves Aries on 2022-04-29?",
+     "right": "yes"
+    },
+    {
+     "question": "Is it false that Venus leaves Cancer on 8 July 2024?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "ive had enough of {planet} in {sign} honestly, is {date} the day it finally gets out of there",
+   "means": "leaves sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "ive had enough of Venus in Cancer honestly, is Jun 2 2033 the day it finally gets out of there",
+     "right": "no"
+    },
+    {
+     "question": "ive had enough of Sun in Virgo honestly, is the 16th of July 2028 the day it finally gets out of there",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {planet} in {sign} the whole time from {date} to {date2}?",
+   "means": "all of it in sign",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is Jupiter in Scorpio the whole time from October 30, 2019 to November 3rd, 2019?",
+     "right": "yes"
+    },
+    {
+     "question": "Is Sun in Gemini the whole time from Jun 17 2025 to July 1st, 2025?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "does {planet} stay in {sign} from {date} right through to {date2}",
+   "means": "all of it in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "does the Sun stay in Gemini from July 2, 2023 right through to the 6th of July 2023",
+     "right": "yes"
+    },
+    {
+     "question": "does Sun stay in Aquarius from 21 February 2035 right through to 2035-03-18",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "We're away from {date} until {date2}. Will {planet} be in {sign} every single day of the trip?",
+   "means": "all of it in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "We're away from 2025-05-08 until May 22 2025. Will Jupiter be in Taurus every single day of the trip?",
+     "right": "no"
+    },
+    {
+     "question": "We're away from 2026-08-10 until the 14th of August 2026. Will Jupiter be in Cancer every single day of the trip?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "From {date} to {date2}, is there any day on which {planet} is not in {sign}?",
+   "means": "all of it in sign",
+   "turned_round": true,
+   "seen": false,
+   "asked": [
+    {
+     "question": "From the 3rd of August 2034 to 17 Aug 2034, is there any day on which the Sun is not in Cancer?",
+     "right": "yes"
+    },
+    {
+     "question": "From August 20th, 2021 to Sep 14 2021, is there any day on which Jupiter is not in Capricorn?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "My cousin claims that {planet} is in {sign} on all the days from {date} to {date2}. Is that so?",
+   "means": "all of it in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "My cousin claims that Mercury is in Aquarius on all the days from the 15th of March 2021 to 29 March 2021. Is that so?",
+     "right": "yes"
+    },
+    {
+     "question": "My cousin claims that Sun is in Capricorn on all the days from the 29th of January 2023 to Feb 12 2023. Is that so?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "{planet} in {sign} throughout, {date} to {date2}?",
+   "means": "all of it in sign",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Mercury in Gemini throughout, 18 June 2025 to 22 Jun 2025?",
+     "right": "no"
+    },
+    {
+     "question": "Saturn in Aries throughout, May 24th, 2027 to June 7th, 2027?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is {planet} retrograde the entire time from {date} to {date2}?",
+   "means": "all of it retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "Is Saturn retrograde the entire time from the 3rd of August 2030 to August 28, 2030?",
+     "right": "no"
+    },
+    {
+     "question": "Is Jupiter retrograde the entire time from May 16, 2027 to May 20th, 2027?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "my exams run from {date} to {date2}, will {planet} be retrograde all through them",
+   "means": "all of it retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "my exams run from 30 July 2033 to 13 August 2033, will Mars be retrograde all through them",
+     "right": "no"
+    },
+    {
+     "question": "my exams run from the 18th of September 2034 to 2 Oct 2034, will Venus be retrograde all through them",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "from {date} till {date2} {planet} is continuously retrograde, correct?",
+   "means": "all of it retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "from 14 August 2035 till Aug 18 2035 Mars is continuously retrograde, correct?",
+     "right": "no"
+    },
+    {
+     "question": "from 18 November 2032 till 27 November 2032 Jupiter is continuously retrograde, correct?",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "Is there even one day from {date} to {date2} when {planet} is not retrograde?",
+   "means": "all of it retrograde",
+   "turned_round": true,
+   "seen": true,
+   "asked": [
+    {
+     "question": "Is there even one day from 11 Aug 2028 to 5 September 2028 when Saturn is not retrograde?",
+     "right": "yes"
+    },
+    {
+     "question": "Is there even one day from July 8th, 2026 to the 2nd of August 2026 when Mercury is not retrograde?",
+     "right": "yes"
+    }
+   ]
+  },
+  {
+   "wording": "does {planet} keep going backwards without a break between {date} and {date2}",
+   "means": "all of it retrograde",
+   "turned_round": false,
+   "seen": false,
+   "asked": [
+    {
+     "question": "does Mercury keep going backwards without a break between November 7, 2024 and 16 Nov 2024",
+     "right": "no"
+    },
+    {
+     "question": "does Jupiter keep going backwards without a break between 25 November 2034 and 2034-12-04",
+     "right": "no"
+    }
+   ]
+  },
+  {
+   "wording": "I'm having my kitchen done, starting on {date} and finishing on {date2}, and someone told me {planet} is retrograde for all of it. Is that true?",
+   "means": "all of it retrograde",
+   "turned_round": false,
+   "seen": true,
+   "asked": [
+    {
+     "question": "I'm having my kitchen done, starting on the 5th of October 2024 and finishing on the 14th of October 2024, and someone told me Jupiter is retrograde for all of it. Is that true?",
+     "right": "no"
+    },
+    {
+     "question": "I'm having my kitchen done, starting on December 30, 2028 and finishing on January 8, 2029, and someone told me Mercury is retrograde for all of it. Is that true?",
+     "right": "no"
+    }
+   ]
+  }
+ ]
+}

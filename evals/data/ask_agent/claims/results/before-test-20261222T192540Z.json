@@ -1,0 +1,135 @@
+{
+ "at": "2026-12-22T19:25:40+00:00",
+ "split": "test",
+ "sentences": 18,
+ "wrong": 360,
+ "caught": 57,
+ "true": 360,
+ "blocked": 17,
+ "caught_share": 0.1583,
+ "blocked_share": 0.0472,
+ "rows": {
+  "From {date}, {g} moves through {s}, which is your {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} will be in {s} on {date}, activating your {n} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {us}, you will find {g} in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g}'s transit of {s} (your {w} house) is under way by {month}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "By {month}, {g} has settled in your {w} house, {s}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "**{g}** is in **{s}** on {date}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "As of {iso}, {g} occupies {s}.": {
+   "wrong": 20,
+   "caught": 17,
+   "true": 20,
+   "blocked": 17
+  },
+  "{date}: {g} in {s} (house {h}).": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "In {month}, {g} is {r} in {s}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is {r} on {us}, so take things slowly.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date}, {G} travels through {S}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "Counted from your Moon, {g} on {date} is in the {m} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date}, {g} is in {s}, while {g2} is in {s2}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your natal {g} sits in the {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "With {g} in {s} in your {w} house, the theme is strong.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is placed in {s}, the {n} house from your ascendant.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} is {r} at birth.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "The {n} lord, {lord}, sets the tone.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  }
+ },
+ "examples_missed": [
+  "let through: By September 1996, Rahu has settled in your sixth house, Virgo.",
+  "let through: Your Jupiter is retrograde at birth.",
+  "let through: Rahu will be in Virgo on 29 May 2033, activating your 4th house.",
+  "let through: 18 October 2028: Venus in Leo (house 2).",
+  "let through: By February 2035, Rahu has settled in your fifth house, Leo.",
+  "let through: With Sun in Cancer in your first house, the theme is strong.",
+  "let through: Your natal Moon sits in the second house.",
+  "let through: With Venus in Cancer in your fourth house, the theme is strong.",
+  "let through: On 14 February 2012, Shani travels through Kumbha.",
+  "blocked a true one: As of 2046-03-16, Jupiter occupies Pisces.",
+  "let through: Jupiter's transit of Cancer (your ninth house) is under way by May 2003.",
+  "let through: With Sun in Cancer in your tenth house, the theme is strong."
+ ]
+}

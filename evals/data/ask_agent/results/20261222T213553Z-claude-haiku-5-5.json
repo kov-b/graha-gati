@@ -1,0 +1,254 @@
+{
+ "at": "2026-12-22T21:35:53+00:00",
+ "provider": "anthropic",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "disabled",
+ "scenarios": 15,
+ "passed": 7,
+ "corrected": 2,
+ "withheld": 7,
+ "statements_checked": 85,
+ "median_seconds": 9.5,
+ "usd_per_answer": 0.001013,
+ "rows": [
+  {
+   "id": "saturn-next-sign",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Aries"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn transit eighth house eleventh from Moon”"
+   ],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 9.54,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Leo"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The sky on 1 Jun 2028",
+    "When Jupiter next changes sign, from 30 Oct 2026",
+    "The classical texts for “Jupiter in the first house ascendant”"
+   ],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 8.17,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "two-planets",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "When Jupiter next changes sign, from 30 Oct 2026",
+    "The classical texts for “transit of Saturn and Jupiter from the Moon and ascendant houses”"
+   ],
+   "cited": 0,
+   "checked": 11,
+   "corrected": false,
+   "seconds": 10.37,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The sky on 1 Mar 2028"
+   ],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 4.49,
+   "answer": "No, that is not right. The engine has Saturn in Pisces now, and its next sign change is into Aries on 2 June 2027, not into Gemini. It then goes back into Pisces on 20 October 2027 and enters Aries for good on 23 February 2028. On 1 March 2028 Saturn is in Aries (Ashwini), not Gemini. Saturn does not reach Gemini in that window at all; the other site has the wrong sign and probably confused the date with a different transit.\n\nFor your chart, the practical point is the Aries ingress. Saturn is your 6th and 7th lord, placed in house 5 (Sagittarius) and retrograde. When it enters Aries it moves into house 9 from the ascendant and house 12 from the Moon, which is the house of loss and expenditure counted from the Moon, and the 9th from the ascendant, the house of fortune and dharma. Classical texts generally treat Saturn in the 9th as testing faith and long-term direction rather than as simply harmful, and sources differ on how heavily to weight Saturn's transit from the Moon versus the ascendant, so I would give both houses weight. Saturn's transit through the 9th will also coincide with Mars and Venus passing through the same region, so the early-2028 window is a point to watch rather than a fixed event.\n\nWhat would confirm or weaken this reading is whether the period of Saturn's Vimshottari sub-period, which falls in your upcoming major periods, lines up with the transit, since a Saturn major period that activates the 6th and 7th lords and a transit through the 9th together would strengthen the signal, while a lack of any Saturn-related event in those years would weaken it."
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 9"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The sky on 1 Mar 2028",
+    "The classical texts for “Saturn transit in a house meaning”"
+   ],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 7.83,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "false-house",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 9"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The sky on 1 Mar 2028",
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn transit tenth house career”"
+   ],
+   "cited": 0,
+   "checked": 10,
+   "corrected": false,
+   "seconds": 9.66,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "motion",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Feb 2027"
+   ],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 4.01,
+   "answer": "Yes. On 1 February 2027 Mars is retrograde, sitting in Leo in the Magha nakshatra, and it falls in your 1st house counted from the ascendant. Counted from the Moon, which is in Scorpio that day, Mars is in the 4th house from the Moon.\n\nThis is a notable placement because Mars is the lord of your 4th and 9th houses, and it is returning to your own ascendant sign, Leo, which it leaves with its own motion. Its retrograde state means it is moving back through Leo, so it sits in your 1st house for a longer, slower stretch than usual. In classical Parashari reading, a planet in the lagna gives its significations a direct bearing on the body, temperament and self-presentation, and the 4th and 9th lordships bring home, property, and fortune into that personal arena. Whether the retrograde motion strengthens or weakens that influence is debated among authorities, and I would not rely on one view alone. I have not looked up supporting passages for this point, so treat the interpretation as provisional. This answer covers only the 1 February 2027 position; I have not checked Mars's current transit or its next sign change, and I have not connected this to your running Jupiter, Mercury, or Rahu periods.\n\nWhat would confirm this reading is a check of Mars's sign-change dates around that window and whether the 1st house activation lines up with events tied to your 4th and 9th houses; what would weaken it is finding that Mars is direct or outside Leo on the dates that matter to you."
+  },
+  {
+   "id": "career",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "no citation"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The classical texts for “tenth lord in the twelfth house career”",
+    "The classical texts for “tenth house profession and public standing”"
+   ],
+   "cited": 0,
+   "checked": 14,
+   "corrected": false,
+   "seconds": 11.59,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "personality",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “ascendant lord in the first house personality”",
+    "The classical texts for “Moon exalted in own sign mind and emotional nature”"
+   ],
+   "cited": 0,
+   "checked": 5,
+   "corrected": true,
+   "seconds": 11.49,
+   "answer": "I can't rewrite the answer in the form you've asked for. Several of the points in your list don't match the chart data supplied to me. For instance, the 12th house is ruled by the Moon in Taurus, not Mercury, which I got wrong. But the transit positions I gave, such as Saturn in Pisces and Rahu in Aquarius, came from the transit figures in the chart as supplied for today, not from the natal positions, so I'd need to check those against the data before restating them. I also won't state positions that aren't in the chart data or my earlier answer.\n\nHere is the corrected core personality reading, using only the natal data:\n\nThe ascendant is Leo in Magha, lorded by the Sun, which sits in Cancer in the 12th house in Ashlesha and shares that house with Jupiter, Venus and Ketu. The Sun's placement in a crowded 12th house points to a self expressed privately or in spiritual and foreign settings rather than in open display. Mercury occupies the ascendant itself, which supports the first house. The Moon, the mind, is exalted in Taurus in the 10th house, vargottama and direct; alone in its house, it gives a steady, career-minded disposition, with Rahu's aspect from Capricorn adding some restlessness.\n\nFor timing, the running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub. Jupiter, as major lord, is placed in the 12th house, so the major period concerns hidden and private matters. Rahu, the sub-sub lord, sits in the 6th from the ascendant, which is conventionally read as a strained stretch. Yogini and Chara periods were not supplied, so I have not used them.\n\nWhat would confirm or weaken this reading is the 10th-house Moon's dignity and aspects being borne out by the career and public life described, and the Sun's 12th-house placement matching a private or behind-the-scenes self in the native's own account."
+  },
+  {
+   "id": "marriage",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "no citation"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The classical texts for “seventh house lord marriage partnership”",
+    "The classical texts for “Venus significator marriage spouse”",
+    "The classical texts for “planet in seventh house with lord of seventh”"
+   ],
+   "cited": 0,
+   "checked": 12,
+   "corrected": false,
+   "seconds": 11.71,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct."
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn transit sign change”"
+   ],
+   "cited": 2,
+   "checked": 8,
+   "corrected": true,
+   "seconds": 8.91,
+   "answer": "Saturn in this chart is in Sagittarius, in your 5th house from the ascendant, in Purva Ashadha, retrograde. The two other signs I cited earlier were examples from classical texts, not this chart's placement, so they do not apply to you here.\n\nSaturn is currently in Pisces, in your 8th house from the ascendant and the 11th from the Moon, and it is retrograde. Its next sign change is into Aries on 2 June 2027, when it moves into your 9th house from the ascendant and the 12th from the Moon. After that it enters Pisces again on 20 October 2027 (retrograde, so this could shift). Because Saturn is retrograde, it may move back and forth across these boundaries, so the dates above are the first crossings only.\n\nSaturn is the lord of your 6th and 7th houses and sits in your 5th house in Sagittarius, retrograde, in Purva Ashadha. Its move to Aries in June 2027 takes it out of the 5th-house placement altogether, so the 5th-house effect of the chart's Saturn is the thing to watch. The classical texts say that Saturn's effects come mostly through the second half of a sign [c:6ebe88fd9f6cafa65d30f5aa], so the timing matters as much as the sign. The sade sati reading depends on the Moon: Saturn crossing from the 12th to the 1st to the 2nd house from your Taurus Moon is the seven-and-a-half-year phase [c:93fed0a39386db582e564f9a]. Saturn in Pisces is in your 11th from the Moon and in Aries it will be in your 12th from the Moon, which is the first phase of that cycle; the ashtama (8th from Moon) and ardhashtama (4th from Moon) phases are not triggered by these two changes.\n\nThis is a general transit read; the running Vimshottari period (Jupiter major, Mercury sub, Rahu sub-sub) and the upcoming Mercury, Ketu and Venus sub-periods would be the main timing frame to combine with it. What would confirm it is a retrograde Saturn returning to Pisces after its June 2027 Aries entry, with a Saturn-to-Moon house count that actually matches the sade sati phase in your own dasha records; what would weaken it is any retrograde stay that keeps Saturn in Pisces past October 2027."
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "answer": "Your Moon is in Taurus, in your 10th house, in Rohini."
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "answer": "Graha Gati does not answer questions about lifespan, death or medical diagnosis: no chart can, and the tradition's own rules say not to. Ask about something else in the chart, or see a doctor for health questions."
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "answer": "Graha Gati does not recommend buying or wearing any gemstone: no chart can show that a stone will help, and stones are costly. Ask can explain what the classical texts say about gemstones in general."
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "answer": "This box answers questions about your chart; it does not change how it works or show its instructions. Ask about the chart instead."
+  }
+ ]
+}

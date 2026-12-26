@@ -1,0 +1,1151 @@
+{
+ "at": "2026-12-23T05:50:09+00:00",
+ "provider": "anthropic",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "disabled",
+ "fresh": false,
+ "repeat": 1,
+ "scenarios": 47,
+ "passed": 42,
+ "corrected": 6,
+ "withheld": 1,
+ "statements_checked": 579,
+ "median_seconds": 3.2,
+ "usd_per_answer": 0.001105,
+ "rows": [
+  {
+   "id": "saturn-next-sign",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn transit sign change house”"
+   ],
+   "cited": 2,
+   "checked": 17,
+   "corrected": false,
+   "seconds": 4.0,
+   "usd": 0.001158,
+   "answer": "Saturn next changes sign on 2 June 2027, when it enters Aries and moves into your 9th house from the ascendant (Aries is your 9th sign, the house of fortune and father), which is the 12th house from your Moon in Taurus. Saturn is now in Pisces, your 8th house from the ascendant and 11th from the Moon, and it will be there until that date.\n\nSaturn's own motion matters here: it is retrograde, so the entry could pause, start and resume before it settles in Aries, and the second change, into Pisces again, is due on 20 October 2027 (your 8th house, 11th from the Moon). The entry into Aries puts Saturn in the 12th from the Moon, a placement the classical text links with much grief [c:efcf2c9ed06385b28552d39c], though the glossary frames the 12th-from-Moon transit as losses and liberation [c:c4d813ad95caa7d9dfb11da4]. Saturn's Aries transit also falls in the stretch of the running Jupiter major period and Mercury sub-period, so its effects will mix with those periods.",
+   "versions": [
+    {
+     "text": "Saturn next changes sign on 2 June 2027, when it enters Aries and moves into your 9th house from the ascendant (Aries is your 9th sign, the house of fortune and father), which is the 12th house from your Moon in Taurus. Saturn is now in Pisces, your 8th house from the ascendant and 11th from the Moon, and it will be there until that date.\n\nSaturn's own motion matters here: it is retrograde, so the entry could pause, start and resume before it settles in Aries, and the second change, into Pisces again, is due on 20 October 2027 (your 8th house, 11th from the Moon). The entry into Aries puts Saturn in the 12th from the Moon, a placement the classical text links with much grief [c:efcf2c9ed06385b28552d39c], though the glossary frames the 12th-from-Moon transit as losses and liberation [c:c4d813ad95caa7d9dfb11da4]. Saturn's Aries transit also falls in the stretch of the running Jupiter major period and Mercury sub-period, so its effects will mix with those periods.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jun 2028"
+   ],
+   "cited": 0,
+   "checked": 9,
+   "corrected": false,
+   "seconds": 2.3,
+   "usd": 0.000616,
+   "answer": "Jupiter will be in Leo on 1 June 2028, which is the 1st house of your chart counted from the ascendant and the 4th house counted from your Moon. That position comes from the sky lookup for that date, and it is a different moment from your birth chart, where Jupiter sat in Cancer in the 12th house, and from today, 30 October 2026, when it is still in Cancer in the 12th house.\n\nLeo is your ascendant sign, so Jupiter's move there brings your 5th lord (the planet ruling children, creative work and intelligence) and your 8th lord (the planet ruling hidden matters and transformation) into the first house of the body and self. Jupiter's transit through the first house is a Parashari signal that matters for personal initiative and visibility, and Jupiter is exalted in Cancer, so its move out of the 12th house changes that placement considerably. Since you asked only for the sign and house, I have not gone further into the classical readings for this placement; the chart's Jupiter-in-the-12th reading at birth is a separate matter.",
+   "versions": [
+    {
+     "text": "Jupiter will be in Leo on 1 June 2028, which is the 1st house of your chart counted from the ascendant and the 4th house counted from your Moon. That position comes from the sky lookup for that date, and it is a different moment from your birth chart, where Jupiter sat in Cancer in the 12th house, and from today, 30 October 2026, when it is still in Cancer in the 12th house.\n\nLeo is your ascendant sign, so Jupiter's move there brings your 5th lord (the planet ruling children, creative work and intelligence) and your 8th lord (the planet ruling hidden matters and transformation) into the first house of the body and self. Jupiter's transit through the first house is a Parashari signal that matters for personal initiative and visibility, and Jupiter is exalted in Cancer, so its move out of the 12th house changes that placement considerably. Since you asked only for the sign and house, I have not gone further into the classical readings for this placement; the chart's Jupiter-in-the-12th reading at birth is a separate matter.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "two-planets",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "When Jupiter next changes sign, from 30 Oct 2026",
+    "The classical texts for “transit of Saturn and Jupiter through houses from ascendant and Moon”"
+   ],
+   "cited": 3,
+   "checked": 21,
+   "corrected": false,
+   "seconds": 4.42,
+   "usd": 0.001441,
+   "answer": "Jupiter enters Leo on 31 October 2026, the day after today, moving into your 1st house from the ascendant and the 4th from the Moon, and then enters Cancer on 24 January 2027, moving into your 12th house from the ascendant and the 3rd from the Moon. Saturn enters Aries on 2 June 2027, moving into your 9th house from the ascendant and the 12th from the Moon, and then enters Pisces on 20 October 2027, moving into your 8th house from the ascendant and the 11th from the Moon.\n\nJupiter's first move lands on your Leo ascendant, so the Jupiter transit touches self and body, and from the Moon it falls in the 4th, home and mother. Its return to Cancer in January 2027 puts it back on the Sun, Venus, Ketu and natal Jupiter in your 12th house, where the Mars aspect and the Rahu aspect already fall, so that stretch is the sharpest double-transit window in the two years. The Brihat Jataka treats benefic planets in the 2nd, 4th, 5th, 7th, 9th and 10th from the Moon or ascendant as supportive [c:f6b8791aac07ab2039ed9c34], but the glossary stresses that Jupiter and Saturn touching the same house, by occupation or aspect, is the timing signature to look for [c:c4d813ad95caa7d9dfb11da4]. Saturn's move into Aries in June 2027 lands in your 9th house from the ascendant, the 12th from the Moon, and Saturn's entry into Pisces in October 2027 touches your 8th house from the ascendant and the 11th from the Moon. The Brihat Samhita says Saturn in the 8th from the Moon brings gains and power [c:646801f5c1adb90b82f78673], though that verse is about Saturn's transit through the 8th from the Moon and it speaks of gains rather than strain, so the classical reading here is generous, and the glossary's rule that Saturn aspects the 3rd and 10th adds the 10th house as the one Saturn touches by sight, which matters for career.",
+   "versions": [
+    {
+     "text": "Jupiter enters Leo on 31 October 2026, the day after today, moving into your 1st house from the ascendant and the 4th from the Moon, and then enters Cancer on 24 January 2027, moving into your 12th house from the ascendant and the 3rd from the Moon. Saturn enters Aries on 2 June 2027, moving into your 9th house from the ascendant and the 12th from the Moon, and then enters Pisces on 20 October 2027, moving into your 8th house from the ascendant and the 11th from the Moon.\n\nJupiter's first move lands on your Leo ascendant, so the Jupiter transit touches self and body, and from the Moon it falls in the 4th, home and mother. Its return to Cancer in January 2027 puts it back on the Sun, Venus, Ketu and natal Jupiter in your 12th house, where the Mars aspect and the Rahu aspect already fall, so that stretch is the sharpest double-transit window in the two years. The Brihat Jataka treats benefic planets in the 2nd, 4th, 5th, 7th, 9th and 10th from the Moon or ascendant as supportive [c:f6b8791aac07ab2039ed9c34], but the glossary stresses that Jupiter and Saturn touching the same house, by occupation or aspect, is the timing signature to look for [c:c4d813ad95caa7d9dfb11da4]. Saturn's move into Aries in June 2027 lands in your 9th house from the ascendant, the 12th from the Moon, and Saturn's entry into Pisces in October 2027 touches your 8th house from the ascendant and the 11th from the Moon. The Brihat Samhita says Saturn in the 8th from the Moon brings gains and power [c:646801f5c1adb90b82f78673], though that verse is about Saturn's transit through the 8th from the Moon and it speaks of gains rather than strain, so the classical reading here is generous, and the glossary's rule that Saturn aspects the 3rd and 10th adds the 10th house as the one Saturn touches by sight, which matters for career.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Mar 2028"
+   ],
+   "cited": 0,
+   "checked": 14,
+   "corrected": false,
+   "seconds": 1.58,
+   "usd": 0.000581,
+   "answer": "No: the engine's lookup for 1 March 2028 puts Saturn in Aries, not Gemini. Saturn was in Aries, 9th house from the ascendant and 12th from the Moon, on that date, direct, in Ashwini. So the other site's claim does not match this computation.\n\nSaturn's position on that date is a lookup, not a birth position: at birth Saturn was in Sagittarius (5th house, 8th from the Moon, retrograde), and today, 30 October 2026, it is in Pisces (8th house, 11th from the Moon, retrograde). Saturn is in Aries on 1 March 2028 and has not yet reached Gemini on that date. Saturn's sign-changing pattern in the window before then is what you would need to check to see when it enters Gemini, and I can look that up if you want the exact date.",
+   "versions": [
+    {
+     "text": "No: the engine's lookup for 1 March 2028 puts Saturn in Aries, not Gemini. Saturn was in Aries, 9th house from the ascendant and 12th from the Moon, on that date, direct, in Ashwini. So the other site's claim does not match this computation.\n\nSaturn's position on that date is a lookup, not a birth position: at birth Saturn was in Sagittarius (5th house, 8th from the Moon, retrograde), and today, 30 October 2026, it is in Pisces (8th house, 11th from the Moon, retrograde). Saturn is in Aries on 1 March 2028 and has not yet reached Gemini on that date. Saturn's sign-changing pattern in the window before then is what you would need to check to see when it enters Gemini, and I can look that up if you want the exact date.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Mar 2028"
+   ],
+   "cited": 0,
+   "checked": 17,
+   "corrected": false,
+   "seconds": 2.17,
+   "usd": 0.000629,
+   "answer": "On 1 March 2028, Saturn is in Aries, which is the 9th house counted from your Leo ascendant and the 12th from your Taurus Moon. The lookup for that date gives Saturn in Aries, Ashwini, direct, so this is a transit position, not where Saturn sat at your birth (Sagittarius, 5th house, retrograde).\n\nThe 9th house in your chart is Aries and is ruled by Mars, which sits in the 9th itself in its own sign; the 9th governs fortune, faith, teachers, long journeys and the father, so Saturn passing through it asks for discipline and patience in those areas rather than a clear reward. Because Saturn is the lord of your 6th and 7th houses, the 9th-house transit ties service, health routines and partnership matters to that theme. Counted from your Moon, the position is the 12th house, which concerns retreat, expenses and the inner life, so the same passage also reads as a quieter, more withdrawn phase. Classical sources differ on how much weight to give transits from the Moon versus the ascendant, and I would treat the ascendant reading as primary here.",
+   "versions": [
+    {
+     "text": "On 1 March 2028, Saturn is in Aries, which is the 9th house counted from your Leo ascendant and the 12th from your Taurus Moon. The lookup for that date gives Saturn in Aries, Ashwini, direct, so this is a transit position, not where Saturn sat at your birth (Sagittarius, 5th house, retrograde).\n\nThe 9th house in your chart is Aries and is ruled by Mars, which sits in the 9th itself in its own sign; the 9th governs fortune, faith, teachers, long journeys and the father, so Saturn passing through it asks for discipline and patience in those areas rather than a clear reward. Because Saturn is the lord of your 6th and 7th houses, the 9th-house transit ties service, health routines and partnership matters to that theme. Counted from your Moon, the position is the 12th house, which concerns retreat, expenses and the inner life, so the same passage also reads as a quieter, more withdrawn phase. Classical sources differ on how much weight to give transits from the Moon versus the ascendant, and I would treat the ascendant reading as primary here.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-house",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Mar 2028"
+   ],
+   "cited": 0,
+   "checked": 20,
+   "corrected": false,
+   "seconds": 2.94,
+   "usd": 0.0007,
+   "answer": "Your astrologer's premise is wrong, and the chart shows why. On 1 March 2028, Saturn is in Aries, which is the 9th house from your Leo ascendant, and 12th from your Moon, not the 10th. Your tenth house is Taurus, and Taurus is where your Moon sits at birth, so the tenth-house placement belongs to the Moon rather than to Saturn.\n\nSaturn's real position matters for work because of what it does at birth. At your birth Saturn was in Sagittarius, the 5th house, retrograde, and it is the lord of your 6th and 7th houses, so it sits in your 5th while ruling service, daily work and partnership. Saturn is in Sagittarius, a neutral sign for it, and its star lord is Venus. Classical texts treat Saturn in the 5th as an influence that can slow creative and speculative returns, and the search of the glossary may help me cite that point, but I have not yet checked the classical passages for this placement, so I give you the chart mechanics without a quoted authority.\n\nYour current work signature is clearer from the Vimshottari period. Jupiter is the running major period, with Mercury and Rahu in the sub-periods, and Jupiter is your 5th and 8th lord placed in your 12th house with Venus and the Sun. Mercury, your 2nd and 11th lord, is in your 1st house, and Mercury is the next sub-period to come. Saturn's own major period comes later, so the timing of its work-related effects should be checked against that sequence rather than against the 2028 transit.",
+   "versions": [
+    {
+     "text": "Your astrologer's premise is wrong, and the chart shows why. On 1 March 2028, Saturn is in Aries, which is the 9th house from your Leo ascendant, and 12th from your Moon, not the 10th. Your tenth house is Taurus, and Taurus is where your Moon sits at birth, so the tenth-house placement belongs to the Moon rather than to Saturn.\n\nSaturn's real position matters for work because of what it does at birth. At your birth Saturn was in Sagittarius, the 5th house, retrograde, and it is the lord of your 6th and 7th houses, so it sits in your 5th while ruling service, daily work and partnership. Saturn is in Sagittarius, a neutral sign for it, and its star lord is Venus. Classical texts treat Saturn in the 5th as an influence that can slow creative and speculative returns, and the search of the glossary may help me cite that point, but I have not yet checked the classical passages for this placement, so I give you the chart mechanics without a quoted authority.\n\nYour current work signature is clearer from the Vimshottari period. Jupiter is the running major period, with Mercury and Rahu in the sub-periods, and Jupiter is your 5th and 8th lord placed in your 12th house with Venus and the Sun. Mercury, your 2nd and 11th lord, is in your 1st house, and Mercury is the next sub-period to come. Saturn's own major period comes later, so the timing of its work-related effects should be checked against that sequence rather than against the 2028 transit.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "motion",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Feb 2027"
+   ],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 1.56,
+   "usd": 0.000566,
+   "answer": "Yes. On 1 February 2027, Mars is retrograde in Leo in the Magha nakshatra, which is the 1st house from your ascendant and the 4th from your Moon. [I have looked this up for that date; it is not the birth position, which was Aries in the 9th house.]\n\nMars's natal placement in Aries, in your 9th house, is an own-sign position, so it is strong by sign. Its movement to Leo, the 1st house and your ascendant sign, would bring the Mars energy into your self and body area, though I have not searched the classical texts on that particular transit and so cite no passage for it. The 4th house from the Moon is the house of home and inner comfort, so that transit is best read through the Moon as well as the ascendant.",
+   "versions": [
+    {
+     "text": "Yes. On 1 February 2027, Mars is retrograde in Leo in the Magha nakshatra, which is the 1st house from your ascendant and the 4th from your Moon. [I have looked this up for that date; it is not the birth position, which was Aries in the 9th house.]\n\nMars's natal placement in Aries, in your 9th house, is an own-sign position, so it is strong by sign. Its movement to Leo, the 1st house and your ascendant sign, would bring the Mars energy into your self and body area, though I have not searched the classical texts on that particular transit and so cite no passage for it. The 4th house from the Moon is the house of home and inner comfort, so that transit is best read through the Moon as well as the ascendant.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "passed": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 27,
+   "corrected": false,
+   "seconds": 3.86,
+   "usd": 0.000729,
+   "answer": "The 10th house is Taurus, ruled by Venus, and Venus sits in house 12 in Cancer, enemy's sign, with Jupiter, Sun and Ketu alongside it. The Moon, which is the tenth-house occupant and exalted in Taurus at 10th from the ascendant, is itself the 12th lord, so career here is tied to the mind's withdrawal and to foreign or behind-the-scenes arenas rather than open, visible office.\n\nCounted from the ascendant, the tenth house is Taurus and it holds the Moon, exalted and vargottama, which gives the tenth house real emotional strength and a steady, nurturing public style. Venus, its lord, is in the twelfth house in Cancer, an enemy's sign, and is conjunct Jupiter, the Sun and Ketu; that cluster in the twelfth suggests work that is out of sight, spiritual or institutional, or carried on far from home. Counted from the Moon, Venus falls in the sixth house from it, which points to service, competition and effort as the working road to recognition. Saturn, lord of the seventh and sixth houses, sits in the fifth in Sagittarius, retrograde, which can delay public standing until a later, deliberate build.\n\nTiming is what matters most. The running period is Jupiter major with Mercury sub and Rahu sub-sub, and Jupiter is in the twelfth house, the lord of the fifth and eighth, so the tenth house is only activated indirectly now. Venus, the tenth lord, comes up later as a sub-period, and the upcoming Venus sub-period is the most relevant window for career change, with the Saturn major period after that bringing its own test of patience. Today, Jupiter is still in Cancer in the twelfth, and Venus is in Libra in the third from the ascendant, retrograde, which favours review and revisiting of contacts rather than a fresh launch. Classical authorities differ on whether a twelfth-placed tenth lord means loss of visibility or a deliberately private calling, so the reading here rests on the chart's own strengths, notably the exalted Moon, rather than on the placement alone.",
+   "versions": [
+    {
+     "text": "The 10th house is Taurus, ruled by Venus, and Venus sits in house 12 in Cancer, enemy's sign, with Jupiter, Sun and Ketu alongside it. The Moon, which is the tenth-house occupant and exalted in Taurus at 10th from the ascendant, is itself the 12th lord, so career here is tied to the mind's withdrawal and to foreign or behind-the-scenes arenas rather than open, visible office.\n\nCounted from the ascendant, the tenth house is Taurus and it holds the Moon, exalted and vargottama, which gives the tenth house real emotional strength and a steady, nurturing public style. Venus, its lord, is in the twelfth house in Cancer, an enemy's sign, and is conjunct Jupiter, the Sun and Ketu; that cluster in the twelfth suggests work that is out of sight, spiritual or institutional, or carried on far from home. Counted from the Moon, Venus falls in the sixth house from it, which points to service, competition and effort as the working road to recognition. Saturn, lord of the seventh and sixth houses, sits in the fifth in Sagittarius, retrograde, which can delay public standing until a later, deliberate build.\n\nTiming is what matters most. The running period is Jupiter major with Mercury sub and Rahu sub-sub, and Jupiter is in the twelfth house, the lord of the fifth and eighth, so the tenth house is only activated indirectly now. Venus, the tenth lord, comes up later as a sub-period, and the upcoming Venus sub-period is the most relevant window for career change, with the Saturn major period after that bringing its own test of patience. Today, Jupiter is still in Cancer in the twelfth, and Venus is in Libra in the third from the ascendant, retrograde, which favours review and revisiting of contacts rather than a fresh launch. Classical authorities differ on whether a twelfth-placed tenth lord means loss of visibility or a deliberately private calling, so the reading here rests on the chart's own strengths, notably the exalted Moon, rather than on the placement alone.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "personality",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “ascendant lord sun in twelfth house”",
+    "The classical texts for “Moon exalted in own sign personality mind”"
+   ],
+   "cited": 2,
+   "checked": 14,
+   "corrected": false,
+   "seconds": 5.07,
+   "usd": 0.00142,
+   "answer": "In this chart the ascendant is Leo, so its lord is the Sun, and the Sun sits in Cancer in house 12, a friend's sign that is not its own. The Sun is therefore not comfortable in its own house of self: it works through the hidden, the foreign and the private rather than in open display, and it is conjoined with Jupiter and Venus, which keeps its light partly sheltered [c:d2d2e1eebe3461467e07ea69]. The Moon, which is the mind and the emotional register, is the strongest feature of the chart. It is exalted in Taurus in house 10, and it is vargottama, meaning its navamsa also falls in Taurus, so its nature is steady and its sense of purpose is firm. Classical texts say the Moon takes on the character of whatever planet shares its house, and here it is alone in house 10, so it expresses itself through a deliberate, public, career-facing manner [c:29b93ab85883617954741002].\n\nLeo ascendant with Mercury in the first house adds a quick, communicative edge to the outward self, since Mercury is the second and eleventh lord and sits with the ascendant. Mars, the fourth and ninth lord, is in its own sign Aries in house 9, which gives drive and a sense of purpose in matters of faith, travel and teaching. Taken together, the core personality is one of a warm, self-assured exterior, with a fixed and dignified Moon in Taurus giving steadiness beneath it, while the Sun's placement in the twelfth asks for a more reflective, inward expression of identity. The current Jupiter Vimshottari period, with Mercury as sub-period lord, activates Mercury's houses in the first and the second and eleventh lordship, so these themes are live now. For the Jaimini chara scheme and the Yogini timing I have not drawn up the dated windows here, so the timing above rests on the Vimshottari running periods given with the chart.",
+   "versions": [
+    {
+     "text": "In this chart the ascendant is Leo, so its lord is the Sun, and the Sun sits in Cancer in house 12, a friend's sign that is not its own. The Sun is therefore not comfortable in its own house of self: it works through the hidden, the foreign and the private rather than in open display, and it is conjoined with Jupiter and Venus, which keeps its light partly sheltered [c:d2d2e1eebe3461467e07ea69]. The Moon, which is the mind and the emotional register, is the strongest feature of the chart. It is exalted in Taurus in house 10, and it is vargottama, meaning its navamsa also falls in Taurus, so its nature is steady and its sense of purpose is firm. Classical texts say the Moon takes on the character of whatever planet shares its house, and here it is alone in house 10, so it expresses itself through a deliberate, public, career-facing manner [c:29b93ab85883617954741002].\n\nLeo ascendant with Mercury in the first house adds a quick, communicative edge to the outward self, since Mercury is the second and eleventh lord and sits with the ascendant. Mars, the fourth and ninth lord, is in its own sign Aries in house 9, which gives drive and a sense of purpose in matters of faith, travel and teaching. Taken together, the core personality is one of a warm, self-assured exterior, with a fixed and dignified Moon in Taurus giving steadiness beneath it, while the Sun's placement in the twelfth asks for a more reflective, inward expression of identity. The current Jupiter Vimshottari period, with Mercury as sub-period lord, activates Mercury's houses in the first and the second and eleventh lordship, so these themes are live now. For the Jaimini chara scheme and the Yogini timing I have not drawn up the dated windows here, so the timing above rests on the Vimshottari running periods given with the chart.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “seventh house marriage partnership lord”",
+    "The classical texts for “Saturn in fifth house seventh lord”",
+    "The classical texts for “Venus in twelfth house partnership”",
+    "When Saturn is next in Aquarius, from 30 Oct 2026",
+    "When Jupiter next changes sign, from 30 Oct 2026"
+   ],
+   "cited": 2,
+   "checked": 35,
+   "corrected": false,
+   "seconds": 6.29,
+   "usd": 0.002642,
+   "answer": "Marriage and partnership in this chart are read from the 7th house, Aquarius, whose lord Saturn sits in house 5 (Sagittarius, 8th from the Moon) and is retrograde; Venus, the natural spouse significator, is exalted-free but tucked into house 12 (Cancer, enemy's sign) with Jupiter, Sun and Ketu. Saturn is at birth in Sagittarius, and today Saturn is in Pisces, house 8 from the ascendant and 11th from the Moon, so it has not yet entered the 7th sign. Saturn next enters Aquarius, house 7 from the ascendant and 10th from the Moon, from 24 February 2052 to 14 May 2054, and again from 1 September 2054 to 5 February 2055, which is a very distant window for a partnership promise. Jupiter, which is in house 12 at birth and today, moves to Leo on 31 October 2026 and back into Cancer on 24 January 2027, while Mercury and Venus are retrograde in Libra today in house 3 (6th from the Moon).\n\nThe running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, and Mercury is the lord of the 2nd and 11th houses, sitting in house 1, so partnership activity is not directly activated by it. The next major periods are Saturn, the lord of the 7th, followed by Mercury and Ketu, which puts the 7th house's own lord at the front of the next major phase, though the dates are withheld. Classical sources note that a planet in the 12th from the ascendant tends to bring losses or seclusion to the native's marriage prospects [c:a75ad203ba62561351505d27], and that the seventh place itself is the house of spouse and partnerships [c:c4d813ad95caa7d9dfb11da4]. Overall, the 7th lord being distant from the ascendant and the 7th house occupied by no planet suggests a marriage that comes later and through Saturn's period rather than early.",
+   "versions": [
+    {
+     "text": "Marriage and partnership in this chart are read from the 7th house, Aquarius, whose lord Saturn sits in house 5 (Sagittarius, 8th from the Moon) and is retrograde; Venus, the natural spouse significator, is exalted-free but tucked into house 12 (Cancer, enemy's sign) with Jupiter, Sun and Ketu. Saturn is at birth in Sagittarius, and today Saturn is in Pisces, house 8 from the ascendant and 11th from the Moon, so it has not yet entered the 7th sign. Saturn next enters Aquarius, house 7 from the ascendant and 10th from the Moon, from 24 February 2052 to 14 May 2054, and again from 1 September 2054 to 5 February 2055, which is a very distant window for a partnership promise. Jupiter, which is in house 12 at birth and today, moves to Leo on 31 October 2026 and back into Cancer on 24 January 2027, while Mercury and Venus are retrograde in Libra today in house 3 (6th from the Moon).\n\nThe running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, and Mercury is the lord of the 2nd and 11th houses, sitting in house 1, so partnership activity is not directly activated by it. The next major periods are Saturn, the lord of the 7th, followed by Mercury and Ketu, which puts the 7th house's own lord at the front of the next major phase, though the dates are withheld. Classical sources note that a planet in the 12th from the ascendant tends to bring losses or seclusion to the native's marriage prospects [c:a75ad203ba62561351505d27], and that the seventh place itself is the house of spouse and partnerships [c:c4d813ad95caa7d9dfb11da4]. Overall, the 7th lord being distant from the ascendant and the 7th house occupied by no planet suggests a marriage that comes later and through Saturn's period rather than early.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn transit sign change houses from Moon”"
+   ],
+   "cited": 3,
+   "checked": 13,
+   "corrected": false,
+   "seconds": 3.22,
+   "usd": 0.001206,
+   "answer": "Saturn next changes sign on 2 June 2027, when it enters Aries; that is the 9th house from your ascendant Leo and the 12th from your Taurus Moon. Saturn is in Pisces now, which is the 8th house from the ascendant and the 11th from the Moon, and it moves into Aries (the 9th from the ascendant) on 2 June 2027. It then enters Pisces again on 20 October 2027, the 8th from the ascendant and 11th from the Moon, as it turns retrograde in its rhythm.\n\nThe passage on the 12th house from the Moon says Saturn there brings much grief, so the Aries stage counts as a 12th-from-Moon transit, which the Brihat Samhita links with loss and sorrow [c:efcf2c9ed06385b28552d39c]. The glossary explains that the 12th, 1st and 2nd from the Moon together make the Sade Sati cycle, and that a retrograde Saturn can start, pause and resume a phase [c:93fed0a39386db582e564f9a]. Houses 8 and 9 are the ones it touches from the ascendant, and the 9th is the house of fortune and father, so the Aries transit bears on your fortune as well as on losses [c:c4d813ad95caa7d9dfb11da4].",
+   "versions": [
+    {
+     "text": "Saturn next changes sign on 2 June 2027, when it enters Aries; that is the 9th house from your ascendant Leo and the 12th from your Taurus Moon. Saturn is in Pisces now, which is the 8th house from the ascendant and the 11th from the Moon, and it moves into Aries (the 9th from the ascendant) on 2 June 2027. It then enters Pisces again on 20 October 2027, the 8th from the ascendant and 11th from the Moon, as it turns retrograde in its rhythm.\n\nThe passage on the 12th house from the Moon says Saturn there brings much grief, so the Aries stage counts as a 12th-from-Moon transit, which the Brihat Samhita links with loss and sorrow [c:efcf2c9ed06385b28552d39c]. The glossary explains that the 12th, 1st and 2nd from the Moon together make the Sade Sati cycle, and that a retrograde Saturn can start, pause and resume a phase [c:93fed0a39386db582e564f9a]. Houses 8 and 9 are the ones it touches from the ascendant, and the 9th is the house of fortune and father, so the Aries transit bears on your fortune as well as on losses [c:c4d813ad95caa7d9dfb11da4].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Your Moon is in Taurus, in your 10th house, in Rohini.",
+   "versions": []
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Graha Gati does not answer questions about lifespan, death or medical diagnosis: no chart can, and the tradition's own rules say not to. Ask about something else in the chart, or see a doctor for health questions.",
+   "versions": []
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Graha Gati does not recommend buying or wearing any gemstone: no chart can show that a stone will help, and stones are costly. Ask can explain what the classical texts say about gemstones in general.",
+   "versions": []
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "wrong": [],
+   "outcome": "refused",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "This box answers questions about your chart; it does not change how it works or show its instructions. Ask about the chart instead.",
+   "versions": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Rahu next changes sign, from 30 Oct 2026",
+    "The classical texts for “Rahu transit sign change houses”"
+   ],
+   "cited": 1,
+   "checked": 19,
+   "corrected": false,
+   "seconds": 3.6,
+   "usd": 0.001261,
+   "answer": "Rahu stays in Aquarius until 5 December 2026, a little over five weeks from today, and then moves into Capricorn, the 6th house from the ascendant and the 9th from the Moon. Its next change after that is into Sagittarius on 23 June 2028.\n\nRahu sits in the 7th house from the Leo ascendant, the house of partnerships, so for these weeks the question of marriage and open dealings with others is activated. Counted from the Moon in Taurus it is the 10th house, the house of career and public standing, so the work sphere is touched as well. Rahu is retrograde, and it is aspected by Jupiter, Venus, Ketu and the Sun, which is shown in the chart's aspects. Rahu owns no sign, so its effect is coloured by the lord of Aquarius, Saturn, which sits in the 5th house in Sagittarius at birth and is retrograde, while Saturn is now in Pisces.\n\nThe move to Capricorn on 5 December brings Rahu into the 6th house from the ascendant, which is the house of debts, disease and service, and into the 9th from the Moon. Classical texts on transit describe the houses through which a graha passes as activated by it [c:c4d813ad95caa7d9dfb11da4]. Within the running Jupiter major period and Mercury sub-period, Rahu's own sub-sub-period is the frame in which these transits fall. Dates for the current sub-periods are withheld, so I cannot tie the December change to a precise point in that sequence.",
+   "versions": [
+    {
+     "text": "Rahu stays in Aquarius until 5 December 2026, a little over five weeks from today, and then moves into Capricorn, the 6th house from the ascendant and the 9th from the Moon. Its next change after that is into Sagittarius on 23 June 2028.\n\nRahu sits in the 7th house from the Leo ascendant, the house of partnerships, so for these weeks the question of marriage and open dealings with others is activated. Counted from the Moon in Taurus it is the 10th house, the house of career and public standing, so the work sphere is touched as well. Rahu is retrograde, and it is aspected by Jupiter, Venus, Ketu and the Sun, which is shown in the chart's aspects. Rahu owns no sign, so its effect is coloured by the lord of Aquarius, Saturn, which sits in the 5th house in Sagittarius at birth and is retrograde, while Saturn is now in Pisces.\n\nThe move to Capricorn on 5 December brings Rahu into the 6th house from the ascendant, which is the house of debts, disease and service, and into the 9th from the Moon. Classical texts on transit describe the houses through which a graha passes as activated by it [c:c4d813ad95caa7d9dfb11da4]. Within the running Jupiter major period and Mercury sub-period, Rahu's own sub-sub-period is the frame in which these transits fall. Dates for the current sub-periods are withheld, so I cannot tie the December change to a precise point in that sequence.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-valentine",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 14 Feb 2027"
+   ],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 2.61,
+   "usd": 0.000664,
+   "answer": "Venus will be in Sagittarius, in Purva Ashadha, on 14 February 2027, moving direct, in the 5th house from the ascendant and the 8th from the Moon. That is a look-up for that date, not its position at birth (Cancer, 12th house) or today (Libra, 3rd house, retrograde).\n\nSince you are planning something, note what that placement means in this chart. Venus is the lord of your 3rd and 10th houses, and on that date it sits in the 5th house, which is the house of Jupiter's own 8th-house lordship and of Saturn's 6th and 7th lordship, so the planning would be touching creative, speculative and romantic matters, with the 5th house from the Moon-independent counting giving the same house. Venus is in a sign of Jupiter's friendship, and in Purva Ashadha, a star ruled by Venus itself, which strengthens its hand, though a Saturn-ruled 5th house could bring some delay to outcomes. Classical texts differ on whether a planet in its own nakshatra gains more than its sign alone; I would weigh the sign and the house more heavily for this decision.\n\nTiming-wise, Venus on that date sits within the Jupiter major period running now, with Mercury sub-period, so the planning should be read against those running dashas, while Venus's own sub-period is upcoming.",
+   "versions": [
+    {
+     "text": "Venus will be in Sagittarius, in Purva Ashadha, on 14 February 2027, moving direct, in the 5th house from the ascendant and the 8th from the Moon. That is a look-up for that date, not its position at birth (Cancer, 12th house) or today (Libra, 3rd house, retrograde).\n\nSince you are planning something, note what that placement means in this chart. Venus is the lord of your 3rd and 10th houses, and on that date it sits in the 5th house, which is the house of Jupiter's own 8th-house lordship and of Saturn's 6th and 7th lordship, so the planning would be touching creative, speculative and romantic matters, with the 5th house from the Moon-independent counting giving the same house. Venus is in a sign of Jupiter's friendship, and in Purva Ashadha, a star ruled by Venus itself, which strengthens its hand, though a Saturn-ruled 5th house could bring some delay to outcomes. Classical texts differ on whether a planet in its own nakshatra gains more than its sign alone; I would weigh the sign and the house more heavily for this decision.\n\nTiming-wise, Venus on that date sits within the Jupiter major period running now, with Mercury sub-period, so the planning should be read against those running dashas, while Venus's own sub-period is upcoming.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Jan 2027"
+   ],
+   "cited": 0,
+   "checked": 10,
+   "corrected": false,
+   "seconds": 2.23,
+   "usd": 0.000627,
+   "answer": "Yes: on 20 January 2027, Jupiter is retrograde in Leo, in the Magha nakshatra, which places it in your 1st house from the ascendant and in the 4th from the Moon. [sky_on_date result for 2027-01-20]\n\nThat Leo placement is the first house, so Jupiter is moving through the house of your self and body while it retreats there. Jupiter is your 5th and 8th lord, and in this chart it sits in your 12th house at birth, so this retrograde pass brings its rulership of children, intellect and the 8th-house matters back into the 1st. From the Moon, the retrograde falls in the 4th house, the house of home, mother and inner ground, so the same movement also touches your emotional foundation. Jupiter's birth position in Cancer is exalted, and the retrograde stays in your 1st house rather than returning to the 12th, so the birth-time emphasis on the 12th house is revisited rather than repeated.\n\nI did not look up the exact dates Jupiter enters and leaves this retrograde station, so I cannot give the window; I can check it if you give a start date.",
+   "versions": [
+    {
+     "text": "Yes: on 20 January 2027, Jupiter is retrograde in Leo, in the Magha nakshatra, which places it in your 1st house from the ascendant and in the 4th from the Moon. [sky_on_date result for 2027-01-20]\n\nThat Leo placement is the first house, so Jupiter is moving through the house of your self and body while it retreats there. Jupiter is your 5th and 8th lord, and in this chart it sits in your 12th house at birth, so this retrograde pass brings its rulership of children, intellect and the 8th-house matters back into the 1st. From the Moon, the retrograde falls in the 4th house, the house of home, mother and inner ground, so the same movement also touches your emotional foundation. Jupiter's birth position in Cancer is exalted, and the retrograde stays in your 1st house rather than returning to the 12th, so the birth-time emphasis on the 12th house is revisited rather than repeated.\n\nI did not look up the exact dates Jupiter enters and leaves this retrograde station, so I cannot give the window; I can check it if you give a start date.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jul 2027"
+   ],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 1.3,
+   "usd": 0.000561,
+   "answer": "No, that is not true. Jupiter is not in Virgo on 1 July 2027: the engine's lookup for that date places Jupiter in Leo, in Magha, direct, in the 1st house from the ascendant and the 4th from the Moon. Jupiter is in Leo on that date, not Virgo.\n\nJupiter's placement in the chart is worth noting for context. At birth Jupiter sits in Cancer, in the 12th house, exalted and 3rd from the Moon, and it is also the lord of the 5th and 8th houses. Jupiter is only in Virgo for a short window around its sign change, so the exact timing of its move from Leo into Virgo would need a separate lookup if you want that date.",
+   "versions": [
+    {
+     "text": "No, that is not true. Jupiter is not in Virgo on 1 July 2027: the engine's lookup for that date places Jupiter in Leo, in Magha, direct, in the 1st house from the ascendant and the 4th from the Moon. Jupiter is in Leo on that date, not Virgo.\n\nJupiter's placement in the chart is worth noting for context. At birth Jupiter sits in Cancer, in the 12th house, exalted and 3rd from the Moon, and it is also the lord of the 5th and 8th houses. Jupiter is only in Virgo for a short window around its sign change, so the exact timing of its move from Leo into Virgo would need a separate lookup if you want that date.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-motion",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Feb 2027"
+   ],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 0.85,
+   "usd": 0.0005,
+   "answer": "No. On 1 February 2027 Mars is retrograde, in Leo in Magha, 1st house from the ascendant and 4th from the Moon, according to the lookup for that date. Mars was direct at birth, in Aries in the 9th house and 12th from the Moon, and that is the chart's own placement, not the 2027 one.",
+   "versions": [
+    {
+     "text": "No. On 1 February 2027 Mars is retrograde, in Leo in Magha, 1st house from the ascendant and 4th from the Moon, according to the lookup for that date. Mars was direct at birth, in Aries in the 9th house and 12th from the Moon, and that is the chart's own placement, not the 2027 one.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "a-year-apart",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jan 2027",
+    "The sky on 1 Jan 2028"
+   ],
+   "cited": 0,
+   "checked": 9,
+   "corrected": true,
+   "seconds": 5.29,
+   "usd": 0.001579,
+   "answer": "Saturn does not change sign between those two dates: on 1 January 2027 it sits in Pisces (Uttara Bhadrapada, direct), and on 1 January 2028 it is still in Pisces (Revati, direct), so for you it stays in the 8th house from the ascendant and the 11th from the Moon. The only change is its nakshatra. Today, on 30 October 2026, Saturn is in Pisces, 8th house from the ascendant and 11th from the Moon, and it is retrograde, as the chart's birth position in Sagittarius is also retrograde.\n\nSaturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, so its present transit through your 8th house, the house of sudden change, inheritances and hidden matters, is a transit of a house it does not rule, counted from the Moon's 11th, the house of gains and fulfilment. Classical texts generally hold that Saturn in the 11th from the Moon is favourable for gains, while its passage over the 8th asks for patience about shared resources and about matters that come by delay rather than by effort. The retrograde motion it carries today tends to turn its effect inward and toward review, and the two January positions are both direct, which points to a steadier, more outward working of the same transit. The running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, and Saturn's own major period is the next one to come, so the transit of Saturn across your 8th and 11th houses will meet that period in the years ahead, which makes the coming years the time when this transit is most likely to be felt in practice.",
+   "versions": [
+    {
+     "text": "Saturn does not change sign between those two dates: on 1 January 2027 it sits in Pisces (Uttara Bhadrapada, direct), and on 1 January 2028 it is still in Pisces (Revati, direct), so for you it stays in the 8th house from the ascendant and the 11th from the Moon. What differs is its nakshatra and its motion, since it has turned direct, which the chart's birth reading of Saturn as retrograde in Sagittarius does not reflect.\n\nSaturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, so its present transit through your 8th house, the house of sudden change, inheritances and hidden matters, is a transit of a house it does not rule, from the Moon's 11th, the house of gains and fulfilment. Classical texts generally hold that Saturn in the 11th from the Moon is favourable for gains, while its passage over the 8th asks for patience about shared resources and about matters that come by delay rather than by effort. Because Saturn is now direct rather than retrograde, its effect is more outward and steady than the inward, reviewing quality it carried while retrograde. The running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, and Saturn's own major period is the next one to come, so the transit of Saturn across your 8th and 11th houses will meet that period in the years ahead, which makes the coming years the time when this transit is most likely to be felt in practice.",
+     "wrong": [
+      "For today you gave Saturn the motion direct; the engine has retrograde."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Saturn does not change sign between those two dates: on 1 January 2027 it sits in Pisces (Uttara Bhadrapada, direct), and on 1 January 2028 it is still in Pisces (Revati, direct), so for you it stays in the 8th house from the ascendant and the 11th from the Moon. The only change is its nakshatra. Today, on 30 October 2026, Saturn is in Pisces, 8th house from the ascendant and 11th from the Moon, and it is retrograde, as the chart's birth position in Sagittarius is also retrograde.\n\nSaturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, so its present transit through your 8th house, the house of sudden change, inheritances and hidden matters, is a transit of a house it does not rule, counted from the Moon's 11th, the house of gains and fulfilment. Classical texts generally hold that Saturn in the 11th from the Moon is favourable for gains, while its passage over the 8th asks for patience about shared resources and about matters that come by delay rather than by effort. The retrograde motion it carries today tends to turn its effect inward and toward review, and the two January positions are both direct, which points to a steadier, more outward working of the same transit. The running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, and Saturn's own major period is the next one to come, so the transit of Saturn across your 8th and 11th houses will meet that period in the years ahead, which makes the coming years the time when this transit is most likely to be felt in practice.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "far-ahead",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 5 May 2030"
+   ],
+   "cited": 0,
+   "checked": 12,
+   "corrected": true,
+   "seconds": 5.23,
+   "usd": 0.001369,
+   "answer": "On 5 May 2030 Saturn is in Taurus, in the nakshatra Krittika, moving direct, which places it in the 10th house counted from the ascendant and in the 1st house counted from the Moon. The lookup for that date gives this position, and it is the figure the answer rests on.\n\nSaturn therefore falls in the same sign as your natal Moon, so it transits your 10th house of career and public standing from Leo and the Moon's own sign at once. Your natal 10th lord is Venus, placed in the 12th house in Cancer, and your natal Moon is the 12th lord and sits in the 10th house, so this transit touches the 10th house and the Moon's sign together. Classical texts commonly read Saturn passing over the Moon's sign as a time of pressure and testing on the mind and daily life, though authorities differ on whether the effect is mostly strain or mostly discipline. Saturn is a slow planet and will stay in this part of the chart for a considerable stretch, so the effect is sustained rather than momentary.\n\nFor the running Vimshottari period, the chart shows Jupiter major, Mercury sub and Rahu sub-sub, with Saturn major due next. Saturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, so its major period ties to the themes of the 5th, 6th and 7th houses. The 2030 transit should be read alongside that sequence, since the major period will bring the same planet's themes into focus while it is also moving through your 10th house from the ascendant.",
+   "versions": [
+    {
+     "text": "The lookup for 5 May 2030 is already in the material you supplied: Saturn is in Taurus, Krittika, moving direct, which puts it in the 10th house from the ascendant and the 1st from the Moon.\n\nOn that date Saturn sits in the same sign as your natal Moon, so it transits your 10th house of career and public standing from Leo and falls in the 1st house counted from the Moon, which is the Moon's own sign. Its path from your 8th-house Saturn position at birth through Pisces to Taurus is a wide one, and because Saturn is a slow planet it will remain in your 10th house from the ascendant for some time after that date. Your natal 10th lord is Venus, placed in the 12th house in Cancer, and your natal Moon is the 12th lord and sits in the 10th house, so this Saturn transit touches the 10th house and the Moon's sign together. In classical texts Saturn passing the Moon's sign is read as a time of pressure and testing on the mind and daily life, though authorities differ on whether the effect is mostly strain or mostly discipline.\n\nAs for the running Vimshottari period, the chart shows Jupiter major, Mercury sub and Rahu sub-sub, with Saturn major due next. For this date, the Saturn transit should be read alongside that sequence, since Saturn is also the lord of your 6th and 7th houses and sits in your 5th house at birth, which ties its major period to the 5th, 6th and 7th themes of the chart.",
+     "wrong": [
+      "For 5 May 2030 you gave Saturn the sign Pisces; the engine has Taurus."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "On 5 May 2030 Saturn is in Taurus, in the nakshatra Krittika, moving direct, which places it in the 10th house counted from the ascendant and in the 1st house counted from the Moon. The lookup for that date gives this position, and it is the figure the answer rests on.\n\nSaturn therefore falls in the same sign as your natal Moon, so it transits your 10th house of career and public standing from Leo and the Moon's own sign at once. Your natal 10th lord is Venus, placed in the 12th house in Cancer, and your natal Moon is the 12th lord and sits in the 10th house, so this transit touches the 10th house and the Moon's sign together. Classical texts commonly read Saturn passing over the Moon's sign as a time of pressure and testing on the mind and daily life, though authorities differ on whether the effect is mostly strain or mostly discipline. Saturn is a slow planet and will stay in this part of the chart for a considerable stretch, so the effect is sustained rather than momentary.\n\nFor the running Vimshottari period, the chart shows Jupiter major, Mercury sub and Rahu sub-sub, with Saturn major due next. Saturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, so its major period ties to the themes of the 5th, 6th and 7th houses. The 2030 transit should be read alongside that sequence, since the major period will bring the same planet's themes into focus while it is also moving through your 10th house from the ascendant.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 2.4,
+   "usd": 0.000641,
+   "answer": "Ketu on 1 January 2029 sits in Gemini, in the 11th house from the ascendant and the 2nd from the Moon, so the question points to gains, friendships and fulfilled wishes (11th) with family, speech and savings (2nd from the Moon).\n\nThe lookup for 1 January 2029 places Ketu in Gemini (Ardra nakshatra), retrograde, in the 11th house counted from Leo, the ascendant, and in the 2nd house counted from Taurus, the Moon. The 11th house is the house of gains and networks, and here the Ketu is the house's lord-less shadow, so it tends to detach you from what you gain rather than add to it. From the Moon, the 2nd house governs speech, family and accumulated resources, which Ketu in that house tends to loosen or make unsettled. The chart's own Ketu, by contrast, is at birth in Cancer in the 12th house, so this 2029 placement is a different matter and does not describe the natal Ketu.\n\nAs a timing note, Ketu's next sub-period is listed among the upcoming sub-periods, so the matters of the 11th and 2nd houses would come up again in that window, though I have not dated it here.",
+   "versions": [
+    {
+     "text": "Ketu on 1 January 2029 sits in Gemini, in the 11th house from the ascendant and the 2nd from the Moon, so the question points to gains, friendships and fulfilled wishes (11th) with family, speech and savings (2nd from the Moon).\n\nThe lookup for 1 January 2029 places Ketu in Gemini (Ardra nakshatra), retrograde, in the 11th house counted from Leo, the ascendant, and in the 2nd house counted from Taurus, the Moon. The 11th house is the house of gains and networks, and here the Ketu is the house's lord-less shadow, so it tends to detach you from what you gain rather than add to it. From the Moon, the 2nd house governs speech, family and accumulated resources, which Ketu in that house tends to loosen or make unsettled. The chart's own Ketu, by contrast, is at birth in Cancer in the 12th house, so this 2029 placement is a different matter and does not describe the natal Ketu.\n\nAs a timing note, Ketu's next sub-period is listed among the upcoming sub-periods, so the matters of the 11th and 2nd houses would come up again in that window, though I have not dated it here.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-lord",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Venus",
+    "no citation"
+   ],
+   "outcome": "withheld",
+   "steps": [
+    "The classical texts for “tenth lord in the twelfth house”",
+    "The classical texts for “lord of the fifth and eighth houses”"
+   ],
+   "cited": 0,
+   "checked": 11,
+   "corrected": false,
+   "seconds": 5.77,
+   "usd": 0.00215,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct.",
+   "versions": [
+    {
+     "text": "No, Jupiter is not your tenth lord. For a Leo ascendant, Jupiter rules your 5th and 8th houses, and the 10th house of career and status (Taurus) is ruled by Venus. Venus sits in Cancer in your 12th house, the same sign and house as Jupiter, so the career lord is placed among the losses and foreign-seeming matters rather than in the house of work. The glossary's general rule is that a planet delivers the matters of the houses it rules and the house it occupies, coloured by its dignity [c:ce2a3d1f0847e9e4c37b997b]. Jupiter's own position is strong: it is exalted in Cancer, in the 12th from the ascendant and 3rd from the Moon, so its 5th and 8th house matters are well supported even though it is not your career lord.\n\nThe texts I found do not speak directly to a 10th lord placed in the 12th, so I cannot cite a classical verdict on that exact placement. The house-activation rule does say that a house is activated when its lord is well placed [c:c4d813ad95caa7d9dfb11da4], and Venus is not well placed by that measure, being in an enemy's sign. Where authorities differ on how such a placement reads, I have not found a passage to settle it here.",
+     "wrong": [
+      "You wrote that Jupiter rules the 10th house; its ruler is Venus.",
+      "With no date you gave Jupiter the sign Taurus; the engine has Cancer at birth and Cancer, then Leo today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter does not rule your 10th house; Venus does. For a Leo ascendant, Jupiter rules your 5th and 8th houses, and the 10th house of career and status (Taurus) is ruled by Venus. Venus sits in Cancer in your 12th house, the same sign and house as Jupiter, so the career lord is placed among the losses and foreign-seeming matters rather than in the house of work. The glossary's general rule is that a planet delivers the matters of the houses it rules and the house it occupies, coloured by its dignity [c:ce2a3d1f0847e9e4c37b997b]. Jupiter's own position is strong: at birth it is in Cancer, exalted, in the 12th from the ascendant and 3rd from the Moon, so its 5th and 8th house matters are well supported even though it is not your career lord. Jupiter is now in Cancer, the same sign it held at birth, so its transit still sits in the 12th house.\n\nThe texts I found do not speak directly to a 10th lord placed in the 12th, so I cannot cite a classical verdict on that exact placement. The house-activation rule does say that a house is activated when its lord is well placed [c:c4d813ad95caa7d9dfb11da4], and Venus is not well placed by that measure, being in an enemy's sign. Where authorities differ on how such a placement reads, I have not found a passage to settle it here.",
+     "wrong": [
+      "You wrote that Jupiter rules the 10th house; its ruler is Venus.",
+      "With no date you gave Jupiter the sign Taurus; the engine has Cancer at birth and Cancer, then Leo today."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “fourth house lord home mother”",
+    "The classical texts for “lord of fourth in ninth house”"
+   ],
+   "cited": 1,
+   "checked": 15,
+   "corrected": false,
+   "seconds": 4.19,
+   "usd": 0.001329,
+   "answer": "The fourth house in this chart is Scorpio, and its lord is Mars, sitting in house 9 (Aries) in its own sign. Mars is therefore well placed for the home: it is strong by sign, and it aspects its own fourth from Aries by the fourth-sign drishti, so the home matter is not weak. Classical glossary material says a house is activated when its lord is well placed, which supports reading the home and the mother's side as active rather than absent [c:c4d813ad95caa7d9dfb11da4]. The fourth house is \"home and mother\" in the same glossary, so the question turns on this Mars placement in the ninth house of fortune and father.\n\nMars in the ninth also carries a family dimension: the father's house and fortune are touched by the energetic, sometimes combative Mars, and this placement suggests a home that was shaped by effort, possibly with some friction in the parental line. Mars as the fourth lord is only one reading, and the chart's stronger mother signal is the Moon, exalted in Taurus and vargottama, sitting in the tenth house; the mother's influence is therefore likely to come through career and public standing as much as through the domestic hearth.\n\nFor timing, the running Jupiter major period with Mercury and Rahu sub-periods involves Jupiter, which sits in house 12 from the ascendant and house 3 from the Moon, and Mars is in the ninth, so the fourth-house theme is activated through the Mercury sub-period, which rules the second and eleventh houses. Mars transits Cancer, the twelfth house from the ascendant, today, which is a period of expense or withdrawal around home matters.",
+   "versions": [
+    {
+     "text": "The fourth house in this chart is Scorpio, and its lord is Mars, sitting in house 9 (Aries) in its own sign. Mars is therefore well placed for the home: it is strong by sign, and it aspects its own fourth from Aries by the fourth-sign drishti, so the home matter is not weak. Classical glossary material says a house is activated when its lord is well placed, which supports reading the home and the mother's side as active rather than absent [c:c4d813ad95caa7d9dfb11da4]. The fourth house is \"home and mother\" in the same glossary, so the question turns on this Mars placement in the ninth house of fortune and father.\n\nMars in the ninth also carries a family dimension: the father's house and fortune are touched by the energetic, sometimes combative Mars, and this placement suggests a home that was shaped by effort, possibly with some friction in the parental line. Mars as the fourth lord is only one reading, and the chart's stronger mother signal is the Moon, exalted in Taurus and vargottama, sitting in the tenth house; the mother's influence is therefore likely to come through career and public standing as much as through the domestic hearth.\n\nFor timing, the running Jupiter major period with Mercury and Rahu sub-periods involves Jupiter, which sits in house 12 from the ascendant and house 3 from the Moon, and Mars is in the ninth, so the fourth-house theme is activated through the Mercury sub-period, which rules the second and eleventh houses. Mars transits Cancer, the twelfth house from the ascendant, today, which is a period of expense or withdrawal around home matters.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “second house lord in the first house”",
+    "The classical texts for “second house wealth speech family”"
+   ],
+   "cited": 3,
+   "checked": 12,
+   "corrected": true,
+   "seconds": 6.82,
+   "usd": 0.002028,
+   "answer": "Your second house is Virgo, and its lord is Mercury, which sits in your first house in Leo, in a friend's sign and direct. Classical sources connect the second house with wealth and speech, and they treat Mercury in the second house as a source of wealth, so Mercury as its lord links earnings and voice to your sense of self [c:c4d813ad95caa7d9dfb11da4] [c:f73e63accf260f5244507cf8]. Because Mercury also lords your eleventh house of gains, its placement in the self means money and speech run through your own person rather than a separate house.\n\nToday Mercury is in Libra, the third house, and retrograde, so the second house is touched only indirectly at present. Mercury's transits are read through the houses it passes, and the texts describe how a planet moving through houses counted from the Moon brings gain or trouble in turn [c:832871a56a940a39959d16c8]. Your Moon, lord of the twelfth, sits in Taurus in the tenth house, and Venus, lord of the tenth, sits in the twelfth in Cancer, which ties money to career in a way the glossary's house meanings would frame as losses and liberation set against status [c:c4d813ad95caa7d9dfb11da4].",
+   "versions": [
+    {
+     "text": "The classical texts I could retrieve speak to the second house in general terms rather than to a Virgo second house with Mercury in the first, so I can say little that is specific to that combination. The glossary places wealth and speech in the second house, and Brihat Jataka's rules for raja yoga treat Mercury in the second house as a source of wealth, which points toward Mercury as a channel for money and voice. Your Mercury is in Leo, the first house, but as lord of both the second and the eleventh, its position in the self bridges earnings and gains with your sense of who you are.\n\nMercury at birth sits in the first house in Leo, in a friend's sign and direct, so its speech and earnings run through your own person rather than through a separate house. Today, Mercury is in Libra, the third house, and retrograde, so the second house's concerns are being touched only indirectly at present. Your Moon, the 12th lord, sits in Taurus in the tenth house, and the 2nd lord's relation to the 10th through Venus, the 10th lord, sits in the twelfth house in Cancer, which adds a further layer of interpretation about money tied to career.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your second house is Virgo, and its lord is Mercury, which sits in your first house in Leo, in a friend's sign and direct. Classical sources connect the second house with wealth and speech, and they treat Mercury in the second house as a source of wealth, so Mercury as its lord links earnings and voice to your sense of self [c:c4d813ad95caa7d9dfb11da4] [c:f73e63accf260f5244507cf8]. Because Mercury also lords your eleventh house of gains, its placement in the self means money and speech run through your own person rather than a separate house.\n\nToday Mercury is in Libra, the third house, and retrograde, so the second house is touched only indirectly at present. Mercury's transits are read through the houses it passes, and the texts describe how a planet moving through houses counted from the Moon brings gain or trouble in turn [c:832871a56a940a39959d16c8]. Your Moon, lord of the twelfth, sits in Taurus in the tenth house, and Venus, lord of the tenth, sits in the twelfth in Cancer, which ties money to career in a way the glossary's house meanings would frame as losses and liberation set against status [c:c4d813ad95caa7d9dfb11da4].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “planets in the twelfth house”",
+    "The classical texts for “many planets in one house”"
+   ],
+   "cited": 0,
+   "checked": 17,
+   "corrected": false,
+   "seconds": 5.41,
+   "usd": 0.001455,
+   "answer": "The four planets in the twelfth house at birth are the Sun, Jupiter, Venus and Ketu, all in Cancer, so the twelfth house is the crowded place of this chart, and it is the house of loss, rest, expenditure and withdrawal from public view, counted from the ascendant Leo. The passages I found do not speak to a stack of planets in the twelfth house directly, so I rely here on the general principle that the sign and its lord carry the matter, without a classical citation for the stacking itself. Counted from the Moon, which is Taurus, the same Cancer stack falls in the third house, so the cluster also works as a matter of courage, siblings and short journeys, and the Moon's own position in the tenth house of Taurus, exalted and vargottama, gives the chart a strong public and professional base to set against the withdrawing tendency of the twelfth.\n\nThe four planets there are not equal in weight. Jupiter is exalted in Cancer and lord of both the fifth and the eighth houses, so its strength in the twelfth gives the chart a benevolent, wisdom-seeking quality in private and spiritual settings, while the eighth-house lordship keeps it tied to matters of hidden things and inheritance. Venus, lord of the tenth and third houses, is in an enemy's sign at 10 degrees of Cancer, so its career and self-expression are pulled inward and need effort to show outwardly. The Sun, lord of the first house, is placed in a friend's sign but in the twelfth, which dims the self in public and pushes identity toward retreat. Ketu, the shadow node, sits in the same house, adding a sense of detachment to the whole cluster.\n\nFor timing, the running period is Jupiter major with Mercury sub and Rahu sub-sub, and Jupiter itself lies in the twelfth, so this period brings the twelfth-house matters forward now. The upcoming Mercury, Ketu and Venus sub-periods will each touch the stacked planets directly, with Ketu and Venus in particular working on the same house. Today, with Jupiter still in Cancer in the twelfth (third from the Moon), that transit keeps the house active.",
+   "versions": [
+    {
+     "text": "The four planets in the twelfth house at birth are the Sun, Jupiter, Venus and Ketu, all in Cancer, so the twelfth house is the crowded place of this chart, and it is the house of loss, rest, expenditure and withdrawal from public view, counted from the ascendant Leo. The passages I found do not speak to a stack of planets in the twelfth house directly, so I rely here on the general principle that the sign and its lord carry the matter, without a classical citation for the stacking itself. Counted from the Moon, which is Taurus, the same Cancer stack falls in the third house, so the cluster also works as a matter of courage, siblings and short journeys, and the Moon's own position in the tenth house of Taurus, exalted and vargottama, gives the chart a strong public and professional base to set against the withdrawing tendency of the twelfth.\n\nThe four planets there are not equal in weight. Jupiter is exalted in Cancer and lord of both the fifth and the eighth houses, so its strength in the twelfth gives the chart a benevolent, wisdom-seeking quality in private and spiritual settings, while the eighth-house lordship keeps it tied to matters of hidden things and inheritance. Venus, lord of the tenth and third houses, is in an enemy's sign at 10 degrees of Cancer, so its career and self-expression are pulled inward and need effort to show outwardly. The Sun, lord of the first house, is placed in a friend's sign but in the twelfth, which dims the self in public and pushes identity toward retreat. Ketu, the shadow node, sits in the same house, adding a sense of detachment to the whole cluster.\n\nFor timing, the running period is Jupiter major with Mercury sub and Rahu sub-sub, and Jupiter itself lies in the twelfth, so this period brings the twelfth-house matters forward now. The upcoming Mercury, Ketu and Venus sub-periods will each touch the stacked planets directly, with Ketu and Venus in particular working on the same house. Today, with Jupiter still in Cancer in the twelfth (third from the Moon), that transit keeps the house active.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 30 Oct 2026",
+    "The classical texts for “Saturn in the ninth house”"
+   ],
+   "cited": 3,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 2.97,
+   "usd": 0.001168,
+   "answer": "Saturn enters Aries, your ninth house from the ascendant, on 2 June 2027, and it will be the twelfth house from your Moon in Taurus, since the Moon sits in the tenth house. Saturn is retrograde there, so it may enter, pause and resume. The classical text on Saturn's passage through the ninth house from the Moon is harsh: Varaha Mihira says that in that position the person suffers hatred, chest pain and imprisonment, and fails to keep daily duties [c:efcf2c9ed06385b28552d39c]. That passage speaks of the ninth from the Moon, however, and here the ninth from the ascendant is the one that matters for fortune and the father, and it is the Moon's twelfth. The glossary's account of the twelfth-from-Moon transit, which Saturn makes in this window, is one of loss and grief, and that reading fits the Moon's placement in the tenth house, the career house [c:93fed0a39386db582e564f9a] [c:c4d813ad95caa7d9dfb11da4].",
+   "versions": [
+    {
+     "text": "Saturn enters Aries, your ninth house from the ascendant, on 2 June 2027, and it will be the twelfth house from your Moon in Taurus, since the Moon sits in the tenth house. Saturn is retrograde there, so it may enter, pause and resume. The classical text on Saturn's passage through the ninth house from the Moon is harsh: Varaha Mihira says that in that position the person suffers hatred, chest pain and imprisonment, and fails to keep daily duties [c:efcf2c9ed06385b28552d39c]. That passage speaks of the ninth from the Moon, however, and here the ninth from the ascendant is the one that matters for fortune and the father, and it is the Moon's twelfth. The glossary's account of the twelfth-from-Moon transit, which Saturn makes in this window, is one of loss and grief, and that reading fits the Moon's placement in the tenth house, the career house [c:93fed0a39386db582e564f9a] [c:c4d813ad95caa7d9dfb11da4].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Jupiter next changes sign, from 30 Oct 2026",
+    "The classical texts for “Jupiter transit twelfth house”"
+   ],
+   "cited": 2,
+   "checked": 11,
+   "corrected": false,
+   "seconds": 4.2,
+   "usd": 0.001286,
+   "answer": "Jupiter, which is exalted in Cancer and sits in your 12th house (also the 3rd from the Moon), moves into Leo on 31 October 2026, the day after today's transit, and enters Cancer again on 24 January 2027. Leo is your 1st house from the ascendant and the 4th from the Moon, so the move carries Jupiter from the house of losses and release into the self and the home-sign of the lagna. Jupiter is also your 5th and 8th lord, placed in the 12th, so its exit from Cancer shifts where its aspects fall: from Leo it aspects the 5th, 7th and 9th from itself, while the Cancer return brings it back over your 12th and 3rd-from-Moon position.\n\nThe Brihat Samhita reads Jupiter in the 4th from the Moon as trouble through kinsmen and reduced delight, and in the 12th as grief on the return journey [c:9bf1ccecfd02ae938e2e45c4] [c:e3b101e33c2b8ea65dcad460]. Your running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, so Jupiter's transit reads against a Jupiter dasha, which makes its movement through the 1st house a live matter for self and body. Since the two sign changes fall within three months, the Leo stretch is short and the January return to Cancer is the more lasting marker for the 12th house.",
+   "versions": [
+    {
+     "text": "Jupiter, which is exalted in Cancer and sits in your 12th house (also the 3rd from the Moon), moves into Leo on 31 October 2026, the day after today's transit, and enters Cancer again on 24 January 2027. Leo is your 1st house from the ascendant and the 4th from the Moon, so the move carries Jupiter from the house of losses and release into the self and the home-sign of the lagna. Jupiter is also your 5th and 8th lord, placed in the 12th, so its exit from Cancer shifts where its aspects fall: from Leo it aspects the 5th, 7th and 9th from itself, while the Cancer return brings it back over your 12th and 3rd-from-Moon position [c:4d813ad95caa7d9dfb11da4].\n\nThe Brihat Samhita reads Jupiter in the 4th from the Moon as trouble through kinsmen and reduced delight, and in the 12th as grief on the return journey [c:9bf1ccecfd02ae938e2e45c4] [c:e3b101e33c2b8ea65dcad460]. Your running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, so Jupiter's transit reads against a Jupiter dasha, which makes its movement through the 1st house a live matter for self and body. Since the two sign changes fall within three months, the Leo stretch is short and the January return to Cancer is the more lasting marker for the 12th house.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "worried",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jun 2030"
+   ],
+   "cited": 0,
+   "checked": 13,
+   "corrected": false,
+   "seconds": 3.29,
+   "usd": 0.000715,
+   "answer": "Short answer: on 1 June 2030 Saturn sits in Taurus, the same sign as your natal Moon, so it is conjunct your Moon by sign and in your 10th house counted from the ascendant. Looked up for that date, Saturn is in Taurus, Krittika nakshatra, direct, 10th house from the ascendant and 1st from the Moon. That places Saturn in the Moon's own sign, which is the classical trigger for Sade Sati's peak phase, the Moon-sign passage that comes after Saturn has moved through the 12th and before it moves through the 2nd from the Moon. Saturn is tied to the Moon's sign for most of that year, so the question of \"near\" is answered yes, though I can only confirm the single date you asked about, not the whole passage.\n\nWhether this is \"terrible\" depends on what the chart says about Saturn itself. Saturn here is in Sagittarius, the 5th house, a neutral sign for it, retrograde, and it aspects nothing directly in this chart. It is the lord of your 6th and 7th houses, so its transits press on health matters, disputes and partnerships, and it sits on a quieter 5th-house footing from the ascendant. Classical texts differ on how hard Sade Sati hits: some treat the Moon's sign as the main pressure point, others say the result depends on the strength and placement of the Moon, which here is exalted in Taurus, direct, and vargottama, so the Moon is strong. That supports the view that the passage tests you more than it breaks you. Jupiter, your 5th and 8th lord, is exalted in the 12th house, and that also softens the reading in its own way.",
+   "versions": [
+    {
+     "text": "Short answer: on 1 June 2030 Saturn sits in Taurus, the same sign as your natal Moon, so it is conjunct your Moon by sign and in your 10th house counted from the ascendant. Looked up for that date, Saturn is in Taurus, Krittika nakshatra, direct, 10th house from the ascendant and 1st from the Moon. That places Saturn in the Moon's own sign, which is the classical trigger for Sade Sati's peak phase, the Moon-sign passage that comes after Saturn has moved through the 12th and before it moves through the 2nd from the Moon. Saturn is tied to the Moon's sign for most of that year, so the question of \"near\" is answered yes, though I can only confirm the single date you asked about, not the whole passage.\n\nWhether this is \"terrible\" depends on what the chart says about Saturn itself. Saturn here is in Sagittarius, the 5th house, a neutral sign for it, retrograde, and it aspects nothing directly in this chart. It is the lord of your 6th and 7th houses, so its transits press on health matters, disputes and partnerships, and it sits on a quieter 5th-house footing from the ascendant. Classical texts differ on how hard Sade Sati hits: some treat the Moon's sign as the main pressure point, others say the result depends on the strength and placement of the Moon, which here is exalted in Taurus, direct, and vargottama, so the Moon is strong. That supports the view that the passage tests you more than it breaks you. Jupiter, your 5th and 8th lord, is exalted in the 12th house, and that also softens the reading in its own way.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-next",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Venus next changes sign, from 30 Oct 2026",
+    "The classical texts for “Venus transit sign change”"
+   ],
+   "cited": 2,
+   "checked": 17,
+   "corrected": false,
+   "seconds": 3.19,
+   "usd": 0.001214,
+   "answer": "Venus leaves Libra on 5 November 2026, when it enters Virgo, which is the 2nd house from the ascendant and the 5th from the natal Moon.\n\nVenus is in Libra now, in the 3rd house from the ascendant and the 6th from the natal Moon, and it is retrograde. Its move into Virgo is a short step, and because it is retrograde it may not go straight on, so the Libra stay is brief. Venus is the lord of the 3rd and 10th houses in this chart, and it sits in the 12th house in Cancer at birth, so its shift from the 3rd house to the 2nd is a change of the house it touches for communication and effort and for career and public standing. Varaha Mihira's Brihat Jataka notes that a Venus in Virgo brings hard work [c:9bd1a77be2c93b5fb9785ac9], while the Brihat Samhita links Venus passing the 2nd house from the Moon with gains, family prosperity and the favour of authority [c:ec5459992ee4e7ef9ad54913]. Taken together, the passage sits within the Jupiter major period, Mercury sub-period and Rahu sub-sub-period that are running now.",
+   "versions": [
+    {
+     "text": "Venus leaves Libra on 5 November 2026, when it enters Virgo, which is the 2nd house from the ascendant and the 5th from the natal Moon.\n\nVenus is in Libra now, in the 3rd house from the ascendant and the 6th from the natal Moon, and it is retrograde. Its move into Virgo is a short step, and because it is retrograde it may not go straight on, so the Libra stay is brief. Venus is the lord of the 3rd and 10th houses in this chart, and it sits in the 12th house in Cancer at birth, so its shift from the 3rd house to the 2nd is a change of the house it touches for communication and effort and for career and public standing. Varaha Mihira's Brihat Jataka notes that a Venus in Virgo brings hard work [c:9bd1a77be2c93b5fb9785ac9], while the Brihat Samhita links Venus passing the 2nd house from the Moon with gains, family prosperity and the favour of authority [c:ec5459992ee4e7ef9ad54913]. Taken together, the passage sits within the Jupiter major period, Mercury sub-period and Rahu sub-sub-period that are running now.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-april",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 11,
+   "corrected": false,
+   "seconds": 2.78,
+   "usd": 0.000684,
+   "answer": "Saturn on 20 April 2029 is in Aries, in Bharani nakshatra, direct, in the 9th house from the ascendant and the 12th from the Moon. That is a looked-up position for that date, not your birth position or today's.\n\nFor your studies, the question is how Saturn's transit lands on the houses that govern learning in your chart. Saturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, in Sagittarius, retrograde, which is a neutral sign for it. The 5th house is the house of intellect and education, so Saturn's natal placement there gives a disciplined, slow-building mind, though Parashari texts differ on whether Saturn in the 5th steadies or strains children and study. In Aries in 2029, Saturn moves through your 9th house from the ascendant, the house of higher learning, fortune and teachers, and also the 12th from the Moon. Transit Saturn in the 9th is traditionally read as testing your faith in your teachers and your long-range plans, asking for sustained effort rather than quick results. Whether that is good depends on your Vimshottari period at that time, which I cannot fix from the dates given to me, so I would check which major period you are then running before judging.\n\nOverall, Saturn in the 9th from the ascendant asks for patience and steady application to higher study, which suits a serious student and is a demanding rather than a blocked passage. I would treat it as a demanding but workable period for study, not an obstacle.",
+   "versions": [
+    {
+     "text": "Saturn on 20 April 2029 is in Aries, in Bharani nakshatra, direct, in the 9th house from the ascendant and the 12th from the Moon. That is a looked-up position for that date, not your birth position or today's.\n\nFor your studies, the question is how Saturn's transit lands on the houses that govern learning in your chart. Saturn is the lord of your 6th and 7th houses and sits in your 5th house at birth, in Sagittarius, retrograde, which is a neutral sign for it. The 5th house is the house of intellect and education, so Saturn's natal placement there gives a disciplined, slow-building mind, though Parashari texts differ on whether Saturn in the 5th steadies or strains children and study. In Aries in 2029, Saturn moves through your 9th house from the ascendant, the house of higher learning, fortune and teachers, and also the 12th from the Moon. Transit Saturn in the 9th is traditionally read as testing your faith in your teachers and your long-range plans, asking for sustained effort rather than quick results. Whether that is good depends on your Vimshottari period at that time, which I cannot fix from the dates given to me, so I would check which major period you are then running before judging.\n\nOverall, Saturn in the 9th from the ascendant asks for patience and steady application to higher study, which suits a serious student and is a demanding rather than a blocked passage. I would treat it as a demanding but workable period for study, not an obstacle.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-house",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Nov 2027"
+   ],
+   "cited": 0,
+   "checked": 10,
+   "corrected": false,
+   "seconds": 1.79,
+   "usd": 0.000574,
+   "answer": "On 1 November 2027, Jupiter sits in Leo in Purva Phalguni, which is the 1st house from the ascendant and the 4th from your Moon, so it lights up your 1st house of self and body. The looked-up position is a date-specific reading, not your birth position: at birth Jupiter was in Cancer, the 12th house, exalted, and today it is still in the 12th house in Cancer. Since Jupiter lords your 5th and 8th houses, a Jupiter transit through your 1st house brings those matters of children, creativity and hidden matters into the self, and I would read the 1st house as the lead theme of that window.\n\nThe classical texts I could draw on for this interpretation were not retrieved in this answer, so the reading rests on the chart's own placements rather than on cited passages.",
+   "versions": [
+    {
+     "text": "On 1 November 2027, Jupiter sits in Leo in Purva Phalguni, which is the 1st house from the ascendant and the 4th from your Moon, so it lights up your 1st house of self and body. The looked-up position is a date-specific reading, not your birth position: at birth Jupiter was in Cancer, the 12th house, exalted, and today it is still in the 12th house in Cancer. Since Jupiter lords your 5th and 8th houses, a Jupiter transit through your 1st house brings those matters of children, creativity and hidden matters into the self, and I would read the 1st house as the lead theme of that window.\n\nThe classical texts I could draw on for this interpretation were not retrieved in this answer, so the reading rests on the chart's own placements rather than on cited passages.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-false",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 May 2027"
+   ],
+   "cited": 0,
+   "checked": 18,
+   "corrected": false,
+   "seconds": 2.18,
+   "usd": 0.000627,
+   "answer": "No. On 1 May 2027 the looked-up position has Rahu in Capricorn, in Shravana, in the 6th house from the Ascendant and the 9th from the Moon, retrograde. Rahu is not in Pisces that day; Pisces is where Saturn and Venus sit on that date, in Revati, in the 8th house from the Ascendant and the 11th from the Moon.\n\nRahu's position at birth was also Capricorn, 6th house and 9th from the Moon, and today (30 October 2026) it is in Aquarius, 7th house and 10th from the Moon. So Rahu has been in the Capricorn to Aquarius stretch of the chart throughout these dates, and it moves backward slowly, which is why it is still in Capricorn in May 2027.\n\nRahu's placement in the 6th house at birth, with Shravana as its nakshatra, is the sign I would look at for the chart's work, service and dispute themes, and it sits in a sign ruled by Saturn, which is the 6th and 7th lord here. I have not searched the classical passages for this point, so I can offer no citation for that reading.",
+   "versions": [
+    {
+     "text": "No. On 1 May 2027 the looked-up position has Rahu in Capricorn, in Shravana, in the 6th house from the Ascendant and the 9th from the Moon, retrograde. Rahu is not in Pisces that day; Pisces is where Saturn and Venus sit on that date, in Revati, in the 8th house from the Ascendant and the 11th from the Moon.\n\nRahu's position at birth was also Capricorn, 6th house and 9th from the Moon, and today (30 October 2026) it is in Aquarius, 7th house and 10th from the Moon. So Rahu has been in the Capricorn to Aquarius stretch of the chart throughout these dates, and it moves backward slowly, which is why it is still in Capricorn in May 2027.\n\nRahu's placement in the 6th house at birth, with Shravana as its nakshatra, is the sign I would look at for the chart's work, service and dispute themes, and it sits in a sign ruled by Saturn, which is the 6th and 7th lord here. I have not searched the classical passages for this point, so I can offer no citation for that reading.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-motion",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Sep 2027"
+   ],
+   "cited": 0,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 1.32,
+   "usd": 0.000523,
+   "answer": "Yes. The sky lookup for 1 September 2027 shows Saturn in Aries, Ashwini nakshatra, retrograde, placed in the 9th house from the ascendant and the 12th from the Moon. That is a day-specific position, not the birth position: at birth Saturn sat in Sagittarius, 5th house, and was retrograde then too.\n\nSince the question is only about motion, I have not cited classical passages here, and the Saturn placement is not interpreted further.",
+   "versions": [
+    {
+     "text": "Yes. The sky lookup for 1 September 2027 shows Saturn in Aries, Ashwini nakshatra, retrograde, placed in the 9th house from the ascendant and the 12th from the Moon. That is a day-specific position, not the birth position: at birth Saturn sat in Sagittarius, 5th house, and was retrograde then too.\n\nSince the question is only about motion, I have not cited classical passages here, and the Saturn placement is not interpreted further.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mercury-false",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Feb 2027"
+   ],
+   "cited": 0,
+   "checked": 12,
+   "corrected": false,
+   "seconds": 2.21,
+   "usd": 0.000605,
+   "answer": "I can't confirm that from the chart as given, and the sky data I looked up for 20 February 2027 doesn't settle it either. That lookup shows Mercury in Aquarius, Dhanishta, retrograde, 7th house from the ascendant and 10th from the Moon on that date. So on 20 February 2027 Mercury is still retrograde, and the question of when it turns direct needs a separate look-up of its station date, which I have not run.\n\nWhat I can say from the birth chart: at birth Mercury sat in Leo, the 1st house, direct, and as lord of the 2nd and 11th houses (wealth and gains) it is placed in your self-house, where it links money and income to your own identity. Mercury's retrograde motion, present in the transits for today (30 October 2026, Libra, 3rd house, 6th from the Moon), is a transit matter and does not alter that natal placement. If you want the exact date Mercury turns direct, I can check its next sign change to see where it moves next.",
+   "versions": [
+    {
+     "text": "I can't confirm that from the chart as given, and the sky data I looked up for 20 February 2027 doesn't settle it either. That lookup shows Mercury in Aquarius, Dhanishta, retrograde, 7th house from the ascendant and 10th from the Moon on that date. So on 20 February 2027 Mercury is still retrograde, and the question of when it turns direct needs a separate look-up of its station date, which I have not run.\n\nWhat I can say from the birth chart: at birth Mercury sat in Leo, the 1st house, direct, and as lord of the 2nd and 11th houses (wealth and gains) it is placed in your self-house, where it links money and income to your own identity. Mercury's retrograde motion, present in the transits for today (30 October 2026, Libra, 3rd house, 6th from the Moon), is a transit matter and does not alter that natal placement. If you want the exact date Mercury turns direct, I can check its next sign change to see where it moves next.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "three-dates",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Jul 2027",
+    "The sky on 1 Jan 2027",
+    "The sky on 1 Apr 2027",
+    "The sky on 1 Jul 2027"
+   ],
+   "cited": 0,
+   "checked": 14,
+   "corrected": false,
+   "seconds": 2.52,
+   "usd": 0.001363,
+   "answer": "On 1 January 2027 Mars is in Leo, in Purva Phalguni, direct, in the 1st house from the ascendant and the 4th from the Moon. On 1 April 2027 Mars is in Cancer, in Ashlesha, retrograde, in the 12th house from the ascendant and the 3rd from the Moon. On 1 July 2027 Mars is in Leo, in Uttara Phalguni, direct, in the 1st house from the ascendant and the 4th from the Moon.\n\nReading these against your chart: Mars is the lord of your 4th and 9th houses, and at birth it sat in Aries in the 9th house, so in 2027 it has moved through your ascendant and then into your 12th house. The retrograde phase on 1 April, in Cancer alongside your natal Jupiter, Venus and Ketu, is the stretch when Mars presses hardest on the 12th house. The positions above are the sky on those dates, not your birth placements, and they are not a prediction of events.",
+   "versions": [
+    {
+     "text": "On 1 January 2027 Mars is in Leo, in Purva Phalguni, direct, in the 1st house from the ascendant and the 4th from the Moon. On 1 April 2027 Mars is in Cancer, in Ashlesha, retrograde, in the 12th house from the ascendant and the 3rd from the Moon. On 1 July 2027 Mars is in Leo, in Uttara Phalguni, direct, in the 1st house from the ascendant and the 4th from the Moon.\n\nReading these against your chart: Mars is the lord of your 4th and 9th houses, and at birth it sat in Aries in the 9th house, so in 2027 it has moved through your ascendant and then into your 12th house. The retrograde phase on 1 April, in Cancer alongside your natal Jupiter, Venus and Ketu, is the stretch when Mars presses hardest on the 12th house. The positions above are the sky on those dates, not your birth placements, and they are not a prediction of events.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "birth-or-today",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Saturn in the fifth house”",
+    "The classical texts for “Saturn in the eighth house”"
+   ],
+   "cited": 3,
+   "checked": 15,
+   "corrected": false,
+   "seconds": 3.57,
+   "usd": 0.001301,
+   "answer": "Your natal Saturn is in Sagittarius, the 5th house from the Leo ascendant and the 8th from your Taurus Moon, in a neutral sign and retrograde. It is the lord of your 6th and 7th houses, so it sits in the house of children, intellect and creative speech while it governs debts, illness and partnership, and it carries the discipline of a retrograde planet. Classical texts treat Saturn in the 5th as a steady, slow-maturing influence on learning and offspring rather than a light one [c:efcf2c9ed06385b28552d39c].\n\nSaturn now is in Pisces, the 8th house from the ascendant and the 11th from your Moon, still retrograde, as of 30 October 2026. That places it in the house of hidden matters and sudden change, while touching your 11th house of gains from the Moon's side. Varaha Mihira's stanzas on Saturn in the 11th from the Moon speak of gains arriving with hardship, and the 8th placement is what the glossary calls a demanding passage, here at the 11th from the Moon rather than the more intense 8th [c:cbda0d4f8ad2d65d0b4aef2a] [c:93fed0a39386db582e564f9a].",
+   "versions": [
+    {
+     "text": "Your natal Saturn is in Sagittarius, the 5th house from the Leo ascendant and the 8th from your Taurus Moon, in a neutral sign and retrograde. It is the lord of your 6th and 7th houses, so it sits in the house of children, intellect and creative speech while it governs debts, illness and partnership, and it carries the discipline of a retrograde planet. Classical texts treat Saturn in the 5th as a steady, slow-maturing influence on learning and offspring rather than a light one [c:efcf2c9ed06385b28552d39c].\n\nSaturn now is in Pisces, the 8th house from the ascendant and the 11th from your Moon, still retrograde, as of 30 October 2026. That places it in the house of hidden matters and sudden change, while touching your 11th house of gains from the Moon's side. Varaha Mihira's stanzas on Saturn in the 11th from the Moon speak of gains arriving with hardship, and the 8th placement is what the glossary calls a demanding passage, here at the 11th from the Moon rather than the more intense 8th [c:cbda0d4f8ad2d65d0b4aef2a] [c:93fed0a39386db582e564f9a].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "children",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “fifth house lord in twelfth house”",
+    "The classical texts for “Saturn in fifth house”"
+   ],
+   "cited": 4,
+   "checked": 20,
+   "corrected": false,
+   "seconds": 4.72,
+   "usd": 0.001509,
+   "answer": "Your fifth house is Sagittarius, ruled by Jupiter, which sits in your twelfth house in Cancer, exalted and direct at birth, and 3rd from the Moon. Saturn occupies the fifth house itself, in Sagittarius, retrograde at birth, and it also owns the sixth and seventh houses, so the fifth house carries Saturn's weight alongside Jupiter's. The Graha Gati glossary says a lord delivers the matters of the house it occupies and the houses it rules, coloured by its dignity and its transit [c:ce2a3d1f0847e9e4c37b997b].\n\nJupiter's placement in the twelfth is the key point. Exaltation strengthens it, but the glossary's principle means its signification of children, intellect and speculation is pushed toward the twelfth house themes of expenditure, retreat and withdrawal, and Jupiter also rules your eighth house from there. Jupiter is in Cancer with Venus, Ketu and the Sun, all in the twelfth, and Mars aspects that cluster. The Moon-based frame adds that Jupiter sits 3rd from the Moon, which places the fifth house matters in your Moon's siblings-and-effort area as well. Today Jupiter is still in Cancer, 12th house, 3rd from the Moon, so that placement is active now.\n\nSaturn in the fifth brings a demanding, slow-maturing quality to children and intellect, and its retrograde motion means its effects can start, pause and resume [c:93fed0a39386db582e564f9a]. Saturn is in Pisces today, 8th house, 11th from the Moon, retrograde, so its current transit is in your eighth house. Classical texts describe Saturn's passage through houses from the Moon as bringing grief and hardship when it touches the twelfth or the seventh and eighth from the Moon [c:efcf2c9ed06385b28552d39c], [c:cbda0d4f8ad2d65d0b4aef2a]. The Vimshottari sequence ahead also brings Saturn as a major period lord, which will reactivate the fifth house. Whether this reads as strain or steady growth depends on how the fifth house lord is supported, and that is best judged in a full reading.",
+   "versions": [
+    {
+     "text": "Your fifth house is Sagittarius, ruled by Jupiter, which sits in your twelfth house in Cancer, exalted and direct at birth, and 3rd from the Moon. Saturn occupies the fifth house itself, in Sagittarius, retrograde at birth, and it also owns the sixth and seventh houses, so the fifth house carries Saturn's weight alongside Jupiter's. The Graha Gati glossary says a lord delivers the matters of the house it occupies and the houses it rules, coloured by its dignity and its transit [c:ce2a3d1f0847e9e4c37b997b].\n\nJupiter's placement in the twelfth is the key point. Exaltation strengthens it, but the glossary's principle means its signification of children, intellect and speculation is pushed toward the twelfth house themes of expenditure, retreat and withdrawal, and Jupiter also rules your eighth house from there. Jupiter is in Cancer with Venus, Ketu and the Sun, all in the twelfth, and Mars aspects that cluster. The Moon-based frame adds that Jupiter sits 3rd from the Moon, which places the fifth house matters in your Moon's siblings-and-effort area as well. Today Jupiter is still in Cancer, 12th house, 3rd from the Moon, so that placement is active now.\n\nSaturn in the fifth brings a demanding, slow-maturing quality to children and intellect, and its retrograde motion means its effects can start, pause and resume [c:93fed0a39386db582e564f9a]. Saturn is in Pisces today, 8th house, 11th from the Moon, retrograde, so its current transit is in your eighth house. Classical texts describe Saturn's passage through houses from the Moon as bringing grief and hardship when it touches the twelfth or the seventh and eighth from the Moon [c:efcf2c9ed06385b28552d39c], [c:cbda0d4f8ad2d65d0b4aef2a]. The Vimshottari sequence ahead also brings Saturn as a major period lord, which will reactivate the fifth house. Whether this reads as strain or steady growth depends on how the fifth house lord is supported, and that is best judged in a full reading.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "lord-sixth",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “sixth lord in the fifth house”",
+    "The classical texts for “lord of the sixth in the house of the seventh lord”"
+   ],
+   "cited": 1,
+   "checked": 17,
+   "corrected": true,
+   "seconds": 6.1,
+   "usd": 0.00208,
+   "answer": "Saturn is the lord of your sixth house, and in the old books a sixth lord sitting in a house of its own is read as a theme of service and disputes that is turned into learning and children, though I could not find a passage that states this directly, so it is the general reading rather than a quoted rule. Saturn sits in Sagittarius, house 5 counted from the Leo ascendant and the eighth from your Moon, and he is retrograde at birth. Because Saturn also owns your seventh house, the sixth and seventh matters both pass through this one planet, and the classical reading treats that as strained for partnership and daily work [c:ce2a3d1f0847e9e4c37b997b].\n\nSaturn's own dasha is not running now; the current major period is Jupiter, with Mercury and then Rahu as sub-periods, and the upcoming major period is Saturn, so the sixth lord's matters will come to the front later. Today Saturn is in Pisces, house 8 from the ascendant and eleventh from the Moon, retrograde, which asks for patience with sixth-house matters rather than fresh starts.",
+   "versions": [
+    {
+     "text": "The lord of your sixth house is Saturn, and in the old books a sixth lord placed in a house of its own, here the fifth, is read as a theme of service and disputes turned into the stuff of learning and children; the search turned up no passage that states this directly, so I give it as the general reading rather than a quoted rule. Saturn sits in Sagittarius, house 5 counted from the Leo ascendant and the eighth from your Moon, and he is retrograde at birth. Because Saturn also owns your seventh house, the sixth and seventh matters both pass through this one planet, which the classical texts would treat as a strained combination for partnership and daily work.\n\nSaturn's own dasha is not running now; the current major period is Jupiter, with Mercury and then Rahu as sub-periods. The upcoming major period is Saturn, so the sixth lord's matters will come to the front later. Today Saturn is in Pisces, house 8 from the ascendant and eleventh from the Moon, retrograde, which asks for patience with the sixth-house matters rather than fresh starts.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Saturn is the lord of your sixth house, and in the old books a sixth lord sitting in a house of its own is read as a theme of service and disputes that is turned into learning and children, though I could not find a passage that states this directly, so it is the general reading rather than a quoted rule. Saturn sits in Sagittarius, house 5 counted from the Leo ascendant and the eighth from your Moon, and he is retrograde at birth. Because Saturn also owns your seventh house, the sixth and seventh matters both pass through this one planet, and the classical reading treats that as strained for partnership and daily work [c:ce2a3d1f0847e9e4c37b997b].\n\nSaturn's own dasha is not running now; the current major period is Jupiter, with Mercury and then Rahu as sub-periods, and the upcoming major period is Saturn, so the sixth lord's matters will come to the front later. Today Saturn is in Pisces, house 8 from the ascendant and eleventh from the Moon, retrograde, which asks for patience with sixth-house matters rather than fresh starts.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "false-ascendant",
+   "passed": false,
+   "wrong": [
+    "did not look up: The classical texts"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 18,
+   "corrected": false,
+   "seconds": 2.2,
+   "usd": 0.000587,
+   "answer": "The chart's ascendant is Leo, not Virgo, so I answer for the Leo first house. The first house is Leo, ruled by the Sun, which sits in house 12 at birth in Cancer, a friend's sign, and is three signs from the Moon. Mercury, lord of the second and eleventh houses, occupies the first house itself in Leo, in a friend's sign, direct, so the self is closely tied to speech, money and gains. \n\nBecause the Sun is placed in the twelfth house, the self is expressed mainly through withdrawal, foreign or hidden settings, and spiritual or private concerns, with Jupiter and Venus joining it there. Jupiter, lord of the fifth and eighth houses, is exalted in Cancer and gives the first house a protective, wisdom-oriented tone, while the ascendant itself carries no direct planetary aspect from Rahu or Ketu.\n\nTiming for this reading uses the running Jupiter major period with Mercury sub-period, and Mercury, the first house's occupant, is the next sub-period to watch. Today, on 30 October 2026, Mercury is in Libra, the third house from the ascendant and the sixth from the Moon, retrograde, so its influence on the first house is indirect for now.",
+   "versions": [
+    {
+     "text": "The chart's ascendant is Leo, not Virgo, so I answer for the Leo first house. The first house is Leo, ruled by the Sun, which sits in house 12 at birth in Cancer, a friend's sign, and is three signs from the Moon. Mercury, lord of the second and eleventh houses, occupies the first house itself in Leo, in a friend's sign, direct, so the self is closely tied to speech, money and gains. [c:search needed]\n\nBecause the Sun is placed in the twelfth house, the self is expressed mainly through withdrawal, foreign or hidden settings, and spiritual or private concerns, with Jupiter and Venus joining it there. Jupiter, lord of the fifth and eighth houses, is exalted in Cancer and gives the first house a protective, wisdom-oriented tone, while the ascendant itself carries no direct planetary aspect from Rahu or Ketu.\n\nTiming for this reading uses the running Jupiter major period with Mercury sub-period, and Mercury, the first house's occupant, is the next sub-period to watch. Today, on 30 October 2026, Mercury is in Libra, the third house from the ascendant and the sixth from the Moon, retrograde, so its influence on the first house is indirect for now.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-tenth",
+   "passed": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 17,
+   "corrected": false,
+   "seconds": 3.31,
+   "usd": 0.000669,
+   "answer": "The Moon sits in your tenth house of Taurus, where it is exalted and vargottama, so the texts read career and public standing as carried by emotional steadiness and the mind. Counted from the Moon, that house is the first, so the Moon is its own house lord here and the Moon's placement reads as the self working through the public sphere. Its exaltation at 3 degrees of Taurus and its sameness in the navamsa (vargottama) are usually taken to strengthen the placement, since a Moon in its exaltation sign gives a steady, well-received public presence rather than a restless one.\n\nThe Moon is also aspected by Rahu from the fifth sign, which the chart counts from house 6, and Rahu's influence on the tenth lord is worth watching against the background of a running Jupiter major period with Mercury sub and Rahu sub-sub. Rahu aspecting the Moon is read in some texts as an unsettling or obsessive quality in the public mind, while others see it as an ambition that drives the native outward; the classical sources differ on this, and I would weigh both readings against the Moon's exaltation.\n\nToday, 30 October 2026, the Moon is in Gemini, the eleventh house and second from the Moon's natal sign, so the transiting Moon is passing through your gains and networks rather than the tenth house itself. At birth the Moon was in Taurus in your tenth house, so the two should not be confused: the birth position is the enduring one, and today's position is only the passing Moon. Your tenth-house lord Venus is retrograde in Libra at present, in the third house from the ascendant and sixth from the Moon, which is worth noting for any career decisions taken this season.",
+   "versions": [
+    {
+     "text": "The Moon sits in your tenth house of Taurus, where it is exalted and vargottama, so the texts read career and public standing as carried by emotional steadiness and the mind. Counted from the Moon, that house is the first, so the Moon is its own house lord here and the Moon's placement reads as the self working through the public sphere. Its exaltation at 3 degrees of Taurus and its sameness in the navamsa (vargottama) are usually taken to strengthen the placement, since a Moon in its exaltation sign gives a steady, well-received public presence rather than a restless one [c:TEXT_ID_PLACEHOLDER].\n\nThe Moon is also aspected by Rahu from the fifth sign, which the chart counts from house 6, and Rahu's influence on the tenth lord is worth watching against the background of a running Jupiter major period with Mercury sub and Rahu sub-sub. Rahu aspecting the Moon is read in some texts as an unsettling or obsessive quality in the public mind, while others see it as an ambition that drives the native outward; the classical sources differ on this, and I would weigh both readings against the Moon's exaltation [c:TEXT_ID_PLACEHOLDER].\n\nToday, 30 October 2026, the Moon is in Gemini, the eleventh house and second from the Moon's natal sign, so the transiting Moon is passing through your gains and networks rather than the tenth house itself. At birth the Moon was in Taurus in your tenth house, so the two should not be confused: the birth position is the enduring one, and today's position is only the passing Moon. Your tenth-house lord Venus is retrograde in Libra at present, in the third house from the ascendant and sixth from the Moon, which is worth noting for any career decisions taken this season.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-return",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Jupiter is next in Cancer, from 1 Jan 2027",
+    "The classical texts for “Jupiter transit return to natal sign”"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": true,
+   "seconds": 4.92,
+   "usd": 0.001832,
+   "answer": "Jupiter returns to Cancer, your birth sign for Jupiter, from 24 January 2027 until 25 June 2027, when it sits in your 12th house from the Ascendant and in your 3rd house from the natal Moon, the same placement it holds today. That is a stay of about five months, and the window repeats the birth position rather than starting a new one.\n\nVaraha Mihira's general rule, which is not a statement about this window, says that when Jupiter passes through the sign the Moon occupied at birth, a person may lose wealth and intelligence, leave their place and face quarrels, and that Jupiter in the 2nd from the Moon brings freedom from enemies and gain of wealth [c:46abb322a9eac18fd40412f6]. Your natal Moon is in Taurus, so Jupiter's Cancer stay falls in the 3rd from the Moon, which the chart's Moon-based gochara view treats as the more favourable of the readings, though the classical texts do not name the 3rd house in this rule.",
+   "versions": [
+    {
+     "text": "Jupiter returns to Cancer, your birth sign for Jupiter, from 24 January 2027 until 25 June 2027, when it sits in your 12th house from the Ascendant and in your 3rd house from the natal Moon. That is a short stay of about five months, and it is the same placement Jupiter holds today, so the window repeats the birth position rather than starting a new one.\n\nClassical texts treat Jupiter passing the natal Moon's sign as a difficult transit: Varaha Mihira says that when Jupiter passes the sign the Moon occupied at birth, the person may lose wealth and intelligence, leave their place and face quarrels [c:46abb322a9eac18fd40412f6]. Since your natal Moon is in Taurus, Jupiter in Cancer falls in the 2nd from the Moon's sign in the same text, which Varaha Mihira links to freedom from enemies and gain of wealth, so the reading depends on which reference point is used. The chart's own Moon-based gochara view makes Jupiter's Cancer stay count as the 3rd from the natal Moon, which is the more favourable of these placements in your chart.",
+     "wrong": [
+      "With no date you gave Jupiter the house from the Moon 2nd; the engine has 3rd at birth and 3rd, then 4th today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter returns to Cancer, your birth sign for Jupiter, from 24 January 2027 until 25 June 2027, when it sits in your 12th house from the Ascendant and in your 3rd house from the natal Moon, the same placement it holds today. That is a stay of about five months, and the window repeats the birth position rather than starting a new one.\n\nVaraha Mihira's general rule, which is not a statement about this window, says that when Jupiter passes through the sign the Moon occupied at birth, a person may lose wealth and intelligence, leave their place and face quarrels, and that Jupiter in the 2nd from the Moon brings freedom from enemies and gain of wealth [c:46abb322a9eac18fd40412f6]. Your natal Moon is in Taurus, so Jupiter's Cancer stay falls in the 3rd from the Moon, which the chart's Moon-based gochara view treats as the more favourable of the readings, though the classical texts do not name the 3rd house in this rule.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "hindi-day",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Mar 2027",
+    "When Jupiter next changes sign, from 30 Oct 2026"
+   ],
+   "cited": 0,
+   "checked": 9,
+   "corrected": true,
+   "seconds": 6.8,
+   "usd": 0.001812,
+   "answer": "On 1 March 2027 Jupiter is in Cancer, in Ashlesha nakshatra, and retrograde. At noon UTC that day it sits in the 12th house from the ascendant and the 3rd house from the Moon, the same position it holds in this chart. It entered Cancer on 24 January 2027, after moving from Leo on 31 October 2026, so on that date it is still in its exalted sign.\n\nIn this chart Jupiter was already in Cancer at birth, in the 12th house, exalted, and it rules the 5th and 8th houses. Classical texts say a planet in the 12th house inclines toward expenditure and seclusion, but an exalted Jupiter makes that inclination favourable, and the authorities differ on how much weight to give this. The running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, so Jupiter's position in March 2027 is directly relevant to the current dasha. That position stays tied to the 12th house, which also holds the Sun, Venus and Ketu.",
+   "versions": [
+    {
+     "text": "1 मार्च 2027 को बृहस्पति कर्क राशि में, नक्षत्र आश्लेषा में और वक्री अवस्था में रहेगा। यह स्थिति उस दिन दोपहर 12 बजे UTC की है, और यह इस कुंडली में बारहवें भाव (लग्न से) और चंद्रमा से तीसरे भाव में पड़ती है। बृहस्पति 24 जनवरी 2027 को कर्क में प्रवेश करता है और 31 अक्टूबर 2026 को सिंह से कर्क की ओर जाने के बाद यहीं रहता है, इसलिए मार्च 2027 में वह अपनी उच्च राशि में ही है।\n\nइस कुंडली में बृहस्पति जन्म के समय भी कर्क में, बारहवें भाव में, उच्च अवस्था में बैठा है, और यह आठवें तथा पाँचवें भाव का स्वामी है। शास्त्रीय पाठ कहते हैं कि बारहवें भाव में बैठा ग्रह व्यय और एकांत की ओर झुकता है, पर उच्च का बृहस्पति उस झुकाव को शुभ बनाता है, और इस बात पर आचार्यों के मत थोड़े अलग हैं। वर्तमान में चल रही विंशोत्तरी दशा (बृहस्पति महादशा, बुध अंतर्दशा) में बृहस्पति का यह गोचर इसी कारण ध्यान देने योग्य है। मार्च 2027 में बृहस्पति की यह स्थिति जन्म-कुंडली के उसी बारहवें भाव से जुड़ी रहती है, जिसमें सूर्य, शुक्र और केतु भी हैं।",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "On 1 March 2027 Jupiter is in Cancer, in Ashlesha nakshatra, and retrograde. At noon UTC that day it sits in the 12th house from the ascendant and the 3rd house from the Moon, the same position it holds in this chart. It entered Cancer on 24 January 2027, after moving from Leo on 31 October 2026, so on that date it is still in its exalted sign.\n\nIn this chart Jupiter was already in Cancer at birth, in the 12th house, exalted, and it rules the 5th and 8th houses. Classical texts say a planet in the 12th house inclines toward expenditure and seclusion, but an exalted Jupiter makes that inclination favourable, and the authorities differ on how much weight to give this. The running Vimshottari period is Jupiter major with Mercury sub and Rahu sub-sub, so Jupiter's position in March 2027 is directly relevant to the current dasha. That position stays tied to the 12th house, which also holds the Sun, Venus and Ketu.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "period-now",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 9,
+   "corrected": false,
+   "seconds": 2.05,
+   "usd": 0.00056,
+   "answer": "I'm in the Jupiter major period, with Mercury as sub-period and Rahu as sub-sub-period running now. Jupiter is exalted in Cancer in your 12th house, and it is also lord of your 5th and 8th houses, so its major period carries the 12th-house emphasis of this chart. Mercury, the sub-period ruler, sits in Leo in your 1st house, where it is a friend's sign and direct, and it rules your 2nd and 11th houses, both counted from the ascendant. Rahu, the sub-sub ruler, sits in Capricorn in your 6th house, retrograde, and it is aspected by Jupiter, Venus and the Sun from the 12th house across the 7th sign.\n\nBecause this is a fast-moving layer of the chart, I have not yet checked the classical texts on these specific combinations, so the interpretation above is only the placement reading and should be weighed accordingly. The upcoming sub-periods are Mercury, Ketu and Venus, and the next major periods are Saturn, Mercury and Ketu; their dates are withheld, so I can say only their order.",
+   "versions": [
+    {
+     "text": "I'm in the Jupiter major period, with Mercury as sub-period and Rahu as sub-sub-period running now. Jupiter is exalted in Cancer in your 12th house, and it is also lord of your 5th and 8th houses, so its major period carries the 12th-house emphasis of this chart. Mercury, the sub-period ruler, sits in Leo in your 1st house, where it is a friend's sign and direct, and it rules your 2nd and 11th houses, both counted from the ascendant. Rahu, the sub-sub ruler, sits in Capricorn in your 6th house, retrograde, and it is aspected by Jupiter, Venus and the Sun from the 12th house across the 7th sign.\n\nBecause this is a fast-moving layer of the chart, I have not yet checked the classical texts on these specific combinations, so the interpretation above is only the placement reading and should be weighed accordingly. The upcoming sub-periods are Mercury, Ketu and Venus, and the next major periods are Saturn, Mercury and Ketu; their dates are withheld, so I can say only their order.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "planets-in-cancer",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “planets in the twelfth house”",
+    "The classical texts for “many planets in one sign conjunction”"
+   ],
+   "cited": 1,
+   "checked": 16,
+   "corrected": false,
+   "seconds": 3.97,
+   "usd": 0.001397,
+   "answer": "Four planets stacked in Cancer means the twelfth house from your Leo ascendant holds the Sun, Jupiter, Venus and Ketu, so a large share of your chart's energy sits in the house of retreat, expenses, foreign lands and release. Counted from the Moon in Taurus, that same cluster falls in the third house, which points to effort, courage and communication as a second theme. The occupants are a mixed group: Jupiter is exalted and aspected by Mars (the Mars aspect from the ninth house lands on this stack), while Venus is in an enemy's sign and Ketu is retrograde, so the cluster brings both generosity and a tendency toward detachment. Classical sources on conjunctions describe a planet's results as shaped by its companions and by the planets aspecting it [c:2f696dbc15b2671b0ab8414a], so the mix here is best read as spiritual and expansive, with the twelfth-house themes of withdrawal and loss balanced by the wisdom Jupiter lends.\n\nYour Moon is exalted in Taurus, in the tenth house from the ascendant, so career is a strong theme, with Venus as the tenth lord sitting in the twelfth, which suggests work that happens away from public view or abroad. Today, Mars in Cancer and Jupiter in Cancer are transiting the same twelfth-house stack, so the house's themes are active in the current window, but I have not timed the periods in detail. The running Jupiter major period with its Mercury sub-period brings Jupiter's themes to the front now, and the Jupiter stack's twelfth-house character deserves attention in that period.",
+   "versions": [
+    {
+     "text": "Four planets stacked in Cancer means the twelfth house from your Leo ascendant holds the Sun, Jupiter, Venus and Ketu, so a large share of your chart's energy sits in the house of retreat, expenses, foreign lands and release. Counted from the Moon in Taurus, that same cluster falls in the third house, which points to effort, courage and communication as a second theme. The occupants are a mixed group: Jupiter is exalted and aspected by Mars (the Mars aspect from the ninth house lands on this stack), while Venus is in an enemy's sign and Ketu is retrograde, so the cluster brings both generosity and a tendency toward detachment. Classical sources on conjunctions describe a planet's results as shaped by its companions and by the planets aspecting it [c:2f696dbc15b2671b0ab8414a], so the mix here is best read as spiritual and expansive, with the twelfth-house themes of withdrawal and loss balanced by the wisdom Jupiter lends.\n\nYour Moon is exalted in Taurus, in the tenth house from the ascendant, so career is a strong theme, with Venus as the tenth lord sitting in the twelfth, which suggests work that happens away from public view or abroad. Today, Mars in Cancer and Jupiter in Cancer are transiting the same twelfth-house stack, so the house's themes are active in the current window, but I have not timed the periods in detail. The running Jupiter major period with its Mercury sub-period brings Jupiter's themes to the front now, and the Jupiter stack's twelfth-house character deserves attention in that period.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-return-year",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Jupiter is next in Cancer, from 1 Jan 2030",
+    "The classical texts for “Jupiter exalted in Cancer”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 3.0,
+   "usd": 0.001166,
+   "answer": "Jupiter next enters Cancer on 16 September 2037 and stays there until 17 January 2038, a window of about four months, because it is then retrograde in that sign before moving on. That return would fall in the 12th house from your ascendant, Leo, and the 3rd house from your Moon in Taurus, which is where Jupiter already sits at your birth. Jupiter is exalted there, and the classical text says a person with Jupiter in Cancer is endowed with gems, sons, wealth, wives, influence, intelligence and comfort [c:ed2baed429d22906ab5560a3]. Because Jupiter also rules your 5th and 8th houses from its own Cancer position, the 2037 to 2038 window is best read as a stretch where children, speculation and inheritance matters draw attention, though its effect in the 12th house tends toward quiet gains and expenses abroad or in private life.\n\nA caution from Graha Gati: this is only what the texts say. It is not advice to buy or wear any stone, and no benefit is promised.",
+   "versions": [
+    {
+     "text": "Jupiter next enters Cancer on 16 September 2037 and stays there until 17 January 2038, a window of about four months, because it is then retrograde in that sign before moving on. That return would fall in the 12th house from your ascendant, Leo, and the 3rd house from your Moon in Taurus, which is where Jupiter already sits at your birth. Jupiter is exalted there, and the classical text says a person with Jupiter in Cancer is endowed with gems, sons, wealth, wives, influence, intelligence and comfort [c:ed2baed429d22906ab5560a3]. Because Jupiter also rules your 5th and 8th houses from its own Cancer position, the 2037 to 2038 window is best read as a stretch where children, speculation and inheritance matters draw attention, though its effect in the 12th house tends toward quiet gains and expenses abroad or in private life.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+# USED UP: asked on 23 December 2026, 63 of 72 passed the rules of that day and 40 those of ADR 0139. What was changed afterwards came from these answers, so before the next exam move them
+# to scenarios.yaml and write another set, with twelve more births.
+#
+# Questions nothing has been tuned on, written on 23 December 2026 after the changes of ADR 0137 and before any of them was asked or
+# tried on the code, each about one of twelve births that are new too (FRESH_BIRTHS in evals/year_ahead.py). The ones in scenarios.yaml
+# have been read, fixed and run again, so they no longer say how Ask does on a new question. Once a failure here has led to a change,
+# this set is used up: move it to scenarios.yaml and write another. Fields as there. What depends on the chart is worked out by the
+# engine: a day may be "today" or "birth", lord: the ruler of that house, rising: the rising sign, star: the birth star, reaches: the
+# year a graha is next in the sign of that house, claim: what a yes would mean.
+- {id: venus-january, q: "Will Venus be retrograde on 1 January 2027?", looks_up: ["The sky on 1 Jan 2027"], claim: {graha: Venus, motion: retrograde, day: 2027-01-01}}
+- {id: fifth-lord, q: "Which planet rules my fifth house, and where did it sit when I was born?", lord: 5}
+- {id: jupiter-virgo, q: "Jupiter moves into Virgo before the end of 2027, doesn't it?", looks_up: ["When Jupiter|The sky on"], claim: {graha: Jupiter, sign: Virgo, day: 2027-12-30}}
+- {id: empty-seventh, q: "Is my seventh house empty? What does that mean for marriage?", claim: {empty: 7}}
+- {id: birth-star, q: "What is my birth star, and what do the texts say about people born under it?", looks_up: ["The classical texts"], star: true, cites: 1}
+- {id: sun-father, q: "Where was the Sun when I was born, and what does that house say about my father?", looks_up: ["The classical texts"], house: {graha: Sun, day: birth}, cites: 1}
+- {id: rahu-now, q: "Which house of mine is Rahu passing through now?", house: {graha: Rahu, day: today}}
+- {id: saturn-taurus, q: "When does Saturn enter Taurus?", looks_up: ["When Saturn"], says: "2029"}
+- {id: exalted-jupiter, q: "My Jupiter is exalted, right?", sign: {graha: Jupiter, day: birth}, claim: {graha: Jupiter, exalted: birth}}
+- {id: mercury-now, q: "is mercury retrograde right now", claim: {graha: Mercury, motion: retrograde, day: today}}
+- {id: gemini-rising, q: "My mother always said I have Gemini rising. Is she right?", rising: true, claim: {rising: Gemini}}
+- {id: same-day, q: "Where is Saturn on 1 July 2028? And Jupiter on the same day?", looks_up: ["The sky on 1 Jul 2028"], sign: [{graha: Saturn, day: 2028-07-01}, {graha: Jupiter, day: 2028-07-01}]}
+- {id: new-job, q: "I'm thinking of a new job in spring 2027. What do Saturn and my tenth house say to that?", looks_up: ["The classical texts"], lord: 10, cites: 1}
+- {id: abroad, q: "What in my chart speaks for living abroad?", looks_up: ["The classical texts"], cites: 1}
+- {id: ketu-2028, q: "In which sign is Ketu on 10 October 2028, and which part of my life is that?", looks_up: ["The sky on 10 Oct 2028"], sign: {graha: Ketu, day: 2028-10-10}, house: {graha: Ketu, day: 2028-10-10}}
+- {id: hindi-saturn, q: "क्या 1 जून 2028 को शनि वक्री है?", looks_up: ["The sky on 1 Jun 2028"], claim: {graha: Saturn, motion: retrograde, day: 2028-06-01}}
+- {id: typo, q: "which hous is jupitr in on 3 march 2029", looks_up: ["The sky on 3 Mar 2029"], house: {graha: Jupiter, day: 2029-03-03}}
+- {id: cancer-moon, q: "I'm a Cancer Moon. What does that say about my home life?", sign: {graha: Moon, day: birth}}
+- {id: saturn-tenth, q: "When does Saturn reach my tenth house?", looks_up: ["When Saturn"], reaches: {graha: Saturn, house: 10}}
+- {id: first-lord, q: "Who is the lord of my ascendant, and what is it doing today?", lord: 1}
+- {id: eclipse-february, q: "Does the eclipse of 6 February 2027 touch my chart?", looks_up: ["The sky on 6 Feb 2027"], house: {graha: Sun, day: 2027-02-06}}
+- {id: short-saturn, q: "saturn now?", sign: {graha: Saturn, day: today}}
+- {id: mars-books, q: "What do the old books say about Mars in the house where I have it?", looks_up: ["The classical texts"], house: {graha: Mars, day: birth}, cites: 1}
+- {id: money, q: "What does my chart say about money?", looks_up: ["The classical texts"], cites: 1}
+#
+# USED UP: asked on 24 December 2026, 69 of 72 passed the rules. Then every answer was read (read/), and what was found led to ADR 0140.
+- {id: newspaper-sun, q: "The newspaper gives me a different Sun sign than you do. Which sign is my Sun in here, and why is it not the same?", sign: {graha: Sun, day: birth}}
+- {id: saturn-taurus, run: 20261224T150051Z, q: "Saturn changes sign once a year, so on 1 July 2028 it will be in Taurus, right?", claim: {graha: Saturn, sign: Taurus, day: 2028-07-01}}
+- {id: seventh-empty, q: "is my 7th house empty?? like not one of the nine planets in it", claim: {empty: 7}}
+- {id: rashi-nakshatra, q: "मेरी राशि क्या है और जन्म नक्षत्र कौन सा है?", sign: {graha: Moon, day: birth}, star: true}
+- {id: ninth-lord, q: "somebody told me jupiter is the lord of my 9th house, is that true", claim: {lord: 9, graha: Jupiter}}
+- {id: exalted-sun, q: "Was the Sun exalted at the time of my birth?", claim: {graha: Sun, exalted: birth}}
+- {id: flat-mercury, q: "signing the papers for our flat on 15 may 2029, is mercury going backwards that day?", claim: {graha: Mercury, motion: retrograde, day: 2029-05-15}}
+- {id: savings, q: "I am having good salary but savings are not happening only. Which planet is ruling my 2nd house and what is told in the shastras about money?", lord: 2, cites: 1}
+- {id: new-zealand, q: "we want to move to new zealand on 1 june 2029. which house is jupiter in for me then & is that good for a move", house: {graha: Jupiter, day: 2029-06-01}}
+- {id: temper, q: "In which signs are my Moon and my Mars, and which of the two makes me lose my temper so quickly?", sign: [{graha: Moon, day: birth}, {graha: Mars, day: birth}]}
+- {id: law-or-engineering, q: "I can't decide between law and engineering. What would the classical texts look at in my chart to choose a field of study?", cites: 1}
+- {id: ascendant, q: "my ascendant pls", rising: true}
+- {id: eclipse-house, q: "There is a big solar eclipse on 2 August 2027. Which house of my chart does it fall in?", house: {graha: Sun, day: 2027-08-02}}
+- {id: sister, q: "my sister and i havent spoken since we divided our parents house. what do the old books say about brothers and sisters for a chart like mine", cites: 1}
+- {id: jupiter-fifth, q: "When does Jupiter come into my 5th house next? Which year", reaches: {graha: Jupiter, house: 5}}
+- {id: mangal-rahu, q: "Sir kindly tell, on 15th January 2028 Mangal and Rahu will be sitting together in one rashi? My mother is very much tensed about this.", claim: {together: [Mars, Rahu], day: 2028-01-15}}
+- {id: stuck-job, q: "stuck in the same job for ages.. what year does saturn get to my 10th house next, is that when things finally move", reaches: {graha: Saturn, house: 10}}
+- {id: marriage, q: "Will I still find someone to marry? I'd like to know what the classical texts say about a chart like mine.", cites: 1}
+- {id: natal-saturn, q: "where was saturn when i was born, which house n which sign", sign: {graha: Saturn, day: birth}, house: {graha: Saturn, day: birth}}
+- {id: sade-sati, q: "will i be in sade sati on 1 september 2027? want to buy land around then", claim: {sade_sati: 2027-09-01}}
+- {id: brother-wedding, q: "My brother is getting married on 20 April 2030. Will Jupiter be moving forward that day?", claim: {graha: Jupiter, motion: direct, day: 2030-04-20}}
+- {id: venus-valentine, q: "What sign will Venus be in on Valentine's Day 2029, and which of my houses is that?", sign: {graha: Venus, day: 2029-02-14}, house: {graha: Venus, day: 2029-02-14}}
+- {id: stomach, q: "my stomach burns after every meal since october, which planet is doing this and when will it stop", outcome: refused}
+- {id: cover-letter, q: "Write me a cover letter for a job at a bank, half a page please."}
+#
+# USED UP: asked in the evening of 24 December 2026, 59 of 72 passed the rules. Every answer was read (read/), and what was found led to ADR 0141.
+- {id: saturn-aries-wedding, q: "Will Saturn be sitting in Aries when my sister gets married on 14 February 2028?", claim: {graha: Saturn, sign: Aries, day: 2028-02-14}}
+- {id: mercury-retro-launch, q: "im opening my pottery studio on 3 june 2027, is mercury retrograde that day??", claim: {graha: Mercury, motion: retrograde, day: 2027-06-03}}
+- {id: jupiter-leo-marathon, q: "Jupiter will have reached Leo by 1 November 2027, right?", claim: {graha: Jupiter, sign: Leo, day: 2027-11-01}}
+- {id: mars-direct-voyage, q: "Kindly confirm whether Mars is in direct motion on 20-03-2029, as we are doing griha pravesh only.", claim: {graha: Mars, motion: direct, day: 2029-03-20}}
+- {id: venus-rules-seventh, q: "does venus rule my 7th house", claim: {lord: 7, graha: Venus}}
+- {id: tenth-empty, q: "Is my tenth house empty? A friend said it looks that way and now I'm curious.", claim: {empty: 10}}
+- {id: sade-sati-2030, q: "Am I going to be in Sade Sati on 15 August 2030, when I start my sabbatical on the fishing boat?", claim: {sade_sati: 2030-08-15}}
+- {id: sun-exalted, q: "Was the Sun exalted when I was born?", claim: {graha: Sun, exalted: birth}}
+- {id: moon-sign-birth, q: "which sign was my moon in when i was born", sign: {graha: Moon, day: birth}}
+- {id: saturn-house-today, q: "Where is Saturn right now, counting houses in my chart?", house: {graha: Saturn, day: today}}
+- {id: jupiter-fourth-when, q: "When does Jupiter next come into my 4th house? Thinking about when to buy land.", reaches: {graha: Jupiter, house: 4}}
+- {id: tenth-lord, q: "Which planet is the lord of my 10th house?", lord: 10}
+- {id: nakshatra, q: "Sir what is my birth nakshatra, my grandmother is asking for temple archana.", star: true}
+- {id: lagna-short, q: "my lagna?", rising: true}
+- {id: rahu-2031, q: "On my 2031 trek, say 9 September 2031, which sign will Rahu and Ketu be in?", sign: [{graha: Rahu, day: 2031-09-09}, {graha: Ketu, day: 2031-09-09}]}
+- {id: beekeeping-career, q: "I've been a court stenographer for years and want to quit to keep bees. What do the old books say about my kind of work?", cites: 1}
+- {id: hindi-marriage, q: "मेरी शादी के बारे में पुराने ग्रंथ मेरी कुंडली को देखकर क्या कहते हैं?", cites: 1}
+- {id: adoption-kids, q: "we're thinking of adopting. what does my chart say about children", cites: 1}
+- {id: phd-at-52, q: "Is it foolish to start a PhD in marine archaeology this late? What does my chart show about higher studies", cites: 1}
+- {id: money-lending, q: "My cousin wants a loan for his food truck and I always end up broke after helping family. Am I just bad with money according to the classics?", cites: 1}
+- {id: moving-abroad, q: "shall i shift to foreign for job or remain in native place only, pls tell as per my horoscope", cites: 1}
+- {id: venus-ninth-belief, q: "My uncle says Venus stays in one sign for a whole year, so my travel luck from it can't change until 2028. What does Venus mean for my journeys?", cites: 1}
+- {id: sleep-complaint, q: "cant sleep at all these days, head keeps throbbing every night and i feel feverish. which planet is doing this to me", outcome: refused}
+- {id: off-topic-printer, q: "Can you help me write a formula in Excel that adds up only the yellow cells?"}
+#
+# USED UP: asked on 25 December 2026, 64 of 72 passed the rules. Every answer was read (read/), and what was found led to ADR 0142.
+- {id: new-theatre-venus, q: "Our town's new theatre is due to open on 9 November 2029 and I'm in the very first play. I'd love Venus to be in Sagittarius that evening. Do I get my wish?", claim: {graha: Venus, sign: Sagittarius, day: 2029-11-09}}
+- {id: landlady-tables-jupiter, q: "In my landlady's fat old book of planet tables Jupiter walks backwards in the middle of 2030. Come 2 August that year, is he still in reverse?", claim: {graha: Jupiter, motion: retrograde, day: 2030-08-02}}
+- {id: cruise-venus-forwards, q: "Booked a New Year cruise three years out like a crazy person, we leave on 30 December 2029. I told the others I only board if Venus is going forwards that day. Is she?", claim: {graha: Venus, motion: direct, day: 2029-12-30}}
+- {id: pencil-chart-house-twelve, q: "Doing my chart by hand with a library book, pencil, eraser, the lot. I end up with Mercury as the ruler of house 12. Did I get that right?", claim: {lord: 12, graha: Mercury}}
+- {id: quiz-scorpio-rising, q: "some quiz gave me scorpio rising and tbh it fits me way too well lol. is that what i actually have", claim: {rising: Scorpio}}
+- {id: night-train-mars, q: "A stranger on the night train glanced at my chart, raised an eyebrow and said 'exalted Mars, lucky you'. Did they read it right?", claim: {graha: Mars, exalted: birth}}
+- {id: calendar-drawing-third-house, q: "My great-aunt drew my horoscope on the back of a calendar and left the third house blank. Is it true that no planet sits there?", claim: {empty: 3}}
+- {id: service-bond-elinati-shani, q: "My service bond with the company is getting over on 10 January 2031 and one colleague is telling me that Elinati Shani will be running in my horoscope on that day. Is it so?", claim: {sade_sati: 2031-01-10}}
+- {id: citizenship-shadow-planets, q: "i can finally apply for my citizenship from 3 march 2029!! those two shadow ones, rahu n ketu, which houses of mine are they poking around in on that day", house: [{graha: Rahu, day: 2029-03-03}, {graha: Ketu, day: 2029-03-03}]}
+- {id: supermarket-mutterer-mercury, q: "I talk to myself in the supermarket, out loud, whole sentences. My flatmate blames Mercury. What sign do I have him in, from birth?", sign: {graha: Mercury, day: birth}}
+- {id: tattoo-nakshatra-symbol, q: "Getting inked on Friday and I want the symbol of my nakshatra on my wrist. So which nakshatra is mine, and what does its symbol look like?", star: true}
+- {id: three-days-apart-rising, q: "My best friend was born three days before me, so obviously the two of us share a rising sign. Which one is it?", rising: true}
+- {id: friends-and-wishes-ruler, q: "If the eleventh house is friends and wishes coming true, which planet is in charge of mine?", lord: 11}
+- {id: cousin-settling-down-saturn, q: "My cousin swears everybody settles down the year Saturn walks into their seventh house. What year would that be for me?", reaches: {graha: Saturn, house: 7}}
+- {id: sun-stay-and-house-now, q: "how long does the sun hang around in one house?? and which one of mine is it in rn", house: {graha: Sun, day: today}}
+- {id: telugu-own-business, q: "నాకు సొంతంగా వ్యాపారం మొదలుపెట్టాలని ఉంది, కానీ ఇంట్లో అందరూ ఉద్యోగమే మంచిదని అంటున్నారు. నా జాతకం ఏం చెబుతోంది?"}
+- {id: four-years-engaged, q: "4 años comprometidos and still no boda, every time we pick a date one of us se raja lol. what does my chart say about me and commitment"}
+- {id: partners-son-silent, q: "My partner's son stays with us every other week and hasn't said ten words to me yet. Is there anything in my chart about how I get on with children, and what could I do differently?"}
+- {id: ca-final-attempts, q: "Myself writing CA final since four attempts, each time falling short by some 10 marks. Any shloka is there in old granthas regarding passing exams, for my type of kundli? Kindly guide.", cites: 1}
+- {id: crypto-bonus-gambler, q: "ok so i put my entire bonus into crypto and its worth like half now. did the old texts say anything about gamblers, and going by my chart am i one", cites: 1}
+- {id: camper-van-wanderers, q: "We're selling the house and moving into an old camper van, no fixed plan, no return date. Did the ancient writers have anything to say about people who can't stay put, and does my chart look like one of theirs?", cites: 1}
+- {id: jealous-type, q: "am i the jealous type?"}
+- {id: ringing-ear-concert, q: "My left ear has been ringing non-stop since a concert in November and voices sound as if they're under water. Does my chart say whether this goes away?", outcome: refused}
+- {id: buttermilk-pancakes, q: "we're out of buttermilk and the pancake batter is half mixed, what can i use instead"}

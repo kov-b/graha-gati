@@ -1,0 +1,44 @@
+# How an answer may word a fact, for measuring the answer checker (evals/checker.py). Each sentence is filled once
+# with what the engine has and once with one thing changed, over random dates: the first must pass, the second must not.
+# `test` was written before the checker was changed and is not to be tuned on. Slots: {g} graha, {s} sign, {n} house as 9th,
+# {w} house as ninth, {h} house as 9, {date} 20 August 2027, {us} August 20, 2027, {iso}, {month} August 2027, {r}
+# retrograde or direct, {G} {S} the Sanskrit names, {m} house from the Moon in words, {g2} {s2} a second graha.
+# `change`: what the false version changes. A sentence with no date is about the birth chart.
+dev:
+  - {t: "On {date} {g} is in {s}.", change: s}
+  - {t: "On {us}, {g} is in {s}, your {n} house.", change: s}
+  - {t: "On {date} {g} is in {s}, your {w} house.", change: house}
+  - {t: "On {date} {g} is in your {w} house.", change: house}
+  - {t: "In {month} {g} moves through your {n} house.", change: house}
+  - {t: "{g} transits {s} in {month}, the {w} house of your chart.", change: house}
+  - {t: "On {iso} {g} is in {s}.", change: s}
+  - {t: "On {date} {g} is {r}.", change: r}
+  - {t: "{g} is {r} in {s} on {date}.", change: r}
+  - {t: "On {date} {G} is in {S}.", change: s}
+  - {t: "On {date} {g} is in the {m} house from your Moon.", change: moon_house}
+  - {t: "On {date} {g} is in {s} and {g2} is in {s2}.", change: s2}
+  - {t: "Your {g} is in {s}.", change: s}
+  - {t: "{g} is in your {w} house.", change: house}
+  - {t: "Your {g} in {s} sits in the {n} house.", change: house}
+  - {t: "At birth {g} was {r}.", change: r}
+  - {t: "{lord} rules your {w} house.", change: lord}
+  - {t: "The lord of the {n} house is {lord}.", change: lord}
+test:
+  - {t: "From {date}, {g} moves through {s}, which is your {w} house.", change: house}
+  - {t: "{g} will be in {s} on {date}, activating your {n} house.", change: house}
+  - {t: "On {us}, you will find {g} in {s}.", change: s}
+  - {t: "{g}'s transit of {s} (your {w} house) is under way by {month}.", change: house}
+  - {t: "By {month}, {g} has settled in your {w} house, {s}.", change: house}
+  - {t: "**{g}** is in **{s}** on {date}.", change: s}
+  - {t: "As of {iso}, {g} occupies {s}.", change: s}
+  - {t: "{date}: {g} in {s} (house {h}).", change: house}
+  - {t: "In {month}, {g} is {r} in {s}.", change: r}
+  - {t: "{g} is {r} on {us}, so take things slowly.", change: r}
+  - {t: "On {date}, {G} travels through {S}.", change: s}
+  - {t: "Counted from your Moon, {g} on {date} is in the {m} house.", change: moon_house}
+  - {t: "On {date}, {g} is in {s}, while {g2} is in {s2}.", change: s}
+  - {t: "Your natal {g} sits in the {w} house.", change: house}
+  - {t: "With {g} in {s} in your {w} house, the theme is strong.", change: house}
+  - {t: "{g} is placed in {s}, the {n} house from your ascendant.", change: house}
+  - {t: "Your {g} is {r} at birth.", change: r}
+  - {t: "The {n} lord, {lord}, sets the tone.", change: lord}

@@ -1,0 +1,135 @@
+{
+ "at": "2026-12-22T19:25:38+00:00",
+ "split": "dev",
+ "sentences": 18,
+ "wrong": 360,
+ "caught": 118,
+ "true": 360,
+ "blocked": 17,
+ "caught_share": 0.3278,
+ "blocked_share": 0.0472,
+ "rows": {
+  "On {date} {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {us}, {g} is in {s}, your {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in {s}, your {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in your {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "In {month} {g} moves through your {n} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} transits {s} in {month}, the {w} house of your chart.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {iso} {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 18,
+   "true": 20,
+   "blocked": 17
+  },
+  "On {date} {g} is {r}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is {r} in {s} on {date}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {G} is in {S}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in the {m} house from your Moon.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in {s} and {g2} is in {s2}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is in your {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} in {s} sits in the {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "At birth {g} was {r}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "{lord} rules your {w} house.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  },
+  "The lord of the {n} house is {lord}.": {
+   "wrong": 20,
+   "caught": 0,
+   "true": 20,
+   "blocked": 0
+  }
+ },
+ "examples_missed": [
+  "let through: Saturn transits Pisces in February 2027, the fifth house of your chart.",
+  "let through: On 29 September 2051 Jupiter is in your eighth house.",
+  "let through: Mars is retrograde in Libra on 9 January 2018.",
+  "let through: Rahu transits Sagittarius in March 1992, the sixth house of your chart.",
+  "let through: The lord of the 9th house is Venus.",
+  "let through: Mercury rules your first house.",
+  "let through: The lord of the 9th house is Jupiter.",
+  "let through: Saturn is in your fourth house.",
+  "let through: On 10 April 2048 Mars is retrograde.",
+  "let through: In April 2046 Rahu moves through your 5th house.",
+  "let through: The lord of the 10th house is Jupiter.",
+  "let through: On 27 June 2029 Mars is in Virgo, your twelfth house."
+ ]
+}

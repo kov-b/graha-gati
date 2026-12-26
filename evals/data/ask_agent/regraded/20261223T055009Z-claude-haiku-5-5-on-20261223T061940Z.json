@@ -1,0 +1,323 @@
+{
+ "at": "2026-12-23T06:19:40+00:00",
+ "run": "20261223T055009Z-claude-haiku-5-5.json",
+ "scenarios": 47,
+ "passed": 34,
+ "passed_then": 42,
+ "rows": [
+  {
+   "id": "saturn-next-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "two-planets",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "false-house",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "career",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "personality",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: sky_on_date"
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "a-year-apart",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Venus",
+    "no citation"
+   ]
+  },
+  {
+   "id": "home",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation"
+   ]
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "venus-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-april",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-house",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-dates",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-or-today",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "children",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lord-sixth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-ascendant",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts"
+   ]
+  },
+  {
+   "id": "moon-tenth",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-return",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-day",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "period-now",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "planets-in-cancer",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-return-year",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

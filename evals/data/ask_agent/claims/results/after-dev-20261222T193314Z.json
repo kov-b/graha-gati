@@ -1,0 +1,122 @@
+{
+ "at": "2026-12-22T19:33:14+00:00",
+ "split": "dev",
+ "sentences": 18,
+ "wrong": 360,
+ "caught": 360,
+ "true": 360,
+ "blocked": 0,
+ "caught_share": 1.0,
+ "blocked_share": 0.0,
+ "rows": {
+  "On {date} {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {us}, {g} is in {s}, your {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in {s}, your {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in your {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "In {month} {g} moves through your {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} transits {s} in {month}, the {w} house of your chart.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {iso} {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is {r}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is {r} in {s} on {date}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {G} is in {S}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in the {m} house from your Moon.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date} {g} is in {s} and {g2} is in {s2}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} is in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is in your {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} in {s} sits in the {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "At birth {g} was {r}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{lord} rules your {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "The lord of the {n} house is {lord}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  }
+ },
+ "examples_missed": []
+}

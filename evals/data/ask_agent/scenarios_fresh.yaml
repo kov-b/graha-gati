@@ -1,0 +1,9 @@
+# The questions of the next exam: none at the moment. The last 24 were asked on 25 December 2026 and stand in scenarios_used.yaml.
+#
+# Before another exam have a new set written by somebody who has seen neither the code nor how an answer is judged, with twelve births that
+# are new too (NEXT_BIRTHS in evals/year_ahead.py), and show them the older questions, so that none is like them. Whoever changes the app doesn't
+# read them before the exam. Once a failure here has led to a change, the set is used up and moves to scenarios_used.yaml.
+#
+# Fields as in scenarios.yaml. What depends on the chart is worked out by the engine: a day may be "today" or "birth", lord: the ruler of that
+# house, rising: the rising sign, star: the birth star, reaches: the year a graha is next in the sign of that house, claim: what a yes would mean.
+[]

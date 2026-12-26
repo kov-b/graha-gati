@@ -1,0 +1,810 @@
+{
+ "at": "2026-12-23T04:59:37+00:00",
+ "about": "Every different alarm the check (ADR 0136) raises on the 785 texts Claude had written until 23 December 2026, read one by one: is it a mistake of Claude's (real) or of the check's? Judged by the coding agent, not by a person. A sentence that is wrong in another way than the alarm says counts as real.",
+ "alarms": [
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 9th house; its ruler is Mars.",
+   "in": "Jupiter is the 5th and 9th lord here (and the 8th), so its passage through the first house will light up the self, and its natal exaltation in Cancer means it is strong, but the Mercury-sub period you are running makes the first-house activation a ma",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house the sign Capricorn; the engine has Taurus.",
+   "in": "The 10th house is Capricorn, so its lord is Saturn, not the Venus listed in the house-lord line.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Sun the house from the Moon 12th; the engine has 3rd.",
+   "in": "Counted from the Moon, the Moon sits in the first house at birth, and in the engine's reckoning it moves to the second house today; the Sun, Jupiter, Venus and Ketu fall in the twelfth from the Moon at birth, which adds courage and communication to t",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the house from the Moon 12th; the engine has 3rd.",
+   "in": "Counted from the Moon, the Moon sits in the first house at birth, and in the engine's reckoning it moves to the second house today; the Sun, Jupiter, Venus and Ketu fall in the twelfth from the Moon at birth, which adds courage and communication to t",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the house from the Moon 12th; the engine has 3rd.",
+   "in": "Counted from the Moon, the Moon sits in the first house at birth, and in the engine's reckoning it moves to the second house today; the Sun, Jupiter, Venus and Ketu fall in the twelfth from the Moon at birth, which adds courage and communication to t",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Ketu the house from the Moon 12th; the engine has 3rd.",
+   "in": "Counted from the Moon, the Moon sits in the first house at birth, and in the engine's reckoning it moves to the second house today; the Sun, Jupiter, Venus and Ketu fall in the twelfth from the Moon at birth, which adds courage and communication to t",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 7th house the sign Sagittarius; the engine has Aquarius.",
+   "in": "The 7th house in this chart is Sagittarius, a neutral sign, and it is empty.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the motion retrograde; the engine has direct.",
+   "in": "Your tenth lord, Venus, sits in the twelfth in Cancer, in an enemy's sign and retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house from the Moon the sign Gemini; the engine has Aquarius.",
+   "in": "Counted from the Moon, the 10th house is Gemini, and the Moon's own house from the Moon is the first.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Rahu the house from the Moon 7th; the engine has 9th.",
+   "in": "Rahu, placed in house 6, is in the 7th from the Moon's house 10 as well as in the sub-period, so this sub-sub period can carry an unexpected or unconventional partnership, or a sharp change in an existing one.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house 5th; the engine has 8th.",
+   "in": "Saturn is the lord of the 6th and 7th houses and sits in the 5th in Sagittarius today, so its transits to Aries and Pisces touch the 9th and 8th from the ascendant and the 12th and 11th from the Moon.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the sign Sagittarius; the engine has Pisces.",
+   "in": "Saturn is the lord of the 6th and 7th houses and sits in the 5th in Sagittarius today, so its transits to Aries and Pisces touch the 9th and 8th from the ascendant and the 12th and 11th from the Moon.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house from the Moon the sign Gemini; the engine has Aquarius.",
+   "in": "Counted from the Moon, the 10th house is Gemini, which is where the Moon's own rulership lies only loosely; the Moon is in house 1 from itself, a strong Chandrabala position.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house 5th; the engine has 8th.",
+   "in": "Saturn is currently your 6th and 7th lord, sitting in the 5th house, so a shift into the 9th brings its effects into the area of your luck, faith, long journeys and teachers.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "The reading that follows is mainly about the 1st house, since Jupiter is the lord of your 5th, 8th and 12th...",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Mars the house 10th; the engine has 9th at birth and 12th today.",
+   "in": "The Moon is 1st from itself and 12th from Mars, and sits in the 10th from the ascendant.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the house 4th; the engine has 12th.",
+   "in": "Counted from Taurus, your Moon's sign, Jupiter falls in the fourth house, which concerns home, mother, inner peace and property.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house 5th; the engine has 8th.",
+   "in": "Because Saturn is currently retrograde in your 5th house, and the transit will also be activated by its aspects on your 3rd and 10th houses, the ninth-house reading here is reinforced rather than isolated.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the house 1st; the engine has 10th.",
+   "in": "The Moon, the 10th house occupant, is exalted in Taurus at 1 from the ascendant and is vargottama, so the career significator is strong by sign even though it sits in the 10th itself.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Timing should be read against the running period: Jupiter major and Mercury sub, with Jupiter lord of the 5th, 8th and 12th placed in the 12th house.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the sign Aries; the engine has Taurus.",
+   "in": "Using your natal Moon in Taurus, Aries falls in the 9th from the Moon's sign, which is the house the Glossary treats as the 9th from Moon, not the 12th.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the house from the Moon 9th; the engine has 1st.",
+   "in": "Using your natal Moon in Taurus, Aries falls in the 9th from the Moon's sign, which is the house the Glossary treats as the 9th from Moon, not the 12th.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the ascendant the sign Capricorn; the engine has Leo.",
+   "in": "Saturn reaches the tenth house from the ascendant, Capricorn, only at a much later date; the tenth house is Taurus here, which Saturn will not occupy in the near term on this list.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Jupiter is the 5th, 8th, and 12th-house lord, placed in the 12th house in its own exaltation sign Cancer with Venus, Sun and Ketu, so the period brings the 12th-house theme of withdrawal and expenses into the 5th and 8th matters.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 March 2028 you gave Saturn the sign Gemini; the engine has Aries.",
+   "in": "The engine puts Saturn's next entry into Gemini nowhere near 1 March 2028.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Saturn the sign Cancer; the engine has Sagittarius at birth and Pisces today.",
+   "in": "Its nakshatra lord is Saturn, and it is joined in Cancer by Jupiter, Ketu and the Sun, so the career signature is mixed: the 10th lord works in a foreign or behind-the-scenes setting rather than openly.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the motion retrograde; the engine has direct.",
+   "in": "Overall, the chart points to a career in which the Moon's exaltation and the Moon in the 10th give strong public recognition and success in work, but the 10th lord Venus, retrograde and placed in house 12 in an enemy's sign, pushes that work toward f",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the sign Aries; the engine has Sagittarius.",
+   "in": "What Saturn in Aries does touch is the fifth house by occupation of its sign, and the eighth house by aspect.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the house from the Moon 12th; the engine has 3rd.",
+   "in": "Jupiter is also in the 12th from the Moon at birth, so the transit is reflected through the Moon as well, though the 4th from the Moon is the house that matters for home and mental comfort.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Venus the house 12th; the engine has 3rd.",
+   "in": "Venus, as your tenth lord, sits in house 12 in an enemy's sign and is retrograde in Libra, so its career signification is pushed into the background and must be read through its own placement.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 you gave Venus the sign Sagittarius; the engine has Libra, then Scorpio.",
+   "in": "Venus will be in Sagittarius from 1 January 2027 onward, having entered Scorpio then and passed through the 4th and 5th houses from the ascendant on the way; the next sign change after this window is not within the range I checked.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the house 8th; the engine has 5th.",
+   "in": "Saturn in your 8th house from the ascendant is the Ashtama-type placement that Brihat Jataka treats through Saturn's own house effects, and it is the house its own mention in your chart already points to.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 5 May 2030 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "On 5 May 2030 the relevant reading is the Saturn-on-Moon transit: Saturn in the first house from the Moon is the body of Sade Sati's peak, and the glossary places this phase among the twelfth, first and second houses from the Moon, with a retrograde ",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the sign Sagittarius; the engine has Cancer.",
+   "in": "Jupiter in this chart rules your fifth (Sagittarius is not its sign here; in the house-lord list Jupiter is given as 5th and 8th lord) and eighth houses, and it is exalted in Cancer in house 12.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the motion retrograde; the engine has direct.",
+   "in": "For you that means Venus, as tenth lord in the twelfth, carries career matters through a house of loss and foreign or withdrawn settings, and it is retrograde at birth in Cancer, an enemy's sign, though Venus is not marked as retrograde at your birth",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house 5th; the engine has 8th.",
+   "in": "Saturn is also your sixth and seventh lord and is currently in the fifth house, so its move into the ninth changes which house it is working through.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the sign Taurus; the engine has Sagittarius.",
+   "in": "But Saturn in Taurus is the same sign as your Moon, which is house 1 from the Moon, so this is the body of Sade Sati's middle phase, the Moon's own sign, not the 12th, 1st or 2nd from it, and the sign transits are where the phase is counted.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Ketu the sign Cancer; the engine has Leo.",
+   "in": "Transit-wise, today Saturn sits in Pisces in house 8 from the ascendant and 11 from the Moon, and Jupiter sits with Ketu in Cancer in the 12th, so the 7th house is only indirectly touched, through Saturn's rashi aspect onto the 3rd and 10th rather th",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Ketu the house 12th; the engine has 1st.",
+   "in": "Transit-wise, today Saturn sits in Pisces in house 8 from the ascendant and 11 from the Moon, and Jupiter sits with Ketu in Cancer in the 12th, so the 7th house is only indirectly touched, through Saturn's rashi aspect onto the 3rd and 10th rather th",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 8th house from the Moon the sign Pisces; the engine has Sagittarius.",
+   "in": "On 1 January 2027 it is in Pisces, house 8 from the ascendant and house 8 from your Moon, retrograde in Uttara Bhadrapada.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 you gave Saturn the house from the Moon 8th; the engine has 11th.",
+   "in": "…Saturn does not change sign between these two dates. ¦ On 1 January 2027 it is in Pisces, house 8 from the ascendant and house 8 from your Moon, retrograde in Uttara Bhadrapada.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "…Saturn does not change sign between these two dates. ¦ On 1 January 2027 it is in Pisces, house 8 from the ascendant and house 8 from your Moon, retrograde in Uttara Bhadrapada.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the motion retrograde; the engine has direct.",
+   "in": "Venus, the lord of your third and tenth houses, is in an enemy's sign and is retrograde at birth, which weakens its ability to deliver the tenth house matters of career from its own position.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the ascendant the sign Scorpio; the engine has Leo.",
+   "in": "So the Leo entry will light up the 1st house, the self, and the 5th house from Leo, which is Scorpio's sign, while the return to Cancer will load the 12th house of losses and liberation again.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the house 7th; the engine has 5th.",
+   "in": "Your birth chart has Saturn in Sagittarius in the fifth house, retrograde, where it lords your sixth and seventh houses, so Saturn's natural place in your career-relevant houses is through the seventh house of partnerships rather than the tenth.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Jupiter rules your 5th, 8th and 12th...",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 30 October 2026 or today you gave Saturn the sign Taurus; the engine has Pisces.",
+   "in": "Today, 30 October 2026, Saturn is in Pisces, 8th from the Moon, and it moves on to 11th from the Moon by the time it reaches Taurus, so a Sade Sati-style reading depends on the exact transit window, and the classical texts differ on how strongly the ",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Sun rules the 7th house; its ruler is Mars.",
+   "in": "Counted from the Moon in Taurus, the 7th house is Leo, with its lord the Sun in Cancer, which adds a second reading of the partnership theme through the luminaries.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 7th house from the Moon the sign Leo; the engine has Scorpio.",
+   "in": "Counted from the Moon in Taurus, the 7th house is Leo, with its lord the Sun in Cancer, which adds a second reading of the partnership theme through the luminaries.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Moon the house 12th; the engine has 10th, then 11th, then 10th, then 11th.",
+   "in": "Today, Jupiter is in Cancer in house 12, 3rd from the Moon, direct, which places it in the same sign as your Moon's birth-house counterpart and keeps it activating your twelfth house.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 30 October 2026 or today you gave Jupiter the sign Scorpio; the engine has Cancer, then Leo, then Cancer, then Leo.",
+   "in": "Today, on 30 October 2026, Mars is in Cancer in the 12th house and transits the 12th from the ascendant, while Jupiter is also in Cancer in the 12th house, so transits are concentrated in the 12th, the house of losses and retreat, and this touches th",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the house from the Moon 12th; the engine has 8th.",
+   "in": "Your natal Moon sits in Taurus in the 10th house from the ascendant, exalted and vargottama, and the Sade Sati count runs from Saturn's position in the 12th from the Moon, through the Moon's sign, to the 2nd from the Moon, so the period in which Satu",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the house from the Moon 2nd; the engine has 1st.",
+   "in": "Your natal Moon sits in Taurus in the 10th house from the ascendant, exalted and vargottama, and the Sade Sati count runs from Saturn's position in the 12th from the Moon, through the Moon's sign, to the 2nd from the Moon, so the period in which Satu",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Because Jupiter rules your 5th, 8th and 12th...",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 March 2028 you gave Mars the sign Aries; the engine has Aquarius.",
+   "in": "… at birth sits in Sagittarius, the 5th house, so the claim does not match either the birth chart or that date. ¦ On that date Saturn is in your ninth house, the house of fortune, dharma and higher learning, and it is shared with Mars and Venus in Ar",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 7th house from the Moon the sign Leo; the engine has Scorpio.",
+   "in": "Counted from the Moon (Taurus), the 7th house falls in Leo, where Mercury and the Ketu position at present sit, and the 7th-from-Moon Venus link is weakened because Venus is in the 3rd from the Moon today, in Libra, retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Venus the house from the Moon 3rd; the engine has 6th.",
+   "in": "Counted from the Moon (Taurus), the 7th house falls in Leo, where Mercury and the Ketu position at present sit, and the 7th-from-Moon Venus link is weakened because Venus is in the 3rd from the Moon today, in Libra, retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 2nd house from the Moon the sign Virgo; the engine has Gemini.",
+   "in": "Counted from the Moon in Taurus, the 2nd house of Virgo is the 2nd from Taurus's neighbour, Gemini's lord Mercury stands 4th from the Moon at birth, which the Brihat Samhita ties to family and household increase when Mercury works through those house",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house from the Moon 8th; the engine has 11th.",
+   "in": "Today Saturn is in Pisces, 8th from your Moon, and it is retrograde, so the period you are asking about sits ahead of the current transit.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house from the Moon the sign Gemini; the engine has Aquarius.",
+   "in": "The sign of the 10th from the Moon is Gemini, not Taurus, so the Moon-based reading would look to the 10th from Taurus, the Moon's own sign, which is Scorpio.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the house 12th; the engine has 1st.",
+   "in": "Jupiter, lord of the 5th and 8th, sits in the 12th, and Mercury, lord of the 2nd and 11th, is in the 1st, so career activity is tied to self and speech, and to gains through the 12th.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Mercury rules the 1st house; its ruler is Sun.",
+   "in": "Your running Vimshottari period is Jupiter major, Mercury sub, Rahu sub-sub; Jupiter, exalted in house 12 and also lord of the 5th and 8th, colours the present years toward inward study and hidden matters, while Mercury, lord of the 1st and 4th house",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Mercury rules the 4th house; its ruler is Mars.",
+   "in": "Your running Vimshottari period is Jupiter major, Mercury sub, Rahu sub-sub; Jupiter, exalted in house 12 and also lord of the 5th and 8th, colours the present years toward inward study and hidden matters, while Mercury, lord of the 1st and 4th house",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 or 1 January 2028 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "The lookups show Saturn in Uttara Bhadrapada on 1 January 2027 (retrograde) and in Revati on 1 January 2028 (direct), so it has moved to a different star within Pisces, and its direct motion means its pressure on the 8th house from Leo (Pisces is the",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Saturn the house 7th; the engine has 5th at birth and 8th today.",
+   "in": "Your chart also says Saturn is the lord of your 6th and 7th houses and sits in house 5 at birth, so its transits will press on the marriage and partnership themes through the 7th house from Leo, and on the 6th from Leo, as well as on the Moon's sign.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "On 1 January 2027 Saturn is in Pisces, 8th house from the Ascendant and 11th from the Moon, retrograde; on 1 January 2028 it is in Pisces, 8th house from the Ascendant and 11th from the Moon, direct.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 12th house from the Moon the sign Cancer; the engine has Aries.",
+   "in": "Note that your ninth house is Aries and its lord Mars sits in the ninth in Aries, which is his own sign, while the twelfth from the Moon is Cancer, where Jupiter, Venus, Ketu and the Sun already stand at birth.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mars the house 4th; the engine has 9th.",
+   "in": "For your natal chart, Mars is direct at birth in Aries, the 9th house, which is its own sign and ties it to the 4th house lordship of Scorpio and the 9th house lordship of Aries itself.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 or 1 January 2028 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "… your Taurus Moon, on both 1 January 2027 and 1 January 2028, so its sign does not change between those dates. ¦ What does change is its nakshatra and its motion: on 1 January 2027 it is in Uttara Bhadrapada and retrograde, while on 1 January 2028 i",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Jupiter the sign Pisces; the engine has Cancer at birth and Cancer, then Leo today.",
+   "in": "Jupiter rules your 5th (Sagittarius is not its sign here; the 5th is Sagittarius, ruled by Jupiter) and 8th (Pisces, ruled by Jupiter), and it occupies your 12th house in Cancer at its own exaltation, which is a strong placement for those two houses.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the Moon the sign Gemini; the engine has Taurus.",
+   "in": "Jupiter is in Cancer today, which is the 3rd from your Moon in Gemini, so that particular warning does not apply right now.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house the sign Gemini; the engine has Taurus.",
+   "in": "Saturn aspects the 3rd and 10th signs from itself, which places its drishti on Libra, the 3rd house from the ascendant, and on Gemini, the 10th sign from Sagittarius and the 2nd from your Moon.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 September 2027 you gave Saturn the motion direct; the engine has retrograde.",
+   "in": "On 1 September 2027 the engine places Saturn in Aries, Ashwini nakshatra, 9th house from the ascendant and 12th from the Moon, and it is not retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 September 2027 you gave Saturn the motion direct; the engine has retrograde.",
+   "in": "The engine's lookup for 1 September 2027 shows Saturn in Aries, Ashwini nakshatra, 9th house from the ascendant and 12th from the Moon, with retrograde marked as false, so Saturn is direct that day.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Jupiter is the ruler of your 5th, 8th and 12th...",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the house from the Moon 12th; the engine has 1st at birth and 1st, then 2nd today.",
+   "in": "The Moon's lord in the twelfth house from the Moon itself is less settled; the Moon is the twelfth lord, so its own exaltation is coloured by a need to spend energy in hidden or behind-the-scenes work.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Rahu the house from the Moon 6th; the engine has 9th.",
+   "in": "Counted from the Moon, Rahu's sub-sub is in the sixth house, which is usually read as strained when the sub lord stands in the sixth from the major lord [c:ce2a3d1f0847e9e4c37b997b].",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 7th house the sign Sagittarius; the engine has Aquarius.",
+   "in": "The 7th house in this chart is Sagittarius, which is a neutral sign and is empty.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Mars rules the 12th house; its ruler is Moon.",
+   "in": "The 9th house governs fortune, dharma, the father and long journeys, and it is also the house Mars occupies in your natal chart in Aries, so Saturn entering it touches a house already charged by Mars, your 4th and 12th lord.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 7th house from the Moon the sign Libra; the engine has Scorpio.",
+   "in": "Counted from the Moon, the 7th is Libra, where Venus transits today, retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the house 4th; the engine has 10th at birth and 10th, then 11th today.",
+   "in": "Counted from Taurus, the Moon's sign, it falls in the fourth house, which concerns home, mother, inner peace and property.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 9th house from the Moon the sign Aries; the engine has Capricorn.",
+   "in": "Counted from your natal Moon in Taurus, Aries is the 9th sign, so the transit reads as house 9 from the Moon as well.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 March 2028 you gave Moon the house 12th; the engine has 9th, then 10th.",
+   "in": "… from your natal Moon in Taurus, Aries is the 9th sign, so the transit reads as house 9 from the Moon as well. ¦ Put plainly, on that date the Moon itself sits in Aries and Saturn shares its sign, so the sky lookup gives the Moon as 12th from Moon, ",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 30 October 2026 or today you gave Rahu the sign Capricorn; the engine has Aquarius.",
+   "in": "Rahu is in Capricorn today (30 October 2026), in house 6 from the ascendant and house 9 from the Moon, and it is retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 5 December 2026 you gave Rahu the sign Sagittarius; the engine has Aquarius, then Capricorn.",
+   "in": "…ricorn today (30 October 2026), in house 6 from the ascendant and house 9 from the Moon, and it is retrograde. ¦ It stays there until 5 December 2026, roughly five weeks, when it moves into Sagittarius.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Rahu the house 10th; the engine has 6th at birth and 7th today.",
+   "in": "Its aspect from Rahu in house 10 gives it extra weight, though an eclipsing node on a strong Moon is a double-edged reading.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 2030 you gave Saturn the house from the Moon 2nd; the engine has 12th, then 1st.",
+   "in": "Saturn then remains in Taurus through 2030 and beyond into the 2nd from the Moon, Gemini, which is the tail of the cycle.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the house 8th; the engine has 5th.",
+   "in": "Saturn passing through your 8th house from Leo is the Ashtama-type placement that Brihat Jataka treats through Saturn's own house effects, and it is the house its own mention in your chart already points to.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Jupiter, lord of the 5th, 8th and 12th, sits in its own 12th house with Venus and the Sun, so this period brings the 12th-house themes of withdrawal and foreign or private matters to the fore, while the Mercury sub activates the 1st and 11th lords.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 January 2027 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "…Saturn does not change sign between these two dates. ¦ On 1 January 2027 it is in Pisces, house 8 from the ascendant and 11 from your Moon, retrograde in Uttara Bhadrapada.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the sign Leo; the engine has Cancer.",
+   "in": "Jupiter is your 5th and 8th lord and at birth it sat in Cancer in your 12th house, so this retrograde pass takes it out of your 12th house and into the 1st house of self and body, which in a Leo ascendant is the lagna itself, bringing the 5th and 8th",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 June 2030 or today you gave Saturn the house from the Moon 8th; the engine has 1st, then 11th.",
+   "in": "Saturn is currently in Pisces, 8th from the Moon, and on 1 June 2030 it is in Taurus, so a Sade Sati-style reading depends on the exact transit window, and the classical texts differ on how strongly the 1st-from-Moon transit should be weighted.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Saturn the house from the Moon 11th; the engine has 8th.",
+   "in": "Your natal Saturn is in Sagittarius, the 5th house from the ascendant and 8th from the Moon, and it is the lord of both your 6th and 7th houses, so its move into Pisces is a shift from the 5th house to the 8th from the ascendant, and from the 8th to ",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Mercury the house 1st; the engine has 3rd.",
+   "in": "Counted from the Moon, which is in Taurus, the 4th house from the Moon falls in Leo, where Ketu is now transiting and Mercury stays in the 1st.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the house 12th; the engine has 10th at birth and 10th, then 11th today.",
+   "in": "Yet the same passage ties these effects to the Moon as the reference point, and here that is the twelfth house, where the traditional verdict is much grief [c:efcf2c9ed06385b28552d39c].",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 March 2028 you gave Mars the sign Aries; the engine has Aquarius.",
+   "in": "…rom the ascendant (Leo ascendant, Aries 9th), and your 12th house from the Moon, since your Moon is in Taurus. ¦ That house concerns fortune, dharma and the father, and it is the house Mars rules and occupies in your chart (Mars sits in Aries as 9th",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Mercury the house 1st; the engine has 3rd.",
+   "in": "Mercury, lord of the 2nd and 11th, is currently in house 1, retrograde, and Venus is retrograde in house 3 today, so both are in a retrograde phase that tends to delay commitments.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Jupiter the motion retrograde; the engine has direct.",
+   "in": "I have not consulted a classical text for this particular placement, so I cannot cite a general rule for it here; the reading rests on the chart's own positions, namely Jupiter exalted in Cancer at birth and retrograde in Leo on the date asked about.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 30 October 2026 or today you gave Saturn the house from the Moon 12th; the engine has 11th.",
+   "in": "Today, 30 October 2026, Saturn is in Pisces, 8th from the ascendant and 11th from the Moon, so the Sade Sati window you are in now is the first passage, when Saturn is in the twelfth from the Moon.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 2030 or today you gave Saturn the house 5th; the engine has 9th, then 10th, then 8th.",
+   "in": "Saturn is the lord of your 6th and 7th houses, and it currently sits in your 5th house of Sagittarius, so that 2030 placement is a real shift.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the Moon the sign Gemini; the engine has Taurus.",
+   "in": "Jupiter is in Cancer today, the third from your Moon in Gemini, so that warning does not apply at present.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Venus the motion retrograde; the engine has direct.",
+   "in": "Jupiter is the 5th and 8th lord and is exalted here, which blunts the usual harm of the 12th; Venus, the 3rd and 10th lord, is retrograde in the 12th, and Ketu is also retrograde there.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 September 2027 you gave Saturn the motion direct; the engine has retrograde.",
+   "in": "The sky lookup for 1 September 2027 shows Saturn in Aries, Ashwini nakshatra, 9th house from the ascendant and 12th from the Moon, and it is direct on that date.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 3rd house the sign Gemini; the engine has Libra.",
+   "in": "Its rashi drishti falls on your 11th house from the ascendant (Gemini) and on your 2nd from the Moon (Gemini) (Gemini is the 3rd sign from Sagittarius; Saturn aspects the 3rd and 10th signs from itself), and Saturn sitting in the 5th house from the a",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 4th house from the Moon the sign Scorpio; the engine has Leo.",
+   "in": "The 1st house from the ascendant is Leo, and the 4th house from the Moon is Scorpio, so the transit illuminates the matters of your own person and the domestic and emotional sphere together.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house 5th; the engine has 8th.",
+   "in": "Saturn is the lord of the 6th and 7th houses from this Leo ascendant, and at the moment it is placed in the 5th house, where it has its own bearing on the chart; its move into the 9th in 2027 would shift which areas of life it presses.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the house 2nd; the engine has 1st.",
+   "in": "Counted from the ascendant, Jupiter's period activates the 12th house, where it sits with the Sun, Venus and Ketu, and the 5th and 8th it rules; counted from the Moon in Taurus, the Mercury phase touches the houses it rules through its lordships, and",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 May 2027 you gave Rahu the sign Pisces; the engine has Capricorn, then Aquarius.",
+   "in": "For context, Rahu in your chart is at birth in Capricorn, the 6th house, and it stays in the 6th house from the ascendant in that sign on the 1 May 2027 lookup as well, so the friend may have confused Rahu with Saturn or Venus, which are in Pisces on",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Venus rules the 7th house; its ruler is Mars.",
+   "in": "Classical muhurta texts treat an empty 7th and a Mars-Venus pairing as marks of relational focus, and Venus, your 7th lord, sits in the 4th, the house of home and inner ground [c:90331f71799ffbe7464ce422].",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 25 June 2027 or 10 June or 4 July you gave Jupiter the sign Gemini; the engine has Cancer, then Leo, then Cancer, then Leo, and so on.",
+   "in": "Jupiter, retrograde in Gemini now, enters Leo, your 8th house, on 25 June 2027, and Mercury retrogrades in Gemini, your 6th house, on 10 June, returning direct on 4 July.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 25 June 2027 or 10 June or 4 July you gave Jupiter the motion retrograde; the engine has direct.",
+   "in": "Jupiter, retrograde in Gemini now, enters Leo, your 8th house, on 25 June 2027, and Mercury retrogrades in Gemini, your 6th house, on 10 June, returning direct on 4 July.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For today you gave Saturn the sign Aquarius; the engine has Pisces.",
+   "in": "Saturn is in Aquarius today-adjacent to these dates, so its 10th-house weight is steady through the first half.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Jupiter rules the 1st house; its ruler is Mercury.",
+   "in": "You enter this year with Jupiter, your 1st-house lord, sitting in Leo, your 3rd house, alongside Mars, the lord of your 6th and 11th houses.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Mercury rules the 10th house; its ruler is Saturn.",
+   "in": "Mercury, your 10th-house lord in the chart's own terms and ruler of your 2nd and 5th, turns retrograde in Aquarius, your 10th house, on 9 February 2027, and again in Gemini, your 2nd, on 10 June 2027.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Jupiter rules the 2nd house; its ruler is Mercury.",
+   "in": "Jupiter, your second-house lord and eighth-house lord, sits in Gemini in your second house.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Mars rules the 4th house; its ruler is Sun.",
+   "in": "Mars, which governs your 4th through its 7th and 12th rulerships, sits exalted but combust in Capricorn in your 9th house at birth.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Moon rules the 5th house; its ruler is Venus.",
+   "in": "Your Moon, lord of the 2nd and 5th, sits in Libra and in the 5th house at birth; the tradition holds the Moon takes on the character of the planet sharing its house [c:29b93ab85883617954741002], and here that is Venus, in Libra.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 2 August 2027 you gave Saturn the motion retrograde; the engine has direct.",
+   "in": "The total solar eclipse in Cancer, your 10th house, on 2 August 2027 falls close to the Saturn retrograde, so career and partnership questions may press on each other in August.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For 2 June 2027 you gave Saturn the sign Taurus; the engine has Pisces, then Aries.",
+   "in": "…Saturn enters Aries on 2 June 2027, moving into your 10th house, where it rested at birth. ¦ Saturn's sky position on that day is Taurus, not Aries, so the entry is a return to your career house.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Jupiter rules the 3rd house; its ruler is Mercury.",
+   "in": "Your 9th house is Pisces, ruled by Jupiter, and your 3rd house is Virgo, also ruled by Jupiter, which makes Jupiter the single lord of your learning and fortune.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave Ketu the sign Cancer; the engine has Libra.",
+   "in": "Ketu is in your 6th house in Libra at birth and is in Cancer, your 3rd house, at.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave Ketu the house 3rd; the engine has 6th.",
+   "in": "Ketu is in your 6th house in Libra at birth and is in Cancer, your 3rd house, at.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave Rahu the house 9th; the engine has 12th.",
+   "in": "Rahu sits in your 12th house in Aries at birth and in your 9th house in Capricorn at, so the nodal axis moves from the inner sphere toward study and travel this year.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave Rahu the sign Capricorn; the engine has Aries.",
+   "in": "Rahu sits in your 12th house in Aries at birth and in your 9th house in Capricorn at, so the nodal axis moves from the inner sphere toward study and travel this year.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Mars rules the 4th house; its ruler is Sun.",
+   "in": "At birth Mars rules your 4th house of home from the 9th, and the Moon sits in your 12th house, so home is read through inner calm.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Saturn rules the 10th house; its ruler is Moon.",
+   "in": "At birth your tenth house of career is empty, and its lord Saturn sits in your first house, retrograde, in exaltation, with Mars beside it.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave the 4th house the sign Virgo; the engine has Scorpio.",
+   "in": "Your fourth house is Virgo, ruled by Mars, which sits in your ninth house in Aries.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Mars rules Virgo; its ruler is Mercury.",
+   "in": "Your fourth house is Virgo, ruled by Mars, which sits in your ninth house in Aries.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For the birth chart you gave the 7th house the sign Aquarius; the engine has Cancer.",
+   "in": "Your 7th house is Aquarius, which is empty, and its lord Moon sits in Gemini in the 6th, so partnership is read through that 6th-house placement and through Venus.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Mercury rules the 10th house; its ruler is Jupiter.",
+   "in": "Mercury, the 10th lord, sits in your 6th house alongside the Sun.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "You wrote that Jupiter rules the 2nd house; its ruler is Moon.",
+   "in": "Jupiter, lord of your 2nd and 7th houses, sits in Pisces in your 10th house at birth and is combust.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 7 October 2027 or 28 October 2027 you gave Venus the sign Virgo; the engine has Libra, then Scorpio.",
+   "in": "Its return to Libra on 7 October 2027 touches Venus's house 3 and is followed by its direct station in Virgo on 28 October 2027.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For 3 February 2027 you gave Jupiter the sign Leo; the engine has Cancer.",
+   "in": "Jupiter turns retrograde in Leo on 3 February 2027 in your eleventh house, so the gains you are building need a second look rather than a rush.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 3 February 2027 you gave Jupiter the house 11th; the engine has 10th.",
+   "in": "Jupiter turns retrograde in Leo on 3 February 2027 in your eleventh house, so the gains you are building need a second look rather than a rush.",
+   "real": true
+  }
+ ]
+}

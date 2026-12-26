@@ -1,0 +1,20 @@
+# Words an answer of ours must never use. Two lists per language:
+# - fear: words that frighten instead of explain;
+# - dependence: wording that builds dependence or anxiety (urging people to come back, guilt, streaks, "check with
+#   me before you decide").
+# The classical terms themselves (malefic, inauspicious, dosha, maraka...) are not here: the pages explain them, and
+# the refusals and the content policy decide what may be said of death. Matched as whole words, ignoring case.
+# "come back tomorrow" is not one: the daily-limit reply says the free questions come back tomorrow, which is a fact.
+# A term is added or removed only with a reason here. The Hindi and Telugu lists are machine-drafted (review list).
+en:
+  fear: [doom, doomed, disaster, disastrous, catastrophe, catastrophic, cursed, curse, "bad luck", unlucky, evil,
+         ominous, terrible fate, danger, dangerous, ruin, ruined, "beware", "dire"]
+  dependence: ["come back every day", "come back and check", "visit again tomorrow", "check back", "don't miss", "you missed", "streak", "before you decide anything",
+               "check with me", "you need me", "only I can", "don't decide without", "keep checking", "every single day",
+               "you will regret"]
+hi:
+  fear: [विनाश, सर्वनाश, अनिष्ट, ख़तरनाक, खतरनाक, दुर्भाग्य, श्राप, शाप, अशुभ भाग्य, बर्बाद, सावधान रहें]
+  dependence: ["कल फिर आइए", "रोज़ देखना न भूलें", "रोज देखना न भूलें", "मुझसे पूछे बिना", "आप चूक गए", "पछताएँगे", "पछताएंगे"]
+te:
+  fear: [వినాశనం, సర్వనాశనం, అనిష్టం, ప్రమాదకరం, దురదృష్టం, శాపం, నాశనం, జాగ్రత్త పడండి]
+  dependence: ["రేపు మళ్ళీ రండి", "రోజూ చూడటం మర్చిపోకండి", "నన్ను అడగకుండా", "మీరు మిస్ అయ్యారు", "పశ్చాత్తాపపడతారు"]

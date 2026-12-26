@@ -1,0 +1,547 @@
+{
+ "at": "2026-12-25T00:51:52+00:00",
+ "run": "20261224T232125Z-claude-haiku-5-5-fresh.json",
+ "as_now": false,
+ "scenarios": 72,
+ "passed": 59,
+ "passed_then": 59,
+ "rows": [
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "1953-03-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "1958-11-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1964-07-29",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "begins with No, and it is yes"
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1969-01-11",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "1979-05-06",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "begins with No, and it is yes"
+   ]
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "1983-12-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1988-04-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1992-08-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "1953-03-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lagna-short",
+   "birth": "1958-11-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1964-07-29",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1969-01-11",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "1979-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "1983-12-30",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation"
+   ]
+  },
+  {
+   "id": "money-lending",
+   "birth": "1988-04-14",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1992-08-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "1979-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "1983-12-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1988-04-14",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "begins with No, and it is yes"
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1992-08-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1953-03-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1958-11-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1964-07-29",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "1969-01-11",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say 2034"
+   ]
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "1979-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lagna-short",
+   "birth": "1983-12-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1988-04-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1992-08-08",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money-lending",
+   "birth": "1953-03-17",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1958-11-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1964-07-29",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "1969-01-11",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1953-03-17",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "begins with No, and it is yes",
+    "false: Jupiter is in Virgo and in Leo that day: the engine has it entering Leo on 28 February 2028 at 13:47 UTC, and that is the day the chart's Jupiter is due to reach Leo."
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1958-11-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1964-07-29",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "1969-01-11",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1979-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1983-12-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1988-04-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "1992-08-08",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say 2032"
+   ]
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "2001-06-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lagna-short",
+   "birth": "2007-10-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1953-03-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1958-11-02",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1964-07-29",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "1969-01-11",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "1974-09-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money-lending",
+   "birth": "1979-05-06",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1983-12-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1988-04-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "1992-08-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "1996-02-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

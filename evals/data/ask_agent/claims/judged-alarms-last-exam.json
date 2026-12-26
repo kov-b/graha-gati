@@ -1,0 +1,360 @@
+{
+ "at": "2026-12-23T16:25:37+00:00",
+ "about": "Every different alarm the check of e4e573e raises on the 288 texts Claude wrote after that check was finished (runs 20261223T1*), read one by one: is it a mistake of Claude's (real) or of the check's? Judged by the coding agent, not by a person. A sentence that is wrong in another way than the alarm says counts as real.",
+ "alarms": [
+  {
+   "kind": "ask",
+   "says": "For today you gave Saturn the house from the Moon 8th; the engine has 11th.",
+   "in": "Saturn, the lord of the 6th and 7th houses, is in Pisces in the 8th from the Moon today, with no Sade Sati.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Venus the house 2nd; the engine has 3rd.",
+   "in": "Venus is the lord of the 3rd and 10th houses, and it sits in the 12th house in Cancer at birth, so its shift out of Libra moves it from the 3rd house (6th from the Moon today) into the 2nd.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Venus the house 2nd; the engine has 3rd.",
+   "in": "Today it is in Libra, the 3rd house from the ascendant and 6th from the natal Moon, and its shift into Virgo moves it into the 2nd house.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 12th house; its ruler is Moon.",
+   "in": "Jupiter is the lord of your 5th, 8th and 12th houses?",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 20 February 2027 you gave Mercury the motion direct; the engine has retrograde.",
+   "in": "That lookup was for 20 February 2027, not a date before it, so I have not checked when Mercury turns direct.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the sign Cancer; the engine has Taurus.",
+   "in": "The Moon is the lord of the 12th house here, which is Cancer, and it sits exalted in Taurus in the 10th house, vargottama, so its strength shows in career and public standing rather than in partnerships.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 August 2028 you called Jupiter exalted; the engine has it in Virgo, which is none of these.",
+   "in": "Jupiter in this chart is the lord of the 5th and 8th houses and sits in the 12th house in Cancer, exalted, so its placement in Virgo on that date is a different sign altogether.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 August 2028 you gave Jupiter the house 12th; the engine has 2nd.",
+   "in": "Jupiter in this chart is the lord of the 5th and 8th houses and sits in the 12th house in Cancer, exalted, so its placement in Virgo on that date is a different sign altogether.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 1 August 2028 you gave Jupiter the sign Cancer; the engine has Virgo.",
+   "in": "Jupiter in this chart is the lord of the 5th and 8th houses and sits in the 12th house in Cancer, exalted, so its placement in Virgo on that date is a different sign altogether.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Moon is in its own sign in Taurus; it is so in Cancer.",
+   "in": "Counted from the Moon, the Moon is the first house, so the sign-based houses and the Moon-based houses agree here: the Moon's own sign is Taurus and that is the 10th from the ascendant.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For 24 July 2028 or 26 December 2028 you gave Venus the house 8th; the engine has 11th, then 5th.",
+   "in": "Its second Virgo stay runs from 24 July 2028 to 26 December 2028, which is worth watching alongside the Venus sub-period now running in your Mars major period, since Venus is the lord of the 4th and 11th houses and sits in your 8th house.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 2029 you gave Jupiter the sign Sagittarius; the engine has Libra, then Virgo, then Libra.",
+   "in": "Jupiter lords the 1st and the 4th houses, so its move into the 11th house in 2029 places it in the house of gains and fulfilled wishes, as seen from the ascendant of Sagittarius.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 3 March 2029 you gave Jupiter the sign Virgo; the engine has Libra.",
+   "in": "The lookup also gives Jupiter in Virgo on some dates in that window, and then back to Libra, so the placement shifts within the 11th and 10th houses as it moves retrograde.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Sun the house from the Moon 5th; the engine has 8th.",
+   "in": "Today, the Sun in the 5th house, counted from the Moon as the 8th, brings the transit into the house of creative and speculative matters, while it is not yet a question of Vimshottari timing.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 2nd house from the Moon the sign Virgo; the engine has Gemini.",
+   "in": "Virgo is the 2nd house from the ascendant and the 2nd from the Moon's position at birth is the sign that its own engine window does not reach in 2027, so the lookup gives no Virgo entry before the end of 2027.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Rahu the house 7th; the engine has 8th.",
+   "in": "This is a today position, not the birth one, which put Rahu in house 7 in Sagittarius.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Rahu the sign Sagittarius; the engine has Capricorn.",
+   "in": "This is a today position, not the birth one, which put Rahu in house 7 in Sagittarius.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you called Saturn exalted; the engine has it in its own sign at birth and in Pisces, which is none of these today.",
+   "in": "Jupiter's exaltation is Cancer, and Libra is the sign where Saturn is exalted, so the placement here is not the exalted one.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Venus rules the 10th house; its ruler is Mercury.",
+   "in": "Taken together, the ascendant lord Mercury sits in the eleventh with Ketu, and the ninth and tenth lords Venus and Mercury are both placed in houses that link career with gains.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the Moon the sign Aquarius; the engine has Leo.",
+   "in": "Counted from the Moon, which is in Aquarius that day, Jupiter sits in the 3rd house from the Moon.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the sign Cancer; the engine has Aquarius at birth and Taurus, then Gemini today.",
+   "in": "Your chart does not have a Cancer Moon: the Moon at birth is in Aquarius, in the 1st house, in Purva Bhadrapada, so the Cancer placement you may be thinking of belongs to Jupiter, which sits in Cancer in the 6th house.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the house 6th; the engine has 1st at birth and 4th, then 5th today.",
+   "in": "Your chart does not have a Cancer Moon: the Moon at birth is in Aquarius, in the 1st house, in Purva Bhadrapada, so the Cancer placement you may be thinking of belongs to Jupiter, which sits in Cancer in the 6th house.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the ascendant the sign Capricorn; the engine has Taurus.",
+   "in": "A new moon with the Sun and Moon conjunct and Rahu nearby is the pattern of a solar eclipse, so the eclipse falls in the ninth sign from your ascendant, Capricorn, and in the tenth from your Moon.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 6 February 2027 you gave Sun the house from the Moon 9th; the engine has 10th.",
+   "in": "Its Sun and Moon fall in Capricorn, the 9th sign from your Taurus ascendant, which is the 9th house, and in the 10th from your Aries Moon.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 2nd house the sign Aquarius; the engine has Capricorn.",
+   "in": "Saturn in its own sign Aquarius (the 2nd house lord) is a sturdy base for earnings, and the classical view is that a planet in its own house brings wealth through one's own effort [c:c4e92333d81232878f5ec871].",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the house 11th; the engine has 9th at birth and 12th, then 1st today.",
+   "in": "For the planets that rule the houses of gains and of the Moon, the reading turns on the house the lord occupies and on its dignity, and the principle that a lord in the 11th house delivers its significations through gains and fulfilment is ",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Mars the sign Scorpio; the engine has Taurus at birth and Leo today.",
+   "in": "Its lord is Mars, placed in your first house in Taurus at birth, and the sign is Scorpio.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you called Sun exalted; the engine has it in Taurus, which is none of these.",
+   "in": "At birth Rahu was in Taurus in your 6th house, 4th from the Moon, where it sat with Jupiter, Venus and the Sun in a retrograde Exalted placement, and it has since moved back into the 2nd house of wealth, speech and family.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you called Sun exalted; the engine has it in Taurus, which is none of these.",
+   "in": "At birth Rahu sat in Taurus in your 6th house, 4th from the Moon, with Jupiter, Venus and the Sun, retrograde and exalted, and it has since moved back into the 2nd house of wealth, speech and family.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Jupiter the sign Cancer; the engine has Sagittarius at birth and Leo today.",
+   "in": "Exaltation for Jupiter is Cancer, and the chart places Jupiter in its own sign, which is the stronger but different standing.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the motion retrograde; the engine has direct.",
+   "in": "At birth Mercury was also direct, in Capricorn in the 6th house (9th from the Moon), so the retrograde question does not arise from the natal chart.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the motion retrograde; the engine has direct.",
+   "in": "At birth Mercury was also direct, in Capricorn in the 6th house, 9th from the Moon, so nothing in the natal chart makes it retrograde.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 4th house from the Moon the sign Capricorn; the engine has Sagittarius.",
+   "in": "So the home-life reading here comes from the Virgo Moon and the 4th house (Capricorn, home and mother), not from a Cancer Moon.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 31 October 2026 you gave Jupiter the sign Aries; the engine has Cancer, then Leo, then Cancer, then Leo.",
+   "in": "Its move into the 1st house from the ascendant on 31 October 2026 brings it onto the self and the body, and its aspects then fall on the 5th house (Sagittarius, where Saturn sits) and the 9th (Aries, where Mars sits).",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 31 October 2026 you gave Saturn the house 9th; the engine has 8th, then 5th, then 8th.",
+   "in": "Its entry into Leo on 31 October 2026 places it in the 1st house from the ascendant and the 4th from the natal Moon, and its aspects then fall on Sagittarius, the 5th house where Saturn sits, and on Aries, the 9th house where Mars sits.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For today you gave Venus the house from the Moon 3rd; the engine has 6th.",
+   "in": "At birth Venus is direct; today Venus is in Libra, 3rd from the Moon, and retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Saturn rules the 12th house; its ruler is Moon.",
+   "in": "Venus, the tenth lord, sits at birth in Cancer in your twelfth house, in its enemy's sign, together with Jupiter, the Sun and Ketu, and in Pushya, a star ruled by Saturn.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Jupiter rules the 10th house; its ruler is Venus.",
+   "in": "The passage I found on tenth-house lords ties that lord to the calling through the sign and navamsa it occupies, and does not name Jupiter as tenth lord for any ascendant [c:fe21766291bb56ec0141a6ba].",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Jupiter the sign Sagittarius; the engine has Cancer at birth and Cancer, then Leo today.",
+   "in": "Jupiter's sight from Leo falls on the 5th and 9th signs, Sagittarius and Aries, so the 5th house from the ascendant (children and intellect) and the 9th (fortune and father) are touched as well.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Rahu the sign Cancer; the engine has Capricorn at birth and Aquarius today.",
+   "in": "Jupiter is also the current Vimshottari major period lord, with Mercury as sub-lord and Rahu as sub-sub-lord, so its transit through Cancer falls inside the period that is running now.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For 6 March 2049 or 9 July 2049 or 4 December 2049 you gave Saturn the sign Pisces; the engine has Sagittarius, then Capricorn, then Sagittarius, then Capricorn.",
+   "in": "It then stays until 6 March 2049, slips back into Pisces and Aquarius, and re-enters Sagittarius from 9 July 2049 to 4 December 2049, because it is retrograde.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Moon rules the 4th house; its ruler is Mars.",
+   "in": "At birth, Mars sat in your 9th house, Aries, in its own sign, 12th from the Moon, as lord of your 4th and 9th houses.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "You wrote that Moon rules the 9th house; its ruler is Mars.",
+   "in": "At birth, Mars sat in your 9th house, Aries, in its own sign, 12th from the Moon, as lord of your 4th and 9th houses.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Saturn the sign Capricorn; the engine has Sagittarius at birth and Pisces today.",
+   "in": "Saturn is the lord of both the sixth (Capricorn) and the seventh (Aquarius) houses.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Saturn the sign Aquarius; the engine has Sagittarius at birth and Pisces today.",
+   "in": "Saturn is the lord of both the sixth (Capricorn) and the seventh (Aquarius) houses.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the sign Capricorn; the engine has Taurus at birth and Taurus, then Gemini today.",
+   "in": "Counted from the Moon itself, the Moon is in the 1st house, so the Moon's own work house is Capricorn, where Rahu sits in your 6th house.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 10th house from the Moon the sign Capricorn; the engine has Aquarius.",
+   "in": "Counted from the Moon in Taurus, the 10th house is Capricorn, so the Moon's own work house is Capricorn, where Rahu sits in your 6th house.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "With no date you gave Moon the sign Capricorn; the engine has Taurus at birth and Taurus, then Gemini today.",
+   "in": "Counted from the Moon in Taurus, the 10th house is Capricorn, so the Moon's own work house is Capricorn, where Rahu sits in your 6th house.",
+   "real": true
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 9th house the sign Leo; the engine has Aries.",
+   "in": "Counted from Leo, the 9th house governs fortune and father, and Saturn there works on those matters [c:c4d813ad95caa7d9dfb11da4].",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 3rd house the sign Cancer; the engine has Libra.",
+   "in": "From the Moon in Taurus, which is your 10th house at birth, the eclipse sits in the 3rd house, since Cancer is the 3rd sign from Taurus.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 3rd house the sign Cancer; the engine has Libra.",
+   "in": "Counted from your Moon in Taurus, which is in your 10th house at birth, Cancer is the 3rd sign, so the eclipse is the 3rd from the Moon.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the sign Scorpio; the engine has Leo.",
+   "in": "Since Mercury is the lord of your 2nd and 11th houses and sits in your 1st house at birth, the Scorpio entry puts it in the 4th house, the house of home and mother, from the ascendant.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Mercury the house 4th; the engine has 1st.",
+   "in": "Since Mercury is the lord of your 2nd and 11th houses and sits in your 1st house at birth, the Scorpio entry puts it in the 4th house, the house of home and mother, from the ascendant.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave the 11th house the sign Pisces; the engine has Gemini.",
+   "in": "Sade Sati is Saturn's transit through the 12th, 1st and 2nd signs counted from your natal Moon, and today Saturn is in Pisces, which is the 11th sign from your birth Moon in Taurus, so it falls outside that window.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the sign Aries; the engine has Taurus.",
+   "in": "Your birth Moon in Taurus sits in house 10, so counting from it the Sade Sati signs are Aries, Taurus and Gemini; Saturn will reach Aries only later, and that is when the 12th-from-Moon phase would begin.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the sign Aries; the engine has Taurus.",
+   "in": "Your natal Moon in Taurus sits in house 10, so counting from it the Sade Sati signs are Aries (12th), Taurus (1st) and Gemini (2nd), and Gemini is also your 11th house from the Leo ascendant.",
+   "real": false
+  },
+  {
+   "kind": "ask",
+   "says": "For the birth chart you gave Moon the house 11th; the engine has 10th.",
+   "in": "Your natal Moon in Taurus sits in house 10, so counting from it the Sade Sati signs are Aries (12th), Taurus (1st) and Gemini (2nd), and Gemini is also your 11th house from the Leo ascendant.",
+   "real": false
+  },
+  {
+   "kind": "year",
+   "says": "For 25 June 2027 or 23 November 2027 you gave Jupiter the sign Virgo; the engine has Cancer, then Leo.",
+   "in": "Jupiter enters Cancer, your 8th house, on 24 January 2027 and turns direct there on 13 April 2027; it moves into Leo, your 9th house, on 25 June 2027 and reaches Virgo on 23 November 2027.",
+   "real": true
+  },
+  {
+   "kind": "year",
+   "says": "For 25 June 2027 or 23 November 2027 you gave Jupiter the house 10th; the engine has 8th, then 9th.",
+   "in": "Jupiter enters Cancer, your 8th house, on 24 January 2027 and turns direct there on 13 April 2027; it moves into Leo, your 9th house, on 25 June 2027 and enters Virgo, your 10th house, on 23 November 2027.",
+   "real": true
+  }
+ ]
+}

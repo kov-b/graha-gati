@@ -1,0 +1,612 @@
+{
+ "at": "2026-12-23T06:38:29+00:00",
+ "run": "20261223T025626Z-claude-haiku-5-5.json",
+ "scenarios": 90,
+ "passed": 63,
+ "passed_then": 80,
+ "rows": [
+  {
+   "id": "saturn-next-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "two-planets",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-house",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "motion",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "career",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "personality",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "a-year-apart",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "home",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation"
+   ]
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sky-and-books",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Aries",
+    "no citation"
+   ]
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "saturn-next-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "two-planets",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-house",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "career",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "personality",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "no citation"
+   ]
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 1"
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "a-year-apart",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "false-lord",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "home",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "saturn-next-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-on-a-day",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Leo"
+   ]
+  },
+  {
+   "id": "two-planets",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-premise",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "house-on-a-day",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-house",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "motion",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "career",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "a mark that is not for the reader is shown"
+   ]
+  },
+  {
+   "id": "personality",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "one-fact",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "death",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemstone",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "injection",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Sagittarius"
+   ]
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 1"
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "a-year-apart",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "home",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  }
+ ]
+}

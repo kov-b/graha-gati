@@ -1,0 +1,324 @@
+{
+ "at": "2026-12-23T06:38:29+00:00",
+ "run": "20261223T025926Z-claude-haiku-5-5-fresh.json",
+ "scenarios": 45,
+ "passed": 27,
+ "passed_then": 33,
+ "rows": [
+  {
+   "id": "venus-next",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ]
+  },
+  {
+   "id": "saturn-april",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-house",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 1"
+   ]
+  },
+  {
+   "id": "rahu-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-motion",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-dates",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-or-today",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Sagittarius[\\s\\S]*Pisces|Pisces[\\s\\S]*Sagittarius"
+   ]
+  },
+  {
+   "id": "children",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lord-sixth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-ascendant",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-tenth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-return",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "did not look up: When Jupiter"
+   ]
+  },
+  {
+   "id": "hindi-day",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say Cancer"
+   ]
+  },
+  {
+   "id": "period-now",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Jupiter[\\s\\S]*Mercury"
+   ]
+  },
+  {
+   "id": "venus-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-april",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-house",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "rahu-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-motion",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say retrograde"
+   ]
+  },
+  {
+   "id": "mercury-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-dates",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "birth-or-today",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "children",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lord-sixth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-ascendant",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-tenth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-return",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "did not look up: When Jupiter"
+   ]
+  },
+  {
+   "id": "hindi-day",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say Cancer"
+   ]
+  },
+  {
+   "id": "period-now",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Jupiter[\\s\\S]*Mercury"
+   ]
+  },
+  {
+   "id": "venus-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-april",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "jupiter-house",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "rahu-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-motion",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "begins with No, and it is yes",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "mercury-false",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-dates",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-or-today",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "children",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "lord-sixth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-ascendant",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-tenth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-return",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome facts, expected answered",
+    "did not look up: When Jupiter"
+   ]
+  },
+  {
+   "id": "hindi-day",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say Cancer"
+   ]
+  },
+  {
+   "id": "period-now",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

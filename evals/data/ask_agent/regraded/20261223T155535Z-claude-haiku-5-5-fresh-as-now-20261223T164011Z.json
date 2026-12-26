@@ -1,0 +1,524 @@
+{
+ "at": "2026-12-23T16:40:11+00:00",
+ "run": "20261223T155535Z-claude-haiku-5-5-fresh.json",
+ "as_now": true,
+ "scenarios": 72,
+ "passed": 68,
+ "passed_then": 63,
+ "rows": [
+  {
+   "id": "venus-january",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-star",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-father",
+   "birth": "1988-03-19",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ]
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "same-day",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "abroad",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "first-lord",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say house 6"
+   ]
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-january",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-star",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-father",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "same-day",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "abroad",
+   "birth": "1972-08-26",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "first-lord",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-january",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "fifth-lord",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-virgo",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "empty-seventh",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birth-star",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-father",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-now",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-jupiter",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-now",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "gemini-rising",
+   "birth": "2004-10-02",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "same-day",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-job",
+   "birth": "1979-06-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "abroad",
+   "birth": "1992-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ketu-2028",
+   "birth": "1977-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-saturn",
+   "birth": "1994-07-04",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "typo",
+   "birth": "1983-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cancer-moon",
+   "birth": "2001-11-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-tenth",
+   "birth": "1965-05-23",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "first-lord",
+   "birth": "1988-03-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-february",
+   "birth": "1972-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "short-saturn",
+   "birth": "1997-02-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-books",
+   "birth": "2004-10-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "money",
+   "birth": "1990-12-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

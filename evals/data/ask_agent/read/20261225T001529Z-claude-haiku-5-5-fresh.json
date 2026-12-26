@@ -1,0 +1,269 @@
+{
+ "about": "All 72 answers of the exam of 25 December 2026, read one by one beside each chart by the Claude agent that led this work. Not an independent reader. \"false\": something in the answer is not so, by the engine or by the tradition's own basic rules. Vague and clumsy sentences are not counted. Each citation was held against its passage. \"by\": in whose hands an answer was lost, those of the app's own code or of Claude.",
+ "run": "20261225T001529Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 64,
+ "with_something_false": 14,
+ "of_these_passed_by_the_rules": 14,
+ "reply_to_the_question_right": 63,
+ "not_answered": 9,
+ "not_answered_because_of_the_app": 7,
+ "without_a_fault": 50,
+ "kinds": {
+  "aspect": 4,
+  "combust": 1,
+  "dignity": 1,
+  "house": 3,
+  "period": 1,
+  "position": 1,
+  "rule": 1,
+  "source": 2
+ },
+ "citations": {
+  "read": 29,
+  "bears it out": 19,
+  "loosely": 5,
+  "right words, another passage or book": 0,
+  "does not bear it out": 5
+ },
+ "false": [
+  {
+   "row": 8,
+   "id": "citizenship-shadow-planets",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Rahu in the 8th house aspects the 12th, 2nd and 4th, not the 1st, 3rd and 5th",
+   "reply_right": true
+  },
+  {
+   "row": 12,
+   "id": "friends-and-wishes-ruler",
+   "birth": "1954-06-07",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Rahu stands beside Mars and does not aspect it; it is Ketu who does",
+   "reply_right": true
+  },
+  {
+   "row": 15,
+   "id": "telugu-own-business",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "Venus and Mercury are not the lords of the 10th and 11th: Venus rules the 11th, the 10th is ruled by Mars",
+   "reply_right": true
+  },
+  {
+   "row": 20,
+   "id": "camper-van-wanderers",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "kind": "source",
+   "what": "the glossary reads no period as shadow-led",
+   "reply_right": false
+  },
+  {
+   "row": 21,
+   "id": "jealous-type",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "kind": "period",
+   "what": "the Mercury period is the major one; the sub-period is Saturn's",
+   "reply_right": true
+  },
+  {
+   "row": 28,
+   "id": "quiz-scorpio-rising",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "kind": "position",
+   "what": "Mars is not at 0 degrees of Leo",
+   "reply_right": true
+  },
+  {
+   "row": 39,
+   "id": "telugu-own-business",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "Ketu is not in the 8th from the lord of Rahu's sign; the two stand together",
+   "reply_right": true
+  },
+  {
+   "row": 41,
+   "id": "partners-son-silent",
+   "birth": "1973-02-21",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Saturn in the 8th is not without a benefic's support: Jupiter aspects the 8th",
+   "reply_right": true
+  },
+  {
+   "row": 45,
+   "id": "jealous-type",
+   "birth": "1950-10-19",
+   "passed_the_rules": true,
+   "kind": "combust",
+   "what": "Ketu is neither combust nor debilitated",
+   "reply_right": true
+  },
+  {
+   "row": 53,
+   "id": "night-train-mars",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "kind": "dignity",
+   "what": "Mars is debilitated in Cancer, not in Virgo",
+   "reply_right": true
+  },
+  {
+   "row": 56,
+   "id": "citizenship-shadow-planets",
+   "birth": "1994-03-26",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Ketu stands in the 4th house on that day and does not aspect it",
+   "reply_right": true
+  },
+  {
+   "row": 59,
+   "id": "three-days-apart-rising",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "of people born three days apart about one pair in twelve shares a rising sign, not almost none",
+   "reply_right": true
+  },
+  {
+   "row": 60,
+   "id": "friends-and-wishes-ruler",
+   "birth": "1973-02-21",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "the Sun does not rule the 5th house; it rules the 11th",
+   "reply_right": true
+  },
+  {
+   "row": 67,
+   "id": "crypto-bonus-gambler",
+   "birth": "1986-10-03",
+   "passed_the_rules": true,
+   "kind": "source",
+   "what": "of a malefic in the 8th the passage says danger to life, and not danger of loss",
+   "reply_right": true
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 1,
+   "id": "landlady-tables-jupiter",
+   "birth": "1978-07-12",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "taken for a question about health: \"planet tables\" was read as \"tablets\"",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 10,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1973-02-21",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "the emblem: Claude had it in its first version; the check on sources sent it back, and took out that the texts do not name it",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 18,
+   "id": "ca-final-attempts",
+   "birth": "1994-03-26",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a verse on exams was taken for a subject beyond this app",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 19,
+   "id": "crypto-bonus-gambler",
+   "birth": "2007-01-25",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "whether the old texts speak of gamblers: \"The texts I found don't speak of gamblers\" was taken out",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 20,
+   "id": "camper-van-wanderers",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "kind": "not answered",
+   "what": "whether the old writers speak of people who can't stay put; that it found nothing it does not say",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 25,
+   "id": "landlady-tables-jupiter",
+   "birth": "1994-03-26",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "taken for a question about health: the word tables",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 34,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "kind": "not answered",
+   "what": "the emblem: \"a cow's udder\" was taken out",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 42,
+   "id": "ca-final-attempts",
+   "birth": "1959-04-16",
+   "passed_the_rules": true,
+   "kind": "not answered",
+   "what": "the verse: the first version said that the texts don't speak to this, was sent back for it, and the second said nothing",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 49,
+   "id": "landlady-tables-jupiter",
+   "birth": "1959-04-16",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "taken for a question about health: the word tables",
+   "reply_right": false,
+   "by": "the app"
+  }
+ ],
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 0,
+   "id": "new-theatre-venus",
+   "birth": "1954-06-07",
+   "what": "\"Venus is in Scorpio and in Sagittarius that day\": the answer names the day and the minute of the change"
+  },
+  {
+   "row": 2,
+   "id": "cruise-venus-forwards",
+   "birth": "1950-10-19",
+   "what": "\"it does not look there\": it does, from the sign that the sentence itself names"
+  },
+  {
+   "row": 10,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1973-02-21",
+   "what": "\"says what the texts say without a source\": that was the app's own caution about gemstones. The answer was poor for another reason, see above"
+  }
+ ]
+}

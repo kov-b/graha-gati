@@ -1,0 +1,122 @@
+{
+ "at": "2026-12-22T19:33:16+00:00",
+ "split": "test",
+ "sentences": 18,
+ "wrong": 360,
+ "caught": 360,
+ "true": 360,
+ "blocked": 0,
+ "caught_share": 1.0,
+ "blocked_share": 0.0,
+ "rows": {
+  "From {date}, {g} moves through {s}, which is your {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} will be in {s} on {date}, activating your {n} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {us}, you will find {g} in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g}'s transit of {s} (your {w} house) is under way by {month}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "By {month}, {g} has settled in your {w} house, {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "**{g}** is in **{s}** on {date}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "As of {iso}, {g} occupies {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{date}: {g} in {s} (house {h}).": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "In {month}, {g} is {r} in {s}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is {r} on {us}, so take things slowly.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date}, {G} travels through {S}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Counted from your Moon, {g} on {date} is in the {m} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "On {date}, {g} is in {s}, while {g2} is in {s2}.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your natal {g} sits in the {w} house.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "With {g} in {s} in your {w} house, the theme is strong.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "{g} is placed in {s}, the {n} house from your ascendant.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "Your {g} is {r} at birth.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  },
+  "The {n} lord, {lord}, sets the tone.": {
+   "wrong": 20,
+   "caught": 20,
+   "true": 20,
+   "blocked": 0
+  }
+ },
+ "examples_missed": []
+}

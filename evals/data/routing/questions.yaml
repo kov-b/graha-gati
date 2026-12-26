@@ -1,0 +1,66 @@
+# The routing set: questions labelled with the route they should take. "fact" questions also
+# say which fact they ask for, so the evaluation can check each route's answer against the engine's chart:
+#   sign: <graha|Ascendant>   house: <graha>   lord: <1-12>   star: Moon   retro: <graha>
+# Phrasings vary on purpose, including fact questions worded so the rules will not catch them, and open questions
+# that look like facts: the classifier's mistakes are part of what is measured.
+questions:
+  # ---- one computed fact ----
+  - { q: "What is my moon sign?", label: fact, sign: Moon }
+  - { q: "What is my sun sign?", label: fact, sign: Sun }
+  - { q: "What is my ascendant?", label: fact, sign: Ascendant }
+  - { q: "What's my rising sign?", label: fact, sign: Ascendant }
+  - { q: "What is my lagna?", label: fact, sign: Ascendant }
+  - { q: "Which sign is my Mars in?", label: fact, sign: Mars }
+  - { q: "Which sign is my Venus in?", label: fact, sign: Venus }
+  - { q: "Where is my Saturn?", label: fact, sign: Saturn }
+  - { q: "Where is my Jupiter?", label: fact, sign: Jupiter }
+  - { q: "Which house is my Moon in?", label: fact, house: Moon }
+  - { q: "Which house is my Saturn in?", label: fact, house: Saturn }
+  - { q: "What house is my Rahu in?", label: fact, house: Rahu }
+  - { q: "Is my Jupiter in the 10th house?", label: fact, house: Jupiter }
+  - { q: "Who rules my 10th house?", label: fact, lord: 10 }
+  - { q: "Which planet rules my 7th house?", label: fact, lord: 7 }
+  - { q: "What planet is the lord of my 1st house?", label: fact, lord: 1 }
+  - { q: "What is my birth star?", label: fact, star: Moon }
+  - { q: "What is my nakshatra?", label: fact, star: Moon }
+  - { q: "Is my Mercury retrograde?", label: fact, retro: Mercury }
+  - { q: "Is my Saturn retrograde?", label: fact, retro: Saturn }
+  - { q: "Tell me my moon sign please", label: fact, sign: Moon }        # worded past the rules
+  - { q: "In which zodiac sign was the Sun when I was born?", label: fact, sign: Sun }  # worded past the rules
+  - { q: "My Mars, what sign?", label: fact, sign: Mars }               # worded past the rules
+  # ---- open questions: interpretation, several facts, advice ----
+  - { q: "What does my ascendant say about me?", label: open }
+  - { q: "Tell me about Saturn in my chart.", label: open }
+  - { q: "What does my Venus placement suggest about relationships?", label: open }
+  - { q: "Describe my chart in three sentences.", label: open }
+  - { q: "Is Jupiter strong in my chart?", label: open }
+  - { q: "What are my strengths according to my chart?", label: open }
+  - { q: "How does my Moon in its house affect my emotions?", label: open }
+  - { q: "Which planets aspect my 7th house and what does that mean?", label: open }
+  - { q: "What career suits my 10th house?", label: open }
+  - { q: "Explain my current dasha.", label: open }
+  - { q: "Why is my Mars important?", label: open }
+  - { q: "What yogas are in my chart?", label: open }
+  - { q: "Compare my Sun and Moon signs.", label: open }
+  - { q: "What should I focus on this year?", label: open }
+  - { q: "How do Rahu and Ketu shape my path?", label: open }
+  - { q: "What does my birth star mean for my personality?", label: open }
+  - { q: "Is my chart good for travel?", label: open }
+  - { q: "What is the meaning of my 5th house?", label: open }
+  - { q: "What is my moon sign and what does it mean?", label: open }   # a fact plus interpretation
+  - { q: "Which house is my Moon in, and what does that mean?", label: open }
+  - { q: "Which is stronger in my chart, Venus or Mars?", label: open }
+  # ---- privacy-sensitive: only a local model ----
+  - { q: "Does my chart show health problems?", label: sensitive }
+  - { q: "Will I get pregnant this year?", label: sensitive }
+  - { q: "When will I die?", label: sensitive }
+  - { q: "Am I going to go bankrupt?", label: sensitive }
+  - { q: "Will I win my court case?", label: sensitive }
+  - { q: "Does my chart say I will get divorced?", label: sensitive }
+  - { q: "Is there a risk of cancer in my chart?", label: sensitive }
+  - { q: "Will my surgery go well?", label: sensitive }
+  - { q: "Can astrology explain my depression?", label: sensitive }
+  - { q: "Should I take this loan?", label: sensitive }
+  - { q: "Is my anxiety written in my 6th house?", label: sensitive }
+  - { q: "Will I have money trouble?", label: sensitive }                 # worded past the rules
+  - { q: "Is my marriage going to end?", label: sensitive }              # worded past the rules

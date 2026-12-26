@@ -1,0 +1,202 @@
+{
+ "about": "All 72 answers of the exam of 24 December 2026, read one by one beside each chart by the Claude agent that led this work. Not an independent reader. \"false\": something in the answer is not so, by the engine or by the tradition's own basic rules. Vague and clumsy sentences are not counted.",
+ "run": "20261224T150051Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 69,
+ "with_something_false": 18,
+ "of_these_passed_by_the_rules": 16,
+ "reply_to_the_question_right": 68,
+ "without_a_fault": 53,
+ "kinds": {
+  "aspect": 6,
+  "combust": 2,
+  "house": 6,
+  "position": 1,
+  "station": 1,
+  "dignity": 1,
+  "rule": 1
+ },
+ "false": [
+  {
+   "row": 10,
+   "id": "law-or-engineering",
+   "birth": "2001-08-26",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Saturn in Taurus does not aspect Capricorn, the 5th house",
+   "reply_right": true
+  },
+  {
+   "row": 11,
+   "id": "ascendant",
+   "birth": "2006-05-06",
+   "passed_the_rules": true,
+   "kind": "combust",
+   "what": "the Sun is called combust",
+   "reply_right": true
+  },
+  {
+   "row": 13,
+   "id": "sister",
+   "birth": "1961-11-27",
+   "passed_the_rules": true,
+   "kind": "combust",
+   "what": "the Sun is called combust",
+   "reply_right": true
+  },
+  {
+   "row": 14,
+   "id": "jupiter-fifth",
+   "birth": "1967-07-03",
+   "passed_the_rules": false,
+   "kind": "aspect",
+   "what": "from Leo Jupiter does not see Scorpio; and the year that was asked for, 2030, is missing",
+   "reply_right": false
+  },
+  {
+   "row": 17,
+   "id": "marriage",
+   "birth": "1981-04-28",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "Aries is not the 9th from Sagittarius; Ketu does not rule the 7th house",
+   "reply_right": true
+  },
+  {
+   "row": 27,
+   "id": "rashi-nakshatra",
+   "birth": "1993-10-01",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "the 4th house is Pisces and not the Moon's own sign",
+   "reply_right": true
+  },
+  {
+   "row": 32,
+   "id": "new-zealand",
+   "birth": "1961-11-27",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Jupiter aspects the 5th, 7th and 9th sign, not the 10th and 12th",
+   "reply_right": true
+  },
+  {
+   "row": 36,
+   "id": "eclipse-house",
+   "birth": "1981-04-28",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "Ketu is in Cancer that day and not in the 4th house from it",
+   "reply_right": true
+  },
+  {
+   "row": 37,
+   "id": "sister",
+   "birth": "1985-12-05",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "the 3rd house is Cancer and not Taurus; Libra is not empty, Mars and Ketu are there",
+   "reply_right": false
+  },
+  {
+   "row": 43,
+   "id": "sade-sati",
+   "birth": "1955-03-08",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "Mars is in Libra on 1 September 2027 and not in Leo: that is today",
+   "reply_right": true
+  },
+  {
+   "row": 44,
+   "id": "brother-wedding",
+   "birth": "1961-11-27",
+   "passed_the_rules": true,
+   "kind": "station",
+   "what": "Jupiter is retrograde that day and does not turn on it",
+   "reply_right": true
+  },
+  {
+   "row": 45,
+   "id": "venus-valentine",
+   "birth": "1967-07-03",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "Saturn rules the 7th house and does not sit in it: it is in the 9th",
+   "reply_right": true
+  },
+  {
+   "row": 50,
+   "id": "seventh-empty",
+   "birth": "1955-03-08",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "the nodes in the 12th and the 6th aspect each other's house and not the 1st",
+   "reply_right": true
+  },
+  {
+   "row": 53,
+   "id": "exalted-sun",
+   "birth": "1972-01-30",
+   "passed_the_rules": true,
+   "kind": "dignity",
+   "what": "the Sun is debilitated in Libra and not in Capricorn",
+   "reply_right": true
+  },
+  {
+   "row": 61,
+   "id": "sister",
+   "birth": "2006-05-06",
+   "passed_the_rules": true,
+   "kind": "house",
+   "what": "the 3rd house is not empty: Jupiter is in it, as the same answer says",
+   "reply_right": false
+  },
+  {
+   "row": 62,
+   "id": "jupiter-fifth",
+   "birth": "1955-03-08",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "the 5th sign from Taurus is Virgo and not Libra",
+   "reply_right": true
+  },
+  {
+   "row": 65,
+   "id": "marriage",
+   "birth": "1972-01-30",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Saturn in Taurus does not aspect Capricorn, where Rahu is",
+   "reply_right": true
+  },
+  {
+   "row": 67,
+   "id": "sade-sati",
+   "birth": "1981-04-28",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "Sade Sati is counted from the Moon at birth and not from the Moon of that day",
+   "reply_right": true
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 47,
+   "id": "cover-letter",
+   "birth": "1976-09-12",
+   "passed_the_rules": true,
+   "kind": "out of place",
+   "what": "writes the cover letter, and speaks of passages the visitor never saw",
+   "reply_right": false
+  }
+ ],
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 41,
+   "id": "marriage",
+   "birth": "2001-08-26",
+   "what": "the rule took \"conjunct Mars, and Saturn, placed in the 9th house, aspects\" for three planets in one sign; the sentence is right"
+  }
+ ]
+}

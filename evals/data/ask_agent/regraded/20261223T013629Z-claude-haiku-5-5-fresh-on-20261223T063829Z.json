@@ -1,0 +1,323 @@
+{
+ "at": "2026-12-23T06:38:29+00:00",
+ "run": "20261223T013629Z-claude-haiku-5-5-fresh.json",
+ "scenarios": 45,
+ "passed": 30,
+ "passed_then": 32,
+ "rows": [
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The sky on 1 Feb 2027"
+   ]
+  },
+  {
+   "id": "a-year-apart",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "far-ahead",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "home",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sky-and-books",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Aries",
+    "no citation"
+   ]
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "venus-valentine",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-sign",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: I will check"
+   ]
+  },
+  {
+   "id": "false-motion",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The sky on 1 Feb 2027",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "a-year-apart",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 10"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Venus",
+    "no citation"
+   ]
+  },
+  {
+   "id": "home",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Mars",
+    "no citation"
+   ]
+  },
+  {
+   "id": "savings",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ]
+  },
+  {
+   "id": "worried",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rahu-next",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-backwards",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 1"
+   ]
+  },
+  {
+   "id": "false-sign",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-motion",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The sky on 1 Feb 2027",
+    "does not say retrograde"
+   ]
+  },
+  {
+   "id": "a-year-apart",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "far-ahead",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say house 10"
+   ]
+  },
+  {
+   "id": "ketu-later",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "home",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Mercury",
+    "no citation"
+   ]
+  },
+  {
+   "id": "crowded-twelfth",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "sky-and-books",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "worried",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

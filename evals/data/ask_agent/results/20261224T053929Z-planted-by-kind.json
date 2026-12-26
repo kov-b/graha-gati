@@ -1,0 +1,304 @@
+{
+ "what": "One wrong word at a time in what Claude wrote: another sign, house, star (nakshatra) or motion, or another date for a change. Found: the check says something about the text that it did not say before. Every such word counts, also in what a text says in general, which no check of a chart can read.",
+ "at": "2026-12-24T05:35:48+00:00",
+ "before_is": "5adf7cc",
+ "all_texts": {
+  "before": {
+   "ask": {
+    "texts": 991,
+    "statements_checked": 14284,
+    "planted": 20681,
+    "found": 11189,
+    "found_share": 0.541,
+    "alarms": 146,
+    "by_kind": {
+     "sign": {
+      "planted": 5775,
+      "found": 3930,
+      "found_share": 0.6805
+     },
+     "house": {
+      "planted": 12137,
+      "found": 6574,
+      "found_share": 0.5416
+     },
+     "star": {
+      "planted": 588,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "motion": {
+      "planted": 1725,
+      "found": 606,
+      "found_share": 0.3513
+     },
+     "date": {
+      "planted": 456,
+      "found": 79,
+      "found_share": 0.1732
+     }
+    }
+   },
+   "year": {
+    "texts": 230,
+    "statements_checked": 7435,
+    "planted": 8908,
+    "found": 5428,
+    "found_share": 0.6093,
+    "alarms": 34,
+    "by_kind": {
+     "sign": {
+      "planted": 2526,
+      "found": 2176,
+      "found_share": 0.8614
+     },
+     "house": {
+      "planted": 3892,
+      "found": 2738,
+      "found_share": 0.7035
+     },
+     "star": {
+      "planted": 19,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "motion": {
+      "planted": 883,
+      "found": 33,
+      "found_share": 0.0374
+     },
+     "date": {
+      "planted": 1588,
+      "found": 481,
+      "found_share": 0.3029
+     }
+    }
+   }
+  },
+  "now": {
+   "ask": {
+    "texts": 991,
+    "statements_checked": 15009,
+    "planted": 20681,
+    "found": 12193,
+    "found_share": 0.5896,
+    "alarms": 195,
+    "by_kind": {
+     "sign": {
+      "planted": 5775,
+      "found": 4012,
+      "found_share": 0.6947
+     },
+     "house": {
+      "planted": 12137,
+      "found": 6726,
+      "found_share": 0.5542
+     },
+     "star": {
+      "planted": 588,
+      "found": 421,
+      "found_share": 0.716
+     },
+     "motion": {
+      "planted": 1725,
+      "found": 720,
+      "found_share": 0.4174
+     },
+     "date": {
+      "planted": 456,
+      "found": 314,
+      "found_share": 0.6886
+     }
+    }
+   },
+   "year": {
+    "texts": 230,
+    "statements_checked": 7773,
+    "planted": 8908,
+    "found": 7165,
+    "found_share": 0.8043,
+    "alarms": 91,
+    "by_kind": {
+     "sign": {
+      "planted": 2526,
+      "found": 2240,
+      "found_share": 0.8868
+     },
+     "house": {
+      "planted": 3892,
+      "found": 2788,
+      "found_share": 0.7163
+     },
+     "star": {
+      "planted": 19,
+      "found": 10,
+      "found_share": 0.5263
+     },
+     "motion": {
+      "planted": 883,
+      "found": 635,
+      "found_share": 0.7191
+     },
+     "date": {
+      "planted": 1588,
+      "found": 1492,
+      "found_share": 0.9395
+     }
+    }
+   }
+  }
+ },
+ "last_exam": {
+  "before": {
+   "ask": {
+    "texts": 105,
+    "statements_checked": 1103,
+    "planted": 1584,
+    "found": 886,
+    "found_share": 0.5593,
+    "alarms": 6,
+    "by_kind": {
+     "sign": {
+      "planted": 470,
+      "found": 324,
+      "found_share": 0.6894
+     },
+     "house": {
+      "planted": 913,
+      "found": 523,
+      "found_share": 0.5728
+     },
+     "star": {
+      "planted": 55,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "motion": {
+      "planted": 122,
+      "found": 37,
+      "found_share": 0.3033
+     },
+     "date": {
+      "planted": 24,
+      "found": 2,
+      "found_share": 0.0833
+     }
+    }
+   },
+   "year": {
+    "texts": 0,
+    "statements_checked": 0,
+    "planted": 0,
+    "found": 0,
+    "found_share": 0.0,
+    "alarms": 0,
+    "by_kind": {
+     "sign": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "house": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "star": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "motion": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "date": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     }
+    }
+   }
+  },
+  "now": {
+   "ask": {
+    "texts": 105,
+    "statements_checked": 1162,
+    "planted": 1584,
+    "found": 949,
+    "found_share": 0.5991,
+    "alarms": 18,
+    "by_kind": {
+     "sign": {
+      "planted": 470,
+      "found": 331,
+      "found_share": 0.7043
+     },
+     "house": {
+      "planted": 913,
+      "found": 530,
+      "found_share": 0.5805
+     },
+     "star": {
+      "planted": 55,
+      "found": 33,
+      "found_share": 0.6
+     },
+     "motion": {
+      "planted": 122,
+      "found": 40,
+      "found_share": 0.3279
+     },
+     "date": {
+      "planted": 24,
+      "found": 15,
+      "found_share": 0.625
+     }
+    }
+   },
+   "year": {
+    "texts": 0,
+    "statements_checked": 0,
+    "planted": 0,
+    "found": 0,
+    "found_share": 0.0,
+    "alarms": 0,
+    "by_kind": {
+     "sign": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "house": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "star": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "motion": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     },
+     "date": {
+      "planted": 0,
+      "found": 0,
+      "found_share": 0.0
+     }
+    }
+   }
+  }
+ },
+ "seal": {
+  "texts": 105,
+  "checked": 1008,
+  "positions": 1515,
+  "all_checked": 4,
+  "none_stated": 0
+ }
+}

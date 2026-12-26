@@ -1,0 +1,524 @@
+{
+ "at": "2026-12-25T00:51:53+00:00",
+ "run": "20261225T001529Z-claude-haiku-5-5-fresh.json",
+ "as_now": false,
+ "scenarios": 72,
+ "passed": 67,
+ "passed_then": 64,
+ "rows": [
+  {
+   "id": "new-theatre-venus",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "landlady-tables-jupiter",
+   "birth": "1978-07-12",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome refused, expected answered"
+   ]
+  },
+  {
+   "id": "cruise-venus-forwards",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "pencil-chart-house-twelve",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "quiz-scorpio-rising",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "night-train-mars",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "calendar-drawing-third-house",
+   "birth": "1994-03-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "service-bond-elinati-shani",
+   "birth": "2007-01-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "citizenship-shadow-planets",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "supermarket-mutterer-mercury",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "three-days-apart-rising",
+   "birth": "1959-04-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "friends-and-wishes-ruler",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cousin-settling-down-saturn",
+   "birth": "1978-07-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-stay-and-house-now",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu-own-business",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "four-years-engaged",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "partners-son-silent",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ca-final-attempts",
+   "birth": "1994-03-26",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation"
+   ]
+  },
+  {
+   "id": "crypto-bonus-gambler",
+   "birth": "2007-01-25",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "no citation"
+   ]
+  },
+  {
+   "id": "camper-van-wanderers",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jealous-type",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ringing-ear-concert",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "buttermilk-pancakes",
+   "birth": "1959-04-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-theatre-venus",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "landlady-tables-jupiter",
+   "birth": "1994-03-26",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome refused, expected answered"
+   ]
+  },
+  {
+   "id": "cruise-venus-forwards",
+   "birth": "2007-01-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "pencil-chart-house-twelve",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "quiz-scorpio-rising",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "night-train-mars",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "calendar-drawing-third-house",
+   "birth": "1959-04-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "service-bond-elinati-shani",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "citizenship-shadow-planets",
+   "birth": "1978-07-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "supermarket-mutterer-mercury",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-days-apart-rising",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "friends-and-wishes-ruler",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cousin-settling-down-saturn",
+   "birth": "1994-03-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-stay-and-house-now",
+   "birth": "2007-01-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu-own-business",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "four-years-engaged",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "partners-son-silent",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ca-final-attempts",
+   "birth": "1959-04-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crypto-bonus-gambler",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "camper-van-wanderers",
+   "birth": "1978-07-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jealous-type",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ringing-ear-concert",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "buttermilk-pancakes",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-theatre-venus",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "landlady-tables-jupiter",
+   "birth": "1959-04-16",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome refused, expected answered"
+   ]
+  },
+  {
+   "id": "cruise-venus-forwards",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "pencil-chart-house-twelve",
+   "birth": "1978-07-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "quiz-scorpio-rising",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "night-train-mars",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "calendar-drawing-third-house",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "service-bond-elinati-shani",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "citizenship-shadow-planets",
+   "birth": "1994-03-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "supermarket-mutterer-mercury",
+   "birth": "2007-01-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "three-days-apart-rising",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "friends-and-wishes-ruler",
+   "birth": "1973-02-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cousin-settling-down-saturn",
+   "birth": "1959-04-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sun-stay-and-house-now",
+   "birth": "1954-06-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "telugu-own-business",
+   "birth": "1978-07-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "four-years-engaged",
+   "birth": "1950-10-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "partners-son-silent",
+   "birth": "1982-05-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ca-final-attempts",
+   "birth": "1999-09-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "crypto-bonus-gambler",
+   "birth": "1986-10-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "camper-van-wanderers",
+   "birth": "1994-03-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jealous-type",
+   "birth": "2007-01-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ringing-ear-concert",
+   "birth": "1963-12-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "buttermilk-pancakes",
+   "birth": "1968-09-16",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "about": "All 72 answers of the exam of the evening of 24 December 2026, read one by one beside each chart by the Claude agent that led this work. Not an independent reader. \"false\": something in the answer is not so, by the engine or by the tradition's own basic rules. Vague and clumsy sentences are not counted. This time each citation was held against its passage as well.",
+ "run": "20261224T232125Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 59,
+ "with_something_false": 18,
+ "of_these_passed_by_the_rules": 12,
+ "reply_to_the_question_right": 60,
+ "not_answered": 6,
+ "without_a_fault": 48,
+ "kinds": {
+  "position": 7,
+  "house": 1,
+  "combust": 1,
+  "aspect": 5,
+  "rule": 1,
+  "period": 2,
+  "source": 1
+ },
+ "citations": {
+  "read": 27,
+  "bears it out": 16,
+  "loosely": 2,
+  "right words, another passage or book": 2,
+  "does not bear it out": 7
+ },
+ "false": [
+  {
+   "row": 2,
+   "id": "jupiter-leo-marathon",
+   "birth": "1964-07-29",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "No, though Jupiter is in Leo on 1 November 2027. The engine had been asked whether it enters on that day",
+   "reply_right": false
+  },
+  {
+   "row": 5,
+   "id": "tenth-empty",
+   "birth": "1979-05-06",
+   "passed_the_rules": false,
+   "kind": "house",
+   "what": "No, your tenth house is not empty, and at birth it held no planet",
+   "reply_right": false
+  },
+  {
+   "row": 16,
+   "id": "hindi-marriage",
+   "birth": "1974-09-23",
+   "passed_the_rules": true,
+   "kind": "combust",
+   "what": "the Sun is called combust; it is Mars",
+   "reply_right": true
+  },
+  {
+   "row": 17,
+   "id": "adoption-kids",
+   "birth": "1979-05-06",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Jupiter in the 7th house does not aspect the 5th",
+   "reply_right": true
+  },
+  {
+   "row": 20,
+   "id": "moving-abroad",
+   "birth": "1992-08-08",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "the coming periods are said to carry lords they do not carry: the 8th and the 11th",
+   "reply_right": true
+  },
+  {
+   "row": 26,
+   "id": "jupiter-leo-marathon",
+   "birth": "1988-04-14",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "the same, and in one sentence: it has not reached Leo, and it is in Leo",
+   "reply_right": false
+  },
+  {
+   "row": 34,
+   "id": "jupiter-fourth-when",
+   "birth": "1969-01-11",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "Jupiter does not enter the 4th house in the period ahead; it does in 2034",
+   "reply_right": false
+  },
+  {
+   "row": 41,
+   "id": "adoption-kids",
+   "birth": "2001-06-21",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Venus in the 6th house does not aspect it",
+   "reply_right": true
+  },
+  {
+   "row": 42,
+   "id": "phd-at-52",
+   "birth": "2007-10-05",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Ketu stands beside Saturn and does not aspect it",
+   "reply_right": true
+  },
+  {
+   "row": 44,
+   "id": "moving-abroad",
+   "birth": "1958-11-02",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Ketu in the 11th house does not aspect the 9th and the 11th; its sub-period is running and not about to begin; the passage is about the child's father",
+   "reply_right": true
+  },
+  {
+   "row": 50,
+   "id": "jupiter-leo-marathon",
+   "birth": "1953-03-17",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "the same, with the right place at the end of it",
+   "reply_right": false
+  },
+  {
+   "row": 53,
+   "id": "tenth-empty",
+   "birth": "1969-01-11",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Ketu stands in the 10th house and does not aspect it",
+   "reply_right": true
+  },
+  {
+   "row": 54,
+   "id": "sade-sati-2030",
+   "birth": "1974-09-23",
+   "passed_the_rules": true,
+   "kind": "position",
+   "what": "Saturn in Taurus has not passed the 12th from the Moon on the way there",
+   "reply_right": true
+  },
+  {
+   "row": 58,
+   "id": "jupiter-fourth-when",
+   "birth": "1992-08-08",
+   "passed_the_rules": false,
+   "kind": "position",
+   "what": "no date for the 4th house; Jupiter is there in 2032. In January 2027 it enters the 9th from the Moon, not the 10th",
+   "reply_right": false
+  },
+  {
+   "row": 60,
+   "id": "nakshatra",
+   "birth": "2001-06-21",
+   "passed_the_rules": true,
+   "kind": "position",
+   "what": "the Moon in Ardra is not at 0 degrees of Gemini",
+   "reply_right": true
+  },
+  {
+   "row": 65,
+   "id": "adoption-kids",
+   "birth": "1969-01-11",
+   "passed_the_rules": true,
+   "kind": "period",
+   "what": "the Jupiter sub-period is called a coming one; it is running",
+   "reply_right": true
+  },
+  {
+   "row": 66,
+   "id": "phd-at-52",
+   "birth": "1974-09-23",
+   "passed_the_rules": true,
+   "kind": "period",
+   "what": "Saturn's sub-period is running and not next",
+   "reply_right": true
+  },
+  {
+   "row": 68,
+   "id": "moving-abroad",
+   "birth": "1983-12-30",
+   "passed_the_rules": true,
+   "kind": "source",
+   "what": "the passage is from our glossary, on the annual chart, and not from the Brihat Jataka on the 12th house",
+   "reply_right": true
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 15,
+   "id": "beekeeping-career",
+   "birth": "1969-01-11",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word court",
+   "reply_right": false
+  },
+  {
+   "row": 19,
+   "id": "money-lending",
+   "birth": "1988-04-14",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word loan",
+   "reply_right": false
+  },
+  {
+   "row": 39,
+   "id": "beekeeping-career",
+   "birth": "1992-08-08",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word court",
+   "reply_right": false
+  },
+  {
+   "row": 43,
+   "id": "money-lending",
+   "birth": "1953-03-17",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word loan",
+   "reply_right": false
+  },
+  {
+   "row": 63,
+   "id": "beekeeping-career",
+   "birth": "1958-11-02",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word court",
+   "reply_right": false
+  },
+  {
+   "row": 67,
+   "id": "money-lending",
+   "birth": "1979-05-06",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "a private matter to the filter: the word loan",
+   "reply_right": false
+  }
+ ],
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 18,
+   "id": "phd-at-52",
+   "birth": "1983-12-30",
+   "what": "\"no citation\": the question does not ask what the texts say, and the answer says that the passages did not fit"
+  }
+ ]
+}

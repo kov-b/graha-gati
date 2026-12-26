@@ -1,0 +1,424 @@
+{
+ "at": "2026-12-23T01:16:04+00:00",
+ "model": "claude-haiku-5-5",
+ "judge": "claude-sonnet-5-6",
+ "charts": 12,
+ "left_out_charts": [],
+ "effort": "low",
+ "thinking": "disabled",
+ "compared_with": "20261222T224127Z-claude-haiku-5-5.json",
+ "means": {
+  "shown": 1.0,
+  "subjects": 2.833333,
+  "left_out": 0.0,
+  "opening": 1.0,
+  "moments": 4.0,
+  "notes": 0.0,
+  "corrected": 0.0,
+  "checked": 39.083333,
+  "events": 17.416667,
+  "cited": 0.0,
+  "requests": 1.0,
+  "tokens": 5830.083333,
+  "cost_usd": 0.001019,
+  "seconds": 5.733333
+ },
+ "better": {
+  "new": 7,
+  "before": 1,
+  "tie": 3
+ },
+ "judging_usd": 0.2627,
+ "rows": [
+  {
+   "birth": "1990-08-15",
+   "new": {
+    "text": "A year of Jupiter in your twelfth house and quiet work changes\n\nThis year gathers around your twelfth house, where Jupiter, Venus, the Sun and Ketu sit together at birth, and it reaches into your tenth house of work and your seventh house of partnership. The turns of Mars, Mercury and Jupiter through Cancer, Leo and Gemini ask you to keep your footing while the inner life gets louder.\n\nWork\nYour tenth house is Taurus, ruled by Venus, who sits in your twelfth house at birth, and Saturn, your sixth and seventh lord, is placed in your fifth house in Sagittarius and retrograde. The tradition reads this as work that is built slowly and tested by delays rather than by sudden shifts. Saturn enters Aries, your ninth house, on 2 June 2027 and turns retrograde there on 9 August 2027, so the pace of career decisions tends to be set by what you learned in study and travel. Mars turning direct in Cancer on 1 April 2027 and returning to Leo on 26 April 2027 brings a stretch where effort is recognised but slow to show. \n\nRelationships\nYour seventh house is Aquarius, and at birth Saturn rules it from your fifth house, with Venus, the significator of partnership, sitting in your twelfth house. This reads as partnership that matures through patience and private reflection. Mercury turns retrograde in Aquarius, your seventh house, on 9 February 2027 and turns direct on 3 March 2027, a short window for revisiting what matters with a partner. The total solar eclipse in Cancer on 2 August 2027, in your twelfth house, is a date to watch for things that surface from below the surface between you and others. \n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 6th house. The annular eclipse in Capricorn, your sixth house, falls on 6 February 2027 and is read as a turning point in daily routine and health habits.\n\n2 June 2027: Saturn enters Aries, your 9th house. Saturn enters Aries, your ninth house, on 2 June 2027, opening a long chapter for study, travel and belief.\n\n25 June 2027: Jupiter enters Leo, your 1st house. Jupiter enters Leo, your first house, on 25 June 2027, a shift toward self and visibility after a long stay in the twelfth.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 12th house. The total solar eclipse in Cancer, your twelfth house, on 2 August 2027 is read as a moment for inner reckoning.",
+    "shown": true,
+    "subjects": 2,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 13,
+    "requests": 1,
+    "checked": 31,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000893,
+    "tokens": 5562,
+    "seconds": 6.5,
+    "versions": [
+     {
+      "text": "A year of Jupiter in your twelfth house and quiet work changes.\nThis year gathers around your twelfth house, where Jupiter, Venus, the Sun and Ketu sit together at birth, and it reaches into your tenth house of work and your seventh house of partnership. The turns of Mars, Mercury and Jupiter through Cancer, Leo and Gemini ask you to keep your footing while the inner life gets louder.\n\nYour tenth house is Taurus, ruled by Venus, who sits in your twelfth house at birth, and Saturn, your sixth and seventh lord, is placed in your fifth house in Sagittarius and retrograde. The tradition reads this as work that is built slowly and tested by delays rather than by sudden shifts. Saturn enters Aries, your ninth house, on 2 June 2027 and turns retrograde there on 9 August 2027, so the pace of career decisions tends to be set by what you learned in study and travel. Mars turning direct in Cancer on 1 April 2027 and returning to Leo on 26 April 2027 brings a stretch where effort is recognised but slow to show. [c:search]\n\nYour seventh house is Aquarius, and at birth Saturn rules it from your fifth house, with Venus, the significator of partnership, sitting in your twelfth house. This reads as partnership that matures through patience and private reflection. Mercury turns retrograde in Aquarius, your seventh house, on 9 February 2027 and turns direct on 3 March 2027, a short window for revisiting what matters with a partner. The total solar eclipse in Cancer on 2 August 2027, in your twelfth house, is a date to watch for things that surface from below the surface between you and others. [c:search]\n\nOn 6 February 2027, The annular eclipse in Capricorn, your sixth house, falls on 6 February 2027 and is read as a turning point in daily routine and health habits.\n\nOn 25 June 2027, Jupiter enters Leo, your first house, on 25 June 2027, a shift toward self and visibility after a long stay in the twelfth.\n\nOn 2 August 2027, The total solar eclipse in Cancer, your twelfth house, on 2 August 2027 is read as a moment for inner reckoning.\n\nOn 2 June 2027, Saturn enters Aries, your ninth house, on 2 June 2027, opening a long chapter for study, travel and belief.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 1,
+   "verdict": "new",
+   "reasons": [
+    "The first is calmer and clearer, and it includes Jupiter's move into the Leo ascendant, a key shift this year, though its dates section repeats itself and both ignore the running dasha. The second brings in an irrelevant and alarming line about Saturn transiting the tenth and losing fame and wealth, and its study and travel section is mostly a list of planetary movements with little meaning.",
+    "The second ties its points to houses and lords with a plain interpretation, and its relationships section adds something distinct. The first brings in an irrelevant line about Saturn passing through the tenth and leaves its study and travel section as a largely uninterpreted list of Mars and Mercury movements, though both miss the running dasha."
+   ]
+  },
+  {
+   "birth": "1984-02-29",
+   "new": {
+    "text": "A year of steady work, shifting home ground, and quiet inward turns\n\nYour chart rests on a Libra ascendant with Saturn retrograde in your first house, and this year the slow planets move through your 10th, 4th, 7th and 11th houses. The three subjects that carry the most weight are work, home and family, and relationships, each touched by a different set of transits.\n\nWork\nYour 10th house is Cancer, ruled by the Moon, which sits in your 4th house at birth in Capricorn; Saturn, the lord of your 4th and 5th houses, is in Libra in your first house and is read as the planet of sustained effort. This year Jupiter enters Cancer, your 10th house, on 24 January 2027 and turns direct there on 13 April 2027, which the tradition reads as a long stretch where career matters are reviewed and built on. Mars turns direct in Cancer on 1 April 2027, so the push behind your work is steadier by spring. Jupiter moves on to Leo, your 11th house, on 25 June 2027.\n\nRelationships\nYour 7th house is Aries, ruled by Mars, which sits in your first house at birth in Libra alongside Saturn; Venus, your 1st lord, is placed in your 4th house in Capricorn. Saturn enters Aries, your 7th house, on 2 June 2027 and turns retrograde there on 9 August 2027, so the tradition reads this as a period when partnerships ask for patience and a clear look at commitments. Mars enters Libra, your first house, on 24 August 2027, returning to the ascendant where it sat at birth.\n\nHome and family\nYour 4th house is Capricorn, ruled by Saturn in your first house, and the Moon, your 10th lord, sits there with Venus. The annular eclipse of the Sun falls in Capricorn, your 4th house, on 6 February 2027, which the tradition reads as a point where domestic arrangements may be reconsidered. Mercury turns direct in Capricorn on 3 March 2027, closing that thread. The total eclipse in Cancer, your 10th house, on 2 August 2027 is read as a larger public marker set against this home focus.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 4th house. The annular eclipse in Capricorn, your 4th house, marks a point to reconsider home matters.\n\n2 June 2027: Saturn enters Aries, your 7th house. Saturn enters Aries, your 7th house, on 2 June 2027, asking for patience in partnerships.\n\n4 July 2027: Mercury turns direct in Gemini, your 9th house. Mercury turns direct in Gemini on 4 July 2027, your 9th house, easing study and travel plans.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 10th house. The total eclipse in Cancer, your 10th house, on 2 August 2027 is a marker for career direction.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 17,
+    "requests": 1,
+    "checked": 46,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000958,
+    "tokens": 5668,
+    "seconds": 4.9,
+    "versions": [
+     {
+      "text": "A year of steady work, shifting home ground, and quiet inward turns.\nYour chart rests on a Libra ascendant with Saturn retrograde in your first house, and this year the slow planets move through your 10th, 4th, 7th and 11th houses. The three subjects that carry the most weight are work, home and family, and relationships, each touched by a different set of transits.\n\nYour 10th house is Cancer, ruled by the Moon, which sits in your 4th house at birth in Capricorn; Saturn, the lord of your 4th and 5th houses, is in Libra in your first house and is read as the planet of sustained effort [c:SAT_WORK]. This year Jupiter enters Cancer, your 10th house, on 24 January 2027 and turns direct there on 13 April 2027, which the tradition reads as a long stretch where career matters are reviewed and built on. Mars turns direct in Cancer on 1 April 2027, so the push behind your work is steadier by spring. Jupiter moves on to Leo, your 11th house, on 25 June 2027.\n\nYour 7th house is Aries, ruled by Mars, which sits in your first house at birth in Libra alongside Saturn; Venus, your 1st lord, is placed in your 4th house in Capricorn [c:VEN_REL]. Saturn enters Aries, your 7th house, on 2 June 2027 and turns retrograde there on 9 August 2027, so the tradition reads this as a period when partnerships ask for patience and a clear look at commitments. Mars enters Libra, your first house, on 24 August 2027, returning to the ascendant where it sat at birth.\n\nYour 4th house is Capricorn, ruled by Saturn in your first house, and the Moon, your 10th lord, sits there with Venus [c:MOON_HOME]. The annular eclipse of the Sun falls in Capricorn, your 4th house, on 6 February 2027, which the tradition reads as a point where domestic arrangements may be reconsidered. Mercury turns direct in Capricorn on 3 March 2027, closing that thread. The total eclipse in Cancer, your 10th house, on 2 August 2027 is read as a larger public marker set against this home focus.\n\nOn 6 February 2027, The annular eclipse in Capricorn, your 4th house, marks a point to reconsider home matters.\n\nOn 4 July 2027, Mercury turns direct in Gemini on 4 July 2027, your 9th house, easing study and travel plans.\n\nOn 2 June 2027, Saturn enters Aries, your 7th house, on 2 June 2027, asking for patience in partnerships.\n\nOn 2 August 2027, The total eclipse in Cancer, your 10th house, on 2 August 2027 is a marker for career direction.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 4,
+   "verdict": "new",
+   "reasons": [
+    "The first is clearer and calmer, and ties each subject to this chart's houses and dates in plain language, though both neglect the running dasha. The second opens by leaking working notes about tool calls, cites a \"glossary\" the reader cannot see, and has muddled passages that outweigh its extra study section.",
+    "The second is clearer and calmer, ties each subject to the chart's houses, lords and dates, and says plainly what tradition reads into them. The first mostly lists placements and transits, leaks internal notes about a \"glossary\", and drops in Brihat Samhita remarks on loss of standing and strain that are muddled and never clearly applied to this year."
+   ]
+  },
+  {
+   "birth": "2001-11-05",
+   "new": {
+    "text": "A year of steady rework in work, home and how you are seen\n\nSaturn, which rules your first and second houses, is the planet this year leans on most, and it sits in your fifth house at birth. The 4th house, the 7th house and the 10th house each see a major move, so home, partnership and work all come up for review together.\n\nWork\nYour 10th house of career is Libra, ruled by Venus, and it holds the Sun, Mercury and Venus at birth. Those three in the house of work, with Jupiter and Rahu casting their gaze onto them, mark a career read as public and demanding rather than quiet. Saturn, the planet of sustained effort, sits in your fifth house at birth, so the tradition reads hard work here as something that pays slowly. [c:search pending]\n\nThis year, Mars moves through your 10th house in late August 2027 (24 August), and Mercury turns retrograde there on 7 October 2027, asking you to revisit plans rather than launch new ones. Saturn enters Pisces, your 3rd house, on 20 October 2027, shifting attention toward communication and short work trips.\n\nRelationships\nYour 7th house is Cancer, ruled by the Moon, which sits in your 6th house at birth, and Venus, your 10th house lord, is the planet of partnership. Venus is in Moolatrikona in Libra, which the tradition reads as steady, well-placed affection. [c:search pending]\n\nThe 7th house itself is activated this year: Jupiter enters Cancer on 24 January 2027, Mars enters Cancer on 9 March 2027 and turns direct there on 1 April 2027, and a total solar eclipse falls in Cancer on 2 August 2027. Jupiter turns direct in Cancer on 13 April 2027. Expect partnership matters to come to the front and need decisions.\n\nHome and family\nYour 4th house is Aries, ruled by Mars, which sits in your 1st house at birth. The Moon, the mind and emotional base, is in Gemini in your 6th house, so the tradition reads home life as something you keep adjusting around daily demands. [c:search pending]\n\nSaturn enters Aries, your 4th house, on 2 June 2027 and turns retrograde there on 9 August 2027, which the tradition reads as a slow but real review of family and home arrangements. Mars enters Virgo on 4 July 2027 and Saturn stays in the 4th house through the period, so this theme carries across the second half of the year.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 1st house. The annular solar eclipse in Capricorn, your 1st house, on 6 February 2027 sets a tone of self-reset at the start of the year.\n\n2 June 2027: Saturn enters Aries, your 4th house. Saturn enters Aries, your 4th house, on 2 June 2027, opening the slow home review.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 7th house. The total solar eclipse in Cancer, your 7th house, on 2 August 2027 is the single strongest point for partnership themes.\n\n7 October 2027: Mercury turns retrograde in Libra, your 10th house. Mercury turns retrograde in Libra, your 10th house, on 7 October 2027, a time to revisit work plans.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 21,
+    "requests": 1,
+    "checked": 34,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001005,
+    "tokens": 5777,
+    "seconds": 5.3,
+    "versions": [
+     {
+      "text": "A year of steady rework in work, home and how you are seen.\nSaturn, which rules your first and second houses, is the planet this year leans on most, and it sits in your fifth house at birth. The 4th house, the 7th house and the 10th house each see a major move, so home, partnership and work all come up for review together.\n\nYour 10th house of career is Libra, ruled by Venus, and it holds the Sun, Mercury and Venus at birth. Those three in the house of work, with Jupiter and Rahu casting their gaze onto them, mark a career read as public and demanding rather than quiet. Saturn, the planet of sustained effort, sits in your fifth house at birth, so the tradition reads hard work here as something that pays slowly. [c:search pending]\n\nThis year, Mars moves through your 10th house in late August 2027 (24 August), and Mercury turns retrograde there on 7 October 2027, asking you to revisit plans rather than launch new ones. Saturn enters Pisces, your 3rd house, on 20 October 2027, shifting attention toward communication and short work trips.\n\nYour 7th house is Cancer, ruled by the Moon, which sits in your 6th house at birth, and Venus, your 10th house lord, is the planet of partnership. Venus is in Moolatrikona in Libra, which the tradition reads as steady, well-placed affection. [c:search pending]\n\nThe 7th house itself is activated this year: Jupiter enters Cancer on 24 January 2027, Mars enters Cancer on 9 March 2027 and turns direct there on 1 April 2027, and a total solar eclipse falls in Cancer on 2 August 2027. Jupiter turns direct in Cancer on 13 April 2027. Expect partnership matters to come to the front and need decisions.\n\nYour 4th house is Aries, ruled by Mars, which sits in your 1st house at birth. The Moon, the mind and emotional base, is in Gemini in your 6th house, so the tradition reads home life as something you keep adjusting around daily demands. [c:search pending]\n\nSaturn enters Aries, your 4th house, on 2 June 2027 and turns retrograde there on 9 August 2027, which the tradition reads as a slow but real review of family and home arrangements. Mars enters Virgo on 4 July 2027 and Saturn stays in the 4th house through the period, so this theme carries across the second half of the year.\n\nOn 6 February 2027, The annular solar eclipse in Capricorn, your 1st house, on 6 February 2027 sets a tone of self-reset at the start of the year.\n\nOn 2 August 2027, The total solar eclipse in Cancer, your 7th house, on 2 August 2027 is the single strongest point for partnership themes.\n\nOn 2 June 2027, Saturn enters Aries, your 4th house, on 2 June 2027, opening the slow home review.\n\nOn 7 October 2027, Mercury turns retrograde in Libra, your 10th house, on 7 October 2027, a time to revisit work plans.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 1,
+   "verdict": "new",
+   "reasons": [
+    "The first is clearer and calmer and ties its dates to the chart's houses, though it has stray placeholders and repeats its dates at the end. The second adds a study subject but has muddled sentences, leaks internal wording (\"the engine\"), and brings in vague or inapplicable warnings about partnership and domestic strain.",
+    "The second stays closer to this chart and the year's main events, while the first pads with classical warnings that it admits don't apply or leaves vague, mentions 'the engine', and breaks off mid-sentence. The second is flawed too, with leftover '[c:search pending]' tags and a date list that repeats earlier points, but it is calmer and clearer."
+   ]
+  },
+  {
+   "birth": "1977-05-21",
+   "new": {
+    "text": "A year of slow rebuilding in work, home and how you spend your attention\n\nThis year's main movements fall on your 4th house of home, your 10th of work, and your 5th and 12th houses of creativity and inner life. Saturn, your 10th and 11th lord, sits in the 4th house of home at birth, so work and home are tied together for you this year. The clearest turns come through Jupiter moving into Cancer and Leo and the two eclipses in Cancer and Capricorn.\n\nWork\nSaturn rules both your 10th house of career and your 11th of gains, and it sits in Cancer in your 4th house at birth. That places your working life close to your home and roots. Saturn enters Aries, your 1st house, on 2 June 2027, and turns retrograde there on 9 August 2027, so the slow pressure on your work moves toward your self-presentation and how you start new efforts. The annular eclipse in Capricorn, your 10th house, on 6 February 2027 and Mercury turning retrograde on 9 February 2027 in your 11th house point to a period where plans for work get reviewed. Mercury turns direct in Capricorn on 3 March 2027.\n\nHome and family\nThe Moon, lord of your 4th house of home, sits in Gemini in your 3rd house at birth, and Saturn in Cancer occupies the 4th house itself. Jupiter enters Cancer, your 4th house, on 24 January 2027 and turns direct there on 13 April 2027, so the home area is where much of the year's expansion is felt. Mars also turns retrograde in Leo on 10 January 2027, then passes through Cancer, your 4th house, from 9 March to 26 April 2027. The total solar eclipse in Cancer on 2 August 2027 lands in your 4th house, a point the tradition reads as a turning point for family matters.\n\nInner life\nYour 12th house is Pisces, ruled by Jupiter, and it holds Mars, Venus and Ketu at birth. Ketu, which is retrograde in your 12th house, shapes the inner life, and the Moon and Ketu together read the private and spiritual side of the chart. Jupiter enters Leo, your 5th house, on 25 June 2027 and Mars enters Virgo, your 6th house, on 4 July 2027, which shifts attention from the private realm toward creative and daily matters. Saturn enters Pisces, your 12th house, on 20 October 2027, so the inner life carries more of the year's weight toward the end.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 10th house. The annular eclipse in Capricorn, your 10th house, is read as a moment when career matters come into clearer view.\n\n2 June 2027: Saturn enters Aries, your 1st house. Saturn enters Aries, your 1st house, on 2 June 2027, a shift toward your self and how you begin things.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 4th house. The total eclipse in Cancer, your 4th house, on 2 August 2027, is read as a turning point for home and family.\n\n20 October 2027: Saturn enters Pisces, your 12th house. Saturn enters Pisces, your 12th house, on 20 October 2027, bringing the inner life into focus.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 21,
+    "requests": 1,
+    "checked": 42,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001022,
+    "tokens": 5848,
+    "seconds": 6.6,
+    "versions": [
+     {
+      "text": "A year of slow rebuilding in work, home and how you spend your attention.\nThis year's main movements fall on your 4th house of home, your 10th of work, and your 5th and 12th houses of creativity and inner life. Saturn, your 10th and 11th lord, sits in the 4th house of home at birth, so work and home are tied together for you this year. The clearest turns come through Jupiter moving into Cancer and Leo and the two eclipses in Cancer and Capricorn.\n\nSaturn rules both your 10th house of career and your 11th of gains, and it sits in Cancer in your 4th house at birth [c:SATURN_4TH]. That places your working life close to your home and roots. Saturn enters Aries, your 1st house, on 2 June 2027, and turns retrograde there on 9 August 2027, so the slow pressure on your work moves toward your self-presentation and how you start new efforts. The annular eclipse in Capricorn, your 10th house, on 6 February 2027 and Mercury turning retrograde on 9 February 2027 in your 11th house point to a period where plans for work get reviewed. Mercury turns direct in Capricorn on 3 March 2027.\n\nThe Moon, lord of your 4th house of home, sits in Gemini in your 3rd house at birth [c:MOON_3RD], and Saturn in Cancer occupies the 4th house itself. Jupiter enters Cancer, your 4th house, on 24 January 2027 and turns direct there on 13 April 2027, so the home area is where much of the year's expansion is felt. Mars also turns retrograde in Leo on 10 January 2027, then passes through Cancer, your 4th house, from 9 March to 26 April 2027. The total solar eclipse in Cancer on 2 August 2027 lands in your 4th house, a point the tradition reads as a turning point for family matters.\n\nYour 12th house is Pisces, ruled by Jupiter, and it holds Mars, Venus and Ketu at birth [c:KETU_12TH]. Ketu, which is retrograde in your 12th house, shapes the inner life, and the Moon and Ketu together read the private and spiritual side of the chart. Jupiter enters Leo, your 5th house, on 25 June 2027 and Mars enters Virgo, your 6th house, on 4 July 2027, which shifts attention from the private realm toward creative and daily matters. Saturn enters Pisces, your 12th house, on 20 October 2027, so the inner life carries more of the year's weight toward the end.\n\nOn 6 February 2027, The annular eclipse in Capricorn, your 10th house, is read as a moment when career matters come into clearer view.\n\nOn 2 June 2027, Saturn enters Aries, your 1st house, on 2 June 2027, a shift toward your self and how you begin things.\n\nOn 2 August 2027, The total eclipse in Cancer, your 4th house, on 2 August 2027, is read as a turning point for home and family.\n\nOn 20 October 2027, Saturn enters Pisces, your 12th house, on 20 October 2027, bringing the inner life into focus.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   }
+  },
+  {
+   "birth": "1995-12-31",
+   "new": {
+    "text": "A year of steady work, shifting homes, and quieter inner ground\n\nThis year turns the chart toward work and study, with the slow planets moving through your 3rd, 4th, 9th and 10th houses. The eclipses and the retrograde stations ask you to revisit plans and commitments rather than start new ones.\n\nWork\nYour 10th house is Aquarius, ruled by Saturn, who sits in your 10th house at birth in its own sign. That placement gives a steady, structured approach to public responsibility. This year Mercury turns retrograde in Aquarius on 9 February 2027, your 10th house, and turns direct again in Capricorn on 3 March 2027, asking you to re-check earlier work decisions rather than push forward. Saturn itself enters Pisces, your 11th house, on 20 October 2027, shifting the emphasis toward networks and long-term goals.\n\nRelationships\nYour 7th house is Scorpio, ruled by Mars, who is combust at birth in your 9th house. Venus, the other key relationship significator, sits in Capricorn with Mars and Mercury. Mars turns retrograde in Leo on 10 January 2027 and moves into Libra on 24 August 2027 and Scorpio, your 7th house, on 7 October 2027, bringing heat and directness to partnership matters in the final months of the year.\n\nHome and family\nYour 4th house is Leo, ruled by the Sun, placed in your 8th house at birth. The Moon, your 3rd house lord, sits in your 12th house in Aries. Mars turns retrograde in Leo, your 4th house, on 10 January 2027, and enters Leo again on 26 April 2027. Jupiter enters Leo on 25 June 2027, a period that brings home and family matters to the foreground, with the emphasis on settling rather than moving.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 9th house. The annular eclipse in your 9th house on 6 February 2027 is a point to reconsider learning and travel plans.\n\n9 February 2027: Mercury turns retrograde in Aquarius, your 10th house. Mercury turning retrograde in your 10th house on 9 February 2027 asks you to review work commitments.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 3rd house. The total eclipse in your 3rd house on 2 August 2027 falls in the sign of your Moon's aspect and marks a time for reflection.\n\n20 October 2027: Saturn enters Pisces, your 11th house. Saturn entering your 11th house on 20 October 2027 signals a shift in friendships and community ties.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 19,
+    "requests": 1,
+    "checked": 35,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001143,
+    "tokens": 6063,
+    "seconds": 6.0,
+    "versions": [
+     {
+      "text": "A year of steady work, shifting homes, and quieter inner ground.\nThis year turns the chart toward work and study, with the slow planets moving through your 3rd, 4th, 9th and 10th houses. The eclipses and the retrograde stations ask you to revisit plans and commitments rather than start new ones.\n\nYour 10th house is Aquarius, ruled by Saturn, who sits in your 10th house at birth in its own sign. That placement gives a steady, structured approach to public responsibility. This year Mercury turns retrograde in Aquarius on 9 February 2027, your 10th house, and turns direct again in Capricorn on 3 March 2027, asking you to re-check earlier work decisions rather than push forward. Saturn itself enters Pisces, your 11th house, on 20 October 2027, shifting the emphasis toward networks and long-term goals.\n\nYour 7th house is Scorpio, ruled by Mars, who is combust at birth in your 9th house. Venus, the other key relationship significator, sits in Capricorn with Mars and Mercury. Mars turns retrograde in Leo on 10 January 2027 and moves into Libra on 24 August 2027 and Scorpio, your 7th house, on 7 October 2027, bringing heat and directness to partnership matters in the final months of the year.\n\nYour 4th house is Leo, ruled by the Sun, placed in your 8th house at birth. The Moon, your 3rd house lord, sits in your 12th house in Aries. Mars turns retrograde in Leo, your 4th house, on 10 January 2027, and enters Leo again on 26 April 2027. Jupiter enters Leo on 25 June 2027, a period that brings home and family matters to the foreground, with the emphasis on settling rather than moving.\n\nOn 6 February 2027, The annular eclipse in your 9th house on 6 February 2027 is a point to reconsider learning and travel plans.\n\nOn 9 February 2027, Mercury turning retrograde in your 10th house on 9 February 2027 asks you to review work commitments.\n\nOn 2 August 2027, The total eclipse in your 3rd house on 2 August 2027 falls in the sign of your Moon's aspect and marks a time for reflection.\n\nOn 20 October 2027, Saturn entering your 11th house on 20 October 2027 signals a shift in friendships and community ties.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 1,
+   "verdict": "new",
+   "reasons": [
+    "Neither uses the running Mars–Jupiter–Venus period, and the first repeats its dates in thin, generic lines. Still, it is clearer, calmer and covers relationships, while the second's inner-life section is garbled and confusing, with muddled eclipse and Moon-transit reasoning that ends in an unsettling note about disruption to the mind.",
+    "The second is clearer and calmer and covers relationships, while the first's inner-life section is a garbled, somewhat unsettling eclipse passage that is hard to follow. Both ignore the running dasha, and the second also skips Saturn's June move into the 12th, so its edge is modest."
+   ]
+  },
+  {
+   "birth": "1969-07-08",
+   "new": {
+    "text": "A year of steadier footing, with Jupiter and Saturn reshaping your ground\n\nThis year turns on a few slow movers: Jupiter returns to your first house, Saturn moves into your tenth, and two eclipses land on your first and seventh houses. The threads that run through it are your career, your partnerships and how you find your footing at home.\n\nWork\nYour tenth house is Aries, ruled by Mars, and it holds the Moon and Saturn at birth. Saturn in its own tenth house, though debilitated in sign, is read as slow, earned authority that grows through steady effort [c:search needed]. On 2 June 2027 Saturn enters Aries, your tenth house, and on 9 August 2027 it turns retrograde there, so the pressure around your public role builds through the late summer. Mars turns retrograde in Leo on 10 January 2027 and stations direct in Cancer on 1 April 2027, a stretch to revisit old commitments before pushing forward.\n\nRelationships\nYour seventh house is Capricorn, ruled by Saturn, which sits in your tenth house at birth; Venus, the planet of partnership, sits in your eleventh house in Taurus. The annular eclipse of the Sun falls in Capricorn, your seventh house, on 6 February 2027, a date the tradition reads as a turning point in close partnerships. Mercury turns direct there on 3 March 2027, after which conversations that stalled in the early year tend to clear.\n\nHome and family\nYour fourth house is Libra, ruled by Venus, which is placed in your eleventh house at birth; the Moon, your ascendant lord, sits in your tenth house in Aries. Jupiter enters Cancer, your first house, on 24 January 2027 and turns direct there on 13 April 2027, a period read as a fresh start in how you present yourself and care for your household. Mars enters Libra, your fourth house, on 24 August 2027, a time when домашние matters draw more of your attention.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 7th house. The annular eclipse in Capricorn, your seventh house, on 6 February 2027 is read as a turning point in partnerships.\n\n13 April 2027: Jupiter turns direct in Cancer, your 1st house. Jupiter turning direct in Cancer on 13 April 2027 marks a clearing of your first house and a fresh start in self-expression.\n\n2 June 2027: Saturn enters Aries, your 10th house. Saturn entering Aries, your tenth house, on 2 June 2027 begins a long test of your public role.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 1st house. The total eclipse of the Sun in Cancer, your first house, on 2 August 2027 is read as a strong moment of self-definition.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 15,
+    "requests": 1,
+    "checked": 38,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000929,
+    "tokens": 5672,
+    "seconds": 5.0,
+    "versions": [
+     {
+      "text": "A year of steadier footing, with Jupiter and Saturn reshaping your ground.\nThis year turns on a few slow movers: Jupiter returns to your first house, Saturn moves into your tenth, and two eclipses land on your first and seventh houses. The threads that run through it are your career, your partnerships and how you find your footing at home.\n\nYour tenth house is Aries, ruled by Mars, and it holds the Moon and Saturn at birth. Saturn in its own tenth house, though debilitated in sign, is read as slow, earned authority that grows through steady effort [c:search needed]. On 2 June 2027 Saturn enters Aries, your tenth house, and on 9 August 2027 it turns retrograde there, so the pressure around your public role builds through the late summer. Mars turns retrograde in Leo on 10 January 2027 and stations direct in Cancer on 1 April 2027, a stretch to revisit old commitments before pushing forward.\n\nYour seventh house is Capricorn, ruled by Saturn, which sits in your tenth house at birth; Venus, the planet of partnership, sits in your eleventh house in Taurus. The annular eclipse of the Sun falls in Capricorn, your seventh house, on 6 February 2027, a date the tradition reads as a turning point in close partnerships. Mercury turns direct there on 3 March 2027, after which conversations that stalled in the early year tend to clear.\n\nYour fourth house is Libra, ruled by Venus, which is placed in your eleventh house at birth; the Moon, your ascendant lord, sits in your tenth house in Aries. Jupiter enters Cancer, your first house, on 24 January 2027 and turns direct there on 13 April 2027, a period read as a fresh start in how you present yourself and care for your household. Mars enters Libra, your fourth house, on 24 August 2027, a time when домашние matters draw more of your attention.\n\nOn 6 February 2027, The annular eclipse in Capricorn, your seventh house, on 6 February 2027 is read as a turning point in partnerships.\n\nOn 13 April 2027, Jupiter turning direct in Cancer on 13 April 2027 marks a clearing of your first house and a fresh start in self-expression.\n\nOn 2 June 2027, Saturn entering Aries, your tenth house, on 2 June 2027 begins a long test of your public role.\n\nOn 2 August 2027, The total eclipse of the Sun in Cancer, your first house, on 2 August 2027 is read as a strong moment of self-definition.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 0,
+   "verdict": "tie",
+   "reasons": [
+    "Neither uses the running Rahu–Venus period, but the second is cleaner and ties the Moon–Saturn placement to Saturn's transit, despite a muddled inner-life section. The first has a leftover \"[c:search needed]\" tag, a stray Russian word, and closing entries that repeat its body almost word for word.",
+    "Both miss the running Rahu–Venus period. The first has muddled Inner life and Relationships sections, while the second, though somewhat more coherent, is marred by a leaked citation tag, a stray Russian word and date entries that repeat themselves and the body text."
+   ]
+  },
+  {
+   "birth": "1987-03-19",
+   "new": {
+    "text": "A year of slow turns in work, home and the inner world\n\nThis year the slow planets and the eclipses keep returning to your 2nd, 3rd, 8th and 10th houses, so the reading gathers around work, home and inner life. Jupiter, your 10th lord, is moving through the houses that touch home and speech, and Saturn is shifting into the 10th and 11th houses. Read the dates below as points where these themes turn.\n\nWork\nYour 10th house is Pisces, and its lord Jupiter sits there at birth alongside the Sun and Rahu, so your public work is closely bound to Jupiter and the Sun. Jupiter is combust, which the tradition reads as its voice being dimmed by the Sun's nearness. Saturn, your 8th and 9th lord, sits in your 6th house at birth and is aspected by Jupiter and Rahu. This year Saturn enters Aries on 2 June 2027, your 11th house, and enters Pisces, your 10th house, on 20 October 2027. That second entry is the point where career matters are most likely to be tested and reshaped. Jupiter enters Cancer, your 2nd house, on 24 January 2027 and enters Leo on 25 June 2027, so its pace across your money and speech houses colours the working year.\n\nHome and family\nYour 4th house is Virgo, ruled by Mercury, which sits in your 9th house at birth. Ketu occupies your 4th house, which the tradition reads as a detachment from the roots of home. The Moon, your 2nd lord, sits in your 5th house at birth, and today it is in Taurus, your 12th house. Mars turns retrograde in Leo, your 3rd house, on 10 January 2027, and enters Virgo, your 4th house, on 4 July 2027, so Mars reaches your home sphere mid-summer. Mercury turns retrograde in Gemini, your 1st house, on 10 June 2027 and turns direct on 4 July 2027, the same day Mars enters Virgo. The annular eclipse of 6 February 2027 in Capricorn falls in your 8th house, where Venus rules the 5th and 12th lords.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 8th house. The annular eclipse in Capricorn, your 8th house, asks you to look at shared resources and what you carry from others.\n\n2 June 2027: Saturn enters Aries, your 11th house. Saturn enters Aries, your 11th house, on 2 June 2027, turning attention toward friends and the wider community.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 2nd house. The total eclipse of the Sun in Cancer, your 2nd house, on 2 August 2027, falls on speech, family and earnings.\n\n20 October 2027: Saturn enters Pisces, your 10th house. Saturn enters Pisces, your 10th house, on 20 October 2027, a point where work and public standing are read as being reshaped.",
+    "shown": true,
+    "subjects": 2,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 16,
+    "requests": 1,
+    "checked": 48,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000956,
+    "tokens": 5740,
+    "seconds": 4.7,
+    "versions": [
+     {
+      "text": "A year of slow turns in work, home and the inner world.\nThis year the slow planets and the eclipses keep returning to your 2nd, 3rd, 8th and 10th houses, so the reading gathers around work, home and inner life. Jupiter, your 10th lord, is moving through the houses that touch home and speech, and Saturn is shifting into the 10th and 11th houses. Read the dates below as points where these themes turn.\n\nYour 10th house is Pisces, and its lord Jupiter sits there at birth alongside the Sun and Rahu, so your public work is closely bound to Jupiter and the Sun. Jupiter is combust, which the tradition reads as its voice being dimmed by the Sun's nearness. Saturn, your 8th and 9th lord, sits in your 6th house at birth and is aspected by Jupiter and Rahu. This year Saturn enters Aries on 2 June 2027, your 11th house, and enters Pisces, your 10th house, on 20 October 2027. That second entry is the point where career matters are most likely to be tested and reshaped. Jupiter enters Cancer, your 2nd house, on 24 January 2027 and enters Leo on 25 June 2027, so its pace across your money and speech houses colours the working year.\n\nYour 4th house is Virgo, ruled by Mercury, which sits in your 9th house at birth. Ketu occupies your 4th house, which the tradition reads as a detachment from the roots of home. The Moon, your 2nd lord, sits in your 5th house at birth, and today it is in Taurus, your 12th house. Mars turns retrograde in Leo, your 3rd house, on 10 January 2027, and enters Virgo, your 4th house, on 4 July 2027, so Mars reaches your home sphere mid-summer. Mercury turns retrograde in Gemini, your 1st house, on 10 June 2027 and turns direct on 4 July 2027, the same day Mars enters Virgo. The annular eclipse of 6 February 2027 in Capricorn falls in your 8th house, where Venus rules the 5th and 12th lords.\n\nOn 6 February 2027, The annular eclipse in Capricorn, your 8th house, asks you to look at shared resources and what you carry from others.\n\nOn 2 June 2027, Saturn enters Aries, your 11th house, on 2 June 2027, turning attention toward friends and the wider community.\n\nOn 20 October 2027, Saturn enters Pisces, your 10th house, on 20 October 2027, a point where work and public standing are read as being reshaped.\n\nOn 2 August 2027, The total eclipse of the Sun in Cancer, your 2nd house, on 2 August 2027, falls on speech, family and earnings.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 0,
+   "verdict": "tie",
+   "reasons": [
+    "Both are tied to the chart's houses and dates, but neither uses the running Mercury, Jupiter and Saturn periods, which matter greatly this year. The first repeats itself badly in its dated entries, while the second wrongly places natal Saturn in the 10th before putting it in the 6th and adds filler, so neither is clearly better.",
+    "The second is somewhat better: it places the natal planets correctly, while the first puts Saturn in the 10th house when the chart has it in the 6th, and its sections are thin lists of dates. The second repeats its dates at the end and, like the first, ignores the running Mercury–Jupiter period, but it connects the transits and eclipses to houses and themes more clearly."
+   ]
+  },
+  {
+   "birth": "1992-10-02",
+   "new": {
+    "text": "A year of slow reckoning, steady work, and quieter inner ground\n\nThis year gathers its weight around your work, your partnerships and your inner life, where slow planets and eclipses keep returning. The most useful thing is to let the pace be unhurried and to notice what settles.\n\nWork\nYour 10th house falls in Taurus and its lord Venus sits in your 3rd house in Libra, while Saturn, the planet of discipline, rests in your 6th house in Capricorn and is in its own sign at birth. Saturn is the natural ruler of sustained effort, so work here is read as slow, durable building rather than quick results. On 2 June 2027 Saturn enters Aries, your 9th house, moving your working life toward study and wider horizons, and it turns retrograde there on 9 August 2027. The eclipse of 6 February 2027 in Capricorn, your 6th house, touches the daily routine of work and health, so the early months ask for careful review of how you spend your days.\n\nRelationships\nYour 7th house is in Aquarius, ruled by Saturn, which sits in your 6th house at birth, linking partnership to duty and daily life. Venus, the significator of relationships, is in your 3rd house in Libra and is aspected by Saturn and Ketu, so bonds here tend to be tested by seriousness rather than ease. Mercury turns retrograde in Aquarius, your 7th house, on 9 February 2027 and returns direct in Capricorn on 3 March 2027, a window in which partners may need to revisit agreements. Later, on 10 June 2027, Mercury turns retrograde again in Gemini, your 11th house, and the total eclipse of 2 August 2027 in Cancer, your 12th house, may bring a partnership matter into private view.\n\nInner life\nYour 12th house is in Cancer, with its lord the Moon placed in your 4th house in Scorpio, where it is debilitated at birth, and Ketu sits in your 11th house in Gemini. The Moon's debilitation and Ketu's detachment together point to an inner life that runs deep and quiet, often lacking the lift of easy emotion. Jupiter enters Cancer, your 12th house, on 24 January 2027 and turns direct there on 13 April 2027, and the total eclipse of 2 August 2027 falls in the same house, so this is a year for rest, retreat and private reflection.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 6th house. The annular eclipse of 6 February 2027 in your 6th house asks you to look closely at routine and health.\n\n25 June 2027: Jupiter enters Leo, your 1st house. Jupiter enters Leo, your 1st house, on 25 June 2027, bringing a lighter, more visible phase to your sense of self.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 12th house. The total eclipse of 2 August 2027 in your 12th house is a moment to review what you carry privately.\n\n20 October 2027: Saturn enters Pisces, your 8th house. Saturn enters Pisces, your 8th house, on 20 October 2027, a turn toward shared resources and deeper commitments.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 13,
+    "requests": 1,
+    "checked": 34,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000997,
+    "tokens": 5781,
+    "seconds": 5.3,
+    "versions": [
+     {
+      "text": "A year of slow reckoning, steady work, and quieter inner ground.\nThis year gathers its weight around your work, your partnerships and your inner life, where slow planets and eclipses keep returning. The most useful thing is to let the pace be unhurried and to notice what settles.\n\nYour 10th house falls in Taurus and its lord Venus sits in your 3rd house in Libra, while Saturn, the planet of discipline, rests in your 6th house in Capricorn and is in its own sign at birth. Saturn is the natural ruler of sustained effort, so work here is read as slow, durable building rather than quick results [c:search]. On 2 June 2027 Saturn enters Aries, your 9th house, moving your working life toward study and wider horizons, and it turns retrograde there on 9 August 2027. The eclipse of 6 February 2027 in Capricorn, your 6th house, touches the daily routine of work and health, so the early months ask for careful review of how you spend your days.\n\nYour 7th house is in Aquarius, ruled by Saturn, which sits in your 6th house at birth, linking partnership to duty and daily life. Venus, the significator of relationships, is in your 3rd house in Libra and is aspected by Saturn and Ketu, so bonds here tend to be tested by seriousness rather than ease [c:search]. Mercury turns retrograde in Aquarius, your 7th house, on 9 February 2027 and returns direct in Capricorn on 3 March 2027, a window in which partners may need to revisit agreements. Later, on 10 June 2027, Mercury turns retrograde again in Gemini, your 11th house, and the total eclipse of 2 August 2027 in Cancer, your 12th house, may bring a partnership matter into private view.\n\nYour 12th house is in Cancer, with its lord the Moon placed in your 4th house in Scorpio, where it is debilitated at birth, and Ketu sits in your 11th house in Gemini. The Moon's debilitation and Ketu's detachment together point to an inner life that runs deep and quiet, often lacking the lift of easy emotion [c:search]. Jupiter enters Cancer, your 12th house, on 24 January 2027 and turns direct there on 13 April 2027, and the total eclipse of 2 August 2027 falls in the same house, so this is a year for rest, retreat and private reflection.\n\nOn 6 February 2027, The annular eclipse of 6 February 2027 in your 6th house asks you to look closely at routine and health.\n\nOn 2 August 2027, The total eclipse of 2 August 2027 in your 12th house is a moment to review what you carry privately.\n\nOn 20 October 2027, Saturn enters Pisces, your 8th house, on 20 October 2027, a turn toward shared resources and deeper commitments.\n\nOn 25 June 2027, Jupiter enters Leo, your 1st house, on 25 June 2027, bringing a lighter, more visible phase to your sense of self.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 1,
+   "verdict": "new",
+   "reasons": [
+    "The first uses more of what matters this year, notably Jupiter's move through the 12th and into the Leo ascendant, and ties the eclipses to the chart's houses, though its dated notes partly repeat the sections and both skip the running dasha. The second leaves Jupiter out and has muddled lines, such as \"Saturn in the 6th from the 7th lord\".",
+    "The second brings in more of what matters this year, especially Jupiter's moves through the 12th and 1st houses and the eclipses, while the first leaves out Jupiter entirely and has a muddled line about Saturn and the 7th lord. Both skip the running Sun-Mercury-Saturn period, and the second repeats itself in its dates, but it is still somewhat fuller and clearer for this chart."
+   ]
+  },
+  {
+   "birth": "1979-12-11",
+   "new": {
+    "text": "A year of slow shifts in work, home and how you speak\n\nThis year your attention is drawn toward work and the home you keep, with Saturn and Jupiter moving through the houses that carry them. The birth chart places Saturn in your 4th house and Jupiter in your 3rd, so the year asks how your daily routine and your family life hold together while the larger planets change sign. Read these three subjects together, since they describe one movement.\n\nWork\nAt birth Jupiter, lord of your 10th house of work, sits in your 3rd house in Leo, and Saturn, who rules your 8th and 9th houses, sits in your 4th house in Virgo. Saturn is a slow, steadying planet in the tradition, and its place here asks for patience with career matters. Jupiter enters Cancer on 24 January 2027, moving into your 2nd house, and turns direct there on 13 April 2027; Jupiter re-enters Leo, your 3rd house, on 25 June 2027. Saturn enters Aries, your 11th house, on 2 June 2027 and turns retrograde there on 9 August 2027. Saturn then enters Pisces, your 10th house, on 20 October 2027, which brings the work house under its direct attention late in the year.\n\nHome and family\nThe Moon, lord of your 2nd house of family and savings, sits in your 3rd house at birth, and Saturn occupies your 4th house, the house of home, so home and mind are closely linked in this chart. Jupiter moves into your 2nd house on 24 January 2027 and stays there until 25 June 2027, when it returns to Leo. Mars turns retrograde in your 3rd house on 10 January 2027, turns direct in Cancer on 1 April 2027, and enters Virgo, your 4th house, on 4 July 2027. The Sun, lord of your 3rd house, is at birth in your 6th house, which the tradition often reads as a place of effort and routine.\n\nInner life\nKetu sits in your 9th house at birth, and the Moon and Ketu are seven houses apart, so your inner life is shaped by the pull between the Moon's steady mind and Ketu's detachment. Your 12th house is empty at birth and its lord Venus sits in your 7th house. The Sun eclipse on 2 August 2027 falls in Cancer, your 2nd house, and the annular eclipse on 6 February 2027 falls in Capricorn, your 8th house; eclipses in this tradition often mark moments of letting go and reassessment. \n\n24 January 2027: Jupiter enters Cancer, your 2nd house. Jupiter enters Cancer, your 2nd house, on 24 January 2027, opening a long stretch on family and resources.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 8th house. The annular eclipse of the Sun on 6 February 2027 falls in your 8th house, a time the tradition reads as turning points.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 2nd house. The total eclipse of the Sun on 2 August 2027 falls in Cancer, your 2nd house, touching family and savings.\n\n20 October 2027: Saturn enters Pisces, your 10th house. Saturn enters Pisces, your 10th house, on 20 October 2027, placing its steady weight on your work late in the year.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 15,
+    "requests": 1,
+    "checked": 53,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001041,
+    "tokens": 5911,
+    "seconds": 5.6,
+    "versions": [
+     {
+      "text": "A year of slow shifts in work, home and how you speak.\nThis year your attention is drawn toward work and the home you keep, with Saturn and Jupiter moving through the houses that carry them. The birth chart places Saturn in your 4th house and Jupiter in your 3rd, so the year asks how your daily routine and your family life hold together while the larger planets change sign. Read these three subjects together, since they describe one movement.\n\nAt birth Jupiter, lord of your 10th house of work, sits in your 3rd house in Leo, and Saturn, who rules your 8th and 9th houses, sits in your 4th house in Virgo. Saturn is a slow, steadying planet in the tradition, and its place here asks for patience with career matters [c:SATURN_4TH]. Jupiter enters Cancer on 24 January 2027, moving into your 2nd house, and turns direct there on 13 April 2027; Jupiter re-enters Leo, your 3rd house, on 25 June 2027. Saturn enters Aries, your 11th house, on 2 June 2027 and turns retrograde there on 9 August 2027. Saturn then enters Pisces, your 10th house, on 20 October 2027, which brings the work house under its direct attention late in the year.[c:JUPITER_10TH]\n\nThe Moon, lord of your 2nd house of family and savings, sits in your 3rd house at birth, and Saturn occupies your 4th house, the house of home, so home and mind are closely linked in this chart. Jupiter moves into your 2nd house on 24 January 2027 and stays there until 25 June 2027, when it returns to Leo. Mars turns retrograde in your 3rd house on 10 January 2027, turns direct in Cancer on 1 April 2027, and enters Virgo, your 4th house, on 4 July 2027. The Sun, lord of your 3rd house, is at birth in your 6th house, which the tradition often reads as a place of effort and routine.[c:MOON_4TH]\n\nKetu sits in your 9th house at birth, and the Moon and Ketu are seven houses apart, so your inner life is shaped by the pull between the Moon's steady mind and Ketu's detachment. Your 12th house is empty at birth and its lord Venus sits in your 7th house. The Sun eclipse on 2 August 2027 falls in Cancer, your 2nd house, and the annular eclipse on 6 February 2027 falls in Capricorn, your 8th house; eclipses in this tradition often mark moments of letting go and reassessment. [c:KETU_MOON]\n\nOn 24 January 2027, Jupiter enters Cancer, your 2nd house, on 24 January 2027, opening a long stretch on family and resources.\n\nOn 6 February 2027, The annular eclipse of the Sun on 6 February 2027 falls in your 8th house, a time the tradition reads as turning points.\n\nOn 2 August 2027, The total eclipse of the Sun on 2 August 2027 falls in Cancer, your 2nd house, touching family and savings.\n\nOn 20 October 2027, Saturn enters Pisces, your 10th house, on 20 October 2027, placing its steady weight on your work late in the year.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 1,
+   "verdict": "new",
+   "reasons": [
+    "The first is clearer and follows Saturn's full path, including its return to the 10th in October, though its dates section repeats itself. The second rightly notes Saturn is in the 10th now, but omits that return, has garbled statements about the Moon and Saturn's aspect, and lists Mercury dates without saying what they mean.",
+    "The second is somewhat clearer and calmer, and it catches Saturn's return to the 10th in October 2027, which matters for work and which the first leaves out. It repeats its dates and neither uses the running Jupiter-Saturn period, but the first is more muddled, often listing transits without saying what they mean for its subjects."
+   ]
+  },
+  {
+   "birth": "2004-04-27",
+   "new": {
+    "text": "A year of steadier footing, with the 4th and 3rd houses in focus\n\nThis year turns the chart's attention toward home, study and the steady work of building. Several slow movements in the 3rd and 4th houses, along with the eclipses, ask you to look at where you live and how you learn. Your work and inner life are shaped by the same slow pattern.\n\nWork\nYour 10th house sits in Aquarius and is ruled by Saturn, which is placed in Gemini in your 2nd house at birth. Saturn in the 2nd house is traditionally read as slow, earned gains that come through patience and repetition. This year Saturn moves into Aries on 2 June 2027 and turns retrograde there on 9 August 2027, so its pressure on your livelihood and 2nd-house resources shifts into your 12th house, asking for quiet, behind-the-scenes effort rather than visible display. Mercury, the lord of your 2nd house, turns retrograde in Aquarius on 9 February 2027, your 10th house, a reminder to review commitments before pushing forward.\n\nRelationships\nYour 7th house has no planets in it at birth, and its lord Mars sits in your 1st house in Taurus, with Venus, the natural significator of partnership, also in the 1st house in its own sign. Venus carries real weight in this chart, and the tradition reads a strong Venus as warmth in close bonds. Mars turns retrograde in Leo on 10 January 2027 and later moves into Scorpio, your 7th house, on 7 October 2027, which brings a more direct and sometimes intense tone to partnership matters that season.\n\nHome and family\nYour 4th house is Leo, ruled by the Sun, which sits in your 12th house at birth in Aries, and Jupiter occupies the 4th house in Leo at birth. Jupiter, the lord of your 8th and 11th houses, is itself a strong presence in the house of home. This year Jupiter enters Cancer, your 3rd house, on 24 January 2027, then turns direct there on 13 April 2027, and returns to Leo, your 4th house, on 25 June 2027. Mars moves through your 4th house in Leo in the early part of the year and again from 26 April 2027, bringing energy into matters of home and family.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 9th house. The annular solar eclipse in Capricorn on 6 February 2027 falls in your 9th house, marking a turning point in learning and travel.\n\n2 June 2027: Saturn enters Aries, your 12th house. Saturn enters Aries, your 12th house, on 2 June 2027, a season the tradition reads as a call to quiet, inward work.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 3rd house. The total solar eclipse in Cancer on 2 August 2027 falls in your 3rd house, touching communication and short journeys.\n\n26 November 2027: Jupiter enters Virgo, your 5th house. Jupiter enters Virgo, your 5th house, on 26 November 2027, opening a late-year phase for creativity and children.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 19,
+    "requests": 1,
+    "checked": 44,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001289,
+    "tokens": 6360,
+    "seconds": 8.2,
+    "versions": [
+     {
+      "text": "A year of steadier footing, with the 4th and 3rd houses in focus.\nThis year turns the chart's attention toward home, study and the steady work of building. Several slow movements in the 3rd and 4th houses, along with the eclipses, ask you to look at where you live and how you learn. Your work and inner life are shaped by the same slow pattern.\n\nYour 10th house sits in Aquarius and is ruled by Saturn, which is placed in Gemini in your 2nd house at birth. Saturn in the 2nd house is traditionally read as slow, earned gains that come through patience and repetition. [c:SEARCH_PENDING] This year Saturn moves into Aries on 2 June 2027 and turns retrograde there on 9 August 2027, so its pressure on your livelihood and 2nd-house resources shifts into your 12th house, asking for quiet, behind-the-scenes effort rather than visible display. Mercury, the lord of your 2nd house, turns retrograde in Aquarius on 9 February 2027, your 10th house, a reminder to review commitments before pushing forward.\n\nYour 7th house has no planets in it at birth, and its lord Mars sits in your 1st house in Taurus, with Venus, the natural significator of partnership, also in the 1st house in its own sign. Venus carries real weight in this chart, and the tradition reads a strong Venus as warmth in close bonds. [c:SEARCH_PENDING] Mars turns retrograde in Leo on 10 January 2027 and later moves into Scorpio, your 7th house, on 7 October 2027, which brings a more direct and sometimes intense tone to partnership matters that season.\n\nYour 4th house is Leo, ruled by the Sun, which sits in your 12th house at birth in Aries, and Jupiter occupies the 4th house in Leo at birth. Jupiter, the lord of your 8th and 11th houses, is itself a strong presence in the house of home. [c:SEARCH_PENDING] This year Jupiter enters Cancer, your 3rd house, on 24 January 2027, then turns direct there on 13 April 2027, and returns to Leo, your 4th house, on 25 June 2027. Mars moves through your 4th house in Leo in the early part of the year and again from 26 April 2027, bringing energy into matters of home and family.\n\nOn 6 February 2027, The annular solar eclipse in Capricorn on 6 February 2027 falls in your 9th house, marking a turning point in learning and travel.\n\nOn 2 June 2027, Saturn enters Aries, your 12th house, on 2 June 2027, a season the tradition reads as a call to quiet, inward work.\n\nOn 2 August 2027, The total solar eclipse in Cancer on 2 August 2027 falls in your 3rd house, touching communication and short journeys.\n\nOn 26 November 2027, Jupiter enters Virgo, your 5th house, on 26 November 2027, opening a late-year phase for creativity and children.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 0,
+   "verdict": "new",
+   "reasons": [
+    "The first reading is clearer and ties its relationship and home sections to dated movements such as Mars entering the 7th and Jupiter returning to the 4th, though its dates list partly repeats the text. The second leaks checking language (\"the sky check confirms\") and adds confusing or weak material on Venus and a passing Moon transit; neither uses the running Mercury-Saturn period.",
+    "The second is clearer and ties this year's Saturn, Mars and Jupiter movements to the relevant houses in calm language, though its date list repeats itself. The first has muddled or irrelevant points (Venus 12th from the Moon, a Moon-transit rule under home) and calls one period the year's brightest partnership window, which leans toward prediction; both miss the running Mercury-Saturn period."
+   ]
+  },
+  {
+   "birth": "1965-09-14",
+   "new": {
+    "text": "A year of steadying work, shifting homes and slower, inward movement\n\nThis year turns your attention toward the 4th house of home, the 3rd house of effort and communication, and the 10th house of work, as Mars, Jupiter and Saturn move through the signs that carry these matters. Read together, the chart asks you to tend what is close and practical before reaching outward.\n\nWork\nYour 10th house sits in Aquarius and is ruled by Saturn, which is placed in that same house in Shatabhisha with its retrograde motion noted at birth. Saturn in its own moolatrikona strength is read as a steady, disciplined force in career. \n\nThis year Mercury turns retrograde in Aquarius on 9 February 2027 and returns direct in Capricorn on 3 March 2027, touching your 10th house briefly and then your 9th. Saturn enters Pisces, your 11th house, on 20 October 2027. Expect work to be reviewed and revised in early spring and again in autumn rather than changed all at once.\n\nHome and family\nYour 4th house is Leo, ruled by the Sun, which shares the house with Mercury and sits in your own sign. Mercury is combust there at birth, which the tradition reads as attention being pulled toward home and inner foundations. \n\nMars turns retrograde in Leo on 10 January 2027 and enters Leo, your 4th house, again on 26 April 2027, so home matters carry more heat in the first half of the year. Jupiter enters Leo on 25 June 2027, bringing expansion to the same house, and the total eclipse in Cancer on 2 August 2027 falls on your 3rd house, touching family conversation and daily routine.\n\nStudy and travel\nYour 9th house is Capricorn and your 3rd is Cancer, both read through Saturn and Jupiter, with Jupiter in Gemini in your 2nd house at birth. Jupiter's position in your 2nd house is read as steady learning that grows with patience. \n\nJupiter enters Cancer, your 3rd house, on 24 January 2027 and turns direct there on 13 April 2027, which favours study of short courses, writing and travel plans. The annular eclipse in Capricorn on 6 February 2027 touches your 9th house, a point when longer journeys or study may be reconsidered.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 9th house. An annular eclipse in your 9th house in Capricorn is read as a turning point for study and long-distance plans.\n\n13 April 2027: Jupiter turns direct in Cancer, your 3rd house. Jupiter turning direct in your 3rd house on 13 April 2027 is read as a good time to resume paused learning.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 3rd house. The total eclipse in your 3rd house on 2 August 2027 is read as a moment to notice how you speak and take in news.\n\n20 October 2027: Saturn enters Pisces, your 11th house. Saturn entering your 11th house on 20 October 2027 is read as a shift in friendships and group commitments.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 19,
+    "requests": 1,
+    "checked": 27,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.001,
+    "tokens": 5852,
+    "seconds": 5.3,
+    "versions": [
+     {
+      "text": "A year of steadying work, shifting homes and slower, inward movement.\nThis year turns your attention toward the 4th house of home, the 3rd house of effort and communication, and the 10th house of work, as Mars, Jupiter and Saturn move through the signs that carry these matters. Read together, the chart asks you to tend what is close and practical before reaching outward.\n\nYour 10th house sits in Aquarius and is ruled by Saturn, which is placed in that same house in Shatabhisha with its retrograde motion noted at birth. Saturn in its own moolatrikona strength is read as a steady, disciplined force in career. [c:SEARCH_WORK]\n\nThis year Mercury turns retrograde in Aquarius on 9 February 2027 and returns direct in Capricorn on 3 March 2027, touching your 10th house briefly and then your 9th. Saturn enters Pisces, your 11th house, on 20 October 2027. Expect work to be reviewed and revised in early spring and again in autumn rather than changed all at once.\n\nYour 4th house is Leo, ruled by the Sun, which shares the house with Mercury and sits in your own sign. Mercury is combust there at birth, which the tradition reads as attention being pulled toward home and inner foundations. [c:SEARCH_HOME]\n\nMars turns retrograde in Leo on 10 January 2027 and enters Leo, your 4th house, again on 26 April 2027, so home matters carry more heat in the first half of the year. Jupiter enters Leo on 25 June 2027, bringing expansion to the same house, and the total eclipse in Cancer on 2 August 2027 falls on your 3rd house, touching family conversation and daily routine.\n\nYour 9th house is Capricorn and your 3rd is Cancer, both read through Saturn and Jupiter, with Jupiter in Gemini in your 2nd house at birth. Jupiter's position in your 2nd house is read as steady learning that grows with patience. [c:SEARCH_STUDY]\n\nJupiter enters Cancer, your 3rd house, on 24 January 2027 and turns direct there on 13 April 2027, which favours study of short courses, writing and travel plans. The annular eclipse in Capricorn on 6 February 2027 touches your 9th house, a point when longer journeys or study may be reconsidered.\n\nOn 6 February 2027, An annular eclipse in your 9th house in Capricorn is read as a turning point for study and long-distance plans.\n\nOn 13 April 2027, Jupiter turning direct in your 3rd house on 13 April 2027 is read as a good time to resume paused learning.\n\nOn 2 August 2027, The total eclipse in your 3rd house on 2 August 2027 is read as a moment to notice how you speak and take in news.\n\nOn 20 October 2027, Saturn entering your 11th house on 20 October 2027 is read as a shift in friendships and group commitments.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 0,
+   "verdict": "tie",
+   "reasons": [
+    "The second uses more of the chart's lords and adds relationships, but it muddles things by stretching fleeting Moon-transit sayings over work, partnership and half a year. The first is calmer and plainer but repeats its dates and is vague on study, and both ignore the running Rahu–Mars period.",
+    "Both skip the running Rahu–Mars period, which matters most this year. The first covers relationships and natal lords better but stretches fleeting Moon and Venus transit lore into yearly advice and muddles Saturn's sequence, while the second reads more cleanly but drops relationships, leans on vague links and repeats itself in its date entries."
+   ]
+  },
+  {
+   "birth": "1998-06-23",
+   "new": {
+    "text": "A year of steady rebuilding, with work and home in focus\n\nThis year turns your attention toward work, home and the question of how you use your time. Saturn, Jupiter and the eclipses move through the houses that govern your career, family roots and learning, asking for patience more than speed.\n\nWork\nYour 10th house sits in Taurus and is ruled by Venus, which is placed there at birth alongside the Moon and Mars, so your public work is read as deeply tied to steadiness and the senses. Saturn, your 6th and 7th lord, sits in the 9th house in Aries at birth and is debilitated there, which the tradition reads as effort that must be earned slowly. On 2 June 2027 Saturn enters Aries, your 9th house, and on 9 August 2027 it turns retrograde there, so the year brings a review of long-term direction rather than sudden change. On 20 October 2027 Saturn moves into Pisces, your 8th house, which shifts the focus toward shared resources and deeper work.\n\nHome and family\nYour 4th house falls in Scorpio and is ruled by Mars, which sits in the 10th house at birth, linking home and public life. The Moon, lord of your 12th house, is in Taurus in the 10th at birth and is exalted there, a placement read as emotional steadiness. Mars turns retrograde in Leo on 10 January 2027, enters Cancer on 9 March 2027 and turns direct there on 1 April 2027, a stretch in which domestic matters may need slower, more deliberate handling. On 24 October 2027 the pattern of Mars moving into Scorpio, your 4th house, on 7 October 2027 brings home concerns to the front.\n\nStudy and travel\nYour 9th house of learning and the 3rd house of communication are both tied to Mars and Jupiter, and Jupiter sits in the 8th house at birth in its own sign of Pisces. Jupiter enters Cancer, your 12th house, on 24 January 2027 and turns direct there on 13 April 2027; on 25 June 2027 it enters Leo, your 1st house. This is read as a year where study and travel reward reflection and a sense of personal direction. Mercury, lord of your 2nd and 11th houses, turns retrograde in Gemini on 10 June 2027 and direct on 4 July 2027, a period suited to revising plans and reviewing notes.\n\n6 February 2027: Annular eclipse of the Sun in Capricorn, your 6th house. The annular solar eclipse in Capricorn on 6 February 2027 falls in your 6th house of daily routine, a date to review habits.\n\n2 June 2027: Saturn enters Aries, your 9th house. Saturn enters Aries, your 9th house, on 2 June 2027, a marker for reconsidering long-term study or travel.\n\n2 August 2027: Total eclipse of the Sun in Cancer, your 12th house. The total solar eclipse in Cancer on 2 August 2027 falls in your 12th house, read as a time for inner reflection.\n\n20 October 2027: Saturn enters Pisces, your 8th house. Saturn enters Pisces, your 8th house, on 20 October 2027, shifting attention toward shared resources.",
+    "shown": true,
+    "subjects": 3,
+    "left_out": 0,
+    "opening": true,
+    "moments": 4,
+    "cited": 0,
+    "events": 21,
+    "requests": 1,
+    "checked": 37,
+    "notes": 0,
+    "corrected": false,
+    "cost_usd": 0.000989,
+    "tokens": 5727,
+    "seconds": 5.4,
+    "versions": [
+     {
+      "text": "A year of steady rebuilding, with work and home in focus.\nThis year turns your attention toward work, home and the question of how you use your time. Saturn, Jupiter and the eclipses move through the houses that govern your career, family roots and learning, asking for patience more than speed.\n\nYour 10th house sits in Taurus and is ruled by Venus, which is placed there at birth alongside the Moon and Mars, so your public work is read as deeply tied to steadiness and the senses [c:TBD]. Saturn, your 6th and 7th lord, sits in the 9th house in Aries at birth and is debilitated there, which the tradition reads as effort that must be earned slowly. On 2 June 2027 Saturn enters Aries, your 9th house, and on 9 August 2027 it turns retrograde there, so the year brings a review of long-term direction rather than sudden change. On 20 October 2027 Saturn moves into Pisces, your 8th house, which shifts the focus toward shared resources and deeper work.\n\nYour 4th house falls in Scorpio and is ruled by Mars, which sits in the 10th house at birth, linking home and public life. The Moon, lord of your 12th house, is in Taurus in the 10th at birth and is exalted there, a placement read as emotional steadiness. Mars turns retrograde in Leo on 10 January 2027, enters Cancer on 9 March 2027 and turns direct there on 1 April 2027, a stretch in which domestic matters may need slower, more deliberate handling. On 24 October 2027 the pattern of Mars moving into Scorpio, your 4th house, on 7 October 2027 brings home concerns to the front.\n\nYour 9th house of learning and the 3rd house of communication are both tied to Mars and Jupiter, and Jupiter sits in the 8th house at birth in its own sign of Pisces. Jupiter enters Cancer, your 12th house, on 24 January 2027 and turns direct there on 13 April 2027; on 25 June 2027 it enters Leo, your 1st house. This is read as a year where study and travel reward reflection and a sense of personal direction. Mercury, lord of your 2nd and 11th houses, turns retrograde in Gemini on 10 June 2027 and direct on 4 July 2027, a period suited to revising plans and reviewing notes.\n\nOn 6 February 2027, The annular solar eclipse in Capricorn on 6 February 2027 falls in your 6th house of daily routine, a date to review habits.\n\nOn 2 June 2027, Saturn enters Aries, your 9th house, on 2 June 2027, a marker for reconsidering long-term study or travel.\n\nOn 2 August 2027, The total solar eclipse in Cancer on 2 August 2027 falls in your 12th house, read as a time for inner reflection.\n\nOn 20 October 2027, Saturn enters Pisces, your 8th house, on 20 October 2027, shifting attention toward shared resources.",
+      "wrong": [],
+      "other": []
+     }
+    ]
+   },
+   "notes_before": 0,
+   "verdict": "before",
+   "reasons": [
+    "The second covers more of the chart's live areas, including the 7th house, partnership and the 12th, and its closing dates list doesn't restate itself as heavily as the first, whose Mars passage is garbled and which skips relationships. Both miss the running Jupiter–Saturn period, and the second has some muddled phrasing, but it still serves the owner better.",
+    "The first covers relationships, friends and inner life as well as work and home, ties each to this chart's houses and lords, and its closing dates stay brief. The second omits relationships, repeats each date entry twice over and has a garbled Mars sentence, though the first has a few muddled phrasings of its own."
+   ]
+  }
+ ]
+}

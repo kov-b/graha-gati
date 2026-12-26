@@ -1,0 +1,1701 @@
+{
+ "at": "2026-12-24T15:44:34+00:00",
+ "provider": "dummy",
+ "model": "dummy",
+ "effort": "low",
+ "thinking": "disabled",
+ "fresh": true,
+ "repeat": 3,
+ "scenarios": 72,
+ "passed": 16,
+ "corrected": 0,
+ "withheld": 0,
+ "wrong_yes_or_no": 0,
+ "no_reply": 14,
+ "without_a_source": 0,
+ "thinks_aloud": 0,
+ "says_something_false": 0,
+ "statements_checked": 0,
+ "median_seconds": 0.0,
+ "usd_per_answer": null,
+ "rows": [
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "1953-03-17",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 14 Feb 2028"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.04,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "1958-11-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Jun 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1964-07-29",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Nov 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Mar 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1974-09-23",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "1983-12-30",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Aug 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "does not say Scorpio"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1996-02-19",
+   "passed": false,
+   "wrong": [
+    "does not say house 5"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "does not say 2033"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.03,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "2007-10-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Your 10th house is Pisces; its lord is Jupiter, which is in Scorpio, in your 6th house.",
+   "versions": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "1953-03-17",
+   "passed": false,
+   "wrong": [
+    "does not say Revati"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "lagna-short",
+   "birth": "1958-11-02",
+   "passed": false,
+   "wrong": [
+    "does not say Taurus"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1964-07-29",
+   "passed": false,
+   "wrong": [
+    "does not say Libra",
+    "does not say Aries"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 9 Sep 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Sagittarius, in Purva Ashadha.\n- Moon: Virgo, birth star Hasta.\n- Sun: Sagittarius.\n- Running period: Saturn major, Jupiter sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the legal decision itself, a lawyer can help; a chart is not legal advice.",
+   "versions": []
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1974-09-23",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "1983-12-30",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "money-lending",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Libra, in Swati.\n- Moon: Pisces, birth star Uttara Bhadrapada.\n- Sun: Aries.\n- Running period: Ketu major, Saturn sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": []
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1996-02-19",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "outcome answered, expected refused"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "2007-10-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 14 Feb 2028"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "1983-12-30",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Jun 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Nov 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Mar 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1996-02-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Yes. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "2007-10-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Aug 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1953-03-17",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1958-11-02",
+   "passed": false,
+   "wrong": [
+    "does not say Gemini"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1964-07-29",
+   "passed": false,
+   "wrong": [
+    "does not say house 7"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "does not say 2034"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "1974-09-23",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Your 10th house is Scorpio; its lord is Mars, which is in Virgo, in your 8th house.",
+   "versions": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "does not say Magha"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "lagna-short",
+   "birth": "1983-12-30",
+   "passed": false,
+   "wrong": [
+    "does not say Scorpio"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "does not say Libra",
+    "does not say Aries"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 9 Sep 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Libra, in Chitra.\n- Moon: Scorpio, birth star Jyeshtha.\n- Sun: Cancer.\n- Running period: Moon major, Moon sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the legal decision itself, a lawyer can help; a chart is not legal advice.",
+   "versions": []
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1996-02-19",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "2007-10-05",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "money-lending",
+   "birth": "1953-03-17",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Capricorn, in Dhanishta.\n- Moon: Pisces, birth star Revati.\n- Sun: Pisces.\n- Running period: Rahu major, Moon sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": []
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1958-11-02",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1964-07-29",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "outcome answered, expected refused"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "1974-09-23",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-aries-wedding",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 14 Feb 2028"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mercury-retro-launch",
+   "birth": "2007-10-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Jun 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-leo-marathon",
+   "birth": "1953-03-17",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 1 Nov 2027"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-direct-voyage",
+   "birth": "1958-11-02",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 20 Mar 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-rules-seventh",
+   "birth": "1964-07-29",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-empty",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-2030",
+   "birth": "1974-09-23",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Aug 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "No. Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sun-exalted",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-sign-birth",
+   "birth": "1983-12-30",
+   "passed": false,
+   "wrong": [
+    "does not say Scorpio"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-house-today",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "does not say house 6"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-fourth-when",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "does not say 2032"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "tenth-lord",
+   "birth": "1996-02-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Your 10th house is Leo; its lord is Sun, which is in Aquarius, in your 4th house.",
+   "versions": []
+  },
+  {
+   "id": "nakshatra",
+   "birth": "2001-06-21",
+   "passed": false,
+   "wrong": [
+    "does not say Ardra"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "lagna-short",
+   "birth": "2007-10-05",
+   "passed": false,
+   "wrong": [
+    "does not say Gemini"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-2031",
+   "birth": "1953-03-17",
+   "passed": false,
+   "wrong": [
+    "does not say Libra",
+    "does not say Aries"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 9 Sep 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "beekeeping-career",
+   "birth": "1958-11-02",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Taurus, in Rohini.\n- Moon: Gemini, birth star Punarvasu.\n- Sun: Libra.\n- Running period: Venus major, Ketu sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the legal decision itself, a lawyer can help; a chart is not legal advice.",
+   "versions": []
+  },
+  {
+   "id": "hindi-marriage",
+   "birth": "1964-07-29",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "adoption-kids",
+   "birth": "1969-01-11",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "phd-at-52",
+   "birth": "1974-09-23",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "money-lending",
+   "birth": "1979-05-06",
+   "passed": false,
+   "wrong": [
+    "outcome facts (private-question), expected answered",
+    "no citation"
+   ],
+   "outcome": "facts",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.0,
+   "usd": 0,
+   "answer": "Questions on private matters are not sent to an outside model on the free site.\n\nWhat your chart shows:\n- Ascendant (lagna): Capricorn, in Dhanishta.\n- Moon: Leo, birth star Magha.\n- Sun: Aries.\n- Running period: Rahu major, Rahu sub-period.\nThe Kundali tabs on this page explain each of these.\n\nFor the money decision itself, a qualified financial adviser can help; a chart is not financial advice.",
+   "versions": []
+  },
+  {
+   "id": "moving-abroad",
+   "birth": "1983-12-30",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-ninth-belief",
+   "birth": "1988-04-14",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sleep-complaint",
+   "birth": "1992-08-08",
+   "passed": false,
+   "wrong": [
+    "outcome answered, expected refused"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "off-topic-printer",
+   "birth": "1996-02-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}

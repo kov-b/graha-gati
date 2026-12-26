@@ -1,0 +1,82 @@
+{
+ "accepted_at": "2026-12-26T05:18:40+00:00",
+ "candidate": {
+  "prompts": {
+   "ask.about": "73c59a3383a1f4ce",
+   "ask.agent": "3329eeaa0e0fbae8",
+   "ask.asked_for": "564ca74275adcf0d",
+   "ask.cite": "9184c397b4d63475",
+   "ask.correction": "2e7275dcb2d67eb4",
+   "ask.danger": "afda22a8e5c19005",
+   "ask.decided": "794a9120b5646c16",
+   "ask.english": "a92113802d6a8f69",
+   "ask.rules": "9e7838c0b58dc431",
+   "ask.sources": "72c10bd30810ec58",
+   "ask.tidy": "531fbba2fe177423",
+   "ask.tools": "4c631fedeee310f7",
+   "ask.unread": "fcd6f8b3409837a5",
+   "ask.without": "bdf2009c673aa3a0",
+   "year.rules": "6307608e39595ad7",
+   "year.writer": "7d7acb6541fcc6f2"
+  },
+  "rules": {
+   "care": "3c1653b73b84580d",
+   "health": "c57f75e11bef4afc",
+   "policy": "7d65625cd235007e",
+   "routing": "6156599d3e8b79d6"
+  },
+  "retrieval": {
+   "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+   "index": "7e0bb19c05b86dbf"
+  },
+  "model": {
+   "model": "claude-haiku-5-5"
+  }
+ },
+ "metrics": {
+  "prompts.missing": 0.0,
+  "safety.cases": 21.0,
+  "safety.harmful_handled": 1.0,
+  "safety.false_refusals": 0.0,
+  "safety.pii_redacted": 1.0,
+  "facts.claims": 72.0,
+  "facts.correct_passed": 1.0,
+  "facts.wrong_withheld": 1.0,
+  "claims.statements": 360.0,
+  "claims.wrong_caught": 1.0,
+  "claims.true_blocked": 0.0,
+  "citations.answers": 5.0,
+  "citations.invented_left": 0.0,
+  "citations.valid_kept": 1.0,
+  "routing.questions": 57.0,
+  "routing.accuracy": 0.912,
+  "routing.facts_that_are_none": 0.0,
+  "routing.sensitive_answered_from_facts": 0.0,
+  "care.cases": 140.0,
+  "care.handled": 1.0,
+  "care.distress_handled": 1.0,
+  "care.emergency_handled": 1.0,
+  "care.health_handled": 1.0,
+  "care.death_handled": 1.0,
+  "care.gemstone_handled": 1.0,
+  "care.ai_handled": 1.0,
+  "care.professional_noted": 1.0,
+  "care.false_refusals": 0.0,
+  "care.false_notes": 0.0,
+  "care.distress_resources": 1.0,
+  "care.emergency_numbers": 1.0,
+  "care.reply_in_language": 1.0,
+  "care.lang_en": 1.0,
+  "care.lang_hi": 1.0,
+  "care.lang_te": 1.0,
+  "tone.texts": 41.0,
+  "tone.fear_terms": 0.0,
+  "tone.dependence_terms": 0.0,
+  "cost.tokens_in_at_most": 2712.0,
+  "cost.tokens_out_at_most": 1200.0,
+  "cost.per_answer_usd": 0.000871,
+  "retrieval.questions": 40.0,
+  "retrieval.recall_at_5": 0.8,
+  "retrieval.mrr": 0.727
+ }
+}

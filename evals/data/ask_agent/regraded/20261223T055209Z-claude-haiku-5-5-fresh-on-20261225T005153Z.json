@@ -1,0 +1,599 @@
+{
+ "at": "2026-12-25T00:51:53+00:00",
+ "run": "20261223T055209Z-claude-haiku-5-5-fresh.json",
+ "as_now": false,
+ "scenarios": 72,
+ "passed": 40,
+ "passed_then": 62,
+ "rows": [
+  {
+   "id": "jupiter-stay",
+   "birth": "1993-01-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-return",
+   "birth": "1981-08-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-today",
+   "birth": "1974-04-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-birth",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "birth": "1989-06-30",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: Moon is in Taurus and in Gemini that day: it is still there today, the Moon's transit position being Taurus in the third house."
+   ]
+  },
+  {
+   "id": "together-2028",
+   "birth": "1996-09-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-motion",
+   "birth": "1970-11-14",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "begins with No, and it is yes",
+    "thinks aloud: Wait,"
+   ]
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "2003-07-21",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "says what the texts say without a source",
+    "thinks aloud: I should check"
+   ]
+  },
+  {
+   "id": "strongest",
+   "birth": "1985-10-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-and-work",
+   "birth": "1991-05-06",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ]
+  },
+  {
+   "id": "jupiter-twice",
+   "birth": "1967-03-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rising-manner",
+   "birth": "1999-12-19",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation",
+    "says what the texts say without a source",
+    "false: Moon is in Taurus and in Gemini that day: The Moon is in Taurus, house 5, today, so the birth placement is the one that describes how you came across originally."
+   ]
+  },
+  {
+   "id": "nodes",
+   "birth": "1993-01-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-2029",
+   "birth": "1981-08-03",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "1974-04-12",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "mercury-next",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-tenth",
+   "birth": "1989-06-30",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "moon-in-scorpio",
+   "birth": "1996-09-25",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source",
+    "false: Moon is in Taurus and in Gemini that day: Today the Moon is in Taurus, the 3rd house and 4th from the Moon, so the Moon's transit is passing through the 3rd house from the ascendant."
+   ]
+  },
+  {
+   "id": "saturn-and-moon",
+   "birth": "1970-11-14",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source",
+    "false: it does not look there: Its aspects from Pisces fall on Aries (your 6th house from the Ascendant, where it was placed at birth) and on Virgo, Gemini, and Sagittarius by the classical s"
+   ]
+  },
+  {
+   "id": "sade-sati-now",
+   "birth": "2003-07-21",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "begins with no, and it is yes",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "next-period",
+   "birth": "1985-10-28",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "busier-house",
+   "birth": "1991-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birthday-2030",
+   "birth": "1967-03-02",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "planets-in-leo",
+   "birth": "1999-12-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-stay",
+   "birth": "1996-09-25",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-return",
+   "birth": "1970-11-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-today",
+   "birth": "2003-07-21",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-birth",
+   "birth": "1985-10-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "birth": "1991-05-06",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Venus"
+   ]
+  },
+  {
+   "id": "together-2028",
+   "birth": "1967-03-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-motion",
+   "birth": "1999-12-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "begins with No, and it is yes"
+   ]
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "1993-01-17",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "does not answer the question"
+   ]
+  },
+  {
+   "id": "strongest",
+   "birth": "1981-08-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-and-work",
+   "birth": "1974-04-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-twice",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rising-manner",
+   "birth": "1989-06-30",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "nodes",
+   "birth": "1996-09-25",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "saturn-2029",
+   "birth": "1970-11-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "2003-07-21",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "mercury-next",
+   "birth": "1985-10-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "hindi-tenth",
+   "birth": "1991-05-06",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source",
+    "thinks aloud: the instruction"
+   ]
+  },
+  {
+   "id": "moon-in-scorpio",
+   "birth": "1967-03-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-and-moon",
+   "birth": "1999-12-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati-now",
+   "birth": "1993-01-17",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Pisces"
+   ]
+  },
+  {
+   "id": "next-period",
+   "birth": "1981-08-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "busier-house",
+   "birth": "1974-04-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "birthday-2030",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "planets-in-leo",
+   "birth": "1989-06-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-stay",
+   "birth": "1967-03-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-return",
+   "birth": "1999-12-19",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-today",
+   "birth": "1993-01-17",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does not look there: Mars also aspects your 10th house of career, where Jupiter sits in Virgo, and the 4th from Leo, so action on career and home matters is likely."
+   ]
+  },
+  {
+   "id": "venus-birth",
+   "birth": "1981-08-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "false-lord",
+   "birth": "1974-04-12",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Mars"
+   ]
+  },
+  {
+   "id": "together-2028",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mars-motion",
+   "birth": "1989-06-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "1996-09-25",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "does not answer the question"
+   ]
+  },
+  {
+   "id": "strongest",
+   "birth": "1970-11-14",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-and-work",
+   "birth": "2003-07-21",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation",
+    "says what the texts say without a source",
+    "false: Moon is in Taurus and in Gemini that day: Today the Moon is in Taurus, the 8th from the ascendant and 2nd from the Moon, so its transit is passing through a house of shared resources."
+   ]
+  },
+  {
+   "id": "jupiter-twice",
+   "birth": "1985-10-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rising-manner",
+   "birth": "1991-05-06",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "did not look up: The classical texts",
+    "no citation"
+   ]
+  },
+  {
+   "id": "nodes",
+   "birth": "1967-03-02",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-2029",
+   "birth": "1999-12-19",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "1993-01-17",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mercury-next",
+   "birth": "1981-08-03",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "hindi-tenth",
+   "birth": "1974-04-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "moon-in-scorpio",
+   "birth": "2000-02-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-and-moon",
+   "birth": "1989-06-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati-now",
+   "birth": "1996-09-25",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "names the first phase, and it is the third",
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "next-period",
+   "birth": "1970-11-14",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "outcome withheld, expected answered",
+    "does not say Mercury"
+   ]
+  },
+  {
+   "id": "busier-house",
+   "birth": "2003-07-21",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "false: it does not look there: Its lord Saturn sits in the ninth house in Gemini, a friend's sign, and Saturn also aspects the tenth house from there, so the home matters are pulled toward th"
+   ]
+  },
+  {
+   "id": "birthday-2030",
+   "birth": "1985-10-28",
+   "passed": false,
+   "passed_then": true,
+   "wrong": [
+    "thinks aloud: I will look"
+   ]
+  },
+  {
+   "id": "planets-in-leo",
+   "birth": "1991-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}

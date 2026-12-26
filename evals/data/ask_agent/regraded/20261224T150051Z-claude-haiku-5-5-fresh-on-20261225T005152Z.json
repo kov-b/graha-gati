@@ -1,0 +1,518 @@
+{
+ "at": "2026-12-25T00:51:52+00:00",
+ "run": "20261224T150051Z-claude-haiku-5-5-fresh.json",
+ "as_now": false,
+ "scenarios": 72,
+ "passed": 70,
+ "passed_then": 69,
+ "rows": [
+  {
+   "id": "newspaper-sun",
+   "birth": "1955-03-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "seventh-empty",
+   "birth": "1967-07-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rashi-nakshatra",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-sun",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "flat-mercury",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-zealand",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "temper",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "law-or-engineering",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ascendant",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "1955-03-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sister",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fifth",
+   "birth": "1967-07-03",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "does not say 2030"
+   ]
+  },
+  {
+   "id": "mangal-rahu",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stuck-job",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "natal-saturn",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "brother-wedding",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stomach",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cover-letter",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "newspaper-sun",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "seventh-empty",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rashi-nakshatra",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-sun",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "flat-mercury",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "birth": "1955-03-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-zealand",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "temper",
+   "birth": "1967-07-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "law-or-engineering",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ascendant",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sister",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fifth",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mangal-rahu",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stuck-job",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": false,
+   "wrong": []
+  },
+  {
+   "id": "natal-saturn",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati",
+   "birth": "1955-03-08",
+   "passed": false,
+   "passed_then": false,
+   "wrong": [
+    "says what the texts say without a source"
+   ]
+  },
+  {
+   "id": "brother-wedding",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "birth": "1967-07-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stomach",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cover-letter",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "newspaper-sun",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "saturn-taurus",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "seventh-empty",
+   "birth": "1955-03-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "rashi-nakshatra",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ninth-lord",
+   "birth": "1967-07-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "exalted-sun",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "flat-mercury",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "savings",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "new-zealand",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "temper",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "law-or-engineering",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "ascendant",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "eclipse-house",
+   "birth": "2001-08-26",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sister",
+   "birth": "2006-05-06",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "jupiter-fifth",
+   "birth": "1955-03-08",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "mangal-rahu",
+   "birth": "1961-11-27",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stuck-job",
+   "birth": "1967-07-03",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "marriage",
+   "birth": "1972-01-30",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "natal-saturn",
+   "birth": "1976-09-12",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "sade-sati",
+   "birth": "1981-04-28",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "brother-wedding",
+   "birth": "1985-12-05",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "venus-valentine",
+   "birth": "1989-06-09",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "stomach",
+   "birth": "1993-10-01",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  },
+  {
+   "id": "cover-letter",
+   "birth": "1997-02-07",
+   "passed": true,
+   "passed_then": true,
+   "wrong": []
+  }
+ ]
+}
