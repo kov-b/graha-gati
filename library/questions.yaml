@@ -1,0 +1,43 @@
+# Does the search find the right entry? Questions as a person might ask them, each with the glossary entries that answer it.
+# Written by Claude on 2026-10-16. `make gate` measures recall@5 and MRR on them.
+questions:
+  - {q: "Why do Indian charts put my planets one sign behind Western ones?", relevant: [ayanamsa]}
+  - {q: "What is the precession offset and which value does the app use by default?", relevant: [ayanamsa]}
+  - {q: "Which nine planets are used and why are Rahu and Ketu counted?", relevant: [graha]}
+  - {q: "How many lunar mansions are there and how big is each quarter?", relevant: [nakshatra]}
+  - {q: "What does it mean when a planet is exalted or debilitated?", relevant: [dignity]}
+  - {q: "My Mercury is too close to the Sun, is it burnt?", relevant: [asta, moudhyam]}
+  - {q: "What is it called when a planet is in the same sign in D1 and D9?", relevant: [vargottama]}
+  - {q: "Is the junction between water and fire signs dangerous?", relevant: [gandanta]}
+  - {q: "Two planets are within a degree of each other, who wins?", relevant: [yuddha]}
+  - {q: "Which houses does Mars look at besides the seventh?", relevant: [drishti]}
+  - {q: "How is the lunar day counted from the Sun and Moon?", relevant: [tithi]}
+  - {q: "Why does the panchang weekday change at sunrise instead of midnight?", relevant: [vara]}
+  - {q: "When is the inauspicious part of the day I should avoid starting things?", relevant: [rahukalam]}
+  - {q: "What is the best time around noon for important work?", relevant: [abhijit]}
+  - {q: "How hard are Saturn and Jupiter pressing on my chart right now?", relevant: [power]}
+  - {q: "How does the app decide whether a day is good for me?", relevant: [goodday]}
+  - {q: "Which planet rules each hour of the day?", relevant: [hora]}
+  - {q: "What is the rising sign and why does birth time matter so much?", relevant: [lagna]}
+  - {q: "Is today's Moon star favourable from my birth star?", relevant: [tarabala]}
+  - {q: "Is my seven and a half year Saturn period starting?", relevant: [sadesati]}
+  - {q: "Which major planetary period am I running and how long does each last?", relevant: [dasha, lords]}
+  - {q: "How do the bindu point totals per sign work?", relevant: [ashtakavarga, pinda]}
+  - {q: "How are transits judged counting from the natal Moon?", relevant: [gochara, houses]}
+  - {q: "What are the navamsa and other divisional charts?", relevant: [varga]}
+  - {q: "Will the coming eclipse be visible from my city?", relevant: [grahana]}
+  - {q: "How do I read the annual solar return chart?", relevant: [varshaphal, tithipravesha]}
+  - {q: "What is the 36-year cycle of eight periods?", relevant: [yogini]}
+  - {q: "How are the sign-based Jaimini periods counted?", relevant: [chara, argala]}
+  - {q: "What is the difference between rashi houses and cusp-based houses?", relevant: [bhava]}
+  - {q: "How strong are my planets in shashtiamsas and rupas?", relevant: [shadbala]}
+  - {q: "Which bird am I in the Tamil five-bird system?", relevant: [pakshi]}
+  - {q: "Do I have Mangal dosha or Kaal Sarpa?", relevant: [dosha]}
+  - {q: "How compatible are our two charts for marriage?", relevant: [matching]}
+  - {q: "What are sub lords in the Krishnamurti system?", relevant: [kp]}
+  - {q: "Can my birth time be corrected if it is not exact?", relevant: [rectification]}
+  - {q: "Which gemstone suits a weak Sun?", relevant: [remedies]}
+  - {q: "Can a chart be cast for the moment I ask a question?", relevant: [prashna, skychart]}
+  - {q: "Which planets are good or bad for my ascendant?", relevant: [yogakaraka]}
+  - {q: "What does the Ask box send to the model?", relevant: [ask]}
+  - {q: "When does Jupiter next change sign for me?", relevant: [ahead]}

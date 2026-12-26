@@ -1,0 +1,584 @@
+"""What an answer states of the sky and the chart, read out and checked against the engine (ADR 0130).
+
+The example chart: Leo rising, the Moon in Taurus; Saturn in Sagittarius (house 5, retrograde), Mars in Aries (9), Venus in
+Cancer (12), ruling houses 3 and 10. Saturn enters Aries on 2 June 2027 at 23:58 UTC."""
+
+from __future__ import annotations
+
+import datetime as dt
+from pathlib import Path
+
+import pytest
+
+from astroforge_api.ai import claims, positions
+from evals import checker
+
+HERE = Path(__file__).parent
+CHART = positions.parse((HERE / "fixtures" / "ask_context_positions.txt").read_text())
+
+
+@pytest.mark.parametrize(("text", "checked"), [
+    ("Saturn enters Aries on 2 June 2027, your ninth house, and stays there until 20 October 2027.", 3),
+    ("Saturn moves from Pisces into Aries on 2 June 2027.", 1),
+    ("Your tenth lord Venus sits in the twelfth house, in Cancer.", 3),
+    ("Venus, lord of your third and tenth houses, is in Cancer.", 3),
+    ("The Sun, Jupiter, Venus and Ketu are all in Cancer, your twelfth house.", 9),
+    ("Saturn, the lord of your sixth and seventh houses, is retrograde in the fifth.", 4),
+    ("Counted from the Moon, Saturn is in the eighth house.", 1),
+    ("In 2028 Saturn is in Aries.", 1),
+    ("Saturn is not retrograde on 1 March 2028.", 1),
+    ("No: on 1 March 2028 Saturn is in Aries, not Gemini.", 1),
+    ("Look at 1 March 2028. Saturn is in Aries then.", 1),
+])  # fmt: skip
+def test_true_statements_are_checked_and_pass(text, checked):
+    report = claims.examine(text, CHART, today=CHART.today)
+    assert report.wrong == [] and report.checked == checked
+
+
+@pytest.mark.parametrize(("text", "code"), [
+    ("On 1 March 2028 Saturn is in Taurus.", "Saturn-sign-dated"),
+    ("On 1 March 2028 Saturn is in Aries, your tenth house.", "Saturn-house-dated"),
+    ("On 2028-03-01, Shani travels through Simha.", "Saturn-sign-dated"),
+    ("In 2028 Saturn is in Leo.", "Saturn-sign-dated"),
+    ("Look at 1 March 2028. Saturn is in Leo then.", "Saturn-sign-dated"),
+    ("On 1 March 2028, Saturn is retrograde.", "Saturn-motion-dated"),
+    ("In August 2927 Saturn is in Aries.", "Saturn-sign-dated"),  # beyond the engine: never let through
+    ("- **Saturn**: Leo", "Saturn-sign"),
+    ("Your Saturn in the eighth house slows things.", "Saturn-house"),
+    ("Your Saturn is direct.", "Saturn-motion"),
+    ("Mars is in the tenth house from the Moon.", "Mars-house"),
+    ("Your Mars is exalted in Capricorn.", "Mars-sign"),
+    ("Your tenth lord Mars gives drive.", "Mars-lord"),
+    ("Mercury rules the tenth house.", "Mercury-lord"),
+])  # fmt: skip
+def test_wrong_statements_are_found(text, code):
+    assert code in [w.code for w in claims.examine(text, CHART, today=CHART.today).wrong]
+
+
+@pytest.mark.parametrize("text", [
+    "If Saturn were in Leo, things would differ.",
+    "The claim that Saturn will be in Gemini on 1 March 2028 is wrong.",
+    "Saturn will not be in Gemini on 1 March 2028.",
+    "Saturn is exalted in Libra.",  # the tradition, not this chart
+    "Saturn is currently in Pisces, your eighth house.",  # no date to check it by
+    "On 3 June, Saturn is in your ninth house.",  # of which year?
+    "During your Jupiter period, the tenth house matters.",
+    "The first step is patience. Saturn rewards it.",
+    "Saturn in the 5th house aspects your 7th, 11th and 2nd houses.",
+    "In May, Saturn is quiet, and Mars may march on.",
+])  # fmt: skip
+def test_what_it_cannot_place_is_left_alone(text):
+    assert claims.examine(text, CHART, today=CHART.today).wrong == []
+
+
+def test_a_wrong_statement_says_what_the_engine_has_and_its_code_never_quotes():
+    [w] = claims.examine("On 1 March 2028 Saturn is in Taurus.", CHART).wrong
+    assert str(w) == "For 1 March 2028 you gave Saturn the sign Taurus; the engine has Aries."
+    assert "Taurus" not in w.code
+    house, change = claims.examine("Saturn enters Aries on 2 June 2027, your tenth house.", CHART).wrong
+    assert str(house) == "For the birth chart you gave the 10th house the sign Aries; the engine has Taurus."
+    assert change.engine == "8th until 23:58 UTC, then 9th"  # the day of a change: both, in their order
+
+
+def test_no_house_from_the_ascendant_when_the_birth_time_is_unknown():
+    lines = CHART.text.split("\n")
+    unknown = "\n".join([lines[0], "BIRTH TIME UNKNOWN: the ascendant is NOT reliable.", *lines[1:]])
+    report = claims.examine("On 1 March 2028 Saturn is in Aries, your tenth house.", positions.parse(unknown))
+    assert report.wrong == [] and report.checked == 1
+
+
+@pytest.mark.parametrize("split", ["dev", "test"])
+def test_the_measured_level_holds(split):
+    """evals/checker.py: the level the page quotes. "Saturn is in your eighth house" is let through: with no
+    date and no "natal" it may be about today, and today it is true (ADR 0132)."""
+    result = checker.measure(split, 20)
+    assert result["caught_share"] >= 0.98 and result["blocked_share"] <= 0.01, result["examples_missed"]
+
+
+# ---------- what a statement is about when it does not say (ADR 0132): today is 30 October 2026, Saturn in Pisces (8) ----------
+@pytest.mark.parametrize("text", [
+    "Saturn is in Pisces, in your 8th house and the 11th from the Moon, and it is retrograde.",  # today
+    "At present Jupiter is in Cancer, your 12th house. Saturn, in Pisces, is in the 8th house.",
+    "Saturn enters Aries on 2 June 2027. In Aries, Saturn is in your 9th house.",  # the day just named
+    "On 1 March 2028 Saturn is in Aries. Counted from the Moon, Saturn is in the 12th house.",
+    "Your natal Saturn in Sagittarius, your fifth house, matters more after 3 June 2027.",  # the birth, in a dated sentence
+])  # fmt: skip
+def test_a_statement_with_no_date_may_be_about_today_or_the_day_just_named(text):
+    report = claims.examine(text, CHART, today=CHART.today)
+    assert report.wrong == [] and report.checked
+
+
+@pytest.mark.parametrize("text", [
+    "Phaladeepika says that Saturn in the 3rd, 6th or 11th from the Moon gives gains.",
+    "The texts read Saturn in the 10th house as slow, steady work.",
+    "Brihat Jataka describes Venus in the 7th house as fond of company.",
+    "Traditionally Saturn in Aries is weak.",
+    "Jupiter in the 2nd, 5th or 9th house is welcome.",
+])  # fmt: skip
+def test_a_rule_the_texts_give_for_everybody_is_not_about_this_chart(text):
+    assert claims.examine(text, CHART, today=CHART.today).wrong == []
+
+
+@pytest.mark.parametrize(("text", "code"), [
+    ("Saturn is in Leo.", "Saturn-sign"),  # neither at birth nor today
+    ("On 1 March 2028 Saturn is in Aries. Saturn is in your 10th house.", "Saturn-house"),  # nor on the day just named
+    ("Your Saturn is in Pisces.", "Saturn-sign"),  # today's sign, said of the birth
+    ("In your chart Saturn sits in the 8th house.", "Saturn-house"),
+    ("Saturn is currently in Leo.", "Saturn-sign-dated"),
+    ("Your Saturn in the 10th house is what the texts call a worker's place.", "Saturn-house"),
+    ("Venus is in the 9th house, which the texts link to fortune.", "Venus-house"),
+])  # fmt: skip
+def test_what_fits_no_moment_it_could_mean_is_still_wrong(text, code):
+    assert code in [w.code for w in claims.examine(text, CHART, today=CHART.today).wrong]
+
+
+def test_the_correction_gives_every_moment_the_statement_could_mean():
+    (wrong,) = claims.examine("Saturn is in Leo.", CHART, today=CHART.today).wrong
+    assert str(wrong) == (
+        "With no date you gave Saturn the sign Leo; the engine has Sagittarius at birth and Pisces today."
+    )
+    assert claims.examine("Saturn is in Leo.", CHART).wrong[0].engine == "Sagittarius"  # no day known: the birth alone
+
+
+@pytest.mark.parametrize(("text", "checked", "wrong"), [
+    ("On 1 March 2028 Saturn is in the 9th house from the ascendant and the 12th from the Moon.", 2, []),
+    ("On 1 March 2028 Saturn is in the 12th from the Moon and the 9th from the ascendant.", 2, []),
+    ("On 1 March 2028 Saturn is in your 9th house (from the ascendant), and the 12th house from the Moon.", 2, []),
+    ("On 1 March 2028 Saturn is in the 12th house from the ascendant and the 9th from the Moon.", 2, ["9th", "12th"]),
+    ("On 1 March 2028 Saturn is in the 9th house and the 11th from the Moon.", 2, ["12th"]),
+    ("Counted from the Moon, Saturn is in the 12th house on 1 March 2028.", 1, []),
+])  # fmt: skip
+def test_a_house_is_counted_from_what_is_said_next_to_it(text, checked, wrong):
+    report = claims.examine(text, CHART, today=CHART.today)
+    assert (report.checked, sorted(w.engine for w in report.wrong)) == (checked, sorted(wrong))
+
+
+# ---------- the ways Claude really writes (its first two runs, ADR 0132) ----------
+@pytest.mark.parametrize("text", [
+    "On 1 March 2028 Saturn is in Aries, your 9th house counted from the ascendant (Leo) and the 12th from your Moon in Taurus.",
+    "The Aries ingress is 23 February 2028, so Saturn has just re-entered Aries after its retrograde move back out of Pisces.",
+    "The tenth house is only reached when Saturn is in Taurus.",
+    "Saturn's passage through the tenth house brings work but also loss, per Varaha Mihira [c:efcf2c9ed06385b28552d39c].",
+    "The stanza is more favorable for Venus in Leo, which this chart does not have.",
+    "Counted from the Moon (Taurus), the 7th from the Moon is Scorpio, ruled by Mars, which sits in house 9.",
+    "The glossary counts Saturn's transit through the 12th, 1st and 2nd from the Moon as one stretch, here from 2 June 2027.",
+    "Saturn stands in the 5th and enters your 9th house on 2 June 2027.",
+    "Your work rests on the 10th house, Taurus, and on its lord Venus, who sits in the 12th.",
+    # its third run
+    "The 8th house is Pisces, ruled by Jupiter, and Venus, your 3rd and 10th lord, sits in Cancer in the 12th.",
+    "Your 1st house is Leo, ruled by the Sun, with Mars in the 9th.",
+    "The Sun and Venus share the twelfth house with Ketu, and Mars in Aries in the ninth aspects all of them.",
+    "Your tenth house is Taurus and its lord Venus sits in house 12, with no planets in the seventh.",
+    "Venus sits in your 12th house, so career is carried through retreat rather than through the 10th house itself.",
+    "The Moon, your 4th house significator, is in Taurus.",
+    "On 6 February 2027 the eclipse falls in your 6th house, whose lord Saturn sits in Sagittarius, your 5th house.",
+    "The Moon is your 12th-house lord, placed in the 10th, and counted from the Moon, Saturn sits in the 8th.",
+    "On 1 March 2028 Saturn's rashi drishti from there reaches the 3rd and 10th signs.",
+    # its fourth run
+    "That is the first change after today, and it moves Saturn into your 9th house.",
+    "No, that is not right for 1 March 2028. On the engine's figures Saturn is in Aries on that date, in house 9.",
+    "Because Saturn is retrograde, it may step back into Pisces before it settles into Aries.",
+    "On 3 June 2027 it is in house 9 from the ascendant and Saturn is in the 12th from your Moon Taurus.",
+    "Your Moon, in Taurus, is steady, and Mercury is in Gemini on 1 July 2027.",
+    "Rahu sits in your 6th house, aspecting the Sun in Cancer, so the matters of your 12th house are touched.",
+    "Mars's passes through Cancer and Leo are the dated events.",
+])  # fmt: skip
+def test_what_claude_wrote_and_was_right_about_passes(text):
+    assert claims.examine(text, CHART, today=CHART.today).wrong == []
+
+
+@pytest.mark.parametrize(("text", "code"), [
+    ("Counted from the Moon, the Sun, Jupiter, Venus and Ketu fall in the twelfth at birth.", "Sun-house"),
+    ("Jupiter is the 5th and 9th lord here.", "Jupiter-lord"),
+    ("Your 7th house is Aquarius, which is empty, and its lord Moon sits in the 10th.", "Moon-lord"),
+    ("Saturn sits in the 7th, so work comes slowly.", "Saturn-house"),
+    ("Your 4th house is Cancer.", "the 4th house-sign"),
+    ("Mars enters Libra, your 4th house, on 24 August 2027.", "the 4th house-sign"),
+    ("The 7th from the Moon is Leo.", "the 7th house from the Moon-sign"),
+    ("Your ascendant is Virgo.", "the 1st house-sign"),
+    ("Counted from the Moon, the 10th house is Gemini.", "the 10th house from the Moon-sign"),
+    ("Mars, your 4th and 12th lord, sits in Aries.", "Mars-lord"),
+    ("Saturn sits in the 5th in Sagittarius today.", "Saturn-sign-dated"),
+    ("On 1 March 2028 Saturn is in Aries. On that date Saturn is in your 10th house.", "Saturn-house-dated"),
+    ("Saturn is in Sagittarius (house 5) and retrograde today.", "Saturn-sign-dated"),
+    ("The Sun, Jupiter, and Venus are in Aries.", "Jupiter-sign"),  # a list is still a list
+])  # fmt: skip
+def test_what_claude_wrote_and_was_wrong_about_is_found(text, code):
+    assert code in [w.code for w in claims.examine(text, CHART, today=CHART.today).wrong]
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("You are in the Jupiter major period, with Mercury as the sub-period now.", []),
+    ("The running Jupiter major period with Mercury and Rahu sub-periods gives the year its frame.", []),
+    ("Your current major period is Jupiter.", []),
+    ("You are now in a Saturn major period.", ["You wrote that Saturn rules the major period running now; it is Jupiter."]),
+    ("The Venus sub-period running this year favours art.", ["You wrote that Venus rules the sub period running now; it is Mercury."]),
+    ("Your current main period is Moon.", ["You wrote that Moon rules the major period running now; it is Jupiter."]),
+    ("The Saturn major period follows after the one running now.", []),  # what comes later is left alone
+    # "then" and what follows do not change what is running (ADR 0142)
+    ("The Jupiter sub-period running now, with Rahu and then Moon inside it, puts the theme in play.", ["You wrote that Jupiter rules the sub period running now; it is Mercury."]),
+    ("The Mercury sub-period running now ends in autumn, and then Ketu follows.", []),
+    ("After your current Mercury sub-period the Ketu sub-period begins.", []),
+    ("A Moon major period is said to bring travel.", []),  # and so is what is said of a period in general
+])  # fmt: skip
+def test_the_period_running_now_is_checked_too(says, wrong):
+    """ADR 0134: the year ahead is asked to name it, so the engine has to check it."""
+    summary = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()
+    assert [str(w) for w in claims.periods(says, summary).wrong] == wrong
+    assert claims.periods(says, "a summary without periods").checked == 0
+
+
+def test_a_period_that_is_currently_running_does_not_put_a_planet_there_today():
+    """Claude really wrote this, and it was withheld: Saturn is in the ninth on the date asked about, not today."""
+    text = (
+        "Saturn on 1 March 2028 is in Aries, which is your 9th house. Timing: Saturn's passage through your ninth house falls "
+        "within the Vimshottari window the chart is currently running."
+    )
+    assert claims.examine(text, CHART, "Lahiri", CHART.today).wrong == []
+
+
+@pytest.mark.parametrize("says", [
+    "Today Jupiter is in Cancer, house 12 (3 from the Moon), and Saturn is in Pisces, house 8 (11 from the Moon).",
+    "At your birth Venus was in Cancer, house 12, three from the Moon.",
+    "Today the Moon is in Gemini, house 11 and 2 from the Moon, and Mars is in Cancer, house 12 and 3 from the Moon.",
+    "Jupiter is the lord of your fifth house (Sagittarius) and your eighth house (Pisces), and he sits in your twelfth house at Cancer.",
+    "Mercury at birth is in the fourth from the Moon, and the second house from the Moon falls in Gemini.",
+    "Jupiter is exalted there, three signs from the Moon at birth, and it is the lord of your fifth and eighth houses, so it sits well.",
+    "Your period is currently Jupiter major, and Mercury is the lord of your second and eleventh houses, in house 1.",
+    "Under the running Jupiter major and Rahu sub-sub, the 4th house activity is coloured by Mars.",
+    "Mars, which aspects your Sun and Jupiter in the 12th house, sits in your 9th house.",
+    "Jupiter, exalted in Cancer and placed in the same twelfth house as Venus, is the lord of your fifth and eighth houses.",
+    "Saturn now sits in the 8th house, Pisces, so its move into Aries will bring it back into the 9th house.",
+    "On 6 February 2027 Mars and the annular eclipse in Capricorn touch the 6th house.",
+    "Jupiter is exalted at Cancer, but it stands in Pushya under Saturn, and it is in your twelfth house, 3rd from the Moon.",
+    "Rahu is in the sixth house in Shravana, ruled by the Moon, at birth.",
+    "Since the Ascendant is Leo, the twelfth from the Ascendant is Cancer.",
+    "Counted from the Moon, which is Taurus, the fourth house falls in Leo.",
+    "Counted from the Moon in Taurus, the 7th house is Scorpio, with its lord Mars.",
+    "Today Mars is in Cancer, and the theme is tied to Mars in its birth placement in the ninth house.",
+    "Saturn is currently in Pisces, your 8th house, so the move into Aries is a single step.",
+    "The rule that Saturn in the 8th from the Moon brings wealth is a reading that applies to the October 2027 return [c:646801f5c1adb90b82f78673].",
+    "That is a change from today, when Mars is direct in Cancer in the 12th house.",
+    "Saturn is in Pisces, the 8th house, and Jupiter sits in Cancer, the same sign as the natal Venus.",
+    "Classical texts treat Saturn in the 8th as a house of testing, but it is a minor shift in the chart's emphasis.",
+    "Mars is the lord of the 9th house and sits in its own sign Aries in the 9th, and today it is in the 12th house.",
+    "At birth Venus in Cancer, house 12 and third from the Moon, is the tenth lord placed in losses.",
+])  # fmt: skip
+def test_sentences_claude_wrote_that_were_true_and_were_held_back(says):
+    """The sixth run on Claude (ADR 0135)."""
+    assert [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong] == []
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Today Jupiter is in Cancer, house 12 (6 from the Moon).", 1),
+    ("At your birth Venus was in Cancer, house 12, five from the Moon.", 1),
+    ("Jupiter is the lord of your fifth house (Leo) and your eighth house (Pisces).", 1),
+    ("At birth the second house from the Moon falls in Leo.", 1),
+    ("Jupiter stands in Pushya under Saturn, and it is in your eleventh house.", 1),
+    ("Saturn is in Aries, the 9th house, and Jupiter sits in Cancer, the same sign as the natal Venus.", 1),
+    ("Counted from the Moon, which is Taurus, the fourth house falls in Virgo.", 1),
+    ("Counted from the Moon in Taurus, the 7th house is Scorpio, with its lord Venus.", 1),
+    ("Mars sits in Aries in the 9th, and today Mars is in the 11th house.", 1),
+    ("Jupiter sits in Cancer, the same sign as the natal Mars in Leo.", 1),
+])  # fmt: skip
+def test_and_the_same_sentences_with_a_mistake_in_them(says, wrong):
+    assert len(claims.examine(says, CHART, "Lahiri", CHART.today).wrong) >= wrong
+
+
+# ---------- the blind spot: whole sentences the check read nothing in, and its number left out (ADR 0136) ----------
+@pytest.mark.parametrize(("says", "code"), [
+    # Claude's own mistakes, let through by the live check until then
+    ("Jupiter rules your 5th, 8th and 12th.", "Jupiter-lord"),
+    ("Jupiter is also in the 12th from the Moon at birth, so the transit is reflected through the Moon as well.", "Jupiter-house"),
+    ("The 7th house in this chart is Sagittarius, a neutral sign, and it is empty.", "the 7th house-sign"),
+    ("Jupiter is in Cancer today, which is the 3rd from your Moon in Gemini.", "the Moon-sign"),
+    ("Saturn does not change sign between these two dates. On 1 January 2027 it is in Pisces, house 8 from the ascendant and "
+     "house 8 from your Moon.", "Saturn-house-dated"),
+    ("Rahu is in Aquarius today. It stays there until 5 December 2026, when it moves into Sagittarius.", "Rahu-sign-dated"),
+    ("Saturn's transit through the 9th from your natal Moon is the frame that matters.", "Saturn-house"),
+    # and a mistake planted in others
+    ("Saturn, your 6th and 7th lord, sits in Virgo in your 5th house at birth.", "Saturn-sign"),
+    ("Your 10th house of career is Leo, ruled by Venus.", "the 10th house-sign"),
+    ("Your 4th house of home is Scorpio, ruled by Jupiter.", "Jupiter-lord"),
+    ("Your 12th house holds Jupiter, the Sun and Saturn.", "Saturn-house"),
+    ("Your Moon is exalted in Leo, which many readers take as steadying during a Saturn transit.", "Moon-dignity"),
+    ("Mars turns retrograde in Leo on 10 January 2027, then enters Libra on 9 March.", "Mars-sign-dated"),
+    ("Saturn enters Gemini on 3 June 2027, so progress may come in stages.", "Saturn-sign-dated"),
+    ("The annular eclipse of 6 February 2027 falls in your 9th house.", "Sun-house-dated"),
+    ("Venus, the natural significator of partnership, sits in your 7th house at birth.", "Venus-house"),
+    ("Saturn, which aspects your Sun and Mercury, sits in your 10th house at birth.", "Saturn-house"),
+    ("Mercury turns direct after 20 February. Your Mercury is in Virgo.", "Mercury-sign"),
+])  # fmt: skip
+def test_whole_kinds_of_sentences_are_read_now(says, code):
+    assert code in [w.code for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong]
+
+
+@pytest.mark.parametrize("says", [
+    "Saturn, your 6th and 7th lord, sits in Sagittarius in your 5th house at birth.",
+    "Your 10th house of career is Taurus, ruled by Venus, and it holds the Moon.",
+    "The 11th house of Leo, which is Gemini and is ruled by Mercury in your chart, is the house of income.",
+    "Your 12th house of Cancer holds Jupiter, the Sun, Venus and Ketu, with Mars aspecting them from your 9th.",
+    "Mars turns retrograde in Leo on 10 January 2027, then enters Cancer on 9 March, turns direct on 1 April, and returns to Leo on 26 April.",
+    "On 14 February 2027 Venus will be in Sagittarius, retrograde no longer: it is direct that day.",
+    "Saturn moves into your 9th house counted from the ascendant (Aries is your 9th sign) and into your 12th from the Moon.",
+    "Read from the Moon, the chart is Taurus rising.",
+    "Mercury, as the lord of your first house's occupant, is the planet that will colour the coming months.",
+    "Jupiter is your 5th and 8th lord and at birth it sat in Cancer in your 12th house, so its move into Leo, your first house, matters.",
+    "Your tenth lord, Venus, sits in the twelfth in Cancer, in an enemy's sign and retrograde today.",
+    "The annular eclipse of 6 February 2027 falls in your 6th house.",
+    "Venus rules your 3rd and 10th houses, so a stay of Venus through Libra touches both only indirectly.",
+    "The useful window is August 2029 onward, with the current Mars and Jupiter transits in Cancer also touching your twelfth.",
+    "Venus, which sits in the 12th with the Sun, Jupiter and Ketu, will be in your 5th house on 14 February 2027.",
+    "By the Moon-count Ketu is in the 3rd house at birth.",
+    "Jupiter is the lord of your fifth and eighth houses, which in this chart are Sagittarius and Pisces.",
+    "Mars rules your 4th and 9th houses and sits in Aries in the 9th at birth, so this retrograde pass moves it through Leo.",
+    "I can check the exact date of Saturn's next entry into Gemini.",
+    "Saturn enters Aries on 2 June 2027, your 9th house, so work is lit in the first half and partnership in the second.",
+])  # fmt: skip
+def test_and_the_true_ones_among_them_pass(says):
+    assert [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong] == []
+
+
+def test_a_day_without_a_year_is_the_next_one_or_of_the_year_just_named():
+    today = CHART.today  # 30 October 2026
+    assert claims.examine("Saturn enters Aries on 2 June.", CHART, today=today).wrong == []
+    assert claims.examine("Saturn enters Aries on 3 June.", CHART, today=today).wrong
+    assert (
+        claims.examine("On 1 March 2028 Saturn is in Aries. On 5 March it is still in Aries.", CHART, today=today).wrong
+        == []
+    )
+    assert claims.examine("Saturn enters Leo on 3 June.", CHART, today=today).wrong
+    assert claims.examine("Saturn enters Leo on 3 June.", CHART).wrong == []  # today is not known: nobody can say
+
+
+def test_a_change_without_a_date_is_compared_with_the_coming_years():
+    says = "Saturn will move through your {} house."
+    assert claims.examine(says.format("9th"), CHART, today=CHART.today).wrong == []
+    assert claims.examine(says.format("2nd"), CHART, today=CHART.today).wrong
+    # Mars is in every house within that time: there is nothing to say, and it does not count as checked
+    assert claims.examine("Mars will move through your 2nd house.", CHART, today=CHART.today) == claims.Report()
+
+
+# ---------- what changes on a date, and what lasts (ADR 0139) ----------
+CHRISTMAS = dt.date(2026, 12, 24)
+
+
+@pytest.mark.parametrize("says", [
+    "Saturn stays in Pisces, your 8th house, until 2 June 2027.",
+    "Saturn enters Aries on 2 June 2027 and stays there until 20 October 2027, when it returns to Pisces.",
+    "Mars stays in Leo until 9 March 2027.",
+    "Mars turns retrograde on 10 January 2027 and stays retrograde until 1 April 2027.",
+    "Jupiter enters Cancer on 24 January 2027, turns direct there on 13 April 2027 and enters Leo on 25 June 2027.",
+    "Rahu remains in Capricorn all through 2027.",
+    "Saturn is not in Taurus until 8 August 2029.",
+    "Saturn does not enter Taurus until 8 August 2029.",
+    "Jupiter stays in Cancer, Leo and Virgo through the year.",
+    "Jupiter is in Cancer from 25 January 2027 to 25 June 2027.",
+    "Mercury turns retrograde on 9 February 2027, and turns direct on 3 March 2027.",
+    "Saturn enters Aries, your 9th house, on 2 June 2027 and goes back to Pisces, your 8th house, on 20 October 2027.",
+    "Jupiter enters Cancer (12th house) on 24 January 2027, Leo (1st house) on 25 June 2027 and Virgo (2nd house) on 26 November 2027.",
+    "Saturn's rashi drishti from Pisces reaches the 3rd and 10th signs.",
+    "Saturn enters Aries on 2 June 2027, and Mercury turns retrograde in Gemini, your 11th house, on 10 June 2027.",
+    "This year Saturn enters Pisces, your 8th house, on 20 October 2027, and Saturn turns retrograde in Aries, your 9th, on 9 August 2027.",
+])  # fmt: skip
+def test_what_changes_and_what_lasts_as_the_engine_has_it_passes(says):
+    assert [str(w) for w in claims.examine(says, CHART, today=CHRISTMAS).wrong] == []
+
+
+@pytest.mark.parametrize(("says", "engine"), [
+    # the four of the review
+    ("Retrograde motion is a change of apparent direction, so Mars stays in Leo while it turns backward.",
+     "Leo until 9 March 2027 at 18:43 UTC, then Cancer"),
+    ("Jupiter stays in Cancer and Leo through the year.",
+     "Leo until 24 January 2027 at 20:01 UTC, then Cancer until 25 June 2027 at 23:49 UTC, then Leo until 26 November 2027 at 13:15 UTC, "
+     "then Virgo"),
+    ("Saturn is in Pisces, and it stays there until 2028.",
+     "Pisces until 2 June 2027 at 23:58 UTC, then Aries until 20 October 2027 at 01:42 UTC, then Pisces"),
+    ("Mars turns direct on 1 January 2027.", "it on 1 April 2027 at 14:12 UTC"),
+    ("Saturn enters Aries on 3 June 2027.", "it on 2 June 2027 at 23:58 UTC"),
+    ("Mercury goes direct on 2 March 2027.", "it on 3 March 2027 at 12:33 UTC"),
+    ("Jupiter turns retrograde in 2027.", "it on 12 January 2028 at 08:17 UTC"),  # and on 13 December 2026: never in 2027
+    ("Saturn remains in Pisces throughout 2027.",
+     "Pisces until 2 June 2027 at 23:58 UTC, then Aries until 20 October 2027 at 01:42 UTC, then Pisces"),
+    ("Mars turns retrograde on 10 January 2027 and stays retrograde until 3 April 2027.",
+     "retrograde until 1 April 2027 at 14:12 UTC, then direct"),
+    ("Saturn is never retrograde in 2027.",
+     "direct until 9 August 2027 at 17:24 UTC, then retrograde until 24 December 2027 at 03:34 UTC, then direct"),
+])  # fmt: skip
+def test_what_changes_or_ends_otherwise_is_found(says, engine):
+    assert engine in [w.engine for w in claims.examine(says, CHART, today=CHRISTMAS).wrong]
+
+
+def test_through_the_year_is_the_year_a_reading_is_about():
+    says = "Saturn stays in Pisces through the year."
+    until_june = (dt.date(2026, 6, 1), dt.date(2027, 6, 1))
+    assert claims.examine(says, CHART, today=CHART.today, year=until_june).wrong == []
+    assert claims.examine(says, CHART, today=CHRISTMAS, year=(CHRISTMAS, dt.date(2027, 12, 24))).wrong
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("The Moon is in Rohini at birth.", False), ("The Moon is in Krittika at birth.", True),
+    ("At birth Saturn is in Purva Ashadha nakshatra.", False), ("At birth Saturn is in Mula nakshatra.", True),
+    ("On 3 February 2027 Mars is in Leo, in Magha.", False), ("On 3 February 2027 Mars is in Leo, in Purva Phalguni.", True),
+    ("Your birth star is Rohini.", False), ("Your birth star is Krittika.", True),
+    ("Venus sits in the star of Saturn, Pushya.", False),  # whose star it is, and not where Saturn is
+])  # fmt: skip
+def test_the_stars_are_checked_as_well(says, wrong):
+    """None was: a wrong birth star went through 80 times out of 80."""
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Three planets are retrograde on 20 February 2027: Mars, Mercury and Jupiter.", False),
+    ("Mars is in Leo on 20 February 2027. Three planets are retrograde on that day.", False),
+    ("Mars is in Leo on 20 February 2027. Four planets are retrograde on that day.", True),
+    ("Five planets are retrograde on 20 February 2027.", False),  # with Rahu and Ketu, which always are
+    ("Two planets are retrograde on 9 February 2027.", False), ("Three planets are retrograde on 9 February 2027.", False),  # Mercury turns
+    ("You have four planets in Cancer.", False), ("You have three planets in Cancer.", False),  # with Ketu or without
+    ("Six planets sit in your 12th house at birth.", True),
+    ("The texts name two planets in the 7th house as a mark of partnership.", False),  # nobody's chart
+])  # fmt: skip
+def test_a_count_of_planets_is_counted_again(says, wrong):
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+# ---------- the seal: how much of what is shown was checked (ADR 0139) ----------
+@pytest.mark.parametrize(("says", "counted"), [
+    ("On 20 February 2027 Mars is in Leo, your 1st house, retrograde.", (3, 3)),
+    ("Your birth star is Rohini, your ascendant is Leo and your 10th house is Taurus.", (4, 4)),
+    ("Jupiter is exalted in Cancer and is lord of your 5th and 8th houses.", (3, 3)),
+    ("Mars likes the 3rd house. The 10th house stands for work.", (0, 1)),  # nobody vouches for what Mars likes
+    ("Saturn is in the 8th house today, in Pisces, in Uttara Bhadrapada.", (3, 3)),
+    ("Varaha Mihira says that Saturn in the 8th from the Moon brings grief [c:0123456789abcdef01234567].", (0, 0)),  # about nobody
+    ("The texts speak of work and patience.", (0, 0)),
+    ("Three planets are retrograde on 20 February 2027.", (1, 1)),
+])  # fmt: skip
+def test_the_seal_counts_what_a_wrong_word_in_its_place_would_have_shown(says, counted):
+    assert claims.coverage(says, CHART, today=CHART.today) == counted
+
+
+def test_the_count_is_of_the_words_and_not_of_what_was_read_somehow():
+    """Before, the page said "12 statements checked" of a text with ten, because one word was read as two statements."""
+    says = "On 2 June 2027 Saturn enters Aries, your 9th house. It stays there until 20 October 2027."
+    assert claims.coverage(says, CHART, today=CHART.today) == (2, 2)
+    assert claims.coverage(f"{says} {says}", CHART, today=CHART.today) == (4, 4)
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Your Taurus Moon is steady.", False), ("Your Scorpio Moon is steady.", True),
+    ("Saturn enters Aries on 2 June 2027. That is your 9th house.", False),
+    ("Saturn enters Aries on 2 June 2027. From your ascendant that is the 8th house.", True),
+    ("On 1 June 2030 Saturn is in Taurus, the same sign as your natal Moon, in Krittika, direct.", False),
+    ("On 1 June 2030 Saturn is in Taurus, the same sign as your natal Moon, in Hasta, direct.", True),
+    ("On 20 February 2027 Mars is in Leo, in your 1st house, direct.", True),
+    ("On 20 February 2027 Mars is no longer retrograde.", True), ("On 20 February 2027 Mars is moving backward.", False),
+    ("Jupiter is exalted in Cancer in your 12th house and is lord of your 5th and 4th houses.", True),
+    ("Saturn enters Aries on 2 June 2027, then Pisces on 20 October 2027 and Aries again on 23 February 2028.", False),
+    ("Saturn enters Aries on 2 June 2027, then Pisces on 8 September 2027 and Aries again on 23 February 2028.", True),
+])  # fmt: skip
+def test_more_forms_in_which_a_position_is_told(says, wrong):
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+def test_an_eclipse_needs_a_date():
+    assert claims.examine("An annular eclipse in your 6th house stirs routine.", CHART, today=CHART.today).wrong == []
+
+
+# ---------- 23 December 2026: 24 new questions about 12 new births (ADR 0137) ----------
+@pytest.mark.parametrize("says", [
+    "No, the seventh house is not ruled by the Moon.",
+    "For a Leo ascendant, Jupiter rules your 5th and 8th houses, and the 10th house of career and status (Taurus) is ruled by Venus.",
+    "Jupiter rules your 5th house, and the 10th house is ruled by Venus.",
+    "The Moon rules Cancer, your 12th house, and sits in your 10th house in Taurus, which is why it is the 12th lord.",
+    "The Moon rules only Cancer, which is your 12th house, so it cannot rule the 7th.",
+    "The Moon is in your 10th house in Taurus, Rohini nakshatra, and it rules your 12th house, Cancer.",
+    "The Moon is the lord of the twelfth house, Cancer, not the seventh, since the house lords list gives 12=Moon.",
+    "Mars rules your 4th and 9th houses, Scorpio and Aries, and sits in Aries.",
+    "Venus, not Jupiter, rules your 10th house.",
+    "The rising sign is Leo, so the question turns on the Sun, its lord, and on the planets in the first house.",
+    "Mercury is next in Aquarius on 27 January 2027 (your 7th house, the sign opposite your natal Sun and Moon), and then 23 February 2027, back into Capricorn.",
+    "On 5 May 2030 its path from your 5th-house Saturn position at birth through Pisces to Taurus is a wide one.",
+    "Saturn's natal place in Sagittarius (5th house, 8th from the Moon) means Saturn has already passed through the Libra region.",
+    "Please check the dates of Saturn's next entries into Aquarius and then Capricorn against an ephemeris.",
+    "Saturn, the natal lord of your 6th and 7th, aspects your 2nd house and sits in your 5th.",
+    "Venus sits in the same house as the exalted Jupiter, in Cancer.",
+    "Your Moon sits in the 10th house, exalted, and your Mars in the 9th, in its own sign.",
+    "The 12th house holds the Sun, Jupiter (exalted), Venus and Ketu.",
+    "When Saturn reaches Taurus on 8 August 2029, it is in the same house as your exalted Moon.",
+])  # fmt: skip
+def test_right_answers_to_new_questions_that_were_sent_back(says):
+    assert [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong] == []
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("No, the twelfth house is not ruled by the Moon.", "You wrote that Moon does not rule the 12th house; it does."),
+    ("Jupiter does not rule your 5th house.", "You wrote that Jupiter does not rule the 5th house; it does."),
+    ("Jupiter is not the lord of your 8th house.", "You wrote that Jupiter does not rule the 8th house; it does."),
+    ("The Moon rules Leo, your 1st house.", "You wrote that Moon rules Leo; its ruler is Sun."),
+    ("The Moon is in Taurus, and it rules your 12th house, Leo.",
+     "For the birth chart you gave the 12th house the sign Leo; the engine has Cancer."),
+    ("Mars rules your 4th and 9th houses, Aries and Scorpio.",
+     "For the birth chart you gave the 4th house the sign Aries; the engine has Scorpio."),
+    ("Venus (with the Sun and Jupiter) sits in Leo at birth.",
+     "For the birth chart you gave Venus the sign Leo; the engine has Cancer."),
+    ("Saturn, the natal lord of your 6th and 7th, aspects your Sun and sits in your 6th.",
+     "For the birth chart you gave Saturn the house 6th; the engine has 5th."),
+    ("Venus sits in your 12th house at birth, in its own sign.",
+     "For the birth chart you called Venus in its own sign; the engine has it in Cancer, which is none of these."),
+    ("Your exalted Saturn sits in the 5th house.",
+     "For the birth chart you called Saturn exalted; the engine has it in Sagittarius, which is none of these."),
+])  # fmt: skip
+def test_and_what_is_wrong_in_the_same_forms_is_found(says, wrong):
+    assert wrong in [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong]
+
+
+# ---------- the last exam of 23 December: 59 alarms, 48 of them the check's own mistakes (ADR 0137) ----------
+@pytest.mark.parametrize("says", [
+    "Today it is Venus that is in Libra, the 3rd house from the ascendant, and its shift into Virgo moves it into the 2nd house.",
+    "Jupiter is the lord of your 5th, 8th and 12th houses? No: in this chart Jupiter rules your 5th and 8th houses.",
+    "That lookup was for 20 February 2027, so I have not checked when Mercury turns direct.",
+    "The Moon is the lord of the 12th house here, which is Cancer, and it sits exalted in Taurus in the 10th house.",
+    "Its second Virgo stay runs from 24 July 2028 to 26 December 2028, since Venus is the lord of the 3rd and 10th houses and sits in your 12th house.",
+    "Jupiter in this chart sits in the 12th house in Cancer, exalted, so its placement in Virgo on 1 August 2028 is a different sign.",
+    "As seen from the ascendant of Leo, Jupiter is in the 12th house at birth.",
+    "Jupiter is in Virgo on some dates in that window.",
+    "Libra is the sign where Saturn is exalted, so the placement here is not the exalted one.",
+    "Exaltation for Jupiter is Cancer, and the chart places Mars in its own sign.",
+    "The third and fourth lords Venus and Mars are both strong.",
+    "The eclipse falls in the ninth sign from your ascendant, Aries, and in the twelfth from your Moon.",
+    "The home-life reading here comes from the Taurus Moon and the 4th house (Scorpio, home and mother).",
+    "At birth Rahu sat in Capricorn with the Sun, retrograde and exalted.",
+    "At birth Mercury was also direct, so nothing in the natal chart makes it retrograde.",
+    "Mercury is direct, so the retrograde question does not arise.",
+    "Venus sits at birth in Cancer, in Pushya, a star ruled by Saturn.",
+    "The passage does not name Jupiter as tenth lord for any ascendant.",
+    "Jupiter's sight from Cancer falls on the 5th and 9th signs, Scorpio and Pisces.",
+    "Its aspects then fall on the 5th house (Sagittarius, where Saturn sits) and the 9th (Aries, where Mars sits).",
+    "Mars sat in your 9th house, Aries, 12th from the Moon, as lord of your 4th and 9th houses.",
+    "Saturn is the lord of both the sixth (Capricorn) and the seventh (Aquarius) houses.",
+    "Counted from Leo, the 9th house governs fortune and father.",
+    "Counted from your Moon in Taurus, which is in your 10th house at birth, Cancer is the 3rd sign.",
+    "Your natal Moon in Taurus sits in the 10th house, and the Sade Sati signs are the 12th, 1st and 2nd from it.",
+    "You are not in Sade Sati today.",
+    "Gemini is the 7th sign from Sagittarius.",
+])  # fmt: skip
+def test_right_sentences_of_the_last_exam_that_were_misread(says):
+    assert [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong] == []
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Saturn enters Aries on 3 June 2027, which is the 8th house from the ascendant and the 12th from the Moon.",
+     "For the birth chart you gave the 8th house the sign Aries; the engine has Pisces."),
+    ("Counted from your natal Moon in Taurus, Aries is the 9th sign.",
+     "For the birth chart you gave the 9th house from the Moon the sign Aries; the engine has Capricorn."),
+    ("Gemini is the 3rd sign from Sagittarius.",
+     "For the birth chart you gave the 3rd sign from Sagittarius the sign Gemini; the engine has Gemini as the 7th."),
+    ("The Sade Sati window you are in now is the first passage.",
+     "You wrote that Sade Sati runs; for today Saturn is in the 11th from the Moon."),
+    ("On 1 June 2030 you are not in Sade Sati.",
+     "You wrote that Sade Sati does not run; for 1 June 2030 Saturn is in the 1st from the Moon."),
+    ("Exaltation for Jupiter is Leo.", "You wrote that Jupiter is exalted in Leo; it is so in Cancer."),
+    ("Aries is your 8th sign.", "For the birth chart you gave the 8th house the sign Aries; the engine has Pisces."),
+])  # fmt: skip
+def test_and_the_wrong_ones_in_those_forms(says, wrong):
+    assert wrong in [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong]

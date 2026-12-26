@@ -1,0 +1,9 @@
+# The glossary alone, for a quick build of the index.
+sources:
+  - id: grahagati-glossary
+    title: Graha Gati glossary
+    author: Graha Gati
+    licence: owner
+    language: en
+    loader: glossary_json
+    path: library/glossary.json

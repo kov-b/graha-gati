@@ -1,0 +1,18 @@
+CHART: name, birth date, time and place withheld by the user. Lahiri ayanamsa, sidereal, whole-sign houses from the ascendant, mean nodes, Rahu and Ketu aspects 5th, 7th and 9th. Positions from NASA JPL's DE440 ephemeris.
+ASCENDANT: Cancer, Ashlesha. Navamsa ascendant Capricorn. Moon sign Taurus, birth star Rohini.
+PLANETS:
+ Sun: Cancer, house 1, Ashlesha (star lord Mercury), Friend's sign, direct
+ Moon: Taurus, house 11, Rohini (star lord Moon), Exalted, direct, vargottama
+ Mars: Aries, house 10, Krittika (star lord Sun), Own sign, direct
+ Mercury: Leo, house 2, Purva Phalguni (star lord Venus), Friend's sign, direct
+ Jupiter: Cancer, house 1, Pushya (star lord Saturn), Exalted, direct
+ Venus: Cancer, house 1, Pushya (star lord Saturn), Enemy's sign, direct
+ Saturn: Sagittarius, house 6, Purva Ashadha (star lord Venus), Neutral sign, RETROGRADE
+ Rahu: Capricorn, house 7, Shravana (star lord Moon), Friend's sign, RETROGRADE
+ Ketu: Cancer, house 1, Pushya (star lord Saturn), Enemy's sign, RETROGRADE
+HOUSE LORDS: 1=Moon (in house 11), 2=Sun (in house 1), 3=Mercury (in house 2), 4=Venus (in house 1), 5=Mars (in house 10), 6=Jupiter (in house 1), 7=Saturn (in house 6), 8=Saturn (in house 6), 9=Jupiter (in house 1), 10=Mars (in house 10), 11=Venus (in house 1), 12=Mercury (in house 2)
+OCCUPANTS: 1:[Sun,Jupiter,Venus,Ketu] 2:[Mercury] 3:[none] 4:[none] 5:[none] 6:[Saturn] 7:[Rahu] 8:[none] 9:[none] 10:[Mars] 11:[Moon] 12:[none]
+ASPECTS (rasi drishti): Sun->Rahu (7th sign, house 7); Mars->Sun+Jupiter+Venus+Ketu (4th sign, house 1); Jupiter->Rahu (7th sign, house 7); Venus->Rahu (7th sign, house 7); Rahu->Moon (5th sign, house 11); Rahu->Sun+Jupiter+Venus+Ketu (7th sign, house 1); Ketu->Rahu (7th sign, house 7)
+VIMSHOTTARI: running now Jupiter major / Mercury sub / Moon sub-sub (dates withheld).
+UPCOMING SUB-PERIODS: Mercury, Ketu, Venus, Sun. NEXT MAJOR PERIODS: Saturn, Mercury, Ketu (dates withheld).
+TRANSITS TODAY (14 Oct 2026): Sun Virgo H3/M5, Moon Scorpio H5/M7, Mars Cancer H1/M3, Mercury Libra H4/M6, Jupiter Cancer H1/M3, Venus Libra H4/M6 R, Saturn Pisces H9/M11 R, Rahu Aquarius H8/M10, Ketu Leo H2/M4

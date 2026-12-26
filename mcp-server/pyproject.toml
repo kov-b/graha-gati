@@ -1,0 +1,20 @@
+[project]
+name = "graha-mcp"
+version = "1.0.0"
+description = "Graha Gati's MCP server: the engine as five read-only tools, with an Agent Skill"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  "astroforge-api",
+  "mcp[skills]==2.4.0",  # the official SDK; the 2026-07-28 specification, and the Skills extension (Beta)
+]
+
+[tool.uv.sources]
+astroforge-api = { workspace = true }
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/graha_mcp"]

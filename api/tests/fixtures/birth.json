@@ -1,0 +1,12 @@
+{
+  "birth": {
+    "date": "1990-08-15",
+    "time": "05:40:00",
+    "timezone": "Asia/Kolkata",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "place_name": "Hyderabad",
+    "label": "Test chart"
+  },
+  "at": "2026-10-12T12:00:00Z"
+}

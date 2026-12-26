@@ -1,0 +1,48 @@
+CHART: Test, born 15 Aug 1990 06:30 (Asia/Kolkata) at Hyderabad. Lahiri ayanamsa, sidereal, whole-sign houses from the ascendant, mean nodes, Rahu and Ketu aspects 5th, 7th and 9th. Positions from NASA JPL's DE440 ephemeris.
+ASCENDANT: Leo 4°36'48", Magha pada 2. Navamsa ascendant Taurus. Moon sign Taurus, birth star Rohini pada 2.
+PLANETS:
+ Sun: Cancer 28°14'05", house 12, Ashlesha pada 4 (star lord Mercury), Friend's sign, five-fold Great friend, direct
+ Moon: Taurus 16°33'10", house 10, Rohini pada 2 (star lord Moon), Exalted, five-fold Friend, direct, vargottama
+ Mars: Aries 27°23'26", house 9, Krittika pada 1 (star lord Sun), Own sign, five-fold Own sign, direct
+ Mercury: Leo 25°18'57", house 1, Purva Phalguni pada 4 (star lord Venus), Friend's sign, five-fold Great friend, direct
+ Jupiter: Cancer 5°34'15", house 12, Pushya pada 1 (star lord Saturn), Exalted, five-fold Great friend, direct
+ Venus: Cancer 7°38'21", house 12, Pushya pada 2 (star lord Saturn), Enemy's sign, five-fold Neutral, direct
+ Saturn: Sagittarius 26°09'26", house 5, Purva Ashadha pada 4 (star lord Venus), Neutral sign, five-fold Enemy, RETROGRADE
+ Rahu: Capricorn 12°45'44", house 6, Shravana pada 1 (star lord Moon), Friend's sign, five-fold Not applicable, RETROGRADE
+ Ketu: Cancer 12°45'44", house 12, Pushya pada 3 (star lord Saturn), Enemy's sign, five-fold Not applicable, RETROGRADE
+HOUSE LORDS: 1=Sun (in house 12), 2=Mercury (in house 1), 3=Venus (in house 12), 4=Mars (in house 9), 5=Jupiter (in house 12), 6=Saturn (in house 5), 7=Saturn (in house 5), 8=Jupiter (in house 12), 9=Mars (in house 9), 10=Venus (in house 12), 11=Mercury (in house 1), 12=Moon (in house 10)
+OCCUPANTS: 1:[Mercury] 2:[none] 3:[none] 4:[none] 5:[Saturn] 6:[Rahu] 7:[none] 8:[none] 9:[Mars] 10:[Moon] 11:[none] 12:[Sun,Jupiter,Venus,Ketu]
+ASPECTS (rasi drishti): Sun->Rahu (7th sign, house 6); Mars->Sun+Jupiter+Venus+Ketu (4th sign, house 12); Jupiter->Rahu (7th sign, house 6); Venus->Rahu (7th sign, house 6); Rahu->Moon (5th sign, house 10); Rahu->Sun+Jupiter+Venus+Ketu (7th sign, house 12); Ketu->Rahu (7th sign, house 6)
+FUNCTIONAL (Parashara ch. 34 for Leo): benefics Mars, Jupiter, Sun; malefics Mercury, Venus, Saturn; yoga: Mars (lord of the 4th and 9th) with Jupiter, or with the Sun.
+SHADBALA rupas (required, % of minimum, rank): Sun 8.82 (6.5, 136%, #2), Moon 7.79 (6.0, 130%, #3), Mars 7.73 (5.0, 155%, #5), Mercury 9.05 (7.0, 129%, #1), Jupiter 7.73 (6.5, 119%, #4), Venus 5.48 (5.5, 100%, #6), Saturn 5.11 (5.0, 102%, #7)
+SARVASHTAKAVARGA by house 1-12: 24,20,33,23,27,31,28,26,28,41,31,25. Bhinnashtakavarga of each planet in its own sign: Sun 6, Moon 8, Mars 3, Mercury 5, Jupiter 3, Venus 4, Saturn 2. Shodhya pindas: Sun 228, Moon 132, Mars 157, Mercury 167, Jupiter 136, Venus 146, Saturn 174
+JAIMINI: Atmakaraka Sun, Amatyakaraka Mars, Bhratrikaraka Saturn, Matrikaraka Mercury, Pitrikaraka Rahu, Putrakaraka Moon, Gnatikaraka Venus, Darakaraka Jupiter. Karakamsa Pisces. Arudha lagna Gemini, Upapada Pisces.
+D-1 Rasi (asc Leo): Sun=Cancer/H12, Moon=Taurus/H10, Mars=Aries/H9, Mercury=Leo/H1, Jupiter=Cancer/H12, Venus=Cancer/H12, Saturn=Sagittarius/H5, Rahu=Capricorn/H6, Ketu=Cancer/H12
+D-2 Hora (asc Leo): Sun=Leo/H1, Moon=Leo/H1, Mars=Cancer/H12, Mercury=Cancer/H12, Jupiter=Cancer/H12, Venus=Cancer/H12, Saturn=Cancer/H12, Rahu=Cancer/H12, Ketu=Cancer/H12
+D-3 Drekkana (asc Leo): Sun=Pisces/H8, Moon=Virgo/H2, Mars=Sagittarius/H5, Mercury=Aries/H9, Jupiter=Cancer/H12, Venus=Cancer/H12, Saturn=Leo/H1, Rahu=Taurus/H10, Ketu=Scorpio/H4
+D-4 Chaturthamsa (asc Leo): Sun=Aries/H9, Moon=Scorpio/H4, Mars=Capricorn/H6, Mercury=Taurus/H10, Jupiter=Cancer/H12, Venus=Libra/H3, Saturn=Virgo/H2, Rahu=Aries/H9, Ketu=Libra/H3
+D-7 Saptamsa (asc Virgo): Sun=Cancer/H11, Moon=Aquarius/H6, Mars=Libra/H2, Mercury=Capricorn/H5, Jupiter=Aquarius/H6, Venus=Aquarius/H6, Saturn=Gemini/H10, Rahu=Virgo/H1, Ketu=Pisces/H7
+D-9 Navamsa (asc Taurus): Sun=Pisces/H11, Moon=Taurus/H1, Mars=Sagittarius/H8, Mercury=Scorpio/H7, Jupiter=Leo/H4, Venus=Virgo/H5, Saturn=Scorpio/H7, Rahu=Aries/H12, Ketu=Libra/H6
+D-10 Dasamsa (asc Virgo): Sun=Sagittarius/H4, Moon=Gemini/H10, Mars=Capricorn/H5, Mercury=Aries/H8, Jupiter=Aries/H8, Venus=Taurus/H9, Saturn=Leo/H12, Rahu=Capricorn/H5, Ketu=Cancer/H11
+D-12 Dwadasamsa (asc Virgo): Sun=Gemini/H10, Moon=Scorpio/H3, Mars=Aquarius/H6, Mercury=Gemini/H10, Jupiter=Virgo/H1, Venus=Libra/H2, Saturn=Libra/H2, Rahu=Gemini/H10, Ketu=Sagittarius/H4
+D-16 Shodasamsa (asc Libra): Sun=Cancer/H10, Moon=Aries/H7, Mars=Gemini/H9, Mercury=Virgo/H12, Jupiter=Gemini/H9, Venus=Leo/H11, Saturn=Capricorn/H4, Rahu=Libra/H1, Ketu=Libra/H1
+D-20 Vimsamsa (asc Pisces): Sun=Libra/H8, Moon=Scorpio/H9, Mars=Libra/H8, Mercury=Aries/H2, Jupiter=Cancer/H5, Venus=Virgo/H7, Saturn=Capricorn/H11, Rahu=Sagittarius/H10, Ketu=Sagittarius/H10
+D-24 Siddhamsa (asc Scorpio): Sun=Taurus/H7, Moon=Leo/H10, Mars=Taurus/H7, Mercury=Aries/H6, Jupiter=Scorpio/H1, Venus=Capricorn/H3, Saturn=Aries/H6, Rahu=Taurus/H7, Ketu=Taurus/H7
+D-27 Bhamsa (asc Leo): Sun=Aquarius/H7, Moon=Virgo/H2, Mars=Aries/H9, Mercury=Aquarius/H7, Jupiter=Gemini/H11, Venus=Cancer/H12, Saturn=Pisces/H8, Rahu=Gemini/H11, Ketu=Sagittarius/H5
+D-30 Trimsamsa (asc Aries): Sun=Scorpio/H8, Moon=Pisces/H12, Mars=Libra/H7, Mercury=Libra/H7, Jupiter=Virgo/H6, Venus=Virgo/H6, Saturn=Libra/H7, Rahu=Pisces/H12, Ketu=Pisces/H12
+D-40 Khavedamsa (asc Libra): Sun=Scorpio/H2, Moon=Leo/H11, Mars=Aries/H7, Mercury=Capricorn/H4, Jupiter=Taurus/H8, Venus=Leo/H11, Saturn=Aquarius/H5, Rahu=Pisces/H6, Ketu=Pisces/H6
+D-45 Akshavedamsa (asc Aquarius): Sun=Libra/H9, Moon=Leo/H7, Mars=Virgo/H8, Mercury=Virgo/H8, Jupiter=Sagittarius/H11, Venus=Pisces/H2, Saturn=Pisces/H2, Rahu=Scorpio/H10, Ketu=Scorpio/H10
+D-60 Shashtiamsa (asc Taurus): Sun=Pisces/H11, Moon=Aquarius/H10, Mars=Libra/H6, Mercury=Libra/H6, Jupiter=Gemini/H2, Venus=Libra/H6, Saturn=Aries/H12, Rahu=Aquarius/H10, Ketu=Leo/H4
+PANCHANGA AT BIRTH: Krishna Dashami, Wednesday, Rohini, yoga Vyaghata, karana Vanija, lunar month Shravana.
+YOGAS FORMED: Guru Chandala Yoga, Anapha Yoga. NOT FORMED: Ruchaka Yoga, Bhadra Yoga, Hamsa Yoga, Malavya Yoga, Sasa Yoga, Gaja Kesari Yoga, Chandra-Mangala Yoga, Budhaditya Yoga, Kemadruma Yoga, Sunapha Yoga, Durudhura Yoga, Adhi Yoga, Amala Yoga
+RAJA YOGA: Conjunction (Sun+Jupiter): Sun and Jupiter together in Cancer, house 12. | One planet rules both an angle and a trine (Mars): Mars rules the 4 and 9 houses. | Conjunction (Venus+Sun): Venus and Sun together in Cancer, house 12. | Conjunction (Venus+Jupiter): Venus and Jupiter together in Cancer, house 12.
+DHANA YOGA: Lords of 1 and 5 (Sun, Jupiter) together in Cancer | 2th lord Mercury placed in house 1, a wealth house | 11th lord Mercury placed in house 1, a wealth house
+VIPAREETA RAJA YOGA: Sarala Yoga (8th lord Jupiter is in the 12th house, another difficult house.)
+NABHASA: none; Sankhya Pasa
+AVASTHAS: Sun Bala/Swapna/Mudita; Moon Yuva/Jagrat/Deepta; Mars Mrita/Jagrat/Swastha; Mercury Mrita/Swapna/Mudita; Jupiter Mrita/Jagrat/Deepta; Venus Vriddha/Swapna/Deena; Saturn Mrita/Sushupti/Dukhita. Lajjitadi: Sun Kshudhita+Trushita+Mudita; Moon Garvita; Mercury Mudita; Jupiter Garvita+Kshudhita+Trushita+Mudita+Kshobhita; Venus Kshudhita+Trushita+Mudita+Kshobhita. Sayanadi: Sun Sabha, Moon Upavesana, Mars Sabha, Mercury Upavesana, Jupiter Agamana, Venus Nrityalipsa, Saturn Upavesana, Rahu Agamana, Ketu Nrityalipsa
+DOSHAS: Mangal (Kuja) Dosha=Present (Mars is in Aries: the 9th from the ascendant, the 12th from the Moon, the 10th from Venus. Houses 1, 2, 4, 7, 8 and 12 carry the dosha.) | Kaal Sarpa Dosha=Absent (From Rahu to Ketu: Moon, Mars, Jupiter, Venus. From Ketu to Rahu: Sun, Mercury, Saturn.; mitigation: Sun, Mercury, Saturn lie on the other side of the nodal axis, which breaks the requirement.) | Grahan Dosha=Present (Sun with Ketu in Cancer; mitigation: Jupiter occupies the same sign, the standard antidote) | Shrapit Dosha=Absent (Requires Saturn and Rahu in one sign. Saturn is in Sagittarius, Rahu in Capricorn.) | Angarak Dosha=Absent (Mars in Aries; Rahu in Capricorn, Ketu in Cancer.) | Sade Sati=Not running (Saturn is transiting Pisces, which is house 11 from the natal Moon in Taurus.)
+VIMSHOTTARI: balance at birth Moon 5.09 years. Running now: Jupiter major (14 Sep 2020 to 14 Sep 2036) / Mercury sub (16 May 2025 to 21 Aug 2027) / Rahu sub-sub (21 Aug 2026 to 23 Dec 2026).
+UPCOMING SUB-PERIODS: Mercury 16 May 2025 to 21 Aug 2027; Ketu 21 Aug 2027 to 27 Jul 2028; Venus 27 Jul 2028 to 28 Mar 2031; Sun 28 Mar 2031 to 15 Jan 2032. NEXT MAJOR PERIODS: Saturn from 14 Sep 2036; Mercury from 15 Sep 2055; Ketu from 14 Sep 2072
+YOGINI now: Siddha (Venus) / Dhanya, 7 Mar 2023 to 7 Mar 2030.
+CHARA DASHA now: Sagittarius / Cancer, 14 Aug 2022 to 14 Aug 2030.
+TRANSITS TODAY (30 Oct 2026): Sun Libra 12deg H3/M6, Moon Gemini 9deg H11/M2, Mars Cancer 23deg H12/M3, Mercury Libra 24deg H3/M6 R, Jupiter Cancer 29deg H12/M3, Venus Libra 2deg H3/M6 R, Saturn Pisces 15deg H8/M11 R, Rahu Aquarius 1deg H7/M10, Ketu Leo 1deg H1/M4

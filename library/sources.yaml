@@ -1,0 +1,34 @@
+# What Ask can search. A source without a licence on the allow-list (api/src/astroforge_api/rag/licences.py) is refused.
+sources:
+  - id: grahagati-glossary
+    title: Graha Gati glossary
+    author: Graha Gati
+    edition: Build 63
+    year: 2026
+    licence: owner # the project's own text
+    language: en
+    loader: glossary_json
+    path: library/glossary.json
+  # Two English translations of the 19th century, from the Wellcome Collection's scans (Public Domain Mark 1.0), read by text
+  # recognition and cleaned. Passages with views of their time are marked or held back (rag/review.py), never removed.
+  - id: brihat-jataka-1885
+    title: The Brihat Jataka of Varaha Mihira
+    author: Varaha Mihira; translated by N. Chidambaram Iyer
+    edition: Madras, Foster Press
+    year: 1885
+    licence: public-domain
+    url: https://wellcomecollection.org/works/afmgm695
+    language: en
+    loader: markdown
+    path: library/texts/brihat-jataka-1885.md
+  - id: brihat-samhita-1884
+    title: The Brihat Samhita of Varaha Mihira
+    author: Varaha Mihira; translated by N. Chidambaram Iyer
+    edition: Madura, South Indian Press (2 volumes in 1)
+    year: 1884
+    licence: public-domain
+    url: https://wellcomecollection.org/works/hzaaf9ak
+    language: en
+    loader: markdown
+    path: library/texts/brihat-samhita-1884.md
+    label: "background: omens"
