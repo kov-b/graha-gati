@@ -41,4 +41,4 @@ Without Docker: `make setup`, `make run`, and `make check` for all tests. They n
 - [Security and privacy](docs/security-and-privacy.md)
 - [Working rules](CLAUDE.md) · [licence](LICENSE) (MIT) · [sources and their licences](NOTICE)
 
-A personal project, built with AI coding agents.
+A personal project, built by kov with AI coding agents.
