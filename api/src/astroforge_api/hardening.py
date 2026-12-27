@@ -83,7 +83,7 @@ class SecurityHeadersMiddleware:
     @staticmethod
     async def _refuse(send: Send) -> None:
         body = (
-            b'{"type":"https://astroforge.dev/problems/payload-too-large","title":"Payload too large",'
+            b'{"type":"/problems/payload-too-large","title":"Payload too large",'
             b'"status":413,"detail":"The request body is larger than any route accepts."}'
         )
         await send(

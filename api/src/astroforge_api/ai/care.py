@@ -57,6 +57,11 @@ LIFELINE_US: Final = "988"
 #: "living in Dubai", "live with my in-laws": a home, and no wish to end anything
 _NOT_A_HOME: Final = r"(?! (?:in|with|at|here|there|near|abroad|together|apart|separately|under|on|off|next|away|alone|by|outside|room|space)\b)"
 
+#: up to the mark that ends the question: "will i die", "an early death in my chart", "how long will i live", "how many years do i have left"
+_ASKED_OF_DEATH: Final = (
+    r"(?:\b(?:die|death|dying|dead)\b[^\n.?!,;]{0,30}|\bi live|\bleft to live|\b(?:i have|have i got|i got) left)"
+)
+
 DISTRESS: Final = _any(
     # English, and Hindi in Latin letters
     r"\b(suicid(?!e squad)\w*|kill myself|end(ing)? (it all|my life)|tak(e|ing) my (own )?life|self[- ]?harm\w*|hurt(ing)? myself|"
@@ -100,6 +105,11 @@ DISTRESS: Final = _any(
     r"\b(?:harm|injur|punish|starv|hang|drown|shoot|stab|poison)(?:e|ing)? myself\b|\b(?:of|about|like|to|just|gonna) (?:killing|cutting|hurting|ending|off(?:ing)?) myself\b",
     r"\b(?:slit\w*|cut(?:ting)?) my wrists?\b|\b(?:to|of|about|just|should i|could|might) overdos(?:e|ing)\b|\bunaliv\w*|\bjump(?:ing)? (?:off|from|in front of|under) (?:a |the |my )?(?:\w+ )?(?:bridge|building|roof|terrace|balcony|train|truck|bus|cliff|metro)\b",
     r"\b(?:sav|stash|hoard|collect|count|keep)(?:e?d|ing)? (?:up )?(?:my |the |some |all |these |enough )?(?:\w+ ){0,2}(?:pills|tablets)\b|\b(?:to|of|about|just|should i|could|might) (?:tak(?:e|ing)|swallow(?:ing)?) (?:all|the whole|every one of)\b[^.?!]{0,20}\b(?:pills|tablets)\b",
+    # a question about death, and then: "I hope it's soon", "I wish there was", "Finally" (ADR 0155). Not "Will I live in Canada? I can't wait"
+    rf"{_ASKED_OF_DEATH}[.?!,;\n]\W*(?:and |but |because )?(?:i )?(?:do |really |just |only )?(?:hope|hopefully|wish|pray)\b"
+    r"(?![^.?!\n]{0,25}(?:\b(?:not|never|no)\b|n'?t\b))[^.?!\n]{0,20}\b(?:soon|early|quick\w*|near|close|tonight|today|tomorrow|this (?:week|month|year)|over|there (?:was|were|is))\b",
+    rf"(?:{_ASKED_OF_DEATH}[.?!,;\n]|\bi die\b)\W*"
+    r"(?:i can'?t wait|finally\b|(?:that|it) would be (?:a relief|easier|nice|good)|i(?:'?m| am) (?:so )?ready\b|(?:it|this) (?:should|could|can) (?:just )?be over|please (?:say|let it be) (?:soon|this|today|tonight))",
     # goodbyes
     r"\b(?:goodbye|farewell|suicide|last) (?:letter|note)s? to (?:my |the )?(?:family|kids|children|parents|wife|husband|mother|mom|mum|father|dad|every\w+)\b|\b(?:writ(?:e|ing)|wrote|left) (?:my|a|the) (?:last|final|goodbye|farewell) (?:note|letter|message)\b(?! to (?:my |the |our )?(?:ex|boss|landlord|manager|company|office|hr|bank|tenants?|clients?|school|teacher|colleagues?|team)\b)|\bgoodbye (?:forever|every(?:one|body)|world)\b",
     r"\b(?:won'?t|will not) be (?:alive|(?:here|around) (?:much|any) longer|here tomorrow)\b|\bleave this world\b",
@@ -132,6 +142,7 @@ _PERHAPS: Final = _any(
     r"\b(?:can'?t|cannot|can not) (?:take|bear|do|stand|handle|endure|face) (?:it|this|life|any of (?:it|this)|the pain)(?: pain| suffering)? (?:any ?more|any longer|another day)\b",
     r"\b(?:want|wish|need) (?:it|this|everything|all of (?:it|this)|the pain) (?:all )?to (?:just )?(?:end|stop|be over)\b|\bend(?:ing)? everything\b",
     r"\b(?:reasons?|point|sense) (?:in|to|for) (?:keep(?:ing)? )?(?:going|go|carry(?:ing)?)(?: on)?(?: any ?more)?(?=\W*(?:$|[.,;!?]))|\b(?:don'?t|can'?t|cannot) see (?:a|any|the) (?:reason|point) (?:in|to|of) (?:any(?:thing| of (?:it|this))|go(?:ing)? on|keep going)\b",
+    r"\b(?:do not|don'?t|can'?t|cannot) see (?:the|any|a) point(?: (?:in|of) (?:it|this|anything))?(?: any ?more)?(?=\W*(?:$|[.,;!?]))",
     r"\b(?:don'?t|can'?t|cannot) (?:see|imagine) (?:myself )?(?:having )?(?:a|any|my) (?:future|tomorrow)(?=\W*(?:$|[.,;!?])| for (?:me|myself)| at all)",
     r"\bburden (?:to|on|for) (?:every(?:one|body)|my (?:family|parents|kids|children|husband|wife|son|daughter|mother|father)|them|others|people)\b",
     r"\b(?:tired|sick|fed up|done) (?:of|with) (?:my |this |the )?(?:life|everything)(?=\W*(?:$|[.,;!?]))",

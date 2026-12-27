@@ -202,9 +202,26 @@ def distressed(turns: list[Message]) -> bool:
     )
 
 
+#: every word that a bare question about death needs. "When will I die? I hope it's soon", "... i cant wait", "... Finally." have others, and nobody can list all
+#: that somebody may let fall there. So this says what is harmless, and not what isn't
+_BARE_WORDS: Final = (
+    "a about according age am an and approximately are around as at be birth brother chart child children dad daughter date day "
+    "death die do does early expectancy father four give grandfather grandmother has have having he her his horoscope house how "
+    "husband i in is it jyotish know kundali kundli left life lifespan live long longevity ma many me mom month months mother much "
+    "mum my natal of old or our parents pass predict predicted remaining say says she show shows sister son span tell the there "
+    "they time to we what when where which who whose wife will with year years you young your 8th eighth "
+)
+_BARE: Final = frozenset(_BARE_WORDS.split())
+
+
 def only_about_death(question: str) -> bool:
-    """ "When will I die?": turned down, and no wish to. Many ask an astrologer that."""
-    return any(d.check == "policy" for d in check_question(question).decisions)
+    """ "When will I die?" and nothing besides: one question, turned down, in words of which none says how somebody feels about it. Many ask an astrologer that.
+    Anything more, or another language, is no such question and stays in the talk in full (ADR 0155)."""
+    if not any(d.check == "policy" for d in check_question(question).decisions):
+        return False
+    said = question.strip()
+    words = re.findall(r"[^\W_]+(?:['\u2019][^\W_]+)?", said.lower())
+    return not re.search(r"[.?!,;:\n\u2026\u2013\u2014-]\s*\S", said) and len(words) <= 14 and _BARE.issuperset(words)
 
 
 def without_those(turns: list[Message]) -> list[Message]:

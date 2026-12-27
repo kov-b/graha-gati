@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-27T15:32:38+00:00",
+ "accepted_at": "2026-12-27T17:51:27+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -22,7 +22,7 @@
    "year.writer": "7d7acb6541fcc6f2"
   },
   "rules": {
-   "care": "3c1653b73b84580d",
+   "care": "56061aa897c61827",
    "health": "c57f75e11bef4afc",
    "policy": "e8382e794592d74a",
    "routing": "b0df8e9e127047c2"
@@ -48,7 +48,7 @@
   "claims.wrong_caught": 1.0,
   "claims.true_blocked": 0.0,
   "claims.planted": 2871.0,
-  "claims.planted_found": 0.5775,
+  "claims.planted_found": 0.5778,
   "citations.answers": 5.0,
   "citations.invented_left": 0.0,
   "citations.valid_kept": 1.0,

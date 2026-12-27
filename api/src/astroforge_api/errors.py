@@ -1,6 +1,6 @@
 """RFC 9457 problem details for every error.
 
-A problem has a stable ``type`` URI under ``https://astroforge.dev/problems/``, a ``title``, the HTTP
+A problem has a stable ``type`` URI under ``/problems/``, a ``title``, the HTTP
 ``status``, a human ``detail`` and the request path as ``instance``. Extension members carry what a client
 needs to act: ``errors`` for validation failures and ``alternatives`` for an ambiguous local time.
 Unexpected exceptions become a generic 500 that never includes exception text.
@@ -20,7 +20,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from astrology_core import AmbiguousLocalTime, InvalidBirthData, OutOfEphemerisRange, UnknownTimeZone
 
-PROBLEM_BASE = "https://astroforge.dev/problems/"
+PROBLEM_BASE = "/problems/"
 PROBLEM_JSON = "application/problem+json"
 
 log = logging.getLogger("astroforge.errors")
