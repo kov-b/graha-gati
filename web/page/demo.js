@@ -83,7 +83,16 @@
       ask.append(claude);
       ask.setAttribute('aria-label', 'Ask Claude');
       // somebody who has a chart of their own open asks about that one. It led to the made-up person's every time (ADR 0153)
-      ask.addEventListener('click', function () {
+      ask.addEventListener('click', function (event) {
+        // the box is on the screen already: going there again would load the page anew and lose the talk
+        var box = document.getElementById('kAsk');
+        if (box && box.getClientRects().length && !(event.metaKey || event.ctrlKey || event.shiftKey)) {
+          event.preventDefault();
+          box.scrollIntoView({ block: 'start' });
+          var words = document.getElementById('kAskIn');
+          if (words) words.focus({ preventScroll: true });
+          return;
+        }
         var now = kept();
         if (!now.natal || now.natal.label === birth.label) return;
         ask.href = '/?open=k%3AkAsk';

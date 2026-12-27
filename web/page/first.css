@@ -1,9 +1,4 @@
 /* The first visit (ADR 0138): what this is, beside the sky's wheel or above it on a phone, and the seal under an answer. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto; /* from the question to its answer without a blink, where the browser can */
-  }
-}
 .fv {
   position: absolute;
   z-index: 4;

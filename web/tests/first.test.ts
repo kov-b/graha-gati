@@ -375,44 +375,96 @@ it('shows no tour to somebody who came to ask', () => {
   expect(kept()).toMatchObject({ natal: { label: 'Mine' }, guide: { transits: true, kundali: true } });
 });
 
-it('sends a wish to die back with every later question, however long the talk gets, and forgets it when the talk is cleared', async () => {
-  sessionStorage.setItem(STATE, '{}');
-  const sent: { question: string; history: { role: string; content: string }[] }[] = [];
+/** the service as it answers: a wish to die, and each question that comes with one, gets the same reply (public.py, public_router.py) */
+function box() {
+  type Turn = { role: string; content: string };
+  const sent: { question: string; history: Turn[] }[] = [];
   vi.stubGlobal(
     'fetch',
     vi.fn((_: string, init: { body: string }) => {
       const body = JSON.parse(init.body) as (typeof sent)[number];
       sent.push(body);
+      const danger = [body.question, ...body.history.map((t) => t.content)].includes('a wish');
       const reply = {
-        answer: 'whom to call',
-        outcome: 'refused',
+        answer: danger ? 'whom to call' : 'a reading',
+        outcome: danger ? 'refused' : 'answered',
         sources: [],
         steps: [],
-        keep_question: body.question === 'a wish',
+        keep_question: danger,
       };
       return Promise.resolve(new Response(JSON.stringify(reply), { headers: { 'content-type': 'application/json' } }));
     }),
   );
   (window as unknown as Record<string, unknown>).__ggAskContext = () => 'CHART';
-  run(ASK);
-  type Turn = { role: string; content: string };
-  const { claude } = window as unknown as {
-    claude: { use: (n: string) => Promise<(t: Turn[]) => Promise<{ text: string }>> };
-  };
-  const ask = await claude.use('sample');
-  const rules = { role: 'user', content: 'rules CHART' };
   let talk: Turn[] = [];
-  const say = async (content: string) => {
-    talk.push({ role: 'user', content });
-    talk.push({ role: 'assistant', content: (await ask([rules, ...talk])).text });
+  /** the page is loaded anew: the box is empty, and the tab keeps what it kept */
+  const load = () => {
+    talk = [];
+    document.body.innerHTML = '<div id="kAsk"><button id="kAskClear">Clear</button></div>';
+    run(ASK);
   };
+  const say = async (content: string) => {
+    const { claude } = window as unknown as {
+      claude: { use: (n: string) => Promise<(t: Turn[]) => Promise<{ text: string }>> };
+    };
+    const ask = await claude.use('sample');
+    talk.push({ role: 'user', content });
+    const { text } = await ask([{ role: 'user', content: 'rules CHART' }, ...talk]);
+    talk.push({ role: 'assistant', content: text });
+    return text;
+  };
+  const clear = () => {
+    document.getElementById('kAskClear')!.click();
+    talk = [];
+  };
+  return { sent, load, say, clear };
+}
+
+it('sends a wish to die back with every later question, however long the talk gets, until Clear is pressed', async () => {
+  sessionStorage.clear();
+  const { sent, load, say, clear } = box();
+  load();
   await say('a wish');
-  for (let i = 0; i < 9; i++) await say(`question ${i}`);
+  // each of these gets whom to call as well. The last of them went back in place of the wish, and the eighth was answered (ADR 0158)
+  for (let i = 0; i < 12; i++) expect(await say(`question ${i}`)).toContain('whom to call');
   for (const { history } of sent.slice(1)) {
-    expect(history.some((t) => t.content === 'a wish')).toBe(true);
+    expect(history.filter((t) => t.content === 'a wish')).toHaveLength(1);
     expect(history.length).toBeLessThanOrEqual(10);
   }
-  talk = [];
-  await say('a new talk');
+  clear();
+  expect(await say('a new talk')).toContain('a reading');
   expect(sent.at(-1)!.history).toEqual([]);
+});
+
+it('goes on so after the page is loaded anew, and says how to go on', async () => {
+  sessionStorage.clear();
+  const { sent, load, say, clear } = box();
+  load();
+  expect(await say('a question')).not.toContain('press Clear');
+  const reply = await say('a wish');
+  expect(reply).toBe('whom to call\n\nWhen you want to go on, press Clear.');
+  load();
+  expect(await say('Where is Venus?')).toContain('press Clear');
+  expect(sent.at(-1)!.history).toEqual([{ role: 'user', content: 'a wish' }]);
+  clear();
+  load();
+  expect(await say('Where is Venus?')).toContain('a reading');
+});
+
+it('goes to the box that is on the screen, and keeps the talk in it', () => {
+  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
+  open('/?open=k%3AkAsk', `<a id="newSite" href="/"></a>${BOX}`);
+  document.dispatchEvent(new Event('DOMContentLoaded'));
+  const box = document.getElementById('kAsk')!;
+  box.scrollIntoView = vi.fn();
+  const press = () => {
+    const click = new MouseEvent('click', { cancelable: true, bubbles: true });
+    document.querySelector('.demo-link')!.dispatchEvent(click);
+    return click.defaultPrevented;
+  };
+  box.getClientRects = () => [] as unknown as DOMRectList; // in the page, but on another tab of it
+  expect(press()).toBe(false);
+  box.getClientRects = () => [{}] as unknown as DOMRectList;
+  expect(press()).toBe(true);
+  expect(box.scrollIntoView).toHaveBeenCalled();
 });

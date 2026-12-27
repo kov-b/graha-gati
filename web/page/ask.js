@@ -20,9 +20,34 @@
   }
   /** each answer as the server sent it, by the text shown for it: the next question returns it with its seal (ADR 0133) */
   var sealed = {};
-  /** questions that go back with every later one, until the talk is cleared: somebody may be in danger. Only the last ten turns are sent, so a wish to die
-   *  fell out of the talk after five more questions, and the readings began again (ADR 0154) */
-  var held = [];
+  /** the question that goes back with every later one until Clear is pressed: somebody may be in danger. Only the last ten turns are sent, so a wish to
+   *  die fell out of the talk after five more questions, and the readings began again (ADR 0154). It is the first such question: the service gives the
+   *  same reply to each one after it, and the last of those was sent back instead, "Where is Mars?", so after seven the readings began again. It is
+   *  kept in this tab, since a reload ended it too (ADR 0158) */
+  var HELD = 'graha-gati:held';
+  function held() {
+    try {
+      return sessionStorage.getItem(HELD) || '';
+    } catch {
+      return '';
+    }
+  }
+  function hold(question) {
+    try {
+      if (question) sessionStorage.setItem(HELD, question);
+      else sessionStorage.removeItem(HELD);
+    } catch {
+      /* a browser that keeps nothing: then it lasts as long as the last ten turns */
+    }
+  }
+  // before the box draws itself anew
+  document.addEventListener(
+    'click',
+    function (event) {
+      if (event.target.closest && event.target.closest('#kAskClear')) hold('');
+    },
+    true,
+  );
 
   /** the call as the box makes it: (messages, { signal, onText }) -> { text } */
   function sample(input, opts) {
@@ -33,10 +58,11 @@
     if (last.content.length > 1000) return Promise.reject(fail('prompt_too_large'));
     var before = turns.slice(0, -1);
     var recent = before.slice(-10);
-    var older = before.slice(0, -10).filter(function (t) {
-      return t.role === 'user' && held.indexOf(t.content) >= 0;
+    var wish = held();
+    var there = recent.some(function (t) {
+      return t.role === 'user' && t.content === wish;
     });
-    if (older.length) recent = older.slice(-1).concat(recent.slice(-9));
+    if (wish && !there) recent = [{ role: 'user', content: wish }].concat(recent.slice(-9));
     var history = recent.map(function (t) {
       if (t.role === 'assistant' && sealed[t.content]) return sealed[t.content];
       return { role: t.role, content: (t.role === 'assistant' ? bare(t.content) : String(t.content)).slice(0, 6000) };
@@ -49,10 +75,12 @@
   var LOOKED = '*Looked up: ';
   var SOURCES = '\n\n**Sources: ';
   var MADE = '\n\n*How this was made: ';
+  // under whom to call, in every such reply: nobody could know that the box stays like this until it is cleared (ADR 0158)
+  var GO_ON = '\n\nWhen you want to go on, press Clear.';
   function bare(text) {
     var said = String(text);
     if (said.indexOf(LOOKED) === 0) said = said.slice(said.indexOf('\n\n') + 2);
-    [SOURCES, MADE].forEach(function (mark) {
+    [SOURCES, MADE, GO_ON].forEach(function (mark) {
       if (said.indexOf(mark) > 0) said = said.slice(0, said.indexOf(mark));
     });
     return said;
@@ -174,9 +202,9 @@
         return kind.indexOf('text/event-stream') === 0 ? heard(r.body, o.onText) : r.json();
       })
       .then(function (a) {
-        if (a.keep_question) held.push(question);
+        if (a.keep_question && !held()) hold(question);
         // a model's answer is labelled as AI-generated; the chart's own facts (a limit reached) are not
-        var text = withSources(a) + (a.outcome === 'answered' ? made(a.receipt) : '');
+        var text = withSources(a) + (a.outcome === 'answered' ? made(a.receipt) : '') + (a.keep_question ? GO_ON : '');
         if (a.ai_generated) text += '\n\n*' + a.disclaimer + '*';
         // whole or not at all: a shortened answer would no longer match its seal
         if (a.seal && a.answer.length <= 6000) sealed[text] = { role: 'assistant', content: a.answer, seal: a.seal };

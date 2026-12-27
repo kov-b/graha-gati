@@ -53,6 +53,24 @@ describe('the page', () => {
     expect(demo('missing.html')).toContain('href="/"');
   });
 
+  it('has a picture for a link that somebody shares, of the size it says, and lets nobody else look for it', () => {
+    const page = demo('index.html');
+    expect(page).toContain('property="og:image" content="https://graha-gati.onrender.com/page/share.png"');
+    const png = readFileSync('page/share.png');
+    const [wide, high] = [png.readUInt32BE(16), png.readUInt32BE(20)];
+    expect(page).toContain(`property="og:image:width" content="${wide}"`);
+    expect(page).toContain(`property="og:image:height" content="${high}"`);
+    const robots = read('dist/robots.txt');
+    expect(robots).toMatch(/User-agent: LinkedInBot\n[\s\S]*Allow: \/\n\nUser-agent: \*\nDisallow: \/\n$/);
+  });
+
+  it('says that a question about danger stays in the tab', () => {
+    expect(demo('privacy.html')).toContain(
+      'Your browser keeps it for this tab and sends it along with each later question',
+    );
+    expect(demo('ask.js')).toContain('sessionStorage.setItem(HELD, question)');
+  });
+
   it('lets a keyboard scroll every code box', () => {
     for (const page of PAGES) expect(demo(`${page}.html`), page).not.toMatch(/<pre(?![^>]*tabindex)(?![^>]*wrap)/);
   });
@@ -109,7 +127,7 @@ describe('the page', () => {
   it('calls its own list of terms by its name, and no classical text', () => {
     const ask = read('page/ask.js');
     const part = (name: string) => new RegExp(`function ${name}\\(\\w+\\) \\{[\\s\\S]*?\\n {2}\\}`).exec(ask)![0];
-    const marks = ask.match(/ {2}var (?:LOOKED|SOURCES|MADE) = .+;/g)!.join('\n');
+    const marks = ask.match(/ {2}var (?:LOOKED|SOURCES|MADE|GO_ON) = .+;/g)!.join('\n');
     const make = new Function(`${marks}\n${part('withSources')}\n${part('bare')}\nreturn { withSources, bare };`);
     const { withSources, bare } = make() as Record<'withSources' | 'bare', (x: unknown) => string>;
     const own = {

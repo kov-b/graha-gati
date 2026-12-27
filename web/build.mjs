@@ -157,6 +157,7 @@ write('js/ui.js', lean('ui.js', await bundle('ui/split/main.js')));
 for (const name of readdirSync(PAGE)) {
   if (name.endsWith('.js')) write(`page/${name}`, lean(name, read(PAGE, name)));
   if (name.endsWith('.css')) write(`page/${name}`, leanCss(read(PAGE, name)));
+  if (name.endsWith('.png')) write(`page/${name}`, readFileSync(join(PAGE, name)));
 }
 write('index.html', read(PAGE, 'index.html'));
 write('missing.html', read(PAGE, 'missing.html'));
@@ -170,7 +171,20 @@ for (const page of ['about', 'terms', 'privacy', 'credits']) {
   });
   write(`${page}/index.html`, html);
 }
-write('robots.txt', 'User-agent: *\nDisallow: /\n');
+// no search engine; whoever draws the picture for a link that somebody shares may look (they ask this file first)
+const PREVIEWS = [
+  'LinkedInBot',
+  'Twitterbot',
+  'facebookexternalhit',
+  'Slackbot',
+  'WhatsApp',
+  'Discordbot',
+  'TelegramBot',
+];
+write(
+  'robots.txt',
+  `${PREVIEWS.map((bot) => `User-agent: ${bot}\n`).join('')}Allow: /\n\nUser-agent: *\nDisallow: /\n`,
+);
 
 // ---------- a gzip copy beside each text, so that none is compressed twice ----------
 let bytes = 0;
