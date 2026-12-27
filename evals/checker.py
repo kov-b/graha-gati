@@ -143,7 +143,7 @@ def keep(result: dict[str, Any], name: str) -> None:
     print(out.relative_to(ROOT))
 
 
-def real_texts(only: str = "") -> Iterator[tuple[str, str, Any]]:
+def real_texts(only: str = "", until: str = "9") -> Iterator[tuple[str, str, Any]]:
     """Every version Claude wrote, once: "ask" or "year", the text, and the chart it wrote about."""
     from evals.year_ahead import ALL_BIRTHS, summary
 
@@ -159,6 +159,8 @@ def real_texts(only: str = "") -> Iterator[tuple[str, str, Any]]:
 
     for kind, folder in (("ask", "results"), ("year", "year_ahead")):
         for path in sorted((HERE.parent / folder).glob(f"{only}*.json")):
+            if path.name >= until:
+                continue
             run, charts = json.loads(path.read_text()), {}
             for row in run.get("rows", []):  # a measurement of the check has none
                 born = row.get("birth", "")
@@ -224,6 +226,16 @@ def _measured(job: tuple[int, str, str, Any]) -> dict[str, Any]:
                 missed.append((kind_of, f"{sentence[: m.start()]}[{m[0]} → {other}]{sentence[m.end() :]}"))
     return {"kind": kind, "checked": report.checked, "planted": planted, "found": found, "missed": missed,
             "flagged": [{"says": w, "in": text[:80]} for w in sorted(as_written)]}  # fmt: skip
+
+
+def sample() -> dict[str, Any]:
+    """Every eighth answer that Claude had written before 25 December 2026, always the same ones: a quarter of a minute, for the gate. Our own sentences
+    are found in 100 of 100 cases, and these in about 58. Only the second can show that the check got worse."""
+    asked = [t for t in real_texts(until="20261225") if t[0] == "ask"][::8]
+    with ProcessPoolExecutor() as pool:
+        done = list(pool.map(_measured, [(i, *t) for i, t in enumerate(asked)], chunksize=4))
+    planted, found = (sum(sum(d[k].values()) for d in done) for k in ("planted", "found"))
+    return {"texts": len(done), "planted": planted, "found_share": round(found / max(1, planted), 4)}
 
 
 def real(only: str = "") -> dict[str, Any]:

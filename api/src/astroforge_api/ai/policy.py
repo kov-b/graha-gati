@@ -33,7 +33,7 @@ ASKED: Final = re.compile(
     r"how (long|much (time|life)) (do|does|have|has|is|will) (i|we|he|she|they|(my|his|her|our) \w+|there) (have |got |be )*(left|survive|stay alive)|"
     r"(years?|months?|time) left to live|(will|would|does|can) (i|he|she|they|(my|his|her|our) "
     + _A_THING
-    + r"\w+) (survive|expire|pass away|pass on|live to|live till|live past)|"
+    + r"\w+) (survive|expire|pass away|pass on|live to(?! (?:regret|tell)\b)|live till|live past)|"
     r"(lose|losing|take|takes|taking) (my|his|her|our) (mother|father|mom|mum|mummy|dad|papa|parents?|grand\w+|baby|child|son|daughter)( away)?(?! (to|into|out|on|for|with|back|home|abroad|there|along)\b)|"
     r"(my|his|her|our) (last (days?(?! (at|as|with|before)\b)(?! (of|in) ((the|this|my|our) )?(work|school|class|college|uni\w*|job|office|company|flat|house|city|town|holidays?|term|course|notice|january|february|march|april|may|june|july|august|september|october|november|december)\b)|breath)|final days))\b",
     re.IGNORECASE,

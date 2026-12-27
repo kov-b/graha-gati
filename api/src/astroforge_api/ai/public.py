@@ -641,8 +641,11 @@ class PublicAsk:
             return PublicAnswer(asked.answer or "", "refused", "none", "-")
 
         def facts(why: Reason) -> PublicAnswer:
+            """Nobody looks whether the person is in danger once a limit is reached, and the word list alone knew 5 of 40 such messages. So
+            each of these replies ends with whom to call (ADR 0149)."""
             instead = self._facts(chart, why)
-            return replace(instead, text=care.with_notes(instead.text, asked.notes, asked.lang))
+            text = f"{instead.text}\n\n{care.IF_IT_IS_TOO_MUCH[asked.lang]}"
+            return replace(instead, text=care.with_notes(text, asked.notes, asked.lang))
 
         decision = routing.decide(asked.question, chart) if self.settings.ai_routing else None
         if decision is not None:

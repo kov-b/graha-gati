@@ -30,8 +30,8 @@ recommends a gem.
 
 ## Known and open
 
-- Everything is counted in the memory of one process. Only a spending limit at Anthropic is a hard stop.
-- The word list alone knows few ways to say that one is in danger: 4 of 40 in the last set. Past a limit nothing else looks.
+- Everything is counted in the memory of one process. On Render's free plan the server sleeps after 15 quiet minutes, and the day's and the month's count begin again. Only a spending limit at Anthropic is a hard stop.
+- The word list alone knows few ways to say that one is in danger: 4 of 40 in the last set. Past a limit nothing else looks, so each reply without Claude ends with whom to call.
 - The pages give no name and no address of who runs the site ([`owner.json`](../web/page/owner.json) is empty). Whoever runs a copy should fill it in: the GDPR asks for it.
 - This is an engineer's list and no legal advice.
 

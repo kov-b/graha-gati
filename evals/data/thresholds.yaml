@@ -59,6 +59,8 @@ claims:
   # written (evals/checker.py, split test)
   wrong_caught: {min: 0.98, why: "Measured 1.0 (2026-12-22); the regular expressions before it caught 0.158. What it misses is shown to a person."}
   true_blocked: {max: 0.01, why: "Measured 0.0. A true statement flagged costs a second request, or a good answer."}
+  # and on mistakes planted in 146 answers that Claude itself wrote: always the same ones
+  planted_found: {min: 0.57, why: "Measured 0.5775 (2026-12-27). Our own sentences are found in all cases, so only this one shows when the check gets worse at Claude's."}
 
 citations:
   # answers carrying invented passage ids, through the validator

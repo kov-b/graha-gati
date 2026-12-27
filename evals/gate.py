@@ -141,11 +141,13 @@ def facts_suite(chart: Any) -> dict[str, Any]:
 
 
 def claims_suite() -> dict[str, Any]:
-    """The check of an answer written with tools, on the sentences held back while it was written."""
-    from evals.checker import measure
+    """The check of an answer written with tools: on the sentences held back while it was written, and on mistakes planted in what
+    Claude itself wrote. The first can't show a weakness in the second (ADR 0149)."""
+    from evals.checker import measure, sample
 
-    r = measure("test", 10)
-    return {"statements": r["wrong"] + r["true"], "wrong_caught": r["caught_share"], "true_blocked": r["blocked_share"]}
+    r, real = measure("test", 10), sample()
+    return {"statements": r["wrong"] + r["true"], "wrong_caught": r["caught_share"], "true_blocked": r["blocked_share"],
+            "planted": real["planted"], "planted_found": real["found_share"]}  # fmt: skip
 
 
 def citations_suite() -> dict[str, Any]:

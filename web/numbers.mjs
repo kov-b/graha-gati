@@ -82,6 +82,9 @@ export function numbers() {
     JSON.parse(read(RUNS, `${at}-claude-haiku-5-5.json`)),
   );
   const pairs = versusRuns.flatMap((r) => r.rows).filter((r) => r.team.shown && r.alone.shown);
+  const every = versusRuns.flatMap((r) => r.rows);
+  const alone = (one, other) => every.filter((r) => r[one].shown && !r[other].shown).length;
+  if (alone('alone', 'team')) throw new Error('numbers.mjs: say that a reading of the single agent stood alone too');
   const won = (who) => pairs.filter((r) => r.verdict === who).length;
   const mean = (who, what) =>
     versusRuns.reduce((sum, r) => sum + r.means[who][what] * r.charts, 0) /
@@ -89,7 +92,7 @@ export function numbers() {
   const usd = (x) => `US$${x.toFixed(4)}`;
   const versus =
     `Where both readings could be shown (${pairs.length} pairs), a blind judge (${versusRuns[0].judge}) preferred the single agent ${won('alone')} times and the team ` +
-    `${won('team')} time${won('team') === 1 ? '' : 's'}, and could not decide ${won('tie')} times. A reading by the team cost ${usd(mean('team', 'cost_usd'))}, by one ` +
+    `${won('team')} time${won('team') === 1 ? '' : 's'}, and could not decide ${won('tie')} times. In ${alone('team', 'alone')} more, only the team had anything left to show after the check. A reading by the team cost ${usd(mean('team', 'cost_usd'))}, by one ` +
     `agent ${usd(mean('alone', 'cost_usd'))}.`;
   // and what happens to the answer (ADR 0130)
   const CHECK = [

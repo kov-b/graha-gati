@@ -14,7 +14,7 @@ What was chosen, instead of what, why, and what it cost. The numbers are the one
 | 0131 | A team of five agents for the year ahead | One agent | The subjects don't depend on each other | Replaced by 0134 |
 | 0132 | The check was rewritten on what Claude really writes | Sentences we had made up, on which it was perfect | Most of its alarms on real texts were false | Each round of real texts had to be read by somebody |
 | 0133 | Every answer carries a seal; no castes in the matching table; helplines for India and the US | Trusting the conversation that the browser sends back | An "earlier answer" could be anybody's words | A conversation is lost when the service restarts |
-| 0134 | One agent for the year ahead | The team of five | A blind judge preferred the one [10 to 1](../evals/data/ask_agent/year_ahead) with 8 ties, and it cost a third less | The team never came back empty-handed. So the one fills in a form, of which a part can be left out |
+| 0134 | One agent for the year ahead | The team of five | A blind judge preferred the one 10 times and the team 6 times, with 8 ties, [in 24 charts](../evals/data/ask_agent/year_ahead). That can be chance. In 5 of the 6 only the team had anything left to show. The one cost a third less, and that decided it | The team never came back empty-handed. So the one fills in a form, of which a part can be left out |
 | 0135 | Birth and today side by side in what Claude is given; days in the question looked up by code | More rules in the prompt | Better input helped most | A longer prompt |
 | 0136 | Only the fair count of what the check finds | The flattering one | Sentences it couldn't read had been left out: 73% was 53% ([both files](exams.md#the-number-that-flattered-the-check)) | A worse number in public |
 | 0137 | The engine decides what a question states, before Claude writes; no "the texts say" without a passage | Checking only the sentences of the answer | "No. On that day Mars is retrograde": every sentence right, the answer wrong | One more part that reads English |
@@ -29,7 +29,10 @@ What was chosen, instead of what, why, and what it cost. The numbers are the one
 | 0146 | Plain words first, the Sanskrit term in brackets | The words of the tradition | Strangers didn't understand the page | A second table of words |
 | 0147 | Limits for a minute and for how many at once | A limit for the day only | One visitor could use up a day in a second | A slow shared office may meet the limit |
 | 0148 | On a phone the stars wait for a touch; one day may use a fifth of the month's budget | Drawing them at once; the whole month in a day | The phone was busy for seconds with what nobody saw | The sky appears a little later |
+| 0149 | The seal asks whose position it is, too | Counting a sign and a house that fit each other | "Your 10th house, Taurus, holds Saturn" stood under "2 of 2 checked", and any planet could be put there. An audit found it | Fewer positions count as checked, and the seal shows it |
 
 Also decided: the festivals that differ between traditions carry the tradition's name, and which days are kept is ours ("N1" in the code).
+
+Not tried, and worth it: blanks that Claude leaves and code fills in, so that no wrong position can be written at all. The sentences around a blank would still need a check.
 
 Not chosen, although they looked good: a form in which Claude marks what each sentence is about (it looked things up less), streaming the words before they are checked, a start page of its own.

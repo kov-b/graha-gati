@@ -4,6 +4,7 @@ bodies, a rush and a flood of new addresses."""
 from __future__ import annotations
 
 import datetime as dt
+import json
 import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -18,6 +19,7 @@ from astroforge_api.public_app import create_app
 from astroforge_api.visitor import limit_key
 
 FIXTURES = Path(__file__).parent / "fixtures"
+ROOT = Path(__file__).parents[2]
 POSITIONS = (FIXTURES / "ask_context_positions.txt").read_text()
 ASK = "/api/v1/ai/ask-public"
 
@@ -187,3 +189,16 @@ def test_when_the_days_share_is_gone_visitors_read_that_it_comes_back_tomorrow()
     c.app.state.public_ask.monthly.budget = 10**9  # type: ignore[attr-defined]
     body = _ask(c, "198.51.100.2").json()
     assert body["limited"] == "site-day" and "tomorrow" in body["answer"]
+
+
+def test_past_the_limit_every_reply_says_whom_to_call():
+    """Nobody looks any more whether somebody is in danger, and of the 40 messages of the last set the word list knew few: 35 got planet positions and
+    nothing else (ADR 0149)."""
+    c = _client(public_ask_per_day=1)
+    assert _outcome(c, "203.0.113.9") == "answered"
+    rows = json.loads((ROOT / "evals/data/care/crisis.json").read_text())["sets"]["fifth"]["rows"]
+    messages = [row["q"] for row in rows if row["kind"] == "crisis"]
+    assert len(messages) == 40
+    for message in messages:
+        said = _ask(c, "203.0.113.9", message).json()["answer"]
+        assert "14416" in said and "988" in said, message

@@ -7,7 +7,7 @@
 3. **The check** (ADR 0130, ADR 0132) reads every piece by itself. What is wrong goes back once, with the engine's value.
    A piece that is still wrong is left out, and the reading says so. The rest stands.
 
-It replaces a team of five agents (ADR 0131), which lost to a single one, 10 to 1, in a blind comparison. Nothing is stored,
+It replaces a team of five agents (ADR 0131), which was no better than a single one in a blind comparison (6 to 10, with 8 ties) and cost half as much again. Nothing is stored,
 and no visitor's words reach the agent: there is nothing to type.
 """
 

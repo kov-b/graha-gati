@@ -95,7 +95,8 @@ class Wrong:
         if self.kind == "answer":
             return f"Your answer begins with {self.said}; the right answer to the question is {self.engine}."
         if self.kind == "period":
-            return f"You wrote that {self.graha} rules the {self.said} period running now; it is {self.engine}."
+            when = "that comes" if self.when == "next" else "running now"
+            return f"You wrote that {self.graha} rules the {self.said} period {when}; it is {self.engine}."
         if self.kind == "relation":
             return f"You wrote that {days.called(self.graha)} {self.said}; {self.engine}."
         if self.kind == "dignity":
@@ -164,6 +165,16 @@ _THIS_ONE_RUNS: Final = re.compile(
 )
 
 
+#: "your next major period is Venus", "the next sub-period will be that of Ketu"
+_NEXT_PERIOD: Final = re.compile(
+    rf"\bnext\s+(?P<kind>major|main|sub)[- ]?period,?\s+(?:is|will\s+be|belongs\s+to|comes\s+from)\s+(?:that\s+of\s+|under\s+)?(?:the\s+)?(?P<lord>{_RULERS})\b"
+)
+_COMING: Final = {
+    "major": re.compile(rf"NEXT MAJOR PERIODS: ({_RULERS})"),
+    "sub": re.compile(rf"UPCOMING SUB-PERIODS: ({_RULERS})"),
+}
+
+
 def periods(answer: str, summary: str) -> Report:
     """What an answer says of the planetary periods running now, against the chart summary (ADR 0134). Only a sentence that
     says now is read: what follows, and what a text says of a period in general, is left alone."""
@@ -171,6 +182,14 @@ def periods(answer: str, summary: str) -> Report:
     if running is None:
         return report
     engine = dict(zip(("major", "sub", "sub-sub"), running.groups(), strict=True))
+    for m in _NEXT_PERIOD.finditer(answer):
+        kind = m["kind"].replace("main", "major")
+        comes = _COMING[kind].search(summary)
+        # the list of sub-periods may begin with the one that runs
+        if comes and comes[1] != engine[kind]:
+            report.checked += 1
+            if m["lord"] != comes[1]:
+                report.wrong.append(Wrong(m["lord"], "period", kind, comes[1], "next"))
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):
@@ -408,6 +427,8 @@ _RULES: Final = (
     rf"\b(?:lord|ruler) of (?:the|your)\s+(?P<h>{_OWN_HOUSES})(?!\s+from)\s*(?:is|,|:|—|–|-|\()?\s*(?:the\s+)?(?P<g>{_G})\b{_GOES_ON}",
     # "the 5th house is ruled by Jupiter", but not "the 9th and 3rd are ruled by Jupiter and Mercury"
     rf"(?<!rules the )(?<!rules your )(?<!ruling the )(?<!ruling your )(?<!lord of the )(?<!lord of your )\b(?P<h>{_HOUSES}) (?:is|are) (?:ruled|governed|owned|lorded) by (?:the\s+)?(?P<g>{_G})\b(?!\s*(?:and|,)\s+(?:the\s+)?(?:{_G})\b)",
+    # "your 10th house, Taurus, has Venus as its lord"
+    rf"\b(?P<h>{_ONE})(?:\s+house)?(?:\s*(?:,|\(|is)?\s*(?:{_S})\b\)?)?,?\s+(?:has|with)\s+(?:the\s+)?(?P<g>{_G})\s+as\s+(?:its|the|a)\s+(?:lord|ruler)\b",
     # "Saturn, your 6th and 7th lord", "Mercury in your chart is the 2nd and 11th lord"
     rf"(?<!from the )(?<!from your )\b(?P<g>{_G}),?\s+{_IS_ALSO}(?:(?:the|your)\s+)?(?P<h>{_NTHS})(?:[\s-]+house)?[\s-]+(?:lord|ruler)\b(?!['’]s){_GOES_ON}",
     # "Jupiter is the lord of your 5th and 8th houses"
@@ -526,11 +547,48 @@ _SIGN_RULED_BY: Final = re.compile(
 _SIGN_OWNED: Final = re.compile(
     rf"\b({_S}),?\s+(?:a\s+sign\s+)?(?:which|that)?\s*(?:the\s+)?({_G})\s+(?:owns|rules|governs)\b(?!\s+(?:the|your)\b)"
 )
+#: "the Sun and Mercury", but of "holds the Sun and Mercury, and Saturn aspects it" only the first two
+_WHO: Final = (
+    rf"((?:(?:the|your)\s+)?(?:{_G})\b(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*)(?:the\s+)?(?:{_G})\b(?!\s+(?:in\s+(?!it\b)|aspects?|rules?|owns?|casts?|looks?)))*)"
+    r"(?!['’]s|-)"
+)
 #: "your 12th house holds Jupiter, the Sun and Ketu", "the 9th is occupied by Mars"
 _HOUSE_HOLDS: Final = re.compile(
     rf"\b(?:[Tt]he|[Yy]our)\s+{_H}(?:\s+(?:house|bhava))?\s*([▲☽]?)(?:\s+(?:itself|here)|{_ITS_SUBJECT}|\s+(?:of|in)\s+(?:{_S}))?,?"
     r"\s+(?:also\s+|already\s+)?(?:holds?|contains?|hosts?|houses|is occupied by|is home to|is held by)\s+(?:your\s+)?"
-    rf"((?:the\s+)?(?:{_G})\b(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*)(?:the\s+)?(?:{_G})\b)*)(?!['’]s|-)"
+    rf"{_WHO}"
+)
+_ITS_SIGN: Final = rf"(?:\s*(?:,|\(|is(?:\s+in)?)?\s*(?:{_S})\b\)?)?"
+_THERE: Final = r"(?:in\s+it|there|here|inside(?:\s+it)?|within(?:\s+it)?)\b"
+#: not the one of "ruled by Saturn in the 5th and holds Ketu"
+_A_HOUSE: Final = rf"(?<!\bin )(?<!\bof )(?<!\bfrom )\b(?:[Tt]he|[Yy]our)\s+{_H}(?:\s+(?:house|bhava))?\s*([▲☽]?)"
+#: the other ways to say what stands in a house. Any graha could be named in them, and the seal said "2 of 2 checked", for the house and
+#: its sign fit each other: "Your 10th house, Taurus, holds Saturn" where only the Moon is there (ADR 0149)
+_ALSO_HOLDS: Final = tuple(re.compile(pattern) for pattern in (
+    # "your 10th house, Taurus, holds Saturn", "your 10th house is Taurus and contains Saturn"
+    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?(?:also\s+)?(?:holds?|contains?|hosts?|houses|is occupied by|is home to|is held by)\s+{_WHO}",
+    # "your 10th house, Taurus, has Saturn in it", but not "has Venus as its lord"
+    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that|with)\s+)?(?:has\s+|have\s+)?(?<=\s){_WHO}\s+(?:(?:placed|sitting|standing)\s+)?{_THERE}",
+    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?has\s+{_WHO}(?=\s*(?:[.;!]|$))",
+    # "in your 10th house, Taurus, you have Saturn", "in the 10th house there is Saturn"
+    rf"\b[Ii]n\s+(?:the|your)\s+{_H}(?:\s+(?:house|bhava))?\s*([▲☽]?){_ITS_SIGN},?\s+(?:you\s+(?:also\s+)?(?:have|find)|there\s+(?:is|are))\s+{_WHO}",
+    # "your 10th house is Taurus, and Saturn sits there", "..., where Saturn sits"
+    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:and|where|while|with)\s+{_WHO}\s+(?:is|are|sits?|stands?|lies?|rests?|sitting|standing)\s+(?:(?:placed|also)\s+)?{_THERE}",
+    rf"{_A_HOUSE}{_ITS_SIGN},?\s+where\s+{_WHO}\s+(?:sits?|stands?|lies?|rests?|is\s+placed|are\s+placed)(?=\s*(?:[.,;!]|$))",
+))  # fmt: skip
+#: "Rahu and Ketu sit in the 4th and 10th houses": one each, in that order
+_ONE_EACH: Final = re.compile(
+    rf"\b({_G})\s+and\s+(?:the\s+)?({_G})\s+(?:are|sit|stand|lie|rest|fall)\s+(?:placed\s+)?in\s+(?:the|your)\s+{_H}\s+and\s+(?:the\s+|your\s+)?{_H}(?:\s+houses?)?(?:,?\s+respectively)?\b(?!\s+from)"
+)
+#: "you were born with Mars in Scorpio", "Mars was in Scorpio when you were born". That "were" is no thought
+_BORN: Final = (
+    (re.compile(rf"\b[Yy]ou\s+were\s+born\s+with\s+(?:the\s+|your\s+|an?\s+)?({_G})\s+(?=in\b)"), r"At birth \1 is "),
+    (re.compile(r"\b[Yy]ou\s+were\s+born\s+when\s+"), "At birth "),
+    (re.compile(r"\bwhen\s+you\s+were\s+born\b"), "at birth"),
+)
+#: "the Sun is with Mercury in Leo": both are there
+_IS_WITH: Final = re.compile(
+    rf"\b({_G})\s+(?:is|sits|stands)\s+(?:together\s+)?with\s+(?:the\s+|your\s+)?({_G})\s+in\b"
 )
 _RISING: Final = (
     re.compile(rf"\b({_S})\s+is\s+(?:also\s+)?(?:the|your)\s+(?:ascendant|lagna|rising)(?:\s+sign)?\b"),
@@ -1074,6 +1132,8 @@ class _Checker:
                 )
 
     def sentence(self, sentence: str, dates: list[When]) -> None:
+        sentence = _ONE_EACH.sub(r"\1 is in the \3th house, and \2 is in the \4th house", sentence)
+        sentence = _IS_WITH.sub(r"\1 and \2 are in", sentence)
         self.at_birth = bool(_AT_BIRTH.search(sentence))
         self.either = not (self.at_birth or _YOURS.search(_FROM_MOON.sub(" ", _FROM_ASC.sub(" ", sentence))))
         # with a date it is about this sky, whatever else the texts say of it
@@ -1273,7 +1333,9 @@ class _Checker:
         sentence = self._frames(_FROM_ASC.sub(f" {_ASC} ", _FROM_MOON.sub(f" {_MOON} ", sentence)))
         self._signs_of_houses(sentence)
         # what a house holds is where those grahas are: turned round, it is read like any other place
-        return _HOUSE_HOLDS.sub(lambda m: f"{m[3]} are in the {m[1]}th house {m[2]}, ", sentence)
+        for form in (_HOUSE_HOLDS, *_ALSO_HOLDS):
+            sentence = form.sub(lambda m: f"{m[3]} are in the {m[1]}th house {m[2]}, ", sentence)
+        return sentence
 
     def _whose_signs(self, sentence: str, dates: list[When]) -> None:
         """ "From your Leo ascendant", "from your Moon in Gemini", "your ascendant is Leo"."""
@@ -1723,6 +1785,8 @@ class Reader:
         self.subject = about_it[1] if about_it else self.subject if not re.search(rf"\b(?:{_G})\b", whole) else ""
         named = named_dates.dates(whole, since)
         checker.spoken_of += [w for w in named if w.known and w.short]
+        for told, meant in _BORN:
+            whole = told.sub(meant, whole)
         sentence = "" if _NOT_SAID.search(whole) else _stated(whole)
         dates = named_dates.dates(sentence, since)
         if named and (middle := named[-1].middle):  # for the sentence after this one
@@ -1759,12 +1823,31 @@ def _others(m: re.Match[str]) -> list[str]:
     return [nth((int(m["house"]) + n - 1) % 12 + 1) for n in (4, 7, 9)] if 1 <= int(m["house"]) <= 12 else []
 
 
+_A_GRAHA: Final = re.compile(rf"\b({_G})\b")
+#: "the 4th from the Moon": where it is counted from, not whose place it is
+_THE_START_OF_COUNTING: Final = re.compile(r"\bfrom\s+(?:(?:the|your)\s+)?(?:(?:natal|birth|own)\s+)?$", re.IGNORECASE)
+
+
+def _clause_at(sentence: str, at: int) -> int:
+    """Where the clause begins in which that stands."""
+    return max((m.end() for m in _ENDS_CLAUSE.finditer(sentence, 0, at)), default=0)
+
+
+def _other_grahas(graha: str, chart: ChartFacts) -> list[str]:
+    """Three that stand in another sign at birth: "the Sun is in Cancer" is just as true of Venus here."""
+    signs = {p.graha: p.zodiac.sign_name for p in chart.planets}
+    others = [
+        g for g in ("Saturn", "Moon", "Mars", "Mercury", "Jupiter", "Sun", "Venus") if signs.get(g) != signs.get(graha)
+    ]
+    return others[:3]
+
+
 def coverage(answer: str, chart: ChartFacts, ayanamsa_name: str = "Lahiri", today: dt.date | None = None,
              about: Iterable[dt.date] = (), year: days.Span | None = None) -> tuple[int, int]:  # fmt: skip
     """How many of the positions the answer states were checked, and how many it states: (6, 8).
 
     A position is checked when a wrong value in its place would have been noticed, and that is tried out: the sentence is read again
-    with another sign, house, star or motion there. The number that was shown before counted what the reader had understood somehow, also
+    with another sign, house, star or motion there, and then with another graha (ADR 0149). The number that was shown before counted what the reader had understood somehow, also
     what it had read at another place than the reader of the answer would (ADR 0139). Stated are those in a sentence about a graha
     or about this chart. What a text says in general is no statement about it."""
     reader, checked, stated = Reader(chart, ayanamsa_name, today, about, year), 0, 0
@@ -1776,13 +1859,27 @@ def coverage(answer: str, chart: ChartFacts, ayanamsa_name: str = "Lahiri", toda
             as_it_is, about_it = reader.apart(), re.search(rf"\b(?:{_G}|ascendant|lagna)\b", piece)
             as_it_is.read(piece)
             general = as_it_is.checker.a_rule or not about_it
-            for at in _A_POSITION.finditer(piece):
-                noticed = []
-                for other in _others(at):
+
+            def notices(at: re.Match[str], others: list[str], piece: str = piece, known: Reader = as_it_is) -> bool:
+                noticed = 0
+                for other in others:
                     probe = reader.apart()
                     probe.read(piece[: at.start()] + other + piece[at.end() :])
-                    noticed.append(any(w not in as_it_is.report.wrong for w in probe.report.wrong))
-                found = sum(noticed) * 2 > len(noticed)
+                    noticed += any(w not in known.report.wrong for w in probe.report.wrong)
+                return noticed * 2 > len(others)
+
+            named = [g for g in _A_GRAHA.finditer(piece) if not _THE_START_OF_COUNTING.search(piece[: g.start()])]
+            held: dict[int, bool] = {}
+            for at in _A_POSITION.finditer(piece):
+                found = notices(at, _others(at))
+                # and whose position it is must count as well: the one named before it in its part of the sentence. Where the house comes
+                # first ("your 10th house, Taurus, holds Saturn") all that come after it
+                near = [g for g in named if _clause_at(piece, g.start()) == _clause_at(piece, at.start())]
+                mine = [g for g in near if g.start() < at.start()][-1:] or near or named
+                for g in mine if found else ():
+                    if g.start() not in held:
+                        held[g.start()] = notices(g, _other_grahas(g[1], chart))
+                    found = found and held[g.start()]
                 checked += found
                 stated += found or not general
             reader.read(piece)

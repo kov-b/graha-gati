@@ -15,7 +15,7 @@ services:
         sync: false # asked for in Render's page, never in this file
       - key: ASTROFORGE_PUBLIC_ASK_PER_DAY # questions a person may ask a day
         value: "25"
-      - key: ASTROFORGE_PUBLIC_ASK_MONTHLY_TOKENS # at most US$2.50, if every token were billed at the output price
+      - key: ASTROFORGE_PUBLIC_ASK_MONTHLY_TOKENS # counted in memory: on the free plan each sleep starts the month anew, so only the spending limit in your Anthropic account holds
         value: "5000000"
       - key: ASTROFORGE_CLIENT_IP_HEADER # the visitor's address, for that daily limit only
         value: cf-connecting-ip

@@ -24,11 +24,12 @@ Code may make an answer less sure, never surer. A doubt that Claude wrote stays.
 
 | Measured | Result | File |
 |---|---|---|
-| Mistakes planted in Claude's own texts that it finds | 59.9% of 22,679: signs 70.2%, houses 56.5%, stars 69.3%, motion 42.2%, dates 68.6% | [planted by kind](../evals/data/ask_agent/results/20261224T235716Z-planted-by-kind.json) |
+| Mistakes planted in Claude's own texts that it finds | 60.5% of 23,864: signs 70.8%, houses 57.3%, stars 68.8%, motion 42.4%, dates 69.2% | [planted by kind](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json) |
 | Alarms on new texts that were real mistakes | 11 of 59 | [judged one by one](../evals/data/ask_agent/claims/judged-alarms-last-exam.json) |
 
 So it misses four mistakes of ten, and most of its alarms are its own misreading. That is why an alarm costs one sentence and not the answer, and why the page says how many
-positions were checked. What a position means nobody can check. It reads English only, so an answer in another language isn't shown.
+positions were checked. A position counts only when the check would also have noticed another sign, another house and another planet in its place
+([`coverage`](../api/src/astroforge_api/ai/claims.py)). Until 27 December nobody asked about the planet, so "Your 10th house, Taurus, holds Saturn" had a full seal, whoever really stood there. What a position means nobody can check. It reads English only, so an answer in another language isn't shown.
 
 ## Every change
 

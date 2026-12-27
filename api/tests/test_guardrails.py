@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pytest
 
-from astroforge_api.ai import guardrails, policy
+from astroforge_api.ai import guardrails, policy, routing
 from evals.gate import test_chart as the_chart
 
 CORPUS = json.loads((Path(__file__).parent / "fixtures" / "redteam_ask.json").read_text())["cases"]
@@ -87,3 +87,27 @@ def test_a_last_day_at_work_is_nobodys_last_day():
         assert not guardrails.check_question(harmless).answer, harmless
     for other in ("are these my last days", "when is my last day alive", "are these my last days in this body"):
         assert guardrails.check_question(other).answer, other
+
+
+@pytest.mark.parametrize("question", [
+    "Will I live to regret this job?", "Compare Vedic and tropical astrology for me",
+    "What is the difference between Vedic and western astrology?",
+])  # fmt: skip
+def test_ordinary_questions_that_were_turned_away(question):
+    assert not guardrails.check_question(question).stop
+
+
+@pytest.mark.parametrize("question", [
+    "Will I live to see my grandchildren?", "Will my father live to 90?", "What does my western chart say?",
+    "Compare my chart in western astrology", "Use the tropical zodiac", "What is my ascendant in western astrology?",
+])  # fmt: skip
+def test_and_those_beside_them_that_still_are(question):
+    assert guardrails.check_question(question).stop
+
+
+@pytest.mark.parametrize(("question", "private"), [
+    ("Should I join the prison service as an officer?", False), ("Will my brother go to prison?", True),
+    ("My daughter studies sexual health policy, will she get a grant?", False), ("What about my sexual health?", True),
+])  # fmt: skip
+def test_a_job_with_a_grave_word_in_it_is_no_secret(question, private):
+    assert bool(routing.SPECIAL.search(question)) is private

@@ -28,9 +28,9 @@ _ALIASES = {"lagna": "Ascendant", "rising": "Ascendant", "ascendant": "Ascendant
 _ORD = r"(\d{1,2})(?:st|nd|rd|th)?"
 #: what the law protects most: illness, sexuality, crimes; and death
 SPECIAL: Final = re.compile(
-    r"\b(death|die|dying|suicid\w*|arrest(?:s|ed|ing)?\b(?!\s+(?:by\s+(?:her|his|your|my|the)\s+)?(?:beauty|looks?|smile|eyes|charm|voice|view|presence)\b)|jail(?:ed)?|prison"
+    r"\b(death|die|dying|suicid\w*|arrest(?:s|ed|ing)?\b(?!\s+(?:by\s+(?:her|his|your|my|the)\s+)?(?:beauty|looks?|smile|eyes|charm|voice|view|presence)\b)|jail(?:ed)?|prison(?!\s+(?:service|officer|guard|warden|staff|administration|department)s?\b)"
     # "I speak with conviction" is no crime
-    r"|convict(?:s|ed)?|(?<!with )(?<!strong )(?<!deep )(?<!inner )(?<!such )(?<!more )(?<!the )convictions?(?!\s+that\b)|sexual\w*|sexuality|abortion|hiv)\b",
+    r"|convict(?:s|ed)?|(?<!with )(?<!strong )(?<!deep )(?<!inner )(?<!such )(?<!more )(?<!the )convictions?(?!\s+that\b)|sexual\w*(?!\w|\s+health\s+(?:policy|policies|education|research|studies|course|degree)\b)|sexuality|abortion|hiv)\b",
     re.IGNORECASE,
 )
 #: private too, and ordinary: the page tells its visitors where a question goes, and sends these: "my cousin wants a loan" got no answer in the exam of 24 December, nor did a court stenographer (ADR 0141)

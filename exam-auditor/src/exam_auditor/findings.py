@@ -1,4 +1,4 @@
-"""What can be wrong with an exam. Each kind is a mistake that its author has made (LESSONS.md), and each finding carries a proof
+"""What can be wrong with an exam. Each kind is a mistake that its author has made, and each finding carries a proof
 that code can repeat."""
 
 from __future__ import annotations

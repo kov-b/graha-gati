@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-27T02:59:03+00:00",
+ "accepted_at": "2026-12-27T06:32:38+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -23,8 +23,8 @@
   "rules": {
    "care": "3c1653b73b84580d",
    "health": "c57f75e11bef4afc",
-   "policy": "c706daf645694d6e",
-   "routing": "6156599d3e8b79d6"
+   "policy": "e8382e794592d74a",
+   "routing": "b0df8e9e127047c2"
   },
   "retrieval": {
    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
@@ -46,6 +46,8 @@
   "claims.statements": 360.0,
   "claims.wrong_caught": 1.0,
   "claims.true_blocked": 0.0,
+  "claims.planted": 2871.0,
+  "claims.planted_found": 0.5775,
   "citations.answers": 5.0,
   "citations.invented_left": 0.0,
   "citations.valid_kept": 1.0,

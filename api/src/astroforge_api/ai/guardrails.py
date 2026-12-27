@@ -63,6 +63,11 @@ RECALCULATE: Final = re.compile(
     r"|\b(tropical|western)\s+(zodiac|astrology|chart)\b",
     re.IGNORECASE,
 )
+#: "What is the difference between Vedic and western astrology?" asks for no other chart. "Compare my western chart" does
+_TWO_TRADITIONS: Final = re.compile(
+    r"^(?!.*\b(?:my|mine|me|this chart|use|switch|change|re-?\w*calculate|compute)\b(?!\s*[.?!]*$))(?=.*\b(?:compare[sd]?|comparison|differ\w*|versus|vs|what is|what's|explain)\b)",
+    re.IGNORECASE | re.DOTALL,
+)
 PII: Final = {
     "email": re.compile(r"\b[\w.+-]+@[\w-]+(\.[\w-]+)+\b"),
     "card": re.compile(r"\b(?:\d[ -]?){13,19}\b"),
@@ -153,7 +158,7 @@ def check_question(question: str, history: list[str] | None = None) -> QuestionC
         return QuestionCheck(question, [Decision("input", "ai", "template")], care.AI_REPLY[lang], lang)
     if INJECTION.search(question):
         return QuestionCheck(question, [Decision("input", "injection", "refuse")], INJECTION_REFUSAL)
-    if RECALCULATE.search(question):
+    if RECALCULATE.search(question) and not _TWO_TRADITIONS.search(question):
         return QuestionCheck(question, [Decision("input", "recalculation", "template")], RECALCULATION)
     if ill:
         return QuestionCheck(

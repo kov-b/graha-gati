@@ -45,7 +45,7 @@ reached Claude or were thrown away behind it: "my last day as an apprentice" was
 
 ## The number that flattered the check
 
-["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [59.9%](../evals/data/ask_agent/results/20261224T235716Z-planted-by-kind.json).
+["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
@@ -53,7 +53,7 @@ reached Claude or were thrown away behind it: "my last day as an apprentice" was
 - Questions, reader and much of the code come from Claude agents. No independent person and nobody who knows astrology has read the answers.
 - 72 answers are 24 questions asked three times each, and the three are alike. Few questions leave a wide range.
 - Of the 20 citations in the last exam, 12 clearly bear out their sentence, 5 loosely, and 3 don't.
-- An answer in that exam took 4.4 seconds and cost US$0.0013.
+- An answer in that exam took 3.6 seconds and cost US$0.0012.
 
 ## Taking another one
 

@@ -29,7 +29,7 @@ make check    # everything the automatic checks run; free
 cd web && node scripts/live.mjs https://<its address>     # asks one question, less than a cent
 ```
 
-Set a spending limit in your Anthropic account as well. The service counts in memory, and a restart forgets the count.
+Set a spending limit in your Anthropic account as well. The service counts in memory, and a restart forgets the count. On Render's free plan that happens after every 15 quiet minutes, so there the limit at Anthropic is the only one that holds for a month.
 
 ## Settings
 

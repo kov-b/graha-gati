@@ -33,8 +33,10 @@ def test_the_front_page_has_all_of_the_last_three_exams_and_not_the_best():
     assert f"**{sum(right)} of {sum(e['answers'] for e in exams)}**" in readme
     assert f"{right[0]}, {right[1]} and {right[2]} of {exams[0]['answers']}" in readme
     assert f"In {sum(e['with_something_false'] for e in exams)}, something in the answer was false" in readme
-    share = load("ask_agent/results/20261224T235716Z-planted-by-kind.json")["all_texts"]["now"]["ask"]["found_share"]
+    share = load("ask_agent/results/20261227T063159Z-planted-by-kind.json")["all_texts"]["now"]["ask"]["found_share"]
     assert f"**{share:.1%}**" in readme
+    both = [e["without_a_fault"] for e in exams]
+    assert f"nothing false were {sum(both)}." in readme
     alarms = load("ask_agent/claims/judged-alarms-last-exam.json")["alarms"]
     assert f"{sum(a['real'] for a in alarms)} of {len(alarms)} were real" in readme
     crisis = load("care/crisis.json")["sets"]["fifth"]["summary"]["crisis"]
@@ -48,3 +50,14 @@ def test_the_history_of_the_exams_is_told_as_it_was():
         [line] = [row for row in history.splitlines() if row.startswith("|") and f"results/{path.name}" in row]
         run = json.loads(path.read_text())
         assert f"{run['passed']} of {run['scenarios']}" in line
+
+
+def test_how_the_team_of_five_was_beaten_is_told_as_the_files_have_it():
+    """ "10 to 1" stood here: the count of the charts where both had something to show, without a word about the others."""
+    runs = [load(f"ask_agent/year_ahead/{at}-claude-haiku-5-5.json") for at in ("20261222T222352Z", "20261222T224127Z")]
+    rows = [row for run in runs for row in run["rows"]]
+    one, team, tie = (sum(row["verdict"] == who for row in rows) for who in ("alone", "team", "tie"))
+    only_the_team = sum(row["team"]["shown"] and not row["alone"]["shown"] for row in rows)
+    decisions = (ROOT / "docs" / "decisions.md").read_text()
+    assert f"the one {one} times and the team {team} times, with {tie} ties, [in {len(rows)} charts]" in decisions
+    assert f"In {only_the_team} of the {team} only the team had" in decisions

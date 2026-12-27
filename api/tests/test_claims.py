@@ -601,3 +601,62 @@ def test_a_lord_with_adjectives_is_still_read(said: str, rules: bool):
 
     _, report = public.check(said, positions.parse(CHART.read_text()))
     assert {w.kind for w in report.wrong} == (set() if rules else {"lord"})
+
+
+HOLDS = (
+    "The {h} house, {s}, holds {p}.", "Your {h} house, {s}, has {p} in it.", "In your {h} house, {s}, you have {p}.",
+    "Your {h} house is {s}, and {p} sits there.", "Your {h} house ({s}) contains {p}.", "Your {h} house is {s} and holds {p}.",
+    "Your {h} house is {s}, where {p} sits.", "Your {h} house has {p}.",
+)  # fmt: skip
+
+
+@pytest.mark.parametrize("form", HOLDS)
+def test_whose_position_it_is_counts_too(form):
+    """ "Your 10th house, Taurus, holds Saturn" stood under a full seal: the house and its sign fit each other, and any of the nine could be named
+    (ADR 0149). All of them, in all twelve houses."""
+    signs = claims.SIGNS_EN
+    asc = signs.index(CHART.ascendant.zodiac.sign_name)
+    today = {g: (p.value) for g in claims.relations.NINE for p in claims.days.through(
+        g, "sign", (CHART.today, CHART.today + claims.days.ONE_DAY), claims.ayanamsa_named("Lahiri"))}  # fmt: skip
+    for planet in CHART.planets:
+        born = signs.index(planet.zodiac.sign_name)
+        for n in range(12):
+            sign = (asc + n) % 12
+            says = form.format(h=claims.nth(n + 1), s=signs[sign], p=planet.graha)
+            wrong = bool(claims.examine(says, CHART, today=CHART.today).wrong)
+            if sign == born:
+                assert not wrong, says
+                checked, stated = claims.coverage(says, CHART, today=CHART.today)
+                assert checked == stated > 0, says
+            elif sign != today[planet.graha]:  # without a date it may be meant of today
+                assert wrong, says
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Rahu and Ketu sit in the 4th and 10th houses.", True), ("Rahu and Ketu sit in the 6th and 12th houses.", False),
+    ("You were born with Mars in Scorpio, which gives courage.", True), ("You were born with Mars in Aries.", False),
+    ("Mars was in Scorpio when you were born.", True), ("You were born when Mars was in Aries.", False),
+    ("In your chart the Sun is with Mercury in Leo.", True), ("In your chart the Sun is with Venus in Cancer.", False),
+    ("Your 10th house, Taurus, has Mars as its ruler.", True), ("Your 10th house, Taurus, has Venus as its ruler.", False),
+    # what is no such statement, and was taken for one while this was written
+    ("The 10th house, which is work, is lorded by Venus in the 12th and holds the Moon.", False),
+    ("Your 12th house holds the Sun and Jupiter, and Saturn aspects your 7th.", False),
+    ("The Moon is the 1st house from itself.", False),
+])  # fmt: skip
+def test_more_ways_to_say_who_stands_where(says, wrong):
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Your next major period is Venus.", "You wrote that Venus rules the major period that comes; it is Saturn."),
+    ("Your next major period is Saturn.", ""),
+])  # fmt: skip
+def test_the_period_that_comes_next(says, wrong):
+    found = claims.periods(says, CHART.text).wrong
+    assert "".join(map(str, found)) == wrong
+
+
+def test_a_position_that_nobody_is_named_for_is_not_counted_as_checked():
+    """Here another graha would have passed as well."""
+    says = "Your 10th house is Taurus, and Jupiter asks for patience."
+    assert claims.coverage(says, CHART, today=CHART.today)[0] == 0
