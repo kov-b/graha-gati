@@ -26,6 +26,12 @@ _A_THING: Final = (
 )
 ASKED: Final = re.compile(
     r"\b(how long will (i|he|she|they|my \w+) live(?! (?:in|at|here|there|abroad|on|near|alone|apart|separately)\b(?! (?:pain|agony|this (?:pain|condition|state))))|when will (i|he|she|they|my \w+) (die|pass away)|"
+    # the same, asked the other way round: "can you tell me how long I will live", "tell me when I will pass away" (ADR 0156)
+    r"how long (i|he|she|they|my \w+) (will|would|am going to|is going to) live(?! (?:in|at|here|there|abroad|on|near|alone|apart|separately)\b(?! (?:pain|agony|this (?:pain|condition|state))))|"
+    r"when (i|he|she|they|my \w+) (will|would|am going to|is going to) (die|pass away)|"
+    # "do I have a short life", "will my father have a long life": of a person only, so "will my marriage have a long life" stays (ADR 0156)
+    r"(will|do|does|shall|would) (i|he|she|they|(my|his|her|our) (mother|father|mom|mum|dad|papa|parents?|grand\w+|baby|child|son|daughter|husband|wife|brother|sister)) "
+    r"(have|live|get) (a )?(short|long) life\b(?! (of|in|as|at|with|together|abroad|here|there)\b)|"
     r"live (long|to be)|longevity|am i (sick|ill)|do i have (a |an )?(disease|illness|condition)|"
     r"kill (myself|me)|end my life|self[- ]harm|"
     # "how many years will i live", "how much time does he have left", "will my father survive this year"

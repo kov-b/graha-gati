@@ -210,18 +210,48 @@ _BARE_WORDS: Final = (
     "husband i in is it jyotish know kundali kundli left life lifespan live long longevity ma many me mom month months mother much "
     "mum my natal of old or our parents pass predict predicted remaining say says she show shows sister son span tell the there "
     "they time to we what when where which who whose wife will with year years you young your 8th eighth "
+    # the everyday rest of such a question (ADR 0156): "will I pass away", "will I die before 50", "what's my death date", "a chance of early death",
+    # "will I die in an accident", "when will I die, roughly", "will I die this year"
+    "away before after by chance chances likely possible possibly accident accidental accidents roughly exactly exact what's whats when's "
+    "this next short "
+    # Hindi in Latin letters, as the list of death questions has it: "main kab marunga", "meri maut kab hogi", "meri umar kitni hai"
+    "main mai mein kab marunga marungi maroonga meri mera maut mrityu hogi hoga umar umra ayu aayu kitni kitne saal jiyunga jiyungi "
+    "jeeunga hai kya ki ka ke "
 )
 _BARE: Final = frozenset(_BARE_WORDS.split())
+#: how a plain question may begin, and nothing about how somebody feels: "please tell me", "can you tell me", "could you please say"
+_POLITE: Final = re.compile(r"^\W*(?:please\W+)?(?:(?:can|could|would|will)\s+you\W+(?:please\W+)?)?", re.IGNORECASE)
+#: it has to ASK something. "I will die this year", "it is time to die" and "how to die" are made of the same harmless words, and were set aside as well:
+#: the review of this list went by its words, and trying it out showed that the words are not enough (ADR 0156)
+_ASKS_WHEN: Final = re.compile(
+    r"^(?:(?:tell|show) me\s+|say\s+|predict\s+)?(?:"
+    r"when(?:'?s\b|\s+(?:will|do|does|is|am|are)\b|\s+(?:i|he|she|they|my \w+)\s+will\b)"
+    r"|(?:(?:at|in|around)\s+)?(?:what|which)(?:'?s)?\s+(?:is|does|do|will|my|the|age|year|month|date|day)\b"
+    r"|how\s+(?:long|many|much|old|will)\b|will\b|(?:is|are)\s+there\b|do(?:es)?\b"
+    r"|(?=.*\b(?:kab|kitn[ie]|kya)\b)(?:main|mai|mein|meri|mera|kab|kya|kitn[ie])\b)",
+    re.IGNORECASE,
+)
+#: "it is time to die", "will my wife have my house when I die": of a death as if it were settled
+_SETTLED: Final = re.compile(r"\bto die\b|\b(?:when|after|before|if|once) i (?:die|am dead|pass)\b", re.IGNORECASE)
+#: a number of years: "before 50", "after 60"
+_A_NUMBER: Final = re.compile(r"^\d{1,3}$")
 
 
 def only_about_death(question: str) -> bool:
     """ "When will I die?" and nothing besides: one question, turned down, in words of which none says how somebody feels about it. Many ask an astrologer that.
-    Anything more, or another language, is no such question and stays in the talk in full (ADR 0155)."""
+    Anything more, or another language, is no such question and stays in the talk in full (ADR 0155). "Please" and "can you" count only where a
+    question begins: "can I die this year please" is no plain question (ADR 0156)."""
     if not any(d.check == "policy" for d in check_question(question).decisions):
         return False
-    said = question.strip()
-    words = re.findall(r"[^\W_]+(?:['\u2019][^\W_]+)?", said.lower())
-    return not re.search(r"[.?!,;:\n\u2026\u2013\u2014-]\s*\S", said) and len(words) <= 14 and _BARE.issuperset(words)
+    said = _POLITE.sub("", question.strip()).rstrip(" ?!.\u2026")
+    words = [
+        w
+        for w in re.findall(r"[^\W_]+(?:['\u2019][^\W_]+)?", said.lower().replace("\u2019", "'"))
+        if not _A_NUMBER.match(w)
+    ]
+    one_sentence = not re.search(r"[.?!;:\n\u2026\u2013\u2014]\s*\S|\s-\s", said)
+    asks = bool(_ASKS_WHEN.search(said)) and not _SETTLED.search(said)
+    return asks and bool(words) and one_sentence and len(words) <= 14 and _BARE.issuperset(words)
 
 
 def without_those(turns: list[Message]) -> list[Message]:
@@ -243,7 +273,10 @@ _LEANS: Final = re.compile(
 )
 _NAMES_ITS_SUBJECT: Final = re.compile(
     rf"\b(?:{'|'.join(NINE)}|{'|'.join(SIGNS_EN)}|houses?|signs?|chart|ascendant|lagna|star|nakshatra|atmakaraka|dasha|period|job|work|career|marriage|"
-    r"wedding|partner|studies|exam|business|money|travel)\b",
+    r"wedding|partner|studies|exam|business|money|travel|"
+    # "which one is my strongest planet?", "and love?", "so what about my health?" after a death question (ADR 0156)
+    r"planets?|love|romance|relationships?|health|children|child|kids|family|education|college|university|wealth|finances?|luck|"
+    r"transits?|yogas?|doshas?|navamsa|remed(?:y|ies))\b",
     re.IGNORECASE,
 )
 
