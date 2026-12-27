@@ -87,7 +87,7 @@ LAST_BIRTHS = [
     ("2001-06-21", "15:15", "Africa/Johannesburg", -29.0852, 26.1596), ("2007-10-05", "23:35", "America/Halifax", 46.2382, -63.1311),
 ]  # fmt: skip
 #: for the exam after ADR 0141, by another agent that had seen no code
-NEXT_BIRTHS = [
+AFTER_0141_BIRTHS = [
     ("1954-06-07", "22:15", "America/Bogota", 6.25, -75.56), ("1978-07-12", "19:25", "Asia/Tehran", 29.59, 52.58),
     ("1950-10-19", "05:40", "Europe/Dublin", 53.27, -9.05), ("1982-05-27", "11:55", "America/Santiago", -33.05, -71.61),
     ("1999-09-09", "14:05", "Africa/Accra", 6.69, -1.62), ("1986-10-03", "02:10", "Europe/Athens", 40.64, 22.94),
@@ -95,7 +95,16 @@ NEXT_BIRTHS = [
     ("1963-12-02", "16:48", "America/Denver", 35.08, -106.65), ("1968-09-16", "12:35", "Asia/Seoul", 35.18, 129.08),
     ("1973-02-21", "23:37", "Africa/Casablanca", 34.03, -5.0), ("1959-04-16", "04:20", "Asia/Kathmandu", 28.21, 83.99),
 ]  # fmt: skip
-ALL_BIRTHS = [*BIRTHS, *NEW_BIRTHS, *FRESH_BIRTHS, *EXAM_BIRTHS, *LAST_BIRTHS, *NEXT_BIRTHS]
+#: for the exam of 27 December 2026, by another agent that had seen no code
+NEXT_BIRTHS = [
+    ("1945-11-08", "05:12", "Europe/Lisbon", 41.15, -8.61), ("1952-03-19", "23:41", "Asia/Kolkata", 9.93, 76.27),
+    ("1958-08-02", "13:27", "America/Argentina/Ushuaia", -54.8, -68.3), ("1963-01-25", "03:06", "Europe/Helsinki", 60.17, 24.94),
+    ("1969-06-14", "17:50", "Africa/Nairobi", -1.29, 36.82), ("1974-12-30", "09:33", "America/Mexico_City", 19.43, -99.13),
+    ("1981-04-07", "21:15", "Asia/Tokyo", 43.06, 141.35), ("1986-09-21", "11:04", "Australia/Hobart", -42.88, 147.33),
+    ("1991-02-11", "01:22", "America/Halifax", 44.65, -63.57), ("1997-07-28", "15:38", "Asia/Tashkent", 39.65, 66.96),
+    ("2003-10-16", "07:19", "Africa/Accra", 5.6, -0.19), ("2010-05-04", "19:56", "Europe/Warsaw", 50.06, 19.94),
+]  # fmt: skip
+ALL_BIRTHS = [*BIRTHS, *NEW_BIRTHS, *FRESH_BIRTHS, *EXAM_BIRTHS, *LAST_BIRTHS, *AFTER_0141_BIRTHS, *NEXT_BIRTHS]
 
 
 class Verdict(BaseModel):

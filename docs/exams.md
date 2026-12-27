@@ -48,5 +48,7 @@ By later, corrected rules the last exam would be 67. The published number stays 
 
 ## Taking another one
 
+[`tools/exam.sh`](../tools/exam.sh) does all of it in a folder of its own and puts the results on a branch, whatever they say.
+
 `make exam` costs about ten US cents. It refuses when there are no new questions. Have [new ones](../evals/data/ask_agent/scenarios_fresh.yaml) written by somebody who has seen neither the code nor how an answer is judged, with twelve births
 that are new as well (`NEXT_BIRTHS` in [`year_ahead.py`](../evals/year_ahead.py)). Don't read them before the exam. Once a failure has led to a change, the set is used up.
