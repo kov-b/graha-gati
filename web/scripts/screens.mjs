@@ -131,6 +131,19 @@ const SCREENS = {
       'kFamily',
     ].map((id) => [id, part(id)]),
   ),
+  // parts that only somebody at the level of a practitioner sees
+  ...Object.fromEntries(['kAV', 'kJaimini'].map((id) => [id, { ...part(id), kept: { level: 3 } }])),
+  points: {
+    at: '/?example=1',
+    kept: { level: 3 },
+    go: async (page) => {
+      for (const at of ['[data-mode="transits"]', '[data-tab="natal"]', '[data-sec="nAV"]']) {
+        await press(at)(page);
+        await page.waitForTimeout(300);
+      }
+      await page.locator('#nAV .kk-strip').waitFor();
+    },
+  },
   place: { at: '/', go: press('#locBtn') },
   settings: { at: '/', go: press('#settingsBtn') },
   glossary: { at: '/', go: press('#glossBtn') },

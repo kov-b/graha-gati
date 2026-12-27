@@ -3790,12 +3790,13 @@ body.rm .guide-ring { transition: none; }
 
 
 /* the kakshya timeline under Transit points and in the Kundali's Ashtakavarga (ADR 0160) */
+.avt td:nth-child(5) { min-width: 13rem; } /* the part now and the next one: two lines, not six, on a phone */
 .kk-ctl { padding: 6px 16px 0; }
 .kk-sum { margin: .55rem 16px 0; font-size: .9rem; line-height: 1.5; max-width: 82ch; }
 .kk-strip { display: flex; gap: 2px; height: 16px; margin: .6rem 16px .25rem; border-radius: 4px; overflow: hidden; }
 .kk-strip i { display: block; min-width: 2px; border: 1px solid var(--line-3); box-sizing: border-box; }
 .kk-strip i.on { background: var(--good); border-color: var(--good); }
-.kk-legend { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 0 16px .5rem; font-size: .75rem; color: var(--fg-3); }
+.kk-legend { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 0 16px .5rem; font-size: 13px; color: var(--fg-3); }
 .kk-legend i { display: inline-block; width: 10px; height: 10px; border: 1px solid var(--line-3); border-radius: 2px; vertical-align: -1px; margin-left: 6px; }
 .kk-legend i.on { background: var(--good); border-color: var(--good); }
 .kk-tbl tr.kk-on td:first-child { box-shadow: inset 3px 0 0 var(--good); }

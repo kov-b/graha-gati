@@ -76,7 +76,7 @@ export const SIGN3: Record<'sa' | 'en', string[]> = {
 export const MOTION_WORD: Record<string, string> = { D: 'Direct', R: 'Retrograde', S: 'Stationary' };
 export const HOUSE_WORD = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th'];
 export const NATAL_ORDER = ['Lagna', 'Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
-export const BUILD = 'Build 63 · 5 Oct 2026';
+export const BUILD = 'Build 64 · 27 Dec 2026';
 
 // ---------- calendar helpers ----------
 export const frac = (x: number): number => x - Math.floor(x);
