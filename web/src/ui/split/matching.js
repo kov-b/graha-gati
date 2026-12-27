@@ -1,7 +1,7 @@
 // Matching.
 
 import { V } from './_vars.js';
-import { $, HOUSE_WORD, MON, PN, S, T, buildCells, chipHTML, drawChart, esc, nakName, natalHouse, natalPoints, ordinal, rashiPrimary, renderFindForm, save, signHTML, tr } from './core.js';
+import { $, HOUSE_WORD, MON, PN, S, T, buildCells, chipHTML, drawChart, esc, nakName, natalHouse, natalPoints, ordinal, rashiPrimary, renderFindForm, save, signHTML, tr, cite } from './core.js';
 import { invalidate } from './ledger.js';
 import { convHTML } from './methods.js';
 import { chartOf, famParse, nakSymSVG } from './newcomer-hooks.js';
@@ -202,16 +202,19 @@ let GANA;
       badge(`Manglik · ${nm(sc.gP)}`, bothM ? 'cx' : mState(mg), mg.any ? (bothM ? 'both partners Manglik' : mg.dosha ? `Mars ${mg.live.map((x) => `${HOUSE_WORD[x.h - 1]} from ${x.name}`).join(', ')}` : mg.cancels[0] || '') : 'Mars not in those houses'),
     ].concat(sc.ten ? [badge('Rajju', sc.ten.rajju ? 'bad' : 'ok', RAJJU_N[RAJJU[sc.b.pts.Moon.d.nak]]), badge('Vedha', sc.ten.vedha ? 'bad' : 'ok', '')] : []).join('');
     const sum = `<p class="m-verdict ${v.veto ? 'veto' : ''}">${v.veto ? `<b>${esc(v.why)}.</b> ` : ''}${sc.ten ? `Ten poruthams: <b class="num">${fmtPts(v.total)}/36</b>, ${v.band} by ${v.src}${v.veto ? ', but the veto decides first' : ''}.` : `Ashtakoota: <b class="num">${fmtPts(v.total)}/36</b>, ${v.band} by ${v.src}${v.capped ? ', capped because Bhakoot fails' : ''}${v.veto ? ', but Nadi decides first' : ''}.`} ${swapLine(sc)}</p>`;
-    const tbl = (rows, title, ten) => `<h3 class="sub-h">${title}</h3><div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl m-ktbl"><thead><tr><th>${ten ? 'Porutham' : 'Koota'}</th><th>Points</th><th>${nm(sc.bP)}</th><th>${nm(sc.gP)}</th><th>Rule used</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r.st}${r.veto ? ' veto' : ''}"><td><b>${r.k}</b></td><td class="num">${fmtPts(r.pts)} / ${r.w}</td><td>${r.bv}</td><td>${r.gv}</td><td class="muted">${esc(r.rule)}${r.note ? `<br><span class="m-note2">${esc(r.note)}</span>` : ''}</td></tr>`).join('')}<tr class="tot"><td><b>Total</b></td><td class="num"><b>${fmtPts(rows.reduce((a, r) => a + r.pts, 0))} / 36</b></td><td colspan="3"></td></tr></tbody></table></div>`;
+    // ADR 0161: nothing on this screen has been checked against a classical text yet; say so where it is read
+    const practiceNote = `<p class="m-note3">${esc(tr("Common practice: the tables, pass marks and Manglik rules here follow today's almanacs and astrology software, which disagree with each other. Graha Gati has not yet checked them against a classical text."))}</p>`;
+    const tbl = (rows, title, ten) => `<h3 class="sub-h">${title} ${cite('matching')}</h3><div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl m-ktbl"><thead><tr><th>${ten ? 'Porutham' : 'Koota'}</th><th>Points</th><th>${nm(sc.bP)}</th><th>${nm(sc.gP)}</th><th>Rule used</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r.st}${r.veto ? ' veto' : ''}"><td><b>${r.k}</b></td><td class="num">${fmtPts(r.pts)} / ${r.w}</td><td>${r.bv}</td><td>${r.gv}</td><td class="muted">${esc(r.rule)}${r.note ? `<br><span class="m-note2">${esc(r.note)}</span>` : ''}</td></tr>`).join('')}<tr class="tot"><td><b>Total</b></td><td class="num"><b>${fmtPts(rows.reduce((a, r) => a + r.pts, 0))} / 36</b></td><td colspan="3"></td></tr></tbody></table></div>`;
     const mangTxt = (p, m) => `<li><b>${nm(p)}</b>: Mars in ${rashiPrimary(m.mars)}, ${m.hits.map((x) => `${HOUSE_WORD[x.h - 1]} from ${x.name === 'Lagna' ? 'the ascendant' : x.name === 'Moon' ? 'the Moon' : 'Venus'}${x.on ? (x.exc ? ' (sign exception)' : ' ✱') : ''}`).join(', ')}${m.tu ? '; birth time unknown, so the ascendant is not used' : ''}.${m.cancels.length ? ` Cancellations: ${m.cancels.join('; ')}.` : ''}</li>`;
     const pp = sc.ten ? `<p class="k-p">Papa Samya <small class="muted">(RoxyAPI / Tamil practice; no classical text gives these weights)</small>: ${nm(sc.bP)} ${papa(sc.b, !!sc.bP.tu)}, ${nm(sc.gP)} ${papa(sc.g, !!sc.gP.tu)}, ${papa(sc.b, !!sc.bP.tu) <= papa(sc.g, !!sc.gP.tu) ? 'balanced (the bride\'s is not heavier)' : 'the bride\'s total is heavier'}.</p>` : '';
     const charts = [sc.bP, sc.gP].map((p, i) => { const nc = i ? sc.g : sc.b; return `<div class="k-chart">${drawChart(S.chartStyle, buildCells(natalPoints(nc, null, false).filter((q) => !(p.tu && q.id === 'Lagna')), 1), p.tu ? null : nc.lagnaSign, 1, { title: 'D1', sub: 'Rasi', small: nm(p) })}<div class="k-cap"><span>${nm(p)}</span><span>Moon ${rashiPrimary(nc.pts.Moon.d.sign)} · ${nakName(nc.pts.Moon.d.nak)} ${nc.pts.Moon.d.pada}</span></div></div>`; }).join('');
     return `<div class="panel span2" id="kMatch">${head}
       <p class="panel-desc">${tr("The checks that decide first come first, then the points. Four of the eight koota tables differ between sources, so the tables are a named preset; each row says which rule it used. Several kootas depend on who is the bride and who the groom; for any pair, swap to see the other direction.")}</p>
+      ${practiceNote}
       <div class="m-badges">${badges}</div>${sum}
       ${tbl(sc.rows, 'Ashtakoota · 36 gunas')}
       ${sc.ten ? tbl(sc.ten.rows, 'Ten poruthams (Dashakoota)', true) + pp : ''}
-      <h3 class="sub-h">Manglik (Mars from the ascendant, Moon and Venus; 1st, 2nd, 4th, 7th, 8th, 12th)</h3><ul class="k-list m-mang">${mangTxt(sc.bP, mb)}${mangTxt(sc.gP, mg)}${bothM ? '<li>Both charts carry Manglik, which the listed rules treat as cancelling between them.</li>' : ''}</ul>
+      <h3 class="sub-h">Manglik (Mars from the ascendant, Moon and Venus; 1st, 2nd, 4th, 7th, 8th, 12th) ${cite('doshas')}</h3><ul class="k-list m-mang">${mangTxt(sc.bP, mb)}${mangTxt(sc.gP, mg)}${bothM ? '<li>Both charts carry Manglik, which the listed rules treat as cancelling between them.</li>' : ''}</ul>
       <p class="m-note3">Cancellation list after VedicMatch (sign exceptions, Jupiter with or aspecting Mars, the Moon with Mars, both partners Manglik); ✱ marks a live placement.</p>
       <h3 class="sub-h">The two charts</h3><div class="k-charts m-charts">${charts}</div>
       ${synHTML(sc, nm)}

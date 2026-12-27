@@ -1,6 +1,7 @@
 // Core.
 
 import { V } from './_vars.js';
+import { kakshyaNowHTML, kakshyaSectionHTML } from './kakshya.js';
 import {
   AB, BUILD, DAY, DURMU, HOUSE_WORD, KEY, MON, MONTHS, MOTION_WORD, NATAL_ORDER, PPD, RATES, RND, SA_NAME, SIGN3, VARA,
   WD, WD_FULL, aspectHouses, chipHTML, crc32, dayToYMD, daysInMonth, durmuhurtam, esc, fmtDur, fmtOffset, fmtRel,
@@ -1497,7 +1498,7 @@ let detailKey = '';
       return;
     }
     const jd = I.jd, L = LV(), sec = natalSection();
-    const key = `${ncKey}|${I.dayNum}|${I.h}:${I.mi}|${S.tz}|${S.names}|${S.deg}|${S.terms}|${S.shani}|${S.level}|${S.explain}|${sec}|${JSON.stringify(S.cross)}|${st.vargaMode}|${st.avOrder}|${st.houseRef}|${st.posD}|${st.posTransit}|${st.ahead}|${st.aheadType}|${st.pwSpan}|${st.dashaOpen ? Array.from(st.dashaOpen).join(',') : ''}|${S.loc ? S.loc.lat + ',' + S.loc.lon : ''}|${S.sunrise}|${S.chartStyle}|${st.gocharaRef}|${S.shaniRef}|${S.clock}|${S.dashaSys}|${S.houseSys}|${S.varshaPlace}|${st.varshaAge}|${st.varshaNatal}|${st.bhavaTr}|${JSON.stringify(S.alerts)}|${S.lang}`;
+    const key = `${ncKey}|${I.dayNum}|${I.h}:${I.mi}|${S.tz}|${S.names}|${S.deg}|${S.terms}|${S.shani}|${S.level}|${S.explain}|${sec}|${JSON.stringify(S.cross)}|${st.vargaMode}|${st.avOrder}|${st.houseRef}|${st.posD}|${st.posTransit}|${st.ahead}|${st.aheadType}|${st.pwSpan}|${st.kkPl}|${st.dashaOpen ? Array.from(st.dashaOpen).join(',') : ''}|${S.loc ? S.loc.lat + ',' + S.loc.lon : ''}|${S.sunrise}|${S.chartStyle}|${st.gocharaRef}|${S.shaniRef}|${S.clock}|${S.dashaSys}|${S.houseSys}|${S.varshaPlace}|${st.varshaAge}|${st.varshaNatal}|${st.bhavaTr}|${JSON.stringify(S.alerts)}|${S.lang}`;
     if (key === V.natalKey) return;
     V.natalKey = key;
     const n = S.natal;
@@ -1770,6 +1771,8 @@ let detailKey = '';
     // transit points (Build 39): each planet's ashtakavarga score where it is travelling now, and in the sign it moves to next.
     // The full table of your points is in Kundali › Ashtakavarga.
     B.nAV = () => {
+      // the kakshya each planet is in and when it changes, and the timeline for one planet (ADR 0160)
+      const kkSec = kakshyaSectionHTML(st.kkPl, jd, nc.signs, P.trueNode, desc);
       const rows = A.AV_PLANETS.map((pl) => {
         const q = P.byId[pl], sg = q.d.sign, b = nc.av.bav[pl][sg], sv = nc.av.sav[sg], nx = GG.nextChange(GG.BY_ID[pl], jd, 'sign', P.trueNode);
         const nb = nx ? nc.av.bav[pl][nx.to] : null, kk = A.kakshya(pl, q.lon, nc.signs);
@@ -1777,12 +1780,12 @@ let detailKey = '';
         return `<tr><td>${chipHTML(pl, 'sm')} ${PN(pl)}</td><td>${signHTML(sg)} <small class="muted">${HOUSE_WORD[natalHouse(sg, nc.moonSign) - 1]} ${tr('from Moon')}</small></td>
           <td><span class="av-pips ${tone}" title="${b} of 8">${Array.from({ length: 8 }, (_, i) => `<i class="${i < b ? 'on' : ''}"></i>`).join('')}</span> <b class="num">${b}</b><small class="muted">/8</small></td>
           <td class="num ${sv >= 28 ? 'gochara-ok' : sv < 25 ? 'gochara-bad' : ''}">${sv}</td>
-          <td>${kk.bindu == null ? '—' : `${PN(kk.lord)} ${kk.bindu ? '<b class="gochara-ok">●</b>' : '○'}`}</td>
+          <td>${kk.bindu == null ? '—' : kakshyaNowHTML(pl, jd, nc.signs, P.trueNode)}</td>
           <td>${nx ? `${esc(rashiPrimary(nx.to))} <b class="num ${nb >= 5 ? 'gochara-ok' : nb <= 3 ? 'gochara-bad' : ''}">${nb}</b> <small class="muted">${esc(fmtDate(nx.jd))}</small>` : '—'}</td></tr>`;
       }).join('');
       return `<div class="panel span2" id="nAV"><div class="panel-head"><h2>${tr('Transit points')} ${help('ashtakavarga')}</h2><div class="side"><button type="button" class="btn quiet sm" data-mode-go="kundali" data-ksec-go="kAV">${tr('Your full table: Kundali')}</button></div></div>
         ${desc("A transit gives what its house promises in proportion to the points it finds there. Each planet's own ashtakavarga (bhinnashtakavarga) from your chart counts how many of the eight contributors put a point in the sign it is crossing now: 5 or more is strong, 4 middling, 3 or fewer weak. The sign's total (sarvashtakavarga) is out of 56, 28 being average. The kakshya is the eighth of the sign the planet is in now and whether its lord gave a point. The last column is the sign it moves into next, with the points waiting there.")}
-        <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl avt"><thead><tr><th>${tr('Planet')}</th><th>${tr('Now in')}</th><th>${tr('Its points there')}</th><th>${tr('Sign total')}</th><th>Kakshya</th><th>${tr('Next sign')}</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+        <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl avt"><thead><tr><th>${tr('Planet')}</th><th>${tr('Now in')}</th><th>${tr('Its points there')}</th><th>${tr('Sign total')}</th><th>Kakshya</th><th>${tr('Next sign')}</th></tr></thead><tbody>${rows}</tbody></table></div>${kkSec}</div>`;
     };
     B.natalCross = () => {
       const Cx = S.cross;
@@ -2858,6 +2861,7 @@ export function init() {
   if (!['transits', 'kundali'].includes(S.mode)) S.mode = null;
    // null: not chosen yet, the welcome asks
   if (!['bphs', 'common'].includes(S.avLists)) S.avLists = 'bphs';
+  if (!['7', '8'].includes(S.karakas)) S.karakas = '8'; // the chara karakas (ADR 0159): Parashara's eight by default
   A.setAvVariant(S.avLists);
   if (!['579', '7', 'none'].includes(S.nodeAsp)) S.nodeAsp = '579';
   A.setNodeAspects(S.nodeAsp);
@@ -3119,6 +3123,8 @@ export function init() {
     if (md) { S.cross.mode = md.dataset.crossMode; save(); V.natalKey = ''; V.dayKey = ''; detailKey = ''; invalidate(); }
     const sh = e.target.closest('[data-shani]');
     if (sh) { S.shani = sh.dataset.shani; save(); V.natalKey = ''; detailKey = ''; invalidate(); }
+    const kkp = e.target.closest('[data-kk-pl]');
+    if (kkp) { st.kkPl = kkp.dataset.kkPl; V.natalKey = ''; invalidate(); }
     const vg = e.target.closest('[data-varga]');
     if (vg) { st.vargaMode = vg.dataset.varga; V.natalKey = ''; invalidate(); }
     const ao = e.target.closest('[data-av-order]');
@@ -3315,6 +3321,7 @@ export function init() {
     if (k === 'sunrise') dayCache.clear();
     if (k === 'node' || k === 'dashaYear') { ncKey = ''; natalTickKey = ''; }
     if (k === 'avLists') { A.setAvVariant(S.avLists); ncKey = ''; natalTickKey = ''; }
+    if (k === 'karakas') V.kKey = ''; // the Kundali redraws with the other count
     if (k === 'nodeAsp') { A.setNodeAspects(S.nodeAsp); ncKey = ''; natalTickKey = ''; skyChartKey = ''; }
     if (k === 'ayan') { const I0 = instant(st.T); try { if (!st.live) history.replaceState(null, '', `#${I0.y}-${pad2(I0.m)}-${pad2(I0.d)}-${pad2(I0.h)}${pad2(I0.mi)}`); sessionStorage.setItem('graha-gati:tab', st.tab); } catch (e) { /* ignore */ } location.reload(); return; }
     if (k === 'shaniRef') natalTickKey = '';

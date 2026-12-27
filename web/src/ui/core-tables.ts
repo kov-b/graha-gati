@@ -591,6 +591,16 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
       hint: 'The Tajika year chart is cast where the person is at the solar return. Birth place is the common software default; pick My location to use the place set in the header.',
     },
     {
+      key: 'karakas',
+      label: 'Chara karakas',
+      lvl: 2,
+      opts: [
+        ['8', 'Eight, with Rahu'],
+        ['7', 'Seven, no nodes'],
+      ],
+      hint: "Which planets compete to be the Atmakaraka and the other Jaimini karakas. BPHS gives both counts. Eight: Sun to Saturn and Rahu, Rahu's degree counted from the end of its sign because it moves backward, so a Rahu early in a sign can be the Atmakaraka. Seven: Sun to Saturn, no node, and the Matrikaraka and Putrakaraka as one karaka. Ketu is never a chara karaka. Changes the Atmakaraka, the Karakamsa and the karaka table.",
+    },
+    {
       key: 'avLists',
       label: 'Ashtakavarga lists',
       lvl: 3,

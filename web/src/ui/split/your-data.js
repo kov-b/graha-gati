@@ -125,7 +125,7 @@ import { invalidate } from './ledger.js';
   async function vaultDeleteRemote() { if (VAULT.ref) { try { await VAULT.ref.delete(); } catch (e) { /* ignore */ } } }
 
   // ---------- export, import, erase ----------
-  const VAULT_SETTINGS = ['lang', 'level', 'terms', 'names', 'deg', 'theme', 'chartStyle', 'ayan', 'node', 'nodeAsp', 'sunrise', 'masa', 'dashaYear', 'houseSys', 'avLists', 'shani', 'shaniRef', 'clock', 'region'];
+  const VAULT_SETTINGS = ['lang', 'level', 'terms', 'names', 'deg', 'theme', 'chartStyle', 'ayan', 'node', 'nodeAsp', 'sunrise', 'masa', 'dashaYear', 'houseSys', 'avLists', 'karakas', 'shani', 'shaniRef', 'clock', 'region'];
   function vaultExportText() {
     vaultEnsureIds();
     const settings = {}; for (const k of VAULT_SETTINGS) if (S[k] != null) settings[k] = S[k];

@@ -201,6 +201,12 @@ export const SRC: Record<string, Source> = {
     where: 'Doshas',
     why: 'These are checked as they are commonly practised, especially in marriage matching; the app does not tie them to a verse. Kaal Sarpa in particular is not found in BPHS or the other texts cited here.',
   },
+  matching: {
+    kind: 'practice',
+    topic: 'Matching: the Ashtakoota and porutham tables and their pass marks',
+    where: 'Matching',
+    why: "Taken from today's almanacs and astrology software (each row names the one it follows), which disagree with each other. Not yet checked against a classical text: Muhurta Chintamani for the Ashtakoota, a South Indian muhurta text for the poruthams.",
+  },
 };
 
 /** the visitor's notes, by rule and by rule and reading */

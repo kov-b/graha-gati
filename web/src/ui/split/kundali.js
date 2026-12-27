@@ -3,6 +3,7 @@
 import { V } from './_vars.js';
 import { $, A, DASHA_LEVELS, DAY, GG, GLOSS, HOUSE_WORD, HR, KEY, LG, LV, MON, NATAL_ORDER, PN, S, T, WD_FULL, applyLevel, attachCitySearch, charaOf, chipHTML, cite, dashaChain, degMin, drawChart, ensureOption, enterView, esc, fmtAngle, fmtDate, fmtDateTime, fmtOffset, glyph, hadStored, hm, icsText, instant, jdOfLocal, levelLink, nakName, natalChart, natalForm, natalFormSync, ncKey, offerDownload, ordinal, pad2, pakshaLabel, positions, profileOffSec, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, saveNatal, setProfile, setText, shadbalaOf, sign3, signHTML, srcBrief, st, styleLink, tithiLabel, tr, trx, tzLabel, varshaPanel, wireNatalForm, ymdToDay, yoginiOf, zglyph } from './core.js';
 import { KI } from './kundali-intro.js';
+import { kakshyaSectionHTML } from './kakshya.js';
 import { KS } from './chart-studio.js';
 import { vaultForget } from './your-data.js';
 import { invalidate, marginHTML, measure } from './ledger.js';
@@ -89,6 +90,23 @@ let kGochar = null;
   const kSign = (name) => { const i = K.SGN.indexOf(name); return i < 0 ? esc(name) : signHTML(i); };
   const kPl = (id) => `<span class="k-pl">${chipHTML(id, 'xs')}${PN(id)}</span>`;
   const kTag = (txt, cls) => `<span class="tag ${cls || ''}">${txt}</span>`;
+  // ADR 0159: the chara karakas, seven or eight (Settings). The kit gives Parashara's eight, as the original does: Sun to
+  // Saturn and Rahu, Rahu counted from the end of its sign since it moves backward. Seven, BPHS's other count (Sharma,
+  // ch. 34 v. 13-17 and notes): Sun to Saturn, no node, the Matrikaraka and Putrakaraka one karaka. Ketu is
+  // never one. Returns the table, the Atmakaraka and the Karakamsa.
+  const CK_NAMES = ['Atmakaraka', 'Amatyakaraka', 'Bhratrikaraka', 'Matrikaraka', 'Pitrikaraka', 'Putrakaraka', 'Gnatikaraka', 'Darakaraka'];
+  function charaKarakas(lons, count) {
+    const inSign = (l) => ((l % 30) + 30) % 30;
+    const ck = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].map((p) => [p, inSign(lons[p])]);
+    if (count === 8) ck.push(['Rahu', 30 - inSign(lons.Rahu)]);
+    ck.sort((a, b) => b[1] - a[1]);
+    const names = count === 8 ? CK_NAMES : CK_NAMES.filter((n) => n !== 'Putrakaraka').map((n) => (n === 'Matrikaraka' ? 'Matri-Putrakaraka' : n));
+    const chara = ck.map((x, i) => ({ karaka: names[i], planet: x[0], deg: +x[1].toFixed(3) }));
+    const AK = chara[0].planet;
+    return { chara, AK, karakamsa: K.SGN[A.vargaSign(lons[AK], 9)] };
+  }
+  // ADR 0159: with eight chara karakas Rahu's degree is counted from the end of its sign; say so wherever Rahu leads
+  const rahuNote = () => tr('Rahu counted from the end of its sign (eight chara karakas, Settings)');
   const DIG_CLS = { Exalted: 't-uccha', Moolatrikona: 't-moola', 'Own sign': 't-own', "Friend's sign": 't-friend', 'Neutral sign': '', "Enemy's sign": 't-enemy', Debilitated: 't-neecha' };
   const kDig = (d) => kTag(esc(d), DIG_CLS[d] || '');
   const kAndList = (x) => (x.length < 2 ? (x[0] || '') : x.slice(0, -1).join(', ') + ' and ' + x[x.length - 1]);
@@ -143,13 +161,14 @@ let kGochar = null;
   function kundaliChart() {
     const nc = natalChart();
     if (!nc) { KC = null; return null; }
-    const key = `${ncKey}|${S.node}|${S.dashaYear}|${S.avLists}|${S.houseSys}|${S.sunrise}|${S.nodeAsp}`;
+    const key = `${ncKey}|${S.node}|${S.dashaYear}|${S.avLists}|${S.houseSys}|${S.sunrise}|${S.nodeAsp}|${S.karakas}`;
     if (key === kcKey && KC) return KC;
     kcKey = key; kGochar = null;
     K.setTrueNode(S.node === 'true'); K.setAvVariant(S.avLists); K.setNodeAspects(S.nodeAsp);
     const n = S.natal;
     const tzmin = profileOffSec(n) / 60;
     const C = K.buildChart(nc.jd, nc.lat, nc.lon, tzmin, n.label || '');
+    if (S.karakas === '7') Object.assign(C, charaKarakas(C.lons, 7)); // seven chara karakas, no node (ADR 0159)
     C.dashas = kDashas(nc);
     C.balance = { lord: nc.dasha.lord0, years: nc.dasha.balanceYears };
     const sun = kBirthSunrise(nc);
@@ -212,7 +231,7 @@ let kGochar = null;
       L.push(`FUNCTIONAL (Parashara ch. 34 for ${C.lagna}): benefics ${X.yogakaraka.ben.join(', ')}; malefics ${X.yogakaraka.mal.join(', ')}; yoga: ${X.yogakaraka.yoga}.`);
       L.push('SHADBALA rupas (required, % of minimum, rank): ' + K.G7A.map((p) => `${p} ${C.shadbala[p].rupas} (${(C.shadbala[p].required / 60).toFixed(1)}, ${Math.round(C.shadbala[p].pct)}%, #${C.shadbala[p].rank})`).join(', '));
       L.push('SARVASHTAKAVARGA by house 1-12: ' + Array.from({ length: 12 }, (_, i) => C.sav[(C.lagna_idx + i) % 12]).join(',') + '. Bhinnashtakavarga of each planet in its own sign: ' + K.G7A.map((p) => `${p} ${C.bav[p][C.SG[p]]}`).join(', ') + '. Shodhya pindas: ' + K.G7A.map((p) => `${p} ${X.pindas[p].sodhyaPinda}`).join(', '));
-      L.push(`JAIMINI: ${C.chara.map((c) => `${c.karaka} ${c.planet}`).join(', ')}. Karakamsa ${C.karakamsa}. Arudha lagna ${C.arudhas[0].sign}, Upapada ${C.arudhas[11].sign}.`);
+      L.push(`JAIMINI (${S.karakas === '7' ? 'seven chara karakas, Sun to Saturn' : 'eight chara karakas, Rahu counted from the end of its sign'}): ${C.chara.map((c) => `${c.karaka} ${c.planet}`).join(', ')}. Karakamsa ${C.karakamsa}. Arudha lagna ${C.arudhas[0].sign}, Upapada ${C.arudhas[11].sign}.`);
       Object.keys(C.vargas).forEach((k) => { const v = C.vargas[k]; L.push(`${k} (asc ${v.asc_sign}): ${K.G9A.map((p) => `${p}=${K.SGN[v.pos[p].sign]}/H${v.pos[p].house}`).join(', ')}`); });
       L.push(FULL ? `PANCHANGA AT BIRTH: ${C.panchanga.tithi}, ${C.panchanga.vara}, ${C.panchanga.nakshatra}, yoga ${C.panchanga.yoga}, karana ${C.panchanga.karana}, lunar month ${nc.masaName}.`
         : `PANCHANGA AT BIRTH: ${C.panchanga.tithi}, ${C.panchanga.nakshatra}, yoga ${C.panchanga.yoga}, karana ${C.panchanga.karana} (weekday and lunar month withheld).`);
@@ -352,7 +371,7 @@ let kGochar = null;
         <span class="kp-sign">${zglyph(d.sign)} ${rashiPrimary(d.sign)} <span class="num">${fmtAngle(d.deg)}</span></span>
         <span class="kp-row"><small>${T('nakshatra')}</small><span>${nakName(d.nak)} ${T('padaAb')}${d.pada} <span class="muted">· lord ${PN(A.starLord(nc.pts[id].lon))}</span></span></span>
         <span class="kp-row"><small>${tr('House')}</small>${id === 'Lagna' ? '1st · the self' : `${kOrd(h)} · ${esc(A.HOUSE_MEANING[h - 1].split(',').slice(0, 2).join(',').toLowerCase())}`}</span>
-        <span class="kp-foot">${p ? `<span class="ks-dig ${DIG_CLS[p.dignity] || ''}">${esc(p.dignity)}</span>` : `<span class="ks-dig">${esc(C.asc.element)}, ${esc(C.asc.mode.toLowerCase())}</span>`}${C.vargottama.includes(id) ? '<span class="ks-dig t-vargottama">vargottama</span>' : ''}${C.AK === id ? '<span class="ks-dig t-friend">Atmakaraka</span>' : ''}</span>
+        <span class="kp-foot">${p ? `<span class="ks-dig ${DIG_CLS[p.dignity] || ''}">${esc(p.dignity)}</span>` : `<span class="ks-dig">${esc(C.asc.element)}, ${esc(C.asc.mode.toLowerCase())}</span>`}${C.vargottama.includes(id) ? '<span class="ks-dig t-vargottama">vargottama</span>' : ''}${C.AK === id ? `<span class="ks-dig t-friend"${id === 'Rahu' ? ` title="${esc(rahuNote())}"` : ''}>${tr('Atmakaraka')}${id === 'Rahu' ? '*' : ''}</span>` : ''}</span>
         ${sb ? `<span class="kp-str"><span class="ks-bar"><i style="width:${Math.min(100, sb.pct / 2).toFixed(0)}%"></i></span><small class="num">${Math.round(sb.pct)}%</small></span>` : ''}</button>`;
     }).join('')}</div>`;
   }
@@ -371,7 +390,7 @@ let kGochar = null;
       ['Functional', `For a ${rashiPrimary(L)} ascendant Parashara counts ${X.yogakaraka.ben.map(PN).join(', ')} as benefic and ${X.yogakaraka.mal.map(PN).join(', ')} as malefic by ownership; yoga from ${esc(X.yogakaraka.yoga)}. ${cite('yogakaraka', L)}`],
       ['Yogas', formed.length ? `${formed.map(esc).join(', ')}${A_.raja.length ? `; ${A_.raja.length} raja yoga link${A_.raja.length > 1 ? 's' : ''}` : ''}${A_.dhana.length ? `; ${A_.dhana.length} dhana yoga link${A_.dhana.length > 1 ? 's' : ''}` : ''}${A_.vipareeta.length ? `; ${A_.vipareeta.map((v) => v.name.replace(' Yoga', '')).join(', ')}` : ''}.` : 'No named combination forms; the chart is read from its lords and strengths.'],
       ['Doshas', present.length ? present.map(esc).join('; ') + '.' : 'None of the common afflictions is present.'],
-      ['Jaimini', `Atmakaraka ${kPl(C.AK)}, Amatyakaraka ${kPl(C.chara[1].planet)}, Darakaraka ${kPl(C.chara[7].planet)}; Karakamsa ${esc(C.karakamsa)}, Arudha lagna ${esc(C.arudhas[0].sign)}, Upapada ${esc(C.arudhas[11].sign)}.`],
+      ['Jaimini', `Atmakaraka ${kPl(C.AK)}, Amatyakaraka ${kPl(C.chara[1].planet)}, Darakaraka ${kPl(C.chara[C.chara.length - 1].planet)}; Karakamsa ${esc(C.karakamsa)}, Arudha lagna ${esc(C.arudhas[0].sign)}, Upapada ${esc(C.arudhas[11].sign)}.`],
     ];
     if (run) items.push(['Now', `${PN(run.md.lord)} major period until ${fmtDate(run.md.ej)}, ${PN(run.ad.lord)} sub-period until ${fmtDate(run.ad.ej)}: ${esc(K.AD_RELATION(C, run.md.lord, run.ad.lord).text)}.`]);
     return `<h3 class="sub-h">At a glance</h3><dl class="kv k-glance">${items.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
@@ -445,7 +464,7 @@ let kGochar = null;
     if (!C) return;
     const sec = kSection(), nowDay = Math.floor(kNow());
     KI.sync(nc, C, sec);
-    const key = `${kcKey}|${sec}|${S.varshaPlace}|${S.loc ? S.loc.lat + ',' + S.loc.lon : ''}|${st.varshaAge}|${st.varshaNatal}|${S.chartStyle}|${S.names}|${S.deg}|${S.terms}|${S.lang}|${S.clock}|${S.tz}|${kst.varga}|${kst.avShow}|${kst.gc}|${kst.gcFrom}|${kst.gcTo}|${S.kGcRef}|${kst.open ? Array.from(kst.open).join(',') : ''}|${V.kAskLog.length}|${kst.busy}|${kSample === null}|${nowDay}|${S.natalIdx}|${S.natals.length}`;
+    const key = `${kcKey}|${sec}|${S.varshaPlace}|${S.loc ? S.loc.lat + ',' + S.loc.lon : ''}|${st.varshaAge}|${st.varshaNatal}|${S.chartStyle}|${S.names}|${S.deg}|${S.terms}|${S.lang}|${S.clock}|${S.tz}|${kst.varga}|${kst.avShow}|${kst.gc}|${kst.gcFrom}|${kst.gcTo}|${S.kGcRef}|${kst.open ? Array.from(kst.open).join(',') : ''}|${V.kAskLog.length}|${kst.busy}|${kSample === null}|${nowDay}|${S.natalIdx}|${S.natals.length}|${st.kkPl}|${sec === 'kAV' ? Math.floor(kNow() * 24) : ''}`;
     if (key === V.kKey) return;
     V.kKey = key;
     const n = S.natal, secs = K_SECTIONS(), shown = sec === 'all' ? secs.map((x) => x[0]) : [sec];
@@ -536,7 +555,7 @@ export function init() {
     const rk = `${nc.jd}|${nc.lat}|${nc.lon}|${S.chartStyle}|${S.houseSys}`, rv = rk !== kRevealKey ? ' k-reveal' : ''; kRevealKey = rk;
     const styleSeg = styleLink();
     const pa = C.panchanga, bp = GG.tzParts(nc.ms, n.tz), birthWd = new Date(ymdToDay(bp.y, bp.m, bp.d) * DAY).getUTCDay();
-    const kv = [['Lunar day', `${pakshaLabel(nc.tithi)} ${tithiLabel(nc.tithi)} <small>(${esc(pa.tithi)})</small>`], ['Weekday', `${WD_FULL[birthWd]}${pa.vara !== WD_FULL[birthWd] ? ` <small>· ${esc(pa.vara)} by sunrise</small>` : ''}, ruled by ${PN(pa.vara_lord)}`], ['Birth star', `${nakName(nc.moonNak)} · ${T('pada')} ${nc.pts.Moon.d.pada} <small>lord ${PN(A.starLord(nc.pts.Moon.lon))}</small>`], ['Name syllable', (() => { const q = namaSyllable(nc.pts.Moon.lon); return `<b>${q.en}</b> <span class="cal-nat" lang="hi">${q.dev}</span> <small>the nama akshara of ${nakName(q.nak)} quarter ${q.pada}; the star's four are ${q.all.join(', ')}</small>`; })()], ['Yoga · karana', `${esc(pa.yoga)} · ${esc(pa.karana)}`], ['Lunar month', esc(nc.masaName)], ['Moon phase', `${Math.round(pa.moon_phase)}% through the lunar month · ${nc.tithi < 15 ? 'waxing' : 'waning'}`], ['Sunrise at birth', C.sunriseGG ? `${(() => { const q = GG.tzParts(GG.jdToMs(C.sunriseGG), n.tz); return hm(q.h, q.mi); })()} <small>(${esc(tzLabel(GG.jdToMs(C.sunriseGG), n.tz))})</small>` : 'not computable at this latitude'], ['Atmakaraka', `${kPl(C.AK)} <small>Karakamsa ${esc(C.karakamsa)}</small>`], ['Arudha lagna · Upapada', `${kSign(C.arudhas[0].sign)} · ${kSign(C.arudhas[11].sign)}`], ['Ayanamsa', `${esc(GG.ayanamsaName())} ${fmtAngle(GG.ayanamsa(nc.jd))}`]];
+    const kv = [['Lunar day', `${pakshaLabel(nc.tithi)} ${tithiLabel(nc.tithi)} <small>(${esc(pa.tithi)})</small>`], ['Weekday', `${WD_FULL[birthWd]}${pa.vara !== WD_FULL[birthWd] ? ` <small>· ${esc(pa.vara)} by sunrise</small>` : ''}, ruled by ${PN(pa.vara_lord)}`], ['Birth star', `${nakName(nc.moonNak)} · ${T('pada')} ${nc.pts.Moon.d.pada} <small>lord ${PN(A.starLord(nc.pts.Moon.lon))}</small>`], ['Name syllable', (() => { const q = namaSyllable(nc.pts.Moon.lon); return `<b>${q.en}</b> <span class="cal-nat" lang="hi">${q.dev}</span> <small>the nama akshara of ${nakName(q.nak)} quarter ${q.pada}; the star's four are ${q.all.join(', ')}</small>`; })()], ['Yoga · karana', `${esc(pa.yoga)} · ${esc(pa.karana)}`], ['Lunar month', esc(nc.masaName)], ['Moon phase', `${Math.round(pa.moon_phase)}% through the lunar month · ${nc.tithi < 15 ? 'waxing' : 'waning'}`], ['Sunrise at birth', C.sunriseGG ? `${(() => { const q = GG.tzParts(GG.jdToMs(C.sunriseGG), n.tz); return hm(q.h, q.mi); })()} <small>(${esc(tzLabel(GG.jdToMs(C.sunriseGG), n.tz))})</small>` : 'not computable at this latitude'], ['Atmakaraka', `${kPl(C.AK)} <small>Karakamsa ${esc(C.karakamsa)}${C.AK === 'Rahu' ? ` · ${esc(rahuNote())}` : ''}</small>`], ['Arudha lagna · Upapada', `${kSign(C.arudhas[0].sign)} · ${kSign(C.arudhas[11].sign)}`], ['Ayanamsa', `${esc(GG.ayanamsaName())} ${fmtAngle(GG.ayanamsa(nc.jd))}`]];
     const born = kBornLine(n, nc);
     return `<div class="panel span2" id="kChart"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${LG() === 'en' ? `${rashiPrimary(nc.lagnaSign)} rising` : `${T('lagna')} ${rashiPrimary(nc.lagnaSign)}`}</small></h2><div class="side">${styleSeg}<button type="button" class="btn quiet sm" data-hk="share-chart" title="${tr('An image of this chart with no name, date or place on it')}">${tr('Share chart image')}</button><span class="eyebrow">born ${born}</span></div></div>
       <p class="panel-desc">${trx("The rasi chart, the navamsa and the bhava chalit ({0} cusps) drawn in the style you read; the chart style also applies to the transit half. Houses in the tables are whole-sign from the ascendant, as Parashara counts them.", `The sky at the birth, as Indian astrologers draw it (rasi), and the finer drawing they read beside it (navamsa). The twelve fields are the houses, one for each part of a life.`, S.houseSys === 'placidus' ? 'Placidus' : S.houseSys === 'equal' ? 'Equal' : 'Sripati')}</p>
@@ -556,7 +575,7 @@ export function init() {
     const rows = [C.asc].concat(C.planets).map((p) => {
       const a = p.name === 'Ascendant', id = a ? 'Lagna' : p.name;
       const d = nc.pts[id];
-      const notes = [p.combust ? kTag(`Combust ${p.sun_sep}°`, 't-asta') : '', C.vargottama.includes(p.name) ? kTag('Vargottama', 't-vargottama') : '', C.AK === p.name ? kTag('Atmakaraka', 't-natal') : '', !a && C.chara.find((c) => c.planet === p.name) && C.AK !== p.name ? kTag(esc(C.chara.find((c) => c.planet === p.name).karaka), '') : '', a ? '' : (C.benefics.includes(p.name) ? kTag('Benefic', 't-good') : kTag('Malefic', 't-bad')), !a && A.gandanta(d.lon) ? kTag('Gandanta', 't-gandanta') : ''].filter(Boolean).join('');
+      const notes = [p.combust ? kTag(`Combust ${p.sun_sep}°`, 't-asta') : '', C.vargottama.includes(p.name) ? kTag('Vargottama', 't-vargottama') : '', C.AK === p.name ? (p.name === 'Rahu' ? `<span class="tag t-natal" title="${esc(rahuNote())}">${tr('Atmakaraka')}*</span>` : kTag('Atmakaraka', 't-natal')) : '', !a && C.chara.find((c) => c.planet === p.name) && C.AK !== p.name ? kTag(esc(C.chara.find((c) => c.planet === p.name).karaka), '') : '', a ? '' : (C.benefics.includes(p.name) ? kTag('Benefic', 't-good') : kTag('Malefic', 't-bad')), !a && A.gandanta(d.lon) ? kTag('Gandanta', 't-gandanta') : ''].filter(Boolean).join('');
       return `<tr>${td('Planet', '', kPl(id))}${td('Longitude', 'num', fmtAngle(d.d.deg))}${td('Sign · house', '', `${signHTML(d.d.sign)} <span class="muted">· ${kOrd(p.house)}</span><div class="muted" style="font-size:11px">${esc(p.element)}, ${esc(p.mode.toLowerCase())}</div>`)}${td('Star · quarter', '', `${nakName(d.d.nak)} <span class="muted">${T('padaAb')}${d.d.pada}</span><div class="muted" style="font-size:11px">star lord ${PN(A.starLord(d.lon))} · sub ${PN(A.subLord(d.lon))}</div>`)}${td('Dignity', '', a ? '<span class="muted">Rising point</span>' : kDig(p.dignity))}${td('Five-fold', 'small', a ? '<span class="muted">Not applicable</span>' : esc(p.compound))}${td('Motion', '', a ? '<span class="muted">Reference</span>' : p.retro ? kTag('Retrograde', 't-bad') : kTag('Direct', ''))}${td('Notes', '', `<span class="k-tags">${notes || '<span class="muted">none</span>'}</span>`)}</tr>`;
     }).join('');
     const rel = K.G7A.map((a) => `<tr><td>${kPl(a)}</td>${K.G7A.map((b) => (a === b ? '<td class="muted">·</td>' : `<td class="${/Great friend|Friend/.test(C.rel[a][b].compound) ? 'gochara-ok' : /enemy|Enemy/.test(C.rel[a][b].compound) ? 'gochara-bad' : 'muted'}" title="natural ${C.rel[a][b].natural}, temporal ${C.rel[a][b].temporal}">${esc(C.rel[a][b].compound)}</td>`)).join('')}</tr>`).join('');
@@ -624,7 +643,8 @@ export function init() {
       ${body}
       <h3 class="sub-h">Reductions and pindas ${cite('avReduce')}</h3>
       <p class="panel-desc">${tr("Trikona reduction removes what the three signs of each trine hold in common (a trine with an empty sign is left alone); ekadhipatya reduction settles the two signs of one lord (Cancer and Leo exempt) by whether each is occupied. The reduced points, multiplied by the sign values Aries 7, Taurus 10, Gemini 8, Cancer 4, Leo 10, Virgo 5, Libra 7, Scorpio 8, Sagittarius 9, Capricorn 5, Aquarius 11, Pisces 12 give the rasi pinda; the points in the signs the seven planets occupy, multiplied by Sun 5, Moon 5, Mars 8, Mercury 5, Jupiter 10, Venus 7, Saturn 5, the graha pinda; their sum is the shodhya pinda used for the planet's transit timing.")}</p>
-      <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Planet</th><th>After trikona</th><th>After ekadhipatya</th><th>Rasi pinda</th><th>Graha pinda</th><th>Shodhya pinda</th></tr></thead><tbody>${pin}</tbody></table></div></div>`;
+      <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Planet</th><th>After trikona</th><th>After ekadhipatya</th><th>Rasi pinda</th><th>Graha pinda</th><th>Shodhya pinda</th></tr></thead><tbody>${pin}</tbody></table></div>
+      ${kakshyaSectionHTML(st.kkPl, kNow(), nc.signs, S.node === 'true', (t) => `<p class="panel-desc">${t}</p>`)}</div>`;
   };
   KB.kAvastha = (C, A_, X, nc) => {
     const rows = A_.avasthas.map((a) => { const lj = X.avasthas.lajjitadi.find((x) => x.planet === a.planet), sy = X.avasthas.sayanadi.find((x) => x.planet === a.planet); return `<tr><td>${kPl(a.planet)}</td><td class="num">${a.deg}°</td><td>${esc(a.baladi)}</td><td>${esc(a.jagradadi)}</td><td>${esc(a.deeptadi)}</td><td>${lj.states.length ? lj.states.map((s) => kTag(`${s} (${K.LAJJITADI_EN[s]})`, s === 'Garvita' || s === 'Mudita' ? 't-good' : 't-bad')).join(' ') : '<span class="muted">none</span>'}</td><td>${kTag(`${sy.name} (${sy.en})`, sy.tone === 'good' ? 't-good' : sy.tone === 'hard' ? 't-bad' : '')}</td></tr>`; }).join('');
@@ -666,11 +686,21 @@ export function init() {
       ${kFold('Every check written out, with its positions and cancellations', `<div class="k-dets">${items}${aff.map((y) => `<details class="k-det"><summary><span>${esc(y.name)}</span>${kTag(y.present ? 'Present' : 'Absent', y.present ? 't-bad' : 't-good')}</summary><div class="k-body"><p>${esc(y.detail)}</p><p class="muted">${esc(y.effect)}</p></div></details>`).join('')}</div>`, 3)}</div>`;
   };
   KB.kJaimini = (C, A_, X, nc) => {
-    const kar = C.chara.map((c) => `<tr><td>${esc(c.karaka)}</td><td>${kPl(c.planet)}</td><td class="num">${c.deg.toFixed(3)}°</td><td class="small muted">${({ Atmakaraka: 'the self, the soul\'s desire', Amatyakaraka: 'career, counsel, the mind at work', Bhratrikaraka: 'siblings, teachers, courage', Matrikaraka: 'mother, home, learning', Pitrikaraka: 'father, lineage, fortune', Putrakaraka: 'children, disciples, intellect', Gnatikaraka: 'kin, rivals, illness', Darakaraka: 'spouse, partnerships' })[c.karaka]}</td></tr>`).join('');
+    // ADR 0159: which count the table uses, and what the other count would make the Atmakaraka
+    const otherAK = charaKarakas(C.lons, S.karakas === '7' ? 8 : 7).AK;
+    const rIn = (((C.lons.Rahu % 30) + 30) % 30).toFixed(3), rCount = (30 - +rIn).toFixed(3);
+    const kNote = S.karakas === '7' && otherAK === C.AK
+      ? ' ' + tr('Settings counts seven chara karakas here: Sun to Saturn, with no node, and the Matrikaraka and Putrakaraka as one. Eight gives the same Atmakaraka.')
+      : S.karakas === '7'
+      ? ' ' + trx('Settings counts seven chara karakas here: Sun to Saturn, with no node, and the Matrikaraka and Putrakaraka as one. With eight the Atmakaraka would be {0}.', `Settings counts seven chara karakas here: Sun to Saturn, with no node, and the Matrikaraka and Putrakaraka as one. With eight the Atmakaraka would be ${PN(otherAK)}.`, PN(otherAK))
+      : C.AK === 'Rahu'
+        ? ' ' + trx('Rahu is the Atmakaraka here: it stands at {0}° in its sign, which counts as {1}° from the end. With seven chara karakas (Settings) the Atmakaraka would be {2}.', `Rahu is the Atmakaraka here: it stands at ${rIn}° in its sign, which counts as ${rCount}° from the end. With seven chara karakas (Settings) the Atmakaraka would be ${PN(otherAK)}.`, rIn, rCount, PN(otherAK))
+        : '';
+    const kar = C.chara.map((c) => `<tr><td>${esc(c.karaka)}</td><td>${kPl(c.planet)}</td><td class="num">${c.planet === 'Rahu' ? `${(((C.lons.Rahu % 30) + 30) % 30).toFixed(3)}° <small class="muted">${tr('counted from the end')}: ${c.deg.toFixed(3)}°</small>` : `${c.deg.toFixed(3)}°`}</td><td class="small muted">${({ Atmakaraka: 'the self, the soul\'s desire', Amatyakaraka: 'career, counsel, the mind at work', Bhratrikaraka: 'siblings, teachers, courage', Matrikaraka: 'mother, home, learning', 'Matri-Putrakaraka': 'mother and children, home and learning', Pitrikaraka: 'father, lineage, fortune', Putrakaraka: 'children, disciples, intellect', Gnatikaraka: 'kin, rivals, illness', Darakaraka: 'spouse, partnerships' })[c.karaka]}</td></tr>`).join('');
     const aru = C.arudhas.map((a) => `<tr><td>${esc(a.pada)}</td><td class="num">${a.house}</td><td>${kSign(a.sign)}</td><td class="num">${a.from_lagna}</td><td>${K.G9A.filter((p) => C.SG[p] === K.SGN.indexOf(a.sign)).map((p) => chipHTML(p, 'xs')).join(' ') || '<span class="muted">none</span>'}</td></tr>`).join('');
     const arg = X.argala.map((r) => `<tr><td><b class="num">${r.house}</b> ${signHTML(r.sign)}</td><td>${r.shubha.length ? r.shubha.map((x) => `${chipHTML(x.p, 'xs')}<small class="muted">${x.at}${x.status === 'contested' ? '?' : ''}</small>`).join(' ') : '<span class="muted">none</span>'}</td><td>${r.papa.length ? r.papa.map((x) => `${chipHTML(x.p, 'xs')}<small class="muted">${x.at}${x.status === 'contested' ? '?' : ''}</small>`).join(' ') : '<span class="muted">none</span>'}</td><td>${r.blocked.length ? r.blocked.map((x) => `${chipHTML(x.p, 'xs')}<small class="muted">${x.at} by ${x.by.map(PN).join(', ')}</small>`).join(' ') : '<span class="muted">none</span>'}</td></tr>`).join('');
     return `<div class="panel span2" id="kJaimini"><div class="panel-head"><h2>${tr('Jaimini')} <small class="muted">karakas, arudhas, argala</small> <button type="button" class="help" data-gloss="argala" aria-label="Explain">?</button></h2><span class="eyebrow">${cite('jaimini')}</span></div>
-      <p class="panel-desc">${tr("Parashara carries the sign-based system too. The eight chara karakas rank the planets by degree within their signs (Rahu counted from the end of its sign); the Atmakaraka is the soul's own planet, and the transit half's Chara dasha runs on these signs. The arudha padas project each house: count from the house to its lord and as far again, with the exception that a pada falling in the house itself or its 7th moves ten signs on. Argala is intervention: planets in the 2nd, 4th and 11th from a house (the 5th secondarily, malefics in the 3rd) act on it, unless more planets in the 12th, 10th, 3rd (or 9th) obstruct them.")}</p>
+      <p class="panel-desc">${tr("Parashara carries the sign-based system too. The eight chara karakas rank the planets by degree within their signs (Rahu counted from the end of its sign); the Atmakaraka is the soul's own planet, and the transit half's Chara dasha runs on these signs. The arudha padas project each house: count from the house to its lord and as far again, with the exception that a pada falling in the house itself or its 7th moves ten signs on. Argala is intervention: planets in the 2nd, 4th and 11th from a house (the 5th secondarily, malefics in the 3rd) act on it, unless more planets in the 12th, 10th, 3rd (or 9th) obstruct them.")}${esc(kNote)}</p>
       <div class="k-two"><div><h3 class="sub-h">Chara karakas</h3><div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Karaka</th><th>Planet</th><th>Degree</th><th>Stands for</th></tr></thead><tbody>${kar}</tbody></table></div></div>
       <div><h3 class="sub-h">Arudha padas</h3><div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Pada</th><th>Of house</th><th>Sign</th><th>From asc.</th><th>Planets there</th></tr></thead><tbody>${aru}</tbody></table></div></div></div>
       <h3 class="sub-h">Argala on each house ${cite('argala')} <small class="muted">number = the house from which the planet intervenes; ? = contested by an equal number of obstructers</small></h3>
@@ -796,6 +826,7 @@ export function init() {
     if (t.closest('[data-report]')) { S.kSec = 'all'; save(); V.kKey = ''; invalidate(); setTimeout(() => window.print(), 600); return; }
     const vg = t.closest('[data-k-varga]'); if (vg) { kst.varga = +vg.dataset.kVarga; V.kKey = ''; invalidate(); return; }
     const av = t.closest('[data-k-av]'); if (av) { kst.avShow = av.dataset.kAv; V.kKey = ''; invalidate(); return; }
+    const kkp = t.closest('[data-kk-pl]'); if (kkp) { st.kkPl = kkp.dataset.kkPl; V.kKey = ''; V.natalKey = ''; invalidate(); return; }
     const gc = t.closest('[data-k-gc]'); if (gc) { kst.gc = gc.dataset.kGc; kst.gcFrom = ''; kst.gcTo = ''; V.kKey = ''; invalidate(); return; }
     const gr = t.closest('[data-k-gcref]'); if (gr) { S.kGcRef = gr.dataset.kGcref; save(); V.kKey = ''; invalidate(); return; }
     if (t.closest('[data-k-chain]')) { kst.open = null; V.kKey = ''; invalidate(); return; }
