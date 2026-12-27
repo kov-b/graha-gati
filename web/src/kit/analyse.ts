@@ -424,7 +424,8 @@ export function analyse(C: Chart) {
           : 'Swapna (dreaming)';
     let dee;
     // BPHS, the avastha chapter, v. 8-10. "Vikala" stood for combust here, "Khala" for debilitated, and Kopa never came (ADR 0151)
-    if (isEx(p)) dee = 'Deepta (radiant)';
+    // by the degree, as the dignity is shown: the Moon at 16° Taurus is in her moolatrikona, so Swastha (BPHS ch. 3, ADR 0157)
+    if (byN[p]!.dignity === 'Exalted') dee = 'Deepta (radiant)';
     else if (isOwn(p) || isMT(p)) dee = 'Swastha (at ease)';
     else if (byN[p]!.combust) dee = 'Kopa (angry, combust)';
     else if (C.malefics.some((q) => q !== p && conj(q, p))) dee = 'Vikala (crippled, with a malefic)';

@@ -43,7 +43,7 @@ ASCENDANT: Final = re.compile(
     rf"^ASCENDANT: ({_SIGN}), ({_NAK})\. Navamsa ascendant (?:{_SIGN})\. Moon sign (?:{_SIGN}), birth star (?:{_NAK})\.$"
 )
 PLANET: Final = re.compile(
-    rf"^ ({_GRAHA}): ({_SIGN}), house ({_HOUSE}), ({_NAK}) \(star lord (?:{_GRAHA})\), (?:{_DIGNITY}), "
+    rf"^ ({_GRAHA}): ({_SIGN}), house ({_HOUSE}), ({_NAK}) \(star lord (?:{_GRAHA})\), ({_DIGNITY}), "
     rf"(RETROGRADE|direct)(?:, COMBUST)?(?:, vargottama)?$"
 )
 #: Every line that the page writes, whole. A line used to be known by its beginning alone, and behind "DOSHAS: none." a stranger could
@@ -102,6 +102,8 @@ class PublicPlanet:
     nakshatra: PublicNakshatra
     house: int
     retrograde: bool
+    #: the page's own word for it, by the degree: "Moolatrikona" for the Moon at 16° Taurus, where the sign alone says exalted (ADR 0157)
+    dignity: str | None = None
 
     @property
     def bhava(self) -> int:  # the summary has whole-sign houses only
@@ -168,10 +170,10 @@ def parse(text: str) -> PublicChart:
             m = PLANET.match(line) if seen and seen[-1] == "PLANETS:" else None
             if not m:
                 raise Refused("planet-line")
-            g, sign, house, nak, motion = m.groups()
+            g, sign, house, nak, dignity, motion = m.groups()
             planets.append(
                 PublicPlanet(
-                    g, PublicZodiac(sign, None), PublicNakshatra(nak, None), int(house), motion == "RETROGRADE"
+                    g, PublicZodiac(sign, None), PublicNakshatra(nak, None), int(house), motion == "RETROGRADE", dignity
                 )
             )
             continue

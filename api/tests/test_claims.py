@@ -502,9 +502,9 @@ def test_an_eclipse_needs_a_date():
     "Please check the dates of Saturn's next entries into Aquarius and then Capricorn against an ephemeris.",
     "Saturn, the natal lord of your 6th and 7th, aspects your 2nd house and sits in your 5th.",
     "Venus sits in the same house as the exalted Jupiter, in Cancer.",
-    "Your Moon sits in the 10th house, exalted, and your Mars in the 9th, in its own sign.",
+    "Your Moon sits in the 10th house, in her moolatrikona, and your Mars in the 9th, in its own sign.",
     "The 12th house holds the Sun, Jupiter (exalted), Venus and Ketu.",
-    "When Saturn reaches Taurus on 8 August 2029, it is in the same house as your exalted Moon.",
+    "When Saturn reaches Taurus on 8 August 2029, it is in the same house as your vargottama Moon.",
 ])  # fmt: skip
 def test_right_answers_to_new_questions_that_were_sent_back(says):
     assert [str(w) for w in claims.examine(says, CHART, "Lahiri", CHART.today).wrong] == []
@@ -586,12 +586,12 @@ def test_and_the_wrong_ones_in_those_forms(says, wrong):
 
 @pytest.mark.parametrize(("said", "rules"), [
     # on the live page, under "12 of 14 checked": Venus rules it
-    ("Your Moon, the exalted and vargottama lord of this 10th house, is itself in Taurus.", False),
+    ("Your Moon, the vargottama lord of this 10th house, is itself in Taurus.", False),
     ("Your Moon, the lord of this 10th house, is strong.", False),
-    ("The Moon is your exalted 10th lord.", False),
+    ("The Moon is your vargottama 10th lord.", False),
     ("Your 10th house is Taurus, and the Moon sits in it as the sign's own ruler of comfort and steadiness.", False),
     ("Your 9th house is Aries, and Mars sits in it as the sign's own ruler.", True),
-    ("Your Moon, the exalted and vargottama lord of the 12th house, is in Taurus.", True),
+    ("Your Moon, the vargottama lord of the 12th house, is in Taurus.", True),
     ("Jupiter, the exalted lord of your 5th and 8th houses, sits in the 12th.", True),
     ("Saturn, your retrograde 6th and 7th lord, sits in the 5th.", True),
 ])  # fmt: skip
@@ -647,7 +647,7 @@ def test_whose_position_it_is_counts_too(form):
     ("Your 10th house, the part of the chart about work, is Taurus, and Saturn sits in it, so your work is tied to comfort.", True),
     ("Your 10th house is Taurus, and the only planet in it at birth is the Moon.", False),
     ("Your 10th house is Taurus, and the only planet in it at birth is Saturn.", True),
-    ("Your 10th house of career is Taurus, where the Moon sits, exalted.", False),
+    ("Your 10th house of career is Taurus, where the Moon sits, in her moolatrikona.", False),
     ("Your 10th house of career is Taurus, where Saturn sits, strong.", True),
     ("Saturn is at its strongest in Capricorn, its own sign.", False),  # "strongest" is not always "exalted"
     # two that a review got past the check
@@ -677,3 +677,29 @@ def test_a_position_that_nobody_is_named_for_is_not_counted_as_checked():
 def test_the_simple_answer_behind_the_big_button_is_counted_as_checked():
     says = "Your 10th house, the part of the chart about work, is Taurus, and the Moon sits in it."
     assert claims.coverage(says, CHART, today=CHART.today) == (2, 2)
+
+
+#: BPHS ch. 3: the Moon is exalted in the first 3 degrees of Taurus only, and the rest of the sign is her moolatrikona. The page knows the degree and
+#: says so in the summary; the first answer on the live page called the Moon at 16 degrees of Taurus exalted, and "4 of 4 checked" stood under it (ADR 0157)
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("Your 10th house is Taurus, and the Moon sits in it at birth. That placement is strong: the Moon is exalted there.", True),
+    ("Your Moon sits in the 10th house, exalted.", True),
+    ("The Moon is exalted in your chart.", True),
+    ("The Moon is exalted in Taurus.", False),  # where she is exalted, said of no chart
+    ("The Moon is in Taurus, in its moolatrikona.", False),
+    ("Your Moon sits in the 10th house, in Taurus.", False),
+    # with the sign it is a rule for everybody, but not when it is said of "your Moon"
+    ("Your Moon is exalted in Taurus.", True),
+    ("Your natal Moon is exalted in Taurus.", True),
+    ("Your Moon sits in the 10th house, exalted in Taurus.", True),
+    ("Your Jupiter is exalted in Cancer.", False),
+    ("The Moon is exalted in the first 3 degrees of Taurus.", False),
+    ("Mercury is exalted in the first 15 degrees of Virgo.", False),
+    ("The Moon is exalted in the first 3 degrees of Leo.", True),
+])  # fmt: skip
+def test_the_moon_past_three_degrees_of_taurus_is_not_exalted(says, wrong):
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+def test_the_summary_keeps_the_pages_word_for_each_planet():
+    assert {p.graha: p.dignity for p in CHART.planets}["Moon"] == "Moolatrikona"

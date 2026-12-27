@@ -5,6 +5,8 @@ from __future__ import annotations
 import datetime as dt
 from pathlib import Path
 
+import pytest
+
 from astrology_core import BirthProfile, compute_natal_chart
 from evals import summary
 
@@ -31,3 +33,22 @@ def test_the_nodes_dignity_follows_the_pages_tables():
     assert [summary._node_dignity("Rahu", s) for s in (1, 7, 10, 9, 4, 8)] == [
         "Exalted", "Debilitated", "Own sign", "Friend's sign", "Enemy's sign", "Neutral sign"]  # fmt: skip
     assert summary._node_dignity("Ketu", 7) == "Exalted"  # exaltation before its own sign
+
+
+def test_the_nodes_have_their_moolatrikonas():  # BPHS, the chapter on the effects of the dashas, v. 34 (ADR 0157)
+    assert (summary._node_dignity("Rahu", 2), summary._node_dignity("Ketu", 8)) == ("Moolatrikona", "Moolatrikona")
+
+
+@pytest.mark.parametrize(("graha", "lon", "label"), [
+    ("Moon", 31.0, "Exalted"), ("Moon", 33.5, "Moolatrikona"), ("Moon", 46.5, "Moolatrikona"),
+    ("Mercury", 160.0, "Exalted"), ("Mercury", 167.0, "Moolatrikona"), ("Mercury", 172.0, "Own sign"),
+    ("Sun", 25.0, "Exalted"), ("Moon", 213.0, "Debilitated"),
+])  # fmt: skip
+def test_the_moon_and_mercury_are_exalted_in_part_of_the_sign_only(graha, lon, label):  # BPHS ch. 3 (ADR 0157)
+    from types import SimpleNamespace as N
+
+    from astrology_core.chart import _dignity as engine
+
+    sign = int(lon // 30)
+    p = N(graha=graha, zodiac=N(sign=sign, degree_in_sign=lon - 30 * sign), dignity=engine(graha, lon))
+    assert summary._dignity(p) == label

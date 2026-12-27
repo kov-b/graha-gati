@@ -233,6 +233,9 @@ def test_when_i_was_born_is_at_birth():
 
 @pytest.mark.parametrize(("question", "reply"), [
     ("Is my Mars exalted?", "No. At birth Mars was in Aries, your 9th house, and direct. Mars is exalted in Capricorn."),
+    # at 16 degrees of Taurus: "No. ... in Taurus. The Moon is exalted in Taurus" would say yes and no (ADR 0157)
+    ("Is my Moon exalted?", "No. At birth the Moon was in Taurus, your 10th house. The Moon is exalted in the first 3 degrees of Taurus."),
+    ("Is my Mercury exalted?", "No. At birth Mercury was in Leo, your 1st house, and direct. Mercury is exalted in the first 15 degrees of Virgo."),
     ("Was Jupiter exalted when I was born?", "Yes. At birth Jupiter was in Cancer, your 12th house, and direct. Jupiter is exalted in Cancer."),
     ("Is my Sun debilitated?", "No. At birth the Sun was in Cancer, your 12th house. The Sun is debilitated in Libra."),
     ("Was the Sun exalted at the time of my birth?", "No. At birth the Sun was in Cancer, your 12th house. The Sun is exalted in Aries."),

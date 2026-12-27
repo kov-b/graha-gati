@@ -13,7 +13,7 @@ from astrology_core import vimshottari_at
 from astrology_core._jsmath import datetime_to_jd
 from astrology_core.aspects import drishti_houses
 from astrology_core.constants import BY_ID, SIGN_LORD, SIGNS_EN
-from astrology_core.models import Chart, NodeType
+from astrology_core.models import Chart, NodeType, PlanetPosition
 from astrology_core.positions import longitude_speed
 
 NINE: Final = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")
@@ -23,10 +23,24 @@ MONTHS: Final = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", 
 #: grahas their dignity and the nodes none
 _NODE_EXALTED: Final = {"Rahu": 1, "Ketu": 7}
 _NODE_OWN: Final = {"Rahu": 10, "Ketu": 7}
+#: BPHS, the chapter on the effects of the dashas, v. 34: Rahu's moolatrikona is Gemini, Ketu's Sagittarius (ADR 0157)
+_NODE_MOOLA: Final = {"Rahu": 2, "Ketu": 8}
 _NODE_FRIENDS: Final = {
     "Rahu": (("Mercury", "Venus", "Saturn"), ("Jupiter",)),
     "Ketu": (("Mars", "Venus", "Saturn"), ("Jupiter",)),
 }
+
+
+def _dignity(p: PlanetPosition) -> str:
+    """The page's label. Over the engine, which keeps the original's whole-sign exaltation, as the page does (BPHS ch. 3, ADR 0157):
+    the Moon is exalted in the first 3 degrees of Taurus and in her moolatrikona after; Mercury is exalted in the first 15 of Virgo,
+    in his moolatrikona to 20 and in his own sign after."""
+    graha, sign, deg = p.graha, p.zodiac.sign, p.zodiac.degree_in_sign
+    if graha == "Moon" and sign == 1 and deg >= 3:
+        return "Moolatrikona"
+    if graha == "Mercury" and sign == 5 and deg >= 15:
+        return "Moolatrikona" if deg < 20 else "Own sign"
+    return p.dignity.label if p.dignity else _node_dignity(graha, sign)
 
 
 def _node_dignity(graha: str, sign: int) -> str:
@@ -36,6 +50,8 @@ def _node_dignity(graha: str, sign: int) -> str:
         return "Exalted"
     if sign == (_NODE_EXALTED[graha] + 6) % 12:
         return "Debilitated"
+    if sign == _NODE_MOOLA[graha]:
+        return "Moolatrikona"
     if sign == _NODE_OWN[graha] or SIGN_LORD[sign] == graha:
         return "Own sign"
     friends, neutral = _NODE_FRIENDS[graha]
@@ -91,7 +107,7 @@ def summary(chart: Chart, at: dt.datetime) -> str:
     for p in chart.planets:
         parts = [
             f" {p.graha}: {p.zodiac.sign_name}, house {p.house}, {p.nakshatra.name} (star lord {p.nakshatra.lord})",
-            p.dignity.label if p.dignity else _node_dignity(p.graha, p.zodiac.sign),
+            _dignity(p),
             "RETROGRADE" if p.retrograde else "direct",
         ]
         if p.combustion and p.combustion.combust:

@@ -64,8 +64,9 @@ const DIGNITY_PLAIN: Record<DignityKey, string> = {
   neecha: 'debilitated',
 };
 
-/** the dignity of one of the seven planets at a longitude (null for the nodes) */
-export function dignity(gid: string, lon: number) {
+/** the dignity of one of the seven planets at a longitude (null for the nodes); bySign for a sign alone (a varga, a sign entered),
+ * where the Moon in Taurus and Mercury in Virgo stay exalted */
+export function dignity(gid: string, lon: number, bySign = false) {
   const ex = EXALT[gid];
   if (!ex) return null;
   const l = norm(lon);
@@ -76,7 +77,9 @@ export function dignity(gid: string, lon: number) {
   // signed distance from exact exaltation
   const toExact = signedSep(l, ex);
   let key: DignityKey;
-  if (sign === exSign) key = 'uccha';
+  // BPHS ch. 3 (ADR 0157): the Moon is exalted only in the first 3° of Taurus, Mercury in the first 15° of Virgo
+  const exaltedPart = bySign ? 30 : gid === 'Moon' ? 3 : gid === 'Mercury' ? 15 : 30;
+  if (sign === exSign && deg < exaltedPart) key = 'uccha';
   else if (sign === dbSign) key = 'neecha';
   else {
     const m = MOOLA[gid]!;

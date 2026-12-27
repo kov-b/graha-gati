@@ -2,7 +2,7 @@ CHART: Test, born 15 Aug 1990 06:30 (Asia/Kolkata) at Hyderabad. Lahiri ayanamsa
 ASCENDANT: Leo 4°36'48", Magha pada 2. Navamsa ascendant Taurus. Moon sign Taurus, birth star Rohini pada 2.
 PLANETS:
  Sun: Cancer 28°14'05", house 12, Ashlesha pada 4 (star lord Mercury), Friend's sign, five-fold Great friend, direct
- Moon: Taurus 16°33'10", house 10, Rohini pada 2 (star lord Moon), Exalted, five-fold Friend, direct, vargottama
+ Moon: Taurus 16°33'10", house 10, Rohini pada 2 (star lord Moon), Moolatrikona, five-fold Friend, direct, vargottama
  Mars: Aries 27°23'26", house 9, Krittika pada 1 (star lord Sun), Own sign, five-fold Own sign, direct
  Mercury: Leo 25°18'57", house 1, Purva Phalguni pada 4 (star lord Venus), Friend's sign, five-fold Great friend, direct
  Jupiter: Cancer 5°34'15", house 12, Pushya pada 1 (star lord Saturn), Exalted, five-fold Great friend, direct

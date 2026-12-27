@@ -2,7 +2,7 @@ CHART: name, birth date, time and place withheld by the user. Lahiri ayanamsa, s
 ASCENDANT: Leo, Magha. Navamsa ascendant Taurus. Moon sign Taurus, birth star Rohini.
 PLANETS:
  Sun: Cancer, house 12, Ashlesha (star lord Mercury), Friend's sign, direct
- Moon: Taurus, house 10, Rohini (star lord Moon), Exalted, direct, vargottama
+ Moon: Taurus, house 10, Rohini (star lord Moon), Moolatrikona, direct, vargottama
  Mars: Aries, house 9, Krittika (star lord Sun), Own sign, direct
  Mercury: Leo, house 1, Purva Phalguni (star lord Venus), Friend's sign, direct
  Jupiter: Cancer, house 12, Pushya (star lord Saturn), Exalted, direct

@@ -526,9 +526,17 @@ def test_what_was_asked_before_goes_with_it():
 
 def test_a_degree_that_nobody_gave_is_not_shown():
     """The page sends signs and houses only. "Exalted at 1 degree into Taurus", said the live page (ADR 0142)."""
-    said = "Your tenth house is Taurus. The Moon sits there, exalted at 1 degree into Taurus, and Venus is at 10 degrees of Cancer."
+    said = "Your twelfth house is Cancer. Jupiter sits there, exalted at 1 degree into Cancer, and Venus is at 10 degrees of Cancer."
     a = _ask(_claude([_reply(_text(said))], [])).ask("visitor", CHART, QUESTION, [])
-    assert a.text == "Your tenth house is Taurus. The Moon sits there, exalted in Taurus, and Venus is in Cancer."
+    assert a.text == "Your twelfth house is Cancer. Jupiter sits there, exalted in Cancer, and Venus is in Cancer."
+
+
+def test_the_moon_past_her_exaltation_is_not_shown_as_exalted():
+    """The sentence of that live answer: the Moon of this chart is at 16 degrees of Taurus, and exalted only in the first 3 (ADR 0157)."""
+    wrong = "Your tenth house is Taurus. The Moon sits there, exalted at 1 degree into Taurus."
+    better = "Your tenth house is Taurus. The Moon sits there, in her moolatrikona."
+    a = _ask(_claude([_reply(_text(wrong)), _reply(_text(better))], [])).ask("visitor", CHART, QUESTION, [])
+    assert (a.outcome, a.text) == ("answered", better)
 
 
 def test_a_harmless_word_of_the_policy_gets_a_second_try():
@@ -926,7 +934,7 @@ def test_only_a_question_about_a_step_in_life_goes_with_what_to_do_then(question
 
 
 GOOD = (
-    "The chart speaks more for it than against it. Your 10th house of work is Taurus, and the Moon sits there, exalted. Its lord Venus stands in the 12th "
+    "The chart speaks more for it than against it. Your 10th house of work is Taurus, and the Moon sits there, in her moolatrikona. Its lord Venus stands in the 12th "
     "house, so some of that work is done where nobody sees it."
 )
 

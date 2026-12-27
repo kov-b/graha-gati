@@ -182,9 +182,14 @@ export function buildChart(jdut: number, lat: number, lon: number, tzmin: number
       rel[a][b] = { natural: n, temporal: t, compound: COMBO[n + '|' + t] };
     }
   }
-  function dignity(p: string, l: number) {
+  /** bySign for a sign alone (the vargas, taken at mid-sign), where the Moon in Taurus and Mercury in Virgo stay exalted */
+  function dignity(p: string, l: number, bySign = false) {
     const s = sg(l);
     const d = dg(l);
+    // BPHS ch. 3 (ADR 0157): the Moon is exalted in the first 3° of Taurus, the rest is her moolatrikona; Mercury is exalted in the first 15°
+    // of Virgo, moolatrikona in the next 5° and in his own sign in the last 10°. The whole sign was taken as exaltation
+    if (!bySign && p === 'Moon' && s === 1 && d >= 3) return 'Moolatrikona';
+    if (!bySign && p === 'Mercury' && s === 5 && d >= 15) return d < 20 ? 'Moolatrikona' : 'Own sign';
     if (EXA[p] !== undefined) {
       if (s === EXA[p]) return 'Exalted';
       if (s === DEB[p]) return 'Debilitated';
@@ -289,7 +294,7 @@ export function buildChart(jdut: number, lat: number, lon: number, tzmin: number
     const pos: Record<string, { sign: number; house: number; dignity: string }> = {};
     for (const p of G9A) {
       const vs = dSign(lons[p]!, n);
-      pos[p] = { sign: vs, house: houseFrom(vs, va), dignity: dignity(p, vs * 30 + 15) };
+      pos[p] = { sign: vs, house: houseFrom(vs, va), dignity: dignity(p, vs * 30 + 15, true) };
     }
     vargas[title] = { n, title, signif: sig, asc: va, asc_sign: SGN[va], pos };
   }

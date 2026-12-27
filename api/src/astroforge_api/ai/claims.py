@@ -359,6 +359,12 @@ _AT: Final = re.compile(
     re.IGNORECASE,
 )
 #: right before a sign: "exalted in", "its exaltation sign,", "its own sign of"
+#: "exalted in the first 3 degrees of Taurus": the rule in full, read as "exalted in Taurus"
+_FIRST_DEGREES: Final = re.compile(
+    r"(?<=exalted)(?: only)? in the first (?:3|three|15|fifteen)(?: degrees|\u00b0) of (?:the sign )?", re.IGNORECASE
+)
+#: "your Moon", "your natal Moon": the one of this chart, and no rule about the Moon
+_OF_THIS_CHART: Final = re.compile(r"\b(?:your|my)\s+(?:natal\s+|birth\s+)?(?:the\s+)?$|\bnatal\s+$", re.IGNORECASE)
 _DIGNIFIED: Final = re.compile(
     r"\b(exalted|exaltation|debilitated|debilitation|own)(?:\s+sign)?(?:,?\s+(?:in|of|is|at)\s+(?:the\s+sign\s+(?:of\s+)?)?|,?\s+)$",
     re.IGNORECASE,
@@ -1318,8 +1324,9 @@ class _Checker:
             " ",
             sentence,
         )
+        sentence = _FIRST_DEGREES.sub(" in ", sentence)
         for m in _HIGH_IS.finditer(sentence):
-            self._dignity(m["g"], m["what"].lower(), m["s"])
+            self._dignity(m["g"], m["what"].lower(), m["s"], bool(_OF_THIS_CHART.search(sentence[: m.start("g")])))
         sentence = _HIGH_IS.sub(" ", sentence)
         for m in _SIGN_OF_HOUSE.finditer(sentence):  # checked here, and then out of the way of who rules or sits there
             self._sign_of_house(int(re.match(r"\d+", m[1])[0]), m[2].split()[-1], "")  # type: ignore[index]
@@ -1570,7 +1577,7 @@ class _Checker:
                 )
                 beside = m.end()
                 if (dignity := _DIGNIFIED.search(part[: m.start()])) and not self._dignity(
-                    graha, dignity[1].lower(), m[1]
+                    graha, dignity[1].lower(), m[1], bool(_OF_THIS_CHART.search(before))
                 ):
                     continue
                 if not general:
@@ -1641,10 +1648,16 @@ class _Checker:
                 self._add(Wrong(p.graha, kind, x.what, x.engine, x.when))
         return found
 
-    def _dignity(self, graha: str, word: str, sign: str) -> bool:
-        """Whether it is exalted, debilitated or at home in that sign: so for everybody, whatever the date."""
+    def _dignity(self, graha: str, word: str, sign: str, mine: bool = False) -> bool:
+        """Whether it is exalted, debilitated or at home in that sign: so for everybody, whatever the date. Said of "your Moon", the degree counts too."""
         if graha not in EXALTATION:  # the nodes: the texts differ
             return True
+        named = self._state(graha, 0) if mine and word[0] == "e" else None
+        # "your Moon is exalted in Taurus", at 16 degrees of it (ADR 0157)
+        if named and "exalted" not in named.at_birth and self.planets[graha].zodiac.sign_name == sign:
+            self.report.checked += 1
+            self._wrong(named, named.at_birth[0])
+            return False
         top = EXALTATION[graha] // 30
         signs = {"e": (top,), "d": ((top + 6) % 12,)}.get(word[0], OWN_SIGNS[graha])
         self.report.checked += 1
@@ -1688,6 +1701,11 @@ class _Checker:
             return has or [f"in {SIGNS_EN[sign]}, which is none of these"]
 
         at_birth = states(SIGNS_EN.index(planet.zodiac.sign_name))
+        # the sign says exalted, and the page, which knows the degree, says otherwise: the Moon at 16° Taurus is in her moolatrikona (ADR 0157)
+        if "exalted" in at_birth and (label := getattr(planet, "dignity", None)) and label != "Exalted":
+            at_birth = [s for s in at_birth if s != "exalted"] or [
+                f"in {planet.zodiac.sign_name}, past the degrees of its exaltation ({label})"
+            ]
         return _Statement(graha, "state", names[which], at_birth, "sign", states, apart=apart)
 
     def _place(self, graha: str, kind: Kind, said: str, before_a_move: bool, apart: int) -> _Statement | None:

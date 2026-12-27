@@ -119,12 +119,15 @@ export const OWNS: Record<string, number[]> = {
 /** moolatrikona: [sign, from degree, to degree] */
 export const MTRI: Record<string, [number, number, number]> = {
   Sun: [4, 0, 20],
-  Moon: [1, 4, 20],
+  Moon: [1, 3, 30],
   Mars: [0, 0, 12],
-  Mercury: [5, 16, 20],
+  Mercury: [5, 15, 20],
   Jupiter: [8, 0, 10],
   Venus: [6, 0, 15],
   Saturn: [10, 0, 20],
+  // BPHS, the chapter on the effects of the dashas, v. 34 (ADR 0157)
+  Rahu: [2, 0, 30],
+  Ketu: [8, 0, 30],
 };
 
 /** natural relations: [friends, neutrals] as space-separated names; the rest are enemies */

@@ -666,6 +666,8 @@ def _occupied(statement: str, judge: _Judge) -> tuple[bool, str] | None:
 
 
 # ---------- in the engine's own words ----------
+#: exalted in a part of the sign only (BPHS ch. 3, ADR 0157). "No. At birth the Moon was in Taurus. The Moon is exalted in Taurus" says yes and no
+_FIRST_PART: Final = {"Moon": "the first 3 degrees of ", "Mercury": "the first 15 degrees of "}
 _DIGNITY: Final = re.compile(r"\b(?:(?P<high>exalt\w*)|debilitat\w*)\b", re.IGNORECASE)
 
 
@@ -718,7 +720,8 @@ def _in_own_words(question: str, judge: _Judge, yes: bool | None, whens: list[tu
             sign = EXALTATION[grahas[0]] // 30 + (0 if state["high"] else 6)
             the = "The " if grahas[0] in ("Sun", "Moon") else ""
             said.append(
-                f"{the}{grahas[0]} is {'exalted' if state['high'] else 'debilitated'} in {SIGNS_EN[sign % 12]}."
+                f"{the}{grahas[0]} is {'exalted' if state['high'] else 'debilitated'} in "
+                f"{_FIRST_PART.get(grahas[0], '') if state['high'] else ''}{SIGNS_EN[sign % 12]}."
             )
     for name, when in [w for w in whens if w[1].day] or (now if _NOW.search(question) else []):
         said += [where(name, g, when) for g in grahas]
