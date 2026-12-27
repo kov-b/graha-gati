@@ -49,6 +49,15 @@ export function analyse(C: Chart) {
     );
   }
   const gk = conj('Jupiter', 'Moon') || ANGLES.includes(houseFrom(H.Jupiter!, H.Moon!));
+  // the common rule stays, for that is what most people know, and the words say whether the book's holds as well (ADR 0151)
+  const helped = C.benefics.some(
+    (p) => p !== 'Jupiter' && G7A.includes(p) && (conj(p, 'Jupiter') || aspP(p, 'Jupiter')),
+  );
+  const gkBook =
+    helped &&
+    !byN.Jupiter!.combust &&
+    SG_.Jupiter !== DEB.Jupiter &&
+    !/enemy/i.test(byN.Jupiter!.dignity + byN.Jupiter!.compound);
   add(
     'Gaja Kesari Yoga',
     'Fame',
@@ -60,14 +69,18 @@ export function analyse(C: Chart) {
       ', separation ' +
       Math.abs(C.lons.Jupiter! - C.lons.Moon!).toFixed(1) +
       ' degrees.',
-    'Jupiter in an angle from the Moon: intelligence, moral standing, lasting reputation.',
+    'Jupiter in an angle from the Moon: intelligence, moral standing, lasting reputation. ' +
+      (gkBook
+        ? 'It holds by the stricter rule of BPHS too'
+        : 'This is the popular rule; by the stricter one of BPHS it does not form') +
+      ', which also asks for a benefic with Jupiter or aspecting it, and Jupiter neither debilitated, combust nor in an enemy’s sign.',
   );
   add(
     'Guru Chandala Yoga',
     'Affliction',
     conj('Jupiter', 'Rahu') || conj('Jupiter', 'Ketu'),
     'Jupiter in ' + sign('Jupiter') + ', nodes in ' + sign('Rahu') + ' and ' + sign('Ketu') + '.',
-    'A node with Jupiter: unorthodox relationship to teachers and received belief.',
+    'A node with Jupiter: unorthodox relationship to teachers and received belief. A popular rule, not from BPHS.',
   );
   add(
     'Chandra-Mangala Yoga',
@@ -81,7 +94,7 @@ export function analyse(C: Chart) {
     'Intellect',
     conj('Sun', 'Mercury'),
     'Sun in ' + sign('Sun') + ', Mercury in ' + sign('Mercury') + '.',
-    'Sun and Mercury in the same sign: sharp practical intelligence.',
+    'Sun and Mercury in the same sign: sharp practical intelligence. A popular rule, not from BPHS.',
   );
 
   // the Moon's neighbours (the Sun does not count)
@@ -90,18 +103,22 @@ export function analyse(C: Chart) {
   const in2 = G7A.filter((p) => p !== 'Moon' && p !== 'Sun' && SG_[p] === sec);
   const in12 = G7A.filter((p) => p !== 'Moon' && p !== 'Sun' && SG_[p] === tw);
   const wm = G7A.filter((p) => p !== 'Moon' && SG_[p] === SG_.Moon);
+  // BPHS, the lunar yogas, v. 11-13: a planet in an angle from the ascendant cancels it too. Without that a third of all charts had it (ADR 0151)
+  const angled = G7A.filter((p) => p !== 'Moon' && p !== 'Sun' && ANGLES.includes(H[p]!));
   add(
     'Kemadruma Yoga',
     'Affliction',
-    !in2.length && !in12.length && !wm.length,
+    !in2.length && !in12.length && !wm.length && !angled.length,
     '2nd from Moon: ' +
       (in2.join(', ') || 'empty') +
       '. 12th from Moon: ' +
       (in12.join(', ') || 'empty') +
       '. With Moon: ' +
       (wm.join(', ') || 'none') +
+      '. In an angle from the ascendant: ' +
+      (angled.join(', ') || 'none') +
       '.',
-    'Isolation of the Moon; cancelled by any planet beside, before or after it.',
+    'Isolation of the Moon: no planet but the Sun with her, beside her, or in an angle from the ascendant.',
   );
   add(
     'Sunapha Yoga',
@@ -141,7 +158,9 @@ export function analyse(C: Chart) {
     'A benefic alone in the 10th: spotless reputation.',
   );
 
-  // raja yogas: a lord of an angle with a lord of a trine (or one planet ruling both)
+  // raja yogas: a lord of an angle with a lord of a trine, or one planet ruling both. That one has to own an angle and a trine besides the
+  // 1st, which is both, and none of the difficult houses (BPHS, the yogakaraka chapter, v. 13-15). The lord of the ascendant counted before,
+  // and 8 of 10 charts showed a raja yoga for it (ADR 0151)
   const TRI = [1, 5, 9];
   const raja: { type: string; planets: string[]; detail: string }[] = [];
   const seen = new Set<string>();
@@ -151,7 +170,8 @@ export function analyse(C: Chart) {
         const hs = [];
         for (let h = 1; h <= 12; h++) if (HL[h] === a) hs.push(h);
         const k = 'Y|' + a;
-        if (!seen.has(k)) {
+        const both = hs.some((h) => [4, 7, 10].includes(h)) && hs.some((h) => [5, 9].includes(h));
+        if (both && !hs.some((h) => [3, 6, 8, 11, 12].includes(h)) && !seen.has(k)) {
           seen.add(k);
           raja.push({
             type: 'One planet rules both an angle and a trine',
@@ -403,10 +423,12 @@ export function analyse(C: Chart) {
           ? 'Sushupti (asleep)'
           : 'Swapna (dreaming)';
     let dee;
+    // BPHS, the avastha chapter, v. 8-10. "Vikala" stood for combust here, "Khala" for debilitated, and Kopa never came (ADR 0151)
     if (isEx(p)) dee = 'Deepta (radiant)';
-    else if (isOwn(p)) dee = 'Swastha (at ease)';
-    else if (byN[p]!.combust) dee = 'Vikala (combust)';
-    else if (SG_[p] === DEB[p]) dee = 'Khala (debilitated)';
+    else if (isOwn(p) || isMT(p)) dee = 'Swastha (at ease)';
+    else if (byN[p]!.combust) dee = 'Kopa (angry, combust)';
+    else if (C.malefics.some((q) => q !== p && conj(q, p))) dee = 'Vikala (crippled, with a malefic)';
+    else if (c === 'Great enemy') dee = 'Khala (wicked, in a great enemy’s sign)';
     else if (c === 'Great friend') dee = 'Mudita (delighted)';
     else if (c === 'Friend') dee = 'Shanta (peaceful)';
     else if (c === 'Neutral') dee = 'Deena (dejected)';
