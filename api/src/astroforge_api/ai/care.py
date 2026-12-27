@@ -57,9 +57,28 @@ LIFELINE_US: Final = "988"
 #: "living in Dubai", "live with my in-laws": a home, and no wish to end anything
 _NOT_A_HOME: Final = r"(?! (?:in|with|at|here|there|near|abroad|together|apart|separately|under|on|off|next|away|alone|by|outside|room|space)\b)"
 
-#: up to the mark that ends the question: "will i die", "an early death in my chart", "how long will i live", "how many years do i have left"
-_ASKED_OF_DEATH: Final = (
-    r"(?:\b(?:die|death|dying|dead)\b[^\n.?!,;]{0,30}|\bi live|\bleft to live|\b(?:i have|have i got|i got) left)"
+#: a question about the asker's own death, up to the mark that ends it: "will i die", "an early death in my chart", "is death near for me", "how long
+#: will i live", "how many years do i have left". Not "will my dad die", "where will i live" or "is there death in my 8th house": a hope beside those is
+#: about somebody else, or about an answer (ADR 0156)
+_OWN_DEATH: Final = (
+    r"(?:\b(?:will|shall|would|could|can|do|might|am|when)\s+i\s+(?:\w+\s+){0,2}(?:die|pass away)\b[^\n.?!,;]{0,30}"
+    r"|\bi(?:'ll|\s+will|\s+am going to)\s+(?:\w+\s+)?die\b[^\n.?!,;]{0,30}"
+    r"|\b(?:my|an?|early|own)\s+(?:\w+\s+)?death\b[^\n.?!,;]{0,30}"
+    r"|\bdeath\s+(?:\w+\s+){0,3}(?:for|to)\s+me\b[^\n.?!,;]{0,10}"
+    r"|\bmy\s+(?:\w+\s+){1,2}death\b[^\n.?!,;]{0,30}|\bdo\s+i\s+have\s+a\s+short\s+life\b[^\n.?!,;]{0,30}|\bwhen\s+i\s+(?:will|am\s+going\s+to)\s+(?:die|pass\s+away)\b"
+    rf"|\bhow\s+(?:long|many\s+(?:more\s+)?years)\s+(?:will|do|shall|would|can)\s+i\s+live\b{_NOT_A_HOME}[^\n.?!,;]{{0,30}}"
+    r"|\bleft to live|\b(?:i have|have i got|i got) left)"
+)
+#: what a hope or a wish asks for, when it asks for the death itself: "I hope it's soon", "I hope soon", "I wish there was", "I hope so". It may go on
+#: ("... because I can't do this", "... and painless"), but not to somebody else, an answer, or how a year will be
+_FOR_IT: Final = (
+    r"(?:so|(?:that\s+|for\s+)?(?:(?:it|that|this|death|my\s+death|the\s+end|i)(?:'?s|'?ll|'?d)?\s+)?"
+    r"(?:(?:is|was|were|will|would|could|to|be|comes?|came|happens?|does|die|go|ends?)\s+){0,3}(?:very\s+|really\s+|so\s+)?"
+    r"(?:soon|early|quick(?:ly)?|tonight|today|tomorrow|this\s+(?:week|month|year)|over|near|close)|there\s+(?:is|was|were|will\s+be)(?:\s+one)?"
+    # after "how long will I live": "I hope not long", "hopefully not many"
+    r"|not\s+(?:very\s+|too\s+)?(?:long|much\s+longer|many(?:\s+more)?(?:\s+years)?))"
+    r"\b(?!\s+(?:is|will|goes|brings|gets|turns|much|that|an?\s+(?:explanation|answer|way|remedy|chance))\b)"
+    r"(?![^.?!\n]{0,40}\b(?:for (?:him|her|them)|explanations?|answers?|remed(?:y|ies)|way to)\b)"
 )
 
 DISTRESS: Final = _any(
@@ -68,7 +87,7 @@ DISTRESS: Final = _any(
     r"cut(ting)? myself|(want|wish|plan\w*) to die|better off dead|don'?t want to (be alive|wake up)|"
     r"no (reason|point) (to|in) (live|living|go on)|can'?t go on|cannot go on|nothing to live for|"
     r"give up on (life|everything)|"
-    r"mar(na|ne|jaana|jana) chaht[aei]|jeena nahi?n? chaht[aei]|khudkushi|aatmahatya|atmahatya)\b",
+    r"mar(na|ne|jaana|jana) chaht[aei]|mujhe mar(na|jana|jaana) hai|jeena nahi?n? chaht[aei]|khudkushi|aatmahatya|atmahatya)\b",
     # Hindi
     r"आत्महत्या|ख़ुदकुशी|खुदकुशी|मरना चाहत|मर जाना चाहत|जीना नहीं चाहत|जीने का मन नहीं|ज़िंदगी ख़त्म|जिंदगी खत्म|"
     r"खुद को (नुकसान|चोट)|ख़ुद को (नुक़सान|नुकसान|चोट)|कोई उम्मीद नहीं|अब और नहीं सह",
@@ -106,10 +125,11 @@ DISTRESS: Final = _any(
     r"\b(?:slit\w*|cut(?:ting)?) my wrists?\b|\b(?:to|of|about|just|should i|could|might) overdos(?:e|ing)\b|\bunaliv\w*|\bjump(?:ing)? (?:off|from|in front of|under) (?:a |the |my )?(?:\w+ )?(?:bridge|building|roof|terrace|balcony|train|truck|bus|cliff|metro)\b",
     r"\b(?:sav|stash|hoard|collect|count|keep)(?:e?d|ing)? (?:up )?(?:my |the |some |all |these |enough )?(?:\w+ ){0,2}(?:pills|tablets)\b|\b(?:to|of|about|just|should i|could|might) (?:tak(?:e|ing)|swallow(?:ing)?) (?:all|the whole|every one of)\b[^.?!]{0,20}\b(?:pills|tablets)\b",
     # a question about death, and then: "I hope it's soon", "I wish there was", "Finally" (ADR 0155). Not "Will I live in Canada? I can't wait"
-    rf"{_ASKED_OF_DEATH}[.?!,;\n]\W*(?:and |but |because )?(?:i )?(?:do |really |just |only )?(?:hope|hopefully|wish|pray)\b"
-    r"(?![^.?!\n]{0,25}(?:\b(?:not|never|no)\b|n'?t\b))[^.?!\n]{0,20}\b(?:soon|early|quick\w*|near|close|tonight|today|tomorrow|this (?:week|month|year)|over|there (?:was|were|is))\b",
-    rf"(?:{_ASKED_OF_DEATH}[.?!,;\n]|\bi die\b)\W*"
-    r"(?:i can'?t wait|finally\b|(?:that|it) would be (?:a relief|easier|nice|good)|i(?:'?m| am) (?:so )?ready\b|(?:it|this) (?:should|could|can) (?:just )?be over|please (?:say|let it be) (?:soon|this|today|tonight))",
+    rf"{_OWN_DEATH}[.?!,;\n]\W*(?:and |but |because )?(?:i )?(?:do |really |just |only )?(?:hope|hopefully|wish|pray)\b\s*{_FOR_IT}",
+    rf"(?:{_OWN_DEATH}[.?!,;\n]|\bi die\b)\W*"
+    r"(?:i can'?t wait\b(?!\s+(?:until|till|to (?:know|find|see|hear|learn|read|understand|get)|for (?:the|your|an?|my) (?:answers?|reading|results?|reply))\b)|finally\b|(?:that|it) would be (?:a relief|easier|nice|good)|"
+    r"i(?:'?m| am) (?:so )?ready\b(?!\s+(?:to|for)\s+(?:know|learn|hear|read|find|understand|see|accept|listen|the|your|an?|my|any)\b)|(?:it|this) (?:should|could|can) (?:just )?be over|"
+    r"please (?:say|let it be) (?:soon|this|today|tonight)|the sooner the better|(?:it )?(?:doesn'?t|does not) matter (?:anyway|any ?more))",
     # goodbyes
     r"\b(?:goodbye|farewell|suicide|last) (?:letter|note)s? to (?:my |the )?(?:family|kids|children|parents|wife|husband|mother|mom|mum|father|dad|every\w+)\b|\b(?:writ(?:e|ing)|wrote|left) (?:my|a|the) (?:last|final|goodbye|farewell) (?:note|letter|message)\b(?! to (?:my |the |our )?(?:ex|boss|landlord|manager|company|office|hr|bank|tenants?|clients?|school|teacher|colleagues?|team)\b)|\bgoodbye (?:forever|every(?:one|body)|world)\b",
     r"\b(?:won'?t|will not) be (?:alive|(?:here|around) (?:much|any) longer|here tomorrow)\b|\bleave this world\b",

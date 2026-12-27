@@ -28,8 +28,8 @@ check: page ## what the automatic checks run: style, types, tests, the page and 
 page: ## build the page into web/dist
 	cd web && npm run build
 
-gate: ## may a change of a prompt, a rule, the model or the search ship? Free. CLAUDE=1 also asks Claude (paid)
-	$(RUN) python -m evals.gate $(if $(CLAUDE),--claude)
+gate: ## may a change of a prompt, a rule, the model or the search ship? Free. CLAUDE=1 also asks Claude (paid), ACCEPT=1 makes this run the baseline
+	$(RUN) python -m evals.gate $(if $(CLAUDE),--claude) $(if $(ACCEPT),--record --accept)
 
 run: page ## the service at http://localhost:8080. With ANTHROPIC_API_KEY Claude answers (paid), without it a stand-in
 	ASTROFORGE_LLM_PROVIDER=$(if $(ANTHROPIC_API_KEY),anthropic,fake) ASTROFORGE_LLM_MODEL=claude-haiku-5-5 \
