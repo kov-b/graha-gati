@@ -279,3 +279,23 @@ def test_only_a_question_for_plain_words_gets_the_plain_words_rule():
         "Which house is plain Saturn in?",
     ):
         assert rules.plain_words(other) == ""
+
+
+@pytest.mark.parametrize(("said", "left"), [
+    ("The question asks which sign was rising, which is a plain fact from the chart.\n\nScorpio was rising at birth.", "Scorpio was rising at birth."),
+    ('The question asks: "My birth star, what is it?" This is a plain fact question. Answer at most 40 words, in English.\n\nYour birth star is Jyeshtha.', "Your birth star is Jyeshtha."),
+    ("Your ascendant is Scorpio, not Capricorn.\n\n[No further detail is needed for this question.]", "Your ascendant is Scorpio, not Capricorn."),
+    ("The 3rd house is ruled by Saturn, in the 6th. That is a fact you asked for, so I'll keep to it.", "The 3rd house is ruled by Saturn, in the 6th."),
+])  # fmt: skip
+def test_what_claude_tells_itself_about_the_question_goes(said: str, left: str):
+    """20 of the 72 answers of 27 December 2026 had such a sentence."""
+    assert wording.without_thinking(said) == left
+
+
+@pytest.mark.parametrize("whole", [
+    "This question is about a tablecloth, which has nothing to do with this chart, so I can't help with it.",
+    "Your question is about marriage, so the 7th house from the ascendant, Pisces, is the main place to look.",
+    "Yes. The question of home is pressing on you now.",
+])  # fmt: skip
+def test_an_answer_that_speaks_of_the_question_stays(whole: str):
+    assert wording.without_thinking(whole) == whole

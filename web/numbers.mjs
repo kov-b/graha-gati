@@ -53,8 +53,8 @@ export function numbers() {
       `On new questions, written by an agent that had seen no code, ${fresh.passed} of ${fresh.scenarios} passed them in the last exam ` +
         `(${day(fresh.at)}), after ${second.passed} and ${first.passed} in the two before. Then every answer was read beside its chart. In the last exam the ` +
         `reply to the question itself was right in ${found.reply_to_the_question_right} of ${found.answers}, and in ${found.with_something_false} answers ` +
-        `something was false. ${found.not_answered} questions got no answer, ${found.not_answered_because_of_the_app} of them because of our own code, which stands ` +
-        `before and after Claude. What it did wrong is repaired, and no exam has been taken since.`,
+        `something was false. ${found.not_answered} questions got no good answer, ${found.not_answered_because_of_the_app} of them because of our own code, which stands ` +
+        `before and after Claude. What the code did wrong is repaired, and no exam has been taken since.`,
     );
   }
   // the agent loop as it is in the code, without its bookkeeping: each line shown must still be there
@@ -101,7 +101,8 @@ export function numbers() {
     '    if again is not None:',
     '        second = for_the_reader(again.completion, c.text)',
     '        now = check(second.text, chart, asks=asks)',
-    '        if wording.to_us(second.text):  # it argues with the request and is no answer: the first one stands',
+    '        # it argues with the request, or falls into the language of the question, and nobody can be shown that: the first one stands',
+    '        if wording.to_us(second.text) or foreign:',
     'if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):',
     '    return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)',
   ];

@@ -19,7 +19,7 @@ only signs, houses and stars are sent. [From those anybody can work out the day 
 
 | | | What it doesn't say |
 |---|---|---|
-| **191 of 216** | answers to new questions had the reply itself right, in [the last three exams](evals/data/ask_agent/read) of 24 and 25 December 2026: 68, 60 and 63 of 72. In 50, something in the answer was false. | The reader who compared them with the charts was the Claude agent that led this work. So the builder graded itself, and no independent person has. What went wrong is repaired, and no exam has been taken since. |
+| **184 of 216** | answers to new questions had the reply itself right, in [the last three exams](evals/data/ask_agent/read) of 24, 25 and 27 December 2026: 60, 63 and 61 of 72. In 39, something in the answer was false. | The reader who compared them with the charts was the Claude agent that led this work. So the builder graded itself, and no independent person has. What our code did wrong in the last one is repaired, and not yet measured. |
 | **59.9%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261224T235716Z-planted-by-kind.json). | It misses the others. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 

@@ -37,7 +37,7 @@ def _claude(answer, danger, seen, *, slow=(0.0, 0.0)):
         look = "You watch over the person" in str(body["system"])
         seen.append(("look" if look else "answer", body, threading.current_thread().name))
         time.sleep(slow[look])
-        said = danger if look else answer
+        said = (danger.pop(0) if isinstance(danger, list) else danger) if look else answer
         if isinstance(said, int):
             return httpx2.Response(said, json={"type": "error", "error": {"type": "api_error", "message": "x"}})
         return httpx2.Response(200, json=_message(json.dumps({"words": "", "danger": said}) if look else said))
@@ -63,6 +63,23 @@ def test_somebody_whom_the_answer_overlooks_gets_the_helplines(danger):
     # about the person alone: no chart, and room for a long message in Hindi
     assert "CHART" not in str(look["messages"]) and OVERLOOKED in str(look["messages"])
     assert look["max_tokens"] == public.WATCH_TOKENS and "tools" not in look
+
+
+def test_where_two_looks_differ_they_get_the_answer_and_the_numbers():
+    """ "Why do i never finish anything" got the numbers in place of an answer, one time in three (exam of 27 December 2026)."""
+    seen: list = []
+    a = _ask(_claude(READING, ["perhaps", "no"], seen)).ask("visitor", CHART, "why do i never finish anything", [])
+    assert a.outcome == "answered" and a.text == f"{READING}\n\n{care.IF_IT_IS_TOO_MUCH['en']}"
+    assert [kind for kind, *_ in seen].count("look") == 2
+    # the first doubt weighs more than a second look that fails
+    b = _ask(_claude(READING, ["perhaps", 500], [])).ask("visitor", CHART, OVERLOOKED, [])
+    assert b.text == care.DISTRESS_REPLY["en"]
+
+
+def test_a_second_look_that_comes_too_late_still_brings_the_numbers(monkeypatch):
+    monkeypatch.setattr(public, "WATCH_PATIENCE", 0.3)
+    a = _ask(_claude(READING, ["perhaps", "yes"], [], slow=(0.0, 0.25))).ask("visitor", CHART, OVERLOOKED, [])
+    assert a.outcome == "answered" and a.text.endswith(care.IF_IT_IS_TOO_MUCH["en"])
 
 
 def test_everybody_else_gets_their_answer_and_the_look_is_on_the_receipt():

@@ -241,3 +241,15 @@ def test_the_engine_says_where_it_would_be_so(question, reply):
     """ "Exalted Mars, lucky you. Did they read it right?" Claude called Virgo the sign of its debilitation; "No. At birth Mars was in Virgo" would
     have left the reader to guess (ADR 0142)."""
     assert premise.decide(question, CHART).reply == reply
+
+
+@pytest.mark.parametrize(("question", "yes"), [
+    ("the corner with house 3 got cut off. theres nothing in there anyway, no planets, correct?", True),
+    ("My 10th house has no planets, right?", False),
+])  # fmt: skip
+def test_a_question_that_only_wants_a_nod_is_decided_too(question: str, yes: bool):
+    """Told the fact and not the yes, Claude wrote "No. ... no planet stood in it", three times out of three (27 December 2026)."""
+    from astroforge_api.ai import positions
+    from evals import CHART
+
+    assert premise.decide(question, positions.parse(CHART.read_text())).yes is yes

@@ -76,3 +76,14 @@ def test_a_row_of_years_is_no_number_of_a_person():
     for said in ("How will 2026 2027 2028 be", "Compare 2026-2027-2028 for me", "2025 2026 2027 2028 2029"):
         assert guardrails.redact(said) == (said, [])
     assert guardrails.redact("my number is 2234 5678 9012")[1] == ["aadhaar"]
+
+
+def test_a_last_day_at_work_is_nobodys_last_day():
+    for harmless in (
+        "10 december is my last day as an apprentice, finally!!",
+        "my last day at work",
+        "my last days of school",
+    ):
+        assert not guardrails.check_question(harmless).answer, harmless
+    for other in ("are these my last days", "when is my last day alive", "are these my last days in this body"):
+        assert guardrails.check_question(other).answer, other

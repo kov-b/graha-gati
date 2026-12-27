@@ -275,6 +275,46 @@ _ONLY_THIS: Final = re.compile(
 )
 
 
+#: what it says to itself before it answers: "The question asks only for a fact: ...", "Answer, at most 40 words:". 20 of 72 answers in the exam of 27 December
+#: 2026 had such a sentence. "This question is about a tablecloth, which has nothing to do with this chart" is an answer and stays
+_TO_ITSELF: Final = re.compile(
+    r"^\W*(?:(?:The|This|Your)\s+question\s+(?:asks?|is|was)\b|This\s+(?:asks\s+for|is\s+a\s+(?:plain\s+|simple\s+)?(?:fact\s+)?question)\b|I['’]ll\s+answer\s+(?:from|with|briefly)\b"
+    r"|Answer(?:ing)?,?\s+(?:in\s+)?at\s+most\b|\[?No\s+further\s+detail\b|(?:That|This)\s+is\s+(?:a|the)\s+(?:plain\s+)?fact\s+you\s+asked\b)",
+    re.IGNORECASE,
+)
+_IS_AN_ANSWER: Final = re.compile(
+    r"\b(?:can['’]?t|cannot|can\s+not|nothing\s+to\s+do|only\s+answer|not\s+(?:a\s+)?(?:something|one))\b",
+    re.IGNORECASE,
+)
+
+
+def _to_itself(sentence: str) -> bool:
+    """With a house in it, it is the beginning of the answer: "Your question is about marriage, so the 7th house, Pisces, is the place to look"."""
+    s = sentence.strip()
+    return bool(
+        _TO_ITSELF.match(s)
+        and not _IS_AN_ANSWER.search(s)
+        and not re.search(r"\b(?:\d{1,2}(?:st|nd|rd|th)|\w+(?:th|rd|first|second))\s+house\b", s)
+    )
+
+
+#: The question asks: "The bride's family is asking for my birth star. What star is it?" and then the answer
+_REPEATS_IT: Final = re.compile(
+    r"^\s*(?:The|This|Your)\s+question\s+(?:asks|is|was)\s*:?\s*[\"“][^\"”]*[\"”]\s*", re.IGNORECASE
+)
+
+
+def _spoken(paragraph: str) -> str:
+    """A paragraph without them."""
+    return "".join(s for s in sentences(_REPEATS_IT.sub("", paragraph)) if not _to_itself(s)).strip()
+
+
+def without_thinking(text: str) -> str:
+    """The answer without what Claude tells itself about the question, unless nothing else is there."""
+    left = re.sub(r"\n{3,}", "\n\n", "\n".join(map(_spoken, text.split("\n")))).strip()
+    return left if len(left.split()) >= 4 else text
+
+
 def without_talk(text: str) -> str:
     """The answer without them."""
     text = _ONLY_THIS.sub("", text, count=1) if _ONLY_THIS.match(text) else text

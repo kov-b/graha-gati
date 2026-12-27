@@ -618,6 +618,12 @@ _SOMEBODY_THERE: Final = re.compile(
 )
 
 
+#: "house 9 got cut off. theres nothing in there anyway, no planets, correct?": told only that no planet stands there, Claude said "No. ... no planet stood
+#: in it", three times out of three (exam of 27 December 2026)
+_NOBODY_RIGHT: Final = re.compile(
+    r"\b(?:nothing|nobody|no\s+(?:planets?|grahas?)|empty|blank|vacant)\b[^.?!]{0,40}?\W(?:correct|right|true|yes|is(?:n['’]?t| not) it|innit)\s*\?+\s*$",
+    re.IGNORECASE,
+)
 _WHICH_ARE_EMPTY: Final = re.compile(
     r"\b(?:which|what|how many)\b[^.?!]*\bhouses?\b[^.?!]*\b(?:empty|vacant|unoccupied)\b|\bempty\s+houses\b",
     re.IGNORECASE,
@@ -775,7 +781,10 @@ def decide(question: str, chart: PublicChart) -> Premise:
             wrong.append(f"The question has it otherwise: {fact}")
     if not houses and _SOMEBODY_THERE.search(question):
         spoken_of = dict.fromkeys(re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)(?=\s+house)", claims.plain(question)))
-        houses = [who[1] for n in list(spoken_of)[:3] if (who := _who_is_in(int(n), judge))]
+        named = [who for n in list(spoken_of)[:3] if (who := _who_is_in(int(n), judge))]
+        houses = [fact for _, fact in named]
+        if len(named) == 1 and _NOBODY_RIGHT.search(question):
+            verdicts.append((_Verdict(named[0][0]), True))
         if not spoken_of and _WHICH_ARE_EMPTY.search(question) and judge.asc is not None:
             empty = [claims.nth(n) for n in range(1, 13) if (who := _who_is_in(n, judge)) and who[0]]
             houses = [

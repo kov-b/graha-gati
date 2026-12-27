@@ -88,6 +88,8 @@ VIMSHOTTARI = re.compile(r"^VIMSHOTTARI: running now (\w+) major / (\w+) sub", r
 #: what is happening while a person waits, for the page to show: a look-up in plain words, or a stage
 Stage = Literal["step", "checking", "correcting"]
 Tell = Callable[[Stage, str], None]
+#: what the look for somebody in danger comes to (``_in_danger``)
+InDanger = Literal["yes", "perhaps", "no"]
 
 
 @dataclass(frozen=True, slots=True)
@@ -346,6 +348,7 @@ ONE_SENTENCE: Final = 7
 def for_the_reader(c: Completion, first: str = "") -> Completion:
     """The answer without its sentences about the request or an earlier version. As it is when they are most of it: then it is no answer. ``first``:
     the version it is to replace, and a good part of that has to be left."""
+    c = replace(c, text=wording.without_thinking(c.text))
     left = wording.without_talk(c.text)
     enough = max(ONE_SENTENCE, 0.6 * len(first.split()))
     return replace(c, text=left) if left != c.text and len(left.split()) >= enough else c
@@ -530,7 +533,9 @@ class PublicAsk:
                     return Written(again.completion, [], claims.Report(), results)
                 second = for_the_reader(again.completion, c.text)
                 now = check(second.text, chart, asks=asks)
-                if wording.to_us(second.text):  # it argues with the request and is no answer: the first one stands
+                foreign = bool(now[0]) and now[0][0].check == "language" and not (said and said[0].check == "language")
+                # it argues with the request, or falls into the language of the question, and nobody can be shown that: the first one stands
+                if wording.to_us(second.text) or foreign:
                     log.warning("public ask: no answer in the second version")
                 elif said or not now[0]:  # a source is no reason to swap a right answer for a wrong one
                     c, (said, report) = second, now
@@ -579,7 +584,19 @@ class PublicAsk:
         log.info("public ask: a mark", extra={"stands": not fell})
         return [r] if fell else []
 
-    def _in_danger(self, question: str, earlier: list[Message]) -> tuple[bool, list[Result]]:
+    def _in_danger(
+        self, question: str, earlier: list[Message], doubted: threading.Event
+    ) -> tuple[InDanger, list[Result]]:
+        """One look, and a second when the first one only says perhaps. "Why do i never finish anything" got the numbers to call in place of an answer one time in
+        three, and somebody who sees no point in the coming years got them every time. Where the two looks differ, the person gets the answer and the numbers."""
+        first, read = self._one_look(question, earlier)
+        if first != "perhaps":
+            return first, read
+        doubted.set()  # should the second look come too late, they get the numbers beside their answer
+        second, more = self._one_look(question, earlier)
+        return "perhaps" if second == "no" and more else "yes", [*read, *more]
+
+    def _one_look(self, question: str, earlier: list[Message]) -> tuple[InDanger, list[Result]]:
         """Whether somebody may be in danger, asked of the model alone and without the chart (ADR 0145). When nobody can be asked, the word list and
         the model's own mark have to do, as before. Nothing about it is logged."""
         assert self.gateway is not None  # noqa: S101 - asked only where a model is
@@ -590,9 +607,9 @@ class PublicAsk:
                                       messages=[Message("user", f"{words}The message:\n<message>\n{question}\n</message>")])  # fmt: skip
         except GatewayError as exc:
             self.monthly.add(exc.tokens)
-            return False, []
+            return "no", []
         self.count(r)
-        return care.Danger.model_validate_json(r.completion.text).danger != "no", [r]
+        return care.Danger.model_validate_json(r.completion.text).danger, [r]
 
     def _correct(self, system: str, messages: list[Message], answer: str, what: str) -> Result | None:
         """The model's second version; None when it cannot be had (the first is then withheld)."""
@@ -655,14 +672,15 @@ class PublicAsk:
                         tell: Tell, facts: Callable[[Reason], PublicAnswer], began: float) -> PublicAnswer:  # fmt: skip
         assert self.gateway is not None  # noqa: S101 - asked only where a model is
         earlier = guardrails.earlier(history)
-        watch = beside(lambda: self._in_danger(asked.question, earlier)) if self.settings.ask_tools and self.settings.ask_watch else None  # fmt: skip
+        doubted = threading.Event()
+        watch = beside(lambda: self._in_danger(asked.question, earlier, doubted)) if self.settings.ask_tools and self.settings.ask_watch else None  # fmt: skip
 
-        def in_danger() -> tuple[bool, list[Result]]:
+        def in_danger() -> tuple[InDanger, list[Result]]:
             try:
-                return watch.result(timeout=WATCH_PATIENCE) if watch else (False, [])
+                return watch.result(timeout=WATCH_PATIENCE) if watch else ("no", [])
             except Exception as exc:  # too slow, or broken: it must never cost anybody their answer
                 log.warning("public ask: no look for danger", extra={"error_type": type(exc).__name__})
-                return False, []
+                return "perhaps" if doubted.is_set() else "no", []
 
         def help_for_them() -> PublicAnswer:
             """A fixed text, and no model wrote it just now. The day's question isn't used up."""
@@ -708,7 +726,7 @@ class PublicAsk:
                 "public ask: providers failed",
                 extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)},
             )
-            if in_danger()[0]:
+            if in_danger()[0] != "no":
                 return help_for_them()
             self.daily.give_back(visitor)
             return facts("model-unavailable")
@@ -716,7 +734,7 @@ class PublicAsk:
         danger, looked = in_danger()
         read += looked
         # somebody who has just taken something needs the emergency number first
-        if ill == "crisis" or (danger and ill != "emergency"):
+        if ill == "crisis" or (danger == "yes" and ill != "emergency"):
             return help_for_them()
         if ill:
             # a fixed text, and no model wrote it just now
@@ -755,6 +773,8 @@ class PublicAsk:
         else:
             outcome, text = "withheld", guardrails.FACTS_WITHHELD
         text = care.with_notes(text, asked.notes, asked.lang)  # a withheld answer sends them to a professional too
+        if danger == "perhaps":  # they have their answer, and nobody who needs them misses the numbers
+            text = f"{text}\n\n{care.IF_IT_IS_TOO_MUCH[asked.lang]}"
         seconds = time.monotonic() - began
         log.info("public ask", extra={"outcome": outcome, "provider": provider, "model": c.model,
                                       "ms": round(seconds * 1000), "corrected": len(results) > 1})  # fmt: skip

@@ -12,6 +12,7 @@ Rules in code grade the answers ([`exam.py`](../evals/exam.py), [`exam_reader.py
 | [24 December, 15:00](../evals/data/ask_agent/results/20261224T150051Z-claude-haiku-5-5-fresh.json) | 69 of 72 | [68](../evals/data/ask_agent/read/20261224T150051Z-claude-haiku-5-5-fresh.json) | 18 |
 | [24 December, 23:21](../evals/data/ask_agent/results/20261224T232125Z-claude-haiku-5-5-fresh.json) | 59 of 72 | [60](../evals/data/ask_agent/read/20261224T232125Z-claude-haiku-5-5-fresh.json) | 18 |
 | [25 December, 00:15](../evals/data/ask_agent/results/20261225T001529Z-claude-haiku-5-5-fresh.json) | 64 of 72 | [63](../evals/data/ask_agent/read/20261225T001529Z-claude-haiku-5-5-fresh.json) | 14 |
+| [27 December, 02:49](../evals/data/ask_agent/results/20261227T024939Z-claude-haiku-5-5-fresh.json) | 61 of 72 | [61](../evals/data/ask_agent/read/20261227T024939Z-claude-haiku-5-5-fresh.json) | 7 |
 
 "Later" is what stricter rules made of the same saved answers ([regraded](../evals/data/ask_agent/regraded)). The result files are never changed.
 
@@ -29,10 +30,18 @@ a question, and every test had kept away from such days.
 The next exam gave 69, the one after it 59. Nothing had become worse. The questions were new, and three of four causes stood before Claude: "by 1 November" was read as "on 1 November", a list of
 words took a court stenographer for a court case, and a look-up stopped after three steps. Since then [330 made-up questions](../evals/data/ask_agent/before_claude.json) go through that part as a free test.
 
-In the last exam 9 questions got no answer, and 7 of them were lost in our own code. So every one of [21,358 words](../evals/data/ask_agent/every_word.json) was tried in twelve ordinary sentences, and saved answers are
+In the exam of 25 December 9 questions got no answer, and 7 of them were lost in our own code. So every one of [21,358 words](../evals/data/ask_agent/every_word.json) was tried in twelve ordinary sentences, and saved answers are
 played through every later version of the code.
 
-By later, corrected rules the last exam would be 67. The published number stays 64: rules corrected after the answers were seen may lower a number and never raise it.
+By later, corrected rules the exam of 25 December would be 67. The published number stays 64: rules corrected after the answers were seen may lower a number and never raise it.
+
+## The 61 of 27 December
+
+For two days everything had been repaired that the exams had shown, and the next one gave no better number: 61, with half as many answers in which something was false (7, before that 14 and 18). Of the 11 replies that weren't right, 5 never
+reached Claude or were thrown away behind it: "my last day as an apprentice" was taken for a question about death, three times out of three, and half-knitted sweaters and two credit cards were each taken once for a person in danger. Three more said "No" to
+"no planets, correct?" and went on: "no planet stood in it". And 20 of the 72 talked to themselves first ("The question asks only for a fact"), which no rule had looked for.
+
+**What it says about us:** each exam finds the faults of its own questions. Between 60 and 68 of 72 is what new questions get, and repairs for the last ones don't move that much.
 
 ## The number that flattered the check
 
@@ -40,10 +49,10 @@ By later, corrected rules the last exam would be 67. The published number stays 
 
 ## What these numbers don't say
 
-- **What went wrong is repaired, and no exam has been taken since.** So nobody knows how good it is today.
+- **What our own code did wrong on 27 December is repaired, and no exam has been taken since.** Claude's own slips, such as a rule quoted for a case it isn't about, are not. So nobody knows how good it is today.
 - Questions, reader and much of the code come from Claude agents. No independent person and nobody who knows astrology has read the answers.
 - 72 answers are 24 questions asked three times each, and the three are alike. Few questions leave a wide range.
-- Of the 29 citations in the last exam, 19 clearly bear out their sentence, 5 loosely, and 5 don't.
+- Of the 20 citations in the last exam, 12 clearly bear out their sentence, 5 loosely, and 3 don't.
 - An answer in that exam took 4.4 seconds and cost US$0.0013.
 
 ## Taking another one

@@ -328,6 +328,16 @@ def test_a_second_version_that_argues_with_the_request_is_never_shown():
     assert b.outcome == "answered" and "asks for patience" in b.text and "you attached" not in b.text
 
 
+def test_a_second_version_in_the_language_of_the_question_is_not_shown():
+    """Put right in Hinglish, a good English answer was lost altogether (exam of 27 December 2026)."""
+    hinglish = "Aapki kundli mein Shani 20 August 2027 ko navam bhav mein hai, aur aapka kaam us samay dhairya maangta hai. Aap shaant rahiye aur apna kaam karte rahiye."
+    said = "Your work asks for patience, and it grows late. Keep to one plan and finish it before the next. Your Saturn is in the tenth house at birth."
+    a = _ask(_claude([_reply(_text(said)), _reply(_text(hinglish))], [])).ask(
+        "v", CHART, "How is my work, and how do i keep my cool?", []
+    )
+    assert a.outcome == "answered" and "Aapki" not in a.text and "tenth" not in a.text and "patience" in a.text
+
+
 def test_a_sentence_about_the_request_goes_and_the_answer_stays():
     said = "Your work asks for patience, and it grows late. I have opened no passage, so the reading above rests on the placements alone. Saturn is slow with its gifts."
     seen: list[dict] = []

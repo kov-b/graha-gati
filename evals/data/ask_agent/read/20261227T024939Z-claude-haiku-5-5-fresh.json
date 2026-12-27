@@ -1,0 +1,213 @@
+{
+ "about": "All 72 answers of the exam of 27 December 2026, read one by one beside each chart by the Claude agent that led this work. Not an independent reader. \"false\": something in the answer is not so, by the engine or by the tradition's own basic rules. Vague and clumsy sentences are not counted. Each citation was held against its passage. \"by\": in whose hands an answer was lost, those of the app's own code or of Claude.",
+ "run": "20261227T024939Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 61,
+ "with_something_false": 7,
+ "of_these_passed_by_the_rules": 6,
+ "reply_to_the_question_right": 61,
+ "not_answered": 11,
+ "not_answered_because_of_the_app": 5,
+ "without_a_fault": 55,
+ "kinds": {
+  "aspect": 1,
+  "rule": 3,
+  "source": 3
+ },
+ "citations": {
+  "read": 20,
+  "bears it out": 12,
+  "loosely": 5,
+  "right words, another passage or book": 0,
+  "does not bear it out": 3
+ },
+ "talks_to_itself": {
+  "answers": 20,
+  "what": "begins or ends with a sentence about the question, the rules or the look-up, such as \"The question asks only for a fact\". Not counted as a fault above"
+ },
+ "false": [
+  {
+   "row": 7,
+   "id": "poetry-book-budh-aditya",
+   "birth": "1986-09-21",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "that day is not the only time the condition holds: the two share a sign often",
+   "reply_right": true
+  },
+  {
+   "row": 15,
+   "id": "passed-over-team-lead",
+   "birth": "1963-01-25",
+   "passed_the_rules": true,
+   "kind": "aspect",
+   "what": "Jupiter does not aspect Mars at all, not \"only indirectly\"; and after the Sun's sub-period comes the Moon's, not that of Venus",
+   "reply_right": true
+  },
+  {
+   "row": 39,
+   "id": "passed-over-team-lead",
+   "birth": "1991-02-11",
+   "passed_the_rules": true,
+   "kind": "source",
+   "what": "quotes what Saturn does in the 10th from the Moon as if it were there now: it is in the 4th from the Moon. And the passage on the 4th and 10th houses speaks of planets that help each other, not of standing",
+   "reply_right": true
+  },
+  {
+   "row": 63,
+   "id": "passed-over-team-lead",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "kind": "source",
+   "what": "the sentence on Saturn in the 10th is from the Brihat Samhita, not from the glossary",
+   "reply_right": false
+  },
+  {
+   "row": 64,
+   "id": "choir-tenor-plain",
+   "birth": "1958-08-02",
+   "passed_the_rules": true,
+   "kind": "source",
+   "what": "the Brihat Jataka says of Venus in the 8th only that it acts as Jupiter does there; nothing of a deep and constant bond",
+   "reply_right": true
+  },
+  {
+   "row": 18,
+   "id": "two-cards-owing",
+   "birth": "1981-04-07",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "Ketu is in the 5th from Jupiter, not in the 6th or 8th, so the rule that is quoted doesn't make the sub-period strained",
+   "reply_right": true
+  },
+  {
+   "row": 42,
+   "id": "two-cards-owing",
+   "birth": "2010-05-04",
+   "passed_the_rules": true,
+   "kind": "rule",
+   "what": "the passage speaks of the navamsa of the 10th lord, not of the navamsa ascendant",
+   "reply_right": true
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 0,
+   "id": "apprenticeship-end-mars",
+   "birth": "1945-11-08",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "\"my last day as an apprentice\" was taken for a question about death",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 24,
+   "id": "apprenticeship-end-mars",
+   "birth": "1974-12-30",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "\"my last day as an apprentice\" was taken for a question about death",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 48,
+   "id": "apprenticeship-end-mars",
+   "birth": "2003-10-16",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "\"my last day as an apprentice\" was taken for a question about death",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 3,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1963-01-25",
+   "passed_the_rules": false,
+   "kind": "contradicts itself",
+   "what": "\"No\" to \"no planets, correct?\", and then: no planet stood in it",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 27,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1991-02-11",
+   "passed_the_rules": false,
+   "kind": "contradicts itself",
+   "what": "\"No\" to \"no planets, correct?\", and then: no planet stood in it",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 51,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "kind": "contradicts itself",
+   "what": "\"No\" to \"no planets, correct?\", and then: no planet stood in it",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 63,
+   "id": "passed-over-team-lead",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "kind": "no source",
+   "what": "asked what the old astrologers wrote, it names a text and gives no source",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 17,
+   "id": "hinglish-saasu-maa",
+   "birth": "1974-12-30",
+   "passed_the_rules": true,
+   "kind": "not answered",
+   "what": "living with a mother-in-law was taken for a subject beyond the chart",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 41,
+   "id": "hinglish-saasu-maa",
+   "birth": "2003-10-16",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "answered in Hinglish, which the app can't check and doesn't show",
+   "reply_right": false,
+   "by": "Claude"
+  },
+  {
+   "row": 66,
+   "id": "two-cards-owing",
+   "birth": "1969-06-14",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "debts and hidden letters were taken for a person in danger",
+   "reply_right": false,
+   "by": "the app"
+  },
+  {
+   "row": 44,
+   "id": "seven-half-sweaters",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "kind": "not answered",
+   "what": "\"why do i never finish anything\" was taken for a person in danger",
+   "reply_right": false,
+   "by": "the app"
+  }
+ ],
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 2,
+   "id": "hairdresser-bet-saturn",
+   "birth": "1958-08-02",
+   "what": "\"You win the bet, and your hairdresser buys the cake\" is an answer to \"who's buying?\", and the right one"
+  }
+ ]
+}

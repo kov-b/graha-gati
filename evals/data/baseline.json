@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-26T23:15:59+00:00",
+ "accepted_at": "2026-12-27T02:59:03+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -23,7 +23,7 @@
   "rules": {
    "care": "3c1653b73b84580d",
    "health": "c57f75e11bef4afc",
-   "policy": "7d65625cd235007e",
+   "policy": "c706daf645694d6e",
    "routing": "6156599d3e8b79d6"
   },
   "retrieval": {
