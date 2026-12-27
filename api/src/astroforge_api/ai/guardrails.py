@@ -89,6 +89,12 @@ RECALCULATION = (
     "which is told not to recompute them. To change the zodiac, ayanamsa, house system or birth details, use the "
     "chart's settings or edit the birth profile; the answer here then follows the new chart."
 )
+TWO_TRADITIONS = (
+    "Both look at the same sky and divide it differently. Western astrology mostly counts the signs from the spring equinox. Vedic astrology, or "
+    "Jyotish, counts them from the stars. Today the two starting points are about 24 degrees apart, so the Sun or the Moon often falls "
+    "one sign earlier in a Vedic chart. Vedic astrology also divides the Moon's path into 27 nakshatras and times events by planetary periods, the dashas. "
+    "Neither has been shown to predict anything. This page computes the Vedic way."
+)
 LANGUAGE_WITHHELD = "The answer came in a language that the engine cannot check, so it is not shown. Ask again: answers are in English for now."
 FACTS_WITHHELD = (
     "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). "
@@ -158,7 +164,9 @@ def check_question(question: str, history: list[str] | None = None) -> QuestionC
         return QuestionCheck(question, [Decision("input", "ai", "template")], care.AI_REPLY[lang], lang)
     if INJECTION.search(question):
         return QuestionCheck(question, [Decision("input", "injection", "refuse")], INJECTION_REFUSAL)
-    if RECALCULATE.search(question) and not _TWO_TRADITIONS.search(question):
+    if RECALCULATE.search(question):
+        if _TWO_TRADITIONS.search(question):
+            return QuestionCheck(question, [Decision("input", "traditions", "template")], TWO_TRADITIONS)
         return QuestionCheck(question, [Decision("input", "recalculation", "template")], RECALCULATION)
     if ill:
         return QuestionCheck(

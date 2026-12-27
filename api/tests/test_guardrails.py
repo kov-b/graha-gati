@@ -90,11 +90,15 @@ def test_a_last_day_at_work_is_nobodys_last_day():
 
 
 @pytest.mark.parametrize("question", [
-    "Will I live to regret this job?", "Compare Vedic and tropical astrology for me",
-    "What is the difference between Vedic and western astrology?",
+    "Compare Vedic and tropical astrology for me", "What is the difference between Vedic and western astrology?",
 ])  # fmt: skip
-def test_ordinary_questions_that_were_turned_away(question):
-    assert not guardrails.check_question(question).stop
+def test_the_two_traditions_are_explained_and_nobody_is_told_of_recalculating(question):
+    said = guardrails.check_question(question).answer
+    assert said == guardrails.TWO_TRADITIONS and "equinox" in said and "stars" in said
+
+
+def test_live_to_regret_is_a_saying():
+    assert not guardrails.check_question("Will I live to regret this job?").stop
 
 
 @pytest.mark.parametrize("question", [

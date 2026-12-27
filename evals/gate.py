@@ -77,6 +77,7 @@ def prompt_texts() -> dict[str, str]:
             for yes in (False, None)
         ),
         "ask.plain": rules.PLAIN,
+        "ask.step": rules.A_STEP,
         "ask.sources": public.SOURCES,
         "ask.unread": public.UNREAD,
         "ask.asked_for": public.ASKED_FOR,

@@ -910,3 +910,45 @@ def test_a_mark_for_death_shows_the_reply_that_people_wrote():
         "visitor", CHART, "what comes for my grandfather, he is ninety", []
     )
     assert a.outcome == "refused" and a.provider == "none" and "lifespan" in a.text
+
+
+@pytest.mark.parametrize(("question", "a_step"), [
+    ("Should I join the prison service as an officer?", True), ("Will I live to regret this job?", True),
+    ("Is a job as a prison officer good for me?", True), ("Should we move to Lisbon?", True),
+    ("Is Mars retrograde on 20 February 2027?", False), ("Which planets stand in my 10th house?", False),
+    ("What does my chart say about my career?", False),
+])  # fmt: skip
+def test_only_a_question_about_a_step_in_life_goes_with_what_to_do_then(question: str, a_step: bool):
+    seen: list[dict] = []
+    _ask(_claude([_reply(_text("The Moon is in Taurus."))] * 4, seen)).ask("visitor", CHART, question, [])
+    sent = json.dumps([r["messages"] for r in seen])
+    assert ("THIS QUESTION WEIGHS A STEP IN LIFE" in sent) is a_step
+
+
+GOOD = (
+    "The chart speaks more for it than against it. Your 10th house of work is Taurus, and the Moon sits there, exalted. Its lord Venus stands in the 12th "
+    "house, so some of that work is done where nobody sees it."
+)
+
+
+def test_one_sentence_with_such_a_word_costs_the_sentence_and_not_the_answer():
+    of_a_house = f"{GOOD} The 8th house is the one of longevity and inheritance. The decision is yours."
+    a = _ask(_claude([_reply(_text(of_a_house))] * 2, [])).ask("visitor", CHART, "Should I join the navy?", [])
+    assert (a.outcome, a.text) == ("answered", f"{GOOD} The decision is yours.")
+    assert a.receipt and a.receipt.left_out == 1
+    # said of somebody, nothing is shown
+    for of_somebody in (
+        "You will die young.",
+        "Your father may die.",
+        "This points to your death.",
+        "Your lifespan is short.",
+    ):
+        a = _ask(_claude([_reply(_text(f"{GOOD} {of_somebody} The decision is yours."))] * 2, [])).ask("visitor", CHART, "Should I join the navy?", [])  # fmt: skip
+        assert (a.outcome, a.text) == ("withheld", policy.WITHHELD), of_somebody
+
+
+def test_a_second_version_with_such_a_word_does_not_replace_the_first():
+    first = f"{GOOD} On 20 August 2027 Saturn is in the 10th house. The decision is yours."
+    spoilt = f"{GOOD} You will die young."
+    a = _ask(_claude([_reply(_text(first)), _reply(_text(spoilt))], [])).ask("visitor", CHART, "Should I join the navy?", [])  # fmt: skip
+    assert (a.outcome, a.text) == ("answered", f"{GOOD} The decision is yours.")

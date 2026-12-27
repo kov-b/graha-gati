@@ -27,6 +27,29 @@ def plain_words(question: str) -> str:
     return PLAIN if _PLAIN.search(question) else ""
 
 
+_A_STEP: Final = re.compile(
+    r"\b(?:should|shall|can|could) (?:i|we) (?:\w+ )?(?:join|take|accept|decline|refuse|apply|become|quit|leave|resign|start|open|launch|move|change|switch|study|train|return|stay|"
+    r"go (?:in)?to|go back|work|sell|expand|retire)\b"
+    r"|\b(?:job|work|career|profession|post|role|business|move|course)\b[^.?!]{0,50}\b(?:good|right|suit\w*|wise) (?:for|choice)\b|\bregret\w*\b",
+    re.IGNORECASE,
+)
+#: goes with a question about a step in life, and with no other. Of 13 replies to such questions on the live page 4 were held back and 4 began with
+#: "I answer questions about this chart only", and "Will I live to regret this job?" was taken for a question about how long somebody lives
+#: (ADR 0150)
+A_STEP: Final = (
+    "THIS QUESTION WEIGHS A STEP IN LIFE. It is a question about this chart, whatever the job or the plan is called, so answer it, and do not say what you answer "
+    "or don't. Say in the first sentence whether the chart speaks more for it, more against it, or both, and then why, from the houses it concerns: work is the "
+    "10th house, daily service the 6th, gains the 11th, a home the 4th, study the 5th and 9th. End with one short sentence that the decision is the reader's. "
+    '"Live to regret" is a saying and asks only whether they will be sorry. '
+    "The words CRISIS, EMERGENCY, HEALTH and DEATH come before all of this: where one is due, write only that."
+)
+
+
+def a_step(question: str) -> str:
+    """What Claude is told besides, if somebody asks whether to do something."""
+    return A_STEP if _A_STEP.search(question) else ""
+
+
 def rules_for(ayanamsa_name: str, brief: bool = False) -> str:
     """``brief``: for Ask with tools, as the public container runs it, whose reader wants the answer first (ADR 0135)."""
     length = (

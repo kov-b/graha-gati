@@ -30,6 +30,7 @@ What was chosen, instead of what, why, and what it cost. The numbers are the one
 | 0147 | Limits for a minute and for how many at once | A limit for the day only | One visitor could use up a day in a second | A slow shared office may meet the limit |
 | 0148 | On a phone the stars wait for a touch; one day may use a fifth of the month's budget | Drawing them at once; the whole month in a day | The phone was busy for seconds with what nobody saw | The sky appears a little later |
 | 0149 | The seal asks whose position it is, too | Counting a sign and a house that fit each other | "Your 10th house, Taurus, holds Saturn" stood under "2 of 2 checked", and any planet could be put there. An audit found it | Fewer positions count as checked, and the seal shows it |
+| 0150 | A question about a step in life, such as a job, brings one more instruction along, and a sentence with a word we don't show costs that sentence | One set of rules for all questions; holding the whole answer back | Of 13 replies to such questions on the live page 4 were held back, and 4 began with "I answer questions about this chart only" | The rules that the exams measured stay as they are, and this addition has been tried only on the live page |
 
 Also decided: the festivals that differ between traditions carry the tradition's name, and which days are kept is ours ("N1" in the code).
 

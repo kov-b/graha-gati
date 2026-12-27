@@ -391,6 +391,34 @@ def _without_wrong(text: str, chart: positions.PublicChart, asks: premise.Premis
     return Rest(joined(), report, out)
 
 
+#: words that have to be left for it to be an answer still
+AN_ANSWER: Final = 25
+#: "you may die young", "your lifespan": not a word about a house but one about somebody, and such an answer is not shown at all
+_OF_SOMEBODY: Final = re.compile(
+    r"\b(?:you|he|she|they|(?:your|his|her|their)\s+\w+)\s+(?:will|shall|may|might|can|could|would|is|are|has|have)\b|\b(?:your|his|her|their)\s+(?:own\s+)?(?:death|life|longevity|end)\b",
+    re.IGNORECASE,
+)
+
+
+def without_the_word(text: str) -> tuple[str, int] | None:
+    """The answer without a sentence or two in which a word stands that this app doesn't show, such as "the 8th house, of longevity", and how many. A harmless
+    job question lost its whole answer to one (ADR 0150). None when the sentence speaks of somebody, or when too little is left."""
+    out = 0
+    lines = []
+    for line in text.split("\n"):
+        kept = []
+        for sentence in wording.sentences(line):
+            if not policy.answer_breaks_policy(sentence):
+                kept.append(sentence)
+            elif _OF_SOMEBODY.search(sentence):
+                return None
+            else:
+                out += 1
+        lines.append("".join(kept).rstrip())
+    left = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    return (left, out) if 0 < out <= MOST_LEFT_OUT and len(left.split()) >= AN_ANSWER else None
+
+
 def rest_of(text: str, chart: positions.PublicChart, asks: premise.Premise) -> Rest | None:
     """What can be shown of an answer that is still wrong somewhere. None when that is the reply itself and the engine has none.
 
@@ -534,15 +562,24 @@ class PublicAsk:
                 second = for_the_reader(again.completion, c.text)
                 now = check(second.text, chart, asks=asks)
                 foreign = bool(now[0]) and now[0][0].check == "language" and not (said and said[0].check == "language")
+                # so does one with a word that this app doesn't show, where the first had none (ADR 0150)
+                spoilt = bool(now[0]) and now[0][0].check == "policy" and not (said and said[0].check == "policy")
                 # it argues with the request, or falls into the language of the question, and nobody can be shown that: the first one stands
-                if wording.to_us(second.text) or foreign:
+                if wording.to_us(second.text) or foreign or spoilt:
                     log.warning("public ask: no answer in the second version")
                 elif said or not now[0]:  # a source is no reason to swap a right answer for a wrong one
                     c, (said, report) = second, now
         if wording.to_us(c.text):  # neither version speaks to the reader
             said = [guardrails.Decision("output", "language", "withhold"), *said]
+        dropped = 0
+        if said and said[0].check == "policy" and (left := without_the_word(c.text)):
+            c, dropped = replace(c, text=left[0]), left[1]
+            said, report = check(c.text, chart, asks=asks)
+            if not said:
+                return Written(c, [], report, results, dropped)
         if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):
-            return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)
+            c, out = replace(c, text=rest.text), rest.left_out + dropped
+            return Written(c, [], rest.report, results, out, rest.by_engine)
         return Written(c, said, report, results, by_engine=word and len(results) == 1)
 
     def _read(
@@ -709,7 +746,8 @@ class PublicAsk:
             emblems.told(chart.planet("Moon").nakshatra.name) if tools and emblems.asked(asked.question) else ""
         )
         in_plain_words = rules.plain_words(asked.question) if tools else ""
-        if told := [t for t in (given_first, asks.told, of_the_star, in_plain_words) if t]:
+        a_step = rules.a_step(asked.question) if tools else ""
+        if told := [t for t in (given_first, asks.told, of_the_star, a_step, in_plain_words) if t]:
             extra = [Message("user", "\n\n".join(told))]
         messages = [given, *extra, *earlier, Message("user", asked.question)]
 

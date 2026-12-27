@@ -105,9 +105,10 @@ export function numbers() {
     '        second = for_the_reader(again.completion, c.text)',
     '        now = check(second.text, chart, asks=asks)',
     '        # it argues with the request, or falls into the language of the question, and nobody can be shown that: the first one stands',
-    '        if wording.to_us(second.text) or foreign:',
+    '        if wording.to_us(second.text) or foreign or spoilt:',
     'if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):',
-    '    return Written(replace(c, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine)',
+    '    c, out = replace(c, text=rest.text), rest.left_out + dropped',
+    '    return Written(c, [], rest.report, results, out, rest.by_engine)',
   ];
   const publicAsk = read(AI, 'public.py');
   for (const line of CHECK)

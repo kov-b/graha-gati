@@ -25,6 +25,9 @@ prompts:
     ask.decided:
       - "begin with that word"
       - "say so first"
+    ask.step:
+      - "The words CRISIS, EMERGENCY, HEALTH and DEATH come before all of this"
+      - "the decision is the reader's"
     ask.sources:
       - "leave out what no passage supports"
     ask.unread:
