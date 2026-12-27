@@ -492,3 +492,8 @@ body.lvl-1 {
 [data-ask-scope='full'] {
   display: none !important;
 }
+
+/* the build number of the older app and its self-test: nothing a visitor can use */
+#build {
+  display: none;
+}

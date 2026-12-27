@@ -1,6 +1,6 @@
 // Kundali-intro.
 
-import { A, GG, LG, PN, S, T, esc, fmtDate, loadImage, nakName, rashiPrimary, reducedMotion, renderIntro, tr } from './core.js';
+import { A, GG, LG, MON, PN, S, T, esc, fmtDate, loadImage, nakName, rashiPrimary, reducedMotion, renderIntro, tr } from './core.js';
 import { kView } from './kundali.js';
 import { NAK_SYM } from './newcomer-hooks.js';
 import { namaSyllable } from './calendars.js';
@@ -732,7 +732,7 @@ void main(){ vec3 c=texture(uS,vUv).rgb+texture(uB,vUv).rgb*uBloom; c*=uExp; c=a
       const cards = host.querySelector('.ki-cards');
       cards.innerHTML = ORDER.map((id, k) => infoHTML(id, k)).join('') + nakHTML();
       host.querySelector('.ki-sr').innerHTML = srHTML();
-      host.querySelector('.ki-t3').textContent = `${data.nc && S.natal && S.natal.label ? S.natal.label + ' · ' : ''}${fmtDate ? fmtDate(data.jd) : ''}`;
+      host.querySelector('.ki-t3').textContent = `${data.nc && S.natal && S.natal.label ? S.natal.label + ' · ' : ''}${data.nc && S.natal && S.natal.d ? `${S.natal.d} ${MON[S.natal.m - 1]} ${S.natal.y}` : fmtDate ? fmtDate(data.jd) : ''}`;
       host.querySelector('.ki-rail').innerHTML = ORDER.map((id, k) => `<button type="button" data-go="${k}" aria-label="Go to your ${esc(PN(id))}" style="--c:${BODY[id].col}"><i></i><span>${esc(PN(id))}</span></button>`).join('') + `<button type="button" data-go="7" aria-label="Go to your birth star" style="--c:#C9D6FF"><i></i><span>${esc(nakName(data.nk))}</span></button>`;
       // the overlay: overview labels, dials around the focused body, the asterism
       svg.innerHTML = `<g class="ki-ov">${['Sun', 'Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn'].map((id) => `<g data-ov="${id}"><text x="10" y="-8">${esc(id === 'Earth' ? tr('Earth') : PN(id))}</text></g>`).join('')}</g>

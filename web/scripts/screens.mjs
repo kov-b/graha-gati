@@ -187,6 +187,8 @@ await Promise.all(
   sizes.flatMap((size) =>
     themes.map(async (theme) => {
       const context = await browser.newContext({ ...SIZES[size], reducedMotion: 'reduce' });
+      // as a person gets it, and not as the page once treated automated browsers (ADR 0153)
+      await context.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
       for (const name of names) {
         const where = `${name} (${size}, ${theme})`;
         try {

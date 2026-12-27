@@ -180,17 +180,25 @@
     };
     if (checked) {
       var left = checked[1] - checked[0];
-      row(
-        'Checked:',
-        checked[0] +
-          ' of ' +
-          checked[1] +
-          ' places where the answer says where a planet stands or how it moves. An astronomy engine agrees with them.',
-      );
+      // "0 of 4", and below it "not checked: the other 4": two lines that contradict each other
+      if (checked[0])
+        row(
+          'Checked:',
+          checked[0] +
+            ' of ' +
+            checked[1] +
+            ' places where the answer says where a planet stands or how it moves. An astronomy engine agrees with them.',
+        );
       row(
         'Not checked:',
         (left
-          ? (left === 1 ? 'the other one, which' : 'the other ' + left + ', which') + ' the check could not read, and '
+          ? (checked[0] === 0
+              ? left === 1
+                ? 'the one place of a planet in it, which'
+                : 'the ' + left + ' places of planets in it, which'
+              : left === 1
+                ? 'the other one, which'
+                : 'the other ' + left + ', which') + ' the check could not read, and '
           : '') + 'what any of it means for you. That is tradition and interpretation.',
       );
     } else if (made) row('Checked:', 'nothing. The answer names no place of a planet that could be compared.');
@@ -204,7 +212,15 @@
     if (made) row('It took:', made[4]);
     var box = make('details', 'an-foot', [
       make('summary', checked ? 'an-seal' : '', [
-        make('span', '', checked ? 'Positions checked: ' + checked[0] + ' of ' + checked[1] : 'How this was made'),
+        make(
+          'span',
+          '',
+          checked
+            ? checked[0]
+              ? 'Positions checked: ' + checked[0] + ' of ' + checked[1]
+              : 'Positions not checked: the check could not read them'
+            : 'How this was made',
+        ),
         make('span', 'an-do', 'Details'),
       ]),
       list,

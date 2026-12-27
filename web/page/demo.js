@@ -76,6 +76,12 @@
       claude.textContent = ' Claude';
       ask.append(claude);
       ask.setAttribute('aria-label', 'Ask Claude');
+      // somebody who has a chart of their own open asks about that one. It led to the made-up person's every time (ADR 0153)
+      ask.addEventListener('click', function () {
+        var now = kept();
+        if (now.mode !== 'kundali' || !now.natal || now.natal.label === birth.label) return;
+        ask.href = '/?open=k%3AkAsk';
+      });
       old.replaceWith(ask);
     }
     // under Ask's own button, each time the box is drawn: what asking means. The one warning on this screen

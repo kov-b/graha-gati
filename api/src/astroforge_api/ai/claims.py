@@ -562,29 +562,41 @@ _ITS_SIGN: Final = rf"(?:\s*(?:,|\(|is(?:\s+in)?)?\s*(?:{_S})\b\)?)?"
 _THERE: Final = r"(?:in\s+it|there|here|inside(?:\s+it)?|within(?:\s+it)?)\b"
 #: not the one of "ruled by Saturn in the 5th and holds Ketu"
 _A_HOUSE: Final = rf"(?<!\bin )(?<!\bof )(?<!\bfrom )\b(?:[Tt]he|[Yy]our)\s+{_H}(?:\s+(?:house|bhava))?\s*([▲☽]?)"
+#: "your 10th house, the part of the chart about work, is Taurus": what stands between has no graha, sign or number in it
+_ASIDE: Final = rf"(?:\s+of\s+[a-z]+(?:\s+(?:and\s+)?[a-z]+)?(?=\s*(?:,|\s+is\b)))?(?:,\s+(?:the|which)\b(?:(?!\b(?:{_G}|{_S})\b)[^.;:()▲☽\d,]){{3,80}},)?"
 #: the other ways to say what stands in a house. Any graha could be named in them, and the seal said "2 of 2 checked", for the house and
 #: its sign fit each other: "Your 10th house, Taurus, holds Saturn" where only the Moon is there (ADR 0149)
 _ALSO_HOLDS: Final = tuple(re.compile(pattern) for pattern in (
     # "your 10th house, Taurus, holds Saturn", "your 10th house is Taurus and contains Saturn"
-    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?(?:also\s+)?(?:holds?|contains?|hosts?|houses|is occupied by|is home to|is held by)\s+{_WHO}",
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?(?:also\s+)?(?:holds?|contains?|hosts?|houses|is occupied by|is home to|is held by)\s+{_WHO}",
     # "your 10th house, Taurus, has Saturn in it", but not "has Venus as its lord"
-    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that|with)\s+)?(?:has\s+|have\s+)?(?<=\s){_WHO}\s+(?:(?:placed|sitting|standing)\s+)?{_THERE}",
-    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?has\s+{_WHO}(?=\s*(?:[.;!]|$))",
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+(?:(?:and|which|that|with)\s+)?(?:has\s+|have\s+)?(?<=\s){_WHO}\s+(?:(?:placed|sitting|standing)\s+)?{_THERE}",
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+(?:(?:and|which|that)\s+)?has\s+{_WHO}(?=\s*(?:[.;!]|$))",
     # "in your 10th house, Taurus, you have Saturn", "in the 10th house there is Saturn"
     rf"\b[Ii]n\s+(?:the|your)\s+{_H}(?:\s+(?:house|bhava))?\s*([▲☽]?){_ITS_SIGN},?\s+(?:you\s+(?:also\s+)?(?:have|find)|there\s+(?:is|are))\s+{_WHO}",
     # "your 10th house is Taurus, and Saturn sits there", "..., where Saturn sits"
-    rf"{_A_HOUSE}{_ITS_SIGN},?\s+(?:and|where|while|with)\s+{_WHO}\s+(?:is|are|sits?|stands?|lies?|rests?|sitting|standing)\s+(?:(?:placed|also)\s+)?{_THERE}",
-    rf"{_A_HOUSE}{_ITS_SIGN},?\s+where\s+{_WHO}\s+(?:sits?|stands?|lies?|rests?|is\s+placed|are\s+placed)(?=\s*(?:[.,;!]|$))",
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+(?:and|where|while|with)\s+{_WHO}\s+(?:is|are|sits?|stands?|lies?|rests?|sitting|standing)\s+(?:(?:placed|also)\s+)?{_THERE}",
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+where\s+{_WHO}\s+(?:sits?|stands?|lies?|rests?|is\s+placed|are\s+placed)(?=\s*(?:[.,;!]|$))",
+    # "your 10th house is Taurus, and the only planet in it at birth is the Moon"
+    rf"{_A_HOUSE}{_ASIDE}{_ITS_SIGN},?\s+(?:and|with)\s+(?:the\s+only\s+(?:planet|graha)\s+{_THERE}|its\s+(?:only\s+)?occupant)(?:\s+at\s+birth)?\s+is\s+{_WHO}",
 ))  # fmt: skip
 #: "Rahu and Ketu sit in the 4th and 10th houses": one each, in that order
 _ONE_EACH: Final = re.compile(
-    rf"\b({_G})\s+and\s+(?:the\s+)?({_G})\s+(?:are|sit|stand|lie|rest|fall)\s+(?:placed\s+)?in\s+(?:the|your)\s+{_H}\s+and\s+(?:the\s+|your\s+)?{_H}(?:\s+houses?)?(?:,?\s+respectively)?\b(?!\s+from)"
+    rf"\b({_G})\s+and\s+(?:the\s+)?({_G})\s+(?:are|sit|stand|lie|rest|fall)\s+(?:placed\s+)?(?:in|across)\s+(?:the|your)\s+{_H}\s+and\s+(?:the\s+|your\s+)?{_H}(?:\s+houses?)?(?:,?\s+respectively)?\b(?!\s+from)"
 )
 #: "you were born with Mars in Scorpio", "Mars was in Scorpio when you were born". That "were" is no thought
 _BORN: Final = (
     (re.compile(rf"\b[Yy]ou\s+were\s+born\s+with\s+(?:the\s+|your\s+|an?\s+)?({_G})\s+(?=in\b)"), r"At birth \1 is "),
     (re.compile(r"\b[Yy]ou\s+were\s+born\s+when\s+"), "At birth "),
     (re.compile(r"\bwhen\s+you\s+were\s+born\b"), "at birth"),
+    (re.compile(r"\bat\s+(?:its|her|his)\s+strongest\s+in\b(?=\s+(?:[A-Z]))"), "exalted in"),
+    # "Saturn, which governs steady discipline, sits in your 2nd house"
+    (
+        re.compile(
+            rf"\b({_G}),\s+(?:which|who|the\s+planet)\b(?:(?!\b(?:{_G}|{_S}|house|houses|lord|ruler|sign)\b)[^.;:()\d,]){{3,90}},\s+(?=(?:is|sits|stands|lies|rests)\b)"
+        ),
+        r"\1 ",
+    ),
 )
 #: "the Sun is with Mercury in Leo": both are there
 _IS_WITH: Final = re.compile(

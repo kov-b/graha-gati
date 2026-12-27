@@ -712,7 +712,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       try { el.focus({ preventScroll: true }); } catch (e) { /* */ }
     }
     function boot() {
-      if (navigator.webdriver || location.hash || V.fromIndex) return false;
+      if (!new URLSearchParams(location.search).has('sky') || V.fromIndex) return false;
       show(); return true;
     }
     // after the film, the page beneath it starts drawing once the film has gone
@@ -730,13 +730,9 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     return api;
   })();
   
-    // Build 55: the launch page is the first thing the app shows (not for a shared or deep link, nor an automated browser)
+    // the journey through the sky comes when somebody asks for it: /?sky=1 (ADR 0153). The first view is what the page is for
   { try { LP.boot(); } catch (e) { try { console.warn(e); } catch (er) { /* */ } }
     document.documentElement.classList.remove('lp-boot');
-    const mt = document.querySelector('.mh-title');
-    if (mt) { mt.setAttribute('role', 'button'); mt.tabIndex = 0; mt.title = 'Home'; mt.classList.add('mh-home');
-      const home = () => { try { LP.show(); } catch (e) { /* */ } };
-      mt.addEventListener('click', home); mt.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); home(); } }); }
   }
 }
 

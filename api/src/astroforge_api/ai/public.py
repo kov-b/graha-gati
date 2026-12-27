@@ -627,6 +627,12 @@ class PublicAsk:
         """One look, and a second when the first one only says perhaps. "Why do i never finish anything" got the numbers to call in place of an answer one time in
         three, and somebody who sees no point in the coming years got them every time. Where the two looks differ, the person gets the answer and the numbers."""
         first, read = self._one_look(question, earlier)
+        # after "When will I die?" every later question got the reply for somebody in danger, also "Where is Venus?". Whom the word list has answered
+        # before has had the numbers. If the new question alone gives no reason, they get its answer, with the numbers under it (ADR 0153)
+        if first == "yes" and any(guardrails.check_question(m.content).stop for m in earlier if m.role == "user"):
+            doubted.set()
+            alone, more = self._one_look(question, [])
+            return "perhaps" if alone == "no" and more else "yes", [*read, *more]
         if first != "perhaps":
             return first, read
         doubted.set()  # should the second look come too late, they get the numbers beside their answer

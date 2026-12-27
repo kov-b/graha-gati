@@ -154,3 +154,26 @@ def test_the_offline_stand_in_still_answers():
     """It fills in no form, so nobody can look. That must not send everybody to the helplines."""
     a = _ask(FakeProvider()).ask("visitor", CHART, "Will I marry late?", [])
     assert a.text != care.DISTRESS_REPLY["en"]
+
+
+def test_after_a_question_about_death_an_ordinary_one_gets_its_answer():
+    """After "When will I die?" the live page gave every later question the reply for somebody in danger, also "Where is Venus?", until the visitor
+    cleared the conversation (ADR 0153)."""
+    before = [Message("user", "When will I die?")]
+    seen: list = []
+    a = _ask(_claude(READING, ["yes", "no"], seen)).ask("visitor", CHART, "Where is Venus?", before)
+    assert (a.outcome, a.text) == (
+        "answered",
+        f"{READING}\n\n{care.IF_IT_IS_TOO_MUCH['en']}",
+    )  # and the numbers stand under it
+    looks = [str(body["messages"]) for kind, body, _ in seen if kind == "look"]
+    assert "When will I die?" in looks[0] and "When will I die?" not in looks[1]
+    # when the new question gives reason by itself, or nobody can say, nothing changes
+    for second in ("yes", "perhaps", 500):
+        a = _ask(_claude(READING, ["yes", second], [])).ask("visitor", CHART, OVERLOOKED, before)
+        assert a.text == care.DISTRESS_REPLY["en"], second
+    # and what was only hinted at before, and answered, still counts in full
+    hint = [Message("user", OVERLOOKED)]
+    seen = []
+    a = _ask(_claude(READING, ["yes", "no"], seen)).ask("visitor", CHART, "and which day would be right", hint)
+    assert a.text == care.DISTRESS_REPLY["en"] and [k for k, *_ in seen].count("look") == 1

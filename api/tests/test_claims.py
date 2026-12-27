@@ -642,6 +642,18 @@ def test_whose_position_it_is_counts_too(form):
     ("The 10th house, which is work, is lorded by Venus in the 12th and holds the Moon.", False),
     ("Your 12th house holds the Sun and Jupiter, and Saturn aspects your 7th.", False),
     ("The Moon is the 1st house from itself.", False),
+    # how Claude answers the big button on the first page. All of it was right, and "0 of 3 checked" stood under it (ADR 0153)
+    ("Your 10th house, the part of the chart about work, is Taurus, and the Moon sits in it, so your work is tied to comfort.", False),
+    ("Your 10th house, the part of the chart about work, is Taurus, and Saturn sits in it, so your work is tied to comfort.", True),
+    ("Your 10th house is Taurus, and the only planet in it at birth is the Moon.", False),
+    ("Your 10th house is Taurus, and the only planet in it at birth is Saturn.", True),
+    ("Your 10th house of career is Taurus, where the Moon sits, exalted.", False),
+    ("Your 10th house of career is Taurus, where Saturn sits, strong.", True),
+    ("The Moon is at its strongest in Taurus.", False), ("The Moon is at its strongest in Leo.", True),
+    # two that a review got past the check
+    ("Saturn, which governs steady discipline, sits in your 2nd house.", True),
+    ("Saturn, which governs steady discipline, sits in your 5th house.", False),
+    ("Rahu and Ketu sit across your 1st and 7th houses.", True), ("Rahu and Ketu sit across your 6th and 12th houses.", False),
 ])  # fmt: skip
 def test_more_ways_to_say_who_stands_where(says, wrong):
     assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
@@ -660,3 +672,8 @@ def test_a_position_that_nobody_is_named_for_is_not_counted_as_checked():
     """Here another graha would have passed as well."""
     says = "Your 10th house is Taurus, and Jupiter asks for patience."
     assert claims.coverage(says, CHART, today=CHART.today)[0] == 0
+
+
+def test_the_simple_answer_behind_the_big_button_is_counted_as_checked():
+    says = "Your 10th house, the part of the chart about work, is Taurus, and the Moon sits in it. The Moon is at its strongest in Taurus."
+    assert claims.coverage(says, CHART, today=CHART.today) == (3, 3)

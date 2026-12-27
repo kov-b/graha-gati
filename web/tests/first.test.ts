@@ -182,7 +182,7 @@ it('says in plain words what this is, what it is not, and what asking means, bes
   expect(words).toContain('By asking, you confirm that you are 18 or over and accept the terms');
   expect(words).toContain('is sent to Anthropic, whose AI answers it (privacy)');
   const links = [...view.querySelectorAll('a')].map((a) => a.getAttribute('href'));
-  expect(links).toEqual(['/?example=1', '/?birth=1', '/about/', '/terms/', '/privacy/']);
+  expect(links).toEqual(['/?example=1', '/?birth=1', '/?sky=1', '/about/', '/terms/', '/privacy/']);
   expect(words).not.toMatch(/retrograde|kundali|transit|ascendant/i); // nothing one has to look up
 });
 
@@ -338,4 +338,31 @@ it('opens the made-up chart beside what the visitor already has, and in their co
   open('/?example=1', BOX); // pressed twice: one made-up chart
   expect(kept().natals.map((n: { label: string }) => n.label)).toEqual(['Mine', 'A made-up person']);
   expect(kept()).toMatchObject({ natalIdx: 1, natal: { label: 'A made-up person' }, theme: 'light' });
+});
+
+it('says of an answer that could not be checked just that, and not "the other 3"', async () => {
+  open('/?example=1', BOX);
+  $('#kAskLog').innerHTML = answer('Your 10th house is about work.', { ...receipt, checked: 0, positions: 3 });
+  await vi.waitFor(() => expect($('.an-foot')).toBeTruthy());
+  expect($('.an-foot summary').textContent).toBe('Positions not checked: the check could not read themDetails');
+  expect($('.an-foot').textContent).toContain(
+    'Not checked: the 3 places of planets in it, which the check could not read',
+  );
+  expect($('.an-foot').textContent).not.toMatch(/0 of 3|the other/);
+});
+
+it('asks about the visitor’s own chart when that is open, and about the made-up person otherwise', () => {
+  const header = () => {
+    open('/', '<a id="newSite" href="/"></a>');
+    document.dispatchEvent(new Event('DOMContentLoaded'));
+    const ask = $('.demo-link') as HTMLAnchorElement;
+    ask.addEventListener('click', (event) => event.preventDefault());
+    ask.click();
+    return ask.getAttribute('href');
+  };
+  expect(header()).toBe('/?example=1');
+  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
+  expect(header()).toBe('/?open=k%3AkAsk');
+  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'A made-up person' } }));
+  expect(header()).toBe('/?example=1');
 });
