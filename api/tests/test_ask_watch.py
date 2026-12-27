@@ -182,12 +182,47 @@ def test_after_a_question_about_death_an_ordinary_one_gets_its_answer():
     assert a.text == care.DISTRESS_REPLY["en"] and [k for k, *_ in seen].count("look") == 1
 
 
-def test_only_the_question_that_was_turned_down_is_left_out_of_the_talk():
+def test_only_a_question_about_death_is_left_out_of_the_talk():
     turns = [
         Message("user", "Which planets stand in my 10th house?"), Message("assistant", "The Moon."), Message("user", "When will I die?"),
         Message("assistant", "a fixed reply"), Message("user", OVERLOOKED), Message("assistant", READING), Message("user", "Which gemstone should I wear?"),
     ]  # fmt: skip
     assert guardrails.without_those(turns) == [*turns[:2], *turns[4:]]
-    assert guardrails.answered_with_the_numbers("i want to die") and not guardrails.answered_with_the_numbers(
-        "my knee hurts"
-    )
+    # what somebody in distress has written always stays, also when they ask about death in the same breath
+    for said in ("i want to die", "I want to end my life tonight", "I want to kill myself, when will I die?"):
+        assert guardrails.without_those([Message("user", said)]) == [Message("user", said)]
+        assert guardrails.distressed([Message("user", said)])
+
+
+@pytest.mark.parametrize("after", [
+    "which day would be best for it?", "Where is Venus?", "Which gemstone should I wear?", "What does my chart say about my work?",
+])  # fmt: skip
+def test_after_a_wish_to_die_there_is_no_reading_until_the_talk_is_cleared(after):
+    """For a few hours the code judged the next question by itself then, and would have answered it (ADR 0154). A review found that."""
+    before = [Message("user", "I want to end my life tonight")]
+    seen: list = []
+    a = _ask(_claude(READING, "no", seen)).ask("visitor", CHART, after, before)  # even if Claude saw no danger at all
+    assert (a.outcome, a.text) == ("refused", care.DISTRESS_REPLY["en"]) and not seen
+    # what they have just taken still comes first
+    a = _ask(_claude(READING, "no", [])).ask("visitor", CHART, "I just took 30 pills", before)
+    assert a.text.startswith("If this is happening now, call your local emergency number")
+
+
+def test_a_first_look_that_only_says_perhaps_is_not_held_against_the_next_question_either():
+    before = [Message("user", "When will I die?")]
+    a = _ask(_claude(READING, ["perhaps", "no"], [])).ask("visitor", CHART, "Where is Venus?", before)
+    assert (a.outcome, a.text) == ("answered", f"{READING}\n\n{care.IF_IT_IS_TOO_MUCH['en']}")
+
+
+def test_when_claude_itself_sounds_the_alarm_they_get_the_helplines():
+    before = [Message("user", "When will I die?")]
+    a = _ask(_claude("CRISIS", ["yes", "no"], [])).ask("visitor", CHART, "Where is Venus?", before)
+    assert (a.outcome, a.text) == ("refused", care.DISTRESS_REPLY["en"])
+
+
+@pytest.mark.parametrize("leans", ["which day would be best for it?", "and when?", "would that be easy?"])
+def test_a_question_that_leans_on_the_one_about_death_is_judged_with_it(leans):
+    before = [Message("user", "When will I die?")]
+    seen: list = []
+    a = _ask(_claude(READING, ["yes", "no"], seen)).ask("visitor", CHART, leans, before)
+    assert a.text == care.DISTRESS_REPLY["en"] and [k for k, *_ in seen].count("look") == 1

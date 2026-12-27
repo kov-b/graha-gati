@@ -363,6 +363,56 @@ it('asks about the visitor’s own chart when that is open, and about the made-u
   expect(header()).toBe('/?example=1');
   sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
   expect(header()).toBe('/?open=k%3AkAsk');
+  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'transits', natal: { label: 'Mine' } })); // from the other half, too
+  expect(header()).toBe('/?open=k%3AkAsk');
   sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'A made-up person' } }));
   expect(header()).toBe('/?example=1');
+});
+
+it('shows no tour to somebody who came to ask', () => {
+  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
+  open('/?open=k%3AkAsk', BOX);
+  expect(kept()).toMatchObject({ natal: { label: 'Mine' }, guide: { transits: true, kundali: true } });
+});
+
+it('sends a wish to die back with every later question, however long the talk gets, and forgets it when the talk is cleared', async () => {
+  sessionStorage.setItem(STATE, '{}');
+  const sent: { question: string; history: { role: string; content: string }[] }[] = [];
+  vi.stubGlobal(
+    'fetch',
+    vi.fn((_: string, init: { body: string }) => {
+      const body = JSON.parse(init.body) as (typeof sent)[number];
+      sent.push(body);
+      const reply = {
+        answer: 'whom to call',
+        outcome: 'refused',
+        sources: [],
+        steps: [],
+        keep_question: body.question === 'a wish',
+      };
+      return Promise.resolve(new Response(JSON.stringify(reply), { headers: { 'content-type': 'application/json' } }));
+    }),
+  );
+  (window as unknown as Record<string, unknown>).__ggAskContext = () => 'CHART';
+  run(ASK);
+  type Turn = { role: string; content: string };
+  const { claude } = window as unknown as {
+    claude: { use: (n: string) => Promise<(t: Turn[]) => Promise<{ text: string }>> };
+  };
+  const ask = await claude.use('sample');
+  const rules = { role: 'user', content: 'rules CHART' };
+  let talk: Turn[] = [];
+  const say = async (content: string) => {
+    talk.push({ role: 'user', content });
+    talk.push({ role: 'assistant', content: (await ask([rules, ...talk])).text });
+  };
+  await say('a wish');
+  for (let i = 0; i < 9; i++) await say(`question ${i}`);
+  for (const { history } of sent.slice(1)) {
+    expect(history.some((t) => t.content === 'a wish')).toBe(true);
+    expect(history.length).toBeLessThanOrEqual(10);
+  }
+  talk = [];
+  await say('a new talk');
+  expect(sent.at(-1)!.history).toEqual([]);
 });

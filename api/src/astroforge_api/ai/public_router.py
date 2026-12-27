@@ -21,7 +21,7 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
 from astroforge_api import API_PREFIX
-from astroforge_api.ai import positions
+from astroforge_api.ai import care, positions
 from astroforge_api.ai.provider import Message
 from astroforge_api.ai.public import PublicAnswer, PublicAsk, Reason, Receipt
 from astroforge_api.ai.year import NoReading, Reading, YearAhead
@@ -99,6 +99,10 @@ class PublicAskOut(BaseModel):
     steps: list[str] = Field(default_factory=list, description="What the model looked up before it answered")
     receipt: ReceiptOut | None = Field(None, description="How the answer was made, when a model wrote it with tools")
     seal: str = Field(description="Send it back with this answer, as it is here, when the conversation goes on")
+    keep_question: bool = Field(
+        False,
+        description="Send this question back with every later one, however long the talk gets: somebody may be in danger",
+    )
     disclaimer: str = DISCLAIMER
 
 
@@ -115,7 +119,7 @@ def _receipt(r: Receipt | None) -> ReceiptOut | None:
 
 def _out(a: PublicAnswer, ask: PublicAsk) -> PublicAskOut:
     return PublicAskOut(
-        seal=ask.seals.seal(a.text),
+        seal=ask.seals.seal(a.text), keep_question=a.text in care.DISTRESS_REPLY.values(),
         answer=a.text, ai_generated=a.provider not in ("facts", "none"), outcome=a.outcome, provider=a.provider,
         model=a.model, truncated=a.truncated, limited=a.limited, steps=list(a.steps), receipt=_receipt(a.receipt),
         sources=[_source(h) for h in a.sources],

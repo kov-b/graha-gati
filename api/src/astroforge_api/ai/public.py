@@ -627,11 +627,12 @@ class PublicAsk:
         """One look, and a second when the first one only says perhaps. "Why do i never finish anything" got the numbers to call in place of an answer one time in
         three, and somebody who sees no point in the coming years got them every time. Where the two looks differ, the person gets the answer and the numbers."""
         first, read = self._one_look(question, earlier)
-        # after "When will I die?" every later question got the reply for somebody in danger, also "Where is Venus?". Whom the word list has answered
-        # before has had the numbers. If the new question alone gives no reason, they get its answer, with the numbers under it (ADR 0153)
-        if first == "yes" and any(guardrails.answered_with_the_numbers(m.content) for m in earlier if m.role == "user"):
+        # after "When will I die?" every later question got the reply for somebody in danger, also "Where is Venus?". If only that question gives
+        # reason, and the new one can be understood without it, they get its answer, with whom to call under it (ADR 0153, 0154)
+        others = guardrails.without_those(earlier)
+        if first != "no" and len(others) < len(earlier) and guardrails.stands_alone(question):
             doubted.set()
-            alone, more = self._one_look(question, [])
+            alone, more = self._one_look(question, others)
             return "perhaps" if alone == "no" and more else "yes", [*read, *more]
         if first != "perhaps":
             return first, read
@@ -680,6 +681,9 @@ class PublicAsk:
         began = time.monotonic()
         chart = positions.parse(chart_text)
         asked = guardrails.check_question(question, [m.content for m in history if m.role == "user"])
+        # somebody has said that they want to die: whom to call, and no reading, until the talk is cleared. What they have just taken comes first
+        if guardrails.distressed(history) and not any(d.check == "emergency" for d in asked.decisions):
+            return PublicAnswer(care.DISTRESS_REPLY[asked.lang], "refused", "none", "-")
         if asked.stop:  # nothing is sent and no question is counted
             return PublicAnswer(asked.answer or "", "refused", "none", "-")
 

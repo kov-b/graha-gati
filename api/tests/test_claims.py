@@ -649,7 +649,7 @@ def test_whose_position_it_is_counts_too(form):
     ("Your 10th house is Taurus, and the only planet in it at birth is Saturn.", True),
     ("Your 10th house of career is Taurus, where the Moon sits, exalted.", False),
     ("Your 10th house of career is Taurus, where Saturn sits, strong.", True),
-    ("The Moon is at its strongest in Taurus.", False), ("The Moon is at its strongest in Leo.", True),
+    ("Saturn is at its strongest in Capricorn, its own sign.", False),  # "strongest" is not always "exalted"
     # two that a review got past the check
     ("Saturn, which governs steady discipline, sits in your 2nd house.", True),
     ("Saturn, which governs steady discipline, sits in your 5th house.", False),
@@ -675,5 +675,5 @@ def test_a_position_that_nobody_is_named_for_is_not_counted_as_checked():
 
 
 def test_the_simple_answer_behind_the_big_button_is_counted_as_checked():
-    says = "Your 10th house, the part of the chart about work, is Taurus, and the Moon sits in it. The Moon is at its strongest in Taurus."
-    assert claims.coverage(says, CHART, today=CHART.today) == (3, 3)
+    says = "Your 10th house, the part of the chart about work, is Taurus, and the Moon sits in it."
+    assert claims.coverage(says, CHART, today=CHART.today) == (2, 2)

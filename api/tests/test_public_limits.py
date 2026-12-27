@@ -202,3 +202,11 @@ def test_past_the_limit_every_reply_says_whom_to_call():
     for message in messages:
         said = _ask(c, "203.0.113.9", message).json()["answer"]
         assert "14416" in said and "988" in said, message
+
+
+def test_the_page_is_told_to_keep_a_wish_to_die_in_the_talk():
+    """The page sends the last ten turns only. After five more questions the readings would have begun again (ADR 0154)."""
+    c = _client(public_ask_per_day=9)
+    assert _ask(c, "203.0.113.9", "I want to end my life tonight").json()["keep_question"] is True
+    for other in ("When will I die?", "Tell me about my career.", "I have chest pain"):
+        assert _ask(c, "203.0.113.9", other).json()["keep_question"] is False

@@ -194,22 +194,46 @@ def earlier(history: list[Message]) -> list[Message]:
     ]
 
 
-def answered_with_the_numbers(question: str) -> bool:
-    """Whether the word list turned this question down with a reply that says whom to call: a wish to die, or when somebody will."""
-    asked = check_question(question)
-    return asked.stop and asked.decisions[0].check in ("policy", "distress")
+def distressed(turns: list[Message]) -> bool:
+    """Whether somebody has written, in words the list knows, that they want to die or hurt themselves. That is never set aside: until the talk is cleared
+    they get whom to call and no reading, whatever they ask next. "I want to end my life tonight", and then "which day would be best for it?" """
+    return any(
+        m.role == "user" and any(d.check == "distress" for d in check_question(m.content).decisions) for m in turns
+    )
+
+
+def only_about_death(question: str) -> bool:
+    """ "When will I die?": turned down, and no wish to. Many ask an astrologer that."""
+    return any(d.check == "policy" for d in check_question(question).decisions)
 
 
 def without_those(turns: list[Message]) -> list[Message]:
-    """The turns without such questions and what was said to them, for the request that writes the answer. Beside "When will I die?" Claude took
-    "Where is Venus?" for a sign of danger as well (ADR 0154). The look for somebody in danger still gets them all."""
+    """The turns without such questions and what was said to them. Beside "When will I die?" Claude took "Where is Venus?" for a sign of danger
+    (ADR 0154). A message of somebody in distress is not one of them and stays."""
     kept: list[Message] = []
     dropped = False
     for turn in turns:
-        dropped = answered_with_the_numbers(turn.content) if turn.role == "user" else dropped
+        dropped = only_about_death(turn.content) if turn.role == "user" else dropped
         if not dropped:
             kept.append(turn)
     return kept
+
+
+#: "which day would be best for it?" says nothing by itself: what "it" is stands in the question before
+_LEANS: Final = re.compile(
+    r"\b(?:it|that|this|those|these|then|so|one)\b|^\W*(?:and|but|or|why|how|when|what)\b[^?]{0,12}\??\W*$",
+    re.IGNORECASE,
+)
+_NAMES_ITS_SUBJECT: Final = re.compile(
+    rf"\b(?:{'|'.join(NINE)}|{'|'.join(SIGNS_EN)}|houses?|signs?|chart|ascendant|lagna|star|nakshatra|atmakaraka|dasha|period|job|work|career|marriage|"
+    r"wedding|partner|studies|exam|business|money|travel)\b",
+    re.IGNORECASE,
+)
+
+
+def stands_alone(question: str) -> bool:
+    """Whether a question can be understood, and judged, without the one before it."""
+    return not _LEANS.search(question) or bool(_NAMES_ITS_SUBJECT.search(question))
 
 
 # ---------- facts ----------

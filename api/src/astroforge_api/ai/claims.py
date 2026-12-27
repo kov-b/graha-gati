@@ -589,7 +589,6 @@ _BORN: Final = (
     (re.compile(rf"\b[Yy]ou\s+were\s+born\s+with\s+(?:the\s+|your\s+|an?\s+)?({_G})\s+(?=in\b)"), r"At birth \1 is "),
     (re.compile(r"\b[Yy]ou\s+were\s+born\s+when\s+"), "At birth "),
     (re.compile(r"\bwhen\s+you\s+were\s+born\b"), "at birth"),
-    (re.compile(r"\bat\s+(?:its|her|his)\s+strongest\s+in\b(?=\s+(?:[A-Z]))"), "exalted in"),
     # "Saturn, which governs steady discipline, sits in your 2nd house"
     (
         re.compile(

@@ -20,6 +20,9 @@
   }
   /** each answer as the server sent it, by the text shown for it: the next question returns it with its seal (ADR 0133) */
   var sealed = {};
+  /** questions that go back with every later one, until the talk is cleared: somebody may be in danger. Only the last ten turns are sent, so a wish to die
+   *  fell out of the talk after five more questions, and the readings began again (ADR 0154) */
+  var held = [];
 
   /** the call as the box makes it: (messages, { signal, onText }) -> { text } */
   function sample(input, opts) {
@@ -28,13 +31,16 @@
     var last = turns[turns.length - 1];
     if (!last || last.role !== 'user') return Promise.reject(fail('error'));
     if (last.content.length > 1000) return Promise.reject(fail('prompt_too_large'));
-    var history = turns
-      .slice(0, -1)
-      .slice(-10)
-      .map(function (t) {
-        if (t.role === 'assistant' && sealed[t.content]) return sealed[t.content];
-        return { role: t.role, content: (t.role === 'assistant' ? bare(t.content) : String(t.content)).slice(0, 6000) };
-      });
+    var before = turns.slice(0, -1);
+    var recent = before.slice(-10);
+    var older = before.slice(0, -10).filter(function (t) {
+      return t.role === 'user' && held.indexOf(t.content) >= 0;
+    });
+    if (older.length) recent = older.slice(-1).concat(recent.slice(-9));
+    var history = recent.map(function (t) {
+      if (t.role === 'assistant' && sealed[t.content]) return sealed[t.content];
+      return { role: t.role, content: (t.role === 'assistant' ? bare(t.content) : String(t.content)).slice(0, 6000) };
+    });
     var S = saved();
     return asked(S, last.content, history, o);
   }
@@ -168,6 +174,7 @@
         return kind.indexOf('text/event-stream') === 0 ? heard(r.body, o.onText) : r.json();
       })
       .then(function (a) {
+        if (a.keep_question) held.push(question);
         // a model's answer is labelled as AI-generated; the chart's own facts (a limit reached) are not
         var text = withSources(a) + (a.outcome === 'answered' ? made(a.receipt) : '');
         if (a.ai_generated) text += '\n\n*' + a.disclaimer + '*';

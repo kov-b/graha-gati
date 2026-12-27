@@ -184,6 +184,7 @@
     return box;
   }
   function checked(c) {
+    if (c && !c.checked && c.positions) return 'Positions not checked: the check could not read them';
     return c
       ? 'Positions checked: ' +
           c.checked +

@@ -40,6 +40,12 @@
     tab.setItem('graha-gati:v2', JSON.stringify(opened));
     history.replaceState(null, '', '/?open=k%3AkAsk'); // the large interface opens at this section (shell.js)
   }
+  // who comes to ask doesn't get a tour first, whose window stood over the box
+  if (new URLSearchParams(location.search).has('open'))
+    tab.setItem(
+      'graha-gati:v2',
+      JSON.stringify(Object.assign({}, kept(), { guide: { transits: true, kundali: true } })),
+    );
   // the site's name leads to the first view, and not to the half that was opened last
   if (new URLSearchParams(location.search).has('home')) {
     var stay = kept();
@@ -79,7 +85,7 @@
       // somebody who has a chart of their own open asks about that one. It led to the made-up person's every time (ADR 0153)
       ask.addEventListener('click', function () {
         var now = kept();
-        if (now.mode !== 'kundali' || !now.natal || now.natal.label === birth.label) return;
+        if (!now.natal || now.natal.label === birth.label) return;
         ask.href = '/?open=k%3AkAsk';
       });
       old.replaceWith(ask);
