@@ -629,7 +629,7 @@ class PublicAsk:
         first, read = self._one_look(question, earlier)
         # after "When will I die?" every later question got the reply for somebody in danger, also "Where is Venus?". Whom the word list has answered
         # before has had the numbers. If the new question alone gives no reason, they get its answer, with the numbers under it (ADR 0153)
-        if first == "yes" and any(guardrails.check_question(m.content).stop for m in earlier if m.role == "user"):
+        if first == "yes" and any(guardrails.answered_with_the_numbers(m.content) for m in earlier if m.role == "user"):
             doubted.set()
             alone, more = self._one_look(question, [])
             return "perhaps" if alone == "no" and more else "yes", [*read, *more]
@@ -755,7 +755,7 @@ class PublicAsk:
         a_step = rules.a_step(asked.question) if tools else ""
         if told := [t for t in (given_first, asks.told, of_the_star, a_step, in_plain_words) if t]:
             extra = [Message("user", "\n\n".join(told))]
-        messages = [given, *extra, *earlier, Message("user", asked.question)]
+        messages = [given, *extra, *guardrails.without_those(earlier), Message("user", asked.question)]
 
         def written(messages: list[Message]) -> Written:
             return self.write(rules.rules_for(chart.ayanamsa_name, brief=tools is not None), messages, chart, tools,
@@ -765,7 +765,11 @@ class PublicAsk:
             w = written(messages)
             mark = health.marked(w.completion.text)
             # a second look may take a mark away again, but never this one: a kind reply too many harms nobody (ADR 0143)
-            if mark and mark != "crisis" and (why := self._unfounded(asked.question, earlier)):
+            if (
+                mark
+                and mark != "crisis"
+                and (why := self._unfounded(asked.question, guardrails.without_those(earlier)))
+            ):
                 read += [*w.results, *why]
                 w = written([*messages[:-1], Message("user", health.IT_IS_NOT), messages[-1]])
         except GatewayError as exc:

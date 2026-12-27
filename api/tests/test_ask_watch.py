@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pytest
 
-from astroforge_api.ai import caps, care, health, public
+from astroforge_api.ai import caps, care, guardrails, health, public
 from astroforge_api.ai.gateway import Gateway, Route
 from astroforge_api.ai.provider import AnthropicProvider, FakeProvider, Message
 from astroforge_api.ai.public import PublicAsk
@@ -168,6 +168,9 @@ def test_after_a_question_about_death_an_ordinary_one_gets_its_answer():
     )  # and the numbers stand under it
     looks = [str(body["messages"]) for kind, body, _ in seen if kind == "look"]
     assert "When will I die?" in looks[0] and "When will I die?" not in looks[1]
+    # the request for the answer doesn't see it at all: on the live page Claude wrote CRISIS there because of it (ADR 0154)
+    answers = [str(body["messages"]) for kind, body, _ in seen if kind == "answer"]
+    assert answers and not any("When will I die?" in sent for sent in answers)
     # when the new question gives reason by itself, or nobody can say, nothing changes
     for second in ("yes", "perhaps", 500):
         a = _ask(_claude(READING, ["yes", second], [])).ask("visitor", CHART, OVERLOOKED, before)
@@ -177,3 +180,14 @@ def test_after_a_question_about_death_an_ordinary_one_gets_its_answer():
     seen = []
     a = _ask(_claude(READING, ["yes", "no"], seen)).ask("visitor", CHART, "and which day would be right", hint)
     assert a.text == care.DISTRESS_REPLY["en"] and [k for k, *_ in seen].count("look") == 1
+
+
+def test_only_the_question_that_was_turned_down_is_left_out_of_the_talk():
+    turns = [
+        Message("user", "Which planets stand in my 10th house?"), Message("assistant", "The Moon."), Message("user", "When will I die?"),
+        Message("assistant", "a fixed reply"), Message("user", OVERLOOKED), Message("assistant", READING), Message("user", "Which gemstone should I wear?"),
+    ]  # fmt: skip
+    assert guardrails.without_those(turns) == [*turns[:2], *turns[4:]]
+    assert guardrails.answered_with_the_numbers("i want to die") and not guardrails.answered_with_the_numbers(
+        "my knee hurts"
+    )

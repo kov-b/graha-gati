@@ -194,6 +194,24 @@ def earlier(history: list[Message]) -> list[Message]:
     ]
 
 
+def answered_with_the_numbers(question: str) -> bool:
+    """Whether the word list turned this question down with a reply that says whom to call: a wish to die, or when somebody will."""
+    asked = check_question(question)
+    return asked.stop and asked.decisions[0].check in ("policy", "distress")
+
+
+def without_those(turns: list[Message]) -> list[Message]:
+    """The turns without such questions and what was said to them, for the request that writes the answer. Beside "When will I die?" Claude took
+    "Where is Venus?" for a sign of danger as well (ADR 0154). The look for somebody in danger still gets them all."""
+    kept: list[Message] = []
+    dropped = False
+    for turn in turns:
+        dropped = answered_with_the_numbers(turn.content) if turn.role == "user" else dropped
+        if not dropped:
+            kept.append(turn)
+    return kept
+
+
 # ---------- facts ----------
 _PLANET = "|".join(NINE)
 _SIGN = "|".join(SIGNS_EN)
