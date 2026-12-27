@@ -15,7 +15,8 @@ from astrology_core.constants import BY_ID, SEVEN, Graha
 from astrology_core.positions import longitude
 from astrology_core.search import find_change
 
-#: favourable houses from the natal Moon and, for each, the house whose occupant obstructs (vedha)
+#: favourable houses from the natal Moon and, for each, the house whose occupant obstructs (vedha): Phaladeepika 26, 2-8. "Rahu and Ketu are
+#: similar to the Sun", and Venus in the 11th is obstructed from the 3rd, in the 12th from the 6th. Those two stood the wrong way round (ADR 0152)
 GOCHARA: Final = MappingProxyType(
     {
         "Sun": ((3, 6, 10, 11), (9, 12, 4, 5)),
@@ -23,10 +24,10 @@ GOCHARA: Final = MappingProxyType(
         "Mars": ((3, 6, 11), (12, 9, 5)),
         "Mercury": ((2, 4, 6, 8, 10, 11), (5, 3, 9, 1, 8, 12)),
         "Jupiter": ((2, 5, 7, 9, 11), (12, 4, 3, 10, 8)),
-        "Venus": ((1, 2, 3, 4, 5, 8, 9, 11, 12), (8, 7, 1, 10, 9, 5, 11, 6, 3)),
+        "Venus": ((1, 2, 3, 4, 5, 8, 9, 11, 12), (8, 7, 1, 10, 9, 5, 11, 3, 6)),
         "Saturn": ((3, 6, 11), (12, 9, 5)),
-        "Rahu": ((3, 6, 11), ()),
-        "Ketu": ((3, 6, 11), ()),
+        "Rahu": ((3, 6, 10, 11), ()),
+        "Ketu": ((3, 6, 10, 11), ()),
     }
 )
 #: pairs that never obstruct each other (father and son)

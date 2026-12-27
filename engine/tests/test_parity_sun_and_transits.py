@@ -7,7 +7,7 @@ from golden_util import ANGLE_TOL, SEARCH_TOL, angle_diff, golden
 from astrology_core.astronomy import ascendant, sun_event
 from astrology_core.constants import BY_ID, GRAHAS
 from astrology_core.positions import describe, longitude_speed, motion_code
-from astrology_core.transits import chandrabala, gochara, murthi, saturn_phase, tarabala
+from astrology_core.transits import GOCHARA, chandrabala, gochara, murthi, saturn_phase, tarabala
 
 
 def natal_moon_and_lagna(jd, lat, lon):
@@ -67,3 +67,10 @@ def test_transit_verdicts():
         e = row["murthiJupiter"]
         assert m is not None and abs(m.entry_jd - e["entryJd"]) <= SEARCH_TOL
         assert (m.moon_sign, m.house, m.name, m.metal) == (e["moonSign"], e["house"], e["name"], e["en"])
+
+
+def test_the_good_houses_are_those_of_the_book():
+    """Phaladeepika 26, 2 and 8: "Rahu and Ketu are similar to the Sun", and the 11th of Venus is obstructed from the 3rd, her 12th from the 6th."""
+    assert GOCHARA["Rahu"][0] == GOCHARA["Ketu"][0] == GOCHARA["Sun"][0] == (3, 6, 10, 11)
+    pairs = dict(zip(*GOCHARA["Venus"], strict=True))
+    assert (pairs[11], pairs[12]) == (3, 6)

@@ -107,7 +107,7 @@
  },
  "astro": {
   "names": "999488165642",
-  "tables": "b8e21e151057",
+  "tables": "c05e6dda54a9",
   "cities before data": "2bb4c2c7e2af",
   "eclipses before init": "1cd7bf1959d2",
   "lords": "8f9109e91789",
@@ -124,7 +124,7 @@
   "houses": "cb1d0d94ffca",
   "ashtakavarga": "481e45819fd4",
   "vimshottari": "74f230944165",
-  "gochara": "c9537219bb17",
+  "gochara": "3bb8bcb7ce30",
   "kalaSarpa": "a972bde7d2dd",
   "sky lahiri": "fb9987542946",
   "panchanga lahiri": "8d3435c03c77",
@@ -196,7 +196,7 @@
  },
  "kit": {
   "names": "dac6094e09e4",
-  "tables": "71f4c59c77ca",
+  "tables": "0789a10b2276",
   "helpers": "b25a816f68a6",
   "dSign odd input": "9805915963a9",
   "calFromJD": "3d6776f9c940",
@@ -209,7 +209,7 @@
   "charts false common none": "819b155a940a",
   "settings true bphs x": "c0a689d68363",
   "charts true bphs x": "3289932ab72e",
-  "gochar": "a9bbcc0e4f68",
-  "gochar long ago": "64dff747cf44"
+  "gochar": "26addb74d004",
+  "gochar long ago": "87607be377fa"
  }
 }

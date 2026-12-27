@@ -137,7 +137,7 @@ let yrKey = '';
       return card(id, id, PN(id), `${rashiPrimary(L.sign)} <small>· ${ordinal(h)} from Moon</small>`, segs.length > 1 ? `${segs.length} signs this year · mostly ${rashiPrimary(L.sign)}` : 'the whole year in one sign', tone, bar);
     };
     const rh = D.segs.Rahu, rL = rh.slice().sort((p, q) => (q.b - q.a) - (p.b - p.a))[0], rH = hFrom(rL.sign, nc.moonSign);
-    const rTone = [3, 6, 11].includes(rH) || [3, 6, 11].includes(hFrom((rL.sign + 6) % 12, nc.moonSign)) ? 'good' : 'mix';
+    const rTone = [3, 6, 10, 11].includes(rH) || [3, 6, 10, 11].includes(hFrom((rL.sign + 6) % 12, nc.moonSign)) ? 'good' : 'mix';
     const ad = D.ads[0], nxt = D.ads[1];
     const sd = D.sade.filter((p) => p.phase);
     return `<div class="yg">${slow('Jupiter')}${slow('Saturn')}
@@ -236,7 +236,7 @@ export function init() {
     if (!yrCtx) return null;
     const { C, nc, D, a } = yrCtx;
     if (k === 'Jupiter' || k === 'Saturn' || k === 'Rahu') {
-      const segs = D.segs[k], rows = segs.map((x) => { const h = hFrom(x.sign, nc.moonSign), good = k === 'Rahu' ? [3, 6, 11].includes(h) : A.GOCHARA[k].good.includes(h); return `<li>${zglyph(x.sign)}<div><b>${rashiPrimary(x.sign)}</b> <small class="num">${fmtDate(Math.max(x.a, a))} → ${fmtDate(x.b)}</small><p>${ordinal(h)} from your Moon, ${ordinal(hFrom(x.sign, nc.lagnaSign))} from your ${T('lagna').toLowerCase()} (${esc(A.HOUSE_MEANING[hFrom(x.sign, nc.lagnaSign) - 1].toLowerCase())}). <span class="${good ? 'gochara-ok' : 'gochara-bad'}">${good ? 'Favourable' : 'Not favourable'}</span>${k !== 'Rahu' ? `: ${esc(A.GOCHARA_PHALA[k][h - 1])}` : ''}.</p></div></li>`; }).join('');
+      const segs = D.segs[k], rows = segs.map((x) => { const h = hFrom(x.sign, nc.moonSign), good = k === 'Rahu' ? [3, 6, 10, 11].includes(h) : A.GOCHARA[k].good.includes(h); return `<li>${zglyph(x.sign)}<div><b>${rashiPrimary(x.sign)}</b> <small class="num">${fmtDate(Math.max(x.a, a))} → ${fmtDate(x.b)}</small><p>${ordinal(h)} from your Moon, ${ordinal(hFrom(x.sign, nc.lagnaSign))} from your ${T('lagna').toLowerCase()} (${esc(A.HOUSE_MEANING[hFrom(x.sign, nc.lagnaSign) - 1].toLowerCase())}). <span class="${good ? 'gochara-ok' : 'gochara-bad'}">${good ? 'Favourable' : 'Not favourable'}</span>${k !== 'Rahu' ? `: ${esc(A.GOCHARA_PHALA[k][h - 1])}` : ''}.</p></div></li>`; }).join('');
       return [`<span class="ksd-big" style="--c:var(--c-${KEY[k]})">${glyph(k)}</span><div><span class="ksd-eb">${tr('Year ahead')}</span><h3>${PN(k)}${k === 'Rahu' ? ` · ${PN('Ketu')}` : ''}</h3><p>${segs.length} sign${segs.length > 1 ? 's' : ''} in these twelve months</p></div>`,
         `<p class="ksd-lead">${k === 'Jupiter' ? 'Jupiter, the planet of growth and good counsel, takes about a year to cross a sign; where it stands from your Moon sets the tone of the year.' : k === 'Saturn' ? 'Saturn, the planet of work and patience, stays about two and a half years in a sign; its house from your Moon is the long weather.' : 'The nodes move backwards through a sign in about eighteen months; they give their best from the 3rd, 6th and 11th from the Moon.'}</p><ol class="ksd-segs">${rows}</ol>`, `var(--c-${KEY[k]})`];
     }

@@ -1,5 +1,5 @@
 // Classical gochara results by house from the natal Moon (houses 1..12), paraphrased from Brihat Samhita ch. 104 and
-// Phaladeepika ch. 26; the nodes follow later tradition (3, 6, 11 favourable).
+// Phaladeepika ch. 26; the nodes are "similar to the Sun" there (3, 6, 10, 11 favourable).
 export const GOCHARA_PHALA: Record<string, string[]> = {
   Sun: [
     'fatigue, loss of wealth, illness, wearisome travel',
@@ -109,7 +109,7 @@ export const GOCHARA_PHALA: Record<string, string[]> = {
     'discord with spouse, unsettled travel',
     'danger, illness, sudden losses',
     'obstacles to fortune, dishonour, doubt',
-    'career obstacles, mixed results',
+    'gains, a new direction at work',
     'gains, sudden profits, fulfilment',
     'expenses, hidden enemies, restless sleep',
   ],
@@ -123,7 +123,7 @@ export const GOCHARA_PHALA: Record<string, string[]> = {
     'trouble to spouse, travel, separation',
     'danger, sudden loss, abrupt endings',
     'obstacles to fortune, pilgrimage',
-    'setbacks at work, detachment from career',
+    'gains, with some detachment from career',
     'gains, fulfilment of wishes',
     'expenses, detachment, withdrawal and rest',
   ],

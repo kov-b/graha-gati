@@ -51,8 +51,8 @@ const GOODH: Record<string, number[]> = {
   Jupiter: [2, 5, 7, 9, 11],
   Venus: [1, 2, 3, 4, 5, 8, 9, 11, 12],
   Saturn: [3, 6, 11],
-  Rahu: [3, 6, 11],
-  Ketu: [3, 6, 11],
+  Rahu: [3, 6, 10, 11],
+  Ketu: [3, 6, 10, 11],
 };
 const SLOW = ['Saturn', 'Jupiter', 'Rahu', 'Ketu', 'Mars'];
 

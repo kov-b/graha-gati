@@ -15,8 +15,8 @@ export const GBEN: Record<string, number[]> = {
   Jupiter: [2, 5, 7, 9, 11],
   Venus: [1, 2, 3, 4, 5, 8, 9, 11, 12],
   Saturn: [3, 6, 11],
-  Rahu: [3, 6, 11],
-  Ketu: [3, 6, 11],
+  Rahu: [3, 6, 10, 11],
+  Ketu: [3, 6, 10, 11],
 };
 /** for each good house, the house (vedha) from which another planet obstructs it */
 export const VEDHA: Record<string, Record<number, number>> = {
@@ -25,7 +25,7 @@ export const VEDHA: Record<string, Record<number, number>> = {
   Mars: { 3: 12, 6: 9, 11: 5 },
   Mercury: { 2: 5, 4: 3, 6: 9, 8: 1, 10: 8, 11: 12 },
   Jupiter: { 2: 12, 5: 4, 7: 3, 9: 10, 11: 8 },
-  Venus: { 1: 8, 2: 7, 3: 1, 4: 10, 5: 9, 8: 5, 9: 11, 11: 6, 12: 3 },
+  Venus: { 1: 8, 2: 7, 3: 1, 4: 10, 5: 9, 8: 5, 9: 11, 11: 3, 12: 6 },
   Saturn: { 3: 12, 6: 9, 11: 5 },
 };
 /** a father and son do not obstruct each other */

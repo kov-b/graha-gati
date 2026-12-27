@@ -27,7 +27,7 @@ HOUSE_MEANING: Final = (
 
 GOCHARA_PHALA_SOURCE: Final = (
     "Brihat Samhita ch. 104 and Phaladeepika ch. 26, paraphrased in Graha Gati; "
-    "the nodes follow later tradition (3, 6 and 11 favourable)"
+    "the nodes are taken like the Sun there (3, 6, 10 and 11 favourable)"
 )
 #: Classical gochara results by house (1..12) counted from the natal Moon.
 GOCHARA_PHALA: Final = MappingProxyType(
@@ -140,7 +140,7 @@ GOCHARA_PHALA: Final = MappingProxyType(
             "discord with spouse, unsettled travel",
             "danger, illness, sudden losses",
             "obstacles to fortune, dishonour, doubt",
-            "career obstacles, mixed results",
+            "gains, a new direction at work",
             "gains, sudden profits, fulfilment",
             "expenses, hidden enemies, restless sleep",
         ),
@@ -154,7 +154,7 @@ GOCHARA_PHALA: Final = MappingProxyType(
             "trouble to spouse, travel, separation",
             "danger, sudden loss, abrupt endings",
             "obstacles to fortune, pilgrimage",
-            "setbacks at work, detachment from career",
+            "gains, with some detachment from career",
             "gains, fulfilment of wishes",
             "expenses, detachment, withdrawal and rest",
         ),

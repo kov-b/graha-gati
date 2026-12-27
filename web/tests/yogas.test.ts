@@ -47,8 +47,8 @@ function births() {
   });
 }
 
+const sandbox = vm.createContext({ atob, Event: class {}, dispatchEvent: () => true });
 const all = (() => {
-  const sandbox = vm.createContext({ atob, Event: class {}, dispatchEvent: () => true });
   sandbox.window = sandbox;
   for (const name of ['ephemeris', 'eclipses', 'tz-history', 'engine', 'places', 'astro', 'astro2', 'kit'])
     vm.runInContext(readFileSync(join('dist/js', `${name}.js`), 'utf8'), sandbox);
@@ -110,4 +110,34 @@ test('the states of the planets have the names of the book', () => {
 test('Gaja Kesari says whether it holds by the book as well', () => {
   for (const b of all)
     expect(b.gaja).toMatch(/holds by the stricter rule of BPHS too|by the stricter one of BPHS it does not form/);
+});
+
+/** Phaladeepika 26, 2-8 (V. Subrahmanya Sastri, 1950): the good houses from the Moon, each with the one from which another planet obstructs it */
+const BOOK: Record<string, Record<number, number>> = {
+  Sun: { 3: 9, 6: 12, 10: 4, 11: 5 },
+  Moon: { 1: 5, 3: 9, 6: 12, 7: 2, 10: 4, 11: 8 },
+  Mars: { 3: 12, 6: 9, 11: 5 },
+  Mercury: { 2: 5, 4: 3, 6: 9, 8: 1, 10: 8, 11: 12 },
+  Jupiter: { 2: 12, 5: 4, 7: 3, 9: 10, 11: 8 },
+  Venus: { 1: 8, 2: 7, 3: 1, 4: 10, 5: 9, 8: 5, 9: 11, 11: 3, 12: 6 },
+  Saturn: { 3: 12, 6: 9, 11: 5 },
+};
+
+test('the good houses of a transit and their obstructions are those of the book, in both engines of the page', () => {
+  const given = JSON.parse(
+    vm.runInContext('JSON.stringify([window.KIT.GBEN, window.KIT.VEDHA, window.ASTRO.GOCHARA])', sandbox) as string,
+  ) as [
+    Record<string, number[]>,
+    Record<string, Record<number, number>>,
+    Record<string, { good: number[]; vedha: number[] }>,
+  ];
+  const [good, vedha, other] = given;
+  expect(vedha).toEqual(BOOK);
+  for (const [planet, pairs] of Object.entries(BOOK)) {
+    const houses = Object.keys(pairs).map(Number);
+    expect(good[planet]).toEqual(houses);
+    expect(other[planet]).toEqual({ good: houses, vedha: houses.map((h) => pairs[h]) });
+  }
+  // "Rahu and Ketu are similar to the Sun"
+  for (const node of ['Rahu', 'Ketu']) expect([good[node], other[node]!.good]).toEqual([good.Sun, good.Sun]);
 });

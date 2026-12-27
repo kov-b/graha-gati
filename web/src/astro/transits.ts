@@ -128,17 +128,17 @@ export function saturnNakPeriods(janmaNak: number) {
 }
 
 /** gochara from the Moon: the good houses for each graha, and the house (vedha) from which another planet spoils
- * each, in the same order */
+ * each, in the same order: Phaladeepika 26, 2-8 (ADR 0152) */
 export const GOCHARA: Record<string, { good: number[]; vedha: number[] }> = {
   Sun: { good: [3, 6, 10, 11], vedha: [9, 12, 4, 5] },
   Moon: { good: [1, 3, 6, 7, 10, 11], vedha: [5, 9, 12, 2, 4, 8] },
   Mars: { good: [3, 6, 11], vedha: [12, 9, 5] },
   Mercury: { good: [2, 4, 6, 8, 10, 11], vedha: [5, 3, 9, 1, 8, 12] },
   Jupiter: { good: [2, 5, 7, 9, 11], vedha: [12, 4, 3, 10, 8] },
-  Venus: { good: [1, 2, 3, 4, 5, 8, 9, 11, 12], vedha: [8, 7, 1, 10, 9, 5, 11, 6, 3] },
+  Venus: { good: [1, 2, 3, 4, 5, 8, 9, 11, 12], vedha: [8, 7, 1, 10, 9, 5, 11, 3, 6] },
   Saturn: { good: [3, 6, 11], vedha: [12, 9, 5] },
-  Rahu: { good: [3, 6, 11], vedha: [] },
-  Ketu: { good: [3, 6, 11], vedha: [] },
+  Rahu: { good: [3, 6, 10, 11], vedha: [] },
+  Ketu: { good: [3, 6, 10, 11], vedha: [] },
 };
 /** a father and son do not obstruct each other: no vedha between these */
 const NO_VEDHA: Record<string, string> = { Sun: 'Saturn', Saturn: 'Sun', Moon: 'Mercury', Mercury: 'Moon' };
