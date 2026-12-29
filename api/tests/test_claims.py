@@ -755,3 +755,53 @@ def test_a_planet_in_its_own_sign_is_held_against_where_it_stands(graha, sign):
 ])  # fmt: skip
 def test_who_shares_a_house_is_looked_up_for_each_of_them(says, wrong):
     assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
+
+
+# ---------- the chara karakas (ADR 0167) ----------
+_KARAKAS = positions.parse((Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()).karakas
+_SEVEN = (("Atmakaraka", "Sun"), ("Amatyakaraka", "Mars"), ("Bhratrikaraka", "Saturn"), ("Matri-Putrakaraka", "Mercury"),
+          ("Pitrikaraka", "Moon"), ("Gnatikaraka", "Venus"), ("Darakaraka", "Jupiter"))  # fmt: skip
+
+
+@pytest.mark.parametrize(("text", "checked", "wrong"), [
+    ("Your Atmakaraka is the Sun, the planet of the soul.", 1, 0),
+    ("Your Atmakaraka is Saturn.", 1, 1),
+    ("The Sun is your Atmakaraka.", 1, 0),
+    ("Saturn, your Atmakaraka, sits in the 5th house.", 1, 1),
+    ("Venus as your Darakaraka points to a gentle partner.", 1, 1),
+    ("Your Atma Karaka is Mars.", 1, 1),
+    ("- Darakaraka: Jupiter", 1, 0),
+    ("Your Amatyakaraka (Mars) shapes your career.", 1, 0),
+    ("Rahu is your Pitrikaraka, counted from the end of its sign.", 1, 0),
+    ("Your Gnatikaraka is Venus and your Darakaraka is Jupiter.", 2, 0),
+    # as Claude writes it: in bold, with a word in between, with "both"
+    ("Your **Atmakaraka** is the **Sun**.", 1, 0),
+    ("Your **Atmakaraka** is **Saturn**.", 1, 1),
+    ("**Atmakaraka:** Saturn", 1, 1),
+    ("Your Atmakaraka, the planet of the soul, is Saturn.", 1, 1),
+    ("Your Atmakaraka (soul significator) is Saturn.", 1, 1),
+    ("Saturn is both your Atmakaraka and the lord of your 6th house.", 1, 1),
+    ("Your Atmakaraka, unlike Mars, is the Sun.", 0, 0),
+    # not about this chart, or not a claim
+    ("Jupiter is the putrakaraka by nature, the significator of children.", 0, 0),
+    ("Jupiter is the natural putrakaraka.", 0, 0),
+    ("The Atmakaraka is the planet with the highest degree in its sign.", 0, 0),
+    ("In the seven-karaka scheme, the Atmakaraka would be Mars.", 0, 0),
+    ("If Saturn were your Atmakaraka, the story would differ.", 0, 0),
+    ("Saturn is not your Atmakaraka.", 0, 0),
+    ("Is Saturn your Atmakaraka?", 0, 0),
+])  # fmt: skip
+def test_what_an_answer_says_of_the_karakas_is_held_against_the_summary(text, checked, wrong):
+    report = claims.karakas(text, _KARAKAS)
+    assert (report.checked, len(report.wrong)) == (checked, wrong)
+
+
+def test_with_seven_the_matrikaraka_is_the_putrakaraka_too_and_rahu_is_none():
+    assert claims.karakas("Your Putrakaraka is Mercury.", _SEVEN).wrong == []
+    assert [str(w) for w in claims.karakas("Rahu is your Atmakaraka.", _SEVEN).wrong] == [
+        "You wrote that Rahu is the Atmakaraka; in this chart it is the Sun."
+    ]
+
+
+def test_a_summary_without_karakas_leaves_them_unchecked():
+    assert claims.karakas("Your Atmakaraka is Saturn.", ()).checked == 0

@@ -227,6 +227,9 @@ let kGochar = null;
     L.push('HOUSE LORDS: ' + Array.from({ length: 12 }, (_, i) => `${i + 1}=${C.houseLords[i + 1]} (in house ${C.H[C.houseLords[i + 1]]})`).join(', '));
     L.push('OCCUPANTS: ' + Array.from({ length: 12 }, (_, i) => `${i + 1}:[${C.occupants[i + 1].join(',') || 'none'}]`).join(' '));
     L.push('ASPECTS (rasi drishti): ' + C.aspects.filter((a) => a.hits.length).map((a) => `${a.from}->${a.hits.join('+')} (${a.aspect} sign, house ${a.to_house})`).join('; '));
+    // the order of the chara karakas, without their degrees, so that Ask can name the Atmakaraka; not when the birth time is unknown,
+    // because the Moon's degree, and with it the order, depends on it
+    if (SIGNS_ONLY && !tu) L.push(`KARAKAS (${S.karakas === '7' ? 'seven chara karakas, Sun to Saturn' : 'eight chara karakas, Rahu counted from the end of its sign'}): ${C.chara.map((c) => `${c.karaka} ${c.planet}`).join(', ')}.`);
     if (!SIGNS_ONLY) {
       L.push(`FUNCTIONAL (Parashara ch. 34 for ${C.lagna}): benefics ${X.yogakaraka.ben.join(', ')}; malefics ${X.yogakaraka.mal.join(', ')}; yoga: ${X.yogakaraka.yoga}.`);
       L.push('SHADBALA rupas (required, % of minimum, rank): ' + K.G7A.map((p) => `${p} ${C.shadbala[p].rupas} (${(C.shadbala[p].required / 60).toFixed(1)}, ${Math.round(C.shadbala[p].pct)}%, #${C.shadbala[p].rank})`).join(', '));

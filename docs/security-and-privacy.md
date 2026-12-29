@@ -5,11 +5,11 @@
 | What | Where it goes |
 |---|---|
 | Birth date, time and place | Nowhere. The browser computes the chart and forgets it when the tab closes |
-| The question, earlier questions in the box, and the chart's signs, houses and stars | Our service, then Anthropic. Not stored and not logged here |
+| The question, earlier questions in the box, and the chart's signs, houses and stars, and with a birth time the order of its chara karakas | Our service, then Anthropic. Not stored and not logged here |
 | What an assistant sends to `/mcp`, births included | Our service, to compute the answer. Not stored and not logged |
 | A keyed hash of the visitor's address | Memory, for a day at most, to count questions |
 
-**From the signs and houses anybody can work out the date of birth, and about the hour.** The page says so. There are no accounts, cookies, trackers or adverts, and no database.
+**From the signs and houses anybody can work out the date of birth, and about the hour.** The page says so. The order of the chara karakas tells which planets are furthest through their signs, not their degrees (ADR 0167). There are no accounts, cookies, trackers or adverts, and no database.
 
 ## What could go wrong, and what stands against it
 

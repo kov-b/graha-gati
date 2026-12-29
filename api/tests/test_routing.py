@@ -153,3 +153,33 @@ def test_without_a_time_of_birth_the_list_has_signs_and_says_why_no_houses(chart
         and "Without a time of birth" in said
         and "rising sign" not in said
     )
+
+
+# ---------- the chara karakas, from the order the page sends (ADR 0167) ----------
+@pytest.fixture(scope="module")
+def sent():
+    from pathlib import Path
+
+    from astroforge_api.ai import positions
+
+    return positions.parse((Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text())
+
+
+@pytest.mark.parametrize(("question", "said"), [
+    ("Who is my Atmakaraka?", "Your Atmakaraka is the Sun."), ("Which planet is my darakaraka?", "Your Darakaraka is Jupiter."),
+    ("what is my atma karaka", "Your Atmakaraka is the Sun."), ("What's my Amatyakaraka?", "Your Amatyakaraka is Mars."),
+])  # fmt: skip
+def test_the_engine_names_a_karaka(question, said, sent):
+    d = routing.decide(question, sent)
+    assert d.route == "facts" and d.answer.startswith(said) and routing.classify(question) == "fact"
+
+
+@pytest.mark.parametrize(
+    "question", ["Who is my Atmakaraka and what does it mean?", "What does my Atmakaraka say about my career?"]
+)
+def test_what_a_karaka_means_is_for_claude(question, sent):
+    assert routing.decide(question, sent).route == "model"
+
+
+def test_without_the_order_claude_is_asked(sent):
+    assert routing.decide("Who is my Atmakaraka?", dataclasses.replace(sent, karakas=())).route == "model"

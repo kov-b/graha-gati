@@ -5,7 +5,7 @@ answers in plain words. Code checks where the answer puts the planets before any
 checked, the reading is not.
 
 **Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too. They stay in your browser:
-only signs, houses and stars are sent. [From those anybody can work out the day of birth](docs/security-and-privacy.md). Nothing is stored here.
+only signs, houses, stars and the order of the chara karakas are sent. [From those anybody can work out the day of birth](docs/security-and-privacy.md). Nothing is stored here.
 
 ## Also here: an agent that tests AI tests
 

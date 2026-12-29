@@ -272,6 +272,10 @@ def check(answer: str, chart: positions.PublicChart, about: Iterable[dt.date] = 
     report.checked += periods.checked + (asks.yes is not None)
     report.wrong += periods.wrong
     report.flags += len(periods.wrong)
+    named = claims.karakas(answer, chart.karakas)
+    report.checked += named.checked
+    report.wrong += named.wrong
+    report.flags += named.flags
     if opens := premise.opening(answer, asks):
         report.wrong.insert(0, opens)
         report.flags += 1

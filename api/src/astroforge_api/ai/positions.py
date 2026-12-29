@@ -48,6 +48,22 @@ PLANET: Final = re.compile(
 )
 #: Every line that the page writes, whole. A line used to be known by its beginning alone, and behind "DOSHAS: none." a stranger could
 #: write whatever they liked to Claude, on our bill. Nothing gets in now that isn't in these patterns, and no name or date but today's.
+#: the chara karakas in their order, as the page names them with eight (ADR 0159) and with seven, where the Matrikaraka is the Putrakaraka too
+KARAKAS_8: Final = ("Atmakaraka", "Amatyakaraka", "Bhratrikaraka", "Matrikaraka", "Pitrikaraka", "Putrakaraka", "Gnatikaraka",
+                    "Darakaraka")  # fmt: skip
+KARAKAS_7: Final = tuple("Matri-Putrakaraka" if k == "Matrikaraka" else k for k in KARAKAS_8 if k != "Putrakaraka")
+SEVEN: Final = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")
+_KARAKAS: Final = re.compile(
+    "KARAKAS (?:"
+    + "|".join(
+        rf"\({said}\): " + ", ".join(rf"{k} (?:{_GRAHA})" for k in names) + r"\."
+        for said, names in (
+            ("eight chara karakas, Rahu counted from the end of its sign", KARAKAS_8),
+            ("seven chara karakas, Sun to Saturn", KARAKAS_7),
+        )
+    )
+    + ")"
+)
 LINES: Final[tuple[tuple[str, re.Pattern[str]], ...]] = (
     ("CHART: ", re.compile(
         rf"{re.escape(WITHHELD)}(?:{_AYANAMSA}) ayanamsa, sidereal, whole-sign houses from the ascendant, (?:true|mean) nodes, "
@@ -63,6 +79,7 @@ LINES: Final[tuple[tuple[str, re.Pattern[str]], ...]] = (
         rf"OCCUPANTS: {_HOUSE}:\[(?:none|(?:{_GRAHA})(?:,(?:{_GRAHA}))*)\](?: {_HOUSE}:\[(?:none|(?:{_GRAHA})(?:,(?:{_GRAHA}))*)\]){{11}}"
     )),
     ("ASPECTS (rasi drishti):", re.compile(rf"ASPECTS \(rasi drishti\):(?: {_ASPECT}(?:; {_ASPECT})*)? ?")),
+    ("KARAKAS (", _KARAKAS),
     ("VIMSHOTTARI: ", re.compile(
         rf"VIMSHOTTARI: running now (?:{_GRAHA}) major / (?:{_GRAHA}) sub / (?:{_GRAHA}) sub-sub \(dates withheld\)\."
     )),
@@ -132,6 +149,8 @@ class PublicChart:
     houses: Sequence[PublicHouse]
     #: the summary as received, which is what goes to the model
     text: str
+    #: the chara karakas in order, (karaka, planet), when the summary gives them (ADR 0167)
+    karakas: tuple[tuple[str, str], ...] = ()
 
     @property
     def today(self) -> dt.date | None:
@@ -165,6 +184,7 @@ def parse(text: str) -> PublicChart:
     planets: list[PublicPlanet] = []
     lords: dict[int, str] = {}
     seen: list[str] = []
+    karakas: tuple[tuple[str, str], ...] = ()
     for line in lines:
         if line.startswith(" "):  # a planet's line
             m = PLANET.match(line) if seen and seen[-1] == "PLANETS:" else None
@@ -187,6 +207,11 @@ def parse(text: str) -> PublicChart:
             asc = PublicPlanet("Lagna", PublicZodiac(m[1], None), PublicNakshatra(m[2], None), 1, False)
         elif head == "HOUSE LORDS: ":
             lords = {int(n): g for n, g, _ in LORDS.findall(line)}
+        elif head == "KARAKAS (":
+            karakas = tuple(re.findall(rf"([A-Za-z-]+karaka) ({_GRAHA})", line))
+            # each planet once: the seven, and Rahu with eight
+            if sorted(g for _, g in karakas) != sorted((*SEVEN, "Rahu") if len(karakas) == 8 else SEVEN):
+                raise Refused("karakas")
     timed = "BIRTH TIME UNKNOWN: " not in seen
     if asc is None or sorted(p.graha for p in planets) != sorted(NINE) or sorted(lords) != list(range(1, 13)):
         raise Refused("incomplete")
@@ -200,4 +225,5 @@ def parse(text: str) -> PublicChart:
         tuple(planets),
         tuple(houses),
         text,
+        karakas,
     )

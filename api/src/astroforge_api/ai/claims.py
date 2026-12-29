@@ -60,6 +60,7 @@ Kind = Literal[
     "answer",
     "sade sati",
     "count",
+    "karaka",
 ]
 
 
@@ -99,6 +100,8 @@ class Wrong:
             return f"You wrote that {self.graha} rules the {self.said} period {when}; it is {self.engine}."
         if self.kind == "relation":
             return f"You wrote that {days.called(self.graha)} {self.said}; {self.engine}."
+        if self.kind == "karaka":
+            return f"You wrote that {days.called(self.graha)} is the {self.said}; in this chart it is {days.called(self.engine)}."
         if self.kind == "dignity":
             return f"You wrote that {self.graha} is {self.said}; it is so in {self.engine}."
         if self.kind == "lord" and self.said.startswith("not "):
@@ -201,6 +204,67 @@ def periods(answer: str, summary: str) -> Report:
             # the third level is a sub-period too, in everyday words
             if lord != engine[kind] and not (kind == "sub" and lord == engine["sub-sub"]):
                 report.wrong.append(Wrong(lord, "period", kind, engine[kind], "now"))
+    return report
+
+
+#: a chara karaka as answers write it: "Atmakaraka", "Atma Karaka", "atma-karaka", "Jnati karaka"
+_KARAKA: Final = (
+    r"(?P<k>(?:a|\u0101)tma|amatya|bhratr[iu]|matr[iu](?:[\s-]?putra)?|pitr[iu]|putra|[gj]nati|gyati|dara)"
+    r"[\s-]?k(?:a|\u0101)raka"
+)
+#: "Your Atmakaraka, the planet of the soul, is Saturn", "Your Atmakaraka (soul significator) is"
+_IN_BETWEEN: Final = (
+    rf"(?:\s*\((?:(?!\b(?:{_RULERS})\b)[^()]){{1,60}}\)|,\s+(?:(?!\b(?:{_RULERS})\b)[^.,;:]){{1,60}},)?"
+)
+_KARAKA_FIRST: Final = re.compile(
+    rf"(?:\b(?:your|the|my)\s+|^[\s*\u2022-]*){_KARAKA}(?:\s+planet)?{_IN_BETWEEN}(?:\s+is|\s*[:=,(\u2013\u2014-])\s*(?:the\s+)?(?P<g>{_RULERS})\b",
+    re.IGNORECASE | re.MULTILINE,
+)
+_PLANET_FIRST: Final = re.compile(
+    rf"\b(?P<g>{_RULERS})(?:\s+is|\s+acts\s+as|\s+serves\s+as|\s+becomes|\s+as|\s*,)\s+(?:(?:also|both)\s+)*(?:your|the)\s+{_KARAKA}",
+    re.IGNORECASE,
+)
+#: what is said of a scheme, of what would be, or in general, and not of this chart
+_NOT_OF_THIS_ONE: Final = re.compile(
+    r"\b(?:if|would|were|whichever|whatever|when|scheme|system|seven|eight|7|8|some|other|others|many|usually|generally|natural|naturally|by nature)\b",
+    re.IGNORECASE,
+)
+
+
+def karaka_named(word: str, seven: bool) -> str | None:
+    """The page's name of the karaka an answer wrote, or None when it can't be told which one is meant."""
+    word = re.sub(r"[\s-]", "", word.lower()).replace("\u0101", "a")
+    if "putra" in word and word.startswith("matr"):
+        return "Matri-Putrakaraka" if seven else None
+    if seven and word.startswith(("matr", "putra")):
+        return "Matri-Putrakaraka"
+    for start, name in (("atma", "Atmakaraka"), ("amatya", "Amatyakaraka"), ("bhratr", "Bhratrikaraka"), ("matr", "Matrikaraka"),
+                        ("pitr", "Pitrikaraka"), ("putra", "Putrakaraka"), ("gnati", "Gnatikaraka"), ("jnati", "Gnatikaraka"),
+                        ("gyati", "Gnatikaraka"), ("dara", "Darakaraka")):  # fmt: skip
+        if word.startswith(start):
+            return name
+    return None
+
+
+def karakas(answer: str, given: Iterable[tuple[str, str]]) -> Report:
+    """What an answer says of the chart's chara karakas, against the order the summary gives (ADR 0167). Nothing is read when the
+    summary gives none, nor in a sentence about a scheme, about what would be, or about karakas in general."""
+    report, engine = Report(), dict(given)
+    if not engine:
+        return report
+    seven = len(engine) == 7
+    for sentence in re.split(r"(?<=[.!;])\s+|\n+", answer.replace("*", "")):  # Claude likes bold
+        if sentence.rstrip().endswith("?") or _NOT_OF_THIS_ONE.search(sentence):
+            continue
+        for m in [*_KARAKA_FIRST.finditer(sentence), *_PLANET_FIRST.finditer(sentence)]:
+            name = karaka_named(m["k"], seven)
+            graha = m["g"].capitalize()
+            if name is None or name not in engine:
+                continue
+            report.checked += 1
+            if graha != engine[name]:
+                report.wrong.append(Wrong(graha, "karaka", name, engine[name]))
+                report.flags += 1
     return report
 
 

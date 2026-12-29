@@ -32,7 +32,7 @@ flowchart TD
 
 ## What happens to a question
 
-1. The browser sends the question and a summary of the chart: signs, houses and stars. The service refuses anything else.
+1. The browser sends the question and a summary of the chart: signs, houses and stars, and with a birth time the order of the chara karakas. The service refuses anything else.
 2. Code looks for danger, health, death, gems, attempts to change the rules, and personal data. Those get a fixed reply, or the data is taken out.
 3. A question about one fact ("What is my moon sign?") is answered by the engine, without Claude.
 4. The engine decides what a question states. "Is Mars retrograde on 20 February 2027?" is a statement with a question mark. Claude is told the right yes or no before it writes.

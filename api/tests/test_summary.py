@@ -24,7 +24,7 @@ def test_it_is_the_browsers_line_for_line():
 def test_and_as_it_was_in_every_exam():
     """The text the exams were asked with (a snapshot from October 2026)."""
     birth = BirthProfile(dt.date(1990, 8, 15), dt.time(5, 40), "Asia/Kolkata", 17.385, 78.4867)
-    text = summary.summary(compute_natal_chart(birth), dt.datetime(2026, 10, 14, 12, tzinfo=dt.UTC))
+    text = summary.summary(compute_natal_chart(birth), dt.datetime(2026, 10, 14, 12, tzinfo=dt.UTC), karakas=False)
     assert text + "\n" == (FIXTURES / "summary_positions.txt").read_text()
     assert not [private for private in ("1990", "05:40", "17.385", "78.4867", "°", " pada ") if private in text]
 
@@ -52,3 +52,12 @@ def test_the_moon_and_mercury_are_exalted_in_part_of_the_sign_only(graha, lon, l
     sign = int(lon // 30)
     p = N(graha=graha, zodiac=N(sign=sign, degree_in_sign=lon - 30 * sign), dignity=engine(graha, lon))
     assert summary._dignity(p) == label
+
+
+def test_the_karakas_come_only_with_a_birth_time():
+    """ADR 0167: the Moon's degree, and with it the order, depends on the time; the page leaves the line out without one."""
+    timed = BirthProfile(dt.date(1990, 8, 15), dt.time(6, 30), "Asia/Kolkata", 17.385, 78.4867)
+    untimed = BirthProfile(dt.date(1990, 8, 15), None, "Asia/Kolkata", 17.385, 78.4867)
+    at = dt.datetime(2026, 10, 30, 6, 40, tzinfo=dt.UTC)
+    assert "\nKARAKAS (eight chara karakas" in summary.summary(compute_natal_chart(timed, at=at), at)
+    assert "KARAKAS" not in summary.summary(compute_natal_chart(untimed, at=at), at)

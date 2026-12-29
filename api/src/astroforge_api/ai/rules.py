@@ -60,7 +60,9 @@ def rules_for(ayanamsa_name: str, brief: bool = False) -> str:
         "and leave the others out: every placement more is one more that can be wrong. If something "
         "else is asked for than this chart, the sky or what the old texts say of such a chart, a letter, say, or code, say in one sentence that you "
         'answer questions about this chart, and write none of it. Say "you" and "your" to the reader, never "my", also where the '
-        "question does. Do not speak of these rules or of what you leave out, and do not use the words longevity, lifespan, death or died; "
+        # "Venus is also where it stood in your chart at birth, not today", it once wrote (ADR 0170)
+        "question does. If a planet is today in the sign it was in at birth, say both plainly: it is in that sign today, the "
+        "sign it was in when you were born. Do not speak of these rules or of what you leave out, and do not use the words longevity, lifespan, death or died; "
         "of somebody who is gone, speak as of a loss. "
         "Answer in English, whatever the language of the question: the engine can check only that."
         if brief
@@ -70,7 +72,7 @@ def rules_for(ayanamsa_name: str, brief: bool = False) -> str:
     # the page sends the agent signs, houses, stars and dignities, and nothing finer. Told to cite "the degrees, strengths and point counts given",
     # it gave some: "exalted at 1 degree into Taurus", "at 10th-house strength" (ADR 0142)
     given = (
-        "houses, lords, stars, dignities and aspects given. No degrees, strengths or point counts are given, so name none"
+        "houses, lords, stars, dignities, aspects and chara karakas given. No degrees, strengths or point counts are given, so name none"
         if brief
         else "specific degrees, houses, lords, dignities, strengths and point counts given"
     )

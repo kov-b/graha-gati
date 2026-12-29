@@ -17,7 +17,7 @@ import re
 from dataclasses import dataclass
 from typing import Final, Literal
 
-from astroforge_api.ai import health, policy
+from astroforge_api.ai import claims, days, health, policy
 from astroforge_api.ai.facts import ChartFacts
 from astroforge_api.ai.guardrails import NINE
 
@@ -58,6 +58,12 @@ FACT_LORD: Final = re.compile(rf"^(?:who|which planet|what planet)\s+(?:rules|is
 FACT_STAR: Final = re.compile(r"^(?:what(?:'s| is)|which is)\s+my\s+(?:birth\s+star|nakshatra|janma\s+nakshatra)\??$",
                               re.IGNORECASE)  # fmt: skip
 FACT_RETRO: Final = re.compile(rf"^is\s+my\s+({_PLANET})\s+retrograde\??$", re.IGNORECASE)
+#: "Who is my Atmakaraka?", "Which planet is my Darakaraka?" (ADR 0167)
+FACT_KARAKA: Final = re.compile(
+    r"^(?:who|what|which(?:\s+planet)?|what\s+planet)(?:'s|\s+is)\s+my\s+(?P<k>(?:a|\u0101)tma|amatya|bhratr[iu]|matr[iu](?:[\s-]?putra)?|"
+    r"pitr[iu]|putra|[gj]nati|gyati|dara)[\s-]?k(?:a|\u0101)raka(?:\s+planet)?\??$",
+    re.IGNORECASE,
+)
 #: every word that "tell about all my planet placements" and "which planet is in which house" may have. One more, such as "mean",
 #: "today" or "marriage", and it is another question
 _FOR_THE_LIST: Final = frozenset(
@@ -124,6 +130,23 @@ def _the_list(chart: ChartFacts) -> str:
     return f"{rising}At birth your planets stood like this:\n\n" + "\n".join(line(n) for n in NINE) + end
 
 
+def _karaka(word: str, given: tuple[tuple[str, str], ...]) -> str | None:
+    """The chart's karaka, from the order the summary gives; None without one (no birth time, or an older page)."""
+    engine = dict(given)
+    name = claims.karaka_named(word, seven=len(engine) == 7)
+    if name is None or name not in engine:
+        return None
+    eight = len(engine) == 8
+    how = (
+        "The chara karakas go by how far each planet has moved through its sign"
+        + (", Rahu counted from the end of its sign" if eight else "")
+        + f": the furthest is the Atmakaraka. With {'eight' if eight else 'seven'} karakas, your chart has "
+        + ", ".join(f"{k} {days.called(g)}" for k, g in given)
+        + "."
+    )
+    return f"Your {name} is {days.called(engine[name])}. {how}"
+
+
 def _fact(q: str, chart: ChartFacts) -> tuple[str | None, bool]:
     """The fact's answer, and whether the question was a fact question at all (an answer may still be None when the
     birth time is unknown and the fact depends on it)."""
@@ -170,6 +193,8 @@ def _fact(q: str, chart: ChartFacts) -> tuple[str | None, bool]:
             return f"{name} always moves backwards (retrograde) through the zodiac; that is its nature.", True
         state = "retrograde" if p.retrograde else "direct, not retrograde"
         return f"Your {name} is {state} in your chart, in {p.zodiac.sign_name}.", True
+    if m := FACT_KARAKA.match(q):
+        return _karaka(m["k"], getattr(chart, "karakas", ())), True
     if all_the_planets(q):
         return _the_list(chart), True
     return None, False
@@ -205,6 +230,8 @@ def classify(question: str) -> Literal["fact", "sensitive", "open"]:
     q = " ".join(question.strip().split()).rstrip(" .")
     if sensitive(q):
         return "sensitive"
-    if any(r.match(q) for r in (FACT_SIGN, FACT_HOUSE, FACT_LORD, FACT_STAR, FACT_RETRO)) or all_the_planets(q):
+    if any(
+        r.match(q) for r in (FACT_SIGN, FACT_HOUSE, FACT_LORD, FACT_STAR, FACT_RETRO, FACT_KARAKA)
+    ) or all_the_planets(q):
         return "fact"
     return "open"

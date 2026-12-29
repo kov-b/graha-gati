@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 from typing import Final
 
+from astroforge_api.ai.positions import KARAKAS_8, SEVEN
 from astrology_core import vimshottari_at
 from astrology_core._jsmath import datetime_to_jd
 from astrology_core.aspects import drishti_houses
@@ -82,7 +83,20 @@ def _date(d: dt.datetime) -> str:
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
-def summary(chart: Chart, at: dt.datetime) -> str:
+def _karakas(chart: Chart) -> str:
+    """The page's line of eight chara karakas (ADR 0159, 0167): by the degree within the sign, Rahu's counted from the end of its sign."""
+    by = [(g, chart.planet(g).zodiac.degree_in_sign) for g in SEVEN]
+    by.append(("Rahu", 30 - chart.planet("Rahu").zodiac.degree_in_sign))
+    by.sort(key=lambda x: -x[1])  # stable, as the page's sort is
+    return (
+        "KARAKAS (eight chara karakas, Rahu counted from the end of its sign): "
+        + ", ".join(f"{k} {g}" for k, (g, _) in zip(KARAKAS_8, by, strict=True))
+        + "."
+    )
+
+
+def summary(chart: Chart, at: dt.datetime, karakas: bool = True) -> str:
+    """The chart as the page writes it for Ask. ``karakas``: False for the text the exams were asked with, before the line came."""
     s = chart.settings
     node_asp = {"none": "not used", "7": "7th only"}.get(str(s.node_aspects.value), "5th, 7th and 9th")
     lines = [
@@ -124,6 +138,8 @@ def summary(chart: Chart, at: dt.datetime) -> str:
             for g, offset, to, hits in _aspects(chart)
         )
     )
+    if chart.birth.time is not None and karakas:
+        lines.append(_karakas(chart))
     v = vimshottari_at(chart, at)
     cur = v.current
     if cur is not None:

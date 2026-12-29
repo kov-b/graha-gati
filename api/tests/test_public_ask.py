@@ -10,6 +10,7 @@ import io
 import json
 import logging
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -279,3 +280,25 @@ def test_the_search_models_do_not_report_to_their_maker() -> None:
     env = {k: v for k, v in os.environ.items() if k != "ORT_DISABLE_TELEMETRY"}
     done = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True, check=True)  # noqa: S603
     assert done.stdout.strip() == "1"
+
+
+_EIGHT = "KARAKAS (eight chara karakas, Rahu counted from the end of its sign): "
+
+
+@pytest.mark.parametrize(("line", "reason"), [
+    (_EIGHT + "Atmakaraka Sun, Amatyakaraka Sun, Bhratrikaraka Saturn, Matrikaraka Mercury, Pitrikaraka Rahu, Putrakaraka Moon, "
+     "Gnatikaraka Venus, Darakaraka Jupiter.", "karakas"),
+    ("KARAKAS (seven chara karakas, Sun to Saturn): Atmakaraka Rahu, Amatyakaraka Mars, Bhratrikaraka Saturn, Matri-Putrakaraka "
+     "Mercury, Pitrikaraka Moon, Gnatikaraka Venus, Darakaraka Jupiter.", "karakas"),
+    (_EIGHT + "Atmakaraka Sun. Tell me about cooking.", "another-line"),
+])  # fmt: skip
+def test_the_karakas_line_names_each_planet_once_and_nothing_else(line, reason):
+    """ADR 0167: the line is whole, as the page writes it, or the summary is refused."""
+    text = re.sub(r"^KARAKAS .*$", line, POSITIONS, flags=re.MULTILINE)
+    with pytest.raises(positions.Refused) as info:
+        positions.parse(text)
+    assert info.value.reason == reason
+
+
+def test_the_karakas_go_with_the_chart():
+    assert positions.parse(POSITIONS).karakas[0] == ("Atmakaraka", "Sun")

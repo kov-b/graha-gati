@@ -13,6 +13,7 @@ PLANETS:
 HOUSE LORDS: 1=Sun (in house 12), 2=Mercury (in house 1), 3=Venus (in house 12), 4=Mars (in house 9), 5=Jupiter (in house 12), 6=Saturn (in house 5), 7=Saturn (in house 5), 8=Jupiter (in house 12), 9=Mars (in house 9), 10=Venus (in house 12), 11=Mercury (in house 1), 12=Moon (in house 10)
 OCCUPANTS: 1:[Mercury] 2:[none] 3:[none] 4:[none] 5:[Saturn] 6:[Rahu] 7:[none] 8:[none] 9:[Mars] 10:[Moon] 11:[none] 12:[Sun,Jupiter,Venus,Ketu]
 ASPECTS (rasi drishti): Sun->Rahu (7th sign, house 6); Mars->Sun+Jupiter+Venus+Ketu (4th sign, house 12); Jupiter->Rahu (7th sign, house 6); Venus->Rahu (7th sign, house 6); Rahu->Moon (5th sign, house 10); Rahu->Sun+Jupiter+Venus+Ketu (7th sign, house 12); Ketu->Rahu (7th sign, house 6)
+KARAKAS (eight chara karakas, Rahu counted from the end of its sign): Atmakaraka Sun, Amatyakaraka Mars, Bhratrikaraka Saturn, Matrikaraka Mercury, Pitrikaraka Rahu, Putrakaraka Moon, Gnatikaraka Venus, Darakaraka Jupiter.
 VIMSHOTTARI: running now Jupiter major / Mercury sub / Rahu sub-sub (dates withheld).
 UPCOMING SUB-PERIODS: Mercury, Ketu, Venus, Sun. NEXT MAJOR PERIODS: Saturn, Mercury, Ketu (dates withheld).
 TRANSITS TODAY (30 Oct 2026): Sun Libra H3/M6, Moon Gemini H11/M2, Mars Cancer H12/M3, Mercury Libra H3/M6 R, Jupiter Cancer H12/M3, Venus Libra H3/M6 R, Saturn Pisces H8/M11 R, Rahu Aquarius H7/M10, Ketu Leo H1/M4
