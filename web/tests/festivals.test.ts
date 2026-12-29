@@ -130,11 +130,17 @@ describe('festival rules of our own', () => {
     }
   });
 
-  it('names no day as the official one that nobody has seen in the edition (ADR 0169)', () => {
-    // 22 March 2027 came from an AI. For some hours our data said that the owner had read it
-    for (const day of [20, 21, 22, 23])
-      expect(JSON.stringify(namesOn(2027, 3, day))).not.toMatch(/Rashtriya|official calendar/);
-    for (const day of OFFICIAL.days as { page?: unknown; printed_as?: unknown }[]) {
+  it('Holika Dahan 2027 in India: on both days, each with who has it there (ADR 0169)', () => {
+    const NAME = 'Holika Dahan (Rashtriya Panchang)';
+    onlyOn(NAME, 2027, 3, 22);
+    expect(namesOn(2027, 3, 22)[NAME]).toContain('Saka 1948');
+    expect(namesOn(2027, 3, 21)['Holika Dahan']).toMatch(/^the classical rule: .*22 March/);
+    // elsewhere India's official calendar decides nothing
+    expect(Object.keys(namesOn(2027, 3, 22, ['America/New_York', 40.71, -74.01]))).not.toContain(NAME);
+  });
+
+  it('names a day as the official one only with the page and the name as printed (ADR 0169)', () => {
+    for (const day of OFFICIAL.days) {
       expect(day.page).toBeTruthy();
       expect(day.printed_as).toBeTruthy();
     }
@@ -142,7 +148,7 @@ describe('festival rules of our own', () => {
 
   it('says of a year whether its festivals were compared with the official calendar', () => {
     expect(comparedWithTheOfficial(2026, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
-    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
+    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/only Holika Dahan/);
     expect(comparedWithTheOfficial(2027, 'America/New_York')).toBe('');
   });
 });

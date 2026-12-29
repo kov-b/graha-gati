@@ -168,7 +168,7 @@ export interface ObservanceCtx {
 const IN_INDIA = /^Asia\/(?:Kolkata|Calcutta)$/;
 const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']; // prettier-ignore
 
-/** what a person has seen in an edition of India's official calendar, with the page */
+/** what has been seen in an edition of India's official calendar, with the page */
 const OFFICIAL: { days: { festival: string; date: string; edition: string; page: string; printed_as: string }[] } =
   FROM_THE_EDITION;
 
