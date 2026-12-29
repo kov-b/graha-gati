@@ -1,12 +1,4 @@
 {
-  "about": "Days of festivals as India's official calendar, the Rashtriya Panchang (Positional Astronomy Centre), has them. Facts only, never its text. Read by the owner of this project, who gave the first one on 29 December 2026. What is null has not been noted yet: fill it in from the printed page, and don't guess it.",
-  "days": [
-    {
-      "festival": "Holika Dahan",
-      "date": "2027-03-22",
-      "printed_as": null,
-      "edition": "Saka 1948",
-      "page": null
-    }
-  ]
+  "about": "Days of festivals as India's official calendar, the Rashtriya Panchang (Positional Astronomy Centre), has them. Facts only, never its text. A day goes in only when a person has seen it in the edition, with the page and the name as printed: {festival, date, edition, page, printed_as}. So far nobody has.",
+  "days": []
 }
