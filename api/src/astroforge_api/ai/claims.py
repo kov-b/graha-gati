@@ -172,10 +172,22 @@ _THIS_ONE_RUNS: Final = re.compile(
 _NEXT_PERIOD: Final = re.compile(
     rf"\bnext\s+(?P<kind>major|main|sub)[- ]?period,?\s+(?:is|will\s+be|belongs\s+to|comes\s+from)\s+(?:that\s+of\s+|under\s+)?(?:the\s+)?(?P<lord>{_RULERS})\b"
 )
+#: what is called the sub-period that comes; wrong when it is the one that runs (ADR 0174)
+_SAID_TO_COME: Final = re.compile(
+    rf"\b(?P<a>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period,?\s+(?:which\s+)?(?:follows|comes\s+(?:up\s+)?next|falls\s+next|is\s+(?:the\s+)?next|is\s+(?:coming|due)\s+(?:up|next))\b"
+    rf"|\b(?P<b>{_RULERS})(?:,[^,.;]{{1,60}},)?\s+is\s+(?:the|your)\s+next\s+sub[- ]?period\b"
+    rf"|\b(?:[Uu]pcoming|[Nn]ext|[Cc]oming)\s+sub[- ]?periods\s+are\s+(?P<c>{_RULERS})\b"
+)
 _COMING: Final = {
     "major": re.compile(rf"NEXT MAJOR PERIODS: ({_RULERS})"),
-    "sub": re.compile(rf"UPCOMING SUB-PERIODS: ({_RULERS})"),
+    "sub": re.compile(rf"UPCOMING SUB-PERIODS: ({_RULERS})(?:, ({_RULERS}))?"),
 }
+
+
+def _comes_next(kind: str, running: str, summary: str) -> str | None:
+    """The lord of the period that comes. The list of sub-periods may begin with the one that runs."""
+    coming = _COMING[kind].search(summary)
+    return next((lord for lord in coming.groups() if lord and lord != running), None) if coming else None
 
 
 def periods(answer: str, summary: str) -> Report:
@@ -187,12 +199,15 @@ def periods(answer: str, summary: str) -> Report:
     engine = dict(zip(("major", "sub", "sub-sub"), running.groups(), strict=True))
     for m in _NEXT_PERIOD.finditer(answer):
         kind = m["kind"].replace("main", "major")
-        comes = _COMING[kind].search(summary)
-        # the list of sub-periods may begin with the one that runs
-        if comes and comes[1] != engine[kind]:
+        if comes := _comes_next(kind, engine[kind], summary):
             report.checked += 1
-            if m["lord"] != comes[1]:
-                report.wrong.append(Wrong(m["lord"], "period", kind, comes[1], "next"))
+            if m["lord"] != comes:
+                report.wrong.append(Wrong(m["lord"], "period", kind, comes, "next"))
+    follows = _comes_next("sub", engine["sub"], summary)
+    for m in _SAID_TO_COME.finditer(answer) if follows else ():
+        report.checked += 1
+        if follows and (m["a"] or m["b"] or m["c"]) == engine["sub"]:
+            report.wrong.append(Wrong(engine["sub"], "period", "sub", follows, "next"))
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):

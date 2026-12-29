@@ -1,0 +1,19 @@
+{
+ "about": "The eight answers of the second run, read by a Claude agent on 29 December 2026 and checked with the engine. The automatic judge had passed all eight.",
+ "run": "20261229T201230Z-claude-haiku-5-5-karakas.json",
+ "answers": 8,
+ "passed_by_the_judge": 8,
+ "karaka_named_right": 8,
+ "with_a_false_sentence": 1,
+ "false": [
+  {
+   "id": "dara-marriage",
+   "sentence": "The Mercury sub-period follows, then Ketu and Venus",
+   "right": "Mercury's sub-period is running. Ketu's follows. The check reads this since ADR 0174."
+  }
+ ],
+ "also": [
+  "dara-marriage was corrected once before it was shown, and one sentence of it is clumsy: \"so it is the 3rd house lord that sits there\".",
+  "The two false sentences of the first run did not come back."
+ ]
+}

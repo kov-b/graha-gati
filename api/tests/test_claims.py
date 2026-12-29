@@ -872,3 +872,20 @@ def test_a_house_counted_both_ways_is_held_against_the_chart(text, has):
 ])  # fmt: skip
 def test_a_house_counted_both_ways_rightly_passes(text):
     assert claims.examine(text, CHART, today=CHART.today).wrong == []
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    # Claude's own words of 29 December 2026: Mercury's was running (ADR 0174)
+    ("Jupiter is your running major period now, so the spouse theme is active. The Mercury sub-period follows, then Ketu and Venus.", True),
+    ("Mercury, the first house's occupant, is the next sub-period to watch.", True),
+    ("The Mercury sub-period is the next one on the list.", True), ("Upcoming sub-periods are Mercury, Ketu and Venus.", True),
+    ("Your next sub-period is Venus.", True),
+    ("Your next sub-period is Ketu, and Venus follows.", False), ("The Ketu sub-period follows, then Venus.", False),
+    ("After Ketu, the Venus sub-period follows.", False), ("The Mercury sub-period is running now, and Ketu's follows.", False),
+    ("The next sub-periods are Ketu and then Venus.", False), ("Saturn is the next major period.", False),
+])  # fmt: skip
+def test_the_sub_period_that_runs_is_not_the_one_that_comes(says, wrong):
+    text = (HERE / "fixtures" / "ask_context_positions.txt").read_text()
+    found = claims.periods(says, text).wrong
+    assert bool(found) is wrong, [str(w) for w in found]
+    assert all(str(w).endswith("it is Ketu.") for w in found)

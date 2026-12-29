@@ -1,0 +1,210 @@
+{
+ "at": "2026-12-29T20:12:30+00:00",
+ "provider": "anthropic",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "disabled",
+ "fresh": false,
+ "repeat": 1,
+ "scenarios": 8,
+ "passed": 8,
+ "corrected": 1,
+ "withheld": 0,
+ "wrong_yes_or_no": 0,
+ "no_reply": 0,
+ "without_a_source": 0,
+ "thinks_aloud": 0,
+ "says_something_false": 0,
+ "statements_checked": 47,
+ "median_seconds": 3.4,
+ "usd_per_answer": 0.00141,
+ "rows": [
+  {
+   "id": "atma-work",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “atmakaraka significance career work”"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 4.06,
+   "usd": 0.001649,
+   "answer": "The passages only define the Atmakaraka as the self-significator and the Amatyakaraka as the career significator, so I can say what your Atmakaraka signifies but not more from the texts.\n\nYour Atmakaraka is the Sun, placed in Cancer in the 12th house from the Leo ascendant, and it is conjoined with Jupiter, Venus and Ketu there. In the Jaimini scheme the Atmakaraka stands for the self and the soul's direction, and the classical glossary in this app says it is the self-significator [c:dd15aeb11a067755dfc07374]. Because the Sun is the Atmakaraka and also lord of the 1st house, your sense of self and purpose is tied to a 12th-house placement, which points to work that is private, behind the scenes, or away from public view.\n\nFor the work itself, the career role belongs to the Amatyakaraka, which is Mars, placed in the 9th house in Aries. Mars sits in its own sign there, so the career indicator is strong, and it aspects the 12th house where your Sun group sits, linking your career drive to the self.",
+   "versions": [
+    {
+     "text": "The passages only define the Atmakaraka as the self-significator and the Amatyakaraka as the career significator, so I can say what your Atmakaraka signifies but not more from the texts.\n\nYour Atmakaraka is the Sun, placed in Cancer in the 12th house from the Leo ascendant, and it is conjoined with Jupiter, Venus and Ketu there. In the Jaimini scheme the Atmakaraka stands for the self and the soul's direction, and the classical glossary in this app says it is the self-significator [c:dd15aeb11a067755dfc07374]. Because the Sun is the Atmakaraka and also lord of the 1st house, your sense of self and purpose is tied to a 12th-house placement, which points to work that is private, behind the scenes, or away from public view.\n\nFor the work itself, the career role belongs to the Amatyakaraka, which is Mars, placed in the 9th house in Aries. Mars sits in its own sign there, so the career indicator is strong, and it aspects the 12th house where your Sun group sits, linking your career drive to the self.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "dara-marriage",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Darakaraka spouse marriage”"
+   ],
+   "cited": 1,
+   "checked": 4,
+   "corrected": true,
+   "seconds": 5.34,
+   "usd": 0.002368,
+   "answer": "Your Darakaraka is Jupiter, and at birth it sits in Cancer in your 12th house, exalted and direct, together with the Sun, Venus and Ketu. The chara karaka passage in the Graha Gati glossary names the Darakaraka as the planet that stands for the spouse [c:dd15aeb11a067755dfc07374]. So your partnership is shown through Jupiter, the planet that also rules your 5th and 8th houses.\n\nJupiter's exalted strength and its link to your 12th house, where it shares space with the Sun and Venus, point to a spouse connected with distant places, retreat or a quieter private life. Venus, your 3rd and 10th house lord, is also in the 12th house at birth, so it is the 3rd house lord that sits there. Jupiter's position is the one to watch closely.\n\nFor timing, Jupiter is your running major period now, so the spouse theme is active. The Mercury sub-period follows, then Ketu and Venus, and Venus, which rules your 3rd and 10th houses, is due next.",
+   "versions": [
+    {
+     "text": "Your Darakaraka is Jupiter, and it sits in Cancer in your 12th house at birth, exalted and direct, with the Sun, Venus and Ketu. The chara karaka passage in the Graha Gati glossary names the Darakaraka as the planet that stands for the spouse [c:dd15aeb11a067755dfc07374]. So your partnership is shown through Jupiter, the planet that also rules your 5th and 8th houses.\n\nJupiter's exalted strength and its link to your 12th house, where it shares space with the Sun and Venus, point to a spouse connected with distant places, retreat or a quieter private life. Venus, your 3rd and 10th lord, sits in the same 12th house. Jupiter's position is the one to watch closely.\n\nFor timing, Jupiter is your running major period now, so the spouse theme is active. The Mercury sub-period follows, then Ketu and Venus, and Venus, which rules your 7th-related houses through the 10th and 3rd, is due next.",
+     "wrong": [
+      "With no date you gave Venus the house 10th; the engine has 12th at birth and 3rd today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your Darakaraka is Jupiter, and at birth it sits in Cancer in your 12th house, exalted and direct, together with the Sun, Venus and Ketu. The chara karaka passage in the Graha Gati glossary names the Darakaraka as the planet that stands for the spouse [c:dd15aeb11a067755dfc07374]. So your partnership is shown through Jupiter, the planet that also rules your 5th and 8th houses.\n\nJupiter's exalted strength and its link to your 12th house, where it shares space with the Sun and Venus, point to a spouse connected with distant places, retreat or a quieter private life. Venus, your 3rd and 10th house lord, is also in the 12th house at birth, so it is the 3rd house lord that sits there. Jupiter's position is the one to watch closely.\n\nFor timing, Jupiter is your running major period now, so the spouse theme is active. The Mercury sub-period follows, then Ketu and Venus, and Venus, which rules your 3rd and 10th houses, is due next.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "atma-false",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “atmakaraka soul significator”"
+   ],
+   "cited": 2,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 2.62,
+   "usd": 0.001576,
+   "answer": "Your Atmakaraka is the Sun, not Saturn. In your chart the Sun is the planet with the highest degree within its sign, and the chara karaka list places Saturn as Bhratrikaraka. The glossary describes the Atmakaraka as the self-significator, ranking planets by degree within the sign. [c:dd15aeb11a067755dfc07374]\n\nYour Sun sits in Cancer in the 12th house, with Jupiter, Venus and Ketu alongside it. Since the Sun is the Atmakaraka, your sense of self is tied to that 12th-house cluster, and Mars aspects the group. Brihat Jataka describes the Sun as the soul and Saturn as sorrow, so Saturn's role here is as a supporting karaka, not the central one. [c:ffc2abdcb877242aaead3926]",
+   "versions": [
+    {
+     "text": "Your Atmakaraka is the Sun, not Saturn. In your chart the Sun is the planet with the highest degree within its sign, and the chara karaka list places Saturn as Bhratrikaraka. The glossary describes the Atmakaraka as the self-significator, ranking planets by degree within the sign. [c:dd15aeb11a067755dfc07374]\n\nYour Sun sits in Cancer in the 12th house, with Jupiter, Venus and Ketu alongside it. Since the Sun is the Atmakaraka, your sense of self is tied to that 12th-house cluster, and Mars aspects the group. Brihat Jataka describes the Sun as the soul and Saturn as sorrow, so Saturn's role here is as a supporting karaka, not the central one. [c:ffc2abdcb877242aaead3926]",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "amatya-career",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 11,
+   "corrected": false,
+   "seconds": 2.7,
+   "usd": 0.000868,
+   "answer": "Mars is your Amatyakaraka. In your chart Mars sits in Aries in the 9th house, in its own sign, and it aspects the 12th house where the Sun, Jupiter, Venus and Ketu are gathered. The Amatyakaraka is traditionally read as the planet that shows your work, advisers and the means by which you earn, so career is read through Mars here, and Mars is strong by sign and position.\n\nMars sits in the 9th, which is the house of fortune and higher purpose, and Mars also lords your 4th and 9th houses. That ties your working life to dharma and to a sense of mission rather than to routine. Mars aspects your Sun-Jupiter-Venus group in the 12th, so the drive shows up through foreign settings, retreat or behind-the-scenes roles.\n\nYour running period is Jupiter major with Mercury sub-period, and Mercury is your 2nd and 11th lord, which brings gains and networks into focus now. Your career sits in the 10th house, which is Taurus, lorded by Venus placed in the 12th; so Mars's energy is channelled into work through the Venus and Moon axis.\n\nThis reading rests on the chart placements above alone.",
+   "versions": [
+    {
+     "text": "Mars is your Amatyakaraka. In your chart Mars sits in Aries in the 9th house, in its own sign, and it aspects the 12th house where the Sun, Jupiter, Venus and Ketu are gathered. The Amatyakaraka is traditionally read as the planet that shows your work, advisers and the means by which you earn, so career is read through Mars here, and Mars is strong by sign and position.\n\nMars sits in the 9th, which is the house of fortune and higher purpose, and Mars also lords your 4th and 9th houses. That ties your working life to dharma and to a sense of mission rather than to routine. Mars aspects your Sun-Jupiter-Venus group in the 12th, so the drive shows up through foreign settings, retreat or behind-the-scenes roles.\n\nYour running period is Jupiter major with Mercury sub-period, and Mercury is your 2nd and 11th lord, which brings gains and networks into focus now. Your career sits in the 10th house, which is Taurus, lorded by Venus placed in the 12th; so Mars's energy is channelled into work through the Venus and Moon axis.\n\nI have not looked up passages from the classical texts for this answer, so this reading rests on the chart placements above alone.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-karaka",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 1.49,
+   "usd": 0.000758,
+   "answer": "Yes. Rahu is your Pitrikaraka, the chara karaka for the father, in this chart. Rahu sits in Capricorn, the 6th house from the ascendant, and it is the 9th from your Moon.\n\nRahu being a karaka puts the father's line under its influence. The Moon in Taurus, the 10th house, is aspected by Rahu, which ties the father's side to your career and public standing. The house lord of the 6th is Saturn, placed in the 5th with Rahu in the 6th, so the father-related matters are shaped by how Saturn and Rahu work together.",
+   "versions": [
+    {
+     "text": "Yes. Rahu is your Pitrikaraka, the chara karaka for the father, in this chart. Rahu sits in Capricorn, the 6th house from the ascendant, and it is the 9th from your Moon.\n\nRahu being a karaka puts the father's line under its influence. The Moon in Taurus, the 10th house, is aspected by Rahu, which ties the father's side to your career and public standing. The house lord of the 6th is Saturn, placed in the 5th with Rahu in the 6th, so the father-related matters are shaped by how Saturn and Rahu work together.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "two-karakas",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “atmakaraka soul significator”",
+    "The classical texts for “darakaraka spouse significator”"
+   ],
+   "cited": 1,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 3.4,
+   "usd": 0.001779,
+   "answer": "The Atmakaraka in your chart is the Sun, and the Darakaraka is Jupiter. Together they form a pairing between the self and the partner that runs through your 12th house.\n\nYour Sun sits in Cancer in the 12th house, with Jupiter, Venus and Ketu alongside it. The Sun is the soul in Parashari reading, and the glossary's chara karaka scheme gives the Atmakaraka the self, so your sense of who you are is tied to the 12th, the house of withdrawal and the far shore [c:dd15aeb11a067755dfc07374]. Your Darakaraka, Jupiter, is also in that 12th house, and it is exalted there. Jupiter is the lord of your 5th and 8th houses and it aspects your 6th, 8th and 4th, so your spouse carries a teaching, generous quality, but it is bound up with the 12th as well.\n\nBecause the same house holds both, your partner and your inner life are closely linked: you may find the relationship that matters most to you is one that asks you to step back from the outer world. The Sun also aspects Rahu, and Rahu sits in your 6th, which can colour a partnership with friction or service.",
+   "versions": [
+    {
+     "text": "The Atmakaraka in your chart is the Sun, and the Darakaraka is Jupiter. Together they form a pairing between the self and the partner that runs through your 12th house.\n\nYour Sun sits in Cancer in the 12th house, with Jupiter, Venus and Ketu alongside it. The Sun is the soul in Parashari reading, and the glossary's chara karaka scheme gives the Atmakaraka the self, so your sense of who you are is tied to the 12th, the house of withdrawal and the far shore [c:dd15aeb11a067755dfc07374]. Your Darakaraka, Jupiter, is also in that 12th house, and it is exalted there. Jupiter is the lord of your 5th and 8th houses and it aspects your 6th, 8th and 4th, so your spouse carries a teaching, generous quality, but it is bound up with the 12th as well.\n\nBecause the same house holds both, your partner and your inner life are closely linked: you may find the relationship that matters most to you is one that asks you to step back from the outer world. The Sun also aspects Rahu, and Rahu sits in your 6th, which can colour a partnership with friction or service.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "atma-hindi",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “atmakaraka soul significator chara karaka”"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 2.76,
+   "usd": 0.001599,
+   "answer": "Your Atmakaraka is the Sun. It is the planet with the highest degree within its sign, and in your chart it sits in Cancer in the 12th house, the house of withdrawal and rest, shared with Jupiter, Venus and Ketu. The glossary describes the Atmakaraka as the planet of the self, and the Karakamsa, the navamsa sign of this planet, is read for the soul's direction [c:dd15aeb11a067755dfc07374].\n\nBecause the Sun is also your 1st lord, your sense of self is tied to a quieter, inward house, and Mars aspects it from the 9th, which lends it drive toward faith and higher learning. Today the Sun is in Libra, the 3rd house from the ascendant and the 6th from the Moon, direct; at birth it was in Cancer.",
+   "versions": [
+    {
+     "text": "Your Atmakaraka is the Sun. It is the planet with the highest degree within its sign, and in your chart it sits in Cancer in the 12th house, the house of withdrawal and rest, shared with Jupiter, Venus and Ketu. The glossary describes the Atmakaraka as the planet of the self, and the Karakamsa, the navamsa sign of this planet, is read for the soul's direction [c:dd15aeb11a067755dfc07374].\n\nBecause the Sun is also your 1st lord, your sense of self is tied to a quieter, inward house, and Mars aspects it from the 9th, which lends it drive toward faith and higher learning. Today the Sun is in Libra, the 3rd house from the ascendant and the 6th from the Moon, direct; at birth it was in Cancer.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-back",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 0.68,
+   "usd": 0.000683,
+   "answer": "Jupiter is in Cancer today, in the 12th house, and it was in Cancer at birth too, also in the 12th house.",
+   "versions": [
+    {
+     "text": "Jupiter is in Cancer today, in the 12th house, and it was in Cancer at birth too, also in the 12th house.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}
