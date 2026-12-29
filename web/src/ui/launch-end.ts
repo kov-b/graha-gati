@@ -209,10 +209,3 @@ export function doorsHTML(today: Record<string, number>): string {
     <linearGradient id="ld-foot" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#05071A" stop-opacity="0"/><stop offset=".62" stop-color="#05071A" stop-opacity=".94"/></linearGradient>
   </defs></svg>${door('transits', 'The sky today', 'Where the planets are now, day by day. Astrologers call this transits.', skyInTheDoor(today))}${door('kundali', 'Your birth chart', 'The sky when you were born, explained part by part. In India: kundali.', CHART_IN_THE_DOOR)}`;
 }
-
-/** The Life story: the owner's film of a birth sky, cut to the length of a trailer (ADR 0166). Nothing of it is loaded before somebody presses. */
-export const FILM = { src: '/film/life-story.mp4', poster: '/film/life-story.jpg' };
-export const filmHTML = () =>
-  `<button type="button" class="lp-film" data-lp="film" style="background-image:url(${FILM.poster})"><span class="lp-film-go" aria-hidden="true"></span><span class="lp-film-words"><b>Life story</b><small>The sky turns back to one birth: a film with music, a little over a minute</small></span></button>`;
-export const playerHTML = () =>
-  `<video class="lp-film" src="${FILM.src}" poster="${FILM.poster}" controls autoplay playsinline aria-label="Life story, a film: the sky over a town tonight turns back to the morning a person was born there. The Moon takes its place among twelve seats, the birth chart draws itself, and the name appears in light. The words are written in the picture."></video>`;

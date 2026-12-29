@@ -79,16 +79,3 @@ it('lets every part be reached with a finger, a mouse or the keyboard', () => {
   expect(nextPart(5, 'Enter')).toBe(5);
   expect(parts[9]!.getAttribute('aria-label')).toBe('Work');
 });
-
-it('offers the film, loads nothing of it before a press, and credits its pictures', async () => {
-  const { FILM, filmHTML, playerHTML } = await import('../src/ui/launch-end');
-  const { readFileSync, statSync } = await import('node:fs');
-  expect(filmHTML()).not.toContain(FILM.src);
-  const video = read(playerHTML()).querySelector('video')!;
-  expect(video.getAttribute('src')).toBe(FILM.src);
-  expect(video.hasAttribute('controls') && video.hasAttribute('playsinline')).toBe(true);
-  expect(video.getAttribute('aria-label')).toMatch(/birth chart draws itself/); // for whoever cannot see it
-  expect(statSync(`public${FILM.src}`).size).toBeLessThan(12e6);
-  expect(statSync(`public${FILM.poster}`).size).toBeLessThan(200e3);
-  expect(readFileSync('page/credits.html', 'utf8').replace(/\s+/g, ' ')).toContain('The film “Life story”');
-});

@@ -5,7 +5,7 @@ import { A, GG, MON, PN, S, T, ambChoices, applyLevel, attachCitySearch, buildCe
 import { KI } from './kundali-intro.js';
 import { setMode } from './kundali.js';
 import { invalidate } from './ledger.js';
-import { answerHTML, doorsHTML, filmHTML, nextPart, partHTML, playerHTML, wheelSVG } from '../launch-end.ts';
+import { answerHTML, doorsHTML, nextPart, partHTML, wheelSVG } from '../launch-end.ts';
 import { beside } from '../launch-names.ts';
 import { turned, turner } from '../launch-turn.ts';
 import { OP } from './opening.js';
@@ -564,7 +564,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           ${CAPS.map((c) => `<section class="lp-cap" data-cap="${c.k}" data-a="${c.a}" data-b="${c.b}"><h2>${c.h}</h2><p>${c.p}</p></section>`).join('')}
           <div class="lp-date num" aria-hidden="true"><b></b><span></span></div>
           <div class="lp-chartbox"><div class="lp-chart"></div></div>
-          <header class="lp-top"><button type="button" class="lp-mini" data-go="0">Graha Gati</button><span class="lp-ways"><button type="button" class="lp-skip" data-lp="watch" aria-label="Watch the film">Watch<i> the film</i></button><button type="button" class="lp-skip" data-lp="skip" aria-label="Skip to the question">Skip<i> to the question</i></button></span></header>
+          <header class="lp-top"><button type="button" class="lp-mini" data-go="0">Graha Gati</button><button type="button" class="lp-skip" data-lp="skip">Skip to the question</button></header>
           <nav class="lp-rail" aria-label="Chapters">${RAIL.map(([n, l, p]) => `<button type="button" data-go="${p}" aria-label="${l}"><i>${n}</i><span>${l}</span></button>`).join('')}</nav>
         </div>
         <div class="lp-scroll">
@@ -589,7 +589,6 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           <section class="lp-choose lp-doors" aria-labelledby="lp-doors-h">
             <h2 id="lp-doors-h">Where would you like to go?</h2>
             <nav class="lp-gates" aria-label="Open"></nav>
-            <div class="lp-cinema">${filmHTML()}</div>
             <div class="lp-set">
               <button type="button" class="lp-chip" data-lp="loc">${ICON.pin}<span><small>Current location</small><b></b></span><em></em></button>
               <button type="button" class="lp-chip" data-lp="birth">${ICON.birth}<span><small>Birth details</small><b></b></span><em></em></button>
@@ -666,17 +665,10 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       const b = e.target.closest('[data-lp]'); if (!b) return;
       const k = b.dataset.lp;
       if (k === 'skip') { goTo(6); return; }
-      if (k === 'film' || k === 'watch') { film(); return; }
       if (k === 'loc') { locSheet(); return; }
       if (k === 'birth') { birthSheet(); return; }
       if (k === 'kundali' && !S.natal) { birthSheet(k); return; }
       go(k);
-    }
-    // the Life story, in its place on the page; one press loads it and plays it
-    function film() {
-      const place = el.querySelector('.lp-cinema'); if (!place.querySelector('video')) place.innerHTML = playerHTML();
-      sc.scrollTo({ top: sc.scrollTop + place.getBoundingClientRect().top - (sc.clientHeight - place.offsetHeight) / 2, behavior: 'auto' });
-      const v = place.querySelector('video'); v.focus({ preventScroll: true }); v.play().catch(() => { /* the browser waits for a press on its own button */ });
     }
     // ---------- leaving ----------
     function go(k) {
@@ -692,7 +684,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       view.querySelector('h1').textContent = 'Today, from where you stand.';
       view.querySelector('.fv-lead').textContent = 'The wheel shows the planets at this moment. Scroll on for what moves today, what changes next, and the almanac.';
     }
-    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); const v = el.querySelector('video'); if (v) v.pause(); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
+    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
     // ---------- the two editors ----------
     function sheet(html, focusSel) {
       const s = el.querySelector('.lp-sheet'), b = s.querySelector('.lp-sh'); b.innerHTML = html; s.hidden = false; requestAnimationFrame(() => s.classList.add('in'));
