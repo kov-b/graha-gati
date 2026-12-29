@@ -74,15 +74,26 @@ export const SRC: Record<string, Source> = {
     },
   },
   nabhasa: {
-    r: [['BPHS', null, 'the Nabhasa yoga chapter']],
+    r: [
+      ['BJ', 12],
+      ['BPHS', null, 'the Nabhasa yoga chapter'],
+    ],
+    lab: 'Brihat Jataka 12',
     topic: 'The 32 Nabhasa yogas',
     where: 'Yogas',
     n: 32,
     sub: (x: string) => `${x} yoga`,
   },
+  lunar: {
+    r: [['BJ', 13]],
+    topic: 'The yogas from the Moon: Sunapha, Anapha, Durudhura and Adhi',
+    where: 'Yogas',
+    n: 4,
+    sub: (x: string) => x,
+  },
   yogas: {
     r: [['BPHS', null, 'the yoga chapters']],
-    topic: 'The named yogas: Mahapurusha, Gaja Kesari, the lunar yogas, Adhi, Amala and the rest',
+    topic: 'The named yogas: Mahapurusha, Gaja Kesari, Amala and the rest',
     where: 'Yogas',
     sub: (x: string) => x,
   },
@@ -126,7 +137,15 @@ export const SRC: Record<string, Source> = {
     where: 'Jaimini',
   },
   varga: { r: [['BPHS', 6]], topic: 'The sixteen divisions of a sign', where: 'Divisions' },
-  avLists: { r: [['BPHS', 68]], topic: 'Who gives each ashtakavarga point', where: 'Ashtakavarga' },
+  avLists: {
+    r: [
+      ['BPHS', 68],
+      ['BJ', 9],
+    ],
+    lab: 'BPHS 68, or Brihat Jataka 9',
+    topic: 'Who gives each ashtakavarga point: two sets of tables, chosen in Settings',
+    where: 'Ashtakavarga',
+  },
   avReduce: {
     r: [
       ['BPHS', 69],

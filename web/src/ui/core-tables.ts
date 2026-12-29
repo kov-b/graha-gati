@@ -609,9 +609,9 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
       lvl: 3,
       opts: [
         ['bphs', 'BPHS (Sharma)'],
-        ['common', 'Common tables'],
+        ['common', 'Brihat Jataka'],
       ],
-      hint: "Four contributor entries differ between the Brihat Parashara Hora Shastra (Girish Chand Sharma edition, ch. 68) and the tables printed in Raman and most programs: in the Moon's table the 9th from the Moon is the Moon's own point (not Mars's) and Jupiter gives the 2nd (not the 12th); in Venus's table Mars gives the 4th (not the 5th). Totals are unchanged; a few signs shift by one point. Applies to both halves of the app.",
+      hint: "Four contributor entries differ between the Brihat Parashara Hora Shastra (Girish Chand Sharma edition, ch. 68) and the Brihat Jataka (ch. 9), whose tables most programs use: in the Moon's table the 9th from the Moon is the Moon's own point (not Mars's) and Jupiter gives the 2nd (not the 12th); in Venus's table Mars gives the 4th (not the 5th). Totals are unchanged; a few signs shift by one point. Applies to both halves of the app.",
     },
     {
       key: 'crossMode',

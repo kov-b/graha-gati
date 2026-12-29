@@ -3,8 +3,8 @@
 import { norm } from '../engine/angles';
 
 // Contributor lists: for each planet's chart, the houses (from each contributor) that get a point. Four entries
-// differ between the Brihat Parashara Hora Shastra (Girish Chand Sharma edition, ch. 68) and the tables common in
-// other books and programs: in the Moon's table the 9th point from the Moon belongs to the Moon itself (not Mars) and
+// differ between the Brihat Parashara Hora Shastra (Girish Chand Sharma edition, ch. 68) and the Brihat Jataka (ch. 9,
+// stanzas 1-7, all 56 lists checked, ADR 0178), whose tables are the common ones in other books and programs: in the Moon's table the 9th point from the Moon belongs to the Moon itself (not Mars) and
 // Jupiter gives the 2nd (not the 12th); in Venus's table Mars gives the 4th (not the 5th). The book is the default;
 // setAvVariant('common') switches to the other lists.
 type Table = Record<string, Record<string, number[]>>;

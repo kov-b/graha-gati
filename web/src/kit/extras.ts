@@ -9,102 +9,94 @@ const G9 = G7A.concat(['Rahu', 'Ketu']);
 const houseFrom = (to: number, from: number) => ((((to - from) % 12) + 12) % 12) + 1;
 const SUFFIX = (h: number) => (h === 1 ? 'st' : h === 2 ? 'nd' : h === 3 ? 'rd' : 'th');
 
-/** the 32 Nabhasa yogas: Ashraya (by sign quality), Dala (benefics or malefics in the angles), Akriti (by the
- * houses occupied), and the Sankhya yoga by how many signs the seven fill (suppressed when an Akriti yoga is present) */
+/** the 32 Nabhasa yogas by Brihat Jataka 12, 2-12 (ADR 0177): Akriti (the houses the seven stand in, each of them held), Dala
+ * (benefics or malefics in three angles), Ashraya (all in signs of one kind) and Sankhya (how many signs they fill). The first two go
+ * before Ashraya, and any of the three before Sankhya */
 export function nabhasaFull(C: Chart) {
   const H = C.H;
-  const SG_ = C.SG;
-  const BEN = C.benefics;
-  const houses = G7A.map((p) => H[p]!);
-  const hset = new Set(houses);
-  const allIn = (set: number[]) => houses.every((h) => set.includes(h));
-  const ben = G7A.filter((p) => BEN.includes(p));
-  const mal = G7A.filter((p) => !BEN.includes(p));
+  const held = new Set(G7A.map((p) => H[p]!));
+  /** the seven stand in these houses, in every one of them and nowhere else */
+  const fill = (houses: number[]) => held.size === houses.length && houses.every((h) => held.has(h));
+  /** n houses in a row from house `from` */
+  const run = (from: number, n: number) => Array.from({ length: n }, (_, i) => ((from - 1 + i) % 12) + 1);
+  const nth = (h: number) => h + SUFFIX(h);
   const out: { name: string; effect: string | undefined; rule: string; group: string }[] = [];
-  const seen = new Set<string>();
-  const group = (name: string) =>
-    ['Rajju', 'Musala', 'Nala'].includes(name) ? 'Ashraya' : ['Mala', 'Sarpa'].includes(name) ? 'Dala' : 'Akriti';
-  const add = (name: string, rule: string) => {
-    if (!seen.has(name)) {
-      seen.add(name);
-      out.push({ name, effect: NABHASA_EFFECT[name], rule, group: group(name) });
-    }
+  const add = (group: string, name: string, rule: string) =>
+    out.push({ name, effect: NABHASA_EFFECT[name], rule, group });
+  const shape = (name: string, houses: number[], rule: string) => {
+    if (fill(houses)) add('Akriti', name, rule);
   };
-  // Ashraya
-  if (G7A.every((p) => [0, 3, 6, 9].includes(SG_[p]!))) add('Rajju', 'all seven planets in movable signs');
-  if (G7A.every((p) => [1, 4, 7, 10].includes(SG_[p]!))) add('Musala', 'all seven planets in fixed signs');
-  if (G7A.every((p) => [2, 5, 8, 11].includes(SG_[p]!))) add('Nala', 'all seven planets in dual signs');
-  // Dala
-  const KEN = [1, 4, 7, 10];
-  const benK = new Set(ben.map((p) => H[p]!).filter((h) => KEN.includes(h)));
-  const malK = new Set(mal.map((p) => H[p]!).filter((h) => KEN.includes(h)));
-  if (benK.size >= 3 && malK.size === 0) add('Mala', 'benefics hold three angles and no malefic sits in an angle');
-  if (malK.size >= 3 && benK.size === 0) add('Sarpa', 'malefics hold three angles and no benefic sits in an angle');
-  // Akriti
-  if (allIn([1, 4, 7, 10]) && hset.size === 4) add('Kamala', 'all planets in the four angles');
   for (const [a, b] of [
     [1, 4],
     [4, 7],
     [7, 10],
     [10, 1],
-  ] as const) {
-    if (allIn([a, b]) && hset.has(a) && hset.has(b))
-      add('Gada', `all planets in the ${a}th and ${b}th, two adjacent angles`);
-  }
-  if (allIn([1, 7]) && hset.has(1) && hset.has(7)) add('Sakata', 'all planets in the 1st and 7th');
-  if (allIn([4, 10]) && hset.has(4) && hset.has(10)) add('Vihaga', 'all planets in the 4th and 10th');
-  if (allIn([1, 5, 9]) && hset.size === 3) add('Sringataka', 'all planets in the 1st, 5th and 9th');
+  ] as const)
+    shape('Gada', [a, b], `all planets in the ${nth(a)} and ${nth(b)}, two adjacent angles`);
+  shape('Sakata', [1, 7], 'all planets in the 1st and 7th');
+  shape('Vihaga', [4, 10], 'all planets in the 4th and 10th');
+  shape('Sringataka', [1, 5, 9], 'all planets in the 1st, 5th and 9th');
   for (const tri of [
     [2, 6, 10],
     [3, 7, 11],
     [4, 8, 12],
-  ]) {
-    if (allIn(tri) && hset.size === 3) add('Hala', `all planets in the ${tri.join(', ')} trine`);
+  ])
+    shape('Hala', tri, `all planets in the ${tri.map(nth).join(', ')} trine`);
+  shape('Kamala', [1, 4, 7, 10], 'all planets in the four angles, and one at least in each');
+  shape('Vapi', [2, 5, 8, 11], 'all planets in the four succedent houses, and one at least in each');
+  shape('Vapi', [3, 6, 9, 12], 'all planets in the four cadent houses, and one at least in each');
+  for (const [k, four, seven] of [
+    [1, 'Yupa', 'Nauka'],
+    [4, 'Shara', 'Kuta'],
+    [7, 'Shakti', 'Chhatra'],
+    [10, 'Danda', 'Chapa'],
+  ] as const) {
+    shape(four, run(k, 4), `all planets in the four houses from the ${nth(k)}, and one at least in each`);
+    shape(seven, run(k, 7), `a planet in each of the seven houses from the ${nth(k)}`);
   }
-  const benIn = (hs: number[]) => ben.length > 0 && ben.every((p) => hs.includes(H[p]!));
-  const malIn = (hs: number[]) => mal.length > 0 && mal.every((p) => hs.includes(H[p]!));
-  if (benIn([1, 7]) && malIn([4, 10])) add('Vajra', 'benefics in the 1st and 7th, malefics in the 4th and 10th');
-  if (malIn([1, 7]) && benIn([4, 10])) add('Yava', 'malefics in the 1st and 7th, benefics in the 4th and 10th');
-  if (allIn([2, 5, 8, 11]) || allIn([3, 6, 9, 12]))
-    add('Vapi', 'all planets in the succedent houses or all in the cadent houses');
-  /** n houses in a row from house `from` */
-  const run = (from: number, n: number) => Array.from({ length: n }, (_, i) => ((from - 1 + i) % 12) + 1);
-  const NAMES4: Record<number, string> = { 1: 'Yupa', 4: 'Shara', 7: 'Shakti', 10: 'Danda' };
-  const NAMES7: Record<number, string> = { 1: 'Nauka', 4: 'Kuta', 7: 'Chhatra', 10: 'Chapa' };
-  for (const k of KEN) {
-    if (allIn(run(k, 4)) && hset.has(k) && hset.has(((k + 2) % 12) + 1))
-      add(NAMES4[k]!, `all planets in the four houses from the ${k}th`);
+  for (const k of [2, 3, 5, 6, 8, 9, 11, 12])
+    shape('Ardha Chandra', run(k, 7), `a planet in each of the seven houses from the ${nth(k)}`);
+  shape(
+    'Chakra',
+    [1, 3, 5, 7, 9, 11],
+    'all planets in the six alternate houses from the 1st, and one at least in each',
+  );
+  shape(
+    'Samudra',
+    [2, 4, 6, 8, 10, 12],
+    'all planets in the six alternate houses from the 2nd, and one at least in each',
+  );
+
+  // the benefics and malefics of this chapter's notes, after Garga; the Moon is neither
+  const good = ['Mercury', 'Jupiter', 'Venus'];
+  const bad = ['Sun', 'Mars', 'Saturn'];
+  const angles = (of: string[]) => new Set(of.map((p) => H[p]!).filter((h) => [1, 4, 7, 10].includes(h))).size;
+  const within = (of: string[], houses: number[]) => of.every((p) => houses.includes(H[p]!));
+  if (angles(good) === 3 && !angles(bad))
+    add('Dala', 'Mala', 'benefics hold three angles and no malefic sits in an angle');
+  if (angles(bad) === 3 && !angles(good))
+    add('Dala', 'Sarpa', 'malefics hold three angles and no benefic sits in an angle');
+  // the book itself doubts these two: Mercury and Venus are never so far from the Sun (12, 6)
+  if (within(good, [1, 7]) && within(bad, [4, 10]))
+    add('Akriti', 'Vajra', 'benefics in the 1st and 7th, malefics in the 4th and 10th');
+  if (within(bad, [1, 7]) && within(good, [4, 10]))
+    add('Akriti', 'Yava', 'malefics in the 1st and 7th, benefics in the 4th and 10th');
+
+  const nsign = new Set(G7A.map((p) => C.SG[p])).size;
+  // all in one sign is Gola: that sign is of one kind too, and with Ashraya before it there would never be a Gola
+  if (!out.length && nsign > 1) {
+    const kind = [0, 1, 2].find((k) => G7A.every((p) => C.SG[p]! % 3 === k));
+    if (kind === 0) add('Ashraya', 'Rajju', 'all seven planets in movable signs');
+    if (kind === 1) add('Ashraya', 'Musala', 'all seven planets in fixed signs');
+    if (kind === 2) add('Ashraya', 'Nala', 'all seven planets in dual signs');
   }
-  for (const k of KEN) {
-    if (allIn(run(k, 7)) && hset.has(k) && hset.has(((k + 5) % 12) + 1))
-      add(NAMES7[k]!, `all planets in the seven houses from the ${k}th`);
-  }
-  for (const k of [2, 3, 5, 6, 8, 9, 11, 12]) {
-    if (allIn(run(k, 7)) && hset.has(k) && hset.has(((k + 5) % 12) + 1))
-      add('Ardha Chandra', `all planets in the seven houses from the ${k}th`);
-  }
-  if (allIn([1, 3, 5, 7, 9, 11]) && hset.size === 6)
-    add('Chakra', 'all planets in the six alternate houses from the 1st');
-  if (allIn([2, 4, 6, 8, 10, 12]) && hset.size === 6)
-    add('Samudra', 'all planets in the six alternate houses from the 2nd');
-  // Sankhya
-  const nsign = new Set(G7A.map((p) => SG_[p])).size;
-  const SANK: Record<number, string> = {
-    1: 'Gola',
-    2: 'Yuga',
-    3: 'Sula',
-    4: 'Kedara',
-    5: 'Pasa',
-    6: 'Damini',
-    7: 'Vallaki',
-  };
-  const akriti = out.some((y) => y.group === 'Akriti');
+  const name = ['', 'Gola', 'Yuga', 'Sula', 'Kedara', 'Pasa', 'Damini', 'Vallaki'][nsign]!;
   const sankhya = {
-    name: SANK[nsign],
-    effect: NABHASA_EFFECT[SANK[nsign]!],
+    name,
+    effect: NABHASA_EFFECT[name],
     rule: `the seven planets occupy ${nsign} sign${nsign === 1 ? '' : 's'}`,
     group: 'Sankhya',
-    suppressed: akriti,
+    suppressed: out.length > 0,
   };
   return { yogas: out, sankhya };
 }
@@ -286,7 +278,7 @@ const SAME_LORD_PAIRS = [
 ] as const;
 /** trikona shodhana: in each triangle of signs, all equal → all zero, else take the smallest from each (none if one
  * is already zero) */
-function trikonaReduce(row: number[]) {
+export function trikonaReduce(row: number[]) {
   const r = row.slice();
   for (const grp of [
     [0, 4, 8],

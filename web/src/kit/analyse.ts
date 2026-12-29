@@ -97,7 +97,8 @@ export function analyse(C: Chart) {
     'Sun and Mercury in the same sign: sharp practical intelligence. A popular rule, not from BPHS.',
   );
 
-  // the Moon's neighbours (the Sun does not count)
+  // the Moon's neighbours (the Sun does not count): on one side, on the other, or on both, and then it is Durudhura alone
+  // (Brihat Jataka 13, 3; ADR 0177)
   const sec = (SG_.Moon! + 1) % 12;
   const tw = (SG_.Moon! + 11) % 12;
   const in2 = G7A.filter((p) => p !== 'Moon' && p !== 'Sun' && SG_[p] === sec);
@@ -123,14 +124,14 @@ export function analyse(C: Chart) {
   add(
     'Sunapha Yoga',
     'Lunar',
-    in2.length > 0,
+    in2.length > 0 && !in12.length,
     '2nd from Moon: ' + (in2.join(', ') || 'empty') + '.',
     'Self-earned wealth.',
   );
   add(
     'Anapha Yoga',
     'Lunar',
-    in12.length > 0,
+    in12.length > 0 && !in2.length,
     '12th from Moon: ' + (in12.join(', ') || 'empty') + '.',
     'Self-possession, good later reputation.',
   );
@@ -141,12 +142,13 @@ export function analyse(C: Chart) {
     'Requires both sides of the Moon occupied.',
     'Wealth and vehicles.',
   );
-  const adhi = BEN.filter((p) => [6, 7, 8].includes(houseFrom(SG_[p]!, SG_.Moon!)));
+  // Brihat Jataka 13, 2: Mercury, Jupiter and Venus, all three of them. Two were enough here, and one chart in seven had it (ADR 0177)
+  const adhi = ['Mercury', 'Jupiter', 'Venus'].filter((p) => [6, 7, 8].includes(houseFrom(SG_[p]!, SG_.Moon!)));
   add(
     'Adhi Yoga',
     'Raja',
-    adhi.length >= 2,
-    'Benefics in 6, 7, 8 from the Moon: ' + (adhi.join(', ') || 'none') + '.',
+    adhi.length === 3,
+    'Mercury, Jupiter and Venus in the 6th, 7th or 8th from the Moon: ' + (adhi.join(', ') || 'none') + '.',
     'Command and freedom from enemies.',
   );
   const t10 = occ(10).filter((p) => BEN.includes(p));

@@ -12,6 +12,7 @@ import {
   GRAHA_MULT,
   kundaliExtras,
   nabhasaFull,
+  trikonaReduce,
   pindas,
   RASI_MULT,
 } from './extras';
@@ -40,6 +41,7 @@ const KIT = {
   gocharSummary,
   kundaliExtras,
   nabhasaFull,
+  trikonaReduce,
   avasthasExtra,
   argala,
   pindas,
