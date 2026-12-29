@@ -30,7 +30,8 @@ describe('the page', () => {
     expect(demo('terms.html')).toContain('{{contact}}');
     for (const page of ['terms', 'privacy']) expect(demo(`${page}.html`)).toContain('{{run}}');
     const owner = JSON.parse(demo('owner.json'));
-    expect(Boolean(owner.name)).toBe(Boolean(owner.email)); // both, or neither yet
+    // a name may stand alone, and the issues on GitHub are the way to them then; an address without a name is nobody's
+    if (owner.email) expect(owner.name).toBeTruthy();
     if (owner.email) expect(owner.email).toMatch(/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i);
   });
 
@@ -89,7 +90,9 @@ describe('the page', () => {
   });
 
   it('begins the page about itself with a part for everybody, and keeps the long one for engineers under it', () => {
-    const [people, engineers] = demo('about.html').split('<h2 id="engineers">');
+    const [everybody, engineers] = demo('about.html').split('<h2 id="engineers">');
+    const [people, auditor] = everybody!.split('<h2 id="auditor">');
+    expect(auditor).toBeTruthy(); // it stands between the two, and doesn't count as a part for everybody
     const words = people!
       .slice(people!.indexOf('<h1>'))
       .replace(/<[^>]+>/g, ' ')
@@ -246,4 +249,72 @@ it('names the two halves the same way in the menu, in the search window and besi
   }
   expect(shell).not.toMatch(/add\('Go to', '(?:Transits|Kundali)'/);
   expect(page).not.toContain('muhurtas, horas and lagna'); // three words nobody who comes from the front page has met
+});
+
+// ---------- after the audit of 29 December 2026 (ADR 0167) ----------
+const built = (page: string) =>
+  read(page ? `dist/${page}/index.html` : 'dist/index.html')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ');
+const CODE = 'https://github.com/kov-b/graha-gati';
+const saved = (path: string) => JSON.parse(read(`../evals/data/ask_agent/${path}`));
+
+it('says on the first screen and on the About page who built it, and shows the code', () => {
+  const { name, code } = JSON.parse(demo('owner.json'));
+  expect(code).toBe(CODE);
+  for (const page of ['', 'about']) {
+    expect(built(page)).toContain(`by ${name}`);
+    expect(read(page ? `dist/${page}/index.html` : 'dist/index.html')).toContain(`href="${CODE}"`);
+  }
+  for (const page of ['', ...PAGES]) expect(built(page)).not.toMatch(/\[YOUR|\{\{/);
+});
+
+it('takes what it says of an exam from the file of that exam', () => {
+  const about = built('about');
+  const newest = readdirSync('../evals/data/ask_agent/read')
+    .filter((name) => saved(`read/${name}`).citations)
+    .sort()
+    .at(-1)!;
+  const c = saved(`read/${newest}`).citations;
+  expect(about).toContain(
+    `Of the ${c.read} citations in the last exam, ${c['bears it out']} clearly support their sentence, ${c.loosely} only loosely, and ${c['does not bear it out']} do not.`,
+  );
+  // the story of the gamblers belongs to the exam of 25 December, and not to "the last one"
+  const then = saved('read/20261225T001529Z-claude-haiku-5-5-fresh.json');
+  expect(about).toContain(
+    `In the exam of 25 December ${then.not_answered} questions got no answer, and ${then.not_answered_because_of_the_app} of them were lost in our own code`,
+  );
+});
+
+it('rounds a share once: 804 of 1,894 are 42.4%, not 42.5%', () => {
+  const file = readdirSync('../evals/data/ask_agent/results')
+    .filter((name) => name.endsWith('-planted-by-kind.json'))
+    .sort()
+    .at(-1)!;
+  const kinds = saved(`results/${file}`).all_texts.now.ask.by_kind as Record<
+    string,
+    { found: number; planted: number }
+  >;
+  const about = built('about');
+  const words = { sign: 'signs', house: 'houses', star: 'stars', motion: 'direct', date: 'dates of changes' };
+  for (const [kind, word] of Object.entries(words))
+    expect(about).toContain(`${word} ${((100 * kinds[kind]!.found) / kinds[kind]!.planted).toFixed(1)}%`);
+});
+
+it('shows the exam auditor, and also where it loses, with the numbers of its own table', () => {
+  const about = built('about');
+  const table = read('../exam-auditor/README.md').replaceAll('*', '');
+  const row = (start: string) =>
+    /\| (\d+ of \d+) \| (\d+ of \d+) \|/
+      .exec(table.split('\n').find((line) => line.startsWith(`| ${start}`))!)!
+      .slice(1);
+  for (const start of ['Claude (Haiku', 'The auditor', 'Only what the auditor'])
+    for (const number of row(start)) expect(about).toContain(number);
+  expect(about).toContain('We published 63 of 72 for this app');
+  expect(about).toContain('40 were right');
+  expect(read('page/index.html')).toContain('href="/about/#auditor"');
+});
+
+it('lets its name go when the words of the end scroll under it', () => {
+  expect(demo('classic.css')).toMatch(/\.lp\.lp-end \.lp-mini \{[^}]*visibility: hidden/);
 });

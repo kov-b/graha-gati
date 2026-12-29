@@ -182,7 +182,16 @@ it('says in plain words what this is, what it is not, and what asking means, bes
   expect(words).toContain('By asking, you confirm that you are 18 or over and accept the terms');
   expect(words).toContain('is sent to Anthropic, whose AI answers it (privacy)');
   const links = [...view.querySelectorAll('a')].map((a) => a.getAttribute('href'));
-  expect(links).toEqual(['/?example=1', '/?birth=1', '/?sky=1', '/about/', '/terms/', '/privacy/']);
+  expect(links).toEqual([
+    '/?example=1',
+    '/?birth=1',
+    '/?sky=1',
+    '/about/',
+    '/terms/',
+    '/privacy/',
+    'https://github.com/kov-b/graha-gati',
+    '/about/#auditor',
+  ]);
   expect(words).not.toMatch(/retrograde|kundali|transit|ascendant/i); // nothing one has to look up
 });
 

@@ -1,4 +1,5 @@
 // The numbers on the pages about the site, each from a result file or from the code itself. What is missing stops the build.
+import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +9,37 @@ const PAGE = join(WEB, 'page');
 const DATA = join(WEB, '..', 'evals', 'data');
 const AI = join(WEB, '..', 'api', 'src', 'astroforge_api', 'ai');
 const read = (...path) => readFileSync(join(...path), 'utf8');
+
+/** The exam auditor's three locked rounds together: faults found of all, and sound exams accused of all, for each way of asking (exam-auditor/benchmark). */
+function auditor() {
+  const RESULTS = join(WEB, '..', 'exam-auditor', 'benchmark', 'results');
+  const EXAMS = join(WEB, '..', 'exam-auditor', 'benchmark', 'exams');
+  const sum = {};
+  const add = (way, what, n, of) => {
+    const [a, b] = sum[`${way}.${what}`] ?? [0, 0];
+    sum[`${way}.${what}`] = [a + n, b + of];
+  };
+  for (const round of ['first', 'second', 'third']) {
+    const file = (name) => JSON.parse(read(RESULTS, `2026-12-26-${round}`, `${name}.json`));
+    const { ways } = file('result');
+    for (const way of ['plain', 'agent']) {
+      add(way, 'found', ways[way].faults_found.n, ways[way].faults_found.of);
+      add(way, 'accused', ways[way].sound_exams_accused_wrongly.n, ways[way].sound_exams_accused_wrongly.of);
+    }
+    // only what the agent wrote down itself: each finding is saved with its author, and judged under a number made of its words
+    const judged = file('judged');
+    const known = JSON.parse(read(EXAMS, `${round}-locked-truth.json`));
+    for (const [exam, asked] of Object.entries(file('locked-out').exams)) {
+      if (!asked.agent) continue;
+      const own = asked.agent.found
+        .filter((f) => f.by === 'agent')
+        .map((f) => judged[createHash('sha256').update(`${exam}|${f.says}`).digest('hex').slice(0, 10)]);
+      if (known[exam].sound) add('own', 'accused', Number(own.some((v) => !v.true)), 1);
+      else add('own', 'found', Number(own.some((v) => v.names_the_fault)), 1);
+    }
+  }
+  return Object.fromEntries(Object.entries(sum).map(([k, [n, of]]) => [`auditor.${k}`, `${n} of ${of}`]));
+}
 
 export function numbers() {
   const DECISIONS = join(DATA, 'decisions');
@@ -128,9 +160,20 @@ export function numbers() {
     .sort()
     .at(-1);
   const kinds = JSON.parse(read(AGENT, planted)).all_texts.now.ask;
-  // who runs it and how to reach them (ADR 0133). Until both are filled in, the pages send people to whoever sent the link
+  // who runs it and how to reach them (ADR 0133). Without an address, the pages send people to the issues of the code
   const owner = JSON.parse(read(PAGE, 'owner.json'));
-  if (!owner.name !== !owner.email) throw new Error('owner.json: a name and an e-mail address, or neither');
+  if (owner.email && !owner.name) throw new Error('owner.json: an address without a name');
+  // what is said of an exam comes from the reading of that exam (it had been typed, and spoke of the one before)
+  const READ = join(DATA, 'ask_agent', 'read');
+  const readings = readdirSync(READ)
+    .sort()
+    .map((name) => JSON.parse(read(READ, name)));
+  const cited = readings.filter((r) => r.citations).at(-1).citations;
+  const christmas = readings.find((r) => r.run.startsWith('20261225'));
+  const believed = JSON.parse(read(AGENT, '20261223T155535Z-claude-haiku-5-5-fresh.json'));
+  const really = JSON.parse(
+    read(AGENT, '..', 'regraded', '20261223T155535Z-claude-haiku-5-5-fresh-on-20261224T054628Z.json'),
+  );
   return {
     ...plain.metrics,
     rounds: /^MAX_ROUNDS: Final = (\d+)$/m.exec(read(AI, 'ask_tools.py'))[1],
@@ -138,17 +181,25 @@ export function numbers() {
     claude: onClaude.join(' ') || 'not measured yet. The numbers above are not Claude’s.',
     by: owner.name ? `By ${owner.name}. ` : '',
     run: owner.name ? `, run by ${owner.name}` : '',
-    contact: owner.email
-      ? `write to ${owner.email}`
-      : 'reply to the person who sent you the link, or open an issue where the code is published',
+    contact: owner.email ? `write to ${owner.email}` : `open an issue at ${owner.code.replace('https://', '')}`,
+    ...auditor(),
+    'exam.believed': `${believed.passed} of ${believed.scenarios}`,
+    'exam.really': really.passed,
+    'cite.read': cited.read,
+    'cite.yes': cited['bears it out'],
+    'cite.loosely': cited.loosely,
+    'cite.no': cited['does not bear it out'],
+    'christmas.none': christmas.not_answered,
+    'christmas.ours': christmas.not_answered_because_of_the_app,
     updated: day(owner.updated),
     d3celestial: read(PAGE, 'd3-celestial-LICENSE.txt').trim(), // BSD-3-Clause: the whole notice goes with the stars
     loop,
     check: CHECK.join('\n'),
     versus,
     'real.first': before.found_share,
-    'kind.now': kinds.found_share,
-    ...Object.fromEntries(Object.entries(kinds.by_kind).map(([k, v]) => [`kind.${k}`, v.found_share])),
+    // worked out here: the file's shares are rounded, and rounding twice made 42.5% of 42.4%
+    'kind.now': kinds.found / kinds.planted,
+    ...Object.fromEntries(Object.entries(kinds.by_kind).map(([k, v]) => [`kind.${k}`, v.found / v.planted])),
     alarms: judged.length,
     'alarms.real': judged.filter((a) => a.real).length,
   };

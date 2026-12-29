@@ -350,6 +350,25 @@
   width: min(880px, 100%);
 }
 
+.lp-made {
+  margin: 0;
+  text-align: center;
+  font:
+    400 14px/1.55 'Inter',
+    var(--f-ui);
+  color: rgba(245, 239, 227, 0.88);
+}
+.lp-made a {
+  color: #f3d08a;
+}
+.lp-what {
+  margin: 14px 0 0;
+  font:
+    500 clamp(15px, 1.15vw, 18px) / 1.5 'Inter',
+    var(--f-ui);
+  color: #f5efe3;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.9);
+}
 /* the planets turn with a finger or the mouse (sideways); scrolling and enlarging stay with the browser */
 .lp-scroll {
   touch-action: pan-y pinch-zoom;

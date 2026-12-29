@@ -32,7 +32,7 @@ recommends a gem.
 
 - Everything is counted in the memory of one process. On Render's free plan the server sleeps after 15 quiet minutes, and the day's and the month's count begin again. Only a spending limit at Anthropic is a hard stop.
 - The word list alone knows few ways to say that one is in danger: 4 of 40 in the last set. Past a limit nothing else looks, so each reply without Claude ends with whom to call.
-- The pages give no name and no address of who runs the site ([`owner.json`](../web/page/owner.json) is empty). Whoever runs a copy should fill it in: the GDPR asks for it.
+- The pages name who built this by a GitHub name, kov, and give no address ([`owner.json`](../web/page/owner.json)): questions go to the issues of the code. Whoever runs a copy should fill in both: the GDPR asks for it.
 - This is an engineer's list and no legal advice.
 
 Found a hole? [SECURITY.md](../SECURITY.md) says how to tell us without telling everybody.

@@ -27,10 +27,50 @@
         nothing.
         <a href="/privacy/">Privacy</a>
       </p>
-      <p><b>Who made it.</b> A personal project, built with AI coding agents. Not affiliated with Anthropic or NASA.</p>
+      <p>
+        <b>Who made it.</b> A personal project, built with AI coding agents by kov.
+        <a href="https://github.com/kov-b/graha-gati">See the code</a>. Not affiliated with Anthropic or NASA.
+      </p>
       <p>
         <a class="cta" href="/?example=1">Ask about an example chart</a>
         <a class="cta quiet-cta" href="/?birth=1">Use your own birth details</a>
+      </p>
+
+      <h2 id="auditor">Also here: an agent that tests AI tests</h2>
+      <p>
+        We published {{exam.believed}} for this app's own exam. When every answer had been read again, {{exam.really}}
+        were right. So now there is an agent that looks for such faults: in the questions, the answer key, the grader
+        and the verdicts. Code repeats every proof before it counts.
+      </p>
+      <div class="wide">
+        <table>
+          <tr>
+            <th>36 locked exams, some with a planted fault</th>
+            <th>Faults found</th>
+            <th>Sound exams accused</th>
+          </tr>
+          <tr>
+            <td>Claude reads the exam once</td>
+            <td>{{auditor.plain.found}}</td>
+            <td>{{auditor.plain.accused}}</td>
+          </tr>
+          <tr>
+            <td>The auditor, with our own fixed checks</td>
+            <td>{{auditor.agent.found}}</td>
+            <td>{{auditor.agent.accused}}</td>
+          </tr>
+          <tr>
+            <td>Only what the auditor's agent wrote down itself (counted afterwards)</td>
+            <td>{{auditor.own.found}}</td>
+            <td>{{auditor.own.accused}}</td>
+          </tr>
+        </table>
+      </div>
+      <p>
+        So ask Claude directly when nothing may be missed, and use the auditor when an accusation has to hold. All of
+        its false accusations came from our fixed checks. Since then they only point at something, and that version has
+        not been measured on new exams.
+        <a href="https://github.com/kov-b/graha-gati/tree/main/exam-auditor">The auditor and its tests</a>
       </p>
 
       <h2 id="engineers">For engineers: how it uses Claude</h2>
@@ -191,10 +231,10 @@ Page               what passed; what did not is left out, and it says so</pre>
         </li>
         <li>
           <b>Code may make an answer less sure, never surer.</b> Claude wrote: “The texts I found don't speak of
-          gamblers.” Our check took that for a claim about the texts and cut it. In the last exam nine questions got no
-          answer, and seven of them were lost in our own code. Now that sentence stays, and when another has to go, its
-          doubt stays. And what Claude wrote in an exam is played back through every later version of the code, so that
-          a change cannot lose it unseen.
+          gamblers.” Our check took that for a claim about the texts and cut it. In the exam of 25 December
+          {{christmas.none}} questions got no answer, and {{christmas.ours}} of them were lost in our own code. Now that
+          sentence stays, and when another has to go, its doubt stays. And what Claude wrote in an exam is played back
+          through every later version of the code, so that a change cannot lose it unseen.
         </li>
         <li>
           <b>Say it in words.</b> A tool returned <code>"retrograde": true</code>, and Claude read it as false, three
@@ -266,8 +306,9 @@ Page               what passed; what did not is left out, and it says so</pre>
         <li>Astrology here is a tradition to explain faithfully, not a science or a prediction.</li>
         <li>
           The check misses about four of ten planted mistakes, because there are many ways to say something. It covers
-          facts, not judgement. Of the 29 citations in the last exam, 19 clearly support their sentence and 5 do not at
-          all. Code can catch only a few of those. It reads only English, so an answer in another language is not shown.
+          facts, not judgement. Of the {{cite.read}} citations in the last exam, {{cite.yes}} clearly support their
+          sentence, {{cite.loosely}} only loosely, and {{cite.no}} do not. Code can catch only a few of those. It reads
+          only English, so an answer in another language is not shown.
         </li>
         <li>Questions are limited per person each day, to keep the cost small.</li>
       </ul>

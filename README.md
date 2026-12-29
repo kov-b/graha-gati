@@ -7,7 +7,11 @@ checked, the reading is not.
 **Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too. They stay in your browser:
 only signs, houses and stars are sent. [From those anybody can work out the day of birth](docs/security-and-privacy.md). Nothing is stored here.
 
-**Also in here: the [exam auditor](exam-auditor/README.md),** a Claude agent that finds out whether the test of an AI application can be believed.
+## Also here: an agent that tests AI tests
+
+We published 63 of 72 for this app's own exam. It was really 40 ([the history](docs/exams.md)). So the [exam auditor](exam-auditor/README.md) looks for faults in the test itself, and code
+repeats every proof. Free to try: `uv run exam-auditor check exam-auditor/cases/ours-23-december`. On 36 locked exams it found 17 of 21 faults and accused 7 of 14 sound exams, all of these
+through our own fixed checks (its agent alone: 15 of 21, and none of 14; what was changed since isn't measured yet). Claude, simply asked, found all 21 and accused 13 of 15.
 
 ## How the checking works
 
@@ -23,9 +27,6 @@ only signs, houses and stars are sent. [From those anybody can work out the day 
 | **60.5%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 
-An earlier exam was published as 63 of 72 and was really 40 ([the history](docs/exams.md)). So the exam auditor was built. On 36 locked exams Claude alone still found more
-faults: 21 of 21, the auditor 17. The auditor as a whole accused 7 of 14 sound exams, all through our own fixed checks and none through its agent. What was changed after that isn't measured yet.
-
 ## Run it
 
 ```bash
@@ -37,8 +38,7 @@ Without Docker: `make setup`, `make run`, and `make check` for all tests. They n
 ## Where to read on
 
 - [How it works](docs/how-it-works.md), with a picture, and [how it is checked](docs/how-it-is-checked.md)
-- [Decisions](docs/decisions.md): what was chosen, instead of what, and what it cost
-- [Security and privacy](docs/security-and-privacy.md)
+- [Decisions](docs/decisions.md): what was chosen, instead of what, and what it cost · [Security and privacy](docs/security-and-privacy.md)
 - [Working rules](CLAUDE.md) · [licence](LICENSE) (MIT) · [sources and their licences](NOTICE)
 
 A personal project, built by kov with AI coding agents.

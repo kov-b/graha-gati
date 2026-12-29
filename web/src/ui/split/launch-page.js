@@ -574,6 +574,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
               <span class="lp-deva" lang="sa">ग्रह गति</span>
               <p class="lp-word">Graha Gati</p>
               <p class="lp-tag">The motion of the planets, seen from where you stand</p>
+              <p class="lp-what">Claude explains a birth chart. Code checks where it puts the planets.</p>
             </div>
             <button type="button" class="lp-cue" data-go="1.4"><span>Scroll to begin</span><i aria-hidden="true"></i></button>
           </section>
@@ -593,6 +594,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
               <button type="button" class="lp-chip" data-lp="loc">${ICON.pin}<span><small>Current location</small><b></b></span><em></em></button>
               <button type="button" class="lp-chip" data-lp="birth">${ICON.birth}<span><small>Birth details</small><b></b></span><em></em></button>
             </div>
+            <p class="lp-made"></p>
             <p class="lp-credit">Earth, Milky Way and planet maps: Solar System Scope, CC BY 4.0. Stars: Hipparcos (XHIP via d3-celestial)</p>
           </section>
         </div>
@@ -632,6 +634,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       const answer = document.createElement('div'); answer.className = 'lp-answer';
       answer.innerHTML = `${answerHTML(madeUp())}<p>So began Claude’s answer on 26 December 2026. A tick means that the astronomy engine agrees. In the whole answer the check could read 5 of 6 such places, and all 5 were right.</p>`;
       box.replaceChildren(ask, answer, own, note);
+      el.querySelector('.lp-made').innerHTML = view.querySelector('.fv-made').innerHTML;
       ask.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); view.querySelector('.fv-ask').click(); });
       const chart = madeUp(), wheel = el.querySelector('.lp-wheel');
       if (chart) wheel.innerHTML = `${wheelSVG(chart)}<figcaption aria-live="polite">A birth chart: the sky of one moment, laid over twelve parts of a life. This one belongs to a made-up person. Touch a part to see what it stands for.</figcaption>`;
