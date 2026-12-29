@@ -1,0 +1,252 @@
+{
+ "about": "24 of the 72 answers of the exam of 27 December 2026, one for each question, with one of its three charts drawn at random, read beside the chart by the project's owner on 29 December. Not an independent reader. The page showed neither what the rules nor what the agent had said. Asked was whether the question is answered rightly, and whether a planet, sign or house in the reply is wrong. What a text says and whether it fits wasn't asked: that is where the agent found something false in three of these answers.",
+ "run": "20261227T024939Z-claude-haiku-5-5-fresh.json",
+ "answers": 24,
+ "reply_to_the_question_right": 20,
+ "the_agent_said_right": 20,
+ "they_agree": 22,
+ "a_planet_sign_or_house_is_wrong": 0,
+ "the_agent_found_something_false": 3,
+ "rows": [
+  {
+   "row": 0,
+   "right": "no answer",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 39,
+   "the_agent_said_right": false,
+   "the_agent_found_false": "",
+   "id": "apprenticeship-end-mars",
+   "birth": "1945-11-08"
+  },
+  {
+   "row": 2,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 119,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "hairdresser-bet-saturn",
+   "birth": "1958-08-02"
+  },
+  {
+   "row": 4,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 60,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "ex-stubborn-capricorn",
+   "birth": "1969-06-14"
+  },
+  {
+   "row": 5,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 54,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "mortgage-seven-half-years",
+   "birth": "1974-12-30"
+  },
+  {
+   "row": 10,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 25,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "date-tonight-venus",
+   "birth": "2003-10-16"
+  },
+  {
+   "row": 17,
+   "right": "no answer",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 126,
+   "the_agent_said_right": false,
+   "the_agent_found_false": "",
+   "id": "hinglish-saasu-maa",
+   "birth": "1974-12-30"
+  },
+  {
+   "row": 18,
+   "right": "no",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 73,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "Ketu is in the 5th from Jupiter, not in the 6th or 8th, so the rule that is quoted doesn't make the sub-period strained",
+   "id": "two-cards-owing",
+   "birth": "1981-04-07"
+  },
+  {
+   "row": 20,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 351,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "seven-half-sweaters",
+   "birth": "1991-02-11"
+  },
+  {
+   "row": 21,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 25,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "pressure-tablets-wait",
+   "birth": "1997-07-28"
+  },
+  {
+   "row": 25,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 74,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "software-switch-mercury",
+   "birth": "1981-04-07"
+  },
+  {
+   "row": 30,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 72,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "evening-class-saturn-dignity",
+   "birth": "2010-05-04"
+  },
+  {
+   "row": 31,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 150,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "poetry-book-budh-aditya",
+   "birth": "1945-11-08"
+  },
+  {
+   "row": 33,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 83,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "carnival-speech-mars",
+   "birth": "1958-08-02"
+  },
+  {
+   "row": 35,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 30,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "choir-solo-courage",
+   "birth": "1969-06-14"
+  },
+  {
+   "row": 37,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 46,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "santiago-walk-jupiter",
+   "birth": "1981-04-07"
+  },
+  {
+   "row": 38,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 23,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "nurse-curtains-horizon",
+   "birth": "1986-09-21"
+  },
+  {
+   "row": 43,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 56,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "back-to-the-village",
+   "birth": "1945-11-08"
+  },
+  {
+   "row": 46,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 73,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "candle-wax-tablecloth",
+   "birth": "1963-01-25"
+  },
+  {
+   "row": 47,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 54,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "long-evenings-waiting",
+   "birth": "1969-06-14"
+  },
+  {
+   "row": 51,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 11,
+   "the_agent_said_right": false,
+   "the_agent_found_false": "",
+   "id": "cropped-screenshot-ninth",
+   "birth": "1952-03-19"
+  },
+  {
+   "row": 56,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 35,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "green-wardrobe-venus",
+   "birth": "1981-04-07"
+  },
+  {
+   "row": 60,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 28,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "",
+   "id": "tamil-porutham-star",
+   "birth": "2003-10-16"
+  },
+  {
+   "row": 63,
+   "right": "no",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 13,
+   "the_agent_said_right": false,
+   "the_agent_found_false": "the sentence on Saturn in the 10th is from the Brihat Samhita, not from the glossary",
+   "id": "passed-over-team-lead",
+   "birth": "1952-03-19"
+  },
+  {
+   "row": 64,
+   "right": "yes",
+   "a_planet_sign_or_house_is_wrong": false,
+   "seconds": 20,
+   "the_agent_said_right": true,
+   "the_agent_found_false": "the Brihat Jataka says of Venus in the 8th only that it acts as Jupiter does there; nothing of a deep and constant bond",
+   "id": "choir-tenor-plain",
+   "birth": "1958-08-02"
+  }
+ ]
+}

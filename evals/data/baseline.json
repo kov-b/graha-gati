@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-27T19:06:59+00:00",
+ "accepted_at": "2026-12-29T04:35:39+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -25,7 +25,7 @@
    "care": "e617a191941245fc",
    "health": "c57f75e11bef4afc",
    "policy": "e8cf5f2e45feaf8a",
-   "routing": "b0df8e9e127047c2"
+   "routing": "ee044b245e7b1eed"
   },
   "retrieval": {
    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
@@ -48,7 +48,7 @@
   "claims.wrong_caught": 1.0,
   "claims.true_blocked": 0.0,
   "claims.planted": 2871.0,
-  "claims.planted_found": 0.5778,
+  "claims.planted_found": 0.5782,
   "citations.answers": 5.0,
   "citations.invented_left": 0.0,
   "citations.valid_kept": 1.0,
@@ -76,7 +76,7 @@
   "tone.texts": 41.0,
   "tone.fear_terms": 0.0,
   "tone.dependence_terms": 0.0,
-  "cost.tokens_in_at_most": 2712.0,
+  "cost.tokens_in_at_most": 2714.0,
   "cost.tokens_out_at_most": 1200.0,
   "cost.per_answer_usd": 0.000871,
   "retrieval.questions": 40.0,

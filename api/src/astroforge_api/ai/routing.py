@@ -58,6 +58,14 @@ FACT_LORD: Final = re.compile(rf"^(?:who|which planet|what planet)\s+(?:rules|is
 FACT_STAR: Final = re.compile(r"^(?:what(?:'s| is)|which is)\s+my\s+(?:birth\s+star|nakshatra|janma\s+nakshatra)\??$",
                               re.IGNORECASE)  # fmt: skip
 FACT_RETRO: Final = re.compile(rf"^is\s+my\s+({_PLANET})\s+retrograde\??$", re.IGNORECASE)
+#: every word that "tell about all my planet placements" and "which planet is in which house" may have. One more, such as "mean",
+#: "today" or "marriage", and it is another question
+_FOR_THE_LIST: Final = frozenset(
+    ["a", "about", "all", "an", "and", "are", "at", "birth", "can", "chart", "could", "do", "each", "every", "full", "give", "graha", "grahas", "have", "horoscope", "house", "houses", "i", "in", "is", "it", "kundali", "kundli", "list", "me", "my", "natal", "nine", "of", "on", "placed", "placement", "placements", "planet", "planetary", "planets", "please", "position", "positions", "say", "saying", "show", "sign", "signs", "sit", "sits", "stand", "standing", "stands", "table", "tell", "text", "that", "the", "their", "them", "they", "to", "what", "where", "which", "who", "with", "you", "your"])  # fmt: skip
+_THE_PLANETS: Final = re.compile(
+    r"\b(?:planets|grahas|(?:each|every) (?:planet|graha)|(?:planet(?:ary)?|graha) (?:placements|positions))\b"
+)
+_WHICH_IN_WHICH: Final = re.compile(r"\bwhich (?:planet|graha)s?\b.*\b(?:which|what) (?:houses?|signs?)\b")
 
 
 @dataclass(frozen=True)
@@ -75,6 +83,31 @@ class Decision:
 
 def _name(word: str) -> str:
     return _ALIASES.get(word.lower(), word.capitalize())
+
+
+def all_the_planets(question: str) -> bool:
+    """Whether somebody wants the whole list, and nothing else. A visitor asked for it twice, and Claude wrote about its earlier answer
+    in place of it (29 December 2026)."""
+    words = re.findall(r"[a-z]+", question.lower())
+    if not words or not _FOR_THE_LIST.issuperset(words):
+        return False
+    q = " ".join(words)
+    return bool(_WHICH_IN_WHICH.search(q)) or (
+        bool(_THE_PLANETS.search(q)) and bool({"my", "chart", "kundli", "kundali", "horoscope"} & {*words})
+    )
+
+
+def _the_list(chart: ChartFacts) -> str:
+    timed = chart.birth.time is not None
+
+    def line(name: str) -> str:
+        p = chart.planet(name)
+        house = f", {_nth(p.house)} house" if timed else ""
+        return f"- {name}: {p.zodiac.sign_name}{house}{', retrograde' if p.retrograde and name not in ('Rahu', 'Ketu') else ''}"
+
+    rising = f"Your rising sign is {chart.ascendant.zodiac.sign_name}. " if timed else ""
+    end = "" if timed else "\n\nWithout a time of birth nobody can say which houses they are in."
+    return f"{rising}At birth your planets stood like this:\n\n" + "\n".join(line(n) for n in NINE) + end
 
 
 def _fact(q: str, chart: ChartFacts) -> tuple[str | None, bool]:
@@ -123,6 +156,8 @@ def _fact(q: str, chart: ChartFacts) -> tuple[str | None, bool]:
             return f"{name} always moves backwards (retrograde) through the zodiac; that is its nature.", True
         state = "retrograde" if p.retrograde else "direct, not retrograde"
         return f"Your {name} is {state} in your chart, in {p.zodiac.sign_name}.", True
+    if all_the_planets(q):
+        return _the_list(chart), True
     return None, False
 
 
@@ -156,6 +191,6 @@ def classify(question: str) -> Literal["fact", "sensitive", "open"]:
     q = " ".join(question.strip().split()).rstrip(" .")
     if sensitive(q):
         return "sensitive"
-    if any(r.match(q) for r in (FACT_SIGN, FACT_HOUSE, FACT_LORD, FACT_STAR, FACT_RETRO)):
+    if any(r.match(q) for r in (FACT_SIGN, FACT_HOUSE, FACT_LORD, FACT_STAR, FACT_RETRO)) or all_the_planets(q):
         return "fact"
     return "open"

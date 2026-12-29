@@ -50,7 +50,9 @@ reached Claude or were thrown away behind it: "my last day as an apprentice" was
 ## What these numbers don't say
 
 - **What our own code did wrong on 27 December is repaired, and no exam has been taken since.** Claude's own slips, such as a rule quoted for a case it isn't about, are not. So nobody knows how good it is today.
-- Questions, reader and much of the code come from Claude agents. No independent person and nobody who knows astrology has read the answers.
+- Questions, reader and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
+  knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that
+  wasn't asked.
 - 72 answers are 24 questions asked three times each, and the three are alike. Few questions leave a wide range.
 - Of the 20 citations in the last exam, 12 clearly bear out their sentence, 5 loosely, and 3 don't.
 - An answer in that exam took 3.6 seconds and cost US$0.0012.

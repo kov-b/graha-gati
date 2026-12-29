@@ -107,3 +107,42 @@ def test_a_word_alone_makes_no_question_private(chart, q):
     d = routing.decide(q, chart)
     assert d.route == "model" and not d.special
     assert not guardrails.check_question(q).stop
+
+
+#: the first two are what a visitor typed on the live page on 29 December 2026
+LIST = [
+    "tell about all my planet placements", "give me text saying which planet in which house", "What are my planet positions?", "list all planets in my chart",
+    "Where are my planets?", "which planets are in which signs", "Show me each planet and its house in my kundali", "please give me all my graha positions",
+]  # fmt: skip
+NOT_THE_LIST = [
+    "what do my planets mean", "where are the planets today", "which planet is good for my marriage", "What are planets?", "tell me about my house",
+    "which planets are strong in my chart", "Which planet rules my 10th house?", "what do the planets say about my job", "tell me about my chart", "all",
+]  # fmt: skip
+
+
+@pytest.mark.parametrize("question", LIST)
+def test_whoever_wants_all_planets_gets_all_planets_from_the_engine(question, chart):
+    d = routing.decide(question, chart)
+    assert d.route == "facts" and routing.classify(question) == "fact"
+    for name in guardrails.NINE:
+        p = chart.planet(name)
+        line = next(x for x in d.answer.splitlines() if x.startswith(f"- {name}: "))
+        assert p.zodiac.sign_name in line and f", {routing._nth(p.house)} house" in line
+        assert ("retrograde" in line) == (p.retrograde and name not in ("Rahu", "Ketu"))
+    assert chart.ascendant.zodiac.sign_name in d.answer.splitlines()[0]
+
+
+@pytest.mark.parametrize("question", NOT_THE_LIST)
+def test_one_word_more_and_it_is_another_question(question, chart):
+    assert not routing.all_the_planets(question)
+
+
+def test_without_a_time_of_birth_the_list_has_signs_and_says_why_no_houses(chart):
+    untimed = dataclasses.replace(chart, birth=dataclasses.replace(chart.birth, time=None))
+    said = routing.decide("tell about all my planet placements", untimed).answer
+    assert (
+        said.count("\n- ") == 9
+        and "1st house" not in said
+        and "Without a time of birth" in said
+        and "rising sign" not in said
+    )
