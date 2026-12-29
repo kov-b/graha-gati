@@ -387,6 +387,16 @@ _SADE_SATI: Final = re.compile(
     r"(?:\w+\s+(?:phase|part|stage)\s+of\s+)?(?:(?:your|the)\s+)?sade sati\b",
     re.IGNORECASE,
 )
+#: "Mars is in its own sign, Scorpio": where it stands, and no rule. "When", "always", "traditionally", or two signs make it one
+_STANDS_IN_ITS_OWN: Final = re.compile(
+    r"^,?\s+(?:(?:also|now|still)\s+)?(?:is|sits|stands|rests|lies)\s+(?:also\s+|now\s+|still\s+|here\s+)?in\s+(?:its|his|her)\s+own\s+sign\b[\s,(]*(?:(?:of|in|which\s+is)\s+)?$",
+    re.IGNORECASE,
+)
+_IN_GENERAL: Final = re.compile(
+    r"\b(?:when|whenever|if|where|always|usually|often|generally|traditionally|tradition|classically|any|such as|every|counts? as|considered)\b",
+    re.IGNORECASE,
+)
+_TWO_SIGNS: Final = re.compile(rf"\s*(?:,|and|or|&|/)\s*(?:(?:and|or|in)\s+)*(?:{_S})\b")
 _WHERE_IT_IS_SO: Final = re.compile(r"\bwhere\s+(?:the\s+|your\s+)?$", re.IGNORECASE)
 _STATE_BEFORE: Final = re.compile(r"\b(?:(exalted)|(debilitated)|(own-sign))\s+$", re.IGNORECASE)
 _NOT_SO: Final = re.compile(
@@ -607,6 +617,21 @@ _BORN: Final = (
 _IS_WITH: Final = re.compile(
     rf"\b({_G})\s+(?:is|sits|stands)\s+(?:together\s+)?with\s+(?:the\s+|your\s+)?({_G})\s+in\b"
 )
+#: "the Moon, joined by Mars, sits in": both are there
+_ALONG_WITH: Final = re.compile(
+    rf"\b({_G}),\s+(?:together with|along with|alongside|joined by|accompanied by)\s+(?:the\s+|your\s+)?({_G}),\s+(?:is|sits|stands|rests)\s+in\b"
+)
+#: "the Moon in Taurus shares the 10th house with Mars and Venus": every one of them is there
+_SHARES_WITH: Final = re.compile(
+    rf"\b({_G})((?:\s+in\s+(?:{_S}))?)\s+shares\s+((?:the|your)\s+\d{{1,2}}(?:st|nd|rd|th)\s+house)\s+with\s+"
+    rf"((?:the\s+|your\s+)?(?:{_G})(?:\s*(?:,\s*and|,|and)\s+(?:the\s+|your\s+)?(?:{_G}))*)\b(?!['’])"
+)
+
+
+def _each_is_there(m: re.Match[str]) -> str:
+    return f"{m[1]}{m[2]} is in {m[3]}" + "".join(f", and {g} is in {m[3]}" for g in re.findall(_G, m[4]))
+
+
 _RISING: Final = (
     re.compile(rf"\b({_S})\s+is\s+(?:also\s+)?(?:the|your)\s+(?:ascendant|lagna|rising)(?:\s+sign)?\b"),
     re.compile(
@@ -1151,6 +1176,8 @@ class _Checker:
     def sentence(self, sentence: str, dates: list[When]) -> None:
         sentence = _ONE_EACH.sub(r"\1 is in the \3th house, and \2 is in the \4th house", sentence)
         sentence = _IS_WITH.sub(r"\1 and \2 are in", sentence)
+        sentence = _ALONG_WITH.sub(r"\1 and \2 are in", sentence)
+        sentence = _SHARES_WITH.sub(_each_is_there, sentence)
         self.at_birth = bool(_AT_BIRTH.search(sentence))
         self.either = not (self.at_birth or _YOURS.search(_FROM_MOON.sub(" ", _FROM_ASC.sub(" ", sentence))))
         # with a date it is about this sky, whatever else the texts say of it
@@ -1572,8 +1599,15 @@ class _Checker:
             if not _AT.search(part[: m.start()]) and not also:
                 continue
             if m[1]:
-                general = _DIGNITY.search(part[: m.start()]) and not re.search(
-                    r"\b(?:your|natal)\s*$", before, re.IGNORECASE
+                stands = (
+                    _STANDS_IN_ITS_OWN.match(part[: m.start()])
+                    and not _IN_GENERAL.search(p.sentence)
+                    and not _TWO_SIGNS.match(part[m.end() :])
+                )
+                general = (
+                    _DIGNITY.search(part[: m.start()])
+                    and not stands
+                    and not re.search(r"\b(?:your|natal)\s*$", before, re.IGNORECASE)
                 )
                 beside = m.end()
                 if (dignity := _DIGNIFIED.search(part[: m.start()])) and not self._dignity(
@@ -1880,7 +1914,7 @@ def coverage(answer: str, chart: ChartFacts, ayanamsa_name: str = "Lahiri", toda
     what it had read at another place than the reader of the answer would (ADR 0139). Stated are those in a sentence about a graha
     or about this chart. What a text says in general is no statement about it."""
     reader, checked, stated = Reader(chart, ayanamsa_name, today, about, year), 0, 0
-    text = plain(answer)
+    text, stands = plain(answer), {p.graha: p.zodiac.sign_name for p in chart.planets}
     for m in _SENTENCE.finditer(text):
         if text[m.end() : m.end() + 1] == "?":
             continue
@@ -1894,7 +1928,13 @@ def coverage(answer: str, chart: ChartFacts, ayanamsa_name: str = "Lahiri", toda
                 for other in others:
                     probe = reader.apart()
                     probe.read(piece[: at.start()] + other + piece[at.end() :])
-                    noticed += any(w not in known.report.wrong for w in probe.report.wrong)
+                    # that Scorpio belongs to Mars is a rule, and vouches for a place only if Mars stands there (ADR 0168)
+                    a_sign = at.groupdict().get("sign")
+                    noticed += any(
+                        w not in known.report.wrong
+                        and not (w.kind == "dignity" and a_sign and stands.get(w.graha) != a_sign)
+                        for w in probe.report.wrong
+                    )
                 return noticed * 2 > len(others)
 
             named = [g for g in _A_GRAHA.finditer(piece) if not _THE_START_OF_COUNTING.search(piece[: g.start()])]

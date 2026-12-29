@@ -710,3 +710,48 @@ def test_the_moon_past_three_degrees_of_taurus_is_not_exalted(says, wrong):
 
 def test_the_summary_keeps_the_pages_word_for_each_planet():
     assert {p.graha: p.dignity for p in CHART.planets}["Moon"] == "Moolatrikona"
+
+
+# ---------- "in its own sign" says where a planet stands now, and "shares the house with" where the other one does (ADR 0168) ----------
+_OWN = {"Sun": ("Leo",), "Moon": ("Cancer",), "Mars": ("Aries", "Scorpio"), "Mercury": ("Gemini", "Virgo"), "Jupiter": ("Sagittarius", "Pisces"),
+        "Venus": ("Taurus", "Libra"), "Saturn": ("Capricorn", "Aquarius")}  # fmt: skip
+_STANDS = {p.graha: p.zodiac.sign_name for p in CHART.planets}
+
+
+@pytest.mark.parametrize(("graha", "sign"), [(g, s) for g, signs in _OWN.items() for s in signs])
+def test_a_planet_in_its_own_sign_is_held_against_where_it_stands(graha, sign):
+    """Whether Scorpio belongs to Mars was all that was looked at, and the seal said "1 of 1 checked" of a Mars in Aries."""
+    for says in (
+        f"{graha} is in its own sign, {sign}.",
+        f"{graha} sits in its own sign of {sign}, which gives courage.",
+    ):
+        # Venus stands in Cancer at birth, and in Libra on the day of this summary: that sentence may be meant of today
+        so = _STANDS[graha] == sign or (graha, sign) == ("Venus", "Libra")
+        assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is not so, says
+        checked, _ = claims.coverage(says, CHART, today=CHART.today)
+        assert checked == 0 or (graha, sign) != ("Venus", "Libra")
+    checked, _ = claims.coverage(f"{graha} is strong in its own sign, {sign}.", CHART, today=CHART.today)
+    # it may be meant as a rule, and a rule vouches for a place only if the planet stands there
+    assert checked == (_STANDS[graha] == sign)
+
+
+@pytest.mark.parametrize(("says", "wrong"), [
+    ("The Moon in Taurus shares the tenth house with Mars.", True),
+    ("The Moon shares your 10th house with Mars.", True),
+    ("Venus shares the 12th house with the Sun, Saturn and Ketu.", True),
+    ("Venus shares the 12th house with the Sun, Jupiter and Ketu.", False),
+    ("Venus in Cancer shares the twelfth house with the Sun and Jupiter.", False),
+    ("The Moon, together with Mars, sits in your 10th house.", True),
+    ("The Moon, joined by Mars, sits in your 10th house.", True),
+    ("The Sun, together with Venus, sits in your 12th house.", False),
+    # rules, and not where a planet of this chart stands
+    ("When Mars is in its own sign, Scorpio, it gives courage.", False),
+    ("Mars is strong in its own signs, Aries and Scorpio.", False),
+    ("Traditionally, Venus is at home in its own sign, Libra.", False),
+    ("Venus is strong when it is in its own sign, Libra.", False),
+    ("Saturn is at its strongest in Capricorn, its own sign.", False),
+    ("Mars is the lord of the 9th house and sits in its own sign Aries in the 9th.", False),
+    ("The Sun is exalted in Aries.", False),
+])  # fmt: skip
+def test_who_shares_a_house_is_looked_up_for_each_of_them(says, wrong):
+    assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong
