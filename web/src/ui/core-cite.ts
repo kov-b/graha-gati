@@ -91,9 +91,22 @@ export const SRC: Record<string, Source> = {
     n: 4,
     sub: (x: string) => x,
   },
+  popular: {
+    kind: 'practice',
+    topic: 'Guru Chandala, Budhaditya and Chandra-Mangala',
+    where: 'Yogas',
+    why: 'Widely used today. None of the books cited here has been found to give them in this form.',
+  },
+  beside: {
+    r: [['PD', 6]],
+    topic: 'Gaja Kesari, and the yogas on both sides of the Sun and of the ascendant',
+    where: 'Yogas',
+    n: 6,
+    sub: (x: string) => x,
+  },
   yogas: {
     r: [['BPHS', null, 'the yoga chapters']],
-    topic: 'The named yogas: Mahapurusha, Gaja Kesari, Amala and the rest',
+    topic: 'The named yogas: Mahapurusha, Amala and the rest',
     where: 'Yogas',
     sub: (x: string) => x,
   },
@@ -206,7 +219,7 @@ export const SRC: Record<string, Source> = {
     kind: 'practice',
     topic: 'Sarvashtakavarga bands: 28 average, 30 or more strong, under 25 thin',
     where: 'Houses, Ashtakavarga',
-    why: '28 is simply the average (337 points over 12 signs); the 30 and 25 marks are common teaching, not a verse.',
+    why: '28 is simply the average (337 points over 12 signs); the 30 and 25 marks stand in the notes of the 1885 translation of the Brihat Jataka (chapter 9), not in a verse.',
   },
   lifeAreas: {
     kind: 'practice',

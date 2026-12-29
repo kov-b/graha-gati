@@ -72,7 +72,7 @@ export function analyse(C: Chart) {
     'Jupiter in an angle from the Moon: intelligence, moral standing, lasting reputation. ' +
       (gkBook
         ? 'It holds by the stricter rule of BPHS too'
-        : 'This is the popular rule; by the stricter one of BPHS it does not form') +
+        : 'This is the rule of the Phaladeepika (6, 14); by the stricter one of BPHS it does not form') +
       ', which also asks for a benefic with Jupiter or aspecting it, and Jupiter neither debilitated, combust nor in an enemy’s sign.',
   );
   add(
@@ -150,6 +150,56 @@ export function analyse(C: Chart) {
     adhi.length === 3,
     'Mercury, Jupiter and Venus in the 6th, 7th or 8th from the Moon: ' + (adhi.join(', ') || 'none') + '.',
     'Command and freedom from enemies.',
+  );
+  // beside the Sun, the Moon left out: Phaladeepika 6, 8 (ADR 0179)
+  const FIVE = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+  const after = FIVE.filter((p) => houseFrom(SG_[p]!, SG_.Sun!) === 2);
+  const before = FIVE.filter((p) => houseFrom(SG_[p]!, SG_.Sun!) === 12);
+  const besideSun = `2nd from the Sun: ${after.join(', ') || 'empty'}. 12th from the Sun: ${before.join(', ') || 'empty'}.`;
+  const tone = (of: string[]) =>
+    of.every((p) => BEN.includes(p))
+      ? 'Formed by benefics alone, its good form: '
+      : of.some((p) => BEN.includes(p))
+        ? 'Formed by benefics and malefics, so mixed. Its good form: '
+        : 'Formed by malefics alone, which the text reads the other way round. Its good form: ';
+  add(
+    'Vesi Yoga',
+    'Solar',
+    after.length > 0 && !before.length,
+    besideSun,
+    tone(after) + 'capable, cheerful and of good character.',
+  );
+  add(
+    'Vasi Yoga',
+    'Solar',
+    before.length > 0 && !after.length,
+    besideSun,
+    tone(before) + 'well known, generous and liked by many.',
+  );
+  add(
+    'Ubhayachari Yoga',
+    'Solar',
+    after.length > 0 && before.length > 0,
+    besideSun,
+    tone([...after, ...before]) + 'eloquent, pleasant company and respected.',
+  );
+  // on both sides of the ascendant, from the same verse
+  const hems = [...occ(2), ...occ(12)].filter((p) => G7A.includes(p));
+  const bothSides = [2, 12].every((h) => occ(h).some((p) => G7A.includes(p)));
+  const hemmed = `2nd house: ${occ(2).join(', ') || 'empty'}. 12th house: ${occ(12).join(', ') || 'empty'}.`;
+  add(
+    'Shubha Kartari Yoga',
+    'Support',
+    bothSides && hems.every((p) => BEN.includes(p)),
+    hemmed,
+    'Benefics on both sides of the ascendant: protected, healthy and at ease.',
+  );
+  add(
+    'Papa Kartari Yoga',
+    'Affliction',
+    bothSides && !hems.some((p) => BEN.includes(p)),
+    hemmed,
+    'Malefics on both sides of the ascendant: the text reads pressure and little ease; the rest of the chart decides how much of it shows.',
   );
   const t10 = occ(10).filter((p) => BEN.includes(p));
   add(

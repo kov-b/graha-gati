@@ -1184,6 +1184,8 @@ body.rm .kp-card, body.rm .gc-card { animation: none; }
 .ds-n { font: 400 19px/1.2 var(--f-display); }
 .ds-l { font-size: 13px; line-height: 1.5; color: var(--fg-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .ds-mit { justify-self: start; font-size: 13px; padding: 2px 8px; border-radius: 999px; background: var(--good-soft); color: var(--good); }
+.ds-often { font-size: 13px; line-height: 1.45; color: var(--fg); font-weight: 600; }
+.k-card .k-often, .k-body .k-often { font-size: 13px; font-weight: 600; color: var(--fg); }
 .ds-cards.dim .ds-card { opacity: .78; } .ds-cards.dim .ds-card:hover { opacity: 1; }
 .ds-cards.dim .ds-l { -webkit-line-clamp: 2; }
 .ds-clear { display: flex; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--good) 40%, var(--line)); background: var(--good-soft); margin: 6px 0; }

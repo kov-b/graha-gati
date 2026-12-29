@@ -17,6 +17,7 @@ import {
   RASI_MULT,
 } from './extras';
 import { GBEN, gochar, TARA, VEDHA } from './gochar';
+import { howCommon } from './how-common';
 import { avVariant, dg, dms, dSign, nakOf, nodeAspects, setAvVariant, setNodeAspects, sg } from './helpers';
 import { gocharSummary } from './summary';
 import { AVT, DEB, EXA, G7A, G9A, GLY, LRD, MTRI, NAKL9, NAKN, OWNS, SGN, SPASP, VARGAS, VY9 } from './tables';
@@ -41,6 +42,7 @@ const KIT = {
   gocharSummary,
   kundaliExtras,
   nabhasaFull,
+  howCommon,
   trikonaReduce,
   avasthasExtra,
   argala,

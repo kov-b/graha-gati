@@ -195,20 +195,20 @@
   "alerts true": "3da4bc9ada39"
  },
  "kit": {
-  "names": "6b5050a7e172",
+  "names": "c2f8641f5673",
   "tables": "d39f6393a3b3",
   "helpers": "b25a816f68a6",
   "dSign odd input": "9805915963a9",
   "calFromJD": "3d6776f9c940",
   "sun": "b3028f41b2b3",
   "settings false bphs 579": "c0a689d68363",
-  "charts false bphs 579": "86b03b6ce2f0",
+  "charts false bphs 579": "1d2da01e1866",
   "settings true common 7": "28e4de6d563f",
-  "charts true common 7": "e9181974ae8d",
+  "charts true common 7": "ec4dadc0833c",
   "settings false common none": "60dbc5dfea92",
-  "charts false common none": "df4cf3b89ac2",
+  "charts false common none": "3f46c8d51564",
   "settings true bphs x": "c0a689d68363",
-  "charts true bphs x": "972dba39202a",
+  "charts true bphs x": "922f01ace7a8",
   "gochar": "26addb74d004",
   "gochar long ago": "87607be377fa"
  }
