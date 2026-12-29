@@ -280,7 +280,7 @@ export function init() {
       add('Actions', 'Jump to now', 'Back to the live moment', () => goNow(), 'today live');
       add('Actions', 'Methods and accuracy', 'How the numbers are made', () => openMethods(), 'trust accuracy changelog');
       add('Actions', 'Glossary', 'Every term explained', () => openGloss(null), 'terms dictionary');
-      add('Actions', 'Settings', 'Language, skin, calculation', () => { syncSettingsUI(); $('settingsDlg').showModal(); }, 'preferences options');
+      add('Actions', 'Settings', 'Skin, calculation', () => { syncSettingsUI(); $('settingsDlg').showModal(); }, 'preferences options');
       for (const [v, l] of [['dark', 'Night'], ['light', 'Dawn'], ['manuscript', 'Manuscript'], ['red', 'Night vision'], ['auto', 'Match device']]) add('Settings', `Skin: ${l}`, '', () => { S.theme = v; save(); applyTheme(); syncSettingsUI(); invalidate(); }, 'theme colour dark light');
       for (const [n, l] of [[1, 'Beginner'], [2, 'Intermediate'], [3, 'Advanced']]) add('Settings', `Level: ${l}`, '', () => setLevel(n), 'experience depth');
       for (const [v, l] of [['simple', 'Simple'], ['auto', 'Cinematic'], ['ultra', 'Ultra']]) add('Settings', `Sky rendering: ${l}`, v === 'ultra' ? 'Full screen resolution, up to 8K' : '', () => { S.lowGfx = v === 'simple'; S.skyQ = v === 'ultra' ? 'ultra' : 'auto'; save(); if (typeof HERO !== 'undefined') HERO.refresh(); invalidate(); toast(`Sky rendering: ${l}`); }, 'graphics quality webgl hdr 8k');

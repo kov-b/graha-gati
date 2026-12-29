@@ -1,12 +1,329 @@
 {
-  "about": "Days of festivals as India's official calendar, the Rashtriya Panchang (Positional Astronomy Centre, Kolkata), has them. Facts only, never its text. A day goes in only when it has been seen in the edition itself, with the page and the name as printed. Read by a Claude agent on 29 December 2026 in the English edition of Saka 1948 (2026-27), which the Centre gives away at packolkata.imd.gov.in/rp.php. It ends with the first weeks of Saka 1949.",
+  "about": "Days of festivals as India's official calendar, the Rashtriya Panchang (Positional Astronomy Centre, Kolkata), has them. Facts only, never its text. A day goes in only when it has been seen in the edition itself, with the page and the name as printed. Read by a Claude agent on 29 December 2026 in the English edition of Saka 1948 (2026-27), which the Centre gives away at packolkata.imd.gov.in/rp.php. It ends with the first weeks of Saka 1949. `ours`: the day by this app's own rule, where that is another one. `where`: the region it is printed for.",
   "days": [
+    {
+      "festival": "Sri Rama Navami",
+      "date": "2026-03-26",
+      "printed_as": "Rama Navami",
+      "edition": "Saka 1948",
+      "page": "i"
+    },
+    {
+      "festival": "Chaitra Pournami",
+      "date": "2026-04-02",
+      "printed_as": "Chaitri Purnima",
+      "edition": "Saka 1948",
+      "page": "4"
+    },
+    {
+      "festival": "Akshaya Tritiya",
+      "date": "2026-04-20",
+      "printed_as": "Akshaya Tritiya",
+      "edition": "Saka 1948",
+      "page": "i",
+      "ours": "2026-04-19"
+    },
+    {
+      "festival": "Narasimha Jayanti",
+      "date": "2026-04-30",
+      "printed_as": "Nrisimha Chaturdasi",
+      "edition": "Saka 1948",
+      "page": "12"
+    },
+    {
+      "festival": "Buddha Pournami",
+      "date": "2026-05-01",
+      "printed_as": "Buddha Purnima",
+      "edition": "Saka 1948",
+      "page": "i"
+    },
+    {
+      "festival": "Jagannath Ratha Yatra",
+      "date": "2026-07-16",
+      "printed_as": "Rathayatra",
+      "edition": "Saka 1948",
+      "page": "i"
+    },
+    {
+      "festival": "Toli Ekadasi (Devashayani)",
+      "date": "2026-07-25",
+      "printed_as": "Harisayani Ekadasi",
+      "edition": "Saka 1948",
+      "page": "34"
+    },
+    {
+      "festival": "Guru Purnima (Vyasa Pournami)",
+      "date": "2026-07-29",
+      "printed_as": "Guru Purnima, Vyasa Puja",
+      "edition": "Saka 1948",
+      "page": "35"
+    },
+    {
+      "festival": "Naga Panchami",
+      "date": "2026-08-17",
+      "printed_as": "Naga Panchami",
+      "edition": "Saka 1948",
+      "page": "i"
+    },
+    {
+      "festival": "Onam (Thiruvonam)",
+      "date": "2026-08-26",
+      "printed_as": "Onam or Thiru Onam Day",
+      "edition": "Saka 1948",
+      "page": "i"
+    },
+    {
+      "festival": "Varalakshmi Vratam",
+      "date": "2026-08-28",
+      "printed_as": "Vara Maha Lakshmi Vrata (S. India)",
+      "edition": "Saka 1948",
+      "page": "43"
+    },
+    {
+      "festival": "Raksha Bandhan (Sravana Pournami)",
+      "date": "2026-08-28",
+      "printed_as": "Raksha Bandhan",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Krishna Janmashtami",
+      "date": "2026-09-04",
+      "printed_as": "Janmashtami (Smarta), Janmashtami (Vaishnava)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Vinayaka Chavithi",
+      "date": "2026-09-14",
+      "printed_as": "Ganesha Chaturthi",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Rishi Panchami",
+      "date": "2026-09-15",
+      "printed_as": "Rishi Panchami",
+      "edition": "Saka 1948",
+      "page": "47"
+    },
+    {
+      "festival": "Anantha Chaturdasi",
+      "date": "2026-09-25",
+      "printed_as": "Ananta Chaturdasi",
+      "edition": "Saka 1948",
+      "page": "50"
+    },
+    {
+      "festival": "Mahalaya Amavasya",
+      "date": "2026-10-10",
+      "printed_as": "Mahalaya Amavasya",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Devi Navaratri begins",
+      "date": "2026-10-11",
+      "printed_as": "Saradiya Navaratrambha",
+      "edition": "Saka 1948",
+      "page": "53"
+    },
+    {
+      "festival": "Durgashtami",
+      "date": "2026-10-19",
+      "printed_as": "Durga Puja (Mahashtami)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Maharnavami",
+      "date": "2026-10-20",
+      "printed_as": "Durga Puja (Mahanavami, Bengal)",
+      "edition": "Saka 1948",
+      "page": "ii",
+      "ours": "2026-10-19",
+      "where": "Bengal",
+      "called": "Maha Navami"
+    },
+    {
+      "festival": "Vijaya Dasami (Dasara)",
+      "date": "2026-10-20",
+      "printed_as": "Vijaya Dasami (Dussehara or Dasahara)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Sharad Pournami (Kojagari)",
+      "date": "2026-10-25",
+      "printed_as": "Kojagari Lakshmi Puja, Sarat Purnima",
+      "edition": "Saka 1948",
+      "page": "58"
+    },
+    {
+      "festival": "Karva Chauth (north)",
+      "date": "2026-10-29",
+      "printed_as": "Karaka Chaturthi",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Dhana Trayodasi (Dhanteras)",
+      "date": "2026-11-06",
+      "printed_as": "Dhana Trayodasi",
+      "edition": "Saka 1948",
+      "page": "61"
+    },
+    {
+      "festival": "Naraka Chaturdasi",
+      "date": "2026-11-08",
+      "printed_as": "Naraka Chaturdasi (Purvarunodaya)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Deepavali",
+      "date": "2026-11-08",
+      "printed_as": "Dipavali",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Bali Padyami",
+      "date": "2026-11-09",
+      "printed_as": "Govardhana Puja, Bali Puja",
+      "edition": "Saka 1948",
+      "page": "ii",
+      "ours": "2026-11-10"
+    },
+    {
+      "festival": "Bhai Duj (Yama Dvitiya)",
+      "date": "2026-11-11",
+      "printed_as": "Bhai Duj",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Chhath Puja",
+      "date": "2026-11-15",
+      "printed_as": "Pratihara Shashthi or Surya Shashthi (Chhat Bihar)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Uttana Ekadasi (Prabodhini)",
+      "date": "2026-11-20",
+      "printed_as": "Utthana or Deva Probodhani Ekadasi (Smarta)",
+      "edition": "Saka 1948",
+      "page": "63"
+    },
+    {
+      "festival": "Karthika Pournami",
+      "date": "2026-11-24",
+      "printed_as": "Kartiki Purnima",
+      "edition": "Saka 1948",
+      "page": "66"
+    },
+    {
+      "festival": "Subrahmanya Shashti",
+      "date": "2026-12-15",
+      "printed_as": "Subrahmanya Shashthi (S. India)",
+      "edition": "Saka 1948",
+      "page": "70"
+    },
+    {
+      "festival": "Vaikuntha Ekadasi (Mukkoti)",
+      "date": "2026-12-20",
+      "printed_as": "Vaikuntha Ekadasi (S. India)",
+      "edition": "Saka 1948",
+      "page": "71"
+    },
+    {
+      "festival": "Datta Jayanti",
+      "date": "2026-12-23",
+      "printed_as": "Dattatreya Jayanti",
+      "edition": "Saka 1948",
+      "page": "74"
+    },
+    {
+      "festival": "Bhogi",
+      "date": "2027-01-14",
+      "printed_as": "Bhogi (S. India)",
+      "edition": "Saka 1948",
+      "page": "ii"
+    },
+    {
+      "festival": "Makara Sankranti (Pongal) · Uttarayana begins",
+      "date": "2027-01-14",
+      "printed_as": "Makara Samkranti (Bengal), Makara Samkranti (N. India)",
+      "edition": "Saka 1948",
+      "page": "78",
+      "ours": "2027-01-15",
+      "where": "Bengal and North India",
+      "called": "Makara Sankranti"
+    },
+    {
+      "festival": "Vasanta Panchami",
+      "date": "2027-02-11",
+      "printed_as": "Vasanta Panchami",
+      "edition": "Saka 1948",
+      "page": "iii"
+    },
+    {
+      "festival": "Ratha Saptami",
+      "date": "2027-02-13",
+      "printed_as": "Ratha Saptami (Purvarunodaya)",
+      "edition": "Saka 1948",
+      "page": "87"
+    },
+    {
+      "festival": "Magha Pournami",
+      "date": "2027-02-20",
+      "printed_as": "Maghi Purnima",
+      "edition": "Saka 1948",
+      "page": "90"
+    },
+    {
+      "festival": "Maha Shivaratri",
+      "date": "2027-03-06",
+      "printed_as": "Maha Shivaratri",
+      "edition": "Saka 1948",
+      "page": "iii"
+    },
     {
       "festival": "Holika Dahan",
       "date": "2027-03-22",
       "printed_as": "Holikadahana",
       "edition": "Saka 1948",
+      "page": "iii",
+      "ours": "2027-03-21"
+    },
+    {
+      "festival": "Holi (Rangwali)",
+      "date": "2027-03-23",
+      "printed_as": "Holi",
+      "edition": "Saka 1948",
       "page": "iii"
+    },
+    {
+      "festival": "Ugadi",
+      "date": "2027-04-07",
+      "printed_as": "Chaitra Sukladi (Gudi Padava, Ugadi)",
+      "edition": "Saka 1948",
+      "page": "iii"
+    },
+    {
+      "festival": "Sri Rama Navami",
+      "date": "2027-04-15",
+      "printed_as": "Ram Navami",
+      "edition": "Saka 1948",
+      "page": "iii"
+    },
+    {
+      "festival": "Chaitra Pournami",
+      "date": "2027-04-20",
+      "printed_as": "Chaitri Purnima",
+      "edition": "Saka 1948",
+      "page": "104"
     }
   ]
 }

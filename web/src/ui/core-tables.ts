@@ -334,24 +334,27 @@ export interface OptRow {
   hint?: string;
   lvl?: number;
 }
+/** The languages that can be chosen. The other eight stay in words/ and come back when they are named here (ADR 0175) */
+export const SHOWN_LANGUAGES: string[] = ['en'];
+export const languageRow: OptRow = {
+  key: 'lang',
+  label: 'Language',
+  opts: [
+    ['en', 'English'],
+    ['hi', 'हिन्दी'],
+    ['te', 'తెలుగు'],
+    ['ta', 'தமிழ்'],
+    ['kn', 'ಕನ್ನಡ'],
+    ['ml', 'മലയാളം'],
+    ['mr', 'मराठी'],
+    ['gu', 'ગુજરાતી'],
+    ['bn', 'বাংলা'],
+  ],
+  hint: "Names, labels and titles switch to the language's own script and almanac words (Tamil, Malayalam and Bengali use their own star names; Gujarati its sud and vad halves); the longer explanations stay in English. The Almanac adds that region's calendar first under Calendars. Numbers stay in the Latin digits panchangs print.",
+};
 export const OPT_GROUPS: Record<string, OptRow[]> = {
   setDisplay: [
-    {
-      key: 'lang',
-      label: 'Language',
-      opts: [
-        ['en', 'English'],
-        ['hi', 'हिन्दी'],
-        ['te', 'తెలుగు'],
-        ['ta', 'தமிழ்'],
-        ['kn', 'ಕನ್ನಡ'],
-        ['ml', 'മലയാളം'],
-        ['mr', 'मराठी'],
-        ['gu', 'ગુજરાતી'],
-        ['bn', 'বাংলা'],
-      ],
-      hint: "Names, labels and titles switch to the language's own script and almanac words (Tamil, Malayalam and Bengali use their own star names; Gujarati its sud and vad halves); the longer explanations stay in English. The Almanac adds that region's calendar first under Calendars. Numbers stay in the Latin digits panchangs print.",
-    },
+    ...(SHOWN_LANGUAGES.length > 1 ? [languageRow] : []),
     {
       key: 'level',
       label: 'Experience level',
@@ -366,10 +369,10 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
       key: 'terms',
       label: 'Terminology',
       opts: [
-        ['en', 'English (Telugu where needed)'],
+        ['en', 'English'],
         ['sa', 'Sanskrit'],
       ],
-      hint: 'English words wherever they exist (Ascendant, Exalted, Lunar day), Telugu forms where they do not (Pushyami, Elinati Shani, Rahu kalam). Sanskrit uses the classical terms.',
+      hint: 'English words wherever they exist (Ascendant, Exalted, Lunar day), the names of the almanacs where they do not (Pushyami, Elinati Shani, Rahu kalam). Sanskrit uses the classical terms.',
     },
     {
       key: 'names',

@@ -139,16 +139,36 @@ describe('festival rules of our own', () => {
     expect(Object.keys(namesOn(2027, 3, 22, ['America/New_York', 40.71, -74.01]))).not.toContain(NAME);
   });
 
-  it('names a day as the official one only with the page and the name as printed (ADR 0169)', () => {
+  it('has every festival that was compared on the day that the data give, by our rule and by the edition (ADR 0176)', () => {
+    expect(OFFICIAL.days).toHaveLength(45);
     for (const day of OFFICIAL.days) {
-      expect(day.page).toBeTruthy();
-      expect(day.printed_as).toBeTruthy();
+      const what = `${day.festival} ${day.date}`;
+      expect(day.page && day.printed_as, what).toBeTruthy();
+      const at = (iso: string) => namesOn(...(iso.split('-').map(Number) as [number, number, number]));
+      expect(Object.keys(at(day.ours ?? day.date)), what).toContain(day.festival);
+      const theirs = `${day.called ?? day.festival} (Rashtriya Panchang)`;
+      if (day.ours) {
+        expect(day.ours, what).not.toBe(day.date);
+        expect(Object.keys(at(day.date)), what).toContain(theirs);
+        expect(at(day.ours)[day.festival], what).toMatch(/^the classical rule: India’s official calendar has /);
+      } else expect(Object.keys(at(day.date)), what).not.toContain(theirs);
     }
+    expect(OFFICIAL.days.filter((day) => day.ours).map((day) => day.festival)).toEqual([
+      'Akshaya Tritiya',
+      'Maharnavami',
+      'Bali Padyami',
+      'Makara Sankranti (Pongal) · Uttarayana begins',
+      'Holika Dahan',
+    ]);
+    expect(namesOn(2027, 1, 14)['Makara Sankranti (Rashtriya Panchang)']).toContain('in Bengal and North India');
   });
 
-  it('says of a year whether its festivals were compared with the official calendar', () => {
-    expect(comparedWithTheOfficial(2026, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
-    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/only Holika Dahan/);
+  it('says of a year how its festivals compare with the official calendar', () => {
+    expect(comparedWithTheOfficial(2025, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
+    for (const year of [2026, 2027])
+      expect(comparedWithTheOfficial(year, 'Asia/Kolkata')).toMatch(
+        /45 of them, from 26 March 2026 to 20 April 2027, .* 40 fall on the same day\. The other 5 stand on both days: Akshaya Tritiya, .* and Holika Dahan\./,
+      );
     expect(comparedWithTheOfficial(2027, 'America/New_York')).toBe('');
   });
 });

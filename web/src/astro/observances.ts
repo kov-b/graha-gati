@@ -169,8 +169,24 @@ const IN_INDIA = /^Asia\/(?:Kolkata|Calcutta)$/;
 const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']; // prettier-ignore
 
 /** what has been seen in an edition of India's official calendar, with the page */
-const OFFICIAL: { days: { festival: string; date: string; edition: string; page: string; printed_as: string }[] } =
-  FROM_THE_EDITION;
+interface OfficialDay {
+  festival: string;
+  date: string;
+  edition: string;
+  page: string;
+  printed_as: string;
+  /** the day by our own rule, where that is another one */
+  ours?: string;
+  /** the region it is printed for */
+  where?: string;
+  /** a shorter name than our festival's */
+  called?: string;
+}
+const OFFICIAL: { days: OfficialDay[] } = FROM_THE_EDITION;
+const spelled = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number) as [number, number, number];
+  return `${d} ${MONTH[m - 1]} ${y}`;
+};
 
 /** the festivals that India's official calendar has on another day than our rule, each with its day (ADR 0169) */
 function officially(ctx: ObservanceCtx) {
@@ -186,10 +202,13 @@ function officially(ctx: ObservanceCtx) {
 /** For a calendar in India: whether the festivals of a year were held against the official one. */
 export function comparedWithTheOfficial(year: number, tz: string): string {
   if (!IN_INDIA.test(tz)) return '';
-  const read = OFFICIAL.days.filter((day) => day.date.startsWith(`${year}-`)).map((day) => day.festival);
-  return read.length
-    ? `Festival dates are computed here. Against India’s official calendar, the Rashtriya Panchang, only ${read.join(' and ')} has been checked for ${year}.`
-    : `Festival dates are computed here. For ${year} they have not been compared with India’s official calendar, the Rashtriya Panchang.`;
+  const dates = OFFICIAL.days.map((day) => day.date).sort();
+  if (!dates.some((date) => date.startsWith(`${year}-`)))
+    return `Festival dates are computed here. For ${year} they have not been compared with India’s official calendar, the Rashtriya Panchang.`;
+  const others = OFFICIAL.days.filter((day) => day.ours).map((day) => day.called ?? day.festival);
+  const same = dates.length - others.length;
+  const both = `The other ${others.length} stand on both days: ${others.slice(0, -1).join(', ')} and ${others.at(-1)}.`;
+  return `Festival dates are computed here. ${dates.length} of them, from ${spelled(dates[0]!)} to ${spelled(dates.at(-1)!)}, have been compared with India’s official calendar, the Rashtriya Panchang: ${same} fall on the same day.${others.length > 1 ? ` ${both}` : ''}`;
 }
 
 /** the day's festivals, vratas and notes, the weightiest first */
@@ -358,13 +377,15 @@ export function observances(ctx: ObservanceCtx) {
     );
   }
   for (const day of officially(ctx)) {
-    const ours = out.find((o) => o.name === day.festival);
-    if (ours && day.away && Math.abs(day.away) < 4)
-      ours.note = `the classical rule: India’s official calendar has ${day.on} · ${ours.note}`;
-    if (!ours && day.away === 0)
+    if (!day.ours) continue; // on the same day by both
+    const mine = out.find((o) => o.name === day.festival);
+    const place = day.where ? ` in ${day.where}` : '';
+    if (mine && day.away && Math.abs(day.away) < 4)
+      mine.note = `the classical rule: India’s official calendar has ${day.on}${place} · ${mine.note}`;
+    if (day.away === 0)
       add(
-        `${day.festival} (Rashtriya Panchang)`,
-        `by India’s official calendar, ${day.edition}; the classical rule gives another day`,
+        `${day.called ?? day.festival} (Rashtriya Panchang)`,
+        `${place ? `${place.trim()}, ` : ''}by India’s official calendar, ${day.edition}; the classical rule gives another day`,
         'festival',
         3,
       );

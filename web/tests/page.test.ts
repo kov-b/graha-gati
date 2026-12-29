@@ -2,6 +2,7 @@
 // what a licence asks for.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { languageRow, OPT_GROUPS, SHOWN_LANGUAGES } from '../src/ui/core-tables';
 import PLAIN from '../src/ui/words/plain.json';
 
 const read = (path: string) => readFileSync(path, 'utf8');
@@ -33,6 +34,16 @@ describe('the page', () => {
     // a name may stand alone, and the issues on GitHub are the way to them then; an address without a name is nobody's
     if (owner.email) expect(owner.name).toBeTruthy();
     if (owner.email) expect(owner.email).toMatch(/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i);
+  });
+
+  it('is in English only for now, and keeps its other languages in the code (ADR 0175)', () => {
+    expect(SHOWN_LANGUAGES).toEqual(['en']);
+    const rows = Object.values(OPT_GROUPS).flat();
+    expect(rows.map((row) => row.key)).not.toContain('lang');
+    expect(JSON.stringify(rows)).not.toMatch(/English \(Telugu|[\u0900-\u0dff]/);
+    expect(languageRow.opts.map(([value]) => value)).toEqual(['en', 'hi', 'te', 'ta', 'kn', 'ml', 'mr', 'gu', 'bn']);
+    // a choice that somebody made before counts no more
+    expect(ui()).toContain("if (!SHOWN_LANGUAGES.includes(S.lang)) S.lang = 'en';");
   });
 
   it('gives nobody a caste: the Varna row shows its point only', () => {

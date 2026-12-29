@@ -10,7 +10,16 @@ import { initTzHist } from '../src/engine/timezones';
 
 vi.mock('../src/astro/rashtriya-panchang.json', () => ({
   default: {
-    days: [{ festival: 'Holika Dahan', date: '2027-03-22', edition: 'made up', page: '0', printed_as: 'made up' }],
+    days: [
+      {
+        festival: 'Holika Dahan',
+        date: '2027-03-22',
+        edition: 'made up',
+        page: '0',
+        printed_as: 'made up',
+        ours: '2027-03-21',
+      },
+    ],
   },
 }));
 
@@ -27,5 +36,5 @@ it('shows both days in India, each with who has it there, and nothing of it else
   expect(names(22)[official]).toContain('made up');
   expect(names(21)['Holika Dahan']).toMatch(/^the classical rule: .*22 March/);
   expect(Object.keys(names(22, 'America/New_York', 40.71, -74.01))).not.toContain(official);
-  expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/only Holika Dahan/);
+  expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/^Festival dates are computed here\. 1 of them/);
 });

@@ -29,7 +29,7 @@ import {
 } from '../core-words';
 import {
   DASHA_LEVELS, FIND_QUICK, FIND_TYPES_FN, GLOSS, GLOSS_EN, GLOSS_L10N, INTROS, LEVEL_INFO, MUHURTA_FROM_MEV, MUHURTA_OWN,
-  NATAL_SECTIONS, OPT_GROUPS, PAUSE_SVG, PLAY_SVG, SPECIAL_NAMES, SRC_BOOKS, T_MAX, T_MIN, buildCells, changeTarget, citeKey,
+  NATAL_SECTIONS, OPT_GROUPS, PAUSE_SVG, PLAY_SVG, SHOWN_LANGUAGES, SPECIAL_NAMES, SRC_BOOKS, T_MAX, T_MIN, buildCells, changeTarget, citeKey,
   clampT, dashaChain, dayOf, instant, levelLink, natalPoints, natalSection, posText, sel, signHTML, skyPoints, styleLink,
 } from '../core-tables';
 import {
@@ -2857,7 +2857,7 @@ export function init() {
   S.natal = S.natals[S.natalIdx] || null;
   if (!['south', 'north', 'east'].includes(S.chartStyle)) S.chartStyle = 'south';
   if (!['en', 'sa'].includes(S.terms)) S.terms = 'en';
-  if (!['en', 'hi', 'te', 'ta', 'ml', 'kn', 'mr', 'gu', 'bn'].includes(S.lang)) S.lang = 'en';
+  if (!SHOWN_LANGUAGES.includes(S.lang)) S.lang = 'en';
   if (!['vim', 'yogini', 'chara'].includes(S.dashaSys)) S.dashaSys = 'vim';
   if (!['sripati', 'placidus', 'equal'].includes(S.houseSys)) S.houseSys = 'sripati';
   if (!['birth', 'current'].includes(S.varshaPlace)) S.varshaPlace = 'birth';
