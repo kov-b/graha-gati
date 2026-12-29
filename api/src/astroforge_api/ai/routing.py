@@ -61,7 +61,7 @@ FACT_RETRO: Final = re.compile(rf"^is\s+my\s+({_PLANET})\s+retrograde\??$", re.I
 #: every word that "tell about all my planet placements" and "which planet is in which house" may have. One more, such as "mean",
 #: "today" or "marriage", and it is another question
 _FOR_THE_LIST: Final = frozenset(
-    ["a", "about", "all", "an", "and", "are", "at", "birth", "can", "chart", "could", "do", "each", "every", "full", "give", "graha", "grahas", "have", "horoscope", "house", "houses", "i", "in", "is", "it", "kundali", "kundli", "list", "me", "my", "natal", "nine", "of", "on", "placed", "placement", "placements", "planet", "planetary", "planets", "please", "position", "positions", "say", "saying", "show", "sign", "signs", "sit", "sits", "stand", "standing", "stands", "table", "tell", "text", "that", "the", "their", "them", "they", "to", "what", "where", "which", "who", "with", "you", "your"])  # fmt: skip
+    ["a", "about", "all", "an", "and", "are", "at", "birth", "can", "chart", "could", "do", "each", "every", "full", "give", "graha", "grahas", "have", "horoscope", "house", "houses", "i", "in", "is", "it", "its", "kundali", "kundli", "list", "me", "my", "natal", "nine", "of", "on", "placed", "placement", "placements", "planet", "planetary", "planets", "please", "position", "positions", "say", "saying", "show", "sign", "signs", "sit", "sits", "stand", "standing", "stands", "table", "tell", "text", "that", "the", "their", "them", "they", "to", "what", "where", "which", "who", "with", "you", "your"])  # fmt: skip
 _THE_PLANETS: Final = re.compile(
     r"\b(?:planets|grahas|(?:each|every) (?:planet|graha)|(?:planet(?:ary)?|graha) (?:placements|positions))\b"
 )
