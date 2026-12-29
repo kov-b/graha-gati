@@ -343,6 +343,8 @@ def main() -> int:
     print(f"gate: {verdict['decision']}", *(f"- {r}" for r in verdict["reasons"]), sep="\n")
     if found := flagged(results):
         verdict["flagged"] = found
+    if theirs := results.get("model_care", {}).get("from_the_question"):
+        verdict["from_the_question"] = theirs
     if args.record:
         print(f"kept: {record(candidate, verdict, args.model if args.claude else None).relative_to(ROOT)}")
     if args.accept and verdict["decision"] == "accepted":

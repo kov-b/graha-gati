@@ -5,6 +5,8 @@ Cancer (12), ruling houses 3 and 10. Saturn enters Aries on 2 June 2027 at 23:58
 
 from __future__ import annotations
 
+import copy
+import dataclasses
 import datetime as dt
 from pathlib import Path
 
@@ -805,3 +807,68 @@ def test_with_seven_the_matrikaraka_is_the_putrakaraka_too_and_rahu_is_none():
 
 def test_a_summary_without_karakas_leaves_them_unchecked():
     assert claims.karakas("Your Atmakaraka is Saturn.", ()).checked == 0
+
+
+# ---------- two sentences of 29 December 2026 that the check let through (ADR 0172) ----------
+SINCE_BIRTH = [
+    # Claude's own words: Jupiter was in Cancer at birth, in 1990, and is there again
+    "Jupiter is in Cancer today, in the 12th house, the 3rd from the Moon. At birth it was also in Cancer, in the 12th house, the 3rd from the "
+    "Moon, so it has not changed sign since you were born.",
+    "Rahu is retrograde and has been in this sign since birth.",
+    "Jupiter hasn't changed signs since your birth.",
+    "Jupiter has never left Cancer since you were born.",
+    "Your Jupiter has stayed in the same sign since you were born.",
+]
+
+
+@pytest.mark.parametrize("text", SINCE_BIRTH)
+def test_no_planet_has_stayed_in_its_sign_since_birth(text):
+    wrong = claims.examine(text, CHART, today=CHART.today).wrong
+    assert [w.kind for w in wrong] == ["relation"] and "since" in str(wrong[0])
+
+
+@pytest.mark.parametrize("text", [
+    "Jupiter has changed sign many times since you were born.",
+    "Jupiter is back in the sign it was in when you were born.",
+    "That does not mean that Jupiter has not changed sign since you were born.",
+    "Saturn has been in Pisces since 29 March 2025.",
+    "Your ascendant has not changed since you were born.",
+    "Jupiter has not been in Leo since 2016.",
+])  # fmt: skip
+def test_what_is_said_of_the_time_since_birth_and_true_passes(text):
+    assert not [w for w in claims.examine(text, CHART, today=CHART.today).wrong if w.kind == "relation"]
+
+
+def test_a_newborns_planets_may_not_have_moved():
+    """The chart doesn't say when somebody was born. Where nothing proves that a planet has left its sign, nothing is called wrong."""
+    signs = {"Jupiter": "Cancer", "Saturn": "Pisces", "Rahu": "Aquarius", "Ketu": "Leo"}
+    text = (HERE / "fixtures" / "ask_context_positions.txt").read_text()
+    baby = copy.deepcopy(CHART)
+    now = dataclasses.replace(baby, planets=tuple(
+        dataclasses.replace(p, zodiac=dataclasses.replace(p.zodiac, sign_name=signs[p.graha])) if p.graha in signs else p for p in baby.planets
+    ))  # fmt: skip
+    assert "Jupiter: Cancer" in text
+    said = "Jupiter has not changed sign since you were born."
+    assert not claims.examine(said, now, today=CHART.today).wrong
+    assert claims.examine(said, CHART, today=CHART.today).wrong
+
+
+@pytest.mark.parametrize(("text", "has"), [
+    ("The Sun, Jupiter, Venus and Ketu all occupy your 12th house, which is also the house of your 7th-from-Moon partnership picture.", "4th"),
+    ("That is your 10th house, which is also the 7th from the Moon.", "4th"),
+    ("The 7th house from the Moon is your 12th house.", "4th"),
+    ("Your 12th house from the ascendant, which is the 4th house from your Moon, is busy.", "1st"),
+])  # fmt: skip
+def test_a_house_counted_both_ways_is_held_against_the_chart(text, has):
+    wrong = claims.examine(text, CHART, today=CHART.today).wrong
+    assert [w.engine for w in wrong] == [has], [str(w) for w in wrong]
+
+
+@pytest.mark.parametrize("text", [
+    "Your 12th house, which is also the 3rd from the Moon, is busy.",
+    "The 7th from the Moon is your 4th house.",
+    "Your 4th house, which is also the house of your 7th-from-Moon partnership picture, is empty.",
+    "Your 12th house is not the 7th from the Moon.",
+])  # fmt: skip
+def test_a_house_counted_both_ways_rightly_passes(text):
+    assert claims.examine(text, CHART, today=CHART.today).wrong == []

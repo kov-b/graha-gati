@@ -3,7 +3,7 @@
 import { GG, graha, NAK, SIGNS_SA } from './gg';
 import { moonrise } from './moon';
 import { lunarMonth, MONTH_NAMES, karanaIdx, tithiIdx, tithiInfo, yogaIdx } from './panchanga';
-import OFFICIAL from './rashtriya-panchang.json';
+import FROM_THE_EDITION from './rashtriya-panchang.json';
 import { findIdxChange } from './search';
 import { sunEvent } from './sun';
 
@@ -167,6 +167,10 @@ export interface ObservanceCtx {
 
 const IN_INDIA = /^Asia\/(?:Kolkata|Calcutta)$/;
 const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']; // prettier-ignore
+
+/** what a person has seen in an edition of India's official calendar, with the page */
+const OFFICIAL: { days: { festival: string; date: string; edition: string; page: string; printed_as: string }[] } =
+  FROM_THE_EDITION;
 
 /** the festivals that India's official calendar has on another day than our rule, each with its day (ADR 0169) */
 function officially(ctx: ObservanceCtx) {

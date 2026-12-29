@@ -1,4 +1,5 @@
 // Graha Gati's own festival rules (docs/decisions.md, N1) as the page applies them, and the Moon's latitude and distance the same as the sky view's.
+import OFFICIAL from '../src/astro/rashtriya-panchang.json';
 import { readFileSync } from 'node:fs';
 // both set themselves on window when they load, the engine first
 import '../src/engine/index';
@@ -129,20 +130,19 @@ describe('festival rules of our own', () => {
     }
   });
 
-  it('Holika Dahan 2027 in India: on both days, each with who has it there (ADR 0169)', () => {
-    const OFFICIAL = 'Holika Dahan (Rashtriya Panchang)';
-    onlyOn(OFFICIAL, 2027, 3, 22);
-    expect(namesOn(2027, 3, 22)[OFFICIAL]).toContain('Saka 1948');
-    expect(namesOn(2027, 3, 21)['Holika Dahan']).toMatch(/^the classical rule: .*22 March/);
-    // elsewhere India's official calendar decides nothing, and in other years nobody has read it for us
-    const abroad = namesOn(2027, 3, 22, ['America/New_York', 40.71, -74.01]);
-    expect(Object.keys(abroad)).not.toContain(OFFICIAL);
-    for (const day of [2, 3, 4]) expect(Object.keys(namesOn(2026, 3, day))).not.toContain(OFFICIAL);
+  it('names no day as the official one that nobody has seen in the edition (ADR 0169)', () => {
+    // 22 March 2027 came from an AI. For some hours our data said that the owner had read it
+    for (const day of [20, 21, 22, 23])
+      expect(JSON.stringify(namesOn(2027, 3, day))).not.toMatch(/Rashtriya|official calendar/);
+    for (const day of OFFICIAL.days as { page?: unknown; printed_as?: unknown }[]) {
+      expect(day.page).toBeTruthy();
+      expect(day.printed_as).toBeTruthy();
+    }
   });
 
   it('says of a year whether its festivals were compared with the official calendar', () => {
     expect(comparedWithTheOfficial(2026, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
-    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/only Holika Dahan/);
+    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
     expect(comparedWithTheOfficial(2027, 'America/New_York')).toBe('');
   });
 });

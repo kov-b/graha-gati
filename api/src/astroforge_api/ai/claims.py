@@ -669,6 +669,8 @@ _BORN: Final = (
     (re.compile(rf"\b[Yy]ou\s+were\s+born\s+with\s+(?:the\s+|your\s+|an?\s+)?({_G})\s+(?=in\b)"), r"At birth \1 is "),
     (re.compile(r"\b[Yy]ou\s+were\s+born\s+when\s+"), "At birth "),
     (re.compile(r"\bwhen\s+you\s+were\s+born\b"), "at birth"),
+    # "were" made a mere thought of it (ADR 0172)
+    (re.compile(r"\bsince\s+you\s+were\s+born\b"), "since birth"),
     # "Saturn, which governs steady discipline, sits in your 2nd house"
     (
         re.compile(
@@ -831,6 +833,30 @@ def plain(answer: str) -> str:
         text,
     )
     return _COUNT_FROM.sub(lambda m: f"the {_COUNTS.get(m[1].lower(), m[1])}th house", text)
+
+
+# ---------- two things that no single position says (ADR 0172) ----------
+#: "Jupiter has not changed sign since you were born", "Rahu has been in this sign since birth"
+_SINCE_BIRTH: Final = re.compile(
+    rf"\b(?P<said>(?:(?:(?:has|have)n['\u2019]t|(?:has|have)\s+(?:not|never))\s+(?:yet\s+)?(?:changed|switched|left|moved\s+(?:out\s+of|from))\s+(?:(?:its|that|this|the)\s+)?(?:signs?|{_S})"
+    rf"|(?:has|have)\s+(?:been|stayed|remained)\s+in\s+(?:(?:its|this|that|the)\s+)?(?:same\s+)?(?:sign|{_S}))"
+    r"\s+(?:at\s+all\s+)?(?:ever\s+)?since\s+(?:you\s+were\s+born|(?:your\s+|the\s+)?birth))\b",
+    re.IGNORECASE,
+)
+_NOT_MEANT: Final = re.compile(
+    r"\b(?:not|n['\u2019]t|never)\s+(?:mean|say|imply|true|so|that)\b|\bwrong\s+(?:that|to say)\b", re.IGNORECASE
+)
+_FROM_THE_MOON: Final = r"[- ](?:house[- ])?from[- ](?:the[- ]|your[- ])?(?:natal[- ]|birth[- ])?Moon\b"
+_THE_NTH: Final = r"(\d{1,2})(?:st|nd|rd|th)"
+#: "your 12th house, which is also the house of your 7th-from-Moon partnership picture"
+_BOTH_COUNTS: Final = re.compile(
+    rf"\b{_THE_NTH}\s+house(?:\s+from\s+(?:the|your)\s+(?:\w+\s+)?ascendant(?:\s*\(\w+\))?)?\s*,?\s*\(?which\s+is\s+(?:also\s+)?(?:the\s+|your\s+)?(?:house\s+of\s+(?:the\s+|your\s+)?)?{_THE_NTH}{_FROM_THE_MOON}",
+    re.IGNORECASE,
+)
+_MOON_IS_HOUSE: Final = re.compile(
+    rf"\b{_THE_NTH}{_FROM_THE_MOON}\s+is\s+(?:also\s+)?(?:the\s+|your\s+){_THE_NTH}\s+house\b(?!\s+from\s+(?:the|your)\s+(?:natal\s+)?Moon)",
+    re.IGNORECASE,
+)
 
 
 # ---------- who "it" is ----------
@@ -1253,6 +1279,8 @@ class _Checker:
         if text and not (_YOURS.search(said) or _AT_BIRTH.search(said)):
             sentence = sentence[: text.start()]
             whole = whole[: cut.start()] if (cut := _A_TEXT.search(whole)) else whole
+        self._since_birth(uncut)
+        self._counted_both_ways(uncut)
         if not self.a_rule:
             self._relations(whole, dates, uncut)
         if self.today and _TODAY.search(sentence):
@@ -1273,6 +1301,51 @@ class _Checker:
                 sentence = words.sub(graha, sentence)
         self.some_time = bool(not dates and _THEN.search(sentence)) or any(not d.known for d in dates)
         self._places(sentence, [] if self.some_time else dates)
+
+    def _since_birth(self, sentence: str) -> None:
+        """Wrong only where the chart proves it: when somebody was born is not known here."""
+        for m in _SINCE_BIRTH.finditer(sentence) if self.today else ():
+            before = sentence[: m.start()]
+            if _NOT_MEANT.search(before):
+                continue
+            named = list(dict.fromkeys(re.findall(rf"\b(?:{_G})\b", _FROM_MOON.sub(" ", before))))
+            self.report.checked += 1
+            self._add(
+                Wrong(named[-1] if named else "a planet", "relation", m["said"], "it has, as the other planets show"),
+                all(self._has_moved_on(g) for g in named or relations.NINE),
+            )
+
+    def _has_moved_on(self, graha: str) -> bool:
+        """Whether it has left its sign since birth. If it had not, birth would fall in the time since it came into the sign it is in
+        today, and the slow planets would have stood in their signs of birth at some time since then."""
+        assert self.today is not None and self.today.day is not None  # noqa: S101 - asked only with a day
+        today, birth = self.today.day, self._skies["birth"][0].signs
+        now = days.through(graha, "sign", (today, today + days.ONE_DAY), self.ayanamsa)
+        if birth[graha] not in {x.value for x in now}:
+            return True
+        back = 40
+        while (
+            len(held := days.through(graha, "sign", (today - back * days.ONE_DAY, today), self.ayanamsa)) < 2
+            and back < 1300
+        ):
+            back *= 2
+        came = held[-1].start.date()
+        return any(
+            birth[slow]
+            not in {x.value for x in days.through(slow, "sign", (came, today + days.ONE_DAY), self.ayanamsa)}
+            for slow in ("Saturn", "Jupiter", "Rahu")
+        )
+
+    def _counted_both_ways(self, sentence: str) -> None:
+        """One house counted from the ascendant and from the Moon."""
+        if self.asc is None:
+            return
+        said = [(int(m[1]), int(m[2])) for m in _BOTH_COUNTS.finditer(sentence)]
+        said += [(int(m[2]), int(m[1])) for m in _MOON_IS_HOUSE.finditer(sentence)]
+        for house, from_moon in said:
+            has = (self.moon - self.asc + from_moon - 1) % 12 + 1
+            self.report.checked += 1
+            self._add(Wrong(f"the {nth(from_moon)} from the Moon", "house", nth(house), nth(has)), house != has)
 
     def _relations(self, sentence: str, dates: list[When], uncut: str) -> None:
         """Aspects, empty houses, combust, debilitated (``relations``, ADR 0140)."""

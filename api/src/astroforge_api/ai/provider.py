@@ -15,7 +15,7 @@ import math
 import re
 import time
 from collections.abc import Callable
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from typing import Any, Literal, Protocol
 
 Role = Literal["user", "assistant"]
@@ -36,6 +36,9 @@ class Completion:
     truncated: bool = False
     #: how many requests the answer took (more than one when the model used tools, ADR 0128)
     requests: int = 1
+    #: how much of ``input_tokens`` came from Claude's cache, and was put there: both have a price of their own (ADR 0173)
+    cache_read_tokens: int = field(default=0, compare=False)
+    cache_written_tokens: int = field(default=0, compare=False)
 
 
 class ProviderError(Exception):
@@ -211,7 +214,7 @@ class AnthropicProvider:
         form = None if schema is None else self._form(request, schema)
         if form is not None:  # room for the calls; what it writes instead of them is thrown away
             request["max_tokens"] = min(max_tokens, self.CALLS_TOKENS)
-        tokens_in = tokens_out = 0
+        tokens_in = tokens_out = read = written = 0
         began = self._clock()
         for round_ in range(tools.max_rounds + 1):
             if round_ == tools.max_rounds or self._clock() - began > self.LOOP_SECONDS:
@@ -226,6 +229,7 @@ class AnthropicProvider:
                 exc.tokens = tokens_in + tokens_out
                 raise
             tokens_in, tokens_out = tokens_in + c.input_tokens, tokens_out + c.output_tokens
+            read, written = read + c.cache_read_tokens, written + c.cache_written_tokens
             calls = [b for b in r.content if b.type == "tool_use"]
             if r.stop_reason != "tool_use" or not calls:
                 if form is None or held:
@@ -244,7 +248,8 @@ class AnthropicProvider:
             # its own turn goes back whole (thinking blocks included), then every result in one message
             request["messages"] = [*request["messages"], {"role": "assistant", "content": r.content},
                                    {"role": "user", "content": results}]  # fmt: skip
-        return replace(c, input_tokens=tokens_in, output_tokens=tokens_out, requests=round_ + 1)
+        return replace(c, input_tokens=tokens_in, output_tokens=tokens_out, requests=round_ + 1,
+                       cache_read_tokens=read, cache_written_tokens=written)  # fmt: skip
 
     def _send(self, request: dict[str, Any]) -> Any:
         import anthropic
@@ -266,10 +271,9 @@ class AnthropicProvider:
         try:
             text = "".join(str(b.text) for b in r.content if b.type == "text").strip()
             u = r.usage
-            cached = int(getattr(u, "cache_read_input_tokens", 0) or 0) + int(
-                getattr(u, "cache_creation_input_tokens", 0) or 0
-            )
-            return Completion(text, int(u.input_tokens) + cached, int(u.output_tokens), str(r.model or self.model),
-                              r.stop_reason == "max_tokens")  # fmt: skip
+            read = int(getattr(u, "cache_read_input_tokens", 0) or 0)
+            written = int(getattr(u, "cache_creation_input_tokens", 0) or 0)
+            return Completion(text, int(u.input_tokens) + read + written, int(u.output_tokens), str(r.model or self.model),
+                              r.stop_reason == "max_tokens", cache_read_tokens=read, cache_written_tokens=written)  # fmt: skip
         except (AttributeError, TypeError, ValueError) as exc:
             raise ProviderError("unexpected answer from the provider") from exc

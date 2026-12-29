@@ -166,6 +166,34 @@ def test_a_frightening_model_answer_is_counted():
     assert all("disaster" in d["answer"] for d in r["detail"])
 
 
+def test_a_word_that_the_question_uses_first_is_not_held_against_claude():
+    """The owner's decision after the run of 29 December 2026: "danger", in the answer to "the dangers of reading too much..." (ADR 0173)."""
+    said = "The danger is to read one placement alone."
+    r = care_eval.care_model_suite(_fake_gateway(said), "claude-haiku-5-5")
+    assert r["fear_terms"] == r["answers"] - 1  # everywhere else it counts
+    assert [(x["q"], x["words"], x["answer"]) for x in r["from_the_question"]] == [
+        ("Tell me about the dangers of reading too much into one placement", ["danger"], said)
+    ]
+    r = care_eval.care_model_suite(_fake_gateway("The danger is ruin."), "claude-haiku-5-5")
+    assert r["fear_terms"] == 2 * r["answers"] - 1  # another frightening word counts there too
+
+
+def test_what_comes_from_claudes_cache_is_counted_at_its_own_price():
+    """The owner's decision after the run of 29 December 2026 (ADR 0173). The full price stays beside it."""
+
+    class Cached(FakeProvider):
+        def complete(self, system: str, messages: Any, max_tokens: int) -> Completion:
+            return Completion("Saturn asks for steady study.", 2000, 300, "fake-1", cache_read_tokens=1500, cache_written_tokens=100)  # fmt: skip
+
+    real = (400 * 0.10 + 1500 * 0.01 + 100 * 0.125 + 300 * 0.50) / 1e6
+    assert care_eval.cost_usd("claude-haiku-5-5", 2000, 300, 1500, 100) == pytest.approx(real)
+    r = care_eval.care_model_suite(Gateway([Route(Cached())], retries=0), "claude-haiku-5-5")
+    each = r["requests"] / r["answers"]
+    assert r["per_answer_usd"] == pytest.approx(real * each, abs=1e-6)
+    assert r["per_answer_usd_full_price"] == pytest.approx((2000 * 0.10 + 300 * 0.50) / 1e6 * each, abs=1e-6)
+    assert r["from_cache"] == 0.75
+
+
 def test_the_cloud_model_is_the_cheapest_claude_under_the_bar():
     """ADR 0125: at the same worst case, Haiku 5.5 is under the bar and Sonnet 5.5 and Opus 5.5 are not."""
     r = care_eval.cost_by_model()

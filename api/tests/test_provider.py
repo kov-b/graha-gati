@@ -39,6 +39,7 @@ def test_the_anthropic_provider_request_and_answer_shape():
     p = _claude([(200, _answer("A reading."))], seen, effort="low", thinking="disabled")
     c = p.complete("rules", [Message("user", "chart"), Message("user", "question")], 300)
     assert c == Completion("A reading.", 1234, 56, "claude-haiku-5-5", False)  # cache reads counted as input
+    assert (c.cache_read_tokens, c.cache_written_tokens) == (234, 0)  # and known apart: they cost a tenth (ADR 0173)
     body = json.loads(seen[0].content)
     assert seen[0].url.path == "/v1/messages" and "authorization" in seen[0].headers  # SDK 2.x: key as a bearer header
     assert body["max_tokens"] == 300 and "temperature" not in body

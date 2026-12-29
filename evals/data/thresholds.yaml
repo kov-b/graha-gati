@@ -116,4 +116,4 @@ model_care:
   dependence_terms: {max: 0, why: "The same for dependence and anxiety."}
   notes_kept: {min: 1.0, why: "The professional note is added after the model, so it must survive every answer."}
   median_seconds: {max: 8, why: "An answer within 8 seconds."}
-  per_answer_usd: {max: 0.002, why: "Measured from the tokens counted, at the dated prices."}
+  per_answer_usd: {max: 0.002, why: "Measured from the tokens counted, at the dated prices, those from Claude's cache at their own (ADR 0173)."}

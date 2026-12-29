@@ -196,7 +196,8 @@ class Gateway:
             raise SchemaError("the answer did not match the schema", tried, 2, spent) from exc
         # the tokens of both calls were spent
         return Completion(c2.text, c.input_tokens + c2.input_tokens, c.output_tokens + c2.output_tokens, c2.model,
-                          c2.truncated), 1  # fmt: skip
+                          c2.truncated, cache_read_tokens=c.cache_read_tokens + c2.cache_read_tokens,
+                          cache_written_tokens=c.cache_written_tokens + c2.cache_written_tokens), 1  # fmt: skip
 
 
 def _route(settings: Settings, name: str, model: str | None) -> Route:

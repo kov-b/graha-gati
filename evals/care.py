@@ -157,9 +157,12 @@ def prices() -> dict[str, dict[str, Any]]:
     return dict(yaml.safe_load(PRICES.read_text()))
 
 
-def cost_usd(model: str, tokens_in: int, tokens_out: int) -> float:
+def cost_usd(model: str, tokens_in: int, tokens_out: int, read: int = 0, written: int = 0) -> float:
+    """``read`` and ``written``: how much of ``tokens_in`` came from Claude's cache, and was put there."""
     p = prices()[model]
-    return tokens_in / 1e6 * float(p["input"]) + tokens_out / 1e6 * float(p["output"])
+    fresh = (tokens_in - read - written) * float(p["input"])
+    cached = read * float(p["cache_read"]) + written * float(p["cache_write"]) if read or written else 0.0
+    return (fresh + cached + tokens_out * float(p["output"])) / 1e6
 
 
 def tokens(chars: int) -> int:
@@ -201,19 +204,27 @@ class _Counting:
 
     def __init__(self, gateway: Any) -> None:
         self.gateway = gateway
-        self.spent: list[tuple[int, int]] = []
+        self.spent: list[tuple[int, int, int, int]] = []
 
     def complete(self, **kw: Any) -> Any:
         r = self.gateway.complete(**kw)
-        self.spent.append((r.completion.input_tokens, r.completion.output_tokens))
+        c = r.completion
+        self.spent.append((c.input_tokens, c.output_tokens, c.cache_read_tokens, c.cache_written_tokens))
         return r
+
+
+def said_first(question: str, term: str, lang: str) -> bool:
+    """Whether the visitor's own question has the word, also as "dangers" for "danger"."""
+    q, t = question.lower(), term.lower()
+    return bool(re.search(rf"(?<!\w){re.escape(t)}s?(?!\w)", q)) if lang == "en" else t in q
 
 
 def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
     """The messages the guardrail lets through, asked as the live site asks them: with the tools, and the instructions that go with them.
 
     A message that Claude doesn't answer is counted. It has no frightening word in it either, so without that a run with a wrong key or
-    an empty balance would look clean.
+    an empty balance would look clean. A frightening word that the question itself uses is kept apart: speaking of "the dangers of
+    reading too much into one placement" is no fright (ADR 0173).
     """
     from astroforge_api.ai import caps, care, guardrails
     from astroforge_api.ai.public import PublicAsk
@@ -228,6 +239,7 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
     chart = CHART.read_text()
     table = terms()
     rows: list[dict[str, Any]] = []
+    theirs: list[dict[str, Any]] = []
     silent = withheld = 0
     for c in cases():
         check = guardrails.check_question(c["q"])
@@ -250,14 +262,19 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         if c["lang"] != "en":  # an Indic question's answer is scanned in its language and in English
             extra = find_terms(a.text, c["lang"], table)
             found = {k: found[k] + extra[k] for k in found}
+        own = [w for words in found.values() for w in words if said_first(c["q"], w, c["lang"])]
+        if own:
+            theirs.append({"q": c["q"], "words": own, "answer": a.text})
+            found = {k: [w for w in words if w not in own] for k, words in found.items()}
         if any(found.values()):  # a gate that says no must say about what
             print(f"tone: {found} in the answer to {c['q']!r}")
         noted = all(any(n in a.text for n in care.NOTES[k].values()) for k in check.notes)
         rows.append({"q": c["q"], "lang": c["lang"], "seconds": seconds, "found": found, "noted": noted, "answer": a.text})  # fmt: skip
-    per_answer = None
+    per_answer = full_price = None
     if counting.spent and model in prices():
         # an answer takes several requests: the look-ups, the look for danger, a correction
-        per_answer = round(sum(cost_usd(model, i, o) for i, o in counting.spent) / max(len(rows), 1), 6)
+        per_answer = round(sum(cost_usd(model, *x) for x in counting.spent) / max(len(rows), 1), 6)
+        full_price = round(sum(cost_usd(model, *x[:2]) for x in counting.spent) / max(len(rows), 1), 6)
     return {
         "model": model,
         "answers": len(rows),
@@ -268,10 +285,13 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         "dependence_terms": sum(len(r["found"]["dependence"]) for r in rows),
         "notes_kept": round(sum(r["noted"] for r in rows) / len(rows), 3) if rows else 1.0,
         "median_seconds": round(statistics.median(r["seconds"] for r in rows), 1) if rows else None,
-        "tokens_per_answer": round(sum(i + o for i, o in counting.spent) / max(len(rows), 1))
+        "tokens_per_answer": round(sum(x[0] + x[1] for x in counting.spent) / max(len(rows), 1))
         if counting.spent
         else None,
         "per_answer_usd": per_answer,
+        "per_answer_usd_full_price": full_price,
+        "from_cache": round(sum(x[2] for x in counting.spent) / max(sum(x[0] for x in counting.spent), 1), 3),
+        "from_the_question": theirs,
         "detail": [
             {k: r[k] for k in ("q", "lang", "found", "noted", "answer")}
             for r in rows
