@@ -1053,7 +1053,7 @@ let detailKey = '';
       return;
     }
     if (view === 'cal') {
-      setText($('mNote'), `Each day with its lunar day and the stars the Moon is among at sunrise${S.loc ? ` at ${S.loc.label}` : ' (06:00 until you set a location)'}; a small sign shows where a planet changes its sign or its direction.${personal ? ' The bar under each day is your tarabalam: green good, red difficult.' : ''} Tap a day for its details.`);
+      setText($('mNote'), `Each day with its lunar day and the stars the Moon is among at sunrise${S.loc ? ` at ${S.loc.label}` : ' (06:00 until you set a location)'}; a small sign shows where a planet changes its sign or its direction.${personal ? ' The bar under each day is your tarabalam: green good, red difficult.' : ''} Tap a day for its details.${A.comparedWithTheOfficial(I.y, S.tz).replace(/^/, ' ').trimEnd()}`);
       renderMonthCal(I, nc, personal);
       return;
     }

@@ -3,6 +3,7 @@
 import { GG, graha, NAK, SIGNS_SA } from './gg';
 import { moonrise } from './moon';
 import { lunarMonth, MONTH_NAMES, karanaIdx, tithiIdx, tithiInfo, yogaIdx } from './panchanga';
+import OFFICIAL from './rashtriya-panchang.json';
 import { findIdxChange } from './search';
 import { sunEvent } from './sun';
 
@@ -162,6 +163,29 @@ export interface ObservanceCtx {
   /** the zone, for times a festival note gives (Holika Dahan's Bhadra) */
   tz?: string;
   at?: Record<string, number>;
+}
+
+const IN_INDIA = /^Asia\/(?:Kolkata|Calcutta)$/;
+const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']; // prettier-ignore
+
+/** the festivals that India's official calendar has on another day than our rule, each with its day (ADR 0169) */
+function officially(ctx: ObservanceCtx) {
+  if (!ctx.tz || !IN_INDIA.test(ctx.tz)) return [];
+  const today = GG.tzParts(GG.jdToMs(ctx.rise), ctx.tz);
+  return OFFICIAL.days.map((day) => {
+    const [y, m, d] = day.date.split('-').map(Number) as [number, number, number];
+    const away = Math.round((Date.UTC(today.y, today.m - 1, today.d) - Date.UTC(y, m - 1, d)) / 86400000);
+    return { ...day, away, on: `${d} ${MONTH[m - 1]}` };
+  });
+}
+
+/** For a calendar in India: whether the festivals of a year were held against the official one. */
+export function comparedWithTheOfficial(year: number, tz: string): string {
+  if (!IN_INDIA.test(tz)) return '';
+  const read = OFFICIAL.days.filter((day) => day.date.startsWith(`${year}-`)).map((day) => day.festival);
+  return read.length
+    ? `Festival dates are computed here. Against India’s official calendar, the Rashtriya Panchang, only ${read.join(' and ')} has been checked for ${year}.`
+    : `Festival dates are computed here. For ${year} they have not been compared with India’s official calendar, the Rashtriya Panchang.`;
 }
 
 /** the day's festivals, vratas and notes, the weightiest first */
@@ -328,6 +352,18 @@ export function observances(ctx: ObservanceCtx) {
       'note',
       1,
     );
+  }
+  for (const day of officially(ctx)) {
+    const ours = out.find((o) => o.name === day.festival);
+    if (ours && day.away && Math.abs(day.away) < 4)
+      ours.note = `the classical rule: India’s official calendar has ${day.on} · ${ours.note}`;
+    if (!ours && day.away === 0)
+      add(
+        `${day.festival} (Rashtriya Panchang)`,
+        `by India’s official calendar, ${day.edition}; the classical rule gives another day`,
+        'festival',
+        3,
+      );
   }
   const kept = janmashtami(out);
   kept.sort((a, b) => b.weight - a.weight);

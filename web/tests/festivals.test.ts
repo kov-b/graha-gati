@@ -7,7 +7,7 @@ import { init } from '../src/engine/ephemeris';
 import { initTzHist } from '../src/engine/timezones';
 import { SkyGL } from '../src/ui/sky-gl';
 import { moonDistanceKm, moonLatitude, moonrise } from '../src/astro/moon';
-import { dayContext, observances } from '../src/astro/observances';
+import { comparedWithTheOfficial, dayContext, observances } from '../src/astro/observances';
 
 const data = (name: string) => JSON.parse(readFileSync(`../engine/src/astrology_core/data/${name}.json`, 'utf8')).data;
 beforeAll(() => {
@@ -127,5 +127,22 @@ describe('festival rules of our own', () => {
       expect(moonLatitude(jd)).toBeCloseTo(SkyGL.eclLat('Moon', jd), 9);
       expect(moonDistanceKm(jd)).toBeCloseTo(SkyGL.moonDistKm(jd), 6);
     }
+  });
+
+  it('Holika Dahan 2027 in India: on both days, each with who has it there (ADR 0169)', () => {
+    const OFFICIAL = 'Holika Dahan (Rashtriya Panchang)';
+    onlyOn(OFFICIAL, 2027, 3, 22);
+    expect(namesOn(2027, 3, 22)[OFFICIAL]).toContain('Saka 1948');
+    expect(namesOn(2027, 3, 21)['Holika Dahan']).toMatch(/^the classical rule: .*22 March/);
+    // elsewhere India's official calendar decides nothing, and in other years nobody has read it for us
+    const abroad = namesOn(2027, 3, 22, ['America/New_York', 40.71, -74.01]);
+    expect(Object.keys(abroad)).not.toContain(OFFICIAL);
+    for (const day of [2, 3, 4]) expect(Object.keys(namesOn(2026, 3, day))).not.toContain(OFFICIAL);
+  });
+
+  it('says of a year whether its festivals were compared with the official calendar', () => {
+    expect(comparedWithTheOfficial(2026, 'Asia/Kolkata')).toMatch(/not been compared .*Rashtriya Panchang/);
+    expect(comparedWithTheOfficial(2027, 'Asia/Kolkata')).toMatch(/only Holika Dahan/);
+    expect(comparedWithTheOfficial(2027, 'America/New_York')).toBe('');
   });
 });

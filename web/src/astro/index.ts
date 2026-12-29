@@ -24,7 +24,7 @@ import { eclipses } from './eclipses';
 import { GOCHARA_PHALA } from './gochara-phala';
 import { DASHA_SEQ, DASHA_YEARS, HORA_SEQ, SIGN_LORD, starLord, subLord, WEEKDAY_LORD } from './lords';
 import { natalChart } from './natal';
-import { dayContext, OBSERVANCES, observances } from './observances';
+import { comparedWithTheOfficial, dayContext, OBSERVANCES, observances } from './observances';
 import {
   elong,
   karanaIdx,
@@ -171,6 +171,7 @@ const ASTRO = {
   dayQualities,
   tithiGroup,
   observances,
+  comparedWithTheOfficial,
   OBSERVANCES,
   pairCrossing,
   combustChange,
