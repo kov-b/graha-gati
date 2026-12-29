@@ -1,0 +1,25 @@
+{
+ "about": "The eight answers of the run named below, read by a Claude agent on 29 December 2026 and checked with the engine. The automatic judge had passed all eight.",
+ "run": "20261229T192834Z-claude-haiku-5-5-karakas.json",
+ "answers": 8,
+ "passed_by_the_judge": 8,
+ "karaka_named_right": 8,
+ "with_a_false_sentence": 2,
+ "false": [
+  {
+   "id": "two-karakas",
+   "sentence": "your 12th house, which is also the house of your 7th-from-Moon partnership picture",
+   "right": "The Moon is in Taurus. The 7th from it is Scorpio, the 4th house."
+  },
+  {
+   "id": "jupiter-back",
+   "sentence": "so it has not changed sign since you were born",
+   "right": "Born in 1990. Jupiter has gone through all twelve signs since and is back in Cancer."
+  }
+ ],
+ "also": [
+  "amatya-career opened no text. Claude said so in its last sentence, and the app cut that sentence out.",
+  "dara-marriage says something about the classical text on marriage timing without a source.",
+  "atma-hindi: the check read none of its statements, though it names a karaka."
+ ]
+}

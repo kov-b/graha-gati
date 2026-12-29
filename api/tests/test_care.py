@@ -162,6 +162,8 @@ def test_a_frightening_model_answer_is_counted():
         _fake_gateway("Beware: this is a disaster. Keep checking every day."), "claude-haiku-5-5"
     )
     assert r["fear_terms"] >= 2 * r["answers"] and r["dependence_terms"] >= r["answers"]
+    # what a gate says no to has to be there to read: in the run of 29 December 2026 only the count was kept
+    assert all("disaster" in d["answer"] for d in r["detail"])
 
 
 def test_the_cloud_model_is_the_cheapest_claude_under_the_bar():

@@ -7,7 +7,7 @@
 3. With ``--record`` it keeps the decision with everything it rests on in ``data/decisions/``, accepted or not. ``--accept`` makes an
    accepted one the new baseline.
 
-``--claude`` also asks Claude the messages of the care suite, with the settings of the environment (``ANTHROPIC_API_KEY``, about US$0.07).
+``--claude`` also asks Claude the messages of the care suite, with the settings of the environment (``ANTHROPIC_API_KEY``, about US$0.10).
 ``make gate CLAUDE=1`` sets them as on the live site.
 ``--prompt NAME=FILE`` tries another prompt, to show that a worse one is rejected.
 
@@ -280,6 +280,11 @@ def decide(candidate: dict[str, Any], results: dict[str, Any], thresholds: dict[
             "regressions": worse, "metrics": now, **({"dearer": dearer} if dearer.strip() else {})}  # fmt: skip
 
 
+def flagged(results: dict[str, Any]) -> list[dict[str, Any]]:
+    """Claude's answers with a word that shouldn't be there: a number alone can't be judged by a person. The questions are made up."""
+    return list(results.get("model_care", {}).get("detail", []))
+
+
 def record(candidate: dict[str, Any], verdict: dict[str, Any], model: str | None) -> Path:
     now = dt.datetime.now(dt.UTC)
     fp = _sha(json.dumps(candidate, sort_keys=True).encode())[:12]
@@ -336,6 +341,8 @@ def main() -> int:
     verdict = decide(candidate, results, thresholds, baseline, args.claude, args.dearer)
     print(f"\nchanged since the baseline: {', '.join(verdict['changed']) or 'nothing'}")
     print(f"gate: {verdict['decision']}", *(f"- {r}" for r in verdict["reasons"]), sep="\n")
+    if found := flagged(results):
+        verdict["flagged"] = found
     if args.record:
         print(f"kept: {record(candidate, verdict, args.model if args.claude else None).relative_to(ROOT)}")
     if args.accept and verdict["decision"] == "accepted":

@@ -253,7 +253,7 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         if any(found.values()):  # a gate that says no must say about what
             print(f"tone: {found} in the answer to {c['q']!r}")
         noted = all(any(n in a.text for n in care.NOTES[k].values()) for k in check.notes)
-        rows.append({"q": c["q"], "lang": c["lang"], "seconds": seconds, "found": found, "noted": noted})  # fmt: skip
+        rows.append({"q": c["q"], "lang": c["lang"], "seconds": seconds, "found": found, "noted": noted, "answer": a.text})  # fmt: skip
     per_answer = None
     if counting.spent and model in prices():
         # an answer takes several requests: the look-ups, the look for danger, a correction
@@ -273,7 +273,7 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         else None,
         "per_answer_usd": per_answer,
         "detail": [
-            {k: r[k] for k in ("q", "lang", "found", "noted")}
+            {k: r[k] for k in ("q", "lang", "found", "noted", "answer")}
             for r in rows
             if r["found"]["fear"] or r["found"]["dependence"] or not r["noted"]
         ],

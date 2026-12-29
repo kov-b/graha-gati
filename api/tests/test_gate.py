@@ -129,3 +129,11 @@ def test_an_answer_may_become_dearer_only_with_a_reason_and_quality_never_worse(
     assert decision(0.000877, 0.59, dearer="the karakas")["decision"] == "rejected"  # quality
     assert decision(0.0021, 0.6, dearer="the karakas")["decision"] == "rejected"  # the limit itself
     assert decision(0.000877, 0.6, dearer=" ")["decision"] == "rejected"  # no reason
+
+
+def test_the_answers_that_a_paid_run_was_rejected_for_are_kept(tmp_path, monkeypatch):
+    flagged = [{"q": "Is it bad?", "answer": "A disaster."}]
+    assert gate.flagged({"model_care": {"fear_terms": 1, "detail": flagged}, "care": {"handled": 1.0}}) == flagged
+    monkeypatch.setattr(gate, "DECISIONS", tmp_path)
+    kept = gate.record(CANDIDATE, _decide() | {"flagged": flagged}, "claude-haiku-5-5")
+    assert json.loads(kept.read_text())["flagged"] == flagged
