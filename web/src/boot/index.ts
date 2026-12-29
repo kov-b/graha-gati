@@ -1,7 +1,15 @@
-// The page's first script. Whoever asks for the journey through the sky (/?sky=1) gets it first, and the page stays dark (the lp-boot class) until
-// it is up. It stood over the first view for everybody, and no check of ours saw it, because it hid from automated browsers (ADR 0153).
+// The page's first script. Whoever gets the journey through the sky first sees its name on a dark page (the lp-boot class) until it is up, and
+// not the page beneath it for a moment.
+import { SEEN, startsWithTheSky } from './start';
+
+const page = document.documentElement;
 try {
-  if (new URLSearchParams(location.search).has('sky')) document.documentElement.classList.add('lp-boot');
+  if (startsWithTheSky(location, sessionStorage, matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    page.classList.add('lp-boot');
+    // a slow line, or a script that fails: then the question, and no dark page for ever
+    setTimeout(() => page.classList.remove('lp-boot'), 9000);
+  }
+  sessionStorage.setItem(SEEN, '1');
 } catch {
-  // location cannot be read (a sandboxed frame): the page opens as usual
+  // the address or the tab's memory cannot be read (a sandboxed frame): the page opens as usual
 }

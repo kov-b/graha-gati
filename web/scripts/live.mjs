@@ -18,7 +18,7 @@ const browser = await chromium.launch({
   ...(process.env.GG_CHROME && { executablePath: process.env.GG_CHROME }),
 });
 const ctx = await browser.newContext({ viewport: { width: 1280, height: 860 } });
-// the page as a person gets it: a film once stood over the first view, and hid from automated browsers (ADR 0153)
+// the page as a person gets it: the journey through the sky first, which once hid from automated browsers (ADR 0153, 0164)
 await ctx.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
 const page = await ctx.newPage();
 const urls = [];
@@ -35,13 +35,19 @@ const front = await page.goto(`${SITE}/`);
 await page.locator('.top-actions .demo-link').waitFor({ timeout: 30000 });
 check((await page.title()).includes('Graha Gati'), 'the first page is there');
 check(front.headers()['x-robots-tag'] === 'noindex', 'it is not for search engines');
-const first = page.locator('.fv-ask');
+await page.getByRole('button', { name: 'Skip to the question' }).click({ timeout: 30000 });
+await page.locator('.lp.lp-end').waitFor({ timeout: 30000 });
+const first = page.locator('#launch .fv-ask');
+check(
+  (await page.locator('#launch .lp-true').count()) === 3,
+  'the engine confirms the three places in the answer that is shown there',
+);
 const seen = await first.evaluate((button) => {
   const at = button.getBoundingClientRect();
   return button.contains(document.elementFromPoint(at.x + at.width / 2, at.y + at.height / 2));
 });
 check(seen, 'nothing stands over the first question');
-await page.getByRole('link', { name: 'Ask Claude', exact: true }).click();
+await first.click();
 await page.locator('#kAskIn').waitFor({ timeout: 30000 });
 check(
   await page.locator('#kAsk').getByText('You are asking an AI, not a person.').isVisible(),

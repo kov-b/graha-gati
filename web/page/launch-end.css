@@ -1,0 +1,355 @@
+/* The end of the journey through the sky (ADR 0164): the question to Claude, a real answer held against the chart, and two doors. */
+.lp-choose {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(76px, 10vh, 110px) clamp(20px, 5vw, 72px) 28px;
+}
+.lp-choose h2 {
+  margin: 0;
+  font:
+    500 clamp(40px, 5vw, 78px) / 1 'Cormorant Garamond',
+    Georgia,
+    serif;
+  letter-spacing: -0.01em;
+  color: #fbf4e4;
+  text-wrap: balance;
+}
+.lp :is(.lp-chip, .lp-skip, .lp-on, .ld, .lp-cue, .lp-rail button, .lp-sheet button):focus-visible {
+  outline: 2px solid var(--lp-gold);
+  outline-offset: 3px;
+}
+
+/* the question, and what came back */
+.lp-ask {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  align-content: center;
+  gap: 22px clamp(32px, 5vw, 88px);
+  padding-inline: max(clamp(20px, 5vw, 72px), 50vw - 610px);
+}
+.lp-ask::before,
+.lp-doors::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(rgba(3, 4, 16, 0), rgba(3, 4, 16, 0.78) 24%);
+}
+.lp-doors::before {
+  background: rgba(3, 4, 16, 0.78);
+}
+.lp-say {
+  display: grid;
+  gap: clamp(18px, 3vh, 30px);
+}
+.lp-say .lp-fv {
+  position: static;
+  width: auto;
+  transform: none;
+  opacity: 1;
+  padding: 0;
+  gap: clamp(12px, 2vh, 18px);
+}
+.lp-say .lp-fv::before {
+  content: none;
+}
+.lp-answer blockquote {
+  margin: 0;
+  font:
+    500 clamp(19px, 1.62vw, 24px) / 1.5 'Cormorant Garamond',
+    Georgia,
+    serif;
+  font-variant-numeric: lining-nums;
+  color: #f5efe3;
+  text-wrap: pretty;
+}
+.lp-answer p {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--lp-mist);
+}
+/* a place that the engine confirms: the line is drawn under it, then the tick */
+.lp-true {
+  background: linear-gradient(var(--lp-gold), var(--lp-gold)) 0 100% / 0 1.5px no-repeat;
+  transition: background-size 0.6s cubic-bezier(0.3, 0.7, 0.2, 1) calc(var(--n) * 0.95s - 0.5s);
+}
+.lp-tick {
+  white-space: nowrap;
+}
+.lp-tick::after {
+  content: '';
+  display: inline-block;
+  width: 0.72em;
+  height: 0.4em;
+  margin: 0 0.12em 0.16em 0.26em;
+  border: solid var(--lp-dim);
+  border-width: 0 0 2px 2px;
+  opacity: 0.45;
+  transform: rotate(-45deg) scale(0.8);
+  transition:
+    transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1),
+    border-color 0.2s,
+    opacity 0.2s;
+  transition-delay: calc(var(--n) * 0.95s);
+}
+.lp-checked .lp-true {
+  background-size: 100% 1.5px;
+}
+.lp-checked .lp-tick::after {
+  border-color: #7fe0b0;
+  opacity: 1;
+  transform: rotate(-45deg) scale(1);
+}
+
+/* the chart as a wheel of twelve parts of a life */
+.lp-wheel {
+  margin: 0;
+  justify-self: center;
+  width: min(100%, 66vh, 540px);
+}
+.lw {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.lw-ground {
+  fill: rgba(8, 10, 34, 0.86);
+}
+.lw-part path {
+  fill: rgba(237, 203, 134, 0.05);
+  stroke: rgba(237, 203, 134, 0.36);
+  stroke-width: 1;
+}
+.lw text {
+  text-anchor: middle;
+  font:
+    500 15px 'Inter',
+    var(--f-ui);
+  fill: #c9cee6;
+}
+.lw .lw-sign {
+  font:
+    italic 500 17px 'Cormorant Garamond',
+    Georgia,
+    serif;
+  fill: #2a1c08;
+  opacity: 0;
+}
+.lw-dot circle {
+  fill: var(--c);
+  opacity: 0.55;
+}
+.lw-dot text {
+  opacity: 0.8;
+}
+.lw-part path,
+.lw-name,
+.lw-sign,
+.lw-dot circle,
+.lw-dot text {
+  transition:
+    fill 0.6s ease,
+    opacity 0.6s ease,
+    r 0.5s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.lp-checked .lw-part[data-h='10'] path {
+  fill: #edcb86;
+  transition-delay: 0.45s;
+}
+.lp-checked .lw-part[data-h='10'] .lw-name {
+  fill: #1b1430;
+  font-weight: 600;
+  transition-delay: 0.45s;
+}
+.lp-checked .lw-sign {
+  opacity: 1;
+  transition-delay: 1.4s;
+}
+.lp-checked .lw-part[data-h='12'] path {
+  fill: rgba(237, 203, 134, 0.42);
+  transition-delay: 2.35s;
+}
+.lp-checked .lw-part[data-h='12'] .lw-name {
+  fill: #fff8e6;
+  transition-delay: 2.35s;
+}
+.lp-checked .lw-named circle {
+  opacity: 1;
+  r: 11px;
+}
+.lp-checked .lw-named text {
+  opacity: 1;
+  fill: #fff8e6;
+}
+.lp-checked .lw-dot[data-g='Moon'] > * {
+  transition-delay: 0.45s;
+}
+.lp-checked .lw-dot[data-g='Venus'] > * {
+  transition-delay: 2.35s;
+}
+.lp-wheel figcaption {
+  max-width: 44ch;
+  margin: 14px auto 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--lp-mist);
+  text-wrap: balance;
+}
+.lp-on {
+  grid-column: 1 / -1;
+  justify-self: center;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--lp-ivory);
+  font:
+    500 14.5px/1.3 'Inter',
+    var(--f-ui);
+  cursor: pointer;
+}
+.lp-on i {
+  width: 11px;
+  height: 11px;
+  border: solid var(--lp-gold);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+
+/* two doors into the app */
+.lp-doors {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(18px, 3vh, 32px);
+}
+.lp-doors h2 {
+  font-size: clamp(34px, 3.8vw, 58px);
+  text-align: center;
+}
+.lp-gates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 4vw, 64px);
+  width: min(880px, 100%, 112vh);
+}
+.ld {
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.ld svg {
+  display: block;
+  width: 100%;
+}
+.ld-frame {
+  fill: none;
+  stroke: var(--lp-gold);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  opacity: 0.75;
+  transition: opacity 0.3s ease;
+}
+.ld-wall {
+  fill: #10123a;
+  fill-rule: evenodd;
+}
+.ld-flower {
+  fill: rgba(237, 203, 134, 0.6);
+}
+.ld-frame.ld-arch {
+  stroke-width: 3;
+}
+.ld-view {
+  transform-origin: 200px 250px;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ld-road,
+.ld-chart path {
+  fill: none;
+  stroke: rgba(243, 208, 138, 0.5);
+  stroke-width: 1.5;
+}
+.ld-chart path {
+  stroke: #edcb86;
+  stroke-width: 2;
+}
+.ld-land {
+  fill: #05071a;
+}
+.ld-words {
+  position: absolute;
+  inset: auto 14% 6%;
+  display: grid;
+  gap: 8px;
+  text-align: center;
+}
+.ld-words b {
+  font:
+    500 clamp(27px, 2.9vw, 42px) / 1.04 'Cormorant Garamond',
+    Georgia,
+    serif;
+  color: #fbf4e4;
+}
+.ld-words small {
+  font:
+    400 14.5px/1.45 'Inter',
+    var(--f-ui);
+  color: #cdd2e8;
+  text-wrap: balance;
+}
+.ld:is(:hover, :focus-visible) .ld-frame {
+  opacity: 1;
+}
+.ld:is(:hover, :focus-visible) .ld-view {
+  transform: scale(1.07);
+}
+.lp-doors .lp-set {
+  width: min(880px, 100%);
+}
+
+@media (max-width: 900px), (max-aspect-ratio: 1/1) {
+  .lp-ask {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 84px;
+  }
+  .lp-wheel {
+    width: min(100%, 430px);
+  }
+  .lw text {
+    font-size: 18.5px;
+  }
+  .lw .lw-sign {
+    font-size: 21px;
+  }
+  .lp-gates {
+    width: min(560px, 100%);
+    gap: 14px;
+  }
+}
+@media (max-width: 560px) {
+  .lp-gates {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(330px, 100%);
+    gap: 26px;
+  }
+  .ld-words b {
+    font-size: 34px;
+  }
+}
+body.rm :is(.lp-true, .lp-tick::after, .lw *, .ld *) {
+  transition: none;
+}

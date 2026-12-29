@@ -5,6 +5,7 @@ import { A, GG, MON, PN, S, T, ambChoices, applyLevel, attachCitySearch, buildCe
 import { KI } from './kundali-intro.js';
 import { setMode } from './kundali.js';
 import { invalidate } from './ledger.js';
+import { answerHTML, doorsHTML, wheelSVG } from '../launch-end.ts';
 import { OP } from './opening.js';
 
 // set in init(), which main.js calls in this order
@@ -461,13 +462,13 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           const nc = natalChart(); if (!nc) throw new Error('no chart');
           const asc = n.tu ? null : A.vargaSign(nc.pts.Lagna.lon, 1), centre = { title: esc(n.label || 'Your chart'), sub: `${n.d} ${MON[n.m - 1]} ${n.y}`, small: esc(String(n.place || '').split(',')[0]), northLabel: asc == null ? 'Signs' : `${T('lagna')} · ${sign3(asc)}` };
           box.innerHTML = drawChart(S.chartStyle, buildCells(natalPoints(nc, null, false), 1), asc, 1, centre);
-          cap.textContent = `This is the sky at ${n.label ? n.label + '’s' : 'your'} birth, ${n.d} ${MON[n.m - 1]} ${n.y}${n.tu ? '' : `, ${String(n.h).padStart(2, '0')}:${String(n.mi).padStart(2, '0')}`}${n.place ? `, ${String(n.place).split(',')[0]}` : ''}. The Kundali reads everything from this one picture.`;
+          cap.textContent = `This is the sky at ${n.label ? n.label + '’s' : 'your'} birth, ${n.d} ${MON[n.m - 1]} ${n.y}${n.tu ? '' : `, ${String(n.h).padStart(2, '0')}:${String(n.mi).padStart(2, '0')}`}${n.place ? `, ${String(n.place).split(',')[0]}` : ''}. Everything about a birth chart is read from this one picture.`;
         } else {
           const pts = IDS.map((id) => ({ id, lon: lonOf(id, JD0), retro: retroOf(id, JD0), tr: false })), asc = S.loc ? Math.floor(A.ascendant(JD0, S.loc.lat, S.loc.lon) / 30) : null;
           if (asc != null) pts.unshift({ id: 'Lagna', lon: A.ascendant(JD0, S.loc.lat, S.loc.lon), retro: false, tr: false });
           const pt = GG.tzParts(GG.jdToMs(JD0), S.tz), centre = { title: 'Now', sub: `${pt.d} ${MON[pt.m - 1]} ${pt.y}`, small: S.loc ? esc(String(S.loc.label).split(',')[0]) : '', northLabel: asc == null ? 'Signs' : `${T('lagna')} · ${sign3(asc)}` };
           box.innerHTML = drawChart(S.chartStyle, buildCells(pts, 1), S.chartStyle === 'north' ? (asc == null ? 0 : asc) : asc, 1, centre);
-          cap.textContent = 'This is the sky right now as a rāśi chart. Add your birth details and it becomes your Kundali.';
+          cap.textContent = 'This is the sky right now, drawn as a chart. Each box is one of the twelve signs, and the letters are the planets in it. Take the moment of a birth instead, and it is a birth chart.';
         }
       } catch (e) { box.innerHTML = ''; }
     }
@@ -542,12 +543,12 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     }
     // where each part of the story sits on the scroll (in screens): [from, to]
     const CAPS = [
-      { k: 'sun', a: 0.95, b: 1.8, h: 'Every day begins with a graha.', p: 'The Sun is the first of the nine. Every sunrise is a graha crossing your horizon, and every other graha rises and sets the same way.' },
-      { k: 'road', a: 2.32, b: 2.92, h: 'One road through the stars.', p: 'Seen from the Earth, all nine grahas travel the same narrow band of sky, divided into 12 rāśis and 27 nakshatras. Each one is shown where it stands today.' },
-      { k: 'time', a: 3.32, b: 3.95, h: 'Scroll, and time runs.', p: 'The Moon goes round the zodiac in about 27 days; Saturn takes about 29½ years. When the Earth and a planet pass each other, the planet seems to turn back for a while: vakri, retrograde. These are their paths over the next two years, from the ephemeris, with the distances drawn to fit.' },
+      { k: 'sun', a: 0.95, b: 1.8, h: 'Every day begins with the Sun.', p: 'Indian astrology watches nine lights and points in the sky, and the Sun comes first. They are called graha, and gati is the way they move. That is our name.' },
+      { k: 'road', a: 2.32, b: 2.92, h: 'One road through the stars.', p: 'Seen from the Earth, all nine travel the same narrow band of sky. It is divided into twelve signs, from Aries to Pisces. Here you see where each of them stands today.' },
+      { k: 'time', a: 3.32, b: 3.95, h: 'Scroll, and time runs.', p: 'The Moon goes round in about 27 days, Saturn takes about 29½ years. When the Earth and a planet pass each other, the planet seems to turn back for a while and draws a loop. These are the real paths of the next two years, with the distances drawn to fit.' },
       { k: 'chart', a: 4.45, b: 4.95, h: 'Hold one moment still, and the sky becomes a chart.', p: '' },
     ];
-    const RAIL = [['I', 'Sunrise', 1.4], ['II', 'One road', 2.65], ['III', 'Motion', 3.6], ['IV', 'The chart', 4.7], ['V', 'Begin', 6]];
+    const RAIL = [['I', 'Sunrise', 1.4], ['II', 'One road', 2.65], ['III', 'Motion', 3.6], ['IV', 'The chart', 4.7], ['V', 'Ask', 6]];
     function build() {
       if (el) return;
       el = document.createElement('div'); el.className = 'lp'; el.id = 'launch'; el.hidden = true; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Graha Gati'); el.tabIndex = -1;
@@ -557,7 +558,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           ${CAPS.map((c) => `<section class="lp-cap" data-cap="${c.k}" data-a="${c.a}" data-b="${c.b}"><h2>${c.h}</h2><p>${c.p}</p></section>`).join('')}
           <div class="lp-date num" aria-hidden="true"><b></b><span></span></div>
           <div class="lp-chartbox"><div class="lp-chart"></div></div>
-          <header class="lp-top"><span class="lp-mini">Graha Gati</span><button type="button" class="lp-skip" data-lp="skip">Skip to the choices</button></header>
+          <header class="lp-top"><span class="lp-mini">Graha Gati</span><button type="button" class="lp-skip" data-lp="skip">Skip to the question</button></header>
           <nav class="lp-rail" aria-label="Chapters">${RAIL.map(([n, l, p]) => `<button type="button" data-go="${p}" aria-label="${l}"><i>${n}</i><span>${l}</span></button>`).join('')}</nav>
         </div>
         <div class="lp-scroll">
@@ -565,26 +566,32 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
             <div class="lp-lock">
               ${emblem()}
               <span class="lp-deva" lang="sa">ग्रह गति</span>
-              <h1 class="lp-word">Graha Gati</h1>
+              <p class="lp-word">Graha Gati</p>
               <p class="lp-tag">The motion of the planets, seen from where you stand</p>
             </div>
             <button type="button" class="lp-cue" data-go="1.4"><span>Scroll to begin</span><i aria-hidden="true"></i></button>
           </section>
           <div class="lp-track" aria-hidden="true"></div>
-          <section class="lp-choose" aria-labelledby="lp-choose-h">
-            <h2 id="lp-choose-h">Where would you like to begin?</h2>
-            <nav class="lp-go" aria-label="Open">
-              <button type="button" class="lp-card" data-lp="transits"><span class="lp-ic">${ICON.transits}</span><span class="lp-txt"><b>Transits</b><small>Today's sky, the almanac, and the planets moving over your chart</small></span><i class="lp-sheen" aria-hidden="true"></i></button>
-              <button type="button" class="lp-card" data-lp="kundali"><span class="lp-ic">${ICON.kundali}</span><span class="lp-txt"><b>Kundali</b><small>Your birth chart, read the Parashari way</small></span><i class="lp-sheen" aria-hidden="true"></i></button>
-            </nav>
+          <section class="lp-choose lp-ask" aria-labelledby="lp-choose-h">
+            <div class="lp-say">
+              <h2 id="lp-choose-h">Now ask it something.</h2>
+              <div class="fv lp-fv"></div>
+            </div>
+            <figure class="lp-wheel"></figure>
+            <button type="button" class="lp-on" data-go="7"><span>Or look for yourself</span><i aria-hidden="true"></i></button>
+          </section>
+          <section class="lp-choose lp-doors" aria-labelledby="lp-doors-h">
+            <h2 id="lp-doors-h">Where would you like to go?</h2>
+            <nav class="lp-gates" aria-label="Open"></nav>
             <div class="lp-set">
               <button type="button" class="lp-chip" data-lp="loc">${ICON.pin}<span><small>Current location</small><b></b></span><em></em></button>
               <button type="button" class="lp-chip" data-lp="birth">${ICON.birth}<span><small>Birth details</small><b></b></span><em></em></button>
             </div>
-            <p class="lp-credit">Earth, Milky Way and planet maps: Solar System Scope, CC BY 4.0 · Stars: Hipparcos (XHIP via d3-celestial)</p>
+            <p class="lp-credit">Earth, Milky Way and planet maps: Solar System Scope, CC BY 4.0. Stars: Hipparcos (XHIP via d3-celestial)</p>
           </section>
         </div>
         <div class="lp-sheet" role="dialog" aria-modal="true" hidden><div class="lp-sh"></div></div>`;
+      askClaude(el.querySelector('.lp-fv')); doors();
       document.body.appendChild(el); cv = el.querySelector('.lp-cv'); sc = el.querySelector('.lp-scroll');
       for (const id of IDS) { const s = el.querySelector(`.lp-lab[data-g="${id}"]`); LAB[id] = { el: s, sub: s.querySelector('em'), r: false }; }
       for (let i = 0; i < 12; i++) LAB['s' + i] = { el: el.querySelector(`.lp-slab[data-s="${i}"]`) };
@@ -593,22 +600,48 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       el.addEventListener('click', onClick);
       el.addEventListener('pointermove', (e) => {
         if (e.pointerType === 'mouse') { mouse = [e.clientX / Math.max(1, innerWidth) - 0.5, e.clientY / Math.max(1, innerHeight) - 0.5]; }
-        const c = e.target.closest('.lp-card'); if (c && e.pointerType === 'mouse' && !RM()) { const r = c.getBoundingClientRect(); c.style.setProperty('--rx', `${((e.clientY - r.top) / r.height - 0.5) * -6}deg`); c.style.setProperty('--ry', `${((e.clientX - r.left) / r.width - 0.5) * 8}deg`); c.style.setProperty('--mx', `${((e.clientX - r.left) / r.width * 100).toFixed(1)}%`); c.style.setProperty('--my', `${((e.clientY - r.top) / r.height * 100).toFixed(1)}%`); }
       });
-      el.addEventListener('pointerout', (e) => { const c = e.target.closest('.lp-card'); if (c && !c.contains(e.relatedTarget)) { c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); } });
       el.addEventListener('keydown', (e) => {
         if (e.key === 'Tab') { // keep the keyboard on this page (or in its open editor)
           const shx = el.querySelector('.lp-sheet'), box = shx.hidden ? el : shx;
-          const f = [...box.querySelectorAll('button:not([disabled]), input:not([disabled]), [tabindex="0"]')].filter((x) => x.offsetParent !== null && (!shx.hidden || !shx.contains(x)));
+          const f = [...box.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex="0"]')].filter((x) => x.offsetParent !== null && (!shx.hidden || !shx.contains(x)));
           if (f.length) { const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
           return;
         }
         if (e.key === 'Escape') { const shx = el.querySelector('.lp-sheet'); if (!shx.hidden) { e.preventDefault(); e.stopPropagation(); closeSheet(); } }
       });
+      // the check begins when the answer is in sight, once
+      const sight = new IntersectionObserver((seen) => { if (seen.some((x) => x.isIntersecting)) { sight.disconnect(); el.classList.add('lp-checked'); } }, { root: sc, threshold: 0.6 });
+      sight.observe(el.querySelector('.lp-answer') || sc);
       new ResizeObserver(() => { if (el.hidden) return; size(); if (running) needSize = true; onScroll(); }).observe(el);
     }
-    // scroll to a point of the story (in screens), or to the choices
-    function goTo(p) { const vh = sc.clientHeight; const top = p >= 6 ? el.querySelector('.lp-choose').offsetTop : p * vh; sc.scrollTo({ top, behavior: RM() ? 'auto' : 'smooth' }); }
+    // The end of the story is the question to Claude. The question, what happens to it and what one agrees to by asking are the first view's own words
+    // (index.html), so they stand in one place only, and so does the press: it goes to the first view's button (first.js)
+    function askClaude(box) {
+      const view = document.getElementById('firstView'); if (!view) return;
+      const part = (c) => view.querySelector(c).cloneNode(true), ask = part('.fv-ask'), own = part('.fv-own'), note = part('.fv-note');
+      const again = own.querySelector('[href="/?sky=1"]'); if (again) { again.previousSibling.textContent = ''; again.remove(); } // here it was seen already
+      const answer = document.createElement('div'); answer.className = 'lp-answer';
+      answer.innerHTML = `${answerHTML(madeUp())}<p>So began Claude’s answer on 26 December 2026. A tick means that the astronomy engine agrees. In the whole answer the check could read 5 of 6 such places, and all 5 were right.</p>`;
+      box.replaceChildren(ask, answer, own, note);
+      ask.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); view.querySelector('.fv-ask').click(); });
+      const chart = madeUp(), wheel = el.querySelector('.lp-wheel');
+      if (chart) wheel.innerHTML = `${wheelSVG(chart)}<figcaption>A birth chart: the sky of one moment, laid over twelve parts of a life. This one belongs to a made-up person.</figcaption>`;
+      else wheel.remove();
+    }
+    // the made-up person's chart (demo.js), from the engine and at this moment, so that a tick says what it seems to say
+    function madeUp() {
+      try {
+        const b = window.GG_EXAMPLE, jd = GG.msToJd(GG.resolveLocal(b.y, b.m, b.d, b.h, b.mi, b.s, b.tz).ms), sign = (lon) => Math.floor(lon / 30);
+        return { rising: sign(A.ascendant(jd, b.lat, b.lon)), signs: Object.fromEntries(IDS.map((id) => [id, sign(lonOf(id, jd))])) };
+      } catch (e) { return null; }
+    }
+    function doors() {
+      let today = {}; try { const jd = GG.msToJd(Date.now()); today = Object.fromEntries(IDS.map((id) => [id, lonOf(id, jd)])); } catch (e) { /* the doors open without planets in them, too */ }
+      el.querySelector('.lp-gates').innerHTML = doorsHTML(today);
+    }
+    // scroll to a point of the story (in screens), or to the question
+    function goTo(p) { const vh = sc.clientHeight; const top = p >= 6 ? el.querySelector(p >= 7 ? '.lp-doors' : '.lp-ask').offsetTop : p * vh; sc.scrollTo({ top, behavior: RM() ? 'auto' : 'smooth' }); }
     function onClick(e) {
       if (e.target.closest('.lp-sheet')) return;
       const g = e.target.closest('[data-go]'); if (g) { goTo(+g.dataset.go); return; }
@@ -624,10 +657,17 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     function go(k) {
       if (leaving || busy) return;
       leaving = true; el.classList.add('lp-leaving');
+      if (k === 'transits') theDay();
       if (k === 'transits' || k === 'kundali') { try { S.showWelcome = k === 'transits' && !hadStored; setMode(k); if (typeof applyLevel === 'function') applyLevel(); invalidate(); } catch (e) { /* */ } }
       setTimeout(() => { el.classList.add('lp-out'); setTimeout(hide, RM() ? 0 : 480); }, RM() ? 0 : 160);
     }
-    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
+    // behind the door "The sky today" the first view speaks of the day: what a birth chart is and what one can ask was said on the way here
+    function theDay() {
+      const view = document.getElementById('firstView'); if (!view) return;
+      view.querySelector('h1').textContent = 'Today, from where you stand.';
+      view.querySelector('.fv-lead').textContent = 'The wheel shows the planets at this moment. Scroll on for what moves today, what changes next, and the almanac.';
+    }
+    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
     // ---------- the two editors ----------
     function sheet(html, focusSel) {
       const s = el.querySelector('.lp-sheet'), b = s.querySelector('.lp-sh'); b.innerHTML = html; s.hidden = false; requestAnimationFrame(() => s.classList.add('in'));
@@ -637,7 +677,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       s.onclick = (e) => { if (e.target === s || e.target.closest('[data-sh=close]')) closeSheet(); };
       return b;
     }
-    function closeSheet() { const s = el.querySelector('.lp-sheet'); s.classList.remove('in'); setTimeout(() => { s.hidden = true; s.querySelector('.lp-sh').innerHTML = ''; }, RM() ? 0 : 260); const f = el.querySelector('.lp-card'); if (f) f.focus(); }
+    function closeSheet() { const s = el.querySelector('.lp-sheet'); s.classList.remove('in'); setTimeout(() => { s.hidden = true; s.querySelector('.lp-sh').innerHTML = ''; }, RM() ? 0 : 260); const f = el.querySelector('.lp-chip'); if (f) f.focus(); }
     function locSheet() {
       let geoOK = !!navigator.geolocation; try { const fp = document.permissionsPolicy || document.featurePolicy; if (fp && fp.allowsFeature && !fp.allowsFeature('geolocation')) geoOK = false; } catch (e) { /* */ }
       const b = sheet(`<div class="lp-shh"><h2>Your location</h2><button type="button" class="lp-x" data-sh="close" aria-label="Close">×</button></div>
@@ -700,9 +740,11 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       });
     }
 
+    // while this page is up, what lies beneath it is not there for the keyboard or a screen reader
+    const beneath = (off) => { for (const x of document.body.children) if (x !== el && x.tagName !== 'SCRIPT') x.inert = off; };
     // ---------- public ----------
     function show(under) {
-      build(); busy = false; leaving = false; el.hidden = false; el.classList.remove('lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.add('lp-open'); pollOn(); lastAct = performance.now();
+      build(); beneath(true); busy = false; leaving = false; el.hidden = false; el.classList.remove('lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.add('lp-open'); pollOn(); lastAct = performance.now();
       try { if (!under || !JD0) setup(); } catch (e) { /* the ephemeris is still loading */ }
       chips();
       if (under) { stop(); el.classList.add('lp-in'); return; } // beneath the film's last dissolve; it starts when the film closes
@@ -712,7 +754,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       try { el.focus({ preventScroll: true }); } catch (e) { /* */ }
     }
     function boot() {
-      if (!new URLSearchParams(location.search).has('sky') || V.fromIndex) return false;
+      if (!document.documentElement.classList.contains('lp-boot') || V.fromIndex) return false;
       show(); return true;
     }
     // after the film, the page beneath it starts drawing once the film has gone
@@ -730,7 +772,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     return api;
   })();
   
-    // the journey through the sky comes when somebody asks for it: /?sky=1 (ADR 0153). The first view is what the page is for
+    // the journey through the sky opens the front door and ends at the question to Claude (ADR 0164); boot/start.ts says for whom
   { try { LP.boot(); } catch (e) { try { console.warn(e); } catch (er) { /* */ } }
     document.documentElement.classList.remove('lp-boot');
   }

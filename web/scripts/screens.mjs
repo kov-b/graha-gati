@@ -87,6 +87,10 @@ const part = (id) => ({ at: '/?example=1', go: press(`[data-ksec="${id}"]`) });
 const SCREENS = {
   first: { at: '/' },
   moving: { at: '/', moves: true }, // for whoever has not asked for less motion: words that fade in must be readable, too
+  // the journey through the sky: its beginning, the question with the answer that is held against the chart, and the doors (ADR 0164)
+  sky: { at: '/?sky=1' },
+  asked: { at: '/?sky=1', go: press('.lp-skip') },
+  doors: { at: '/?sky=1', go: press('.lp-on') },
   today: { at: '/', kept: { mode: 'transits' } },
   almanac: tab('panchang'),
   month: tab('month'),
@@ -189,7 +193,10 @@ const visit = async (context, theme, { at, kept = {}, go, moves }) => {
   if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${HERE}/robots.txt`);
   const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
-  await page.evaluate((s) => sessionStorage.setItem('graha-gati:v2', JSON.stringify(s)), state);
+  await page.evaluate((s) => {
+    sessionStorage.setItem('graha-gati:v2', JSON.stringify(s));
+    sessionStorage.setItem('graha-gati:sky-seen', '1'); // the journey opens the front door once in a tab; it has screens of its own below
+  }, state);
   await page.goto(HERE + at, { waitUntil: 'load' });
   if (existsSync(join(SITE, at, 'index.html')) || at.startsWith('/?')) await page.waitForTimeout(600);
   await go?.(page);
