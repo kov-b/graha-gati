@@ -62,6 +62,8 @@ export function applyTerms(): void {
   });
   document.querySelectorAll<HTMLElement>('[data-tr]').forEach((el) => {
     el.textContent = tr(el.dataset.tr!);
+    const half = el.closest('#modeMini button');
+    if (half) half.setAttribute('aria-label', el.textContent); // the small switch shows only a picture, so its name is all some people get
   });
   document.body.classList.toggle('terms-sa', !EN());
   document.documentElement.lang = LG();
@@ -170,7 +172,7 @@ export function renderLocBtn(): void {
   setText($('locName'), S.loc ? placeShort(S.loc.label) : 'Set location');
   b.title = S.loc
     ? `${S.loc.label} · ${S.loc.lat}, ${S.loc.lon}`
-    : 'Set a location for sunrise, muhurtas, horas and lagna';
+    : 'Set a location for sunrise, sunset and the hours of the day';
 }
 
 // ---------- the birth form ----------

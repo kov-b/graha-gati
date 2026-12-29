@@ -66,7 +66,7 @@
 </section>
 <header class="top" id="top">
   <div class="wrap top-in">
-    <div class="brand"><span class="brand-lat">Graha Gati</span></div>
+    <a class="brand" href="/?home=1"><span class="brand-lat">Graha Gati</span></a>
     <div class="top-actions">
       <a class="btn quiet sm" id="newSite" href="/" style="text-decoration:none" hidden>New Graha Gati</a>
       <div class="ayan" data-lvl="2" title="Lahiri (Chitrapaksha) ayanamsa at this moment, including nutation"><span class="lbl" id="ayanLbl">Lahiri ayanamsa</span><span class="num" id="ayanVal">&nbsp;</span></div>
@@ -362,6 +362,10 @@
       <p class="hint">Positions are the same everywhere on Earth. The zone sets the clock, where each day starts and ends, and the weekday.</p>
     </section>
     <section class="set" id="setDisplay"><h3>Display</h3></section>
+    <section class="set"><h3>New here?</h3>
+      <div class="btnrow"><button type="button" class="btn" data-guide-start>Show me around</button></div>
+      <p class="hint">Three short notes on where things are. The journey through the sky is behind the name, Graha Gati, at the top.</p>
+    </section>
     <section class="set" id="setCalc"><h3>Calculation</h3></section>
     <section class="set" id="setData"><h3>Your data</h3><div id="setDataBody"></div></section>
     <section class="set" id="setOffline">
@@ -396,7 +400,7 @@
       <button class="icon-btn" type="button" id="locClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <section class="set">
-      <p class="hint">Sunrise, muhurtas, horas and lagna depend on where you are. Planet positions do not. Pick a city, or type coordinates.</p>
+      <p class="hint">Sunrise, sunset and the good and bad hours of a day depend on where you are. Where the planets stand does not. Pick a city, or type coordinates.</p>
       <div class="city-box">
         <input class="txt" type="search" id="locSearch" placeholder="Search a city, for example Columbus or Hyderabad" autocomplete="off" aria-label="Search city">
         <ul class="city-list" id="locList" hidden></ul>

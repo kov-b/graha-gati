@@ -24,10 +24,12 @@ const page = await ctx.newPage();
 const urls = [];
 const sent = [];
 const broken = [];
+const replies = [];
 page.on('request', (r) => {
   urls.push(r.url());
   if (r.method() === 'POST') sent.push(r.postData() ?? '');
 });
+page.on('requestfinished', (r) => r.method() === 'POST' && replies.push(r.response().then((a) => a.text())));
 page.on('pageerror', (e) => broken.push(String(e)));
 page.on('response', (r) => r.status() >= 400 && broken.push(`${r.status()} ${r.url()}`));
 
@@ -64,7 +66,9 @@ const answered = await page
   );
 const log = (await page.locator('#kAskLog').textContent()) ?? '';
 check(answered, 'Claude answers');
-check(log.includes('Looked up:'), 'the page shows what was looked up');
+// Claude looks something up only when the question needs it, so the service's own reply says what the page has to show
+const steps = (await Promise.all(replies)).join('').match(/^event: step$/gm)?.length ?? 0;
+check(log.includes('Looked up:') === steps > 0, `the page shows what was looked up for this answer (${steps})`);
 const asked = sent.length === 1 ? JSON.parse(sent[0]) : { chart: '' };
 check(
   asked.chart.startsWith('CHART: name, birth date, time and place withheld') &&

@@ -183,7 +183,8 @@ describe('the page', () => {
   it('opens the example at Ask with nothing over it: the first-visit tour counts as seen', () => {
     expect(demo('demo.js')).toContain('guide: { transits: true, kundali: true }');
     const shell = read('src/ui/split/shell.js');
-    expect(shell).toContain('S.guide.transits && S.guide.kundali'); // what the tour itself looks at
+    expect(shell).not.toMatch(/setInterval\([^\n]*guide/); // the tour comes when somebody asks for it, and never by itself (ADR 0165)
+    expect(read('page/index.html')).toContain('data-guide-start');
   });
 
   it('has a page behind every link to itself', () => {
@@ -218,4 +219,31 @@ describe('the page', () => {
     expect(bsd).toContain('THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS');
     expect(existsSync('public/fonts/OFL.txt')).toBe(true);
   });
+});
+
+it('shows a person nothing that it hides from an automated browser', () => {
+  // twice something stood over the headline of every first visit, and every check of ours was green, because it hid from them (ADR 0153, 0165)
+  const all = [
+    ...readdirSync('src', { recursive: true }),
+    ...readdirSync('page').map((name) => join('..', 'page', name)),
+  ]
+    .map(String)
+    .filter((name) => /\.(?:js|ts|html)$/.test(name));
+  expect(all.length).toBeGreaterThan(50);
+  expect(all.filter((name) => read(join('src', name)).includes('navigator.webdriver'))).toEqual([]);
+});
+
+it('names the two halves the same way in the menu, in the search window and beside a place', () => {
+  const page = read('page/index.html');
+  const shell = read('src/ui/split/shell.js');
+  for (const [name, plain] of [
+    ['Transits', 'The sky'],
+    ['Kundali', 'Birth chart'],
+  ] as const) {
+    expect(PLAIN[name]).toBe(plain);
+    expect(page).toContain(`<b data-tr="${name}">`);
+    expect(shell).toContain(`add('Go to', tr('${name}')`);
+  }
+  expect(shell).not.toMatch(/add\('Go to', '(?:Transits|Kundali)'/);
+  expect(page).not.toContain('muhurtas, horas and lagna'); // three words nobody who comes from the front page has met
 });

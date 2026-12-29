@@ -46,8 +46,9 @@
       'graha-gati:v2',
       JSON.stringify(Object.assign({}, kept(), { guide: { transits: true, kundali: true } })),
     );
-  // the site's name leads to the first view, and not to the half that was opened last
+  // the site's name leads to the front door, which is the journey through the sky (boot/start.ts), and not to the half that was opened last
   if (new URLSearchParams(location.search).has('home')) {
+    tab.removeItem('graha-gati:sky-seen');
     var stay = kept();
     delete stay.mode;
     tab.setItem('graha-gati:v2', JSON.stringify(stay));

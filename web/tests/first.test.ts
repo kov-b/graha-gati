@@ -215,7 +215,9 @@ it('waits until the box can take the question', async () => {
 
 it('comes back to the first view with a press on the site’s name, with everything that was set', () => {
   sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', theme: 'light', natals: [{ label: 'Mine' }] }));
+  sessionStorage.setItem('graha-gati:sky-seen', '1');
   open('/?home=1', FRONT);
+  expect(sessionStorage.getItem('graha-gati:sky-seen')).toBeNull(); // so that the page opens at its front door, with the planets
   expect(kept()).toEqual({ theme: 'light', natals: [{ label: 'Mine' }] });
   expect(location.search).toBe('');
 });

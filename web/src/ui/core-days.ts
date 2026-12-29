@@ -129,9 +129,10 @@ export interface SunDay {
   mu?: ReturnType<AstroAll['muhurtas']>;
   horas?: ReturnType<AstroAll['horas']>;
 }
-export function sunDay(dayNum: number): SunDay | null {
-  if (!S.loc) return null;
-  const key = `${dayNum}|${S.tz}|${S.loc.lat}|${S.loc.lon}|${S.sunrise}`;
+/** `at`: another place than the visitor's own, such as the one that was guessed from the time zone */
+export function sunDay(dayNum: number, at: { lat: number; lon: number } | null = S.loc): SunDay | null {
+  if (!at) return null;
+  const key = `${dayNum}|${S.tz}|${at.lat}|${at.lon}|${S.sunrise}`;
   let v = dayCache.get(key);
   if (v) return v;
   const h0 = S.sunrise === 'center' ? 0 : -0.8333;
@@ -139,10 +140,10 @@ export function sunDay(dayNum: number): SunDay | null {
   const [y2, m2, d2] = dayToYMD(dayNum + 1);
   const noon = jdOfLocal(y, m, d, 12, 0),
     noon2 = jdOfLocal(y2, m2, d2, 12, 0);
-  const rise = A.sunEvent(noon, S.loc.lat, S.loc.lon, 'rise', h0);
-  const set = A.sunEvent(noon, S.loc.lat, S.loc.lon, 'set', h0);
-  const transit = A.sunEvent(noon, S.loc.lat, S.loc.lon, 'transit', h0);
-  const nextRise = A.sunEvent(noon2, S.loc.lat, S.loc.lon, 'rise', h0);
+  const rise = A.sunEvent(noon, at.lat, at.lon, 'rise', h0);
+  const set = A.sunEvent(noon, at.lat, at.lon, 'set', h0);
+  const transit = A.sunEvent(noon, at.lat, at.lon, 'transit', h0);
+  const nextRise = A.sunEvent(noon2, at.lat, at.lon, 'rise', h0);
   v = { rise, set, transit, nextRise, wd, ok: rise != null && set != null && nextRise != null };
   if (v.ok) {
     v.mu = A.muhurtas(rise!, set!, nextRise!, wd);

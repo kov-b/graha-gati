@@ -202,7 +202,7 @@ h2, h3 { text-wrap: balance; }
   border-bottom: 1px solid var(--line);
 }
 .top-in { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 16px; padding-block: 9px 10px; }
-.brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; color: inherit; text-decoration: none; }
 body:not(.mast-off) .top .brand { display: none; }
 .top-in > .brand { grid-column: 1; grid-row: 1; } .top-in > .when { grid-column: 2; grid-row: 1; } .top-in > .top-actions { grid-column: 3; grid-row: 1; justify-self: end; }
 body:not(.mast-off) .mode-mini { display: none; }
@@ -1209,6 +1209,7 @@ body.rm .yg-card, body.rm .ym-card, body.rm .ds-card { animation: none; }
 @media (min-width: 1100px) {
   .natal-layout { grid-template-columns: 232px minmax(0, 1fr); }
   .natal-nav { position: sticky; top: calc(var(--top-h) + 12px); max-height: calc(100vh - var(--top-h) - var(--dock-h) - 24px); overflow: auto; scrollbar-width: thin; padding: 6px; border-radius: 14px; background: var(--bg-1); border: 1px solid var(--line); }
+  .natal-topline { display: none; } /* the card beside it says the same */
   .nn-id { display: grid; gap: 3px; padding: 10px 12px 12px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--fg-3); line-height: 1.35; }
   .nn-id b { color: var(--fg); font-weight: 600; }
   .nn-id b.nm { font: 400 16px/1.2 var(--f-display); }
@@ -3094,11 +3095,11 @@ body.land-on .dock { transform: translateY(calc(100% + 40px)); opacity: 0; point
 body:not(.front) #pstrip { display: none; }
 
 /* page titles on every other page */
-.page-intro { padding: clamp(26px, 5vh, 48px) 0 clamp(4px, 1vh, 10px); text-align: center; }
+.page-intro { padding: clamp(16px, 2.6vh, 26px) 0 4px; text-align: center; }
+.page-intro.in-name-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 .page-intro[hidden] { display: none; }
-.page-intro::before { content: "✦"; display: block; margin-bottom: 10px; font-size: 14px; color: var(--accent); text-shadow: 0 0 12px var(--accent-line); }
-.page-intro h2 { margin: 0; font: 600 clamp(42px, 5.2vw, 68px)/1 var(--f-display); background: var(--gold-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.page-intro p { margin: 10px auto 0; max-width: 46ch; font: 400 clamp(15px, 1.3vw, 17px)/1.45 var(--f-ui); color: var(--fg-3); }
+.page-intro h2 { margin: 0; font: 600 clamp(34px, 3.6vw, 50px)/1 var(--f-display); background: var(--gold-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.page-intro p { margin: 6px auto 0; max-width: 46ch; font: 400 clamp(15px, 1.3vw, 17px)/1.45 var(--f-ui); color: var(--fg-3); }
 :root[data-gg-theme="manuscript"] :is(.page-intro h2, .land-say .g) { color: var(--accent-text); background: none; }
 
 /* ---------- the deck: today's almanac as tiles you can open ---------- */
@@ -3561,8 +3562,8 @@ html.lp-open, html.lp-open body { overflow: hidden; }
 .lp-chart .south .sc { background: rgba(10, 14, 34, .86); } .lp-chart .south .sc.has { background: rgba(16, 21, 48, .9); }
 .lp-chart svg.north, .lp-chart svg.east { background: rgba(10, 14, 34, .82); border-radius: 12px; }
 .lp-top { position: absolute; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; align-items: center; padding: calc(env(safe-area-inset-top, 0px) + 16px) clamp(18px, 3vw, 40px) 0; }
-.lp-mini { font: 500 23px/1 'Cormorant Garamond', Georgia, serif; color: #F1CF88; opacity: 0; transform: translateY(-6px); transition: opacity .5s ease, transform .5s ease; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); }
-.lp.lp-past .lp-mini { opacity: 1; transform: none; }
+.lp-mini { padding: 10px 0; border: 0; background: none; cursor: pointer; font: 500 23px/1 'Cormorant Garamond', Georgia, serif; color: #F1CF88; opacity: 0; transform: translateY(-6px); transition: opacity .5s ease, transform .5s ease; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); }
+.lp.lp-past .lp-mini { opacity: 1; transform: none; pointer-events: auto; }
 .lp-skip { pointer-events: auto; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(237, 203, 134, .3); background: rgba(8, 10, 24, .38); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #EFE8D6; font: 500 13px/1 'Inter', var(--f-ui); cursor: pointer; opacity: 0; transition: opacity .6s ease 1.4s, border-color .2s ease, background .2s ease; }
 .lp.lp-in .lp-skip { opacity: 1; }
 .lp.lp-end .lp-skip { opacity: 0; pointer-events: none; transition-delay: 0s; }
@@ -3773,3 +3774,23 @@ body.rm .guide-ring { transition: none; }
 .kk-legend i.on { background: var(--good); border-color: var(--good); }
 .kk-legend > :last-child { margin-left: auto; } /* on a phone the window's last day wraps to the right, not under the first */
 .kk-tbl tr.kk-on td:first-child { box-shadow: inset 3px 0 0 var(--good); }
+
+/* ===== the pages, 29 December 2026 (ADR 0165) ===== */
+/* a chart for whoever reads their first: one large drawing, and beside it what it says */
+@media (min-width: 900px) {
+  .k-first { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 8px; }
+  .k-first > :not(.k-charts, .k-two) { grid-column: 1 / -1; }
+  .k-first > .k-two { display: block; }
+}
+@media (max-width: 1099px) {
+  /* the bar at the top says whose chart it is, so here only what one can do with it */
+  .natal-topline { justify-content: flex-end; padding: 0 4px; border: 0; background: none; }
+  .natal-topline :is(.k-whose, span > b) { display: none; }
+}
+/* a result has its name on a line of its own on a phone: beside the date it was one word wide */
+@media (max-width: 560px) {
+  #findResults li > button { grid-template-columns: minmax(0, 1fr) auto; }
+  #findResults .rt { grid-column: 1; display: flex; gap: 8px; align-items: baseline; }
+  #findResults .rr { grid-column: 2; grid-row: 1; }
+  #findResults .rd { grid-column: 1 / -1; }
+}

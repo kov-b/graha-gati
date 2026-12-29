@@ -441,7 +441,7 @@ let stripFirst = true;
     {
       const lord = VARA_LORD[v.wd];
       const { fr, rest } = varaSpan(I, v, sd);
-      card({ to: 'pancPanel', label: T('vara'), c: cvar(lord), em: DV.vara(lord, fr), value: varaLabel(v.wd), sub: EN() ? `${PN(lord)}'s day${v.before ? ', until sunrise' : sd && sd.ok ? '' : ' · civil'}` : `${WD_FULL[v.wd]} · ${PN(lord)}`, fr, foot: leftTxt(rest) });
+      card({ to: 'pancPanel', label: T('vara'), c: cvar(lord), em: DV.vara(lord, fr), value: varaLabel(v.wd), sub: EN() ? `${PN(lord)}'s day${v.before ? ', until sunrise' : sd && sd.ok ? '' : ', from midnight'}` : `${WD_FULL[v.wd]} · ${PN(lord)}`, fr, foot: leftTxt(rest) });
     }
     card({ to: 'moonPanel', when: 'now', label: T('tithi'), c: 'var(--c-mo)', em: DV.moon(el, DV.frac(jd, tith.start, tith.end)), value: `${pakshaLabel(tith.idx)} ${tithiLabel(tith.idx)}`, sub: `${EN() ? `${ordinal(tith.num)} of 15 · ` : ''}${untilText(tith.end, I)}`, fr: DV.frac(jd, tith.start, tith.end), foot: leftTxt(tith.end - jd) });
     {
@@ -483,8 +483,15 @@ let stripFirst = true;
       card({ label: T('rahu'), c: 'var(--c-ra)', em: GHOST, value: '—', sub: 'needs a sunrise', cls: 'unset' });
       card({ label: T('lagna'), c: 'var(--accent)', em: GHOST, value: '—', sub: '', cls: 'unset', lvl: 2 });
     } else {
-      card({ go: 'loc', label: tr('Sunrise · Sunset'), c: 'var(--accent)', em: GHOST, value: tr('Set location'), sub: 'for your own times', cls: 'unset' });
-      card({ go: 'loc', label: T('rahu'), c: 'var(--accent)', em: GHOST, value: tr('Set location'), sub: 'an eighth of the day, no new starts', cls: 'unset' });
+      // the place is guessed from the time zone, as on the Tonight card. The times are for there, and the card says so and leads to one's own place
+      const g = guessPlace(), gd = g && sunDay(I.dayNum, g), say = g ? `${esc(String(g.label).split(',')[0])}, guessed` : '';
+      if (gd && gd.ok) {
+        card({ go: 'loc', label: tr('Sunrise · Sunset'), c: 'var(--c-su)', em: DV.sunArc(gd, jd), value: `<span class="num">${hhmm(gd.rise)}</span> <span class="pv-sep">·</span> <span class="num">${hhmm(gd.set)}</span>`, sub: say, foot: tr('Set location') });
+        card({ go: 'loc', label: T('rahu'), c: 'var(--c-ra)', em: DV.rahuFan(gd, jd), value: `<span class="num">${hhmm(gd.mu.rahu.start)}–${hhmm(gd.mu.rahu.end)}</span>`, sub: say, foot: tr('Set location') });
+      } else {
+        card({ go: 'loc', label: tr('Sunrise · Sunset'), c: 'var(--accent)', em: GHOST, value: tr('Set location'), sub: 'for your own times', cls: 'unset' });
+        card({ go: 'loc', label: T('rahu'), c: 'var(--accent)', em: GHOST, value: tr('Set location'), sub: 'an eighth of the day, no new starts', cls: 'unset' });
+      }
       card({ go: 'loc', label: T('lagna'), c: 'var(--accent)', em: GHOST, value: tr('Set location'), sub: 'rising sign at your place', cls: 'unset', lvl: 2 });
     }
     renderFront(I, tith, nak, v, sd, P);
@@ -550,6 +557,7 @@ let stripFirst = true;
     const k = S.mode === 'kundali' ? 'kundali' : st.tab, it = INTROS[k], el = $('pageIntro');
     // Build 53: the Kundali's opening journey carries its own title
     el.hidden = !it || (k === 'kundali' && KI.on()); if (el.hidden) return;
+    el.classList.toggle('in-name-only', k === 'kundali' && !!S.natal); // each section has a heading of its own: this one took a third of a phone's screen from all of them
     const nat = (S.natals || [])[S.natalIdx || 0];
     setText($('pageIntroT'), it[0]); setText($('pageIntroS'), it[1](S.loc && S.loc.label, nat && nat.label));
   }

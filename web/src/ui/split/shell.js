@@ -268,10 +268,10 @@ export function init() {
     }
     function items() {
       const out = [], add = (group, label, hint, run, kw) => out.push({ group, label, hint: hint || '', run, kw: `${label} ${hint || ''} ${kw || ''}`.toLowerCase() });
-      document.querySelectorAll('#tabBar [data-tab]').forEach((b) => add('Go to', (b.querySelector('span') || b).textContent, 'Transits', () => { if (S.mode !== 'transits') setMode('transits'); setTab(b.dataset.tab); toTop(); }, 'tab transits'));
-      add('Go to', 'Transits', 'Where the planets are, and when they move', () => setMode('transits'), 'transits mode planet movement');
-      add('Go to', 'Kundali', 'The chart-reading half', () => setMode('kundali'), 'mode chart reading');
-      for (const [id, name, sub] of K_SECTIONS()) add('Kundali', name, sub, () => goSection(id, 0), 'kundali section');
+      document.querySelectorAll('#tabBar [data-tab]').forEach((b) => add('Go to', (b.querySelector('span') || b).textContent, tr('Transits'), () => { if (S.mode !== 'transits') setMode('transits'); setTab(b.dataset.tab); toTop(); }, 'tab transits'));
+      add('Go to', tr('Transits'), 'Where the planets are, and when they move', () => setMode('transits'), 'transits mode planet movement');
+      add('Go to', tr('Kundali'), 'Yours, explained', () => setMode('kundali'), 'kundali mode chart reading');
+      for (const [id, name, sub] of K_SECTIONS()) add(tr('Kundali'), name, sub, () => goSection(id, 0), 'kundali section');
       add('Actions', 'Tonight\'s sky', 'Explore the sky tonight', () => OP.tonight(), 'explorer stars planets');
       add('Actions', 'Explore the sky now', 'The sky over your place at the moment shown', () => { const h = document.querySelector('[data-hk=hero-explore]'); if (h) h.click(); else OP.tonight(); }, 'explorer telescope zoom planets moon');
       add('Actions', 'Set location', 'For sunrise, muhurtas and the sky', () => openLoc(), 'place city');
@@ -405,10 +405,11 @@ export function init() {
         $('glossDlg').addEventListener('close', () => { f.value = ''; body.querySelectorAll('.term').forEach((t) => { t.hidden = false; }); });
       } }
 
-    // ---------- Build 61: a short guide on the first visit to each half ----------
+    // ---------- a short guide to each half, for whoever asks for it (Settings). It opened by itself on the first visit and stood over the headline;
+    // no check of ours saw it, because it hid from automated browsers (ADR 0165) ----------
     const GUIDE = {
       transits: [
-        [() => (phone() ? '#bnav' : '#tabBar'), 'The pages', 'Sky shows where the planets are now. Almanac is the day\'s panchanga, Month a calendar, Events what is coming, Find searches dates, and My transits reads the sky against your chart.'],
+        [() => (phone() ? '#bnav' : '#tabBar'), 'The pages', 'Today shows where the planets are now. Almanac has the Moon, festivals and good hours of a day, Month is a calendar, Events what is coming, Find searches for a date, and My day reads the sky against your chart.'],
         [() => '#dock', 'The time bar', 'Drag it, or press Play, to move the whole page through time. Now brings you back to this minute.'],
         [() => '#glossBtn', 'Words you don\'t know', 'Underlined words in the explanations open a short definition; this book lists them all. The gear next to it holds Settings: level, chart style and language.'],
       ],
@@ -447,16 +448,11 @@ export function init() {
       box.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); guideEnd(); } });
       guideStep();
     }
-    function guideCheck() {
-      if (gd || navigator.webdriver || !S.mode || S.showWelcome) return;
-      if (S.guide && S.guide[S.mode]) return;
-      const h = document.documentElement.classList;
-      if (h.contains('lp-open') || h.contains('op-open') || document.querySelector('dialog[open]')) return;
-      if (S.mode === 'kundali' && !S.natal) return;
-      guideStart(S.mode);
-    }
-    // checked every few seconds until both halves have had their guide (never under automation), then the check stops
-    const gTimer = setInterval(() => { if (navigator.webdriver || (S.guide && S.guide.transits && S.guide.kundali)) { clearInterval(gTimer); return; } if (!document.hidden && !gd) guideCheck(); }, 2500);
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-guide-start]')) return;
+      const d = e.target.closest('dialog'); if (d) d.close();
+      window.scrollTo({ top: 0 }); guideStart(S.mode === 'kundali' && S.natal ? 'kundali' : 'transits');
+    });
 
     // the splash goes once the first frame is drawn
     const splash = $('splash'); if (splash) requestAnimationFrame(() => requestAnimationFrame(() => { splash.classList.add('gone'); setTimeout(() => splash.remove(), 700); }));
