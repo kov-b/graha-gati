@@ -277,9 +277,9 @@ let kGochar = null;
     const off = kSample === null;
     // signs and houses only are sent: its questions ask for nothing that is not sent, or that Claude cannot look up
     const seeds = [['Character', 'What does my chart say about my character, in plain words?'], ['Work', 'What does my chart say about my work, in plain words?'], ['Love', 'What does my chart say about love and marriage, in plain words?'], ['Money', 'What does my chart say about money, in plain words?'], ['This time of life', 'Which period of life am I in, and what does my chart say about it, in plain words?'], ['Next two years', 'When do Saturn and Jupiter change sign in the next two years, and which houses of this chart do they move into?']];
-    return `<div class="panel span2" id="kAsk"><div class="panel-head"><h2>${tr('Ask')} about this chart <button type="button" class="help" data-gloss="ask" aria-label="Explain">?</button></h2><span class="eyebrow">${off ? 'needs the claude.ai viewer' : kSample ? ('answers by Claude, an AI') : 'connecting'}</span></div>
+    return `<div class="panel span2" id="kAsk"><div class="panel-head"><h2>${tr('Ask')} about this chart <button type="button" class="help" data-gloss="ask" aria-label="Explain">?</button></h2><span class="eyebrow">${off ? 'not available now' : kSample ? ('answers by Claude, an AI') : 'connecting'}</span></div>
       <p class="panel-desc">You are asking an AI, not a person. It gets the signs and houses of this chart, never a name or birth details.</p>
-      ${off ? '<p class="note" style="margin:10px 16px 16px">Live answers work when this page is opened on claude.ai, where the Ask capability is enabled. Everything else on the page works here.</p>' : `<div class="k-ask">
+      ${off ? '<p class="note" style="margin:10px 16px 16px">Ask can’t be reached just now. Everything else on the page works without it.</p>' : `<div class="k-ask">
         <div class="k-asklog" id="kAskLog">${V.kAskLog.length ? V.kAskLog.map((m) => `<div class="k-msg ${m.role === 'user' ? 'u' : ''}"><div class="who">${m.role === 'user' ? 'You asked' : 'Claude, an AI'}</div><div class="bd">${m.role === 'user' ? `<p>${esc(m.content)}</p>` : kMd(m.content)}</div></div>`).join('') : '<div class="k-msg"><div class="who">Claude, an AI</div><div class="bd"><p>Ask me about character, work, love, money, children, or the time that is coming.</p></div></div>'}</div>
         <div class="k-seeds">${seeds.map(([l, q]) => `<button type="button" class="pill" data-ask-seed="${esc(q)}">${l}</button>`).join('')}</div>
         <div class="k-askbar"><input type="text" id="kAskIn" class="txt" placeholder="Your question" aria-label="Your question" autocomplete="off"${kst.busy ? ' disabled' : ''}><button type="button" class="btn primary" id="kAskSend"${kst.busy || !kSample ? ' disabled' : ''}>Ask</button>${kst.busy ? '<button type="button" class="btn quiet" id="kAskStop">Stop</button>' : ''}${V.kAskLog.length && !kst.busy ? '<button type="button" class="btn quiet" id="kAskClear">Clear</button>' : ''}</div>
@@ -537,7 +537,7 @@ export function init() {
     const c = e.target.closest('[data-mode-pick]'); if (c) { S.showWelcome = c.dataset.modePick === 'transits' && !hadStored; setMode(c.dataset.modePick); applyLevel(); }
   });
   
-    // ---------- the Ask box (sample capability of the claude.ai viewer) ----------
+    // ---------- the Ask box: page/ask.js stands in for the claude.ai viewer and brings the question to this site's service ----------
   (async () => {
     await null; // after the app's own initialisation
     try { kSample = window.claude && window.claude.use ? await window.claude.use('sample') : null; } catch (e) { kSample = null; }

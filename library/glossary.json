@@ -308,7 +308,7 @@
   {
    "key": "ask",
    "title": "Ask about this chart",
-   "text": "The Ask box in the Kundali half sends the whole computed chart — positions, houses and lords, dignities, strengths, ashtakavarga, yogas, doshas, avasthas, karakas, the running periods and the transit window chosen in Gochara — to Claude with each question, so the answer is tied to these exact positions. It works when the page is opened on claude.ai, uses the reader's own account after asking once, and keeps no memory between visits. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and it is told never to predict lifespan."
+   "text": "The Ask box sends Claude your question, the earlier questions and answers in the box, and a short summary of this chart: the ascendant, also in the navamsa; each planet's sign, house, star and dignity, and whether it is retrograde; the house lords and the aspects; the order of the chara karakas when the birth time is known; the names of the planetary periods that run now and come next, without dates; and where the planets are today. No name, birth date, birth time, place or degree is sent, though the day of birth could be worked out from the signs and houses. \"What is sent with each question\", under the box, shows the exact text. A question that code can answer, such as which sign the Moon is in, is answered without Claude, and before an answer is shown, code checks what it says about positions against this chart. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and Claude is told never to predict lifespan."
   },
   {
    "key": "ahead",
