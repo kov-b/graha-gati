@@ -24,6 +24,21 @@ export const LIFE = [
   'Friends',
   'Rest',
 ] as const;
+/** what each part stands for, after the houses of the tradition, in words that need no book */
+const MEANS = [
+  'your body, your nature, how you meet the world',
+  'what you earn and keep, your family, your voice',
+  'nerve, effort, brothers and sisters',
+  'where you belong, your mother, your peace of mind',
+  'children, ideas, what you love to make',
+  'daily duties, health habits, those who work against you',
+  'marriage, and everybody you deal with as an equal',
+  'what turns life over, and what stays hidden',
+  'luck, teachers, your father, long journeys',
+  'what you do, and what you are known for',
+  'gains, wishes, the people who help you',
+  'sleep, letting go, faraway places',
+];
 const COLOURS: Record<string, string> = {
   Sun: '#F6A03B',
   Moon: '#E4E9F7',
@@ -70,6 +85,22 @@ export function answerHTML(chart: Chart | null): string {
   return `<blockquote>${words}</blockquote>`;
 }
 
+/** the part beside this one, in the direction of an arrow key */
+export const nextPart = (house: number, key: string) =>
+  key === 'ArrowRight' ? ((house + 10) % 12) + 1 : key === 'ArrowLeft' ? (house % 12) + 1 : house;
+
+/** a part of the wheel, once somebody touches it: what it stands for, and who is in it */
+export function partHTML(house: number, chart: Chart): string {
+  const here = Object.keys(chart.signs)
+    .filter((graha) => houseOf(chart.signs[graha]!, chart.rising) === house)
+    .map((graha) => (graha === 'Sun' || graha === 'Moon' ? `the ${graha}` : graha));
+  const names = here.length > 1 ? `${here.slice(0, -1).join(', ')} and ${here.at(-1)}` : (here[0] ?? '');
+  const who = names
+    ? `${names[0]!.toUpperCase()}${names.slice(1)} ${here.length > 1 ? 'are' : 'is'} here.`
+    : 'No planet is here, which is common: nine of them share twelve parts.';
+  return `<b>${LIFE[house - 1]}:</b> ${MEANS[house - 1]}. ${who}`;
+}
+
 const at = (house: number, r: number, turn = 0): [number, number] => {
   // the first house lies at the left, and they go round against the clock, so that the tenth, "Work", stands on top
   const a = ((180 + (house - 1) * 30 + turn) * Math.PI) / 180;
@@ -86,7 +117,7 @@ export function wheelSVG(chart: Chart): string {
     const [x, y] = at(h, (OUT + IN) / 2);
     const sign =
       h === 10 ? `<text class="lw-sign" x="${f(x)}" y="${f(y + 21)}">${SIGNS[(chart.rising + i) % 12]}</text>` : '';
-    return `<g class="lw-part" data-h="${h}"><path d="${edge}"/><text class="lw-name" x="${f(x)}" y="${f(y + 5)}">${name}</text>${sign}</g>`;
+    return `<g class="lw-part" data-h="${h}" role="button" tabindex="${h === 10 ? 0 : -1}" aria-label="${name}"><path d="${edge}"/><text class="lw-name" x="${f(x)}" y="${f(y + 5)}">${name}</text>${sign}</g>`;
   }).join('');
   const byHouse = new Map<number, string[]>();
   for (const [graha, sign] of Object.entries(chart.signs)) {
@@ -105,7 +136,7 @@ export function wheelSVG(chart: Chart): string {
   const said = Object.entries(chart.signs)
     .map(([graha, sign]) => `${graha} in the part “${LIFE[houseOf(sign, chart.rising) - 1]}”`)
     .join(', ');
-  return `<svg class="lw" viewBox="0 0 480 480" role="img" aria-label="A birth chart as a wheel with twelve parts of life: ${said}."><circle class="lw-ground" cx="240" cy="240" r="${OUT}"/>${parts}${dots.join('')}</svg>`;
+  return `<svg class="lw" viewBox="0 0 480 480" role="group" aria-label="A birth chart as a wheel with twelve parts of life: ${said}."><circle class="lw-ground" cx="240" cy="240" r="${OUT}"/>${parts}${dots.join('')}</svg>`;
 }
 
 /** a cusped arch that ends in a point, as in the gates of Rajasthan. It stands in a square frame, which door() draws */
@@ -178,3 +209,10 @@ export function doorsHTML(today: Record<string, number>): string {
     <linearGradient id="ld-foot" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#05071A" stop-opacity="0"/><stop offset=".62" stop-color="#05071A" stop-opacity=".94"/></linearGradient>
   </defs></svg>${door('transits', 'The sky today', 'Where the planets are now, day by day. Astrologers call this transits.', skyInTheDoor(today))}${door('kundali', 'Your birth chart', 'The sky when you were born, explained part by part. In India: kundali.', CHART_IN_THE_DOOR)}`;
 }
+
+/** The Life story: the owner's film of a birth sky, cut to the length of a trailer (ADR 0166). Nothing of it is loaded before somebody presses. */
+export const FILM = { src: '/film/life-story.mp4', poster: '/film/life-story.jpg' };
+export const filmHTML = () =>
+  `<button type="button" class="lp-film" data-lp="film" style="background-image:url(${FILM.poster})"><span class="lp-film-go" aria-hidden="true"></span><span class="lp-film-words"><b>Life story</b><small>The sky turns back to one birth: a film with music, a little over a minute</small></span></button>`;
+export const playerHTML = () =>
+  `<video class="lp-film" src="${FILM.src}" poster="${FILM.poster}" controls autoplay playsinline aria-label="Life story, a film: the sky over a town tonight turns back to the morning a person was born there. The Moon takes its place among twelve seats, the birth chart draws itself, and the name appears in light. The words are written in the picture."></video>`;

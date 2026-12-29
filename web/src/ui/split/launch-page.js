@@ -5,7 +5,9 @@ import { A, GG, MON, PN, S, T, ambChoices, applyLevel, attachCitySearch, buildCe
 import { KI } from './kundali-intro.js';
 import { setMode } from './kundali.js';
 import { invalidate } from './ledger.js';
-import { answerHTML, doorsHTML, wheelSVG } from '../launch-end.ts';
+import { answerHTML, doorsHTML, filmHTML, nextPart, partHTML, playerHTML, wheelSVG } from '../launch-end.ts';
+import { beside } from '../launch-names.ts';
+import { turned, turner } from '../launch-turn.ts';
 import { OP } from './opening.js';
 
 // set in init(), which main.js calls in this order
@@ -314,8 +316,8 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     function camAt(p, time) {
       const port = cssW / cssH < 0.95, aspect = cssW / cssH, fv0 = port ? 64 * RD : 44 * RD, fv1 = port ? 66 * RD : 40 * RD, far = port ? 1.38 : 1, lamS = Math.atan2(-SUN[2], SUN[0]);
       const dz = (k, v) => (window.LP_DBG && window.LP_DBG[k] != null ? window.LP_DBG[k] : v);
-      const S2 = { eye: sph(lamS + dz('az2', -1.5), 27 * RD, 104 * far), tgt: [0, -3, 0], up: [0, 1, 0], fov: fv1 };
-      const S3 = { eye: sph(lamS + dz('az3', -1.0), 40 * RD, 104 * far), tgt: [0, -2, 0], up: [0, 1, 0], fov: fv1 };
+      const S2 = { eye: sph(lamS + dz('az2', -1.5), (port ? 48 : 27) * RD, (port ? 104 : 109) * far), tgt: [0, -3, 0], up: [0, 1, 0], fov: fv1 };
+      const S3 = { eye: sph(lamS + dz('az3', -1.0), (port ? 58 : 40) * RD, (port ? 104 : 109) * far), tgt: [0, -2, 0], up: [0, 1, 0], fov: fv1 };
       const S4 = { eye: [0.001, 112 * far * (port ? 1.12 : 1), 0], tgt: [0, 0, 0], up: [0, 0, -1], fov: fv1 };
       const dr = RM() ? 0 : time * 0.012, S5 = { eye: sph(lamS - 1.2 + dr, 50 * RD, 96 * far), tgt: [0, 0, 0], up: [0, 1, 0], fov: fv1 };
       const mix2 = (A, B, k) => { const da = len(A.eye), db = len(B.eye), dir = slerpDir(norm(A.eye), norm(B.eye), k), d = Math.exp(lerp(Math.log(da), Math.log(db), k)); return { eye: mul(dir, d), tgt: lerp3(A.tgt, B.tgt, k), up: norm(lerp3(A.up, B.up, k)), fov: lerp(A.fov, B.fov, k) }; };
@@ -334,11 +336,13 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     function bb(C, R, eye) { const d = len(sub(C, eye)), s = R * d / Math.sqrt(Math.max(d * d - R * R, 1e-6)), w = norm(sub(C, eye)), r = norm(cross(w, [0, 1, 0])), up = cross(r, w); return { s, r, up }; }
     function proj(VP, v) { const x = VP[0] * v[0] + VP[4] * v[1] + VP[8] * v[2] + VP[12], y = VP[1] * v[0] + VP[5] * v[1] + VP[9] * v[2] + VP[13], w = VP[3] * v[0] + VP[7] * v[1] + VP[11] * v[2] + VP[15]; return w <= 1e-4 ? null : [(x / w * 0.5 + 0.5) * cssW, (1 - (y / w * 0.5 + 0.5)) * cssH, w]; }
     function draw(p, time) {
-      const cam = camAt(p, time), aspect = cssW / cssH, mp = RM() ? [0, 0] : mouseS;
+      const cam = camAt(p, time), hand = byHand.angle() * smooth(2.25, 2.6, p) * (1 - smooth(3.7, 4.2, p)); // the chart that follows is drawn from straight above, for everybody the same
+      if (hand) { cam.eye = turned(cam.eye, hand); cam.up = turned(cam.up, hand); }
+      const aspect = cssW / cssH, mp = RM() ? [0, 0] : mouseS;
       // a breath of parallax from the pointer, more in the open sky than in the opening view
       const B0 = look(cam.eye, cam.tgt, cam.up), pk = 0.012 * smooth(1.6, 2.6, p) * len(sub(cam.tgt, cam.eye));
       const eye = add(cam.eye, add(mul(B0.s, mp[0] * pk), mul(B0.u, -mp[1] * pk)));
-      const shx = cssW / cssH < 0.95 ? 0 : 0.2 * smooth(2.1, 2.7, p) * (1 - smooth(3.9, 4.35, p)) + 0.3 * smooth(3.95, 4.45, p) * (1 - smooth(5.05, 5.6, p));
+      const shx = cssW / cssH < 0.95 ? 0 : 0.25 * smooth(2.1, 2.7, p) * (1 - smooth(3.9, 4.35, p)) + 0.3 * smooth(3.95, 4.45, p) * (1 - smooth(5.05, 5.6, p));
       const B = look(eye, cam.tgt, cam.up), Pm = persp(cam.fov, aspect, 0.002, 2000, shx), VP = mul4(Pm, B.V), VPr = mul4(Pm, B.Vr), tanY = Math.tan(cam.fov / 2);
       const days = daysAt(p), jd = JD0 + days, far = smooth(1.9, 2.7, p), choose = smooth(5.1, 5.8, p);
       for (let i = 0; i < 4; i++) { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, null); }
@@ -434,14 +438,13 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       const lA = st ? win(p, 2.45, 4.05, 0.3) : 0, put = [];
       for (const id of IDS) { const L = LAB[id]; if (!L) continue; const q = lA > 0.002 && st ? proj(st.VP, st.pos[id]) : null;
         if (!q || q[0] < -60 || q[0] > cssW + 60 || q[1] < -30 || q[1] > cssH + 30) { L.el.style.opacity = '0'; continue; }
-        put.push({ L, id, x: q[0], y: q[1] }); }
-      // labels that would sit on one another step apart
-      put.sort((a, b) => a.y - b.y); for (let i = 1; i < put.length; i++) for (let j = 0; j < i; j++) { const a = put[j], b = put[i]; if (Math.abs(b.x - a.x) < 150 && Math.abs(b.y - a.y) < 17) b.y = a.y + 17; }
-      // Build 58: a name that would run off the right edge goes on the left of its planet; none sits under the words
+        put.push({ L, id, x: q[0], y: q[1], w: L.w || (L.w = L.el.offsetWidth || 120) }); }
+      // none of the names sits under the words
       const capR = []; el.querySelectorAll('.lp-cap').forEach((c) => { if (+c.style.opacity > 0.05) { const r = c.getBoundingClientRect(); capR.push([r.left - 12, r.top - 12, r.right + 12, r.bottom + 12]); } });
-      for (const { L, id, x, y } of put) {
-        const w = L.w || (L.w = L.el.offsetWidth || 120), flip = x + w > cssW - 6, lx = flip ? x - w : x;
-        L.el.classList.toggle('flip', flip);
+      const mid = put.length ? proj(st.VP, [0, 0, 0]) : null, where = beside(put, cssW, mid ? [{ x: mid[0] - 13, y: mid[1], w: 26 }] : []); // the Earth stays free
+      for (const [i, { L, id, w }] of put.entries()) {
+        const { x: lx, y, left } = where[i];
+        L.el.classList.toggle('flip', left);
         const hid = capR.some((r) => lx + w > r[0] && lx < r[2] && y + 8 > r[1] && y - 8 < r[3]);
         L.el.style.opacity = hid ? '0' : lA.toFixed(3); L.el.style.transform = `translate3d(${lx.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
         const lon = lonOf(id, st.jd), sg = Math.floor(lon / 30), txt = `${rashiPrimary(sg)} ${Math.floor(lon % 30)}°`; if (L.sub.textContent !== txt) { L.sub.textContent = txt; L.w = 0; }
@@ -495,7 +498,8 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     // ---------- the loop ----------
     // Build 63: the slow drift over the choices stops 20 s after the last scroll, touch, pointer move or key, so an idle
     // launch page stops drawing; any input starts it again
-    let lastAct = performance.now();
+    const turns = () => prog > 2.35 && prog < 3.95; // while the planets are the thing to look at
+    let byHand = null, lastAct = performance.now();
     const poke = () => { lastAct = performance.now(); };
     function frame(now) {
       raf = 0; if (!running) return;
@@ -505,8 +509,10 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       if (Math.abs(progT - prog) > 1e-4) { prog += (progT - prog) * k; dirty = true; } else if (prog !== progT) { prog = progT; dirty = true; }
       const mx = mouse[0] - mouseS[0], my = mouse[1] - mouseS[1]; if (Math.abs(mx) + Math.abs(my) > 1e-4 && prog > 1.5) { mouseS[0] += mx * (1 - Math.exp(-dt * 3)); mouseS[1] += my * (1 - Math.exp(-dt * 3)); dirty = true; }
       const drift = prog > 5.2 && !rm && now - lastAct < 20000; // the choices drift slowly over the paths, while someone is here
+      if (byHand.step(dt)) dirty = true;
       if (needSize) { needSize = false; sizeRT(); }
       if (dirty || drift) {
+        el.classList.toggle('lp-turns', turns());
         dirty = false; const t = (now - t0) / 1000;
         let st = null; try { st = draw(prog, t); } catch (e) { failed = true; el.classList.add('lp-nogl'); stop(); try { console.warn(e); } catch (er) { /* */ } place(null); return; }
         place(st);
@@ -544,7 +550,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     // where each part of the story sits on the scroll (in screens): [from, to]
     const CAPS = [
       { k: 'sun', a: 0.95, b: 1.8, h: 'Every day begins with the Sun.', p: 'Indian astrology watches nine lights and points in the sky, and the Sun comes first. They are called graha, and gati is the way they move. That is our name.' },
-      { k: 'road', a: 2.32, b: 2.92, h: 'One road through the stars.', p: 'Seen from the Earth, all nine travel the same narrow band of sky. It is divided into twelve signs, from Aries to Pisces. Here you see where each of them stands today.' },
+      { k: 'road', a: 2.32, b: 2.92, h: 'One road through the stars.', p: 'Seen from the Earth, all nine travel the same narrow band of sky. It is divided into twelve signs, from Aries to Pisces. Here you see where each of them stands today. Drag it sideways to turn it.' },
       { k: 'time', a: 3.32, b: 3.95, h: 'Scroll, and time runs.', p: 'The Moon goes round in about 27 days, Saturn takes about 29½ years. When the Earth and a planet pass each other, the planet seems to turn back for a while and draws a loop. These are the real paths of the next two years, with the distances drawn to fit.' },
       { k: 'chart', a: 4.45, b: 4.95, h: 'Hold one moment still, and the sky becomes a chart.', p: '' },
     ];
@@ -558,7 +564,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           ${CAPS.map((c) => `<section class="lp-cap" data-cap="${c.k}" data-a="${c.a}" data-b="${c.b}"><h2>${c.h}</h2><p>${c.p}</p></section>`).join('')}
           <div class="lp-date num" aria-hidden="true"><b></b><span></span></div>
           <div class="lp-chartbox"><div class="lp-chart"></div></div>
-          <header class="lp-top"><span class="lp-mini">Graha Gati</span><button type="button" class="lp-skip" data-lp="skip">Skip to the question</button></header>
+          <header class="lp-top"><button type="button" class="lp-mini" data-go="0">Graha Gati</button><span class="lp-ways"><button type="button" class="lp-skip" data-lp="watch" aria-label="Watch the film">Watch<i> the film</i></button><button type="button" class="lp-skip" data-lp="skip" aria-label="Skip to the question">Skip<i> to the question</i></button></span></header>
           <nav class="lp-rail" aria-label="Chapters">${RAIL.map(([n, l, p]) => `<button type="button" data-go="${p}" aria-label="${l}"><i>${n}</i><span>${l}</span></button>`).join('')}</nav>
         </div>
         <div class="lp-scroll">
@@ -583,6 +589,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           <section class="lp-choose lp-doors" aria-labelledby="lp-doors-h">
             <h2 id="lp-doors-h">Where would you like to go?</h2>
             <nav class="lp-gates" aria-label="Open"></nav>
+            <div class="lp-cinema">${filmHTML()}</div>
             <div class="lp-set">
               <button type="button" class="lp-chip" data-lp="loc">${ICON.pin}<span><small>Current location</small><b></b></span><em></em></button>
               <button type="button" class="lp-chip" data-lp="birth">${ICON.birth}<span><small>Birth details</small><b></b></span><em></em></button>
@@ -598,6 +605,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       sc.addEventListener('scroll', onScroll, { passive: true }); sc.addEventListener('scroll', poke, { passive: true });
       ['pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((ev) => el.addEventListener(ev, poke, { passive: true }));
       el.addEventListener('click', onClick);
+      byHand = turner(sc, { open: turns, still: RM, width: () => cssW });
       el.addEventListener('pointermove', (e) => {
         if (e.pointerType === 'mouse') { mouse = [e.clientX / Math.max(1, innerWidth) - 0.5, e.clientY / Math.max(1, innerHeight) - 0.5]; }
       });
@@ -608,6 +616,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           if (f.length) { const i = f.indexOf(document.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); } }
           return;
         }
+        if (byHand.key(e.key)) { e.preventDefault(); return; }
         if (e.key === 'Escape') { const shx = el.querySelector('.lp-sheet'); if (!shx.hidden) { e.preventDefault(); e.stopPropagation(); closeSheet(); } }
       });
       // the check begins when the answer is in sight, once
@@ -626,8 +635,17 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       box.replaceChildren(ask, answer, own, note);
       ask.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); view.querySelector('.fv-ask').click(); });
       const chart = madeUp(), wheel = el.querySelector('.lp-wheel');
-      if (chart) wheel.innerHTML = `${wheelSVG(chart)}<figcaption>A birth chart: the sky of one moment, laid over twelve parts of a life. This one belongs to a made-up person.</figcaption>`;
-      else wheel.remove();
+      if (chart) wheel.innerHTML = `${wheelSVG(chart)}<figcaption aria-live="polite">A birth chart: the sky of one moment, laid over twelve parts of a life. This one belongs to a made-up person. Touch a part to see what it stands for.</figcaption>`;
+      else { wheel.remove(); return; }
+      const touch = (e) => {
+        let part = e.target.closest('.lw-part'); if (!part || (e.key && !['Enter', ' ', 'ArrowLeft', 'ArrowRight'].includes(e.key))) return;
+        if (e.key) { e.preventDefault(); part = wheel.querySelector(`.lw-part[data-h="${nextPart(+part.dataset.h, e.key)}"]`); part.focus(); }
+        wheel.querySelectorAll('.lw-part').forEach((x) => x.setAttribute('tabindex', x === part ? '0' : '-1'));
+        wheel.querySelectorAll('.lw-part').forEach((x) => x.classList.toggle('on', x === part));
+        wheel.querySelectorAll('.lw-dot').forEach((x) => x.classList.toggle('on', x.dataset.h === part.dataset.h));
+        wheel.querySelector('figcaption').innerHTML = partHTML(+part.dataset.h, chart);
+      };
+      wheel.addEventListener('click', touch); wheel.addEventListener('keydown', touch);
     }
     // the made-up person's chart (demo.js), from the engine and at this moment, so that a tick says what it seems to say
     function madeUp() {
@@ -648,10 +666,17 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       const b = e.target.closest('[data-lp]'); if (!b) return;
       const k = b.dataset.lp;
       if (k === 'skip') { goTo(6); return; }
+      if (k === 'film' || k === 'watch') { film(); return; }
       if (k === 'loc') { locSheet(); return; }
       if (k === 'birth') { birthSheet(); return; }
       if (k === 'kundali' && !S.natal) { birthSheet(k); return; }
       go(k);
+    }
+    // the Life story, in its place on the page; one press loads it and plays it
+    function film() {
+      const place = el.querySelector('.lp-cinema'); if (!place.querySelector('video')) place.innerHTML = playerHTML();
+      sc.scrollTo({ top: sc.scrollTop + place.getBoundingClientRect().top - (sc.clientHeight - place.offsetHeight) / 2, behavior: 'auto' });
+      const v = place.querySelector('video'); v.focus({ preventScroll: true }); v.play().catch(() => { /* the browser waits for a press on its own button */ });
     }
     // ---------- leaving ----------
     function go(k) {
@@ -667,7 +692,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       view.querySelector('h1').textContent = 'Today, from where you stand.';
       view.querySelector('.fv-lead').textContent = 'The wheel shows the planets at this moment. Scroll on for what moves today, what changes next, and the almanac.';
     }
-    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
+    function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); const v = el.querySelector('video'); if (v) v.pause(); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
     // ---------- the two editors ----------
     function sheet(html, focusSel) {
       const s = el.querySelector('.lp-sheet'), b = s.querySelector('.lp-sh'); b.innerHTML = html; s.hidden = false; requestAnimationFrame(() => s.classList.add('in'));
