@@ -109,3 +109,23 @@ def test_the_baseline_is_what_is_here():
     kept = json.loads(gate.BASELINE.read_text())["candidate"]
     now = gate.fingerprint(gate.prompt_texts(), kept["model"]["model"])
     assert (now["prompts"], now["rules"]) == (kept["prompts"], kept["rules"])
+
+
+def test_an_answer_may_become_dearer_only_with_a_reason_and_quality_never_worse():
+    """ADR 0167: a line more for each question costs a little, and the owner wants it. Nothing else gets through this door."""
+    limits = {
+        "cost": {"per_answer_usd": {"max": 0.002, "why": ""}},
+        "claims": {"planted_found": {"min": 0.5, "why": ""}},
+    }
+    before = {"candidate": {}, "metrics": {"cost.per_answer_usd": 0.000871, "claims.planted_found": 0.6}}
+
+    def decision(usd, found, **how):
+        now = {"cost": {"per_answer_usd": usd}, "claims": {"planted_found": found}}
+        return gate.decide({}, now, limits, before, False, **how)
+
+    assert decision(0.000877, 0.6)["decision"] == "rejected"
+    allowed = decision(0.000877, 0.6, dearer="the karakas")
+    assert (allowed["decision"], allowed["dearer"]) == ("accepted", "the karakas")
+    assert decision(0.000877, 0.59, dearer="the karakas")["decision"] == "rejected"  # quality
+    assert decision(0.0021, 0.6, dearer="the karakas")["decision"] == "rejected"  # the limit itself
+    assert decision(0.000877, 0.6, dearer=" ")["decision"] == "rejected"  # no reason

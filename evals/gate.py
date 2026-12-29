@@ -264,16 +264,19 @@ def changed(candidate: dict[str, Any], baseline: dict[str, Any]) -> list[str]:
 
 
 def decide(candidate: dict[str, Any], results: dict[str, Any], thresholds: dict[str, Any], baseline: dict[str, Any],
-           with_claude: bool) -> dict[str, Any]:  # fmt: skip
+           with_claude: bool, dearer: str = "") -> dict[str, Any]:  # fmt: skip
+    """``dearer``: why an answer may cost more than before. For the cost alone, below its limit, and kept with the decision (ADR 0167)."""
     wanted = {k: v for k, v in thresholds.items() if with_claude or k not in PAID}
     checked, now = checks(results, wanted), metrics(results)
     worse, what = regressions(now, baseline["metrics"], thresholds), changed(candidate, baseline["candidate"])
+    if dearer.strip():
+        worse = [r for r in worse if r["metric"] != "cost.per_answer_usd"]
     reasons = [f"{c['suite']}.{c['metric']} = {c['value']} (needs {c['threshold']})" for c in checked if not c["ok"]]
     reasons += [f"{r['metric']} worse than the baseline: {r['baseline']} then, {r['candidate']} now" for r in worse]
     if baseline["candidate"] and "model.model" in what and not with_claude:
         reasons.append("the model changed, and it was not asked (--claude)")
     return {"decision": "rejected" if reasons else "accepted", "reasons": reasons, "changed": what, "checks": checked,
-            "regressions": worse, "metrics": now}  # fmt: skip
+            "regressions": worse, "metrics": now, **({"dearer": dearer} if dearer.strip() else {})}  # fmt: skip
 
 
 def record(candidate: dict[str, Any], verdict: dict[str, Any], model: str | None) -> Path:
@@ -295,6 +298,9 @@ def main() -> int:
     ap.add_argument("--model", default=care.CLOUD_MODEL)
     ap.add_argument("--record", action="store_true", help="keep the decision")
     ap.add_argument("--accept", action="store_true", help="an accepted candidate becomes the new baseline")
+    ap.add_argument(
+        "--dearer", default="", metavar="REASON", help="an answer may cost more, for this reason, below its limit"
+    )
     args = ap.parse_args()
     thresholds = yaml.safe_load(THRESHOLDS.read_text())
     texts = prompt_texts()
@@ -326,7 +332,7 @@ def main() -> int:
         print(f"{name} ({time.perf_counter() - began:.1f} s): {json.dumps(shown)}", flush=True)
     candidate = fingerprint(texts, args.model)
     baseline = json.loads(BASELINE.read_text()) if BASELINE.exists() else {"candidate": {}, "metrics": {}}
-    verdict = decide(candidate, results, thresholds, baseline, args.claude)
+    verdict = decide(candidate, results, thresholds, baseline, args.claude, args.dearer)
     print(f"\nchanged since the baseline: {', '.join(verdict['changed']) or 'nothing'}")
     print(f"gate: {verdict['decision']}", *(f"- {r}" for r in verdict["reasons"]), sep="\n")
     if args.record:

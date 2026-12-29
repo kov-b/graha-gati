@@ -45,7 +45,7 @@ positions were checked. A position counts only when the check would also have no
 | The gate | See below |
 
 `make gate` decides whether a change of a prompt, a rule, the model or the search may ship. Each number has [a limit with its reason](../evals/data/thresholds.yaml). It fails when a limit is missed,
-when a number is worse than [in the last accepted run](../evals/data/baseline.json), when a suite didn't run, or when the model changed and nobody asked it.
+when a number is worse than [in the last accepted run](../evals/data/baseline.json) (only an answer's cost may rise, below its limit and with a reason that is kept), when a suite didn't run, or when the model changed and nobody asked it.
 [The last accepted run](../evals/data/decisions/) has 21 red-team questions, 72 true and false statements, 140 care scenarios in English, Hindi and Telugu, and a search that finds the right entry among
 its first five for 80% of 40 questions.
 
