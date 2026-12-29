@@ -117,6 +117,9 @@ LIST = [
 NOT_THE_LIST = [
     "what do my planets mean", "where are the planets today", "which planet is good for my marriage", "What are planets?", "tell me about my house",
     "which planets are strong in my chart", "Which planet rules my 10th house?", "what do the planets say about my job", "tell me about my chart", "all",
+    # a reading, not the list: "say" and "tell" without a word of place
+    "What do my planets say about me?", "What do my planets say?", "What can my planets tell me?", "Tell me what my planets say",
+    "What planets are in my chart and what do they say",
 ]  # fmt: skip
 
 

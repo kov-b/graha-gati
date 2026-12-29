@@ -654,6 +654,13 @@ def test_whose_position_it_is_counts_too(form):
     ("Saturn, which governs steady discipline, sits in your 2nd house.", True),
     ("Saturn, which governs steady discipline, sits in your 5th house.", False),
     ("Rahu and Ketu sit across your 1st and 7th houses.", True), ("Rahu and Ketu sit across your 6th and 12th houses.", False),
+    # "empty except for" says which planets are there, and is checked as that; it was read as "empty" and called wrong
+    ("Your 10th house is empty except for the Moon.", False), ("Your 12th house is empty except for Venus.", True),
+    ("Your 10th house has no planet except the Moon.", False), ("Your 11th house is empty except for Saturn.", True),
+    ("Apart from the Moon, your 10th house is empty.", False), ("Apart from Venus, your 12th house is empty.", True),
+    ("Your 12th house is empty except for the Sun, Jupiter, Venus and Ketu.", False),
+    ("Your 12th house is empty except for Venus and the Sun.", True),
+    ("Your 11th house is empty, but Jupiter aspects it.", False),  # "but" alone names no occupant
 ])  # fmt: skip
 def test_more_ways_to_say_who_stands_where(says, wrong):
     assert bool(claims.examine(says, CHART, today=CHART.today).wrong) is wrong

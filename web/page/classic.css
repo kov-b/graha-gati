@@ -3799,4 +3799,5 @@ body.rm .guide-ring { transition: none; }
 .kk-legend { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 0 16px .5rem; font-size: 13px; color: var(--fg-3); }
 .kk-legend i { display: inline-block; width: 10px; height: 10px; border: 1px solid var(--line-3); border-radius: 2px; vertical-align: -1px; margin-left: 6px; }
 .kk-legend i.on { background: var(--good); border-color: var(--good); }
+.kk-legend > :last-child { margin-left: auto; } /* on a phone the window's last day wraps to the right, not under the first */
 .kk-tbl tr.kk-on td:first-child { box-shadow: inset 3px 0 0 var(--good); }

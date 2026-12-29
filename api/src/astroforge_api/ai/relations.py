@@ -133,6 +133,14 @@ _EMPTY: Final = tuple(re.compile(p, re.IGNORECASE) for p in (
     r"\bno\s+(?:natal\s+)?(?:planets?|grahas?)\s+(?P<between>)(?:sits?|sitting|stands?|standing|is|are|occup\w+|falls?|in)\s+(?:in\s+|placed\s+in\s+)?(?:the|your)\s+(?P<n>\d{1,2})(?:st|nd|rd|th)\b",
     rf"\b(?P<s>{_S})\s*,\s*which\s+(?P<between>)is\s+(?:also\s+)?{_NOBODY}\b(?!\s+of\s+(?!(?:any\s+)?(?:planets?|grahas?)\b))",
 ))  # fmt: skip
+#: "your 10th house is empty except for the Moon", "apart from Venus, your 12th house is empty": the house holds only
+#: those, which is checked as such, and is no claim that it is empty
+_GRAHAS_NAMED: Final = rf"(?P<who>(?:the\s+)?(?:{_G})(?:\s*(?:,|\band\b)\s*(?:the\s+)?(?:{_G}))*)"
+_BUT_FOR: Final = r"(?:except(?:\s+for)?|but\s+for|save\s+for|apart\s+from|aside\s+from|other\s+than)"
+_EXCEPT_AFTER: Final = re.compile(
+    rf"^\s*,?\s*{_BUT_FOR}\s+{_GRAHAS_NAMED}\b(?=\s*(?:[.,;:!?)]|$|\b(?:in|at|there|itself)\b))", re.IGNORECASE
+)
+_EXCEPT_BEFORE: Final = re.compile(rf"\b{_BUT_FOR}\s+{_GRAHAS_NAMED}\s*,\s*(?:(?:the|your)\s+)?$", re.IGNORECASE)
 #: "Saturn, which sits in your 5th house of play, and the house itself is empty": the one before that
 _ANOTHER_HOUSE: Final = re.compile(
     rf"\b{_N}\s+house\b|\b(?:and|but|while|so)\s+(?:the|that|this|your)\s+house\b", re.IGNORECASE
@@ -371,9 +379,11 @@ def _each_aspect(sentence: str, reader: _Reader, uncut: str) -> Iterable[Found]:
 def _empty(sentence: str, chart: Chart) -> Iterable[Found]:
     for pattern in _EMPTY:
         for m in pattern.finditer(sentence):
+            but = _EXCEPT_AFTER.search(sentence[m.end() :]) or _EXCEPT_BEFORE.search(sentence[: m.start()])
+            rest = sentence.replace(but[0], " ") if but else sentence
             if (
                 _NOT.search(_NO_GRAHA.sub("", m[0]))
-                or (m.groupdict().get("n") and _FROM_THE_MOON.search(sentence))
+                or (m.groupdict().get("n") and _FROM_THE_MOON.search(rest))
                 or _ANOTHER_HOUSE.search(m["between"])
             ):
                 continue
@@ -385,6 +395,17 @@ def _empty(sentence: str, chart: Chart) -> Iterable[Found]:
                 continue
             there = [g for g in NINE if chart.birth.signs[g] == sign]
             house = f"the {chart.house(sign)}"
+            if but:
+                only = [g for g in NINE if re.search(rf"\b{g}\b", but["who"], re.IGNORECASE)]
+                said = " and ".join(only)
+                yield Found(
+                    house,
+                    f"holds only {said}",
+                    ""
+                    if set(only) == set(there)
+                    else f"{SIGNS_EN[sign]}, with {' and '.join(there) or 'nothing'} in it at birth",
+                )
+                continue
             yield Found(
                 house, "is empty", f"{SIGNS_EN[sign]}, with {' and '.join(there)} in it at birth" if there else ""
             )

@@ -66,6 +66,12 @@ _THE_PLANETS: Final = re.compile(
     r"\b(?:planets|grahas|(?:each|every) (?:planet|graha)|(?:planet(?:ary)?|graha) (?:placements|positions))\b"
 )
 _WHICH_IN_WHICH: Final = re.compile(r"\bwhich (?:planet|graha)s?\b.*\b(?:which|what) (?:houses?|signs?)\b")
+#: "what do my planets say about me" asks for a reading: "say" and "tell" want the list only with a word of place beside them
+_A_READING: Final = frozenset(["say", "saying", "tell"])
+_OF_PLACE: Final = frozenset(
+    ["placed", "placement", "placements", "position", "positions", "where", "house", "houses", "sign", "signs", "sit",
+     "sits", "stand", "standing", "stands", "list", "table"]
+)  # fmt: skip
 
 
 @dataclass(frozen=True)
@@ -92,6 +98,8 @@ def all_the_planets(question: str) -> bool:
     if not words or not _FOR_THE_LIST.issuperset(words):
         return False
     q = " ".join(words)
+    if _A_READING & {*words} and not _OF_PLACE & {*words}:
+        return False
     return bool(_WHICH_IN_WHICH.search(q)) or (
         bool(_THE_PLANETS.search(q)) and bool({"my", "chart", "kundli", "kundali", "horoscope"} & {*words})
     )
