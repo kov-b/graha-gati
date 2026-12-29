@@ -1,5 +1,5 @@
 // A festival that somebody has seen in India's official calendar on another day than ours stands on both (ADR 0169).
-// The day here is made up for the test. The real data are still empty.
+// The entry here is made up for the test, so that it holds whatever the real data say.
 import { readFileSync } from 'node:fs';
 import { beforeAll, expect, it, vi } from 'vitest';
 import '../src/engine/index';

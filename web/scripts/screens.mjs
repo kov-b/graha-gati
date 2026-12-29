@@ -80,6 +80,8 @@ await new Promise((ready) => server.listen(0, '127.0.0.1', ready));
 const HERE = `http://127.0.0.1:${server.address().port}`;
 
 const press = (selector) => async (page) => {
+  // the part of the page it is in may still be on its way: a fixed wait was too short once (29 December 2026)
+  await page.locator(selector).first().waitFor({ state: 'attached' });
   await page.evaluate((s) => document.querySelector(s).click(), selector);
 };
 const tab = (name) => ({ at: '/', kept: { mode: 'transits' }, go: press(`[data-tab="${name}"]`) });
