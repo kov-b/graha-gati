@@ -72,6 +72,10 @@ _OF_PLACE: Final = frozenset(
     ["placed", "placement", "placements", "position", "positions", "where", "house", "houses", "sign", "signs", "sit",
      "sits", "stand", "standing", "stands", "list", "table"]
 )  # fmt: skip
+#: "what do my planets and houses say", "what can my placements tell me": the chart is asked to speak, wherever its planets are
+_THE_CHART_SPEAKS: Final = re.compile(
+    r"\b(?:planets?|grahas?|houses?|signs?|placements?|positions?|they)\s+(?:can\s+|could\s+)?(?:say|tell)\b"
+)
 
 
 @dataclass(frozen=True)
@@ -99,6 +103,8 @@ def all_the_planets(question: str) -> bool:
         return False
     q = " ".join(words)
     if _A_READING & {*words} and not _OF_PLACE & {*words}:
+        return False
+    if "what" in words and _THE_CHART_SPEAKS.search(q):
         return False
     return bool(_WHICH_IN_WHICH.search(q)) or (
         bool(_THE_PLANETS.search(q)) and bool({"my", "chart", "kundli", "kundali", "horoscope"} & {*words})

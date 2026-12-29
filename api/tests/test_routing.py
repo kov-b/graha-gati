@@ -112,7 +112,8 @@ def test_a_word_alone_makes_no_question_private(chart, q):
 #: the first two are what a visitor typed on the live page on 29 December 2026
 LIST = [
     "tell about all my planet placements", "give me text saying which planet in which house", "What are my planet positions?", "list all planets in my chart",
-    "Where are my planets?", "which planets are in which signs", "Show me each planet and its house in my kundali", "please give me all my graha positions",
+    "Where are my planets?", "which planets are in which signs", "tell me where my planets are", "can you tell me the signs of all my planets",
+    "all my planets tell me which house they are in", "Show me each planet and its house in my kundali", "please give me all my graha positions",
 ]  # fmt: skip
 NOT_THE_LIST = [
     "what do my planets mean", "where are the planets today", "which planet is good for my marriage", "What are planets?", "tell me about my house",
@@ -120,6 +121,9 @@ NOT_THE_LIST = [
     # a reading, not the list: "say" and "tell" without a word of place
     "What do my planets say about me?", "What do my planets say?", "What can my planets tell me?", "Tell me what my planets say",
     "What planets are in my chart and what do they say",
+    # the planets do the saying: a word of place beside them changes nothing
+    "What do my planets and houses say about me?", "What do my planets in each house say about me?", "What do the signs of my planets tell me?",
+    "Tell me what the planets in my houses say", "What do my planet positions say about me?", "What can my planet placements tell me?",
 ]  # fmt: skip
 
 
