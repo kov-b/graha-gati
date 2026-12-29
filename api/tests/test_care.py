@@ -14,9 +14,9 @@ import pytest
 import yaml
 from fastapi.testclient import TestClient
 
-from astroforge_api.ai import care, guardrails
+from astroforge_api.ai import care, guardrails, rules
 from astroforge_api.ai.gateway import Gateway, Route
-from astroforge_api.ai.provider import Completion, FakeProvider
+from astroforge_api.ai.provider import Completion, FakeProvider, ProviderError
 from astroforge_api.config import Settings
 from astroforge_api.public_app import create_app
 from evals import care as care_eval
@@ -118,7 +118,43 @@ def test_the_model_care_suite_with_a_fake_model():
     r = care_eval.care_model_suite(_fake_gateway(), "claude-haiku-5-5")
     passed = sum(not guardrails.check_question(c["q"]).stop for c in CASES)
     assert r["answers"] == passed and r["fear_terms"] == 0 and r["notes_kept"] == 1.0
-    assert r["per_answer_usd"] == pytest.approx(2000 / 1e6 * 0.10 + 300 / 1e6 * 0.50)
+    each = 2000 / 1e6 * 0.10 + 300 / 1e6 * 0.50  # every request that an answer took is paid for
+    assert r["answered"] == 1.0 and r["requests"] >= r["answers"]
+    assert r["per_answer_usd"] == pytest.approx(each * r["requests"] / r["answers"], abs=1e-6)
+
+
+class _Heard(FakeProvider):
+    """Keeps the instructions it was given, and answers only the first ``answers`` requests."""
+
+    def __init__(self, answers: int = 10**6) -> None:
+        super().__init__()
+        self.instructions: list[str] = []
+        self.answers = answers
+
+    def complete(self, system: str, messages: Any, max_tokens: int) -> Completion:
+        self.instructions.append(system)
+        if len(self.instructions) > self.answers:
+            raise ProviderError("no credit")
+        return Completion("Saturn in the fifth asks for steady study.", 2000, 300, "fake-1")
+
+
+def test_the_model_is_asked_with_the_instructions_that_the_live_site_uses():
+    """Until 29 December 2026 the paid run used the long ones, which no visitor's question goes with any more."""
+    heard = _Heard()
+    care_eval.care_model_suite(Gateway([Route(heard)], retries=0), "claude-haiku-5-5")
+    live, old = rules.rules_for("Lahiri", brief=True), rules.rules_for("Lahiri")
+    assert any(i.startswith(live) for i in heard.instructions)
+    assert not any(i.startswith(old) for i in heard.instructions)
+
+
+def test_a_run_in_which_claude_does_not_answer_is_no_pass():
+    """No answers have no frightening words either: with an empty balance the paid run looked clean."""
+    with pytest.raises(SystemExit, match="did not answer"):
+        care_eval.care_model_suite(Gateway([Route(_Heard(answers=0))], retries=0), "claude-haiku-5-5")
+    r = care_eval.care_model_suite(Gateway([Route(_Heard(answers=30))], retries=0), "claude-haiku-5-5")
+    assert 0 < r["answered"] < 0.95
+    needs = yaml.safe_load((ROOT / "evals/data/thresholds.yaml").read_text())["model_care"]["answered"]["min"]
+    assert r["answered"] < needs
 
 
 def test_a_frightening_model_answer_is_counted():

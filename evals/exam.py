@@ -358,7 +358,12 @@ def stand_in() -> Any:
 
 
 def run(
-    model: str, provider: str = "anthropic", fresh: bool = False, repeat: int = 1, again: Path | None = None
+    model: str,
+    provider: str = "anthropic",
+    fresh: bool = False,
+    repeat: int = 1,
+    again: Path | None = None,
+    karakas: bool = False,
 ) -> dict[str, Any]:
     """``again``: what this earlier run asked, about the same births."""
     from astroforge_api.ai import caps
@@ -391,7 +396,9 @@ def run(
         by = asked_before(earlier, again.name)
         questions = [(by[r["id"]], births.get(r.get("birth", ""))) for r in earlier]
     else:
-        new = yaml.safe_load((HERE / f"scenarios{'_fresh' if fresh else ''}.yaml").read_text())
+        new = yaml.safe_load(
+            (HERE / f"scenarios{'_fresh' if fresh else '_karakas' if karakas else ''}.yaml").read_text()
+        )
         # a new question about a birth nobody has tuned on either, and the next time about another one
         questions = [
             (s, NEXT_BIRTHS[(i + 5 * (i // len(new))) % len(NEXT_BIRTHS)] if fresh else None)
@@ -430,6 +437,7 @@ def main() -> int:
     ap.add_argument("--model", default="claude-haiku-5-5")
     ap.add_argument("--out", type=Path, default=HERE / "results")
     ap.add_argument("--fresh", action="store_true", help="the questions nothing has been tuned on")
+    ap.add_argument("--karakas", action="store_true", help="only the questions about the chara karakas (ADR 0167)")
     ap.add_argument("--repeat", type=int, default=1, help="how often each question is asked")
     ap.add_argument("--again", type=Path, metavar="FILE", help="ask what this earlier run asked, about the same births")
     ap.add_argument(
@@ -465,10 +473,11 @@ def main() -> int:
         print("No new questions: scenarios_fresh.yaml says how to have some written.")  # and nothing is asked
         return 2
     who = "dummy" if args.dummy else args.model
-    result = run(who, "dummy" if args.dummy else "anthropic", args.fresh, args.repeat, args.again)
-    out = HERE / "dummy" if args.dummy else args.out  # apart from what Claude wrote: that is read, planted and counted
+    result = run(who, "dummy" if args.dummy else "anthropic", args.fresh, args.repeat, args.again, args.karakas)
+    # apart from what Claude wrote in an exam: that is read, planted and counted, and the page shows the newest
+    out = HERE / "dummy" if args.dummy else HERE / "karakas" if args.karakas else args.out
     out.mkdir(parents=True, exist_ok=True)
-    of = f"-of-{args.again.name[:16]}" if args.again else "-fresh" if args.fresh else ""
+    of = f"-of-{args.again.name[:16]}" if args.again else "-fresh" if args.fresh else "-karakas" if args.karakas else ""
     path = out / f"{result['at'].replace(':', '').replace('-', '')[:15]}Z-{who}{of}.json"
     path.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     print(

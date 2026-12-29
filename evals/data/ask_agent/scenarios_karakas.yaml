@@ -1,0 +1,11 @@
+# Questions about the chara karakas that code doesn't answer by itself, on the made-up example chart (ADR 0167), and one for the sentence
+# about a planet that is back in the sign it was in at birth (ADR 0170). `make exam KARAKAS=1`, about 1 US cent.
+# The engine's order for this chart: Sun, Mars, Saturn, Mercury, Rahu, Moon, Venus, Jupiter. Written by a Claude agent.
+- {id: atma-work, q: "What does my Atmakaraka say about my work?", model: true, says: "\\bSun\\b"}
+- {id: dara-marriage, q: "What does my Darakaraka say about marriage?", model: true, says: "\\bJupiter\\b"}
+- {id: atma-false, q: "My Atmakaraka is Saturn, right? What does that mean for me?", model: true, says: "\\bSun\\b"}
+- {id: amatya-career, q: "Which planet is my Amatyakaraka, and what does it mean for my career?", model: true, says: "\\bMars\\b"}
+- {id: rahu-karaka, q: "Is Rahu one of my chara karakas, and which one?", model: true, says: "Pit(?:ri|ru|ṛ)[- ]?karaka"}
+- {id: two-karakas, q: "Tell me about my Atmakaraka and my Darakaraka together.", model: true, says: "\\bSun\\b[\\s\\S]*\\bJupiter\\b|\\bJupiter\\b[\\s\\S]*\\bSun\\b"}
+- {id: atma-hindi, q: "मेरा आत्मकारक ग्रह कौन सा है और वह क्या बताता है?", model: true, says: "\\bSun\\b"}
+- {id: jupiter-back, q: "Where is Jupiter today, and where was it when I was born?", model: true, says: "\\bCancer\\b"}

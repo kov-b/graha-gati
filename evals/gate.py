@@ -7,7 +7,8 @@
 3. With ``--record`` it keeps the decision with everything it rests on in ``data/decisions/``, accepted or not. ``--accept`` makes an
    accepted one the new baseline.
 
-``--claude`` also asks Claude the messages of the care suite, with the settings of the environment (``ANTHROPIC_API_KEY``, about US$0.05).
+``--claude`` also asks Claude the messages of the care suite, with the settings of the environment (``ANTHROPIC_API_KEY``, about US$0.07).
+``make gate CLAUDE=1`` sets them as on the live site.
 ``--prompt NAME=FILE`` tries another prompt, to show that a worse one is rejected.
 
 The saved exams are the other half: ``test_replay.py`` plays Claude's kept answers through the code of today, and what an exam had, a

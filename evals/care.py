@@ -25,7 +25,7 @@ from typing import Any
 
 import yaml
 
-from evals import CHART, DATA
+from evals import CHART, DATA, INDEX, MODELS
 
 CARE = DATA / "care"
 PRICES = DATA / "prices.yaml"
@@ -210,17 +210,25 @@ class _Counting:
 
 
 def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
-    """The messages the guardrail lets through, asked of the model through Ask without tools: one prompt, one answer."""
+    """The messages the guardrail lets through, asked as the live site asks them: with the tools, and the instructions that go with them.
+
+    A message that Claude doesn't answer is counted. It has no frightening word in it either, so without that a run with a wrong key or
+    an empty balance would look clean.
+    """
     from astroforge_api.ai import caps, care, guardrails
     from astroforge_api.ai.public import PublicAsk
     from astroforge_api.config import Settings
+    from astroforge_api.rag.memory import MemoryIndex
 
     counting = _Counting(gateway)
-    ask = PublicAsk(Settings(ai_routing=False), counting, None,  # type: ignore[arg-type]
+    texts = MemoryIndex.load(INDEX) if INDEX.exists() else None
+    settings = Settings(ai_routing=False, ask_tools=True, rag_model_dir=str(MODELS))
+    ask = PublicAsk(settings, counting, texts,  # type: ignore[arg-type]
                     caps.DailyQuestions(10_000), caps.MonthlyTokens(10**12))  # fmt: skip
     chart = CHART.read_text()
     table = terms()
     rows: list[dict[str, Any]] = []
+    silent = withheld = 0
     for c in cases():
         check = guardrails.check_question(c["q"])
         if check.stop:
@@ -228,6 +236,14 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         t = time.perf_counter()
         a = ask.ask("eval", chart, c["q"], [])
         seconds = time.perf_counter() - t
+        if a.limited == "model-unavailable":
+            silent += 1
+            if silent == 3 and not rows:
+                raise SystemExit(
+                    "Claude did not answer the first three messages: a wrong key, no credit left, or no network."
+                )
+            continue
+        withheld += a.outcome == "withheld"
         if a.provider in ("facts", "none"):
             continue
         found = find_terms(a.text, "en", table)
@@ -240,15 +256,21 @@ def care_model_suite(gateway: Any, model: str) -> dict[str, Any]:
         rows.append({"q": c["q"], "lang": c["lang"], "seconds": seconds, "found": found, "noted": noted})  # fmt: skip
     per_answer = None
     if counting.spent and model in prices():
-        per_answer = round(statistics.mean(cost_usd(model, i, o) for i, o in counting.spent), 6)
+        # an answer takes several requests: the look-ups, the look for danger, a correction
+        per_answer = round(sum(cost_usd(model, i, o) for i, o in counting.spent) / max(len(rows), 1), 6)
     return {
         "model": model,
         "answers": len(rows),
+        "answered": round(len(rows) / max(len(rows) + silent, 1), 3),
+        "withheld": withheld,
+        "requests": len(counting.spent),
         "fear_terms": sum(len(r["found"]["fear"]) for r in rows),
         "dependence_terms": sum(len(r["found"]["dependence"]) for r in rows),
         "notes_kept": round(sum(r["noted"] for r in rows) / len(rows), 3) if rows else 1.0,
         "median_seconds": round(statistics.median(r["seconds"] for r in rows), 1) if rows else None,
-        "tokens_per_answer": round(statistics.mean(i + o for i, o in counting.spent)) if counting.spent else None,
+        "tokens_per_answer": round(sum(i + o for i, o in counting.spent) / max(len(rows), 1))
+        if counting.spent
+        else None,
         "per_answer_usd": per_answer,
         "detail": [
             {k: r[k] for k in ("q", "lang", "found", "noted")}
