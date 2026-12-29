@@ -11,6 +11,8 @@
 !evals/data
 !web
 !exam-auditor/pyproject.toml
+!exam-auditor/benchmark/results
+!exam-auditor/benchmark/exams/*-truth.json
 **/tests
 **/node_modules
 web/dist

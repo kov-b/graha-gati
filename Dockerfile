@@ -12,6 +12,8 @@ COPY web ./
 COPY engine/src/astrology_core/data /src/engine/src/astrology_core/data
 COPY api/src/astroforge_api/ai /src/api/src/astroforge_api/ai
 COPY evals/data /src/evals/data
+# the About page takes the exam auditor's numbers from its results
+COPY exam-auditor/benchmark /src/exam-auditor/benchmark
 RUN npm run build
 
 # ---------- the service ----------
