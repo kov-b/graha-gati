@@ -934,6 +934,11 @@ _BORN_UNDER: Final = re.compile(
 )
 #: the Moon's, as everybody means it
 _MY_STAR: Final = re.compile(rf"\byour\s+nakshatra\s+(?:is|was)\s+(?P<star>{_STAR})\b", re.IGNORECASE)
+#: "with Mula as the birth star" of the ascendant's, "your birth star Rohini"
+_AS_BIRTH_STAR: Final = re.compile(
+    rf"\b(?:(?P<a>{_STAR})\s+(?:as|is)\s+(?:the|your)\s+birth\s+(?:star|nakshatra)(?!\s+of\b)|(?:the|your)\s+birth\s+(?:star|nakshatra)\s+(?P<b>{_STAR}))\b",
+    re.IGNORECASE,
+)
 #: "as strong as the Sun's in Aries" says nothing of this Sun, and "its degree is the 10th of Aries" nothing of a house
 _ANOTHERS: Final = re.compile(
     rf"\b(than|as)\s+(?:(?:the|your)\s+)?(?:{_G})['\u2019]s\s+(?:in|at)\s+(?:the\s+)?(?:(?:{_S})|\d{{1,2}}(?:st|nd|rd|th)(?:\s+house)?)\b"
@@ -1663,6 +1668,12 @@ class _Checker:
                 fits.add(self.ascendant_star)
             self.report.checked += 1
             self._add(Wrong("Moon", "star", _star_named(m["star"]), birth_star), _star_named(m["star"]) not in fits)
+        for m in _AS_BIRTH_STAR.finditer(sentence):
+            star, birth_star = _star_named(m["a"] or m["b"]), self.planets["Moon"].nakshatra.name
+            if re.search(r"\b(?:if|were|would)\b|\?\s*$", sentence, re.IGNORECASE):
+                continue
+            self.report.checked += 1
+            self._add(Wrong("Moon", "star", star, birth_star), star != birth_star)
         for m in _BIRTH_SIGN.finditer(_FROM_MOON.sub(" ", sentence)):
             planet = self.planets.get(m[2].capitalize())
             if planet is not None:

@@ -1137,3 +1137,29 @@ def test_a_house_said_to_be_empty_is_not_where_the_planet_is(nobody):
     # and a planet that is said to be where it isn't is noticed as before
     wrong = said.replace(claims.nth(right), claims.nth(right % 12 + 1))
     assert claims.examine(wrong, chart, chart.ayanamsa_name, chart.today).wrong
+
+
+@pytest.mark.parametrize("said", [
+    "Your ascendant is Leo, with {star} as the birth star.",
+    "Your ascendant is Leo, with {star} as the birth star, not Sagittarius.",
+    "The rising sign is Leo, with {star} as your birth star, and Mars in the 9th.",
+    "{star} is your birth star.",
+    "Your birth star {star} belongs to the Moon.",
+    "The Moon stands in Taurus, in the birth star {star}.",
+])  # fmt: skip
+def test_the_birth_star_is_the_moons_and_not_the_ascendants(said):
+    """ "With Mula as the birth star": it was the ascendant's, three times in the two exams of 30 December 2026."""
+    moons = CHART.planet("Moon").nakshatra.name
+    other = "Mula"
+    assert moons != other
+    assert claims.examine(said.format(star=moons), CHART, today=CHART.today).wrong == []
+    [wrong] = claims.examine(said.format(star=other), CHART, today=CHART.today).wrong
+    assert (wrong.graha, wrong.kind, wrong.said, wrong.engine) == ("Moon", "star", other, moons)
+
+
+@pytest.mark.parametrize("said", [
+    "Mula is not your birth star.", "Mula isn't your birth star.", "Were Mula your birth star, the first period would be Ketu's.", "Your brother has Mula as his birth star.",
+    "Is Mula your birth star?", "Jupiter sits in the 12th house, with Pushya as its birth star.", "Leo was rising, with Mula as the birth star of the ascendant.",
+])  # fmt: skip
+def test_a_birth_star_that_is_denied_or_somebody_elses_is_left_alone(said):
+    assert claims.examine(said, CHART, today=CHART.today).wrong == []
