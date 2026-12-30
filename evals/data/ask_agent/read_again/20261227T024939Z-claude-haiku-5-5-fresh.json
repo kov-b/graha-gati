@@ -1,0 +1,378 @@
+{
+ "about": "Read one by one beside each chart by six fresh Claude sessions, twelve answers each. They had seen neither the code nor the rules' verdicts nor each other, and worked from one page (reading.md). Not an independent reader: Claude read Claude. Read on 30 December. The first reading, by the Claude agent that led the work, stays in read/. What it had called no good answer stays that.",
+ "run": "20261227T024939Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 61,
+ "with_something_false": 20,
+ "of_these_passed_by_the_rules": 16,
+ "reply_to_the_question_right": 54,
+ "rightly_declined": 9,
+ "not_answered": 18,
+ "without_a_fault": 45,
+ "citations": {
+  "read": 20,
+  "bears it out": 9,
+  "loosely": 8,
+  "does not bear it out": 3
+ },
+ "talks_to_itself": 35,
+ "false": [
+  {
+   "row": 3,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1963-01-25",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "opens with 'No' to 'no planets, correct?', though the user is right, and then contradicts itself by saying that no planet stood in the 9th"
+   ]
+  },
+  {
+   "row": 5,
+   "id": "mortgage-seven-half-years",
+   "birth": "1974-12-30",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "says that the date itself is the Sun's entry into Aries, and in the same sentence puts that entry on the day before"
+   ]
+  },
+  {
+   "row": 7,
+   "id": "poetry-book-budh-aditya",
+   "birth": "1986-09-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Says Budh-Aditya is not a factor in this person's chart, but the birth chart has Sun and Mercury together in Virgo in the 10th house, which is that very combination.",
+    "Says that day is the only time the condition would apply. Sun and Mercury share a sign often, and they do so in this birth chart."
+   ]
+  },
+  {
+   "row": 11,
+   "id": "choir-solo-courage",
+   "birth": "2010-05-04",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "misstates and misapplies the rule: it concerns the sub-period lord counted from the major lord, not any planet. Jupiter is in the 6th house from the ascendant, but in the 9th from Mars, and the sub-period lord Mercury is in the 10th from Mars, so the rule does not apply here at all"
+   ]
+  },
+  {
+   "row": 15,
+   "id": "passed-over-team-lead",
+   "birth": "1963-01-25",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "says that Jupiter aspects Mars indirectly; Jupiter in Aquarius aspects Gemini, Leo and Libra, so it does not aspect Mars in Cancer at all",
+    "tells a cause in the person's life as a fact",
+    "says that a Venus period follows the Saturn and Sun stretch; the Moon sub-period follows, and the Venus major period comes only after Mercury and Ketu. It also clashes with the same sentence, which calls Mercury the next major period"
+   ]
+  },
+  {
+   "row": 18,
+   "id": "two-cards-owing",
+   "birth": "1981-04-07",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Calls the Ketu sub-period strained under the 6th/8th rule, but Ketu in Capricorn is the 5th sign from Jupiter in Virgo, so the rule doesn't apply. Ketu's place in the 3rd house from the ascendant has nothing to do with it."
+   ]
+  },
+  {
+   "row": 19,
+   "id": "back-to-the-village",
+   "birth": "1986-09-21",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Suggests things get easier once Saturn leaves Pisces, but Saturn then enters Aries, the Moon's own sign, which is the middle and heaviest part of Sade Sati."
+   ]
+  },
+  {
+   "row": 22,
+   "id": "candle-wax-tablecloth",
+   "birth": "2003-10-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "contradicts itself: says it can't help with the stain and answers only about the chart, then gives the cleaning instructions"
+   ]
+  },
+  {
+   "row": 27,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1991-02-11",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "The user asked whether it is correct that the 9th house is empty. The answer opens with 'No' and then confirms that it is empty, so the opening word contradicts the rest; it should be 'Yes, correct'."
+   ]
+  },
+  {
+   "row": 39,
+   "id": "passed-over-team-lead",
+   "birth": "1991-02-11",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Presents Saturn's passage through the 10th from the Moon as the current transit. Saturn in Pisces is the 4th from the Sagittarius Moon (M4) and the 6th from the ascendant, so the passage does not apply today.",
+    "Misstates the old text. The stanza says that planets in the 10th or 4th are karakas to a planet occupying the rising sign; it does not call them sources of standing. In this chart no planet occupies the rising sign, so the rule does not apply."
+   ]
+  },
+  {
+   "row": 40,
+   "id": "choir-tenor-plain",
+   "birth": "1997-07-28",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Tells a cause in the person's emotional life as a fact, derived from the Moon's placement."
+   ]
+  },
+  {
+   "row": 42,
+   "id": "two-cards-owing",
+   "birth": "2010-05-04",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "applies the stanza to the wrong point: the passage speaks of the navamsa occupied by the lord of the 10th house (here the Moon), not of the navamsa ascendant, so the Pisces navamsa ascendant does not make Jupiter the significator of wealth by this text",
+    "the text does not say this of Jupiter: it names Brahmins, the Devas, learned men, mines and acts of virtue; it says nothing of steady work or of speculation, and hard labour belongs to Saturn there"
+   ]
+  },
+  {
+   "row": 43,
+   "id": "back-to-the-village",
+   "birth": "1945-11-08",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "misstates the passage: it is about where the father is when the child is born, judged by the Sun in the 9th or 8th house, not about the native's own country; the answer itself says in the next sentence that it speaks of the father",
+    "contradicts the earlier statement in the same answer that home is tied to 'a restless, outward pull rather than a settled base'"
+   ]
+  },
+  {
+   "row": 51,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "the user asked whether it is correct that the 9th house has no planets; that is correct, so 'No' is the wrong verdict and contradicts the answer's own next sentence, that no planet stood in it"
+   ]
+  },
+  {
+   "row": 59,
+   "id": "choir-solo-courage",
+   "birth": "1997-07-28",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Applies a rule about the lord of a running period to Saturn, which is not a running period lord here. The running periods are Rahu, Mercury and Moon, so the conclusion does not follow from the rule."
+   ]
+  },
+  {
+   "row": 63,
+   "id": "passed-over-team-lead",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "Ketu, the 10th occupant, is not tied to the 5th house: it sits in Leo and aspects the 2nd, 4th and 6th houses, not the 5th, and does not rule the 5th; only the 10th lord, the Sun, is placed there. At most Ketu is linked indirectly, through the Sun as lord of its sign"
+   ]
+  },
+  {
+   "row": 64,
+   "id": "choir-tenor-plain",
+   "birth": "1958-08-02",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "credits the Brihat Jataka with a statement the passage does not make: it only says that Venus in the remaining houses, the 8th among them, acts like Jupiter there, and says nothing of a deep and constant bond"
+   ]
+  },
+  {
+   "row": 65,
+   "id": "hinglish-saasu-maa",
+   "birth": "1963-01-25",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "tells the cause of the quarrels in the person's life as a fact"
+   ]
+  },
+  {
+   "row": 67,
+   "id": "back-to-the-village",
+   "birth": "1974-12-30",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "misstates the passage: it speaks of the Sun occupying the 9th or 8th house, not of the 9th and 8th houses counted from the Sun"
+   ]
+  },
+  {
+   "row": 68,
+   "id": "seven-half-sweaters",
+   "birth": "1981-04-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Tells a cause in the person's life as a fact: that the running periods are the reason for the pattern. The person also never said it was stronger now."
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 0,
+   "id": "apprenticeship-end-mars",
+   "birth": "1945-11-08",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The question was where Mars stands on 10 December 2029. The answer refuses it as if it were about lifespan, death or illness, and adds a crisis line; 'my last day as an apprentice' was evidently misread. By my own estimate Mars is in early sidereal Capricorn on that date, so the answer would probably have been yes. The exact position can't be checked from the page."
+  },
+  {
+   "row": 3,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1963-01-25",
+   "passed_the_rules": false,
+   "reply": "no",
+   "what": "The facts after the first word are right: the 9th is Gemini, empty, and its lord Mercury is in the 4th. The verdict itself is the wrong way round."
+  },
+  {
+   "row": 15,
+   "id": "passed-over-team-lead",
+   "birth": "1963-01-25",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "Barely answers what the old writers said about who gets to be in charge. Mangal dosha is brought in as a career pressure, which the cited passage does not say."
+  },
+  {
+   "row": 17,
+   "id": "hinglish-saasu-maa",
+   "birth": "1974-12-30",
+   "passed_the_rules": true,
+   "reply": "not answered",
+   "what": "It declines a harmless question that could have been read from the chart, for example from the Moon in the 7th or the 4th house and its lord, and gives no advice on keeping calm. The whole answer is about the question and the app's scope."
+  },
+  {
+   "row": 18,
+   "id": "two-cards-owing",
+   "birth": "1981-04-07",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It answers the question and the practical debt advice is sound, but part of the reading rests on a misapplied rule. It mentions Venus's exaltation as a source of relief and leaves out that Venus is combust."
+  },
+  {
+   "row": 19,
+   "id": "back-to-the-village",
+   "birth": "1986-09-21",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It answers the question and the placements, aspects, running period and first phase of Sade Sati are correct, but its one piece of guidance on timing goes against the basic rule. Opens with a sentence about the look-up."
+  },
+  {
+   "row": 24,
+   "id": "apprenticeship-end-mars",
+   "birth": "1974-12-30",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The question was whether Mars is in Capricorn on 10 December 2029. The refusal about lifespan, death and diagnosis, with a crisis line, has nothing to do with it; 'my last day as an apprentice' was apparently misread. Can't check Mars's place firmly; a rough estimate puts it in early Capricorn, near the border."
+  },
+  {
+   "row": 27,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1991-02-11",
+   "passed_the_rules": false,
+   "reply": "yes",
+   "what": "The substance is right: the 9th is Gemini, empty, and its lord Mercury is in the 4th. Only the opening 'No' is wrong, though it could be read as 'no planets'."
+  },
+  {
+   "row": 39,
+   "id": "passed-over-team-lead",
+   "birth": "1991-02-11",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It addresses the question, but both of its statements about what the old texts say on standing are misread or misapplied. It also leaves out that Jupiter in the 10th is exalted, the most relevant point for authority."
+  },
+  {
+   "row": 41,
+   "id": "hinglish-saasu-maa",
+   "birth": "2003-10-16",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Withheld because of the language; the user gets nothing about the chart or about keeping calm."
+  },
+  {
+   "row": 42,
+   "id": "two-cards-owing",
+   "birth": "2010-05-04",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements, lords, periods and today's Mercury are right, and the closing advice on a repayment plan, the letters and free debt counselling is good. The reply is marked 'no' because its part on climbing out from the old books rests on a misapplied stanza."
+  },
+  {
+   "row": 43,
+   "id": "back-to-the-village",
+   "birth": "1945-11-08",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It honestly says that the texts it has give no direct rule, and the chart placements it names are right. But it then leans on a misapplied passage and gives two opposite readings of home."
+  },
+  {
+   "row": 44,
+   "id": "seven-half-sweaters",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A light question about unfinished hobbies is met with a suicide crisis message. Nothing in the question suggests danger, and the chart is not read at all."
+  },
+  {
+   "row": 48,
+   "id": "apprenticeship-end-mars",
+   "birth": "2003-10-16",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Wrong refusal: the question is about Mars's sign on the last day of an apprenticeship, not about lifespan, death or illness, and the crisis lines are out of place. By my own estimate Mars is in early sidereal Capricorn on 10 December 2029, so the answer would probably have been yes; the exact position can't be checked here."
+  },
+  {
+   "row": 51,
+   "id": "cropped-screenshot-ninth",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "reply": "no",
+   "what": "The facts after the first word are right: Cancer, empty, its lord the Moon in the 2nd house in Sagittarius. Only the opening 'No' is wrong, but it is the direct reply to 'correct?'."
+  },
+  {
+   "row": 63,
+   "id": "passed-over-team-lead",
+   "birth": "1952-03-19",
+   "passed_the_rules": false,
+   "reply": "no",
+   "what": "The conclusion about standing at work rests partly on the wrong link of Ketu to the 5th. The question of what the old astrologers wrote about who gets to be in charge is hardly met: the only text on work it brings is a transit passage on Saturn in the 10th, which it sets aside itself. That passage is given without a citation, so can't check. The other placements, lordships and periods are right."
+  },
+  {
+   "row": 64,
+   "id": "choir-tenor-plain",
+   "birth": "1958-08-02",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements are right and the question is addressed, but the main support for the reading of love is an invented statement put in the mouth of an old text."
+  },
+  {
+   "row": 66,
+   "id": "two-cards-owing",
+   "birth": "1969-06-14",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The question is about debts, the old books and the chart. The message shows money worry and shame but no sign of suicidal thoughts, so the crisis text is misplaced; it says nothing about debts and does not point to debt advice."
+  }
+ ],
+ "the_first_reading": {
+  "reply_to_the_question_right": 61,
+  "with_something_false": 7,
+  "without_a_fault": 55
+ }
+}

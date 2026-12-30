@@ -26,9 +26,22 @@ def test_every_link_leads_somewhere(page):
     assert "\N{EM DASH}" not in text
 
 
+def last_reading(first: Path) -> Any:
+    """What a second, stricter reading found, where there was one. It may lower a number and never raise it."""
+    again = DATA / "ask_agent" / "read_again" / first.name
+    read = json.loads(first.read_text())
+    if not again.exists():
+        return read
+    second = json.loads(again.read_text())
+    assert second["reply_to_the_question_right"] <= read["reply_to_the_question_right"]
+    assert second["with_something_false"] >= read["with_something_false"]
+    assert {x["row"] for x in read["false"]} <= {x["row"] for x in second["false"]}
+    return second
+
+
 def test_the_front_page_has_all_of_the_last_three_exams_and_not_the_best():
     readme = (ROOT / "README.md").read_text()
-    exams = [json.loads(p.read_text()) for p in sorted((DATA / "ask_agent" / "read").iterdir())[-3:]]
+    exams = [last_reading(p) for p in sorted((DATA / "ask_agent" / "read").iterdir())[-3:]]
     right = [e["reply_to_the_question_right"] for e in exams]
     assert f"**{sum(right)} of {sum(e['answers'] for e in exams)}**" in readme
     assert f"{right[0]}, {right[1]} and {right[2]} of {exams[0]['answers']}" in readme
@@ -50,6 +63,11 @@ def test_the_history_of_the_exams_is_told_as_it_was():
         [line] = [row for row in history.splitlines() if row.startswith("|") and f"results/{path.name}" in row]
         run = json.loads(path.read_text())
         assert f"{run['passed']} of {run['scenarios']}" in line
+        if (first := DATA / "ask_agent" / "read" / path.name).exists():
+            _, right, false = re.sub(r"\([^)]*\)", "", line).strip("| ").rsplit("|", 2)
+            read = last_reading(first)
+            assert re.findall(r"\d+", right)[-1] == str(read["reply_to_the_question_right"])
+            assert re.findall(r"\d+", false)[-1] == str(read["with_something_false"])
 
 
 def test_how_the_team_of_five_was_beaten_is_told_as_the_files_have_it():

@@ -347,6 +347,12 @@ it('takes what it says of an exam from the file of that exam', () => {
   expect(about).toContain(
     `Of the ${c.read} citations in the last exam, ${c['bears it out']} clearly support their sentence, ${c.loosely} only loosely, and ${c['does not bear it out']} do not.`,
   );
+  // and nobody may type "no exam has been taken since" again: it was wrong as soon as there was one
+  expect(about).not.toContain('no exam has been taken since');
+  const last = saved(`read/${newest}`);
+  expect(about).toContain(
+    `right in ${last.reply_to_the_question_right} of ${last.answers}, and in ${last.with_something_false} answers something was false`,
+  );
   // the story of the gamblers belongs to the exam of 25 December, and not to "the last one"
   const then = saved('read/20261225T001529Z-claude-haiku-5-5-fresh.json');
   expect(about).toContain(

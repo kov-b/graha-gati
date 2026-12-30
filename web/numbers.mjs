@@ -85,8 +85,9 @@ export function numbers() {
       `On new questions, written by an agent that had seen no code, ${fresh.passed} of ${fresh.scenarios} passed them in the last exam ` +
         `(${day(fresh.at)}), after ${second.passed} and ${first.passed} in the two before. Then every answer was read beside its chart. In the last exam the ` +
         `reply to the question itself was right in ${found.reply_to_the_question_right} of ${found.answers}, and in ${found.with_something_false} answers ` +
-        `something was false. ${found.not_answered} questions got no good answer, ${found.not_answered_because_of_the_app} of them because of our own code, which stands ` +
-        `before and after Claude. What the code did wrong is repaired, and no exam has been taken since.`,
+        `something was false. ${found.not_answered} questions got no good answer, ${found.not_answered_because_of_the_app} of them because of the app's own look for ` +
+        `people in danger: they got the helplines, and nobody was in danger. The readers were fresh Claude sessions that had seen no code. They are ` +
+        `stricter than the reader before.`,
     );
   }
   // the agent loop as it is in the code, without its bookkeeping: each line shown must still be there
