@@ -473,7 +473,7 @@ _ASSERTS: Final = re.compile(
 #: after this the sentence speaks of what the graha does, not where it is
 _BREAK: Final = re.compile(
     r"\baspect|\bdrishti\b|\bsees?\b|\bglanc|\bgaz|\blook(?:s|ing)? (?:at|on)|\baffect|\binfluenc|\bgovern|\bstrengthen|\bsupport"
-    r"|\brather than\b|\binstead of\b|\bwith no\b|\bno planets?\b|\bwithout\b|\bunlike\b|\bas well as\b"
+    r"|\brather than\b|\binstead of\b|\bwith no\b|\bno (?:planets?|grahas?|one|other)\b|\bnobody\b|\bnone\b|\bwithout\b|\bunlike\b|\bas well as\b"
     r"|\b(?:maha|antar)?dasha\b|\bperiods?\b|\bphase\b|\bhaving\b|\bbhukti\b|\breturn\b|\bopposit|\bnot\b|\bneither\b|\bnowhere\b|\bnever\b|\bn't\b|\bfriend(?!(?:ly)?(?:['’]s)?\s+sign)|\benem(?!y(?:['’]s)?\s+sign)"
     # "..., the 7th from the Moon is Scorpio": now it speaks of the house
     rf"|\b(?:the|your)\s+\d{{1,2}}(?:st|nd|rd|th)(?:\s+house)?[\s▲☽]+(?:is|being|falls|lies)\s+(?:in\s+)?(?:{_S})\b"
