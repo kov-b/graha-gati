@@ -1,9 +1,9 @@
 // Shadbala, the six-fold strength (Parashara, with the conventions of B. V. Raman's Graha and Bhava Balas): position
 // (sthana), direction (dig), time (kala), motion (chesta), natural (naisargika) and aspect (drik) strengths, in
-// shashtiamsas (60 to a rupa).
+// shashtiamsas (60 to a rupa). tests/strength.test.ts holds it against two printed tables (ADR 0195).
 import { norm } from '../engine/angles';
 import { A, D2R, EXALT, GG, R2D, relation, sep180, SEVEN, type Natal } from './base';
-import { bhavaOf, type Houses } from './houses';
+import type { Houses } from './houses';
 
 export const NAISARGIKA: Record<string, number> = {
   Sun: 60,
@@ -115,8 +115,13 @@ export function shadbala(nc: Natal, ctx: ShadbalaCtx) {
   const pakshaArc = elong > 180 ? 360 - elong : elong; // 0..180
   // the eighth day of the bright half to the eighth of the dark half
   const moonBright = A.moonIsBenefic(elong);
-  const benefic = (id: string) =>
-    id === 'Jupiter' || id === 'Venus' || id === 'Mercury' || (id === 'Moon' && moonBright);
+  const kind = (id: string) => id === 'Jupiter' || id === 'Venus' || (id === 'Moon' && moonBright);
+  // Mercury is what his company is: a malefic with more malefics than benefics in his sign
+  const company = [...SEVEN, 'Rahu', 'Ketu'].filter(
+    (id) => id !== 'Mercury' && pts[id]!.d.sign === pts.Mercury!.d.sign,
+  );
+  const mercury = company.filter(kind).length * 2 >= company.length;
+  const benefic = (id: string) => (id === 'Mercury' ? mercury : kind(id));
   // temporary friendship: planets in 2, 3, 4, 10, 11, 12 from a planet are its friends for this chart
   const tatkalika = (a: string, b: string) => {
     const h = ((pts[b]!.d.sign - pts[a]!.d.sign + 12) % 12) + 1;
@@ -130,14 +135,16 @@ export function shadbala(nc: Natal, ctx: ShadbalaCtx) {
     if (n === 'enemy') return t === 'friend' ? 'sama' : 'adhishatru';
     return t === 'friend' ? 'mitra' : 'shatru';
   };
-  // local mean time of birth for the day and night strengths: 0 at local mean midnight
-  const lmtFrac = (((jd + 0.5 + nc.lon / 360) % 1) + 1) % 1;
-  const fromMidnightDeg = Math.min(lmtFrac, 1 - lmtFrac) * 360; // 0..180
-  // the year, month, day and hour lords from the ahargana since the Kali epoch (Friday 18 Feb 3102 BCE, local
-  // midnight)
+  // how far the birth is from midnight, by the Sun: his noon is halfway between rising and setting, and not where a mean clock has it
+  const noon =
+    ctx.rise != null && ctx.set != null ? (ctx.rise + ctx.set) / 2 : Math.round(jd + nc.lon / 360) - nc.lon / 360;
+  const fromMidnightDeg = 180 - sep180(norm((jd - noon) * 360), 0); // 0..180
+  // the lords of the year of 360 days and of the month of 30, counted from the creation as the Surya Siddhanta has it, a Sunday, and not from the
+  // beginning of the Kali age (Friday 18 Feb 3102 BCE, local midnight): 360 doesn't divide the days between the two
   const ahar = Math.floor(jd + nc.lon / 360 - 588465.5);
-  const abdaLord = A.WEEKDAY_LORD[(5 + 3 * Math.floor(ahar / 360)) % 7];
-  const masaLord = A.WEEKDAY_LORD[(5 + 2 * Math.floor(ahar / 30)) % 7];
+  const sinceCreation = ahar + 714402296627;
+  const abdaLord = A.WEEKDAY_LORD[(3 * Math.floor(sinceCreation / 360)) % 7];
+  const masaLord = A.WEEKDAY_LORD[(2 * Math.floor(sinceCreation / 30)) % 7];
   const varaLord = A.WEEKDAY_LORD[ctx.weekday];
   let horaLord: string | null = null;
   let tribhaga: string | null = null;
@@ -156,7 +163,7 @@ export function shadbala(nc: Natal, ctx: ShadbalaCtx) {
     }
   }
   const kendraOf = (id: string) => {
-    const h = H ? bhavaOf(pts[id]!.lon, H) : ((pts[id]!.d.sign - nc.lagnaSign + 12) % 12) + 1;
+    const h = ((pts[id]!.d.sign - nc.lagnaSign + 12) % 12) + 1; // by sign, whatever the cusps
     return [1, 4, 7, 10].includes(h) ? 60 : [2, 5, 8, 11].includes(h) ? 30 : 15;
   };
   for (const id of SEVEN) {
@@ -224,23 +231,26 @@ export function shadbala(nc: Natal, ctx: ShadbalaCtx) {
     B.dec = dec;
     B.kalaTotal = K.nathonnatha + K.paksha + K.tribhaga + K.abda + K.masa + K.vara + K.hora + K.ayana;
 
-    // Chesta bala
-    if (id === 'Sun') B.chesta = ay;
-    else if (id === 'Moon') B.chesta = K.paksha;
-    else {
+    // Chesta bala. The Sun and the Moon have none here: theirs is why the declination and the phase count twice above.
+    // For the good and ill result alone (ishta, kashta) they have one, from the tropical Sun + 90° and from the phase.
+    let motion: number;
+    if (id === 'Sun' || id === 'Moon') {
+      B.chesta = 0;
+      motion = (id === 'Sun' ? sep180(norm(lon + GG.ayanamsa(jd) + 90), 0) : pakshaArc) / 3;
+    } else {
       const ayan = GG.ayanamsa(jd);
       const mSun = norm(meanLon('Sun', jd) - ayan);
       const mPl = norm(meanLon(id, jd) - ayan);
       const inner = ['Mercury', 'Venus'].includes(id);
       const madhya = inner ? mSun : mPl;
       const seegh = inner ? mPl : mSun;
-      // the mean of madhya and seeghrochcha, taken the shorter way round, minus the true planet
-      let mid = norm(madhya + norm(seegh - madhya) / 2);
-      if (norm(seegh - madhya) > 180) mid = norm(mid + 180);
-      let ck = norm(mid - lon);
-      if (ck > 180) ck = 360 - ck;
+      // the seeghrochcha minus the middle between the mean and the true planet, taken the shorter way round
+      let mid = norm(madhya + norm(lon - madhya) / 2);
+      if (norm(lon - madhya) > 180) mid = norm(mid + 180);
+      const ck = sep180(seegh, mid);
       B.chestaKendra = ck;
       B.chesta = ck / 3;
+      motion = ck / 3;
       B.mean = { madhya, seegh };
     }
     B.naisargika = NAISARGIKA[id];
@@ -271,7 +281,7 @@ export function shadbala(nc: Natal, ctx: ShadbalaCtx) {
     B.ratio = (B.total as number) / MIN_REQ[id]!;
     // ishta and kashta phala, from the exaltation and motion strengths
     const U = Math.min(60, S.uccha!);
-    const C = Math.min(60, B.chesta as number);
+    const C = Math.min(60, motion);
     B.ishta = Math.sqrt(U * C);
     B.kashta = Math.sqrt((60 - U) * (60 - C));
     out[id] = B;

@@ -5,6 +5,15 @@ import { A, GG, PN, S, T, buildCells, drawChart, esc, fmtDate, fmtDateTime, nata
 import { kView } from './kundali.js';
 import { invalidate } from './ledger.js';
 
+/** the steps from a dual sign: the 1st, 5th and 9th, then the trine that begins one sign further */
+const DASHA_ORDER = { dual: [0, 4, 8, 9, 1, 5, 6, 10, 2, 3, 7, 11] };
+/** the order of the twelve signs of the Narayana dasha. Saturn in the starting sign makes it regular and zodiacal, Ketu there turns the direction only (ADR 0194). */
+function dashaOrder(start, forward, saturn, ketu) {
+  const step = (k) => (saturn || start % 3 === 0 ? k : start % 3 === 1 ? 5 * k : DASHA_ORDER.dual[k]);
+  const dir = saturn || forward !== ketu ? 1 : -1;
+  return Array.from({ length: 12 }, (_, k) => (((start + dir * step(k)) % 12) + 12) % 12);
+}
+
     // =====================================================================================================
   // Tithi Pravesha (Sanjay Rath's convention) and Narayana dasha (Rath's rules, sign years as in Chara dasha).
   // Spliced into the app scope at /* @@ANNUAL@@ */.
@@ -50,18 +59,18 @@ const DUAL_S = [2, 5, 8, 11];
     const L = nc.lagnaSign, start = stronger(L, (L + 6) % 12, nc), sgn = (id) => nc.pts[id].d.sign;
     const ninth = (start + 8) % 12, SAV = [true, true, true, false, false, false, true, true, true, false, false, false];
     let dir = SAV[ninth] ? 1 : -1, why = `the 9th from ${rashiPrimary(start)} is ${rashiPrimary(ninth)}, ${SAV[ninth] ? 'odd-footed: zodiacal' : 'even-footed: reverse'}`;
-    if (sgn('Saturn') === start) { dir = 1; why = 'Saturn in the starting sign: zodiacal'; } else if (sgn('Ketu') === start) { dir = -dir; why += '; Ketu in the starting sign reverses it'; }
-    const off = (k) => (MOVABLE_S.includes(start) ? k : FIXED_S.includes(start) ? (5 * k) % 12 : (k % 4) * 3 + Math.floor(k / 4));
-    const order = Array.from({ length: 12 }, (_, k) => ((start + dir * off(k)) % 12 + 12) % 12);
+    const saturn = sgn('Saturn') === start;
+    if (saturn) { dir = 1; why = 'Saturn in the starting sign: regular and zodiacal'; } else if (sgn('Ketu') === start) { dir = -dir; why += '; Ketu in the starting sign reverses it'; }
+    const order = dashaOrder(start, SAV[ninth], saturn, sgn('Ketu') === start);
     const cd = A.charaDasha(nc, A.YEAR[S.dashaYear] || A.YEAR.solar), yrsOf = (sg) => cd.md.find((m) => m.cycle === 1 && m.sign === sg);
     const Y = A.YEAR[S.dashaYear] || A.YEAR.solar, md = []; let t = nc.jd;
     for (const sg of order) { const r = yrsOf(sg); md.push({ sign: sg, years: r.years, note: r.note, start: t, end: t + r.years * Y, cycle: 1 }); t += r.years * Y; }
     for (const p of md.slice()) { const y = 12 - p.years; if (y > 0) { md.push({ sign: p.sign, years: y, note: '12 − first cycle', start: t, end: t + y * Y, cycle: 2 }); t += y * Y; } }
-    return { start, dir, why, order, md, pattern: MOVABLE_S.includes(start) ? 'movable: consecutive signs' : FIXED_S.includes(start) ? 'fixed: every 6th sign' : 'dual: the kendras in turn' };
+    return { start, dir, why, order, md, pattern: saturn || MOVABLE_S.includes(start) ? `${saturn ? 'with Saturn' : 'movable'}: one sign after the other` : FIXED_S.includes(start) ? 'fixed: every 6th sign' : 'dual: the trines in turn' };
   }
   function narayanaSub(p, nc) {
     const s2 = stronger(p.sign, (p.sign + 6) % 12, nc), from = nc.pts[s2 === 7 || s2 === 10 ? A.SIGN_LORD[s2] : A.SIGN_LORD[s2]].d.sign;
-    const dir = p.sign % 2 === 0 ? 1 : -1, len = (p.end - p.start) / 12;
+    const inIt = (id) => nc.pts[id].d.sign === p.sign, odd = p.sign % 2 === 0, dir = inIt('Saturn') || odd !== inIt('Ketu') ? 1 : -1, len = (p.end - p.start) / 12;
     return Array.from({ length: 12 }, (_, k) => ({ sign: ((from + dir * k) % 12 + 12) % 12, start: p.start + k * len, end: p.start + (k + 1) * len }));
   }
   const tpst = { place: 'birth' };

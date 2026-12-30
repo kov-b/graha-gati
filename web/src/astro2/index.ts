@@ -39,6 +39,7 @@ import { bhavaOf, houseCusps, mcLon } from './houses';
 import { drishtiValue, meanLon, MIN_REQ, NAISARGIKA, SV_VARGAS, shadbala } from './shadbala';
 import {
   DEEPTAMSA,
+  drekkanaLord,
   HADDA,
   haddaLord,
   muddaDasha,
@@ -94,6 +95,7 @@ const ASTRO2 = {
   SAHAMS,
   HADDA,
   haddaLord,
+  drekkanaLord,
   DEEPTAMSA,
   TRI_LORD,
   sudarshana,

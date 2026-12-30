@@ -138,7 +138,27 @@ const SCREENS = {
     ].map((id) => [id, part(id)]),
   ),
   // parts that only somebody at the level of a practitioner sees
-  ...Object.fromEntries(['kAV', 'kJaimini', 'kYogas', 'kDosha'].map((id) => [id, { ...part(id), kept: { level: 3 } }])),
+  ...Object.fromEntries(
+    [
+      'kHouses',
+      'kVargas',
+      'kBala',
+      'kYogas',
+      'kDosha',
+      'kAV',
+      'kAvastha',
+      'kJaimini',
+      'kKP',
+      'kPoints',
+      'kVarsha',
+      'kMuhurta',
+      'kPrashna',
+      'kAnnual',
+      'kRead',
+      'kNotes',
+      'kRect',
+    ].map((id) => [id, { ...part(id), kept: { level: 3 } }]),
+  ),
   points: {
     at: '/?example=1',
     kept: { level: 3 },
