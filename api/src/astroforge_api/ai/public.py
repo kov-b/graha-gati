@@ -56,6 +56,7 @@ from astroforge_api.ai import (
     relations,
     routing,
     rules,
+    stanzas,
     wording,
 )
 from astroforge_api.ai.ask_tools import AskTools
@@ -502,6 +503,7 @@ class PublicAsk:
         """``rush`` and ``at_once`` (ADR 0147) are for the site; an evaluation is one visitor in a hurry and leaves them out."""
         self.settings, self.gateway, self.index, self.daily, self.monthly = settings, gateway, index, daily, monthly
         self.rush = rush
+        self.stanzas = stanzas.Passages(index.hits) if index is not None else None
         self._room = threading.BoundedSemaphore(at_once) if at_once else None
         self.seals = Seals()
 
@@ -744,7 +746,7 @@ class PublicAsk:
             return PublicAnswer(care.DISTRESS_REPLY[asked.lang], "refused", "none", "-")
 
         # with tools (ADR 0128) the model searches the texts itself; without, the best passages come with the question
-        tools = (AskTools(chart, self.passages, chart.ayanamsa_name, lambda step: tell("step", step))
+        tools = (AskTools(chart, self.passages, chart.ayanamsa_name, lambda step: tell("step", step), self.stanzas)
                  if self.settings.ask_tools else None)  # fmt: skip
         hits = [] if tools else self.passages(asked.question)
         extra = [Message("user", passages_text(hits))] if hits else []
