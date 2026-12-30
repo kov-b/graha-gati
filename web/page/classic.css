@@ -864,7 +864,7 @@ table.tbl { width: 100%; border-collapse: separate; border-spacing: 0; font-size
 .cs small { font-size: 13px; color: var(--fg-3); white-space: nowrap; }
 .cs.cs-moon { border-color: color-mix(in oklab, var(--c-mo) 60%, transparent); background: color-mix(in oklab, var(--c-mo) 12%, var(--bg-2)); }
 .cs.sat { border-color: var(--c-sa); background: color-mix(in oklab, var(--c-sa) 18%, var(--bg-2)); }
-.cs.sat b { color: var(--c-sa); }
+.cs.sat b { color: color-mix(in oklab, var(--c-sa) 45%, var(--fg)); }
 @media (max-width: 760px) { .count-strip { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .tbl-scroll { overflow-x: auto; }
 .av { min-width: 720px; }
@@ -897,7 +897,7 @@ table.tbl { width: 100%; border-collapse: separate; border-spacing: 0; font-size
 .nn-list button[aria-current="true"] { background: var(--accent-soft); color: var(--accent-text); border-color: var(--accent-line); }
 .nn-foot { display: none; }
 .natal-topline { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; margin-bottom: 12px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line); font-size: 13px; color: var(--fg-2); }
-.natal-topline b { color: var(--fg); }
+.natal-topline b { color: var(--fg); } .tl-dot { font-style: normal; }
 .natal-topline .lnk { border: 0; background: transparent; color: var(--accent-text); font: inherit; font-weight: 600; padding: 2px 4px; cursor: pointer; white-space: nowrap; }
 .natal-grid.single { grid-template-columns: 1fr; }
 /* ===== chart studio (Build 36): signature cards, interactive chart, planet cards, life timeline, drawer ===== */
@@ -1268,7 +1268,7 @@ body.rm .yg-card, body.rm .ym-card, body.rm .ds-card { animation: none; }
 .sbc .sc.k-tithi small { display: block; font-weight: 500; color: var(--fg-3); font-size: 13px; }
 .sbc .sc.k-vowel, .sbc .sc.k-cons { color: var(--fg-3); }
 .sbc .sc .dev { font-size: 13px; }
-.sbc .sc.natal { box-shadow: inset 0 0 0 2px var(--accent); background: var(--accent-soft); }
+.sbc .sc.natal { box-shadow: inset 0 0 0 2px var(--accent); background: var(--accent-soft); } .sbc .sc.k-sign.natal { color: var(--fg); }
 .sbc .sc.has { background: color-mix(in oklab, var(--bg-2) 60%, var(--bg)); }
 .sbc .sc .lb { overflow: hidden; max-width: 100%; white-space: normal; overflow-wrap: normal; hyphens: manual; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .sbc .sc .pls { display: flex; gap: 1px; flex-wrap: wrap; justify-content: center; }
@@ -1297,7 +1297,7 @@ body.rm .yg-card, body.rm .ym-card, body.rm .ds-card { animation: none; }
 .th-sc { margin-left: 10px; font-size: 13px; color: var(--fg-3); }
 .th-day .gd-why { margin: 8px 0 10px; }
 .th-box { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); }
-.th-box h4 { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--fg-2); } .th-box h4 small { font-weight: 500; margin-left: 4px; }
+.th-box h3 { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--fg-2); } .th-box h3 small { font-weight: 500; margin-left: 4px; }
 .th-quiet { margin: 0 0 6px; font-size: 13px; }
 .th-lords { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
 .th-lords li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 13px; }
@@ -1307,7 +1307,7 @@ body.rm .yg-card, body.rm .ym-card, body.rm .ds-card { animation: none; }
 .pw-mini li.soft { background: color-mix(in oklab, var(--good) 10%, transparent); } .pw-mini li.hard { background: color-mix(in oklab, var(--bad) 8%, transparent); }
 .pw-gs { display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
 .pw-g { --c: var(--accent); display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; color: var(--c); background: color-mix(in oklab, var(--c) 16%, var(--bg-1)); border: 1px solid color-mix(in oklab, var(--c) 40%, transparent); }
-.pw-g .gl { width: 12px; height: 12px; } .pw-asc { font: 700 13px var(--f-ui); color: var(--c); }
+.pw-g .gl { width: 12px; height: 12px; } .pw-asc { font: 700 13px var(--f-ui); color: color-mix(in oklab, var(--c) 55%, var(--fg)); }
 .pw-ar { font-size: 13px; color: var(--fg-3); padding: 0 1px; }
 .pw-gs.big .pw-g { width: 30px; height: 30px; } .pw-gs.big .pw-g .gl { width: 16px; height: 16px; }
 .th-btns { padding: 6px 16px 16px; }
@@ -1708,7 +1708,7 @@ body.mode-choose main.wrap { padding-bottom: 48px; }
 .south .p { display: inline-flex; align-items: baseline; gap: 1px; font: 600 13px/1.1 var(--f-ui); color: var(--c); white-space: nowrap; }
 .south .p small { font: 500 13px/1 var(--f-num); color: var(--fg-3); }
 .south .p i { font: 700 13px/1 var(--f-ui); color: var(--bad); font-style: normal; vertical-align: super; }
-.south .p.tr { font-weight: 500; font-style: italic; opacity: .72; }
+.south .p.tr { font-weight: 500; font-style: italic; color: color-mix(in oklab, var(--c, var(--fg-2)) 45%, var(--fg)); }
 .south .sc-centre { grid-column: 2 / 4; grid-row: 2 / 4; background: var(--bg-2); display: grid; place-content: center; text-align: center; gap: 2px; padding: 8px; }
 .south .sc-centre b { font: 700 22px/1 var(--f-num); color: var(--accent-text); }
 .south .sc-centre span { font-size: 13px; color: var(--fg-2); }
@@ -2086,6 +2086,7 @@ body.rm *, body.rm *::before, body.rm *::after { scroll-behavior: auto !importan
 @media print { *, *::before, *::after { animation: none !important; } }
 /* ---------- Workstation: KP, rectification, remedies, prashna ---------- */
 .kp-tbl td, .kp-tbl th { white-space: nowrap; }
+@media (min-width: 900px) { #kKP .k-two { grid-template-columns: .8fr 1.2fr; } } /* seven columns beside six */
 .kp-sig td { white-space: normal; font-family: var(--f-num); font-size: 13px; }
 .kp-rp { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; padding: 4px 16px 0; }
 .kp-rp > div { display: grid; gap: 3px; padding: 8px 10px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--bg-2); }
@@ -2565,8 +2566,7 @@ body.rm .flash { animation: none; } body.rm .dot { transition: none; }
 .karakas .kk { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-2); font-size: 13px; }
 .karakas .kk small { color: var(--fg-3); }
 .sud-wrap { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); padding: 4px 16px 16px; align-items: start; }
-@media (min-width: 1000px) { .sud-wrap { grid-template-columns: minmax(300px, 420px) minmax(0, 1fr); } }
-.sud-chart { min-width: 0; } .sud-side { min-width: 0; }
+.sud-chart { min-width: 0; width: min(100%, 460px); margin: 0 auto; }
 .sud { width: 100%; max-width: 500px; height: auto; display: block; margin: 0 auto; }
 .sud .sec { stroke: var(--line-2); stroke-width: 1; fill: transparent; }
 .sud .sec.lagna { fill: color-mix(in oklab, var(--c-la) 8%, transparent); }
@@ -3790,7 +3790,7 @@ body.rm .guide-ring { transition: none; }
 @media (max-width: 1099px) {
   /* the bar at the top says whose chart it is, so here only what one can do with it */
   .natal-topline { justify-content: flex-end; padding: 0 4px; border: 0; background: none; }
-  .natal-topline :is(.k-whose, span > b) { display: none; }
+  .natal-topline :is(.k-whose, span > b, .tl-dot) { display: none; }
 }
 /* a result has its name on a line of its own on a phone: beside the date it was one word wide */
 @media (max-width: 560px) {
@@ -3799,3 +3799,7 @@ body.rm .guide-ring { transition: none; }
   #findResults .rr { grid-column: 2; grid-row: 1; }
   #findResults .rd { grid-column: 1 / -1; }
 }
+
+/* the choice beside its box, and a list as wide as its longest entry (30 December 2026) */
+label.mu-chk.mu-chk.mu-chk { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; min-height: 40px; }
+#nAlerts .panel-head select { width: auto; max-width: 100%; }

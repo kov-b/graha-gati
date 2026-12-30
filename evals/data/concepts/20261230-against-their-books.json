@@ -1,0 +1,79 @@
+{
+ "at": "2026-12-30",
+ "what": "The page's own calculations before and after they were held against their books, on 1,500 births from 1930 to 1999 at six places. No model is involved.",
+ "year_chart": {
+  "book": "Neelakantha's Samjnatantra and the authorities beside him, as the Hayanaratna quotes them (tr. M. Gansten, wisdomlib.org)",
+  "years": 1500,
+  "the_lord_of_the_year_was_another_one": 628,
+  "the_triplicity_ruler_was_another_one": 991,
+  "years_that_begin_at_night": 736,
+  "sahams_that_stood_elsewhere": {
+   "mitra": {
+    "day": "764 of 764",
+    "night": "736 of 736"
+   },
+   "asha": {
+    "day": "764 of 764",
+    "night": "736 of 736"
+   },
+   "samartha": {
+    "night": "122 of 736"
+   },
+   "gaurava": {
+    "night": "736 of 736"
+   },
+   "putra": {
+    "night": "736 of 736"
+   },
+   "sastra": {
+    "night": "736 of 736"
+   },
+   "bandhu": {
+    "night": "736 of 736"
+   },
+   "mrityu": {
+    "day": "764 of 764",
+    "night": "736 of 736"
+   },
+   "paradesa": {
+    "night": "736 of 736"
+   },
+   "artha": {
+    "night": "736 of 736"
+   },
+   "paradara": {
+    "night": "736 of 736"
+   },
+   "vanik": {
+    "night": "736 of 736"
+   },
+   "vivaha": {
+    "night": "736 of 736"
+   },
+   "santapa": {
+    "night": "736 of 736"
+   },
+   "sraddha": {
+    "night": "736 of 736"
+   },
+   "preeti": {
+    "day": "764 of 764",
+    "night": "736 of 736"
+   },
+   "jadya": {
+    "night": "736 of 736"
+   },
+   "vyapara": {
+    "day": "764 of 764",
+    "night": "736 of 736"
+   }
+  }
+ },
+ "six_strengths": {
+  "book": "B. V. Raman, Graha and Bhava Balas (a birth of 1918), and V. P. Jain, Text Book for Shadbala (1981), as typed into the tests of PyJHora 5.0.8.5",
+  "charts": 1500,
+  "strongest_planet_changed": 715,
+  "weakest_planet_changed": 520,
+  "enough_or_not_changed_for_some_planet": 956
+ }
+}

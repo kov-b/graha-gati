@@ -51,6 +51,25 @@ its first five for 80% of 40 questions.
 
 `make gate CLAUDE=1` also asks Claude, which costs a few cents.
 
+## Every concept on the page
+
+Being the same as yesterday is no proof of being right. So each calculation is held against something that isn't ours:
+
+| Concept | Held against |
+|---|---|
+| Places, retrogrades, sign changes, eclipses | JPL Horizons, and a table from Swiss Ephemeris |
+| Festivals | The Rashtriya Panchang, day by day |
+| Yogas of chapters 12 and 13, ashtakavarga | The Brihat Jataka |
+| Transits by house and their obstructions | The Brihat Samhita |
+| Year chart: lord of the year, five dignities, sahams | [Neelakantha, as the Hayanaratna quotes him](../web/tests/year-chart.test.ts) |
+| Six strengths | [Two printed tables, Raman's and Jain's](../web/tests/strength.test.ts) |
+| Narayana dasha | [Sanjay Rath's rules](../web/tests/sign-periods.test.ts) |
+| House cusps, sub-lords of KP | [What defines them, worked out a second time](../web/tests/houses.test.ts) |
+| Choghadiya, varjyam, amrit kalam, latta, the walls of the Kota chakra, shadow points, special ascendants, yoni, gana, nadi | Read beside the tables of PyJHora once, on 30 December 2026: the same |
+
+**Not held against a source yet:** the 21 faults of the muhurta search, the horary answers, the tests of the rectification bench, the five birds, Gowri, the lattice of the
+Sarvatobhadra, the keeper of the Kota chakra (PyJHora has another rule), and three of the five sets of planetary states. They follow their rule as we read it, and nobody has compared the result.
+
 ## For people who can't see well or can't point
 
 `cd web && npm run screens` opens every screen, light and dark, on a phone and a laptop, and looks for what a screen reader, a keyboard or weak eyes would stumble over.

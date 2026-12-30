@@ -311,7 +311,7 @@ class DayQuality:
 
 _AMRITA: Final = (12, 4, 0, 16, 7, 26, 3)
 _SARVARTHA: Final = (
-    (12, 18, 20, 11, 7, 0),
+    (12, 18, 20, 11, 25, 7, 0),  # Hasta, Mula, the three Uttaras, Pushya, Ashwini
     (21, 3, 4, 7, 16),
     (0, 25, 2, 8),
     (3, 16, 12, 2, 4),
