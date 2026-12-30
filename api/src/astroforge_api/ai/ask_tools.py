@@ -22,17 +22,18 @@ import calendar
 import datetime as dt
 import itertools
 import json
+import re
 from collections.abc import Callable, Iterable, Iterator
 from functools import partial
 from typing import Any, Final, Literal, cast
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from astroforge_api.ai import days, premise, relations
-from astroforge_api.ai.claims import ayanamsa_named
+from astroforge_api.ai import days, premise, relations, stanzas
+from astroforge_api.ai.claims import ayanamsa_named, nth
 from astroforge_api.ai.days import FIRST, LAST
-from astroforge_api.ai.facts import ChartFacts
 from astroforge_api.ai.guardrails import NINE
+from astroforge_api.ai.positions import PublicChart
 from astroforge_api.rag.memory import Hit
 from astrology_core.constants import NAKSHATRAS, SIGNS_EN
 
@@ -145,13 +146,16 @@ class AskTools:
     max_rounds = MAX_ROUNDS
     rules = RULES
 
-    def __init__(self, chart: ChartFacts, search: Callable[[str], list[Hit]], ayanamsa_name: str = "Lahiri",
-                 tell: Callable[[str], None] = lambda step: None) -> None:  # fmt: skip
-        self._search, self._tell, self._ayanamsa_name = search, tell, ayanamsa_name
+    def __init__(self, chart: PublicChart, search: Callable[[str], list[Hit]], ayanamsa_name: str = "Lahiri",
+                 tell: Callable[[str], None] = lambda step: None, passing: stanzas.Passages | None = None) -> None:  # fmt: skip
+        """``passing``: the stanza for each planet and house, to give the one about this reader (ADR 0189)."""
+        self._search, self._tell, self._ayanamsa_name, self._passing = search, tell, ayanamsa_name, passing
+        self._chart, self._today = chart, chart.today
         self._ayanamsa = ayanamsa_named(ayanamsa_name)
         self._asc = SIGNS_EN.index(chart.ascendant.zodiac.sign_name) if chart.birth.time is not None else None
         self._moon = SIGNS_EN.index(chart.planet("Moon").zodiac.sign_name)
         self._given: tuple[list[str], list[str]] = ([], [])
+        self._days_given: list[dt.date] = []
         self.reset()
 
     def reset(self) -> None:
@@ -160,6 +164,7 @@ class AskTools:
         self.hits: dict[str, Hit] = {}
         #: what each call returned, for the correction: that request has no tools (ADR 0132)
         self.found: list[str] = list(self._given[1])
+        self.days: list[dt.date] = list(self._days_given)
 
     def give(self, named: list[dt.date], step: str = "", turns: Iterable[days.Turn] = ()) -> str:
         """Looks up the days a question names, before the model is asked. Asked about one, Claude answered "I will look up that
@@ -170,7 +175,7 @@ class AskTools:
         if changes := [{"graha": t.graha, **self._change(t)} for t in turns]:
             self._step(step)
             self.found.append(json.dumps({"what": step, "changes": changes}, ensure_ascii=False))
-        self._given = (list(self.steps), list(self.found))
+        self._given, self._days_given = (list(self.steps), list(self.found)), list(self.days)
         return "LOOKED UP FOR THIS QUESTION:\n" + "\n".join(self.found) if self.found else ""
 
     def _step(self, what: str) -> None:
@@ -204,6 +209,7 @@ class AskTools:
     def _sky(self, day: dt.date) -> dict[str, Any]:
         _covered(day)
         self._step(f"The sky on {_day(day)}")
+        self.days.append(day)
         close = [t.words for g in NINE if g != "Moon" for k in SAID for t in days.near(g, k, day, self._ayanamsa)]
         return {
             "date": day.isoformat(),
@@ -310,8 +316,50 @@ class AskTools:
         self.found.append(json.dumps(self._texts(query, step), ensure_ascii=False))
 
     def _texts(self, query: str, step: str = "") -> dict[str, Any]:
-        hits = self._search(query)
+        hits = [self._fitting(h, query) for h in self._search(query)]
+        hits = [h for i, h in enumerate(hits) if h.id not in {before.id for before in hits[:i]}]
         self.hits.update({h.id: h for h in hits})
         self._step(step or f"The classical texts for “{query}”")
         return {"passages": [{"id": h.id, "from": ", ".join(x for x in (h.title, h.label, h.chapter, h.heading) if x),
-                              "text": h.text} for h in hits]}  # fmt: skip
+                              "text": h.text, **self._for_this_reader(h)} for h in hits]}  # fmt: skip
+
+    def passes(self, graha: str, day: dt.date) -> set[int]:
+        """The houses from the Moon at birth in which that planet is on that day: two where it changes sign."""
+        held = days.through(graha, "sign", (day, day + days.ONE_DAY), self._ayanamsa)
+        return {self._houses(s.value)["house_from_moon"] for s in held}
+
+    def _days_that_count(self) -> list[dt.date]:
+        """The days the question or Claude looked up, the last one first, then today."""
+        return [*reversed(self.days), *([self._today] if self._today else [])]
+
+    def _fitting(self, hit: Hit, query: str) -> Hit:
+        """The stanza about this reader, for one about somebody whose planet passes another house (ADR 0189)."""
+        if self._passing is None or not (told := stanzas.told_in(hit)):
+            return hit
+        # one passage may end with Venus and begin with Saturn: the one that was asked for counts
+        told = {g: h for g, h in told.items() if re.search(rf"\b{g}\b", query, re.I)} or told
+        now = [(g, self.passes(g, day)) for day in self._days_that_count() for g in told]
+        if not now or any(where & told[g] for g, where in now):
+            return hit
+        return next((found for g, where in now for house in sorted(where) if (found := self._passing.for_passage(g, house))), hit)
+
+    def _for_this_reader(self, hit: Hit) -> dict[str, str]:
+        """Where the planet of a passage stands for this reader: a text is quoted for that and nothing else."""
+        if self._passing is None:
+            return {}
+        if told := stanzas.told_in(hit):
+            fits = [f"{'Today' if day == self._today else f'On {_day(day)}'} {g} passes the {nth(house)} house from this reader's Moon"
+                    for day in dict.fromkeys(self._days_that_count()) for g in told for house in sorted(self.passes(g, day) & told[g])]  # fmt: skip
+            said = ". ".join(fits) or "Not one of these planets passes a house named here, for this reader, today"
+            return {"for_this_reader": f"{said}. The text is about a passing planet, not about where {' or '.join(told)} stood at birth."}
+        if named := stanzas.of_a_birth(hit):
+            return {"for_this_reader": f"{'. '.join(map(self._at_birth, named))}. If the text is about another place, it is not about "
+                                       "this reader: do not quote it."}  # fmt: skip
+        return {}
+
+    def _at_birth(self, graha: str) -> str:
+        sign = SIGNS_EN.index(self._chart.planet(graha).zodiac.sign_name)
+        at = self._houses(sign)
+        from_moon = f"the {nth(at['house_from_moon'])} from the Moon"
+        ascendant = f"the {nth(at['house_from_ascendant'])} house from the ascendant and " if "house_from_ascendant" in at else ""
+        return f"At birth {graha} stood in {SIGNS_EN[sign]}, {ascendant}{from_moon}"

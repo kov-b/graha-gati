@@ -325,7 +325,7 @@ class YearAhead:
         events = year_events(chart, self.today())
         tell("events", {"events": [{"id": e.id, "day": e.day.isoformat(), "kind": e.kind, "graha": e.graha, "text": e.text}
                                    for e in events]})  # fmt: skip
-        tools = AskTools(chart, self.ask.passages, chart.ayanamsa_name, lambda step: tell("step", {"text": step}))
+        tools = AskTools(chart, self.ask.passages, chart.ayanamsa_name, lambda step: tell("step", {"text": step}), self.ask.stanzas)
         subjects = "\n".join(f"- {area}: {title}, read from {where}" for area, (title, where) in AREAS.items())
         system = rules(chart.ayanamsa_name) + WRITER
         messages = [
