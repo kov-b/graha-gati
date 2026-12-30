@@ -190,7 +190,7 @@ _NEXT_PERIOD: Final = re.compile(
 )
 #: what is called the sub-period that comes; wrong when it is the one that runs (ADR 0174)
 _SAID_TO_COME: Final = re.compile(
-    rf"\b(?P<a>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period,?\s+(?:which\s+)?(?:follows|comes\s+(?:up\s+)?next|falls\s+next|is\s+(?:the\s+)?next|is\s+(?:coming|due)\s+(?:up|next))\b"
+    rf"\b(?P<a>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period,?\s+(?:(?:which|that)\s+)?(?:follows|comes\s+(?:up\s+)?next|falls\s+next|is\s+(?:the\s+)?next|is\s+(?:coming|due)\s+(?:up|next))\b"
     rf"|\b(?P<b>{_RULERS})(?:,[^,.;]{{1,60}},)?\s+is\s+(?:the|your)\s+next\s+sub[- ]?period\b"
     rf"|\b(?:[Uu]pcoming|[Nn]ext|[Cc]oming)\s+sub[- ]?periods\s+are\s+(?P<c>{_RULERS})\b"
     # (ADR 0183)
@@ -198,6 +198,8 @@ _SAID_TO_COME: Final = re.compile(
     rf"|\b(?P<e>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period\s+(?:starts|begins)\s+next\b"
     rf"|\b(?P<f>{_RULERS}),\s+(?:the|your)\s+next\s+sub[- ]?period\b"
     rf"|\b(?:[Tt]he|[Yy]our)\s+next\s+sub[- ]?period,\s+(?:(?:that\s+of|ruled\s+by|under)\s+)?(?:the\s+)?(?P<g>{_RULERS})\b"
+    # "Venus, the lord of your 7th house, is due next" (ADR 0187)
+    rf"|\b(?P<h>{_RULERS})(?:,[^,.;]{{1,60}},)?\s+is\s+(?:due|coming)\s+(?:up\s+)?next\b(?!\s+(?:in|to)\b)"
 )
 _COMING: Final = {
     "major": re.compile(rf"NEXT MAJOR PERIODS: ({_RULERS})"),
@@ -209,6 +211,20 @@ def _comes_next(kind: str, running: str, summary: str) -> str | None:
     """The lord of the period that comes. The list of sub-periods may begin with the one that runs."""
     coming = _COMING[kind].search(summary)
     return next((lord for lord in coming.groups() if lord and lord != running), None) if coming else None
+
+
+def _not_the_next_one(m: re.Match[str], answer: str, follows: str, major: str) -> bool:
+    """Whether another sub-period than the next is told rightly, or something else (ADR 0187): one after the other ("Ketu follows, and after that comes
+    the Venus sub-period", "the Venus sub-period follows the Ketu sub-period"), in a later major period, or a planet that is due next in the sky."""
+    before, behind = re.split(r"\n\s*\n", answer[: m.start()])[-1], answer[m.end() :]
+    majors = set(re.findall(rf"\b({_RULERS})(?:['\u2019]s)?\s+(?:major|main)[ -]period", before))
+    return bool(
+        re.search(rf"\b{follows}\b", before)
+        or re.match(rf"\s*\([^)]*\b{follows}\b", behind)
+        or (m[0].endswith("follows") and re.match(r"\s+(?:the|your|that|after|on)\b", behind))
+        or majors - {major}
+        or (m["h"] and not re.search(r"\bperiods?\b", before))
+    )
 
 
 def periods(answer: str, summary: str) -> Report:
@@ -229,9 +245,14 @@ def periods(answer: str, summary: str) -> Report:
                 report.wrong.append(Wrong(m["lord"], "period", kind, comes, "next"))
     follows = _comes_next("sub", engine["sub"], summary)
     for m in _SAID_TO_COME.finditer(answer) if follows else ():
+        said = next(filter(None, m.groups()))
+        if not follows or (
+            said not in (engine["sub"], follows) and _not_the_next_one(m, answer, follows, engine["major"])
+        ):
+            continue
         report.checked += 1
-        if follows and next(filter(None, m.groups())) == engine["sub"]:
-            report.wrong.append(Wrong(engine["sub"], "period", "sub", follows, "next"))
+        if said != follows:
+            report.wrong.append(Wrong(said, "period", "sub", follows, "next"))
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):
