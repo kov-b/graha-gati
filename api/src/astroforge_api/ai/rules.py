@@ -30,6 +30,7 @@ def plain_words(question: str) -> str:
 _A_STEP: Final = re.compile(
     r"\b(?:should|shall|can|could) (?:i|we) (?:\w+ )?(?:join|take|accept|decline|refuse|apply|become|quit|leave|resign|start|open|launch|move|change|switch|study|train|return|stay|"
     r"go (?:in)?to|go back|work|sell|expand|retire)\b"
+    r"|\b(?:should|shall) (?:i|we) (?:\w+ )?(?:look|search) for (?:(?:a|an|another|some) )?(?:(?:new|other|better|different) )?(?:job|work|position|role|post|flat|house|home|place)\b"
     r"|\b(?:job|work|career|profession|post|role|business|move|course)\b[^.?!]{0,50}\b(?:good|right|suit\w*|wise) (?:for|choice)\b|\bregret\w*\b",
     re.IGNORECASE,
 )

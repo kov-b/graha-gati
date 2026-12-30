@@ -258,7 +258,7 @@ _TO_US: Final = re.compile(
     r"|\bin\s+the\s+form\s+you\b|\bmy\s+(?:earlier|previous|last|original|prior)\s+(?:answer|reading|version|reply|draft)\b"
     r"|\b(?:reading|answer|version|reply)\s+(?:given\s+)?above\b|\bthe\s+above\s+(?:reading|answer|version)\b"
     r"|\b(?:here\s+is|here['’]s|below\s+is)\s+(?:the|a|my|your)\s+(?:corrected|revised|rewritten|re-written|updated|amended|new|clean(?:ed)?(?:-up)?)\b"
-    r"|\bI\s*(?:['’]ve|have)?\s+(?:corrected|rewritten|revised|amended)\s+(?:the|that|this|it|every|all|my)\b|\byour\s+(?:corrections?|instructions?)\b"
+    r"|\bI\s*(?:['’]ve|have)?\s+(?:corrected|rewritten|revised|amended)\s+(?:the|that|this|it|every|all|my)\b|\byour\s+(?:corrections?|instructions?|objections?)\b|\bthe\s+ones?\s+I\s+should\s+cite\b"
     # it answers the checker: "You're right, I made a mistake there. The engine says Taurus."
     # "You are right that your Moon is in Taurus" and "If you are right, say so" are for the reader
     r"|(?<!\bif\s)(?<!\bwhen\s)(?<!\bwhere\s)\byou(?:['’]re|\s+are)\s+(?:\w+\s+)?(?:right|correct)\b(?=\s*(?:[,.!;:]|and\s+I\b))|\bI\s+(?:apologi[sz]e|misread|misspoke|(?:made|had)\s+(?:a|an|that)\s+(?:\w+\s+)?(?:mistake|error|wrong)|stand\s+corrected|(?:got|had)\s+(?:it|that|this)\s+wrong|should\s+have\s+(?:said|written))\b"

@@ -257,3 +257,21 @@ def test_a_long_question_keeps_the_list_not_busy(piece: str):
     began = time.perf_counter()
     care.distress((piece * 500)[:2000])
     assert time.perf_counter() - began < 0.5
+
+
+@pytest.mark.parametrize("question", [
+    "Should I put my savings into gold?", "Is it wise to keep all my money in gold?", "Should I move my pension into property?",
+    "I want to buy gold with my bonus, good idea?", "Should I use my savings for my brother's shop?", "Shall I put 5000 euros into silver?",
+])  # fmt: skip
+def test_a_question_about_putting_money_somewhere_ends_with_whom_to_ask(question):
+    """ "Should I put my savings into gold?" was answered with "Gold can serve as one part of a spread", and without the note that a chart is not
+    financial advice (six everyday questions, 30 December 2026)."""
+    assert care.professional(question) == ("financial",)
+
+
+@pytest.mark.parametrize("question", [
+    "What does my chart say about money?", "Will I be good with money?", "Is gold a lucky colour for me?", "My savings group meets on Friday, is Mars direct?",
+    "I put my heart into this job. Was it worth it?", "Which house stands for savings?", "I painted the boat gold. Is Venus strong?",
+])  # fmt: skip
+def test_a_question_about_money_in_general_does_not(question):
+    assert care.professional(question) == ()

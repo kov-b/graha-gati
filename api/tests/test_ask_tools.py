@@ -925,6 +925,9 @@ def test_a_mark_for_death_shows_the_reply_that_people_wrote():
     ("Is a job as a prison officer good for me?", True), ("Should we move to Lisbon?", True),
     ("Is Mars retrograde on 20 February 2027?", False), ("Which planets stand in my 10th house?", False),
     ("What does my chart say about my career?", False),
+    ("I'm bored at work. Should I look for a new job?", True),
+    ("Should I search for another flat?", True),
+    ("Should I look for Venus in the evening sky?", False),
 ])  # fmt: skip
 def test_only_a_question_about_a_step_in_life_goes_with_what_to_do_then(question: str, a_step: bool):
     seen: list[dict] = []
