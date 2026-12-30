@@ -199,3 +199,43 @@ def test_each_of_several_has_to_be_combust_or_debilitated():
 ])  # fmt: skip
 def test_and_what_is_so_still_passes(text):
     assert wrong(text) == []
+
+
+# ---------- who stands together, and where a lord stands (ADR 0183) ----------
+@pytest.mark.parametrize("text", [
+    "Venus is also in the same house as the Sun, Jupiter and Ketu, a cluster that Mars aspects.",  # Claude's
+    "Venus is joined with the Sun, Jupiter and Ketu, and Mars aspects that group.",  # Claude's
+    "The 10th lord sits in the 12th house in your birth chart, so the career matters are inward.",  # Claude's
+    "Venus and Jupiter are together in Cancer.",
+    "Venus, your 10th lord, sits together with Jupiter.",
+    "Your 7th lord sits in the 5th house.",
+    "Jupiter is in the same sign as your natal Venus today.",
+    # nothing is said of this chart, or not of its signs
+    "Your 10th lord sits in the 3rd house from the Moon.",
+    "Jupiter and Saturn are together every twenty years.",
+    "When Mars and Saturn are together, the texts see strain.",
+    "If your 10th lord is in the 9th house, luck helps the work.",
+    "Mars and Saturn are not in the same sign.",
+    "Venus and the Moon together shape how you love.",
+    "Saturn and Jupiter will be in the same sign in 2040.",
+    "In the navamsa Venus and the Moon are together.",
+    "Mars and Saturn share a sign lord.",
+])  # fmt: skip
+def test_what_is_right_of_two_together_and_of_a_lord_passes(text):
+    assert wrong(text) == []
+
+
+@pytest.mark.parametrize("text", [
+    "Venus and the Moon are together in your chart.",
+    "Mars and Saturn sit in the same sign.",
+    "Mars and Saturn share a sign.",
+    "Mars is conjunct Saturn.",
+    "Mars and Saturn are conjunct.",
+    "The Sun, Jupiter and the Moon are in the same house.",
+    "Venus is joined by Jupiter and the Moon.",
+    "The lord of your 10th house is in the 9th.",
+    "Your 10th lord sits in the 9th house.",
+    "The ruler of your 7th house stands in your 7th house.",
+])  # fmt: skip
+def test_two_that_are_never_together_and_a_lord_elsewhere_are_wrong(text):
+    assert len(wrong(text)) == 1

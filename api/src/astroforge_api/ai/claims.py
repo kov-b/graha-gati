@@ -177,6 +177,11 @@ _SAID_TO_COME: Final = re.compile(
     rf"\b(?P<a>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period,?\s+(?:which\s+)?(?:follows|comes\s+(?:up\s+)?next|falls\s+next|is\s+(?:the\s+)?next|is\s+(?:coming|due)\s+(?:up|next))\b"
     rf"|\b(?P<b>{_RULERS})(?:,[^,.;]{{1,60}},)?\s+is\s+(?:the|your)\s+next\s+sub[- ]?period\b"
     rf"|\b(?:[Uu]pcoming|[Nn]ext|[Cc]oming)\s+sub[- ]?periods\s+are\s+(?P<c>{_RULERS})\b"
+    # (ADR 0183)
+    rf"|\b(?:[Nn]ext|[Tt]hen|[Aa]fter\s+(?:this|that|it))\s+(?:up\s+)?(?:comes|follows|is)\s+(?:the|your)\s+(?P<d>{_RULERS})\s+sub[- ]?period\b"
+    rf"|\b(?P<e>{_RULERS})(?:['\u2019]s)?\s+sub[- ]?period\s+(?:starts|begins)\s+next\b"
+    rf"|\b(?P<f>{_RULERS}),\s+(?:the|your)\s+next\s+sub[- ]?period\b"
+    rf"|\b(?:[Tt]he|[Yy]our)\s+next\s+sub[- ]?period,\s+(?:(?:that\s+of|ruled\s+by|under)\s+)?(?:the\s+)?(?P<g>{_RULERS})\b"
 )
 _COMING: Final = {
     "major": re.compile(rf"NEXT MAJOR PERIODS: ({_RULERS})"),
@@ -206,7 +211,7 @@ def periods(answer: str, summary: str) -> Report:
     follows = _comes_next("sub", engine["sub"], summary)
     for m in _SAID_TO_COME.finditer(answer) if follows else ():
         report.checked += 1
-        if follows and (m["a"] or m["b"] or m["c"]) == engine["sub"]:
+        if follows and next(filter(None, m.groups())) == engine["sub"]:
             report.wrong.append(Wrong(engine["sub"], "period", "sub", follows, "next"))
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
@@ -232,13 +237,23 @@ _IN_BETWEEN: Final = (
     rf"(?:\s*\((?:(?!\b(?:{_RULERS})\b)[^()]){{1,60}}\)|,\s+(?:(?!\b(?:{_RULERS})\b)[^.,;:]){{1,60}},)?"
 )
 _KARAKA_FIRST: Final = re.compile(
-    rf"(?:\b(?:your|the|my)\s+|^[\s*\u2022-]*){_KARAKA}(?:\s+planet)?{_IN_BETWEEN}(?:\s+is|\s*[:=,(\u2013\u2014-])\s*(?:the\s+)?(?P<g>{_RULERS})\b",
+    rf"(?:\b(?:your|the|my|chart['\u2019]s)\s+|^[\s*\u2022-]*){_KARAKA}(?:\s+planet)?(?:\s+(?:in|of)\s+(?:your|this)\s+(?:birth\s+)?chart)?{_IN_BETWEEN}"
+    rf"(?:\s+(?:is|turns\s+out\s+to\s+be|happens\s+to\s+be)|\s*[:=,(\u2013\u2014-])\s*(?:the\s+)?(?P<g>{_RULERS})\b",
     re.IGNORECASE | re.MULTILINE,
 )
 _PLANET_FIRST: Final = re.compile(
     rf"\b(?P<g>{_RULERS})(?:\s+is|\s+acts\s+as|\s+serves\s+as|\s+becomes|\s+as|\s*,)\s+(?:(?:also|both)\s+)*(?:your|the)\s+{_KARAKA}",
     re.IGNORECASE,
 )
+#: "Your Atmakaraka Saturn sits", "with Saturn as Atmakaraka", "Saturn holds the role of Atmakaraka": only of these three, because Jupiter is
+#: the putrakaraka by nature, the Moon the matrikaraka, the Sun the pitrikaraka and Mars the bhratrikaraka in everybody's chart (ADR 0183)
+_OF_THE_CHART: Final = r"(?P<k>(?:a|\u0101)tma|amatya|dara)[\s-]?k(?:a|\u0101)raka"
+_KARAKA_BESIDE: Final = re.compile(rf"\byour\s+{_OF_THE_CHART}\s+(?:the\s+)?(?P<g>{_RULERS})\b", re.IGNORECASE)
+_PLANET_AS: Final = re.compile(
+    rf"\b(?P<g>{_RULERS})(?:\s+as|\s+(?:holds|takes|plays|has)\s+the\s+(?:role|place)\s+of)\s+{_OF_THE_CHART}",
+    re.IGNORECASE,
+)
+_WAYS_TO_NAME_ONE: Final = (_KARAKA_FIRST, _PLANET_FIRST, _KARAKA_BESIDE, _PLANET_AS)
 #: what is said of a scheme, of what would be, or in general, and not of this chart
 _NOT_OF_THIS_ONE: Final = re.compile(
     r"\b(?:if|would|were|whichever|whatever|when|scheme|system|seven|eight|7|8|some|other|others|many|usually|generally|natural|naturally|by nature)\b",
@@ -271,7 +286,7 @@ def karakas(answer: str, given: Iterable[tuple[str, str]]) -> Report:
     for sentence in re.split(r"(?<=[.!;])\s+|\n+", answer.replace("*", "")):  # Claude likes bold
         if sentence.rstrip().endswith("?") or _NOT_OF_THIS_ONE.search(sentence):
             continue
-        for m in [*_KARAKA_FIRST.finditer(sentence), *_PLANET_FIRST.finditer(sentence)]:
+        for m in (m for way in _WAYS_TO_NAME_ONE for m in way.finditer(sentence)):
             name = karaka_named(m["k"], seven)
             graha = m["g"].capitalize()
             if name is None or name not in engine:
