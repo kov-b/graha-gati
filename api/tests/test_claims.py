@@ -919,6 +919,34 @@ def test_the_running_sub_period_is_not_the_one_that_comes_however_it_is_said(tex
     assert bool(claims.periods(text, summary).wrong) is wrong
 
 
+# ---------- any other planet than the one whose sub-period comes (ADR 0187) ----------
+@pytest.mark.parametrize(("text", "wrong"), [
+    ("After this comes the Mars sub-period.", True),
+    ("Then comes the Venus sub-period, a time for love.", True),
+    ("The Saturn sub-period follows.", True),
+    ("Mars, the next sub-period, is busy.", True),
+    ("The Venus sub-period that follows is the window for marriage.", True),  # Claude's, of 29 December 2026
+    ("Your Mercury sub-period runs now. Venus, the lord of your 10th house, is due next.", True),  # Claude's too
+    ("Ketu sits in your 12th house.\n\nThen comes the Venus sub-period.", True),
+    ("Then comes the Venus antardasha.", True),
+    ("You're in the Jupiter major period, and the Venus sub-period comes next.", True),
+    ("Ketu follows. After that comes the Venus sub-period.", False),
+    ("The Ketu sub-period runs until spring. After that comes the Venus sub-period.", False),
+    ("The Venus sub-period follows the Ketu sub-period.", False),
+    ("The Venus sub-period that follows (Mercury, Ketu, Venus and the Sun are the upcoming ones) is warm.", False),
+    ("Then comes the Ketu sub-period.", False),
+    # of the sky, and not of a period
+    ("Jupiter is due next in Leo.", False),
+    ("Saturn leaves Pisces in 2027, and Mars is coming up next to your Moon.", False),
+    # a later major period begins with its own lord's sub-period
+    ("In the Saturn major period, first comes a quiet stretch. Then comes the Saturn sub-period.", False),
+    ("Your Saturn major period starts later, and its Saturn sub-period comes next after the change.", False),
+])  # fmt: skip
+def test_no_other_planet_is_called_the_sub_period_that_comes(text, wrong):
+    summary = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()  # Mercury runs, Ketu comes
+    assert bool(claims.periods(text, summary).wrong) is wrong
+
+
 # ---------- lords, karakas and periods in still other words, by all three readers at once. Not noticed, and known: "Venus joins Mars" ----------
 def _wrong_by_any(text: str) -> list[str]:
     summary = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()
