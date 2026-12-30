@@ -983,3 +983,116 @@ def test_a_false_lord_karaka_or_period_is_noticed(text):
 )
 def test_a_true_one_or_one_of_something_else_is_left_alone(text):
     assert _wrong_by_any(text) == []
+
+
+# ---------- short forms (ADR 0186) ----------
+@pytest.mark.parametrize(
+    "text",
+    [
+        # as an outside check wrote them: the long form was noticed, the short one wasn't
+        "Your ascendant's Virgo.",
+        "Your Sun's exalted.",
+        "Mercury's combust.",
+        "Your 10th lord's in the 9th house.",
+        "You're in your Venus major period.",
+        "You\u2019re in your Venus major period.",
+        # and these in neither form
+        "You are a Virgo rising.",
+        "You're a Virgo rising.",
+        "Your nakshatra is Ashwini.",
+        "Your nakshatra's Ashwini.",
+        "Your Venus mahadasha is running now.",
+        "Your Venus mahadasha's running now.",
+        # our own
+        "Your ascendant\u2019s Virgo, so details matter to you.",
+        "Your rising sign's Pisces.",
+        "Your Saturn's exalted, and it shows.",
+        "In your chart Venus's debilitated.",
+        "Your Moon's in Gemini at birth.",
+        "Your 7th lord's in your 7th house.",
+        "As a Libra rising, you weigh both sides.",
+        "You are now in the Saturn mahadasha.",
+        "You're currently in your Ketu antardasha.",
+        "The Moon bhukti is running now.",
+        "Your Atmakaraka's Saturn.",
+        "You were born under the nakshatra Ashwini.",
+        "Your chart runs under a Saturn major period with a Rahu sub-period.",
+        "Your chart is running a Venus mahadasha this year.",
+        # a second set, written after the rules and before it was tried: all noticed at the first try
+        "Your ascendant's Scorpio, and that colours everything.",
+        "In your birth chart the Moon's debilitated.",
+        "Your Mercury's exalted.",
+        "You're a Gemini rising with a busy mind.",
+        "Your 2nd lord's in the 10th house.",
+        "You're in your Rahu mahadasha.",
+        "Your antardasha is Saturn right now.",
+        "Your nakshatra is Bharani, ruled by Venus.",
+        "You were born under Chitra.",
+        "The current mahadasha's Venus.",
+        "Your lagna's Capricorn.",
+        "Your Jupiter's combust.",
+        "Your Darakaraka's Venus.",
+        "You're running a Moon bhukti now.",
+        "The Moon's exalted, and it's at home in Taurus.",  # past the degrees of its exaltation: Moolatrikona
+    ],
+)
+def test_a_false_statement_in_a_short_form_is_noticed(text):
+    assert _wrong_by_any(text), text
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        # 's is mostly a possessive
+        "Saturn's retrograde station asks for patience.",
+        "The Sun's exalted position is Aries.",
+        "Mars's own sign is Aries.",
+        "Venus's debilitated state belongs to Virgo.",
+        "Mercury's combust days are few each year.",
+        "Your ascendant's Virgo decanate is a matter of another school.",
+        "Your ascendant's lord is the Sun.",
+        "Your 10th lord's 9th house stay in the navamsa is another matter.",
+        "During Mercury's retrograde, read contracts twice.",
+        "Mercury's retrograde in November slows letters.",
+        "The Sun's exalted, almost royal degree is the 10th of Aries.",
+        "Few places are as strong as the Sun's in Aries.",
+        # true ones
+        "Your ascendant's Leo.",
+        "Your Jupiter's exalted.",
+        "Your 10th lord's in the 12th house.",
+        "Saturn's retrograde, so its lessons turn inward.",
+        "You're in your Jupiter major period.",
+        "You are a Leo rising.",
+        "As a Leo rising, you like to be seen.",
+        "Your nakshatra is Rohini.",
+        "Your Jupiter mahadasha is running now.",
+        "You're in your Mercury antardasha.",
+        "Your Atmakaraka's the Sun.",
+        # said of somebody else, in general, or not said
+        "If you are a Virgo rising, Mercury rules your chart.",
+        "You asked whether you are a Virgo rising: you are not.",
+        "You are not a Virgo rising.",
+        "A Virgo rising is said to love order.",
+        "Your ascendant is in Leo, and your nakshatra is Magha.",
+        "A Venus mahadasha runs for 20 years.",
+        "The Venus mahadasha is over.",
+        "You're not in your Venus major period.",
+        "You are never in a Venus mahadasha before the Ketu mahadasha ends.",
+        "Your Saturn mahadasha comes next.",
+        "Your lagna's Leo, so the Sun leads.",
+        "Venus's exalted sign is Pisces.",
+        "Jupiter's exalted place shows in how you teach.",
+        "You were born under Rohini.",
+        "You're in your Jupiter mahadasha, with Mercury as its sub-period.",
+        "Your 10th lord's in your 12th house.",
+        "Mars's retrograde months ask for patience.",
+        "A Rahu mahadasha runs 18 years.",
+        "You're not a Virgo rising.",
+        "Your antardasha is Mercury right now.",
+        "Your Darakaraka's Jupiter.",
+        "Your nakshatra's lord is the Moon.",
+        "The Sun's retrograde? No, the Sun never is.",
+    ],
+)
+def test_a_possessive_a_true_short_form_and_a_general_word_are_left_alone(text):
+    assert _wrong_by_any(text) == [], text

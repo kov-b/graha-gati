@@ -147,7 +147,23 @@ _PERIOD: Final = re.compile(
     rf"|\b(?P<kind2>major|main|sub-sub|sub)[- ]?period,? (?:of|is|is that of|lord is|lord,) (?P<lord2>{_RULERS})\b"
 )
 _NOW_RUNNING: Final = re.compile(
-    r"\b(?:running|runs?|currently|current|now|present|presently|this year|you are in)\b", re.IGNORECASE
+    # "runs for 20 years" says how long, and not when (ADR 0186)
+    r"\b(?:running|runs?(?!\s+(?:for|from|about|over|\d|six|seven|ten|sixteen|seventeen|eighteen|nineteen|twenty)\b)|currently|current|now|present|presently|this year|you are in)\b",
+    re.IGNORECASE,
+)
+#: "A Venus major period brings..." is anybody's where a sentence begins with it, and "your chart runs under a Saturn major period" isn't; "not the Venus major period", "isn't your Venus major period" (ADR 0186)
+_NOT_THIS_ONE: Final = re.compile(
+    r"^\W*(?:an?|any|every|each)\s+$|(?:\bnot|n['\u2019]t|\bno\s+longer|\bnever)\s+(?:(?:in|yet|the|your|an?|that|of|under)\s+)*$",
+    re.IGNORECASE,
+)
+_AND_IS_NOT: Final = re.compile(
+    r"^[ -]?(?:period)?,?\s+(?:is|has|does)(?:\s+(?:not|no\s+longer|never)|n['\u2019]t)\b", re.IGNORECASE
+)
+#: the Sanskrit names of the three levels, as the summary calls them
+_LEVELS: Final = (
+    (re.compile(r"\bpratyantar(?:[\s-]?da[s\u015b]h?[a\u0101])?\b", re.IGNORECASE), "sub-sub period"),
+    (re.compile(r"\b(?:antar[\s-]?da[s\u015b]h?[a\u0101]|bhukti)\b", re.IGNORECASE), "sub-period"),
+    (re.compile(r"\bmah[a\u0101][\s-]?da[s\u015b]h?[a\u0101]\b", re.IGNORECASE), "major period"),
 )
 _NOT_YET: Final = re.compile(
     r"\b(?:next|after|follow(?:s|ed|ing)?|upcoming|coming|later|until|before|begins?|starts?|ends?|then|would|when|if|past)\b",
@@ -202,6 +218,9 @@ def periods(answer: str, summary: str) -> Report:
     if running is None:
         return report
     engine = dict(zip(("major", "sub", "sub-sub"), running.groups(), strict=True))
+    answer = spelled_out(answer)
+    for level, name in _LEVELS:
+        answer = level.sub(name, answer)
     for m in _NEXT_PERIOD.finditer(answer):
         kind = m["kind"].replace("main", "major")
         if comes := _comes_next(kind, engine[kind], summary):
@@ -217,7 +236,10 @@ def periods(answer: str, summary: str) -> Report:
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):
             continue
-        for m in _PERIOD.finditer(" . ".join(surely) if _NOT_YET.search(sentence) else sentence):
+        read = " . ".join(surely) if _NOT_YET.search(sentence) else sentence
+        for m in _PERIOD.finditer(read):
+            if _NOT_THIS_ONE.search(read[: m.start()]) or _AND_IS_NOT.search(read[m.end() :]):
+                continue
             kind = (m["kind"] or m["kind2"]).replace("main", "major")
             lord = m["lord"] or m["lord2"]
             report.checked += 1
@@ -283,7 +305,7 @@ def karakas(answer: str, given: Iterable[tuple[str, str]]) -> Report:
     if not engine:
         return report
     seven = len(engine) == 7
-    for sentence in re.split(r"(?<=[.!;])\s+|\n+", answer.replace("*", "")):  # Claude likes bold
+    for sentence in re.split(r"(?<=[.!;])\s+|\n+", spelled_out(answer.replace("*", ""))):  # Claude likes bold
         if sentence.rstrip().endswith("?") or _NOT_OF_THIS_ONE.search(sentence):
             continue
         for m in (m for way in _WAYS_TO_NAME_ONE for m in way.finditer(sentence)):
@@ -737,6 +759,12 @@ _RISING: Final = (
     re.compile(
         rf"\b(?:[Yy]our|[Tt]he|[Tt]his|[Ww]ith(?:\s+a)?|chart is)\s+(?:own\s+)?({_S})[\s-]+(?:rising|ascendant|lagna)\b"
     ),
+    # "You are a Virgo rising", "As a Virgo rising, you...", and not "if you are" (ADR 0186)
+    re.compile(
+        r"(?<!\bif )(?<!\bwhether )(?<!\bthat )(?<!\bthink )(?<!\bthought )(?<!\bsay )(?<!\bsaid )(?<!\bsays )(?<!\bbelieve )"
+        rf"\b[Yy]ou\s+are\s+(?:an?\s+)?({_S})[\s-]+(?:rising|ascendant|lagna)\b"
+    ),
+    re.compile(rf"^\W*[Aa]s\s+an?\s+({_S})[\s-]+(?:rising|ascendant|lagna),\s+you\b"),
 )
 _THEN_MOVES: Final = re.compile(
     r"[^.;]{0,40}?\b(?:and|before it|until it|then)\s+(?:\w+\s+)?(?:enters|moves|turns|reaches|leaves|returns|goes|passes)\b",
@@ -763,7 +791,7 @@ _ENDS: Final = re.compile(
 _COUNTED_FROM: Final = re.compile(r"^\s*(?:house\s+|bhava\s+)?(?:counted\s+)?from\b", re.IGNORECASE)
 _RETRO: Final = re.compile(
     r"(?<!\bits )(?<!\bwhile )(?<!\bwhen )\bretrograde\b(?!-)(?!\s+(?:no\b|phase|period|motion|cycle|season|loop|station|question|issue|status|until|spell|move|movement|return|turn"
-    r"|retreat|pass|passage|path|leg|dip|stretch|swing))",
+    r"|retreat|pass|passage|path|leg|dip|stretch|swing|days?|weeks?|months?))",
     re.IGNORECASE,
 )
 _DIRECT: Final = re.compile(
@@ -844,6 +872,54 @@ _BIRTH_STAR: Final = re.compile(
 )
 
 
+# ---------- short forms (ADR 0186) ----------
+#: "Your Sun's exalted." says that it is, "the Sun's exalted position" whose it is. Where nothing follows that could be somebody's, 's is "is"
+_NOTHING_FOLLOWS: Final = (
+    r"(?=\s*(?:$|[.;:!)\n]|[\u2013\u2014]|,\s+(?:and|but|so|which|while|though|because|yet)\b"
+    r"|\s+(?:and|but|so|because|while|though)\s+(?:it|that|this|you|your|its|the)\b))"
+)
+_STAR: Final = "|".join(sorted(_STARS, key=len, reverse=True))
+_SHORT_IS: Final = re.compile(
+    rf"\b(?P<who>(?:{_G})|(?:your|the)\s+(?:ascendant|lagna|rising\s+sign|nakshatra|birth\s+star)|\d{{1,2}}(?:st|nd|rd|th)\s+lord"
+    rf"|{_KARAKA}|(?:major|main|sub)[ -]period|dasha|(?:maha|antar)[\s-]?dasha|bhukti)['\u2019]s\s+"
+    rf"(?=(?:(?:now|currently|also|still)\s+)?(?:(?:in|at)\s+(?:the|your|{_S})\b|running\b"
+    rf"|(?:exalted|debilitated|combust|retrograde|(?:the\s+)?(?:{_G})|(?:{_S})|(?:{_STAR})){_NOTHING_FOLLOWS}))",
+    re.IGNORECASE,
+)
+#: "during Mercury's retrograde", "as strong as the Sun's in Aries": there it is a possessive
+_WHOSE: Final = re.compile(
+    r"\b(?:of|in|during|by|with|from|to|for|under|after|before|until|than|as|like|about|on|at|through|despite|over)\s+(?:(?:the|your|a|this|natal)\s+)*$",
+    re.IGNORECASE,
+)
+
+
+def spelled_out(text: str) -> str:
+    """ "You're", "your Sun's exalted" in the long form that every rule here reads. A possessive stays one."""
+    text = re.sub(r"\b([Yy])ou['\u2019]re\b", r"\1ou are", text)
+
+    def is_(m: re.Match[str]) -> str:
+        before = text[: m.start()] + (
+            lead[0] if (lead := re.match(r"(?:your|the)\s+", m["who"], re.IGNORECASE)) else ""
+        )
+        return m[0] if _WHOSE.search(before) else f"{m['who']} is "
+
+    return _SHORT_IS.sub(is_, text)
+
+
+#: "You were born under Ashwini", "under the star Ashwini"
+_BORN_UNDER: Final = re.compile(
+    rf"\byou\s+(?:were|are)\s+born\s+(?:under|in)\s+(?:the\s+)?(?:(?:birth\s+)?(?:star|nakshatra)\s+(?:of\s+)?)?(?=(?:{_STAR})\b)",
+    re.IGNORECASE,
+)
+#: the Moon's, as everybody means it
+_MY_STAR: Final = re.compile(rf"\byour\s+nakshatra\s+(?:is|was)\s+(?P<star>{_STAR})\b", re.IGNORECASE)
+#: "as strong as the Sun's in Aries" says nothing of this Sun, and "its degree is the 10th of Aries" nothing of a house
+_ANOTHERS: Final = re.compile(
+    rf"\b(than|as)\s+(?:(?:the|your)\s+)?(?:{_G})['\u2019]s\s+(?:in|at)\s+(?:the\s+)?(?:(?:{_S})|\d{{1,2}}(?:st|nd|rd|th)(?:\s+house)?)\b"
+)
+_NTH_DEGREE: Final = re.compile(r"\b(degree\s+(?:is|at)\s+(?:the\s+)?\d{1,2})(?:st|nd|rd|th)\s+of\b", re.IGNORECASE)
+
+
 def plain(answer: str) -> str:
     """The answer with one name for each thing: no emphasis marks, English names, houses as numbers, a citation as §."""
     text = re.sub(r"\[c:[0-9a-f]+\]", f" {_CITED} ", re.sub(r"[*_`#]", "", answer))
@@ -854,6 +930,8 @@ def plain(answer: str) -> str:
     text = _IN_WORDS.sub(lambda m: f"{m[1]}{_ORDINALS[m[2].lower()]}th", text)
     text = _ORDINAL.sub(lambda m: f"{_ORDINALS[m.group(1).lower()]}th", text)
     text = _HOUSE_N.sub(r"the \1th house", text)
+    text = _NTH_DEGREE.sub(r"\1 of", _ANOTHERS.sub(r"\1 another", text))
+    text = _BORN_UNDER.sub("your nakshatra is ", spelled_out(text))
     text = _BIRTH_STAR.sub("your natal Moon is in ", text)
     text = _MOVING.sub(lambda m: f"{m[1]} {'retrograde' if m[2].lower() == 'back' else 'direct'}", text)
     text = re.sub(r"\b(\d{1,2}(?:st|nd|rd|th))\s+sign(?=\s+(?:counted\s+)?from\b)", r"\1 house", text)
@@ -1174,6 +1252,7 @@ class _Checker:
         self.planets = {p.graha: p for p in chart.planets}
         self.combust = _combust(chart)
         self.asc = SIGNS_EN.index(chart.ascendant.zodiac.sign_name) if chart.birth.time is not None else None
+        self.ascendant_star = chart.ascendant.nakshatra.name
         self.moon = SIGNS_EN.index(chart.planet("Moon").zodiac.sign_name)
         self.sky = timeline.Sky(ayanamsa, self.moon, self.asc, today, year=year)
         #: where every graha is, for what is said of one and another: at birth, today, and on the days that are named
@@ -1555,6 +1634,14 @@ class _Checker:
             for m in rising.finditer(sentence):
                 if not _FROM_MOON.search(sentence[: m.start()]):  # "read from the Moon, the chart is Taurus rising"
                     self._sign_of_house(1, m[1], "")
+        for m in _MY_STAR.finditer(sentence):
+            named = [p for name, p in self.planets.items() if re.search(rf"\b{name}\b", sentence)]
+            birth_star = self.planets["Moon"].nakshatra.name
+            fits = {birth_star, *(p.nakshatra.name for p in named)}
+            if self.asc is not None:
+                fits.add(self.ascendant_star)
+            self.report.checked += 1
+            self._add(Wrong("Moon", "star", _star_named(m["star"]), birth_star), _star_named(m["star"]) not in fits)
         for m in _BIRTH_SIGN.finditer(_FROM_MOON.sub(" ", sentence)):
             planet = self.planets.get(m[2].capitalize())
             if planet is not None:
