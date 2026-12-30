@@ -341,7 +341,10 @@ class AskTools:
         now = [(g, self.passes(g, day)) for day in self._days_that_count() for g in told]
         if not now or any(where & told[g] for g, where in now):
             return hit
-        return next((found for g, where in now for house in sorted(where) if (found := self._passing.for_passage(g, house))), hit)
+        return next(
+            (found for g, where in now for house in sorted(where) if (found := self._passing.for_passage(g, house))),
+            hit,
+        )
 
     def _for_this_reader(self, hit: Hit) -> dict[str, str]:
         """Where the planet of a passage stands for this reader: a text is quoted for that and nothing else."""
@@ -351,7 +354,9 @@ class AskTools:
             fits = [f"{'Today' if day == self._today else f'On {_day(day)}'} {g} passes the {nth(house)} house from this reader's Moon"
                     for day in dict.fromkeys(self._days_that_count()) for g in told for house in sorted(self.passes(g, day) & told[g])]  # fmt: skip
             said = ". ".join(fits) or "Not one of these planets passes a house named here, for this reader, today"
-            return {"for_this_reader": f"{said}. The text is about a passing planet, not about where {' or '.join(told)} stood at birth."}
+            return {
+                "for_this_reader": f"{said}. The text is about a passing planet, not about where {' or '.join(told)} stood at birth."
+            }
         if named := stanzas.of_a_birth(hit):
             return {"for_this_reader": f"{'. '.join(map(self._at_birth, named))}. If the text is about another place, it is not about "
                                        "this reader: do not quote it."}  # fmt: skip
@@ -361,5 +366,9 @@ class AskTools:
         sign = SIGNS_EN.index(self._chart.planet(graha).zodiac.sign_name)
         at = self._houses(sign)
         from_moon = f"the {nth(at['house_from_moon'])} from the Moon"
-        ascendant = f"the {nth(at['house_from_ascendant'])} house from the ascendant and " if "house_from_ascendant" in at else ""
+        ascendant = (
+            f"the {nth(at['house_from_ascendant'])} house from the ascendant and "
+            if "house_from_ascendant" in at
+            else ""
+        )
         return f"At birth {graha} stood in {SIGNS_EN[sign]}, {ascendant}{from_moon}"

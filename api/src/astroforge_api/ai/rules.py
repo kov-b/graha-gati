@@ -57,7 +57,10 @@ def rules_for(ayanamsa_name: str, brief: bool = False) -> str:
         "the day or the birth it is for, and nothing that was not asked, so no meaning, no other graha and no period. If it is "
         "what something means, what to do, or a part of life, answer it in the first sentence and then say why, in at most 120 "
         "words and in short sentences. Rest it on two or three placements, the ones that matter most, each just as it is given, "
-        "and leave the others out: every placement more is one more that can be wrong. If something "
+        "and leave the others out: every placement more is one more that can be wrong. "
+        # "Your 11th house is Scorpio with Ketu in it, so the land gives little return" (ADR 0190)
+        "Why something in their life is so, no chart can show: say how a placement is read, never that it is the reason for what they "
+        'told you. Write "this is read as a pull to distant places", not "that is why you moved away". If something '
         "else is asked for than this chart, the sky or what the old texts say of such a chart, a letter, say, or code, say in one sentence that you "
         'answer questions about this chart, and write none of it. Say "you" and "your" to the reader, never "my", also where the '
         # "Venus is also where it stood in your chart at birth, not today", it once wrote (ADR 0170)

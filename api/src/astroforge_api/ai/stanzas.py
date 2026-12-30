@@ -30,7 +30,9 @@ _ORDINAL: Final = re.compile(r"([\dSlIiL&]{1,2})_?(st|nd|rd|th)")
 _MISREAD: Final = {"8rd": 3, "Ist": 1, "&th": 8, "llth": 11, "Ilth": 11, "ilth": 11, "Lith": 11}
 #: a text on a birth, about this many planets at most: a yoga of five has nothing to say of one
 FEW: Final = 2
-_AT_A_BIRTH: Final = re.compile(r"\boccup(?:y|ies|ied|ying)\b|\bbe in the\b|\bin the (?:\d{1,2}(?:st|nd|rd|th)|ascendant)\b")
+_AT_A_BIRTH: Final = re.compile(
+    r"\boccup(?:y|ies|ied|ying)\b|\bbe in the\b|\bin the (?:\d{1,2}(?:st|nd|rd|th)|ascendant)\b"
+)
 
 
 def _house(number: str, ending: str, before: int) -> int:

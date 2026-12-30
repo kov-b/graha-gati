@@ -147,6 +147,26 @@ def test_the_model_is_asked_with_the_instructions_that_the_live_site_uses():
     assert not any(i.startswith(old) for i in heard.instructions)
 
 
+def test_claude_is_told_that_no_chart_shows_why():
+    """ "The land gives little return" because of Ketu: a cause in somebody's life told as a fact, in 19 of the 70 answers of three exams that had
+    something false in them (ADR 0190)."""
+    live = rules.rules_for("Lahiri", brief=True)
+    assert "Why something in their life is so, no chart can show" in live
+    assert "never that it is the reason" in live
+
+
+def test_the_count_of_causes_in_the_decision_is_what_the_readers_wrote():
+    read = ROOT / "evals" / "data" / "ask_agent"
+    answers = causes = 0
+    for name in ("read_again/20261225T001529Z", "read_again/20261227T024939Z", "read/20261230T054441Z"):
+        for one in json.loads((read / f"{name}-claude-haiku-5-5-fresh.json").read_text())["false"]:
+            what = " ".join([one["what"]] if isinstance(one["what"], str) else one["what"]).lower()
+            answers += 1
+            causes += "as a fact" in what or "cause" in what
+    said = f"a cause told as a fact in {causes} of the {answers} answers of three exams"
+    assert said in (ROOT / "docs" / "decisions.md").read_text()
+
+
 def test_a_run_in_which_claude_does_not_answer_is_no_pass():
     """No answers have no frightening words either: with an empty balance the paid run looked clean."""
     with pytest.raises(SystemExit, match="did not answer"):

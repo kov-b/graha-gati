@@ -1,7 +1,7 @@
 """How often was a stanza on transits quoted for somebody it is not about? Counted over the kept answers; no model, no cost (ADR 0189).
 
-    uv run python -m evals.stanzas          print the count
-    uv run python -m evals.stanzas --save   and write it to evals/data/stanzas/
+uv run python -m evals.stanzas          print the count
+uv run python -m evals.stanzas --save   and write it to evals/data/stanzas/
 """
 
 from __future__ import annotations
@@ -49,14 +49,22 @@ def count(until: str) -> dict[str, Any]:
                 text = summary(births[born], dt.datetime.fromisoformat(run["at"])) if born else CHART.read_text()
                 charts[born] = positions.parse(text)
             tools = AskTools(charts[born], lambda _: [], passing=table)
-            named = [dt.datetime.strptime(d, "%d %b %Y").date() for s in row.get("steps", []) for d in _LOOKED.findall(s)]
+            named = [
+                dt.datetime.strptime(d, "%d %b %Y").date() for s in row.get("steps", []) for d in _LOOKED.findall(s)
+            ]
             at = [d for d in (charts[born].today, *named) if d]
             n["answers"] += 1
             for c in cited:
                 n["quotes"] += 1
                 n["fits"] += any(tools.passes(g, day) & houses for g, houses in of[c].items() for day in at)
         runs.append(path.name)
-    return {"answers_with_such_a_quote": n["answers"], "quotes": n["quotes"], "about_this_reader": n["fits"], "runs": len(runs), "until": until}
+    return {
+        "answers_with_such_a_quote": n["answers"],
+        "quotes": n["quotes"],
+        "about_this_reader": n["fits"],
+        "runs": len(runs),
+        "until": until,
+    }
 
 
 if __name__ == "__main__":
