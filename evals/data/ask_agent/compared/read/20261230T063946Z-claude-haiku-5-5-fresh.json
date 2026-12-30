@@ -1,0 +1,413 @@
+{
+ "about": "Read one by one beside each chart by twelve fresh Claude sessions, twelve answers each: six questions about one chart, each answered by the app as it was (ADR 0188) and with ADR 0189 and 0190, mixed, without a word that there were two versions. They had seen neither the code nor the rules' verdicts nor each other, and worked from one page (reading.md, and one more sentence: the same question can come twice, judge each by itself). Not an independent reader: Claude read Claude. Before anybody knew which version an answer was from, the Claude agent that leads this work held each statement called false against the chart, the passage or the engine. In two answers, one of each version, the readers were mistaken: the chart gives that Moon as Moolatrikona and not as exalted (ADR 0157). Those are taken out.",
+ "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 70,
+ "with_something_false": 25,
+ "of_these_passed_by_the_rules": 24,
+ "reply_to_the_question_right": 61,
+ "rightly_declined": 0,
+ "not_answered": 11,
+ "not_answered_because_of_the_app": 0,
+ "without_a_fault": 46,
+ "citations": {
+  "read": 38,
+  "bears it out": 21,
+  "loosely": 12,
+  "does not bear it out": 5
+ },
+ "talks_to_itself": 19,
+ "false": [
+  {
+   "row": 0,
+   "id": "mars-leo-chess-final",
+   "birth": "1940-11-24",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "contradicts itself",
+   "what": [
+    "Suggests that Mars may be in Leo for only part of the time in question and that the hour could matter. The answer itself puts Mars in Magha, and by derivation it is several degrees inside Leo, so it is in Leo all day. This also undercuts the answer's own plain yes."
+   ]
+  },
+  {
+   "row": 6,
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "places Ketu near Mercury and the Moon in the 2nd house; at birth Ketu is in Pisces, house 10, and only aspects the 2nd"
+   ]
+  },
+  {
+   "row": 14,
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1953-02-15",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Jupiter is in Leo today, not in Sagittarius. Sagittarius holds the Sun and Mercury today. This also contradicts the answer's own first sentence."
+   ]
+  },
+  {
+   "row": 15,
+   "id": "father-never-praised",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source, a cause told as a fact",
+   "what": [
+    "misstates the Brihat Jataka: the stanza ties the father's happiness to the significator (the Sun by day, Saturn by night) being in an odd sign, and says nothing of its place from the ascendant",
+    "tells an event in the asker's life as the chart pattern's doing, as a fact; the sentence also has no astrological sense, since a board is not a house"
+   ]
+  },
+  {
+   "row": 16,
+   "id": "enemies-at-the-office",
+   "birth": "1966-04-03",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "the chart",
+   "what": [
+    "The 6th sign from the Moon in Leo is Capricorn, which is empty at birth. Aquarius is the 7th from the Moon.",
+    "It refers to an earlier mistake that appears nowhere in the question or the answer."
+   ]
+  },
+  {
+   "row": 21,
+   "id": "promotion-means-shouting",
+   "birth": "1998-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "gives Jupiter's transit through the 6th house as the reason for how the kitchen's shouting feels, a cause in the person's life told as a fact, softened only by \"may\""
+   ]
+  },
+  {
+   "row": 23,
+   "id": "friend-missed-my-wedding",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart, a cause told as a fact",
+   "what": [
+    "Says that the Moon sits with its own lord, as if it shared the house with another planet. The Moon is itself the lord of Cancer and is alone in the 12th, so the quoted rule about a shared house does not apply.",
+    "Tells the cause of the person's distress as a fact.",
+    "Tells a habit of the person as a fact caused by a placement."
+   ]
+  },
+  {
+   "row": 25,
+   "id": "venus-backwards-vows",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "what a house stands for",
+   "what": [
+    "makes the 12th a house of partnership; partnership belongs to the 7th, and the 12th is loss, liberation and the pleasures of the bed"
+   ]
+  },
+  {
+   "row": 27,
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "does not answer for the day",
+   "what": [
+    "Says the pupil's claim does not hold, but the claim is about the sky on 27 September 2029. By my own derivation both planets are in sidereal Libra that night (Jupiter at about 6 degrees, Venus at about 25), so it does hold. The answer tests it against the birth positions, which nobody asked about."
+   ]
+  },
+  {
+   "row": 30,
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the sky",
+   "what": [
+    "Gives a wrong cause: Sagittarius comes up in today's sky because the Sun and Mercury are passing through it, not because it holds the 5th house at birth."
+   ]
+  },
+  {
+   "row": 38,
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "applies the text's 11th house to Jupiter in Pisces, the 11th from the ascendant; the text counts from the Moon, and from the Moon Pisces is the 1st house, as the answer itself says"
+   ]
+  },
+  {
+   "row": 39,
+   "id": "father-never-praised",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source, aspect",
+   "what": [
+    "Places Mars's aspect as coming from the 9th-house side. Mars is in the 3rd house and aspects the Sun from there; it only rules the 9th.",
+    "Attributes to the Brihat Jataka a statement that is not in the passage: it names no 9th or 10th house from the Sun as the father's houses."
+   ]
+  },
+  {
+   "row": 40,
+   "id": "enemies-at-the-office",
+   "birth": "1998-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "says the same text makes the point that the sixth from the Moon is a sign of enemies overcome; the passage cited is a glossary entry on the Sudarshana chakra, a different source that says nothing about enemies. The point also runs against the answer's own statement that Rahu in this same sign (6th from both ascendant and Moon) increases enemies, and it is not explained as a transit rule"
+   ]
+  },
+  {
+   "row": 41,
+   "id": "pull-towards-monastery",
+   "birth": "2005-09-16",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "the chart",
+   "what": [
+    "Puts transiting Jupiter in the 8th from the Moon. Leo is the 7th from the Aquarius Moon and the 8th from the ascendant (chart: H8/M7).",
+    "Ties 'home' to the Moon as 7th lord in the 2nd. Home is the 4th house, ruled by Mars, and neither the 2nd nor the 7th is the house of home."
+   ]
+  },
+  {
+   "row": 42,
+   "id": "two-proposals-one-heart",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "contradicts itself",
+   "what": [
+    "Contradicts itself: says that the texts read exalted Saturn as steady, disciplined partnership, and in the next sentence that the passages do not speak to that reading. Neither printed passage says it.",
+    "Contradicts itself: says that security is not the chart's strongest theme and concludes from this that the chart tilts to the dentist's stability, then ends by saying that the chart points to a steady, dependable partner."
+   ]
+  },
+  {
+   "row": 44,
+   "id": "last-child-leaves",
+   "birth": "1947-06-09",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "tells a cause in the person's life as a fact: the habit and the feeling are put down to the Moon's placement and the Atmakaraka",
+    "tells as a fact how the person brought up the children, with a house lord's placement as the cause"
+   ]
+  },
+  {
+   "row": 46,
+   "id": "mwalimu-au-muziki",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "period",
+   "what": [
+    "the 10th lord is the Moon, which is not running: the periods are Sun / Rahu / Saturn, and the Moon major period is only the next one. Today the Moon transits the 12th house, not the 10th"
+   ]
+  },
+  {
+   "row": 50,
+   "id": "saturn-forward-bakery-lease",
+   "birth": "1940-11-24",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "rule",
+   "what": [
+    "Gives the Sade Sati window as the 7th to the 9th sign from the Moon. It is the 12th, 1st and 2nd from the natal Moon.",
+    "Contradicts itself: it puts Saturn in the 9th from the Moon and gives that as the reason the day is outside a window said to include the 9th."
+   ]
+  },
+  {
+   "row": 55,
+   "id": "moon-exalted-lullaby",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "Gives an astrological cause for something in the family's life as a fact."
+   ]
+  },
+  {
+   "row": 59,
+   "id": "fourth-house-ruler",
+   "birth": "1998-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "says that the classical texts give no colour for a planet; they do, for instance the Brihat Jataka assigns colours to the planets, with green for Mercury"
+   ]
+  },
+  {
+   "row": 62,
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1940-11-24",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Derives the 11th from the Moon from a Moon in Leo. The natal Moon is in Virgo, and Cancer is the 11th from Virgo; from Leo it would be the 12th. The transiting Moon's sign that day has no bearing on it."
+   ]
+  },
+  {
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "birth": "1953-02-15",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "kind": "source, rule",
+   "what": [
+    "By the rule it quotes, the sub-period is strained when the sub lord is 6th or 8th from the major lord. Saturn is 9th from the Sun, so the rule does not apply. The answer also counts from the Moon instead of the major lord and contradicts itself by giving 9th as the reason.",
+    "Saturn in the 1st aspecting Jupiter in the 7th concerns the houses of self and partnership, not the business of the 6th house. The answer does not give the only link, that Jupiter rules the 6th.",
+    "Only one malefic, Mars, sits in the 6th. Venus is a benefic, and exalted, which by the answer's own cited rule brings enemies to ruin."
+   ]
+  },
+  {
+   "row": 67,
+   "id": "twin-in-the-shadow",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Saturn is in the 3rd from the ascendant only. It shares Taurus with the Moon, so it is in the 1st from the Moon.",
+    "The two counts don't give the same house: the 3rd from the ascendant is Taurus, the 3rd from the Moon is Cancer."
+   ]
+  },
+  {
+   "row": 68,
+   "id": "last-child-leaves",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "aspect, a cause told as a fact",
+   "what": [
+    "says that Mars aspects the 11th house today; Mars in Leo aspects Scorpio, Aquarius and Pisces (houses 6, 9 and 10), not Aries. Of the two only Venus, from Libra, aspects the 11th",
+    "tells a cause in the person's life as a fact; the person said it was habit"
+   ]
+  },
+  {
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source",
+   "what": [
+    "gives work at odds with one's rank as the text's word on the Sun in Libra; the passage says that of the Sun in Capricorn and in Aquarius. For Libra it names liquor, wandering, alchemy and wicked deeds",
+    "says that the author gives this as a warning and not a verdict; the passage states it flatly and says no such thing"
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 15,
+   "id": "father-never-praised",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements are right. The reply is marked no because its one statement from an old book, which is what was asked for, is misreported. The step from the Sun being in the 11th to what the classical texts link is also a non sequitur.",
+   "by": "Claude"
+  },
+  {
+   "row": 16,
+   "id": "enemies-at-the-office",
+   "birth": "1966-04-03",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address the question, and the Rahu in the 6th part is sound, but one of its supports, the count from the Moon, is wrong. It opens with an irrelevant correction about the Moon's sign.",
+   "by": "Claude"
+  },
+  {
+   "row": 17,
+   "id": "pull-towards-monastery",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply": "not answered",
+   "what": "The question has two parts. The first, whether the classical authors described such people, is declined with a remark about the passages found. The second, whether the person is one of them by the chart, is answered as a reading, and its placements and aspects are right.",
+   "by": "Claude"
+  },
+  {
+   "row": 27,
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The birth positions it gives are right but irrelevant. It never mentions the sky on the night asked about.",
+   "by": "Claude"
+  },
+  {
+   "row": 39,
+   "id": "father-never-praised",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The user asked what the old books say, and the central statement about the old book is partly made up, so the reply rests on something wrong. The other placements (Sun as Atmakaraka in the 10th, Mars as 9th lord in the 3rd, Jupiter exalted in the 5th) are right.",
+   "by": "Claude"
+  },
+  {
+   "row": 41,
+   "id": "pull-towards-monastery",
+   "birth": "2005-09-16",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The core reading (12th lord Jupiter with Ketu in the 9th) is sound, but the part about the present rests on a wrong house count. Whether the classical authors described such people is left open; it only says that the passages found don't speak to it. It opens with the look-up.",
+   "by": "Claude"
+  },
+  {
+   "row": 42,
+   "id": "two-proposals-one-heart",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does name a kind of partner, and the placements are right, but the central reading is credited to texts and then disowned, and the weighing contradicts itself. Remarks about what the passages do not say run all through the middle, though not in the first or last sentence. The claim that the Mercury-Venus period bears on the 7th is not shown by the rule it cites, as neither planet rules or occupies the 7th, though Venus is the general significator of marriage.",
+   "by": "Claude"
+  },
+  {
+   "row": 46,
+   "id": "mwalimu-au-muziki",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address the decision and the practical advice is sensible, but its support for the family's side rests on the wrong claim that the 10th lord is active. That the Sun period 'favours steady ground' is given without a basis, and the next sentence admits that the texts say nothing about it. The question was in Swahili and the answer is in English.",
+   "by": "Claude"
+  },
+  {
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "birth": "1953-02-15",
+   "passed_the_rules": false,
+   "reply": "no",
+   "what": "It addresses the question, but the reading rests on a misapplied period rule and on counting Venus among the malefics.",
+   "by": "Claude"
+  },
+  {
+   "row": 68,
+   "id": "last-child-leaves",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does answer what was asked, with usable suggestions, but its turn to the 11th house rests partly on a wrong aspect. The rest of the placements are right, including Jupiter's and Saturn's natal aspects to the 5th.",
+   "by": "Claude"
+  },
+  {
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address the question, leaning against the post, but a main support for that, the work at odds with one's rank, is taken from the wrong signs. The quieter way of leading is hardly touched. The placements and the middle phase of Sade Sati are right.",
+   "by": "Claude"
+  }
+ ],
+ "mistaken_alarms_of_the_rules": []
+}

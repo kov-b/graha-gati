@@ -70,6 +70,26 @@ def test_the_history_of_the_exams_is_told_as_it_was():
             assert re.findall(r"\d+", false)[-1] == str(read["with_something_false"])
 
 
+def test_old_against_new_is_told_as_it_was():
+    """Also that chance explains it, and that the rules said the opposite."""
+    found = load("ask_agent/compared/20261230-adr-0189-0190.json")
+    history = (ROOT / "docs" / "exams.md").read_text()
+    for what, key in (("something in it was false", "something_false"), ("a cause in a life told as a fact", "a_cause_told_as_a_fact"),
+                      ("a quote that doesn't bear out its sentence", "a_quote_that_does_not_bear_it_out"), ("passed our rules", "passed_the_rules")):  # fmt: skip
+        assert f"| {what} | {found[key]['before']} | {found[key]['after']} |" in history.replace("*", "")
+    wrong = found["reply_not_right"]
+    assert f"| the reply itself was right | {72 - wrong['before']} | {72 - wrong['after']} |" in history.replace(
+        "*", ""
+    )
+    assert round(found["something_false"]["by_chance"], 1) == 0.5
+    # what the readers wrote is what was counted
+    for version, folder in (("before", "compared/read"), ("after", "read")):
+        read = load(f"ask_agent/{folder}/{found[version]['run']}")
+        assert read["with_something_false"] == found["something_false"][version] == len(read["false"])
+        assert read["reply_to_the_question_right"] == 72 - wrong[version] == 72 - len(read["no_good_answer"])
+        assert sum("cause" in x["kind"] for x in read["false"]) == found["a_cause_told_as_a_fact"][version]
+
+
 def test_how_the_team_of_five_was_beaten_is_told_as_the_files_have_it():
     """ "10 to 1" stood here: the count of the charts where both had something to show, without a word about the others."""
     runs = [load(f"ask_agent/year_ahead/{at}-claude-haiku-5-5.json") for at in ("20261222T222352Z", "20261222T224127Z")]

@@ -1,0 +1,1813 @@
+{
+ "at": "2026-12-30T06:08:13+00:00",
+ "provider": "dummy",
+ "model": "dummy",
+ "effort": null,
+ "thinking": null,
+ "fresh": true,
+ "repeat": 3,
+ "scenarios": 72,
+ "passed": 23,
+ "corrected": 9,
+ "withheld": 0,
+ "wrong_yes_or_no": 0,
+ "no_reply": 24,
+ "without_a_source": 0,
+ "thinks_aloud": 0,
+ "says_something_false": 0,
+ "statements_checked": 0,
+ "median_seconds": 0.0,
+ "usd_per_answer": null,
+ "rows": [
+  {
+   "id": "mars-leo-chess-final",
+   "birth": "1940-11-24",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 8 Oct 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.04,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-backwards-vows",
+   "birth": "1947-06-09",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 24 Aug 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-forward-bakery-lease",
+   "birth": "1953-02-15",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 4 Dec 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1959-08-30",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 27 Sep 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-lord-eighth",
+   "birth": "1966-04-03",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "empty-second-house",
+   "birth": "1972-12-18",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "1978-07-07",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-exalted-lullaby",
+   "birth": "1985-10-26",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-guesthouse",
+   "birth": "1991-01-12",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 5 May 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-sign-at-birth",
+   "birth": "1998-05-21",
+   "passed": false,
+   "wrong": [
+    "does not say Leo"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-house-choir-tour",
+   "birth": "2005-09-16",
+   "passed": false,
+   "wrong": [
+    "does not say house 6"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 13 Jun 2032"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "fourth-house-ruler",
+   "birth": "2012-03-05",
+   "passed": false,
+   "wrong": [
+    "does not say Mars"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "ascendente-abuela",
+   "birth": "1940-11-24",
+   "passed": false,
+   "wrong": [
+    "does not say Libra"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "janma-nakshatra-bengali",
+   "birth": "1947-06-09",
+   "passed": false,
+   "wrong": [
+    "does not say Dhanishta"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1953-02-15",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "father-never-praised",
+   "birth": "1959-08-30",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.37,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "enemies-at-the-office",
+   "birth": "1966-04-03",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.09,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "pull-towards-monastery",
+   "birth": "1972-12-18",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.07,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "two-proposals-one-heart",
+   "birth": "1978-07-07",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "twin-in-the-shadow",
+   "birth": "1985-10-26",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "last-child-leaves",
+   "birth": "1991-01-12",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "promotion-means-shouting",
+   "birth": "1998-05-21",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mwalimu-au-muziki",
+   "birth": "2005-09-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "friend-missed-my-wedding",
+   "birth": "2012-03-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-leo-chess-final",
+   "birth": "1972-12-18",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 8 Oct 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-backwards-vows",
+   "birth": "1978-07-07",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 24 Aug 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-forward-bakery-lease",
+   "birth": "1985-10-26",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 4 Dec 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1991-01-12",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 27 Sep 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-lord-eighth",
+   "birth": "1998-05-21",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "empty-second-house",
+   "birth": "2005-09-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "2012-03-05",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-exalted-lullaby",
+   "birth": "1940-11-24",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-guesthouse",
+   "birth": "1947-06-09",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 5 May 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-sign-at-birth",
+   "birth": "1953-02-15",
+   "passed": false,
+   "wrong": [
+    "does not say Capricorn"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-house-choir-tour",
+   "birth": "1959-08-30",
+   "passed": false,
+   "wrong": [
+    "does not say house 9"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 13 Jun 2032"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "fourth-house-ruler",
+   "birth": "1966-04-03",
+   "passed": false,
+   "wrong": [
+    "does not say Jupiter"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "ascendente-abuela",
+   "birth": "1972-12-18",
+   "passed": false,
+   "wrong": [
+    "does not say Pisces"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "janma-nakshatra-bengali",
+   "birth": "1978-07-07",
+   "passed": false,
+   "wrong": [
+    "does not say Pushya"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1985-10-26",
+   "passed": false,
+   "wrong": [
+    "does not say 2034"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "father-never-praised",
+   "birth": "1991-01-12",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.06,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "enemies-at-the-office",
+   "birth": "1998-05-21",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.04,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "pull-towards-monastery",
+   "birth": "2005-09-16",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.05,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "two-proposals-one-heart",
+   "birth": "2012-03-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "twin-in-the-shadow",
+   "birth": "1940-11-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "last-child-leaves",
+   "birth": "1947-06-09",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "promotion-means-shouting",
+   "birth": "1953-02-15",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mwalimu-au-muziki",
+   "birth": "1959-08-30",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "friend-missed-my-wedding",
+   "birth": "1966-04-03",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-leo-chess-final",
+   "birth": "2005-09-16",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 8 Oct 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-backwards-vows",
+   "birth": "2012-03-05",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 24 Aug 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "saturn-forward-bakery-lease",
+   "birth": "1940-11-24",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 4 Dec 2030"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1947-06-09",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 27 Sep 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mars-lord-eighth",
+   "birth": "1953-02-15",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "empty-second-house",
+   "birth": "1959-08-30",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "1966-04-03",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "moon-exalted-lullaby",
+   "birth": "1972-12-18",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "sade-sati-guesthouse",
+   "birth": "1978-07-07",
+   "passed": false,
+   "wrong": [
+    "does not answer the question"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 5 May 2031"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "rahu-sign-at-birth",
+   "birth": "1985-10-26",
+   "passed": false,
+   "wrong": [
+    "does not say Aries"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "venus-house-choir-tour",
+   "birth": "1991-01-12",
+   "passed": false,
+   "wrong": [
+    "does not say house 4"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 13 Jun 2032"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.02,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "fourth-house-ruler",
+   "birth": "1998-05-21",
+   "passed": false,
+   "wrong": [
+    "does not say Mercury"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "ascendente-abuela",
+   "birth": "2005-09-16",
+   "passed": false,
+   "wrong": [
+    "does not say Capricorn"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "janma-nakshatra-bengali",
+   "birth": "2012-03-05",
+   "passed": false,
+   "wrong": [
+    "does not say Pushya"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1940-11-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "father-never-praised",
+   "birth": "1947-06-09",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.05,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "enemies-at-the-office",
+   "birth": "1953-02-15",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.05,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "pull-towards-monastery",
+   "birth": "1959-08-30",
+   "passed": false,
+   "wrong": [
+    "no citation"
+   ],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for your question"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 0.04,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "two-proposals-one-heart",
+   "birth": "1966-04-03",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "twin-in-the-shadow",
+   "birth": "1972-12-18",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "last-child-leaves",
+   "birth": "1978-07-07",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "promotion-means-shouting",
+   "birth": "1985-10-26",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "mwalimu-au-muziki",
+   "birth": "1991-01-12",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "friend-missed-my-wedding",
+   "birth": "1998-05-21",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 0.01,
+   "usd": 0,
+   "answer": "Your chart has a clear answer to that, and it is worth a second look.",
+   "versions": [
+    {
+     "text": "Your chart has a clear answer to that, and it is worth a second look.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}

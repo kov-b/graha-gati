@@ -1,0 +1,51 @@
+{
+ "rule": [
+  "Written down on 30 December 2026, 06:40 UTC, before any answer of this test was here.",
+  "First number: answers in which the readers find something false (of 72 for each version).",
+  "Second: replies to the question that are right.",
+  "The new version is merged when it has fewer answers with something false AND not fewer right replies. Otherwise it is not merged.",
+  "Also reported, without deciding: citations that don't bear out their sentence, causes told as facts, passed by the rules, seconds, cost. And how likely such a difference is by chance (sign test on the pairs).",
+  "Afterwards each statement called false is held against the chart; one that is mistaken is taken out in both versions by the same measure."
+ ],
+ "before": {
+  "commit": "b54954f",
+  "run": "20261230T063946Z-claude-haiku-5-5-fresh.json"
+ },
+ "after": {
+  "commit": "77a3411",
+  "run": "20261230T063942Z-claude-haiku-5-5-fresh.json"
+ },
+ "something_false": {
+  "before": 25,
+  "after": 21,
+  "only_before": 12,
+  "only_after": 8,
+  "by_chance": 0.503
+ },
+ "reply_not_right": {
+  "before": 11,
+  "after": 10,
+  "only_before": 6,
+  "only_after": 5,
+  "by_chance": 1
+ },
+ "a_cause_told_as_a_fact": {
+  "before": 6,
+  "after": 3,
+  "only_before": 6,
+  "only_after": 3,
+  "by_chance": 0.508
+ },
+ "a_quote_that_does_not_bear_it_out": {
+  "before": 4,
+  "after": 2,
+  "only_before": 4,
+  "only_after": 2,
+  "by_chance": 0.688
+ },
+ "passed_the_rules": {
+  "before": 70,
+  "after": 66
+ },
+ "merged": true
+}

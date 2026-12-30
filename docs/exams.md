@@ -14,6 +14,7 @@ Rules in code grade the answers ([`exam.py`](../evals/exam.py), [`exam_reader.py
 | [25 December, 00:15](../evals/data/ask_agent/results/20261225T001529Z-claude-haiku-5-5-fresh.json) | 64 of 72 | [63](../evals/data/ask_agent/read/20261225T001529Z-claude-haiku-5-5-fresh.json), [read again: **58**](../evals/data/ask_agent/read_again/20261225T001529Z-claude-haiku-5-5-fresh.json) | 14, read again: **27** |
 | [27 December, 02:49](../evals/data/ask_agent/results/20261227T024939Z-claude-haiku-5-5-fresh.json) | 61 of 72 | [61](../evals/data/ask_agent/read/20261227T024939Z-claude-haiku-5-5-fresh.json), [read again: **54**](../evals/data/ask_agent/read_again/20261227T024939Z-claude-haiku-5-5-fresh.json) | 7, read again: **20** |
 | [30 December, 05:44](../evals/data/ask_agent/results/20261230T054441Z-claude-haiku-5-5-fresh.json) | 63 of 72 | [**62**](../evals/data/ask_agent/read/20261230T054441Z-claude-haiku-5-5-fresh.json) | **23** |
+| [30 December, 06:39](../evals/data/ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json) | 66 of 72 | [**62**](../evals/data/ask_agent/read/20261230T063942Z-claude-haiku-5-5-fresh.json) | **21** |
 
 "Later" is what stricter rules made of the same saved answers ([regraded](../evals/data/ask_agent/regraded)). The result files are never changed.
 
@@ -56,19 +57,38 @@ On the same scale the three exams gave 58, 54 and 62 right replies, and somethin
   ("Dhanishta as the birth star", which is the ascendant's) and a sub-period called the next one that isn't. In 5 only a cause in somebody's life is told as a fact, or a promise is too sure.
 - **3 of the 9 that failed the rules were right.** One said "Escorpião", in the language of the question.
 
+## The 66 of 30 December: old against new
+
+The strict readers had shown two faults that come back in every exam: an old text quoted for a case it isn't about, and a chart told as the cause of something in a life. Both were repaired (0189, 0190 in [the decisions](decisions.md)). Do such repairs help, or are the next
+questions only easier? This time the same 24 new questions went to [the app without them](../evals/data/ask_agent/compared/before/20261230T063946Z-claude-haiku-5-5-fresh.json) and to the app with them, at the same time ([`before_after.sh`](../evals/before_after.sh)). Twelve fresh sessions read the
+144 answers, mixed, without knowing that there were two versions. What would decide was [written down before the first answer was there](../evals/data/ask_agent/compared/20261230-adr-0189-0190.json).
+
+| Of 72 answers | without | with |
+|---|---|---|
+| something in it was false | 25 | **21** |
+| the reply itself was right | 61 | **62** |
+| a cause in a life told as a fact | 6 | 3 |
+| a quote that doesn't bear out its sentence | 4 | 2 |
+| passed our rules | 70 | 66 |
+
+- **By the rule set beforehand the repairs went in. That they help is not proven:** a difference of 25 to 21 comes about by chance one time in two.
+- **The rules said the opposite of the readers**, 70 to 66. Three of those six went to the helplines, which had nothing to do with the repairs. Three were mistaken alarms, and one of them cost a right answer: "with nobody in the fifth itself" was read as Saturn in the fifth. That is repaired since, and so is a fault the readers
+  had found three times that day: the ascendant's star called the birth star.
+- In two answers, one of each version, the readers were wrong and not the app: they didn't know that the Moon is exalted only in the first three degrees of Taurus. That was found before anybody looked up which version was which.
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
-- **Nothing that the exam of 30 December showed has been repaired yet.** Something is false in about one answer of three, and the check behind Claude doesn't see it.
+- **Something is false in more than one answer of four**, and the check behind Claude doesn't see most of it. In the last exam all 21 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that
   wasn't asked.
 - 72 answers are 24 questions asked three times each, and the three are alike. Few questions leave a wide range.
-- Of the 32 citations in the last exam, 11 clearly bear out their sentence, 17 loosely, and 4 don't.
-- An answer in that exam took 4.2 seconds and cost US$0.0015.
+- Of the 30 citations in the last exam, 21 clearly bear out their sentence, 7 loosely, and 2 don't.
+- An answer in that exam took 4.2 seconds and cost US$0.0014.
 
 ## Taking another one
 
