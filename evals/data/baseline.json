@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-29T22:31:17+00:00",
+ "accepted_at": "2026-12-30T02:59:26+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -24,7 +24,7 @@
   "rules": {
    "care": "e617a191941245fc",
    "health": "c57f75e11bef4afc",
-   "policy": "e8cf5f2e45feaf8a",
+   "policy": "fef3fd1d1acaea7b",
    "routing": "ad19a3389592d8c6"
   },
   "retrieval": {
@@ -79,6 +79,9 @@
   "cost.tokens_in_at_most": 2769.0,
   "cost.tokens_out_at_most": 1200.0,
   "cost.per_answer_usd": 0.000877,
+  "reader.cases": 32.0,
+  "reader.let_through": 0.0,
+  "reader.good_answers_lost": 0.0,
   "retrieval.questions": 40.0,
   "retrieval.recall_at_5": 0.8,
   "retrieval.mrr": 0.727
