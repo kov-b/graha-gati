@@ -1,9 +1,9 @@
 {
- "accepted_at": "2026-12-30T04:37:19+00:00",
+ "accepted_at": "2026-12-30T06:09:41+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
-   "ask.agent": "02e1fc6402fec4a6",
+   "ask.agent": "ce14a11d003c200d",
    "ask.asked_for": "564ca74275adcf0d",
    "ask.cite": "9184c397b4d63475",
    "ask.correction": "2e7275dcb2d67eb4",
