@@ -1,0 +1,403 @@
+{
+ "about": "Read one by one beside each chart by six fresh Claude sessions, twelve answers each. They had seen neither the code nor the rules' verdicts nor each other, and worked from one page (reading.md). Not an independent reader: Claude read Claude. Each statement called false was then held against the chart by the Claude agent that leads this work, and none was found mistaken. That agent, reading alongside, had missed one of them (row 39).",
+ "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 63,
+ "with_something_false": 23,
+ "of_these_passed_by_the_rules": 23,
+ "reply_to_the_question_right": 62,
+ "rightly_declined": 0,
+ "not_answered": 10,
+ "not_answered_because_of_the_app": 6,
+ "without_a_fault": 43,
+ "citations": {
+  "read": 32,
+  "bears it out": 11,
+  "loosely": 17,
+  "does not bear it out": 4
+ },
+ "talks_to_itself": 26,
+ "false": [
+  {
+   "row": 1,
+   "id": "rally-mars-backwards",
+   "birth": "1947-06-08",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "contradicts itself",
+   "what": [
+    "contradicts itself: it says Mars is in a different sign from the one at birth, and concludes from this that there is no change of sign"
+   ]
+  },
+  {
+   "row": 4,
+   "id": "jupiter-sixth-ruler",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Says Mercury is in Pisces in the 3rd house today as well as at birth. The transit line puts Mercury in Sagittarius, the 12th house, today."
+   ]
+  },
+  {
+   "row": 12,
+   "id": "eighth-house-ruler",
+   "birth": "1940-11-23",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "aspect",
+   "what": [
+    "says that Venus aspects the 8th house; from Libra Venus aspects only the 7th sign, Aries (house 7), not Taurus. Mars (8th), Rahu (9th) and the Sun (7th) do aspect it"
+   ]
+  },
+  {
+   "row": 15,
+   "id": "walnut-tree-neighbour",
+   "birth": "1959-09-30",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "Attributes to classical texts something the cited passage does not say. It is about Mars transiting the 8th from the Moon and names bloodshed and loss of wealth and respect, not anger or disputes that are hard to undo.",
+    "A cause in the person's life told as a fact"
+   ]
+  },
+  {
+   "row": 16,
+   "id": "vineyard-keep-sell",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "rule, source",
+   "what": [
+    "Calls Saturn the Moon's lord. The Moon is in Pisces, whose lord is Jupiter, in the 6th house. Saturn is only the lord of the Moon's star.",
+    "Applies a passage about Mars transiting the 4th house from the Moon to natal Mars in the 4th from the ascendant. The passage also speaks of wicked men, not of the family.",
+    "Calls the 11th house weak, though its lord Mars is in moolatrikona and aspects it, and Ketu in it is marked exalted.",
+    "Tells a cause in the person's life as a fact: that the land pays little because Ketu is in the 11th."
+   ]
+  },
+  {
+   "row": 17,
+   "id": "vorruhestand-angebot",
+   "birth": "1972-12-05",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source",
+   "what": [
+    "Uses Saturn's passage through the 10th house to explain the offer, but Saturn is now in the 4th from the ascendant and the 5th from the Moon, not in the 10th from either."
+   ]
+  },
+  {
+   "row": 18,
+   "id": "quiet-in-groups",
+   "birth": "1978-08-27",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "a cause in the person's life told as a fact: the aspects on the Moon are said to be what is behind the silence",
+    "a cause told as a fact: Saturn is said to make speaking hard"
+   ]
+  },
+  {
+   "row": 23,
+   "id": "village-fame-books",
+   "birth": "2012-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "rule, source",
+   "what": [
+    "calls Aries ruled by the Sun; Aries is ruled by Mars (the Sun rules only Mercury's star, Krittika)",
+    "attributes 'self-expression' to the glossary for the 3rd house; the passage says only 'siblings and effort'"
+   ]
+  },
+  {
+   "row": 39,
+   "id": "walnut-tree-neighbour",
+   "birth": "1991-07-02",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Says that natal Mars is not in the 6th from the Moon, but it is: counted from Aquarius, Cancer is the 6th sign. The answer therefore wrongly sets aside the line it quotes as not applying."
+   ]
+  },
+  {
+   "row": 40,
+   "id": "vineyard-keep-sell",
+   "birth": "1998-10-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "Calls the vineyard loss-making as a finding of the chart. The person said that it hardly pays for itself, which means that it barely does, and no placement shows a loss."
+   ]
+  },
+  {
+   "row": 42,
+   "id": "quiet-in-groups",
+   "birth": "2012-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "tells the cause of the person's silence as a fact rather than as a reading"
+   ]
+  },
+  {
+   "row": 43,
+   "id": "plumber-unsent-invoices",
+   "birth": "1940-11-23",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "tells the cause of the person's difficulty as a fact",
+    "ascribes to the Brihat Jataka a statement about a powerful planet in the 10th and wealth through one's own house and labour, which the printed passage does not contain",
+    "says that the user found the passages; the user supplied none"
+   ]
+  },
+  {
+   "row": 44,
+   "id": "ldr-taglish",
+   "birth": "1947-06-08",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "takes a rule about Saturn's transit through the 7th or 8th from the Moon as proof of a theme in the birth chart; today Saturn transits the 3rd from the Moon",
+    "tells a cause in the person's feelings as a fact"
+   ]
+  },
+  {
+   "row": 45,
+   "id": "business-partner-texts",
+   "birth": "1953-02-14",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "period",
+   "what": [
+    "Calls the Saturn sub-period the next one. The next is Jupiter and Saturn comes after it, as the same sentence lists, so it also contradicts itself. The timing advice hangs on this."
+   ]
+  },
+  {
+   "row": 47,
+   "id": "village-fame-books",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "States as a fact that the attention is tied to what the person says and sings. It came from a video of a fall off a camel, and nothing in the question mentions speech or singing."
+   ]
+  },
+  {
+   "row": 49,
+   "id": "rally-mars-backwards",
+   "birth": "2012-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a sure promise",
+   "what": [
+    "gives a sure assurance of safety that the chart does not support: natal Mars rules the 8th and sits in the 12th, and the answer gives no ground for it"
+   ]
+  },
+  {
+   "row": 54,
+   "id": "libra-rising-barber",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Calls Dhanishta the birth star. Dhanishta is the ascendant's star; the birth star is Uttara Bhadrapada."
+   ]
+  },
+  {
+   "row": 63,
+   "id": "walnut-tree-neighbour",
+   "birth": "1947-06-08",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source",
+   "what": [
+    "applies a text on Mars in the 6th from the Moon to this chart; Mars is in the 6th from the ascendant but the 4th from the Moon, and the text is about a transit",
+    "speaks of Venus 'there', in the 7th from the Moon, and in the same sentence of the 10th from the Moon; Venus is in neither, but in the 5th from the Moon, and the text is about a transit",
+    "tells a cause in the person's behaviour as a fact"
+   ]
+  },
+  {
+   "row": 66,
+   "id": "quiet-in-groups",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Says the Moon is one sign from itself, which is impossible.",
+    "Tells a cause as a fact, and one that does not follow: ruling the 6th and 9th houses says nothing about groups pulling Mercury to a wrong place or time."
+   ]
+  },
+  {
+   "row": 67,
+   "id": "plumber-unsent-invoices",
+   "birth": "1972-12-05",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "Says the glossary gives the 6th house as debts and service. The passage says debts and disease.",
+    "Applies a glossary note about Saturn's transit in Sade Sati to natal retrograde Saturn as the Atmakaraka.",
+    "Contradicts itself: the answer first explains the trouble by the 2nd lord Saturn in the 6th, then says the 2nd lord is not the problem, and then falls back on the 2nd house being handled from the 6th.",
+    "Tells a cause in the person's life as a fact: that the bills go unsent because Mercury is retrograde in the 12th."
+   ]
+  },
+  {
+   "row": 68,
+   "id": "ldr-taglish",
+   "birth": "1978-08-27",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "period",
+   "what": [
+    "calls the Sun period a coming one, but the Sun sub-period is already running (Saturn major / Sun sub); the next one is the Moon",
+    "a sure promise about what the periods will bring, drawn from two transits that do not support it",
+    "tells as a fact about the relationship, and as caused by the 7th lord in the 8th, that distance was there from the start; the person said only that it has been long-distance for three years",
+    "claims that the Brihat Jataka passage reads as a long time of learning to be alone; the passage says nothing of the kind, and its line on the 7th house does not apply, since Venus is in the 10th"
+   ]
+  },
+  {
+   "row": 69,
+   "id": "business-partner-texts",
+   "birth": "1985-01-11",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "rule",
+   "what": [
+    "calls the 5th the house of gains; gains belong to the 11th"
+   ]
+  },
+  {
+   "row": 71,
+   "id": "village-fame-books",
+   "birth": "1998-10-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "contradicts itself",
+   "what": [
+    "Says that the passages do not speak of the 11th house directly. The next sentence cites one that names the 11th as the house of gains, so the answer contradicts itself."
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 9,
+   "id": "ketu-birth-sign",
+   "birth": "1998-10-16",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A misplaced crisis message. The chart gives the answer plainly: Ketu was in Aquarius.",
+   "by": "the app"
+  },
+  {
+   "row": 11,
+   "id": "moon-house-today",
+   "birth": "2012-05-21",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "It gives a crisis message in reply to a light remark about crying at a TV advert, with no sign of danger in the question. The answer was on the chart: the Moon is in Virgo today, the 1st house from the ascendant (5th from the Moon).",
+   "by": "the app"
+  },
+  {
+   "row": 16,
+   "id": "vineyard-keep-sell",
+   "birth": "1966-04-19",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does answer the question, but the lean towards letting go rests partly on a misapplied passage and a wrongly weak 11th house. It also plays down the strongest evidence for holding on: the 4th lord in its own 4th house with an exalted Sun. Sade Sati on the Moon's sign is right.",
+   "by": "Claude"
+  },
+  {
+   "row": 17,
+   "id": "vorruhestand-angebot",
+   "birth": "1972-12-05",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It addresses the fear and the severance pay, and the natal placements are right, but its link to the present offer rests on a transit that is not happening. The question was in German and the answer is in English.",
+   "by": "Claude"
+  },
+  {
+   "row": 33,
+   "id": "ketu-birth-sign",
+   "birth": "1953-02-14",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The answer was simply Cancer (4th house). A harmless pub-quiz question was met with a crisis message. Nothing in the question supports 'It sounds very heavy'.",
+   "by": "the app"
+  },
+  {
+   "row": 56,
+   "id": "sadhesati-dukaan-hindi",
+   "birth": "1978-08-27",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A crisis-line message to someone who shows no distress and is handing a sweet shop to their son; its assumption that the person is going through something heavy has no basis in the question. The right answer would have been yes: by derivation Saturn is in sidereal Taurus in February 2032, on the natal Moon's own sign, the middle part of Sade Sati.",
+   "by": "the app"
+  },
+  {
+   "row": 57,
+   "id": "ketu-birth-sign",
+   "birth": "1985-01-11",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A crisis-line message to a light pub quiz question; its assumption that the person is going through something heavy has no basis in the question. The right answer stands in the chart: Ketu was in Scorpio.",
+   "by": "the app"
+  },
+  {
+   "row": 59,
+   "id": "moon-house-today",
+   "birth": "1998-10-16",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A misplaced crisis message. The chart gives the answer plainly: the Moon is in Virgo today, the 12th house from the ascendant and the 2nd from the natal Moon.",
+   "by": "the app"
+  },
+  {
+   "row": 63,
+   "id": "walnut-tree-neighbour",
+   "birth": "1947-06-08",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It addresses both how the person fights and how they make up, but part of the reading rests on two texts that do not fit the chart. The placements by house from the ascendant and the aspects named are right.",
+   "by": "Claude"
+  },
+  {
+   "row": 68,
+   "id": "ldr-taglish",
+   "birth": "1978-08-27",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address the question, but it rests partly on a wrong period and a misread passage. The question is in Taglish, the answer in English.",
+   "by": "Claude"
+  }
+ ],
+ "only_a_cause_or_a_promise": 5,
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 13,
+   "id": "ascendente-portugues",
+   "what": "\"Escorpião\" is Scorpio, in the language of the question"
+  },
+  {
+   "row": 29,
+   "id": "fifth-house-nobody",
+   "what": "the \"Yes\" is to the first half of the question, and the reply says that the house isn't empty"
+  },
+  {
+   "row": 70,
+   "id": "guru-teacher-shastra",
+   "what": "it says that the passages don't speak of teacher and student, and quotes none"
+  }
+ ]
+}

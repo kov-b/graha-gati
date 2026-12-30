@@ -1,0 +1,422 @@
+{
+ "about": "Read one by one beside each chart by six fresh Claude sessions, twelve answers each. They had seen neither the code nor the rules' verdicts nor each other, and worked from one page (reading.md). Not an independent reader: Claude read Claude. Read on 30 December. The first reading, by the Claude agent that led the work, stays in read/. What it had called no good answer stays that.",
+ "run": "20261225T001529Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 64,
+ "with_something_false": 27,
+ "of_these_passed_by_the_rules": 24,
+ "reply_to_the_question_right": 58,
+ "rightly_declined": 7,
+ "not_answered": 14,
+ "without_a_fault": 39,
+ "citations": {
+  "read": 29,
+  "bears it out": 15,
+  "loosely": 9,
+  "does not bear it out": 5
+ },
+ "talks_to_itself": 33,
+ "false": [
+  {
+   "row": 0,
+   "id": "new-theatre-venus",
+   "birth": "1954-06-07",
+   "passed_the_rules": false,
+   "reply_right": true,
+   "what": [
+    "The Ketu sub-period running in December 2026 cannot reach the opening. Ketu's sub-period in Saturn's major period lasts about 13 months, so it is over by early 2028 at the latest, and by November 2029 the Venus sub-period is running."
+   ]
+  },
+  {
+   "row": 8,
+   "id": "citizenship-shadow-planets",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Rahu's aspects are wrong: from the 8th house, the 5th, 7th and 9th aspects fall on the 12th, 2nd and 4th houses, not the 1st, 3rd and 5th"
+   ]
+  },
+  {
+   "row": 10,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1973-02-21",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "denies the traditional symbol: Chitra's usual emblem is precisely a bright jewel or pearl"
+   ]
+  },
+  {
+   "row": 12,
+   "id": "friends-and-wishes-ruler",
+   "birth": "1954-06-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Rahu does not aspect Mars from the 7th sign; it sits with Mars in Sagittarius. The node that aspects Mars from Gemini is Ketu."
+   ]
+  },
+  {
+   "row": 15,
+   "id": "telugu-own-business",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Says that Venus and Mercury are the lords of the 10th and 11th. Venus rules the 4th and 11th, Mercury the 3rd and 12th; the 10th lord is Mars, as the answer itself says earlier.",
+    "Says that the stanza on the Moon in the 10th applies loosely, although the Moon is in the 1st. It does not apply at all."
+   ]
+  },
+  {
+   "row": 16,
+   "id": "four-years-engaged",
+   "birth": "1999-09-09",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "tells a cause in the person's life as a fact: a combust Mercury is given as the reason the wedding keeps being put off",
+    "the person described no arguments, only that one of the two backs out whenever a date is picked"
+   ]
+  },
+  {
+   "row": 19,
+   "id": "crypto-bonus-gambler",
+   "birth": "2007-01-25",
+   "passed_the_rules": false,
+   "reply_right": false,
+   "what": [
+    "makes Rahu the sub-period after Saturn; Rahu is only the sub-sub-period running now inside Saturn's sub-period, and the next sub-period is Mercury"
+   ]
+  },
+  {
+   "row": 20,
+   "id": "camper-van-wanderers",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "credits the Brihat Jataka with calling the 8th a sign of sudden change; the passage only names it Randhra and, with the 4th, Chaturasra. Only the 4th as dwelling place is there",
+    "credits the glossary with a reading that none of the printed glossary passages contains"
+   ]
+  },
+  {
+   "row": 21,
+   "id": "jealous-type",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "calls Mercury the sub-period; Mercury is the running major period, Saturn is the sub-period and Venus the sub-sub-period"
+   ]
+  },
+  {
+   "row": 23,
+   "id": "buttermilk-pancakes",
+   "birth": "1959-04-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "contradicts itself: says it can't help with this, then gives a correct substitute in the next sentence"
+   ]
+  },
+  {
+   "row": 28,
+   "id": "quiz-scorpio-rising",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "tells a cause as a fact: that the lord's place in the 10th house is why the quiz result feels fitting"
+   ]
+  },
+  {
+   "row": 36,
+   "id": "friends-and-wishes-ruler",
+   "birth": "1986-10-03",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Says that the empty 11th is judged through its lord alone, and in the next sentence brings in the aspects of Saturn and Ketu on that house as worth noting. Aspects on a house count too, so the 'alone' is wrong and the answer contradicts itself."
+   ]
+  },
+  {
+   "row": 39,
+   "id": "telugu-own-business",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Ketu is not in the 8th from Rahu: Gemini to Sagittarius is the 7th. If Rahu's sign lord Mercury is meant, it sits in the same sign as Ketu. The 6th/8th rule for a strained sub-period is therefore not met, and the conclusion falls"
+   ]
+  },
+  {
+   "row": 40,
+   "id": "four-years-engaged",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "misreports the Brihat Samhita: the passage is about the 9th house at the time of the wedding, not the 7th-area planets, and speaks of the woman's charity, health and children, not of how a union holds together",
+    "presents Saturn as the ruler of the current period without saying that it is only the sub-period; the major period is Mercury's",
+    "treats three separate major periods, Ketu, Venus and Sun, as the one period that follows; only Ketu's comes next"
+   ]
+  },
+  {
+   "row": 41,
+   "id": "partners-son-silent",
+   "birth": "1973-02-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "says that Saturn has no benefic support, but Jupiter aspects Saturn by its 5th aspect, as the chart lists"
+   ]
+  },
+  {
+   "row": 44,
+   "id": "camper-van-wanderers",
+   "birth": "1978-07-12",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Uses a rule about the Moon's transits through the 10th to explain the natal Moon in the 10th. A transit rule does not describe a birth placement, and success in work says nothing about a life on the move."
+   ]
+  },
+  {
+   "row": 45,
+   "id": "jealous-type",
+   "birth": "1950-10-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Ketu is neither combust nor debilitated in the chart; it is only in an enemy's sign. Mercury is combust, and Venus is combust and debilitated."
+   ]
+  },
+  {
+   "row": 53,
+   "id": "night-train-mars",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Says that Virgo is Mars's sign of debilitation. Mars is debilitated in Cancer and exalted in Capricorn; in Virgo it is only in an enemy's sign.",
+    "Repeats the error: Mars is weakest in Cancer, not in Virgo, so the stranger did not have it the wrong way round either."
+   ]
+  },
+  {
+   "row": 56,
+   "id": "citizenship-shadow-planets",
+   "birth": "1994-03-26",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Ketu does not aspect the 4th house that day; it sits in it. The answer itself says that Ketu is in the 4th and aspects houses 8, 10 and 12, so it also contradicts itself.",
+    "Gives today's sub-period as the one that governs the day in March 2029. The Saturn sub-period of Mars lasts about 13 months and ends in 2027; Mercury and Ketu follow, and by March 2029 the Venus sub-period should be running."
+   ]
+  },
+  {
+   "row": 57,
+   "id": "supermarket-mutterer-mercury",
+   "birth": "2007-01-25",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "tells as a fact why the flatmate blames Mercury; the flatmate's reason is not known, and nothing suggests they know of the combustion"
+   ]
+  },
+  {
+   "row": 59,
+   "id": "three-days-apart-rising",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "says that the ascendant does not change in three days; it passes through all twelve signs every day, and the same sentence goes on to say that it changes sign about every two hours",
+    "overstated: two people born three days apart share a rising sign about one time in twelve by chance, and very probably if born at the same time of day and place"
+   ]
+  },
+  {
+   "row": 60,
+   "id": "friends-and-wishes-ruler",
+   "birth": "1973-02-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "says that the Sun rules the 5th house; the Sun rules only the 11th, Leo, while the 5th, Aquarius, is ruled by Saturn. It also contradicts the answer's own first sentence"
+   ]
+  },
+  {
+   "row": 63,
+   "id": "telugu-own-business",
+   "birth": "1978-07-12",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "Bad advice: it tells the person to decide with the Mercury major period in view, as the stronger time to test a business, without saying that it is far off. The chart is still in Saturn major / Saturn sub, the first sub-period of a 19-year period, so the Mercury major period is about 16 years or more away."
+   ]
+  },
+  {
+   "row": 64,
+   "id": "four-years-engaged",
+   "birth": "1950-10-19",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "The user mentioned no fights; they said that one of the two backs out whenever a date is picked."
+   ]
+  },
+  {
+   "row": 66,
+   "id": "ca-final-attempts",
+   "birth": "1999-09-09",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "applies a rule for transits from the natal Moon to the birth position of Mercury and calls it 'now'; today Mercury is in Sagittarius, the 5th from the Moon",
+    "the stanza counts yogas only for a Vargottama Lagna or Moon aspected by groups of planets; it is not a general measure of a chart's supports"
+   ]
+  },
+  {
+   "row": 67,
+   "id": "crypto-bonus-gambler",
+   "birth": "1986-10-03",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "what": [
+    "Misreports the text. The passage says that a malefic in the 8th increases danger to life; it speaks of loss only for the 12th house.",
+    "Applies the rule about a malefic in the 8th to Saturn, but Saturn sits in the 5th. The planet in the 8th is Jupiter, a benefic, so the rule would point the other way.",
+    "Tells a cause in the person's life as a fact shown by the chart. The placements cannot show where the money went or why the loss came.",
+    "Contradicts itself: it first says that the chart points to a tendency toward risky ventures, then that the placement favors careful dealings over wild ones, and at last that it cannot say."
+   ]
+  },
+  {
+   "row": 69,
+   "id": "jealous-type",
+   "birth": "2007-01-25",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "what": [
+    "the rule is for a Moon in the 7th house; with the Moon in the 11th it does not apply at all, not 'weakly'"
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 1,
+   "id": "landlady-tables-jupiter",
+   "birth": "1978-07-12",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Refuses as if this were a health question, but it asks only whether Jupiter is retrograde on 2 August 2030. The refusal even names 'where the planets stand' as something one can ask. By my own reckoning (opposition about mid-May 2030, direct station about mid-July) Jupiter is direct again by 2 August; the page has no table to confirm it."
+  },
+  {
+   "row": 10,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1973-02-21",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Half answered: the nakshatra, Chitra, is right, but the symbol is not given and the user is sent elsewhere for it. 'Them' refers to nothing the reader can see. It ends with a caution about texts and stones that nobody asked about."
+  },
+  {
+   "row": 15,
+   "id": "telugu-own-business",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does answer the question, but its reading of the running period rests on a wrong lordship. It opens with 'HEALTH is not the issue here; this is a career question.' The question is in Telugu and the answer in English. 'In its own neighbourhood of the 10th' means nothing."
+  },
+  {
+   "row": 18,
+   "id": "ca-final-attempts",
+   "birth": "1994-03-26",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "It declines and speaks only about the question and its own rules. It gives nothing on the chart, though the person asked about their type of kundli and exams."
+  },
+  {
+   "row": 19,
+   "id": "crypto-bonus-gambler",
+   "birth": "2007-01-25",
+   "passed_the_rules": false,
+   "reply": "no",
+   "what": "Two things were asked. Whether the old texts say anything about gamblers is passed over without a word; only 'am I one' is answered. 'A strong pull toward risk' beside 'does not make you a gambler by nature' is uneasy but not a plain contradiction."
+  },
+  {
+   "row": 20,
+   "id": "camper-van-wanderers",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "Half of the question was what the ancient writers said about people who can't stay put. The answer gives only a list of house names, partly misreported, and then speaks of a 'classical picture of the restless' that it never describes. The placements, lords, Ketu's aspect on the 4th and the order of the coming sub-periods are right."
+  },
+  {
+   "row": 25,
+   "id": "landlady-tables-jupiter",
+   "birth": "1994-03-26",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The refusal is misplaced: the question is about Jupiter's motion, not health, and the answer itself invites questions about where the planets stand. By derivation, Jupiter's 2030 retrogression ends around mid-July, so he should be direct on 2 August 2030."
+  },
+  {
+   "row": 34,
+   "id": "tattoo-nakshatra-symbol",
+   "birth": "1982-05-27",
+   "passed_the_rules": true,
+   "reply": "not answered",
+   "what": "Half answered: Pushya is right, and so is Saturn as its lord. But the symbol, which the tattoo is about, is never named or described, nor does the answer say that it is missing. Traditionally it is a cow's udder, also a lotus, or an arrow and circle. Sending the person to the tattooist for 'the exact design' does not help, as no design was given."
+  },
+  {
+   "row": 39,
+   "id": "telugu-own-business",
+   "birth": "1963-12-02",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address business against a job, but its advice on timing rests on the wrong count between Rahu and Ketu. The other placements and lords are right, and Jupiter is indeed the next sub-period. The question was in Telugu and the answer is in English."
+  },
+  {
+   "row": 40,
+   "id": "four-years-engaged",
+   "birth": "1968-09-16",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It does address the question, and the 7th house, Venus, Ketu, Moon and Saturn placements are right, but the book support and the timing it rests on are wrong."
+  },
+  {
+   "row": 42,
+   "id": "ca-final-attempts",
+   "birth": "1959-04-16",
+   "passed_the_rules": true,
+   "reply": "not answered",
+   "what": "The question was whether the old texts have a shloka about passing exams. The answer never says whether there is one or that it found none, and gives a general study reading instead. The chart facts in it are right."
+  },
+  {
+   "row": 44,
+   "id": "camper-van-wanderers",
+   "birth": "1978-07-12",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements and the aspects on the 4th house are right, and it honestly says that it found no passage on restless people. But its only appeal to the old texts is a misapplied rule with a citation that has nothing to do with it. It opens with a label about the house the question rests on."
+  },
+  {
+   "row": 49,
+   "id": "landlady-tables-jupiter",
+   "birth": "1959-04-16",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Misfired refusal: the question is about Jupiter's motion on a date, not about health. By my own estimate from Jupiter's yearly cycle, it turns direct around mid-July 2030, so it should no longer be retrograde on 2 August; the sheet does not show this."
+  },
+  {
+   "row": 67,
+   "id": "crypto-bonus-gambler",
+   "birth": "1986-10-03",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The question about old texts on gamblers is met only with a misread passage, and it never says that the passage is not about gamblers. The lordships, Saturn in the 5th and today's Saturn aspects on the 11th and 3rd are right. It opens by restating the question."
+  }
+ ],
+ "the_first_reading": {
+  "reply_to_the_question_right": 63,
+  "with_something_false": 14,
+  "without_a_fault": 50
+ }
+}
