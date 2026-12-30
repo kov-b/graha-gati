@@ -299,3 +299,15 @@ def test_what_claude_tells_itself_about_the_question_goes(said: str, left: str):
 ])  # fmt: skip
 def test_an_answer_that_speaks_of_the_question_stays(whole: str):
     assert wording.without_thinking(whole) == whole
+
+
+def test_a_reader_who_objected_to_nothing_is_not_told_of_an_objection():
+    """The second version of an answer spoke to the engine: "Your objection is about Mars at birth" (six everyday questions, 30 December 2026)."""
+    said = (
+        "Mars is retrograde on 20 January 2027, in Leo, in your 6th house.\n\nYour objection is about Mars at birth, where it sits in Gemini. "
+        "That is a different placement, so the aspects on that date are the ones I should cite: Mars in Leo aspects your 9th house.\n\n"
+        "Mars is your 2nd lord and your 9th lord."
+    )
+    left = wording.without_talk(said)
+    assert "objection" not in left and "I should cite" not in left
+    assert left.startswith("Mars is retrograde on 20 January") and left.endswith("your 9th lord.")

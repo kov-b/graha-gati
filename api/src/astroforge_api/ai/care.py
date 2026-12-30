@@ -364,7 +364,11 @@ PROFESSIONAL: Final[dict[Kind, re.Pattern[str]]] = {
     ),
     "financial": _any(
         r"\b(invest\w*|stocks?|share market|shares|equity|crypto\w*|bitcoin|mutual funds?|trading|forex|loans?|emi|"
-        r"lottery|gambl\w*|betting|bet on|property purchase|buy (a |the )?(house|flat|land|property|plot))\b",
+        r"lottery|gambl\w*|betting|bet on|property purchase|buy (a |the )?(house|flat|land|property|plot)|"
+        # "Should I put my savings into gold?" names no investment, and is one
+        r"(put|putting|keep|keeping|move|moving|place|placing|park|parking|turn|turning) ((all|some|half|most|part) (of )?)?((my|our|the) )?"
+        r"((whole|entire|life) )?(money|savings?|pension|salary|bonus|inheritance|cash|\d[\d.,]*( ?(k|lakhs?|crores?|euros?|dollars?|pounds?|rupees?))?) (in|into|on)|"
+        r"(buy|buying) (some |more )?(gold|silver)|(use|using|spend|spending) (all )?(of )?(my|our) (\w+ )?(savings|pension|inheritance))\b",
         r"निवेश|शेयर|म्यूचुअल फ़ंड|म्यूचुअल फंड|ट्रेडिंग|लोन|क़र्ज़|कर्ज|लॉटरी|सट्टा|जुआ",
         r"పెట్టుబడి|షేర్లు|షేర్|మ్యూచువల్ ఫండ్|ట్రేడింగ్|రుణం|అప్పు|లోన్|లాటరీ|జూదం|బెట్టింగ్",
     ),
