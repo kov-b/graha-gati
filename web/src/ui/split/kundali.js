@@ -63,7 +63,10 @@ let kGochar = null;
     ['kFamily', tr('Family'), 'Everyone saved, side by side', 1, 'people'],
     ['kRect', tr('Rectification'), 'Birth-time workbench', 3, 'people'],
   ];
-  const K_SECTIONS = () => K_SECTIONS_ALL().filter((x) => x[3] <= LV());
+  // a page that somebody opened on the map stays open on every level, and the menu shows it while it is
+  const K_SECTIONS = () => K_SECTIONS_ALL().filter((x) => x[3] <= LV() || x[0] === S.kSec);
+  /** where to begin: the beginner's menu. The other pages of that level are on the map (ADR 0197) */
+  const K_FIRST = ['kOverview', 'kChart', 'kDasha', 'kYear', 'kAsk'];
   // small line icons for the section list
   const K_ICON = {
     kOverview: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z', kChart: 'M4 4h16v16H4zM4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16',
@@ -478,8 +481,8 @@ let kGochar = null;
       <div class="nn-id">${profSel()}<span class="num">${born}</span><span>${T('lagna')} <b>${rashiPrimary(nc.lagnaSign)}</b> · ${PN('Moon')} <b>${rashiPrimary(nc.moonSign)}</b> · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}</span>
         <div class="btnrow" style="margin-top:6px"><button type="button" class="btn quiet sm" data-k-edit>Edit</button><button type="button" class="btn quiet sm" data-k-add>Add</button><button type="button" class="btn quiet sm" data-k-remove>Remove</button></div></div>
       <div class="nn-level-note">${levelLink()}</div>
-      <nav class="nn-list nn-grouped">${K_GROUPS.map(([g, gl]) => { const list = secs.filter((x) => x[4] === g); return list.length ? `<div class="nn-g"><span class="nn-gh">${tr(gl)}</span>${list.map(([id, lab, d]) => `<button type="button" data-ksec="${id}" aria-current="${sec === id}">${kIcon(id)}<span class="nn-t"><b>${lab}</b><small>${d}</small></span></button>`).join('')}</div>` : ''; }).join('')}<button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all-inline"><b>${tr('Everything')}</b></button>${LV() < 3 ? `<p class="nn-more">${LV() === 1 ? 'Intermediate adds houses, divisions, strength, yogas and doshas; Advanced the full toolkit.' : 'Advanced adds ashtakavarga, avasthas, Jaimini, KP, special points, Tithi Pravesha and rectification.'}</p>` : ''}</nav>
-      <div class="nn-foot"><button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all">${sec === 'all' ? tr('Showing everything') : tr('Show everything')}</button><button type="button" class="nn-print" data-print>${tr('Print this view')}</button><button type="button" class="nn-print" data-report>${tr('Full report (print or save as PDF)')}</button></div></aside>`;
+      <nav class="nn-list nn-grouped">${LV() === 1 ? `<div class="nn-g">${secs.filter((x) => K_FIRST.includes(x[0]) || x[0] === sec).map(([id, lab, d]) => `<button type="button" data-ksec="${id}" aria-current="${sec === id}">${kIcon(id)}<span class="nn-t"><b>${lab}</b><small>${d}</small></span></button>`).join('')}<button type="button" data-map-open class="nn-map"><span class="nn-star" aria-hidden="true"></span><span class="nn-t"><b>All pages</b><small>As a map of the sky</small></span></button></div>` : K_GROUPS.map(([g, gl]) => { const list = secs.filter((x) => x[4] === g); return list.length ? `<div class="nn-g"><span class="nn-gh">${tr(gl)}</span>${list.map(([id, lab, d]) => `<button type="button" data-ksec="${id}" aria-current="${sec === id}">${kIcon(id)}<span class="nn-t"><b>${lab}</b><small>${d}</small></span></button>`).join('')}</div>` : ''; }).join('')}${LV() > 1 ? `<button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all-inline"><b>${tr('Everything')}</b></button>` : ''}${LV() === 2 ? `<p class="nn-more">Advanced adds ashtakavarga, avasthas, Jaimini, KP, special points, Tithi Pravesha and rectification.</p>` : ''}</nav>
+      <div class="nn-foot">${LV() > 1 ? `<button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all">${sec === 'all' ? tr('Showing everything') : tr('Show everything')}</button><button type="button" class="nn-print" data-print>${tr('Print this view')}</button>` : ''}<button type="button" class="nn-print" data-report>${tr('Full report (print or save as PDF)')}</button></div></aside>`;
     const run = kRunning(C, kNow());
     const topline = `<div class="natal-topline"><span>${S.natals.length > 1 ? profSel('sm') : `<b>${esc(n.label || tr('Your chart'))}</b>`}<span class="k-whose"> · ${T('lagna')} ${rashiPrimary(nc.lagnaSign)} ${degMin(nc.pts.Lagna.d.deg)} · ${PN('Moon')} ${rashiPrimary(nc.moonSign)} ${degMin(nc.pts.Moon.d.deg)} · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}${run ? ` · ${PN(run.md.lord)}–${PN(run.ad.lord)}` : ''}</span></span><span class="k-topbtns"><button type="button" class="lnk" data-k-edit>Edit details</button><button type="button" class="lnk" data-k-add>Add another</button><button type="button" class="lnk" data-report>Report</button></span></div>`;
     const cover = `<div class="k-cover print-only"><h1>${esc(n.label || 'Janam kundali')}</h1><p>${born}</p><p>${T('lagna')} ${rashiPrimary(nc.lagnaSign)} · Moon ${rashiPrimary(nc.moonSign)} · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}${gradeOf(n) ? ` · birth-time grade ${gradeOf(n)}` : ''}</p><p class="small">${esc(convText('all'))} · ${esc(CALC_VERSION)} · printed ${esc(fmtDate(kNow()))} from Graha Gati</p></div>`;
@@ -794,7 +797,7 @@ export function init() {
     // the friendly first screen (studio.js): signature cards, the interactive chart, planet cards, the life timeline
   KB.kOverview = (C, A_, X, nc) => {
     const n = S.natal, born = kBornLine(n, nc);
-    return `<div class="panel span2 ks-panel" id="kOverview"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${n.tu ? 'rising sign unknown' : `${rashiPrimary(nc.lagnaSign)} rising`}</small></h2><span class="eyebrow">born ${born}</span></div>${marginHTML(n, nc)}${KS.html(nc, C, A_, X)}</div>`;
+    return `<div class="panel span2 ks-panel" id="kOverview"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${n.tu ? 'rising sign unknown' : `${rashiPrimary(nc.lagnaSign)} rising`}</small></h2><span class="eyebrow">born ${born}</span></div>${LV() > 1 ? marginHTML(n, nc) : ''}${KS.html(nc, C, A_, X)}</div>`;
   };
   KB.kAsk = () => kAskHTML();
   KB.kFamily = () => familyHTML();
@@ -859,4 +862,4 @@ export function init() {
   });
 }
 
-export { DIG_CLS, FOLD_STATE, K, KA, KB, KX, K_SECTIONS, K_SECTIONS_ALL, applyMode, kAndList, kBornLine, kFold, kNow, kRunning, kSection, kToSection, kView, kst, renderKundali, setMode };
+export { DIG_CLS, FOLD_STATE, K, KA, KB, KX, K_FIRST, K_SECTIONS, K_SECTIONS_ALL, applyMode, kAndList, kBornLine, kFold, kNow, kRunning, kSection, kToSection, kView, kst, renderKundali, setMode };

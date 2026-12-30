@@ -722,7 +722,7 @@ void main(){ vec3 c=texture(uS,vUv).rgb+texture(uB,vUv).rgb*uBloom; c*=uExp; c=a
           <div class="ki-sr"></div>`;
         kView.parentNode.insertBefore(host, kView);
         pin = host.querySelector('.ki-pin'); cv = host.querySelector('.ki-cv'); svg = host.querySelector('.ki-svg');
-        host.querySelector('.ki-skip').addEventListener('click', () => { markSeen(); const y = endY(); try { window.scrollTo({ top: y, behavior: RM() ? 'auto' : 'smooth' }); } catch (e) { window.scrollTo(0, y); } });
+        host.querySelector('.ki-skip').addEventListener('click', () => { markSeen(); land(); });
         host.querySelector('.ki-rail').addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (!b) return; const k = +b.dataset.go; const u = k < 7 ? stageStart(k) + T_TR + 0.25 : T_NAK + T_NTR + 0.4; const y = host.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(pin).top) || 0) + u * unitPx; try { window.scrollTo({ top: y, behavior: RM() ? 'auto' : 'smooth' }); } catch (er) { window.scrollTo(0, y); } });
         new ResizeObserver(() => { if (on) layout(); }).observe(pin);
         new IntersectionObserver((es) => { visible = es.some((e) => e.isIntersecting); if (visible) start(); else stop(); }, { rootMargin: '200px 0px' }).observe(host);
@@ -874,8 +874,27 @@ void main(){ vec3 c=texture(uS,vUv).rgb+texture(uB,vUv).rgb*uBloom; c*=uExp; c=a
     function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
 
     // ---------- public ----------
+    // Seen once, it stands above the overview only while somebody has asked for it: 10,000 pixels of it used to wait there unseen (ADR 0197)
+    let asked = false, latest = [];
+    /** the end of the flight: it goes, and the overview begins at the top of the page. Also when somebody has scrolled past it */
+    function land() {
+      asked = false; on = false; stop(); host.hidden = true; document.body.classList.remove('ki-on'); renderIntro();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      const next = document.querySelector('[data-ki-open]'); if (next) next.focus({ preventScroll: true });
+    }
+    let past = 0;
+    window.addEventListener('scroll', () => {
+      if (!on || !seen) return;
+      clearTimeout(past); past = setTimeout(() => { if (on && window.scrollY > endY() + 60) { const more = window.scrollY - endY(); land(); window.scrollTo({ top: Math.max(0, more), behavior: 'instant' }); } }, 220);
+    }, { passive: true });
+    function open() {
+      asked = true; sync(...latest);
+      requestAnimationFrame(() => { window.scrollTo({ top: 0, behavior: 'instant' }); if (host) { host.tabIndex = -1; host.focus({ preventScroll: true }); } });
+    }
     function sync(nc, C, sec) {
-      const want = !!(nc && C && sec === 'kOverview' && S.mode === 'kundali');
+      latest = [nc, C, sec];
+      if (sec !== 'kOverview') asked = false;
+      const want = !!(nc && C && sec === 'kOverview' && S.mode === 'kundali') && (on || asked || !seen);
       if (!want) { if (on) { on = false; stop(); if (host) host.hidden = true; document.body.classList.remove('ki-on'); try { renderIntro(); } catch (e) { /* */ } } return; }
       const key = `${nc.jd}|${nc.lat}|${nc.lon}|${S.lang}|${S.names}|${S.terms}|${S.natal && S.natal.label}`;
       if (!on || key !== dataKey) {
@@ -886,7 +905,7 @@ void main(){ vec3 c=texture(uS,vUv).rgb+texture(uB,vUv).rgb*uBloom; c*=uExp; c=a
         layout(); if (gl) { buildGeom(); buildShots(); } start();
       }
     }
-    return { helio, sync, on: () => on, seen: () => seen, endY, _debug: () => ({ prog, data, shots, scale, W, H, failed, TOTAL, unitPx }) };
+    return { helio, sync, open, on: () => on, seen: () => seen, endY, _debug: () => ({ prog, data, shots, scale, W, H, failed, TOTAL, unitPx }) };
   })();
 }
 
