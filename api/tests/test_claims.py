@@ -1124,3 +1124,16 @@ def test_a_false_statement_in_a_short_form_is_noticed(text):
 )
 def test_a_possessive_a_true_short_form_and_a_general_word_are_left_alone(text):
     assert _wrong_by_any(text) == [], text
+
+
+@pytest.mark.parametrize("nobody", ["nobody in the seventh itself", "no one in the 7th", "no graha in the seventh", "none in the 7th", "no other planet in the seventh", "nothing in the seventh"])  # fmt: skip
+def test_a_house_said_to_be_empty_is_not_where_the_planet_is(nobody):
+    """ "Its lord Saturn in your tenth house, with nobody in the fifth itself" was read as Saturn in the fifth, twice, and a right answer to "our last
+    child leaves home" was withheld (the exam of 30 December 2026, after ADR 0190)."""
+    chart, right = CHART, CHART.planet("Venus").house
+    assert 7 not in {right, *(p.house for p in chart.planets)}
+    said = f"Its lord Venus sits in your {claims.nth(right)} house at birth, with {nobody}."
+    assert claims.examine(said, chart, chart.ayanamsa_name, chart.today).wrong == []
+    # and a planet that is said to be where it isn't is noticed as before
+    wrong = said.replace(claims.nth(right), claims.nth(right % 12 + 1))
+    assert claims.examine(wrong, chart, chart.ayanamsa_name, chart.today).wrong
