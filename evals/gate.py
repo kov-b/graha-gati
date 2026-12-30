@@ -253,7 +253,9 @@ def fingerprint(texts: dict[str, str], model: str) -> dict[str, Any]:
     code = ROOT / "api" / "src" / "astroforge_api" / "ai"
     return {
         "prompts": {name: _sha(text.encode()) for name, text in sorted(texts.items())},
-        "rules": {name: _sha((code / f"{name}.py").read_bytes()) for name in ("care", "health", "policy", "routing")},
+        "rules": {
+            name: _sha((code / f"{name}.py").read_bytes()) for name in ("care", "harm", "health", "policy", "routing")
+        },
         "retrieval": {"embedder": embeddings.MODEL, "index": _sha(INDEX.read_bytes()) if INDEX.exists() else None},
         "model": {"model": model},
     }

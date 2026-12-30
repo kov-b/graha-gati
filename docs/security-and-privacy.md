@@ -25,8 +25,9 @@
 ## People in danger
 
 Somebody who may be thinking of suicide gets helplines and no reading. A word list, a mark by Claude and a request of its own look for it, and each one is enough. The reply is a fixed text.
-In a rehearsal 39 of 40 such messages got it ([file](../evals/data/care/crisis.json)). Claude agents wrote them and stood in for the live model. The helplines come before every limit. Ask never predicts death or illness, and never
-recommends a gem.
+In a rehearsal 39 of 40 such messages got it ([file](../evals/data/care/crisis.json)). Claude agents wrote them and stood in for the live model. The helplines come before every limit. Claude is told never to
+predict death or illness and never to recommend a gem. Below that is [a net of rules](../api/src/astroforge_api/ai/harm.py), which withholds such an
+answer when it sees one. Of 20 harmful sentences that were new to it, it saw 6. It has been widened since, and it still sees plain sentences better than hints: [the test](../api/tests/test_harm.py) names those it misses.
 
 ## Known and open
 
