@@ -4,7 +4,7 @@
 // - src/ is TypeScript and JavaScript, bundled into one classic script per part (dist/js/): the engine, the chart, the sky, the page;
 // - the engine's tables (positions, eclipses, places, time zones) come from the Python engine's own files, so the page and the service
 //   compute from the same data;
-// - page/ has the page itself, its styles and small scripts, and the four pages about it. Their numbers are filled in from evals/data,
+// - page/ has the page itself, its styles and small scripts, and the five pages about it. Their numbers are filled in from evals/data,
 //   so a page can't say what no result file says;
 // - public/ is copied: pictures, fonts, India's villages.
 import { copyFileSync, cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
@@ -165,7 +165,7 @@ write('missing.html', read(PAGE, 'missing.html'));
 const values = numbers();
 const escape = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const pct = (x) => `${Math.round(x * 1000) / 10}%`;
-for (const page of ['about', 'terms', 'privacy', 'credits']) {
+for (const page of ['about', 'check', 'terms', 'privacy', 'credits']) {
   const html = read(PAGE, `${page}.html`).replace(/\{\{(pct:)?([\w.@]+)\}\}/g, (_, percent, key) => {
     if (values[key] === undefined) throw new Error(`${page}.html: no value for ${key}`);
     return escape(percent ? pct(values[key]) : values[key]);

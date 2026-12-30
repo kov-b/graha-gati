@@ -188,6 +188,8 @@
     p.append(
       'A personal demo. Traditional interpretation, for study and reflection; not medical, legal or ' +
         'financial advice. This site stores nothing you type. Not affiliated with Anthropic or NASA. ',
+      link('/check/', 'What this is, and how to check it'),
+      ' · ',
       link('/about/', 'About, and how it uses Claude'),
       ' · ',
       link('/terms/', 'Terms'),

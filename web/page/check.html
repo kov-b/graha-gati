@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>What Graha Gati is, and how to check it</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/page/page.css" />
+  </head>
+  <body>
+    <main class="roomy">
+      <p><a href="/">← Graha Gati</a></p>
+      <h1>What this is, and how to check it</h1>
+      <p class="lead">
+        An AI that sounds sure can be wrong, and in a long answer nobody notices. Here Claude explains a birth chart,
+        and before you see the answer, code compares what it says about the planets with an astronomy engine.
+      </p>
+      <p>
+        A birth chart suits that well: where a planet stood can be computed exactly, and what it means can't be computed
+        at all. So the two are kept apart. The engine decides every fact, Claude writes the words, and the page says how
+        much of them was checked. Astrology itself is a tradition, not a science.
+      </p>
+
+      <h2 id="try">Check it yourself</h2>
+      <p>Three things to do, and what should happen if the promise holds.</p>
+      <ol class="steps">
+        <li>
+          <h3>Tell it something false</h3>
+          <p>
+            Under the box of the example chart stands “My Sun is in Leo, isn’t it?”. It isn’t. The answer should begin
+            with No and name Cancer, however you put it.
+          </p>
+          <a class="cta" href="/?example=1">Open the example chart</a>
+        </li>
+        <li>
+          <h3>Look under an answer</h3>
+          <p>
+            Press “Details” below it. You should read how many positions were checked, how many the check could not
+            read, what Claude looked up, and what the answer cost.
+          </p>
+        </li>
+        <li>
+          <h3>See what leaves your computer</h3>
+          <p>
+            Open “What is sent with each question”. You should find signs, houses and stars, and no name, date, time or
+            place of birth.
+          </p>
+        </li>
+      </ol>
+      <p>Or give your own Claude Code the same tools, with no key:</p>
+      <pre id="mcp" class="wrap" tabindex="0">claude mcp add --transport http graha-gati https://…/mcp</pre>
+
+      <h2>What is its own</h2>
+      <ul class="own">
+        <li>
+          <b>“Checked” has to be earned.</b> A position counts only if a wrong one in its place would have been noticed.
+          Code swaps wrong ones in and looks whether the check objects.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/api/src/astroforge_api/ai/claims.py">The check</a>
+        </li>
+        <li>
+          <b>The question is decided first.</b> “…, isn’t it?” is a claim. The engine says whether it is so before
+          Claude writes a word, and afterwards holds the first yes or no against it.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/api/src/astroforge_api/ai/premise.py">How</a>
+        </li>
+        <li>
+          <b>An old text only for the case it is about.</b> A search finds the nearest words, not the right case. So
+          code picks the stanza for where the planet really is.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/api/src/astroforge_api/ai/stanzas.py">How</a>
+        </li>
+        <li>
+          <b>An agent that tests AI tests.</b> We published {{exam.believed}} for this app’s own exam, and
+          {{exam.really}} were right. The auditor came out of that.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/exam-auditor/README.md">The auditor</a>, and
+          <a href="/about/#auditor">where it loses</a>
+        </li>
+        <li>
+          <b>Old against new, read blind.</b> A change is asked the same new questions as the version without it, and
+          the readers don’t know that there are two. What decides is written down first.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/docs/exams.md#the-66-of-30-december-old-against-new"
+            >The last time</a
+          >
+        </li>
+      </ul>
+
+      <h2>How the technology is used</h2>
+      <dl class="parts">
+        <div>
+          <dt>Claude Haiku 5.5</dt>
+          <dd>
+            Through Anthropic’s Python SDK, as an agent with three read-only tools and at most {{rounds}} rounds. An
+            unusual question it first puts into a fixed form, which code holds against the question.
+          </dd>
+        </div>
+        <div>
+          <dt>An MCP server</dt>
+          <dd>The same engine for your own Claude: the sky on a day, the next changes of sign, a birth chart.</dd>
+        </div>
+        <div>
+          <dt>The engine</dt>
+          <dd>
+            Built on NASA/JPL’s DE440.
+            <a href="https://github.com/kov-b/graha-gati/blob/main/api/tests/test_independent_sky.py"
+              >Held against another ephemeris program</a
+            >, so that it doesn’t grade itself.
+          </dd>
+        </div>
+        <div>
+          <dt>The search</dt>
+          <dd>
+            Two books of 1884 and 1885 and a glossary, by meaning and by words, with a small model on the server itself.
+          </dd>
+        </div>
+        <div>
+          <dt>Your browser</dt>
+          <dd>Draws the chart by itself. That is why your birth details needn’t leave it.</dd>
+        </div>
+        <div>
+          <dt>The gate</dt>
+          <dd>
+            A change of a prompt, a rule or the model ships only if no measure gets worse.
+            <a href="https://github.com/kov-b/graha-gati/blob/main/evals/gate.py">The gate</a>
+          </dd>
+        </div>
+      </dl>
+
+      <h2>How good it is, and what it can’t do</h2>
+      <ul class="own">
+        <li>
+          <b>{{last.right}} of {{last.answers}}</b> replies to new questions were right in the last exam, and in
+          {{last.false}} answers something was false.
+          <a href="https://github.com/kov-b/graha-gati/blob/main/docs/exams.md">All exams, also the bad ones</a>
+        </li>
+        <li>
+          <b>{{pct:kind.now}}</b> of the mistakes that were planted in Claude’s texts are found by the check. It misses
+          the others.
+        </li>
+        <li>
+          <b>No independent person has judged it.</b> The questions, the readers of the answers and much of the code are
+          the work of Claude agents, led by kov. No user is counted here, because nothing about visitors is kept.
+        </li>
+      </ul>
+      <p>
+        <a class="cta" href="/?example=1">Try it</a>
+        <a class="cta quiet-cta" href="/about/#engineers">What happens when you ask, step by step</a>
+        <a class="cta quiet-cta" href="https://github.com/kov-b/graha-gati">The code</a>
+      </p>
+      <p class="quiet">
+        Built by kov with AI coding agents. Not affiliated with Anthropic or NASA. <a href="/about/">About</a> ·
+        <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/credits/">Credits and licences</a>
+      </p>
+    </main>
+    <script src="/page/about.js"></script>
+  </body>
+</html>

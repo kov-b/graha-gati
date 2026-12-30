@@ -497,3 +497,157 @@ body.lvl-1 {
 #build {
   display: none;
 }
+
+/* ---------- one row at the top, and what the page is about right below it (ADR 0192) ----------
+   Eight versions of every page were compared by readers who didn't know which one was in use. This is the one they preferred, without its flaw. */
+.page-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 16px;
+  padding: 18px 0 2px;
+  text-align: left;
+}
+.page-intro h1 {
+  font-size: clamp(30px, 2.6vw, 38px);
+}
+.page-intro p {
+  max-width: none;
+  margin: 0;
+  font-size: 16px;
+}
+@media (min-width: 1200px) {
+  /* the name and the two halves stand in the bar with the pages, and stay there */
+  .masthead {
+    position: sticky;
+    top: 0;
+    z-index: 32;
+    height: 0;
+    border: 0;
+    background: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .mh-in {
+    position: absolute;
+    inset: 0 0 auto;
+    justify-content: flex-start;
+    gap: 18px;
+    height: 56px;
+    pointer-events: none;
+  }
+  .mh-in > * {
+    pointer-events: auto;
+  }
+  .mh-lat {
+    font-size: 16px;
+    letter-spacing: 0.16em;
+  }
+  .mode-seg.big {
+    position: static;
+    margin: 0;
+    transform: none;
+  }
+  .mode-seg.big button {
+    height: 56px;
+    padding: 0 11px;
+  }
+  .mode-seg.big .tabico,
+  body .mode-seg.big .ms-t small {
+    display: none;
+  }
+  .mode-seg.big .ms-t b {
+    font-size: 14px;
+  }
+  .top-in {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'tabs when acts';
+    gap: 0 14px;
+    min-height: 56px;
+    padding-left: 392px;
+  }
+  /* a line between the two halves and the pages of the one that is open */
+  .top-tabs,
+  body.mode-kundali .top-in > .when {
+    padding-left: 12px;
+    border-left: 1px solid var(--rim);
+  }
+  #tabBar button {
+    padding: 21px 10px 20px;
+    font-size: 14px;
+  }
+  #tabBar .tabico {
+    display: none;
+  }
+  .top-actions .btn .demo-wide {
+    display: none;
+  }
+}
+/* where the bar has no room for the date, it stands beside "Change the time" */
+@media (min-width: 900px) and (max-width: 1199px) {
+  body:not(.mode-kundali) .top-in {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'tabs acts';
+    padding-top: 0;
+  }
+  body .mode-seg.big .ms-t small {
+    display: none;
+  }
+}
+@media (min-width: 900px) {
+  body:not(.mode-kundali) .top-in > .when {
+    display: none;
+  }
+  body:not(.mode-kundali) #dock .dt-when {
+    display: inline;
+    color: var(--fg-2);
+  }
+}
+
+/* a form is as wide as what it asks for, and no empty half stands beside it */
+.view > .panel:has(> #natalForm) {
+  max-width: 640px;
+  margin-inline: auto;
+}
+body:has(#natalForm) .page-intro {
+  justify-content: center;
+}
+#natalForm .btnrow .btn.primary {
+  min-height: 48px;
+  padding-inline: 26px;
+  font-size: 16px;
+}
+
+/* what is pressed is at least 40 high, and small print is 14 */
+.natal-nav .nn-list button,
+main .btn:not(.sm),
+main .pill,
+main select,
+main input:not([type='checkbox'], [type='radio'], [type='range']) {
+  min-height: 40px;
+}
+.natal-nav .nn-list button {
+  font-size: 14.5px;
+}
+.panel-desc,
+.hint,
+.nn-id span {
+  font-size: 14px;
+}
+.panel-desc {
+  max-width: 72ch;
+}
+.site-foot .hint {
+  max-width: 100ch;
+}
+.ft-priv {
+  color: var(--fg-2);
+}
+
+/* all ten on one screen, and none alone in a last row */
+@media (min-width: 1280px) {
+  .kp-cards {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+  }
+}

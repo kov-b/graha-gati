@@ -7,7 +7,7 @@ import PLAIN from '../src/ui/words/plain.json';
 
 const read = (path: string) => readFileSync(path, 'utf8');
 const demo = (name: string) => read(`page/${name}`).replace(/\s+/g, ' ');
-const PAGES = ['about', 'terms', 'privacy', 'credits'];
+const PAGES = ['about', 'check', 'terms', 'privacy', 'credits'];
 const ui = () =>
   readdirSync('src/ui/split')
     .map((name) => read(join('src/ui/split', name)))
@@ -337,6 +337,24 @@ it('says on the first screen and on the About page who built it, and shows the c
   for (const page of ['', ...PAGES]) expect(built(page)).not.toMatch(/\[YOUR|\{\{/);
 });
 
+it('tells a visitor what to do to check it, and each thing it sends them to is there', () => {
+  const check = read('dist/check/index.html');
+  const steps = check.split('<ol class="steps">')[1]!.split('</ol>')[0]!;
+  expect(steps.match(/<li>/g)).toHaveLength(3);
+  // the words it tells people to look for stand on the page itself
+  const first = read('page/first.js');
+  for (const words of ['My Sun is in Leo, isn’t it?', "'Details'"]) expect(first).toContain(words);
+  expect(steps).toContain('“My Sun is in Leo, isn’t it?”');
+  expect(read('src/ui/split/kundali.js') + read('page/ask.js')).toContain('What is sent with each question');
+  // and each piece of code it points to exists
+  const files = [...check.matchAll(/blob\/main\/([^"#]+)/g)].map((m) => m[1]!);
+  expect(new Set(files).size).toBeGreaterThan(5);
+  for (const file of files) expect(existsSync(`../${file}`), file).toBe(true);
+  const last = saved(`read/${readdirSync('../evals/data/ask_agent/read').sort().at(-1)!}`);
+  expect(check).toContain(`<b>${last.reply_to_the_question_right} of ${last.answers}</b>`);
+  for (const page of ['index.html', 'about.html']) expect(read(`page/${page}`)).toContain('href="/check/"');
+});
+
 it('takes what it says of an exam from the file of that exam', () => {
   const about = built('about');
   const newest = readdirSync('../evals/data/ask_agent/read')
@@ -386,7 +404,8 @@ it('shows the exam auditor, and also where it loses, with the numbers of its own
     for (const number of row(start)) expect(about).toContain(number);
   expect(about).toContain('We published 63 of 72 for this app');
   expect(about).toContain('40 were right');
-  expect(read('page/index.html')).toContain('href="/about/#auditor"');
+  // the first view leads to the check page, and that one to it (ADR 0192)
+  expect(read('page/check.html')).toContain('href="/about/#auditor"');
 });
 
 it('lets its name go when the words of the end scroll under it', () => {

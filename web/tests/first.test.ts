@@ -1,5 +1,6 @@
 // The first visit: what a stranger reads and presses, held to what the site really does.
 import { readFileSync } from 'node:fs';
+import { answerHTML } from '../src/ui/launch-end';
 
 const read = (name: string) => readFileSync(`page/${name}`, 'utf8');
 const [DEMO, FIRST, ASK] = [read('demo.js'), read('first.js'), read('ask.js')];
@@ -183,16 +184,28 @@ it('says in plain words what this is, what it is not, and what asking means, bes
   expect(words).toContain('is sent to Anthropic, whose AI answers it (privacy)');
   const links = [...view.querySelectorAll('a')].map((a) => a.getAttribute('href'));
   expect(links).toEqual([
-    '/?example=1',
+    '/?example=1', // the two doors come first
     '/?birth=1',
     '/?sky=1',
-    '/about/',
     '/terms/',
     '/privacy/',
+    '/check/', // for whoever comes to look at the work
     'https://github.com/kov-b/graha-gati',
-    '/about/#auditor',
   ]);
   expect(words).not.toMatch(/retrograde|kundali|transit|ascendant/i); // nothing one has to look up
+});
+
+it('shows a checked answer before anything is pressed, in the words that Claude wrote', () => {
+  open('/', FRONT);
+  const card = $('.fv-card');
+  const said = (node: Element) => node.textContent!.replace(/✓/g, '').replace(/\s+/g, ' ').trim();
+  // the end of the journey shows the same answer, and there each tick is worked out from the made-up chart
+  const journey = document.createElement('div');
+  journey.innerHTML = answerHTML({ rising: 4, signs: { Moon: 1, Venus: 3 } } as never);
+  expect(said(card.querySelector('blockquote')!)).toBe(said(journey));
+  expect(journey.querySelectorAll('.lp-true')).toHaveLength(3);
+  expect(card.querySelectorAll('blockquote i')).toHaveLength(3);
+  expect(said(card)).toContain('the check could read 5 of 6 such places, and all 5 were right');
 });
 
 it('asks after a press on the page, once, and never because of an address', () => {

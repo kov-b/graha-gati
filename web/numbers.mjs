@@ -173,6 +173,7 @@ export function numbers() {
     .sort()
     .map((name) => JSON.parse(read(READ, name)));
   const cited = readings.filter((r) => r.citations).at(-1).citations;
+  const last = readings.at(-1);
   const christmas = readings.find((r) => r.run.startsWith('20261225'));
   const believed = JSON.parse(read(AGENT, '20261223T155535Z-claude-haiku-5-5-fresh.json'));
   const really = JSON.parse(
@@ -193,6 +194,9 @@ export function numbers() {
     'cite.yes': cited['bears it out'],
     'cite.loosely': cited.loosely,
     'cite.no': cited['does not bear it out'],
+    'last.right': last.reply_to_the_question_right,
+    'last.answers': last.answers,
+    'last.false': last.with_something_false,
     'christmas.none': christmas.not_answered,
     'christmas.ours': christmas.not_answered_because_of_the_app,
     updated: day(owner.updated),

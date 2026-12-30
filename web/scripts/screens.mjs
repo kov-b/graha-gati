@@ -154,6 +154,7 @@ const SCREENS = {
   settings: { at: '/', go: press('#settingsBtn') },
   glossary: { at: '/', go: press('#glossBtn') },
   about: { at: '/about/' },
+  check: { at: '/check/' },
   terms: { at: '/terms/' },
   privacy: { at: '/privacy/' },
   credits: { at: '/credits/' },

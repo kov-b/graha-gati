@@ -414,3 +414,44 @@
 body.rm :is(.lp-true, .lp-tick::after, .lw *, .ld *) {
   transition: none;
 }
+
+/* the first screen says what to press, for whoever has twenty seconds; the journey is there for the others (ADR 0192) */
+.lp-lock {
+  margin-top: -20vh;
+}
+.lp-first {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+.lp-first > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 25px;
+  font:
+    650 16px/1.2 'Inter',
+    var(--f-ui);
+}
+.lp-first a {
+  border: 1px solid rgba(243, 208, 138, 0.6);
+  background: rgba(8, 10, 32, 0.6);
+  color: #f3d08a;
+  text-decoration: none;
+}
+.lp-first a:hover {
+  border-color: #f3d08a;
+}
+.lp-first :focus-visible {
+  outline: 3px solid #f3d08a;
+  outline-offset: 4px;
+}
+/* the same button in the corner comes when these two have gone */
+.lp:not(.lp-past) .lp-skip {
+  visibility: hidden;
+}

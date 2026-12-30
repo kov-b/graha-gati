@@ -15,6 +15,71 @@ main {
   margin: 0 auto;
   padding: 32px 20px 64px;
 }
+main.roomy {
+  max-width: 980px;
+}
+.roomy > p,
+.roomy > ul {
+  max-width: 44em;
+}
+.lead {
+  font-size: 1.25rem;
+  line-height: 1.55;
+  color: #f5efe3;
+}
+/* three things to do: one card each, side by side where there is room */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 20px 0 24px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.steps li {
+  padding: 20px 22px;
+  border: 1px solid #34375f;
+  border-radius: 16px;
+  background: #12142f;
+  counter-increment: step;
+}
+.steps h3 {
+  margin: 0 0 8px;
+  font-size: 1.45rem;
+}
+.steps h3::before {
+  content: counter(step) '. ';
+}
+.steps p {
+  margin: 0 0 8px;
+}
+.own {
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+}
+.own li {
+  padding-left: 18px;
+  border-left: 2px solid #e9c46a;
+}
+.own b,
+.parts dt {
+  color: #f3dfb0;
+}
+.parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px 32px;
+  margin: 16px 0 0;
+}
+.parts dt {
+  font-weight: 600;
+}
+.parts dd {
+  margin: 2px 0 0;
+}
 h1,
 h2,
 h3 {
