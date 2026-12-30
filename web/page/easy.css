@@ -260,12 +260,6 @@
     );
   border-radius: 50%;
 }
-.nn-map {
-  border-top: 1px solid var(--line) !important;
-  border-radius: 0 !important;
-  margin-top: 6px;
-  padding-top: 12px !important;
-}
 
 /* ---------- the map of all pages ---------- */
 dialog.modal.starmap {
@@ -473,5 +467,186 @@ dialog.modal.starmap {
 @keyframes sm-in {
   from {
     opacity: 0;
+  }
+}
+
+/* ---------- the pages in the bar, as in the other half ---------- */
+#kTabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+@media (max-width: 999.98px) {
+  #kTabs {
+    display: none;
+  }
+}
+/* the same bar, and in it the pages of the half that is open */
+body.mode-kundali #tabBar,
+body:not(.mode-kundali) #kTabs {
+  display: none;
+}
+@media (min-width: 1000px) {
+  body.lvl-1.mode-kundali .top-tabs {
+    display: block;
+  }
+  #kTabs {
+    background: none;
+    border: 0;
+    padding: 0;
+    border-radius: 0;
+    gap: 2px;
+  }
+  #kTabs button {
+    padding: 17px 11px 16px;
+    border-radius: 0;
+    font: 500 13.5px/1 var(--f-ui);
+    color: var(--fg-3);
+    background: none;
+    box-shadow: none;
+  }
+  #kTabs button:hover {
+    color: var(--fg);
+  }
+  #kTabs [aria-current='page'] {
+    color: var(--accent-text);
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+}
+@media (min-width: 1000px) {
+  .lvl-1.mode-kundali #kHead {
+    display: none !important;
+  }
+}
+.k-begin {
+  display: block !important;
+}
+.k-begin .natal-main {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+.k-below {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 14px 6px 0;
+  font-size: 13px;
+  color: var(--fg-2);
+}
+.k-below .lnk {
+  min-height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.k-below-level {
+  margin-left: auto;
+}
+
+/* ---------- the chart and the periods, in plain words ---------- */
+.kf-two {
+  display: grid;
+  grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+  gap: 10px 30px;
+  padding: 6px 18px 14px;
+  align-items: start;
+}
+.kf-two .k-charts {
+  display: block;
+  padding: 0;
+}
+.kf-list h3 {
+  margin: 4px 0 8px;
+  font: 400 21px/1.2 var(--f-display);
+}
+.kf-list ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.kf-list li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.kf-list li > b {
+  color: var(--accent-text);
+}
+.kf-who {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 12px;
+  font-size: 14px;
+}
+.kf-who > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.kf-list p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--fg-2);
+}
+.kf-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 4px 16px 14px;
+}
+.kf-card {
+  display: grid;
+  gap: 3px;
+  align-content: start;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--c);
+  background: var(--bg-1);
+}
+.kf-card > span,
+.kf-card small {
+  font-size: 13px;
+  color: var(--fg-2);
+}
+.kf-card b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 400 21px/1.2 var(--f-display);
+}
+.kf-card p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--fg-2);
+}
+.kf-card p::first-letter {
+  text-transform: uppercase;
+}
+.lvl-1 #kYear .panel-head .k-pills {
+  display: none;
+}
+@media (max-width: 860px) {
+  .kf-two,
+  .kf-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* on a phone the clock stood in the bar beside six buttons; "Change the time" has it */
+@media (max-width: 760px) {
+  body.lvl-1:not(.mode-kundali) .when > :is(.when-date, .when-time, .when-tz, .when-vara, .live) {
+    display: none;
   }
 }
