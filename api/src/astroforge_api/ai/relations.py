@@ -185,9 +185,47 @@ _OCCUPIES: Final = re.compile(
 )
 
 
+# ---------- who stands together, and where a lord stands (ADR 0183) ----------
+_BODY: Final = rf"(?:(?:the|your|natal|birth|transiting)\s+)*(?:{_G})\b(?!['’])(?:\s+in\s+(?:{_S})\b)?"
+_AND: Final = r"(?:\s*,\s*(?:and\s+)?|\s+and\s+)"
+_BODIES: Final = rf"{_BODY}(?:{_AND}{_BODY}(?!{_ACTS})){{0,8}}"  # there are nine
+_OFTEN: Final = r"(?:(?:also|both|all|all\s+three|closely|now|currently|there|here|at\s+birth|today)\s+)*"
+_ENDS: Final = r"(?=\s*(?:[.,;:)!]|$|(?:in|at|here|there|and|on|today|now|by)\b))"
+#: "Venus and the Moon are together", "Mars and Saturn share a sign"
+_ARE_TOGETHER: Final = re.compile(
+    rf"(?P<who>{_BODY}(?:{_AND}{_BODY}){{1,8}})\s+{_OFTEN}(?:(?:are|were|sit|stand|fall|lie|rest)\s+{_OFTEN}"
+    rf"(?:together|conjunct|in\s+conjunction|in\s+(?:the\s+same|one|a\s+single)\s+(?:sign|house|bhava|rasi)){_ENDS}|share\s+(?:a|the\s+same|one|a\s+single)\s+(?:sign|house|bhava|rasi)\b(?!\s+(?:lord|ruler|with)))",
+    re.IGNORECASE,
+)
+#: "Mars is conjunct Saturn", "Venus, your 10th lord, sits together with Jupiter and the Sun"
+_IS_WITH: Final = re.compile(
+    rf"\b(?P<one>{_G})\b(?!['’])(?:\s*,[^,.;:]{{1,60}},)?\s+(?:is|was|sits|stands|falls|lies|rests)\s+{_OFTEN}"
+    rf"(?:conjunct(?:\s+with)?|in\s+conjunction\s+with|together\s+with|in\s+the\s+same\s+(?:sign|house|bhava|rasi)\s+as|joined\s+(?:there\s+|here\s+)?(?:by|with))\s+(?P<who>{_BODIES})",
+    re.IGNORECASE,
+)
+#: "Mars shares the house with Saturn"
+_SHARES_WITH: Final = re.compile(
+    rf"\b(?P<one>{_G})\b(?!['’])(?:\s*,[^,.;:]{{1,60}},)?\s+{_OFTEN}(?:shares?|sharing)\s+(?:the\s+same|the|one|a\s+single|a|its|your)\s+(?:house|sign|bhava|rasi)\s+with\s+(?P<who>{_BODIES})",
+    re.IGNORECASE,
+)
+#: "your 10th lord sits in the 9th house", "the lord of your 7th house is in the 5th": the graha isn't named
+_LORD_IN: Final = re.compile(
+    rf"\b(?:the|your)\s+(?:(?P<h>{_N})(?:\s+house)?\s+(?:lord|ruler)|(?:lord|ruler)\s+of\s+(?:the|your)\s+(?P<h2>{_N})(?:\s+house)?)\s+(?:is|sits|stands|falls|lies|rests)\s+"
+    rf"(?:(?:also|itself|now|placed|here)\s+)*in\s+(?:the|your)\s+(?P<at>{_N})(?:\s+house)?(?=\s*(?:[.,;:)!]|$|(?:and|at|of|in|with|today|now|which|where|so|but)\b))",
+    re.IGNORECASE,
+)
+#: a rule, another chart (the navamsa), or a time that is not worked out here
+_NOT_THIS_CHART: Final = re.compile(
+    r"\b(?:every|whenever|always|usually|generally|navamsa|D-?\d{1,2}|divisional|varga|chalit|years?|months?|until|will|neither|nor)\b|\bin (?:19|20)\d\d\b",
+    re.IGNORECASE,
+)
+#: "your 10th lord sits in the 3rd house from the Moon", "from itself"
+_COUNTED_FROM: Final = re.compile(r"\bfrom\s+(?:it|itself|there|its|the|your)\b(?!\s+ascendant)", re.IGNORECASE)
+
 #: a sentence with none of these words says nothing of the kind
 WORTH_IT: Final = re.compile(
-    r"\baspect|\bsees\b|\bdrishti\b|\bempty\b|\bunoccupied\b|\bvacant\b|\bno (?:natal |birth )?(?:planet|graha|occupant)|\bcombust\b|\bdebilitation\b|\bexaltation\b|\boccupies\b|\b(?:weak|strong)est\b|\bhouse (?:that |which )?(?:it|he|she) (?:also |itself )?(?:rules|owns)\b",
+    r"\baspect|\bsees\b|\bdrishti\b|\bempty\b|\bunoccupied\b|\bvacant\b|\bno (?:natal |birth )?(?:planet|graha|occupant)|\bcombust\b|\bdebilitation\b|\bexaltation\b|\boccupies\b|\b(?:weak|strong)est\b|\bhouse (?:that |which )?(?:it|he|she) (?:also |itself )?(?:rules|owns)\b"
+    r"|\btogether\b|\bconjunct|\b(?:same|one|a|single) (?:sign|house|bhava|rasi)\b|\bshar(?:es?|ing) (?:\w+ ){1,3}(?:sign|house|bhava|rasi)\b|\bjoined\b|\b(?:lord|ruler)\b",
     re.IGNORECASE,
 )
 
@@ -500,6 +538,49 @@ def _states(sentence: str, chart: Chart) -> Iterable[Found]:
             )
 
 
+def _together(sentence: str, chart: Chart, moments: Sequence[Sky]) -> Iterable[Found]:
+    """Wrong only when the two share a sign at no moment the sentence may mean, nor one of them then and the other at birth. Today is such a moment
+    only where the sentence, or one before it, speaks of it: "Mars sits in the same house as the Sun" is said of the birth."""
+    skies = [chart.birth, *moments]
+    for m in (m for way in (_ARE_TOGETHER, _IS_WITH, _SHARES_WITH) for m in way.finditer(sentence)):
+        named = m.groupdict()
+        who = list(dict.fromkeys([*_grahas(named.get("one") or ""), *_grahas(m["who"])]))
+        if len(who) < 2 or _denied(sentence[: m.start()]) or _NOT.search(m[0]):
+            continue
+        # "Venus is conjunct the Sun and Jupiter": each of them is with the first
+        at = {g: {sky.signs[g] for sky in skies} for g in who}
+        apart = next((g for g in who[1:] if not at[g] & at[who[0]]), None)
+        birth = chart.birth.signs
+        yield Found(
+            who[0],
+            f"is together with {apart or who[1]}",
+            f"at birth {who[0]} is in {SIGNS_EN[birth[who[0]]]} and {apart} in {SIGNS_EN[birth[apart]]}"
+            if apart
+            else "",
+        )
+
+
+def _lord_in(sentence: str, chart: Chart, moments: Sequence[Sky]) -> Iterable[Found]:
+    if chart.asc is None:
+        return
+    for m in _LORD_IN.finditer(sentence):
+        of, at = (int(re.sub(r"\D", "", x)) for x in (m["h"] or m["h2"], m["at"]))
+        if (
+            not (1 <= of <= 12 and 1 <= at <= 12)
+            or _denied(sentence[: m.start()])
+            or _COUNTED_FROM.search(sentence[m.end() :])
+        ):
+            continue
+        lord = SIGN_LORD[(chart.asc + of - 1) % 12]
+        skies = [chart.birth, *moments]
+        there = (chart.asc + at - 1) % 12 in {sky.signs[lord] for sky in skies}
+        yield Found(
+            lord,
+            f"as lord of the {_nth(of)} is in the {_nth(at)} house",
+            "" if there else f"it is in the {chart.house(chart.birth.signs[lord])} at birth",
+        )
+
+
 _IN_WORDS: Final = (
     "first",
     "second",
@@ -543,6 +624,13 @@ def read(
         *_each_aspect(sentence, _Reader(chart, [*moments, *spoken_of], bool(reader.bases[1:])), uncut),
         *_states(sentence, replace(chart, combust=None) if dated else chart),
     ]
+    # a month or a year without its day ("◷") is a sky that isn't worked out here
+    whole = uncut or sentence
+    if not (_NOT_THIS_CHART.search(whole) or _OF_A_RULE.search(whole) or ("◷" in sentence and not dated)):
+        found += [
+            *_together(sentence, chart, [*moments, *spoken_of]),
+            *_lord_in(sentence, chart, [*moments, *spoken_of]),
+        ]
     return (
         found
         if dated or (_TRANSIT.search(sentence) and not re.search(r"\bbirth\b", sentence))

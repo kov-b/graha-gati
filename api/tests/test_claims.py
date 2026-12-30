@@ -792,6 +792,16 @@ _SEVEN = (("Atmakaraka", "Sun"), ("Amatyakaraka", "Mars"), ("Bhratrikaraka", "Sa
     ("If Saturn were your Atmakaraka, the story would differ.", 0, 0),
     ("Saturn is not your Atmakaraka.", 0, 0),
     ("Is Saturn your Atmakaraka?", 0, 0),
+    # other ways to say it (ADR 0183)
+    ("Your Atmakaraka Saturn sits in the 5th house.", 1, 1),
+    ("The Atmakaraka in your chart is Saturn.", 1, 1),
+    ("The Atmakaraka of your birth chart is the Sun.", 1, 0),
+    ("Your chart's Atmakaraka is Saturn.", 1, 1),
+    ("Your Atmakaraka turns out to be the Sun.", 1, 0),
+    ("With Saturn as Atmakaraka, patience matters.", 1, 1),
+    ("Saturn holds the role of Atmakaraka.", 1, 1),
+    ("Jupiter as putrakaraka speaks of children.", 0, 0),  # by nature, in every chart
+    ("The putrakaraka Jupiter sits in the 12th house.", 0, 0),
 ])  # fmt: skip
 def test_what_an_answer_says_of_the_karakas_is_held_against_the_summary(text, checked, wrong):
     report = claims.karakas(text, _KARAKAS)
@@ -889,3 +899,87 @@ def test_the_sub_period_that_runs_is_not_the_one_that_comes(says, wrong):
     found = claims.periods(says, text).wrong
     assert bool(found) is wrong, [str(w) for w in found]
     assert all(str(w).endswith("it is Ketu.") for w in found)
+
+
+# ---------- the sub-period that comes, said in other ways (ADR 0183) ----------
+@pytest.mark.parametrize(("text", "wrong"), [
+    ("Next comes the Mercury sub-period.", True),
+    ("Then comes the Mercury sub-period, a time for study.", True),
+    ("After this comes the Mercury sub-period.", True),
+    ("Mercury's sub-period starts next.", True),
+    ("Mercury, the next sub-period, is the lord of houses 2 and 11.", True),  # Claude's, and Mercury's was running
+    ("The next sub-period, Mercury, brings study.", True),
+    ("Next comes the Ketu sub-period, then Venus and the Sun.", False),
+    ("Ketu, the next sub-period, is in house 12 with Venus and Jupiter.", False),
+    ("The next sub-period, Ketu, turns inward.", False),
+    ("The Mercury sub-period is running now, and Ketu's comes after it.", False),
+])  # fmt: skip
+def test_the_running_sub_period_is_not_the_one_that_comes_however_it_is_said(text, wrong):
+    summary = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()  # Jupiter / Mercury
+    assert bool(claims.periods(text, summary).wrong) is wrong
+
+
+# ---------- lords, karakas and periods in still other words, by all three readers at once. Not noticed, and known: "Venus joins Mars" ----------
+def _wrong_by_any(text: str) -> list[str]:
+    summary = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()
+    chart = positions.parse(summary)
+    named = summary.split("Rahu counted from the end of its sign): ")[1].split(".")[0].split(", ")
+    given = [(k.split()[0], k.split()[1]) for k in named]
+    reports = (
+        claims.examine(text, chart, today=chart.today),
+        claims.karakas(text, given),
+        claims.periods(text, summary),
+    )
+    return [str(w) for r in reports for w in r.wrong]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "The 7th lord is in the 7th house.",
+        "Your 9th lord sits in the 10th.",
+        "The ruler of the 12th house stands in the 2nd house.",
+        "Your 1st lord lies in your 1st house.",
+        "The lord of your 5th is now in the 3rd house.",
+        "Your Darakaraka Venus speaks of the partner.",
+        "With the Moon as Amatyakaraka, feelings guide the work.",
+        "Mars holds the place of Atmakaraka.",
+        "The next sub-period, Mercury, brings talk.",
+        "Saturn is conjunct the Moon.",
+        "Mercury, your 2nd lord, stands together with Saturn.",
+        "Rahu and Ketu are conjunct.",
+    ],
+)
+def test_a_false_lord_karaka_or_period_is_noticed(text):
+    assert _wrong_by_any(text)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "The 7th lord is in the 5th house.",
+        "Your 9th lord sits in the 9th, its own house.",
+        "The ruler of the 12th house stands in the 10th house.",
+        "The lord of the 10th from the Moon is in the 3rd from itself.",
+        "If the 7th lord were in the 7th house, marriage would come early.",
+        "A 10th lord in the 10th house is praised in the texts.",
+        "In the navamsa your 10th lord sits in the 4th house.",
+        "Your Darakaraka Jupiter speaks of the partner.",
+        "With Mars as Amatyakaraka, the work is active.",
+        "Jupiter as putrakaraka speaks of children.",
+        "The Sun holds the role of Atmakaraka.",
+        "The next sub-period, Ketu, turns inward.",
+        "After this comes the Ketu sub-period.",
+        "Ketu's sub-period starts next, then Venus.",
+        "Venus is joined by Jupiter, the Sun and Ketu.",
+        "The Moon stands alone in your 10th house.",
+        "Mercury and the 2nd lord are one and the same.",
+        "Is your 10th lord in the 10th house? No, it is in the 12th.",
+        "Your 10th lord is not in the 10th house.",
+        "Mars and Saturn work together in your chart.",
+        "The Moon and Venus together make a gentle pair.",
+        "Jupiter joined Venus in your birth chart.",
+    ],
+)
+def test_a_true_one_or_one_of_something_else_is_left_alone(text):
+    assert _wrong_by_any(text) == []

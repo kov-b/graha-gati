@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { rolldown } from 'rolldown';
 import { minifySync } from 'rolldown/utils';
+import { languagesPlugin } from './languages.mjs';
 import { numbers } from './numbers.mjs';
 
 const WEB = dirname(fileURLToPath(import.meta.url));
@@ -42,7 +43,7 @@ const leanCss = (css) => css.replace(/\/\*[^]*?\*\//g, '').replace(/\n\s*/g, '\n
 
 /** a part of src/ as one classic script: no module, no globals but its own */
 async function bundle(entry) {
-  const build = await rolldown({ input: join(SRC, entry), logLevel: 'warn' });
+  const build = await rolldown({ input: join(SRC, entry), logLevel: 'warn', plugins: [languagesPlugin()] });
   const { output } = await build.generate({ format: 'iife', comments: false });
   await build.close();
   return output[0].code;

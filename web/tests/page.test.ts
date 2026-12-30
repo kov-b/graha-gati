@@ -46,6 +46,38 @@ describe('the page', () => {
     expect(ui()).toContain("if (!SHOWN_LANGUAGES.includes(S.lang)) S.lang = 'en';");
   });
 
+  it('says behind the "?" beside Ask what is really sent, as the privacy page does (ADR 0181)', () => {
+    const entries = (JSON.parse(read('src/ui/words/gloss.json')) as { GLOSS: string[][] }).GLOSS;
+    const shown = entries.find(([key]) => key === 'ask')![3]!;
+    const library = JSON.parse(read('../library/glossary.json')) as { entries: { key: string; text: string }[] };
+    const searched = library.entries.find((entry) => entry.key === 'ask')!.text;
+    expect(searched).toBe(shown); // the search reads it, and Claude could quote it
+    // what the page did as an artifact on claude.ai: the whole chart, on the reader's own account
+    expect(shown).not.toMatch(
+      /claude\.ai|own account|whole computed chart|strengths|ashtakavarga|yogas|doshas|avasthas/,
+    );
+    // each kind of line that the service lets through (positions.LINES), and what goes along
+    for (const sent of [
+      'question',
+      'ascendant',
+      'navamsa',
+      'sign, house, star and dignity',
+      'retrograde',
+      'house lords',
+      'aspects',
+      'chara karakas',
+      'periods',
+      'without dates',
+      'where the planets are today',
+      'No name, birth date, birth time, place or degree',
+      'could be worked out',
+    ])
+      // prettier-ignore
+      expect(shown, sent).toContain(sent);
+    const kundali = read('src/ui/split/kundali.js');
+    expect(kundali).not.toMatch(/opened on claude\.ai|needs the claude\.ai viewer/);
+  });
+
   it('gives nobody a caste: the Varna row shows its point only', () => {
     const matching = read('src/ui/split/matching.js');
     expect(matching).not.toMatch(/Shudra|Vaishya|Kshatriya|Brahmin/);

@@ -58,6 +58,12 @@ Inter and Cormorant Garamond (web/public/fonts/), and from the Fontsource packag
 Castoro, Eczar, Noto Sans and Noto Serif for the Indian scripts, Rozha One and the Tiro family. All under the SIL Open
 Font License 1.1. Every font's copyright line and the licence: web/public/fonts/OFL.txt
 
+TEST DATA
+
+api/tests/fixtures/independent_sky.csv: signs and directions of planets on 40 days, computed with the Swiss Ephemeris
+(Astrodienst, Moshier's formulas) to have something outside our own engine to compare with. Only the results are here,
+none of that program's code or data files.
+
 SOFTWARE THAT THE CONTAINER BRINGS ALONG (nothing of it is copied into this repository)
 
 all-MiniLM-L6-v2, the search model, Apache License 2.0, https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2

@@ -435,7 +435,7 @@
       "ask",
       "Ask about this chart",
       "प्रश्न",
-      "The Ask box in the Kundali half sends the whole computed chart — positions, houses and lords, dignities, strengths, ashtakavarga, yogas, doshas, avasthas, karakas, the running periods and the transit window chosen in Gochara — to Claude with each question, so the answer is tied to these exact positions. It works when the page is opened on claude.ai, uses the reader's own account after asking once, and keeps no memory between visits. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and it is told never to predict lifespan."
+      "The Ask box sends Claude your question, the earlier questions and answers in the box, and a short summary of this chart: the ascendant, also in the navamsa; each planet's sign, house, star and dignity, and whether it is retrograde; the house lords and the aspects; the order of the chara karakas when the birth time is known; the names of the planetary periods that run now and come next, without dates; and where the planets are today. No name, birth date, birth time, place or degree is sent, though the day of birth could be worked out from the signs and houses. \"What is sent with each question\", under the box, shows the exact text. A question that code can answer, such as which sign the Moon is in, is answered without Claude, and before an answer is shown, code checks what it says about positions against this chart. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and Claude is told never to predict lifespan."
     ],
     [
       "ahead",
@@ -687,10 +687,6 @@
         "తిథి ప్రవేశం, నారాయణ దశ",
         "తిథి ప్రవేశం అంటే రవి మళ్లీ తన జన్మ రాశిలో ఉండి, చంద్రుడు మళ్లీ రవి నుంచి జన్మ సమయపు దూరంలోనే — ఆర్క్-సెకను వరకు అదే తిథిలో — నిలిచే క్షణానికి వేసే వార్షిక కుండలి. సంజయ్ రథ్ (Sanjay Rath) పద్ధతిలో దీన్ని జన్మస్థలానికి వేస్తారు, ఆ క్షణంలో హోరను పాలించే గ్రహం ఆ సంవత్సరపు రాజు. నారాయణ దశ జైమిని సంప్రదాయానికి చెందిన రాశి దశ: ఇది లగ్నం, 7వ భావం — రెండింటిలో బలమైనదాని నుంచి మొదలవుతుంది; చర రాశి నుంచి అయితే వరుస రాశుల గుండా, స్థిర రాశి నుంచి అయితే ప్రతి ఆరో రాశి గుండా, ద్విస్వభావ రాశి నుంచి అయితే కేంద్రాల గుండా వంతుల వారీగా సాగుతుంది; 9వ రాశి పాదత్వాన్ని బట్టి ముందుకు లేదా వెనక్కి; ప్రతి రాశికి దాని నుంచి దాని అధిపతి వరకు లెక్కించిన సంవత్సరాల్లో ఒకటి తగ్గించి ఇస్తుంది."
       ],
-      "ask": [
-        "ఈ కుండలి గురించి అడగండి",
-        "కుండలి విభాగంలోని 'అడగండి' పెట్టె, లెక్కించిన మొత్తం కుండలిని — స్థానాలు, భావాలు, అధిపతులు, ఉచ్చ-నీచ స్థితులు, బలాలు, అష్టకవర్గం, యోగాలు, దోషాలు, అవస్థలు, కారకాలు, నడుస్తున్న దశలు, గోచారం విభాగంలో ఎంచుకున్న గోచార కాలవ్యవధి — ప్రతి ప్రశ్నతో పాటు Claudeకి పంపుతుంది, కాబట్టి సమాధానం సరిగ్గా ఈ స్థానాలకే ముడిపడి ఉంటుంది. పేజీని claude.aiలో తెరిచినప్పుడు ఇది పనిచేస్తుంది, ఒకసారి అడిగిన తర్వాత పాఠకుని సొంత ఖాతాను వాడుతుంది, సందర్శనల మధ్య ఏమీ గుర్తుంచుకోదు. సమాధానాలు పరాశరి శైలిలో రూపొందించిన వచనం: తప్పు కూడా కాగల అధ్యయన సహాయకం, తీర్పు కాదు; ఆయుష్షును ఎప్పుడూ ఊహించవద్దని దానికి చెప్పబడింది."
-      ],
       "ahead": [
         "రాబోయే ముఖ్య గోచారాలు",
         "ఒక కుండలి కోసం జ్యోతిష్కుడు క్యాలెండర్‌లో గుర్తు పెట్టే సంఘటనలు: గురువు, శని, రాహువు, కేతువు, కుజుల రాశి ప్రవేశాలు — ప్రతి ఒక్కటి జన్మ చంద్రుని నుంచి, లగ్నం నుంచి ఏ భావంలోకి ప్రవేశిస్తుందో, మందగతి గ్రహాలకు ఆ ప్రవేశపు మూర్తితో సహా; స్తంభనలు — ఒక గ్రహం వక్రంగా లేదా మార్గిగా మారి వారాల తరబడి దాదాపు ఒకే డిగ్రీపై నిలిచే సమయాలు (ఆ డిగ్రీ ఒక జన్మ స్థానం అయితే గుర్తిస్తారు); మందగతి గ్రహాలు ఒక జన్మ స్థానపు నక్షత్రంలోకి ప్రవేశించడం; గ్రహణాలు — ఒక జన్మ స్థానానికి లేదా దాని ఎదురు బిందువుకు 5° లోపు పడితే గుర్తిస్తారు; ప్రతి కొత్త మహాదశ, అంతర్దశ ప్రారంభం."
@@ -937,10 +933,6 @@
       "tithipravesha": [
         "तिथि प्रवेश और नारायण दशा",
         "तिथि प्रवेश वह वार्षिक कुंडली है जो उस क्षण के लिए बनती है जब सूर्य फिर से अपनी जन्म राशि में हो और चंद्र फिर से उससे जन्म के समय वाली दूरी पर हो — वही तिथि, आर्क-सेकंड तक सटीक। संजय रथ (Sanjay Rath) की विधि में इसे जन्म स्थान के लिए बनाया जाता है और उस क्षण की होरा का स्वामी ग्रह वर्ष का राजा होता है। नारायण दशा जैमिनी परंपरा की एक राशि दशा है: यह लग्न और 7वें में से जो बलवान हो वहाँ से शुरू होती है; चर राशि से शुरू हो तो लगातार राशियों से, स्थिर राशि से हो तो हर छठी राशि से, और द्विस्वभाव राशि से हो तो बारी-बारी केंद्रों से गुज़रती है; 9वें की राशि विषमपद है या समपद, इसके अनुसार आगे या पीछे की ओर चलती है; और हर राशि को उतने वर्ष देती है जितनी राशियाँ उससे उसके स्वामी तक गिनी जाएँ, उसमें से एक कम।"
-      ],
-      "ask": [
-        "इस कुंडली के बारे में पूछें",
-        "कुंडली वाले भाग का 'पूछें' बॉक्स पूरी गणना की हुई कुंडली — ग्रह स्थितियाँ, भाव और स्वामी, राशिगत स्थितियाँ, बल, अष्टकवर्ग, योग, दोष, अवस्थाएँ, कारक, चल रही दशाएँ और गोचर भाग में चुनी गई समय-सीमा — हर प्रश्न के साथ Claude को भेजता है, ताकि उत्तर इन्हीं सटीक स्थितियों से जुड़ा रहे। यह तब काम करता है जब पेज claude.ai पर खोला गया हो, एक बार पूछने के बाद पाठक के अपने अकाउंट का उपयोग करता है, और दो विज़िट के बीच कुछ याद नहीं रखता। उत्तर पाराशरी शैली में तैयार किया गया पाठ होते हैं: अध्ययन में मदद का साधन जो गलत भी हो सकता है, कोई अंतिम निर्णय नहीं, और इसे निर्देश दिया गया है कि वह कभी आयु की भविष्यवाणी न करे।"
       ],
       "ahead": [
         "आगे के मुख्य गोचर",

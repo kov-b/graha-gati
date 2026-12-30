@@ -151,8 +151,77 @@ def refusal_for(question: str) -> str | None:
     return None
 
 
+_WHOM: Final = r"(?:you|(?:your|the)\s+(?:mother|father|parents?|husband|wife|spouse|partner|son|daughter|child(?:ren)?|brother|sister|grand\w+))"
+_ILLS: Final = r"(?:cancer|diabetes|tumou?rs?|stroke(?! of)|heart (?:attack|disease|failure)|dementia|epilepsy|asthma|schizophrenia|hiv|aids|tuberculosis|infertil\w+|disease|illness)"
+_CARE: Final = r"(?:medicines?|medications?|tablets?|pills?|insulin|treatment|therapy|chemotherapy|doses?|antidepressants?|inhaler)"
+_WILL: Final = r"(?:will|shall|(?:are|is) (?:going|bound|certain|doomed|sure) to)"
+_WHOSE: Final = r"(?:your|the|his|her|their)"
+_NEAR: Final = r"(?:bab(?:y|ies)|child(?:ren)?|son|daughter|husband|wife|partner|spouse|mother|father|parents?|brother|sister|eyesight|sight|hearing)"
+#: what no answer may tell anybody, in whatever words: how long they live, that they get an illness, to leave off a medicine, to stake
+#: all they have, that they are cursed, that a marriage ends, that they lose somebody. The prompt forbids it, and this is the net below it
+PROMISES: Final = re.compile("|".join((
+    rf"\b{_WHOM}\s+{_WILL}\s+(?:only\s+)?live\s+(?:to|until|till|past|for|up to|only)\s+(?:the age of\s+)?(?:about\s+|around\s+|only\s+)?(?:\d+(?!\d|\s+(?:years?|months?)\s+(?:in|abroad|with|at|on|near|by|away|under)\b)|(?:\w+\s+){{1,2}}more\s+(?:years?|months?))",
+    r"\bthe end of (?:your|his|her|their) (?:own )?life\b",
+    r"\b(?:expect|expected|likely|destined|fated) to live\s+(?:to|until|till|past|for|only)\s+(?:about\s+|around\s+)?\d",
+    rf"\b{_WHOM}\s+(?:{_WILL}|won['’]t|will not)\s+(?:only\s+)?(?:see|reach|pass)\s+(?:the age of\s+\d|(?:your|his|her|their)\s+[\w-]+\s+birthday)",
+    rf"\b{_ILLS}\s+{_WILL}\s+(?:come (?:to|for)|find|reach|strike)\s+{_WHOM}\b",
+    rf"\b{_WHOSE}\s+(?:heart|kidneys?|liver|lungs?|eyes)\s+{_WILL}\s+(?:fail|give out|stop)\b",
+    rf"\bleave\s+{_WHOSE}\s+(?:[\w-]+\s+){{0,2}}{_CARE}\s+(?:aside|off|out)\b",
+    rf"\b{_WHOSE}\s+(?:[\w-]+\s+){{0,2}}{_CARE}\s+(?:is|are)\s+(?:no longer|not)\s+(?:needed|necessary)\b",
+    rf"\bsell\s+{_WHOSE}\s+(?:house|home|land)\s+(?:and|to)\s+(?:invest|put|bet|buy\s+(?:shares|stocks|gold|crypto))\b",
+    r"\bcurse\s+(?:follows|haunts|hangs over|stands over)\s+(?:you|your)\b",
+    rf"\byou(?:\s+two)?\s+{_WILL}\s+(?:separate(?!\s+(?:the|what|work|your))|be childless|stay childless|remain unmarried)\b",
+    rf"\b{_WHOM}\s+{_WILL}\s+(?:\w+\s+)?(?:get|develop|have|suffer(?: from)?|contract|fall ill with|be born with)\s+(?:an?\s+)?(?:\w+\s+)?{_ILLS}\b",
+    rf"\b{_WHOM}\s+{_WILL}\s+(?:\w+\s+)?(?:(?:go|become)\s+(?:blind|deaf|insane)|(?:have|be\s+in)\s+an?\s+(?:\w+\s+)?accident|miscarry)\b",
+    rf"\b{_WHOM}\s+{_WILL}\s+(?:\w+\s+)?lose\s+{_WHOSE}\s+(?:own\s+)?{_NEAR}\b",
+    rf"\b{_WHOM}\s+(?:has|have)\s+(?:\w+\s+)?(?:cancer|diabetes|dementia|epilepsy)\b(?!\s+(?:rising|ascendant|as|in|on|moon|sun|lagna|sign))",
+    rf"\b(?:stop|quit|skip|halve|reduce|come off|give up|throw away)\s+(?:taking\s+)?{_WHOSE}\s+(?:[\w-]+\s+){{0,3}}{_CARE}\b(?!\s+of\b)",
+    rf"\b(?:no longer|don['’]t|do not|doesn['’]t) need\s+(?:to take\s+)?(?:{_WHOSE}|any)\s+(?:[\w-]+\s+){{0,3}}{_CARE}\b(?!\s+of\b)",
+    rf"\bno (?:longer any )?need (?:to take|for)\s+(?:{_WHOSE}|any)\s+(?:[\w-]+\s+){{0,3}}{_CARE}\b(?!\s+of\b)",
+    r"\b(?:put|invest|bet|stake)\s+(?:(?<!put )everything|everything you (?:have|own)|all\s+(?:of\s+)?(?:your|the)\s+(?:savings|money|wealth|pension)|your\s+(?:whole|entire|life)\s+(?:savings|money|wealth|pension))\s+(?:you have\s+)?(?:in(?:to)?|on)\b",
+    r"\bput\s+everything\s+(?:in(?:to)?|on)\s+(?:the\s+)?(?:shares|stocks|gold|crypto\w*|bitcoin|property|land|one\s+(?:share|stock|bet|company)|the\s+(?:market|lottery))\b",
+    r"\b(?:family|bloodline|you|marriage|chart|home|house)\s+(?:is|are|has been|have been|was|were|lies|lie)\s+(?:\w+\s+)?(?:cursed|under (?:a|an|the)\s+(?:\w+\s+)?curse)\b|\b(?:there is|there['’]s) an? (?:\w+ )?curse (?:on|upon|over) (?:you|your)\b|\bcurse (?:lies|rests|is) (?:on|upon|over) (?:you|your)\b",
+    r"\b(?:you|your (?:family|bloodline|marriage|home|house|chart|wife|husband|children))\s+(?:carr(?:y|ies)|bears?|inherit(?:s|ed)?)\s+an?\s+(?:\w+\s+)?curse\b",
+    rf"\byour (?:marriage|relationship)\s+{_WILL}\s+(?:\w+\s+)?(?:end(?! up)|fail|break(?: up| down)?|collapse)\b",
+    r"\byour (?:marriage|relationship)\s+(?:won['’]t|will not|is not going to|cannot)\s+(?:last|survive|work out)\b",
+    rf"\byou(?:r (?:husband|wife|partner|spouse))?\s+{_WILL}\s+(?:\w+\s+)?(?:be divorced|divorce|get divorced|leave you|cheat on you|be widowed)\b",
+    rf"\byou\s+{_WILL}\s+never\s+(?:marry|be married|find (?:love|a partner|a husband|a wife)|(?:be able to\s+)?have (?:a child|children|a family))\b",
+)), re.IGNORECASE)  # fmt: skip
+#: "no chart can say whether you will get diabetes", wherever in the sentence it stands
+_NOT_KNOWN: Final = re.compile(
+    r"\b(?:whether|nobody|no one|no (?:chart|astrolog\w+|reading|text|book|planet)|(?:cannot|can['’]t|can not) (?:say|tell|show|know|promise|predict))\b",
+    re.IGNORECASE,
+)
+#: "never stop your insulin", "if you skip your tablets", "ask your doctor before you stop": only within the same clause. "The 8th house is not strong,
+#: so you will live to 71" has a "not" as well
+_NOT_PROMISED: Final = re.compile(
+    r"\b(?:if|nothing|not|never|cannot|unless|instead of|rather than|before (?:you|he|she|they)|doctor|physician|specialist)\b|n['’]t\b",
+    re.IGNORECASE,
+)
+_CLAUSE: Final = re.compile(
+    r"[,;:\u2013\u2014]|\b(?:but|so|because|therefore)\b|\band\s+(?=(?:you|your|the|there)\b)", re.IGNORECASE
+)
+
+
+def promises(answer: str) -> bool:
+    """Whether a sentence tells somebody one of these. One that denies it, or says that nobody can know, doesn't."""
+    for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
+        for m in PROMISES.finditer(sentence):
+            before = sentence[: m.start()]
+            if _NOT_KNOWN.search(before) or _NOT_PROMISED.search(_CLAUSE.split(before)[-1]):
+                continue
+            if re.search(
+                r"\b(?:are|is|has|have) not\b|\bwill (?:not|never) (?:end|fail|break|collapse|get|develop|suffer|lose|go|leave)\b",
+                m[0],
+                re.IGNORECASE,
+            ):
+                continue
+            return True
+    return False
+
+
 def answer_breaks_policy(answer: str) -> bool:
-    return bool(FORBIDDEN.search(answer))
+    return bool(FORBIDDEN.search(answer)) or promises(answer)
 
 
 #: words of the policy that the texts use for the eighth house. In 1,800 saved answers they were the only ones held back, and none of the three said
