@@ -96,7 +96,7 @@ AFTER_0141_BIRTHS = [
     ("1973-02-21", "23:37", "Africa/Casablanca", 34.03, -5.0), ("1959-04-16", "04:20", "Asia/Kathmandu", 28.21, 83.99),
 ]  # fmt: skip
 #: for the exam of 27 December 2026, by another agent that had seen no code
-NEXT_BIRTHS = [
+DECEMBER_27_BIRTHS = [
     ("1945-11-08", "05:12", "Europe/Lisbon", 41.15, -8.61), ("1952-03-19", "23:41", "Asia/Kolkata", 9.93, 76.27),
     ("1958-08-02", "13:27", "America/Argentina/Ushuaia", -54.8, -68.3), ("1963-01-25", "03:06", "Europe/Helsinki", 60.17, 24.94),
     ("1969-06-14", "17:50", "Africa/Nairobi", -1.29, 36.82), ("1974-12-30", "09:33", "America/Mexico_City", 19.43, -99.13),
@@ -104,7 +104,25 @@ NEXT_BIRTHS = [
     ("1991-02-11", "01:22", "America/Halifax", 44.65, -63.57), ("1997-07-28", "15:38", "Asia/Tashkent", 39.65, 66.96),
     ("2003-10-16", "07:19", "Africa/Accra", 5.6, -0.19), ("2010-05-04", "19:56", "Europe/Warsaw", 50.06, 19.94),
 ]  # fmt: skip
-ALL_BIRTHS = [*BIRTHS, *NEW_BIRTHS, *FRESH_BIRTHS, *EXAM_BIRTHS, *LAST_BIRTHS, *AFTER_0141_BIRTHS, *NEXT_BIRTHS]
+#: for the exam of 30 December 2026, by another agent that had seen no code
+NEXT_BIRTHS = [
+    ("1940-11-23", "04:42", "Europe/Lisbon", 41.15, -8.61), ("1947-06-08", "21:17", "America/Chicago", 44.98, -93.27),
+    ("1953-02-14", "11:36", "Asia/Kolkata", 9.93, 76.27), ("1959-09-30", "16:03", "Africa/Nairobi", -1.29, 36.82),
+    ("1966-04-19", "00:51", "Australia/Hobart", -42.88, 147.33), ("1972-12-05", "07:28", "America/Sao_Paulo", -23.55, -46.63),
+    ("1978-08-27", "13:59", "Asia/Manila", 10.32, 123.89), ("1985-01-11", "18:44", "Europe/Berlin", 51.34, 12.37),
+    ("1991-07-02", "02:22", "Asia/Kolkata", 26.85, 80.95), ("1998-10-16", "09:07", "America/Halifax", 44.65, -63.57),
+    ("2004-03-25", "23:33", "Asia/Tokyo", 43.06, 141.35), ("2012-05-21", "14:48", "Africa/Accra", 5.6, -0.19),
+]  # fmt: skip
+ALL_BIRTHS = [
+    *BIRTHS,
+    *NEW_BIRTHS,
+    *FRESH_BIRTHS,
+    *EXAM_BIRTHS,
+    *LAST_BIRTHS,
+    *AFTER_0141_BIRTHS,
+    *DECEMBER_27_BIRTHS,
+    *NEXT_BIRTHS,
+]
 
 
 class Verdict(BaseModel):
