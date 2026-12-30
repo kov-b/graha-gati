@@ -1,0 +1,77 @@
+// The beginner's level (ADR 0197): five pages, a map with a star for every page, and a sky at the birth that is true. Run "npm run build" first.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import vm from 'node:vm';
+
+const read = (file: string) => readFileSync(file, 'utf8');
+const kundali = read('src/ui/split/kundali.js');
+const sections = [...kundali.matchAll(/^ {4}\['(k[A-Z]\w*)', .*?, (\d), '\w+'\],$/gm)].map(
+  (m) => [m[1]!, Number(m[2])] as const,
+);
+const tabs = [...read('page/index.html').matchAll(/role="tab" data-tab="(\w+)"/g)].map((m) => m[1]!);
+
+describe('the map of all pages', () => {
+  const map = read('src/ui/star-map.ts');
+  const stars = [...map.matchAll(/\['((?:k:)?\w+)', (\d+), (\d+)(?:, '((?:k:)?\w+)')?\]/g)].map((m) => ({
+    id: m[1]!,
+    x: Number(m[2]),
+    y: Number(m[3]),
+    on: m[4],
+  }));
+  it('has one star for each page, and none for a page that is gone', () => {
+    expect(sections.length).toBeGreaterThan(25);
+    expect(stars.map((s) => s.id).sort()).toEqual([...tabs, ...sections.map(([id]) => `k:${id}`)].sort());
+  });
+  it('hangs each star on another one, or begins a sky with it', () => {
+    const ids = new Set(stars.map((s) => s.id));
+    for (const s of stars) if (s.on) expect(ids).toContain(s.on);
+    expect(stars.filter((s) => !s.on)).toHaveLength(6);
+  });
+  it('leaves room between them for their names', () => {
+    for (const a of stars)
+      for (const b of stars)
+        if (a.id < b.id) expect(Math.abs(a.x - b.x) >= 9 || Math.abs(a.y - b.y) >= 7, `${a.id} and ${b.id}`).toBe(true);
+  });
+});
+
+test('whoever begins has five pages in the menu, all of the first level', () => {
+  const first = [.../const K_FIRST = \[(.*?)\]/.exec(kundali)![1]!.matchAll(/'(\w+)'/g)].map((m) => m[1]!);
+  expect(first).toEqual(['kOverview', 'kChart', 'kDasha', 'kYear', 'kAsk']);
+  for (const id of first) expect(Object.fromEntries(sections)[id]).toBe(1);
+});
+
+test('the words of the first pages need no term of astrology', () => {
+  const studio = read('src/ui/split/chart-studio.js');
+  const cards = studio.slice(studio.indexOf('function firstCards'), studio.indexOf('function signature'));
+  const chart = kundali.slice(kundali.indexOf('const FIELDS'), kundali.indexOf('KB.kChart ='));
+  const shown = (cards + chart).replace(/\$\{[^}]*\}/g, ' ');
+  for (const term of ['Rasi', 'D1', 'D9', 'Lagna', 'pada', 'Moolatrikona', 'dasha', 'nakshatra', 'house'])
+    expect(shown.includes(`>${term}`) || shown.includes(` ${term} `), term).toBe(false);
+});
+
+describe('the sky at a birth', () => {
+  const intro = read('src/ui/split/kundali-intro.js');
+  const code = intro.slice(intro.indexOf('    const KEP = {'), intro.indexOf('    // ---------- stars and asterisms'));
+  const helio = new Function(`const RD = Math.PI / 180;\n${code}\nreturn helio;`)() as (
+    id: string,
+    jd: number,
+  ) => number[];
+  const sandbox = vm.createContext({ atob, Event: class {}, dispatchEvent: () => true });
+  sandbox.window = sandbox;
+  for (const name of ['ephemeris', 'eclipses', 'tz-history', 'engine'])
+    vm.runInContext(read(join('dist/js', `${name}.js`)), sandbox);
+  vm.runInContext('GG.init(window.GG_EPH)', sandbox);
+  const seen = (id: string, jd: number) =>
+    vm.runInContext(`GG.lon(GG.BY_ID.${id}, ${jd}) + GG.ayanamsa(${jd})`, sandbox) as number;
+  it('shows each planet where the engine has it, seen from the Earth, within a third of a degree from 1900 to 2049', () => {
+    let worst = 0;
+    for (let jd = 2415100; jd < 2469700; jd += 73.3)
+      for (const id of ['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn']) {
+        const [p, e] = [helio(id, jd), helio('Earth', jd)];
+        const at = (Math.atan2(p[1]! - e[1]!, p[0]! - e[0]!) * 180) / Math.PI + ((jd - 2451545) / 36525) * 1.396971; // from the equinox of 2000 to that day's
+        worst = Math.max(worst, Math.abs(((at - seen(id, jd) + 540 + 360) % 360) - 180));
+      }
+    expect(worst).toBeLessThan(1 / 3);
+    expect(worst).toBeGreaterThan(0);
+  });
+});

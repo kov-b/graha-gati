@@ -307,7 +307,7 @@ export function init() {
     document.addEventListener('pointerout', (e) => { const c = e.target.closest && e.target.closest('.ks-sig'); if (c && !c.contains(e.relatedTarget)) { c.style.removeProperty('--rx'); c.style.removeProperty('--ry'); } });
 
     const use = (nc, C, A_, X) => { if (!ctx || ctx.C !== C || ctx.nc !== nc) ctx = { nc, C, A_, X }; };
-    return { html, mount, close, use, dot, provide: (k, fn) => { PROVIDERS[k] = fn; }, timeline: (nc, C) => { if (!ctx || ctx.C !== C) ctx = { nc, C, A_: KA, X: KX }; return timeline(nc, C); } };
+    return { MEANS, html, mount, close, use, dot, provide: (k, fn) => { PROVIDERS[k] = fn; }, timeline: (nc, C) => { if (!ctx || ctx.C !== C) ctx = { nc, C, A_: KA, X: KX }; return timeline(nc, C); } };
   })();
 }
 

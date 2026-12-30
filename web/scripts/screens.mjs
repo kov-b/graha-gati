@@ -93,9 +93,12 @@ const part = (id) => ({
   go: async (page) => {
     await ready(page);
     await page.locator('#kAsk').waitFor();
-    await press(`[data-ksec="${id}"]`)(page);
+    // a beginner's menu has five pages; the way to the others is the map
+    const inMenu = `[data-ksec="${id}"]`;
+    if (await page.locator(inMenu).count()) await press(inMenu)(page);
+    else for (const at of ['#mapBtn', `[data-map-go="k:${id}"]`]) await press(at)(page);
     await page.locator('#kAsk').waitFor({ state: 'detached' });
-    await page.locator(`[data-ksec="${id}"][aria-current="true"]`).first().waitFor({ state: 'attached' });
+    await page.locator(`#${id}`).first().waitFor();
   },
 });
 const SCREENS = {
@@ -216,6 +219,16 @@ const SCREENS = {
     },
   },
   place: { at: '/', go: press('#locBtn') },
+  // all pages as a sky (ADR 0197)
+  map: {
+    at: '/?example=1',
+    go: async (page) => {
+      await ready(page);
+      await press('#mapBtn')(page);
+      await page.locator('.starmap[open] .sm-star').first().waitFor();
+      await page.waitForTimeout(900); // the stars fade in
+    },
+  },
   settings: { at: '/', go: press('#settingsBtn') },
   glossary: { at: '/', go: press('#glossBtn') },
   about: { at: '/about/' },
@@ -260,6 +273,7 @@ const themes = asked.theme ? asked.theme.split(',') : ['dark', 'light'];
 const names = asked.only ? asked.only.split(',') : Object.keys(SCREENS);
 const visit = async (context, theme, { at, kept = {}, go, moves }) => {
   const page = await context.newPage();
+  page.setDefaultTimeout(12_000); // a page that isn't there after that is a finding, and no reason to wait
   if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${HERE}/robots.txt`);
   const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
