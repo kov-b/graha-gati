@@ -575,8 +575,9 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
               <p class="lp-word">Graha Gati</p>
               <p class="lp-tag">The motion of the planets, seen from where you stand</p>
               <p class="lp-what">Claude explains a birth chart. Code checks where it puts the planets.</p>
+              <div class="lp-first"><button type="button" class="lp-cta" data-lp="skip">Ask about a chart</button><a href="/check/">How to check it</a></div>
             </div>
-            <button type="button" class="lp-cue" data-go="1.4"><span>Scroll to begin</span><i aria-hidden="true"></i></button>
+            <button type="button" class="lp-cue" data-go="1.4"><span>Or scroll, and watch the planets become a chart</span><i aria-hidden="true"></i></button>
           </section>
           <div class="lp-track" aria-hidden="true"></div>
           <section class="lp-choose lp-ask" aria-labelledby="lp-choose-h">
@@ -629,11 +630,11 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     // (index.html), so they stand in one place only, and so does the press: it goes to the first view's button (first.js)
     function askClaude(box) {
       const view = document.getElementById('firstView'); if (!view) return;
-      const part = (c) => view.querySelector(c).cloneNode(true), ask = part('.fv-ask'), own = part('.fv-own'), note = part('.fv-note');
-      const again = own.querySelector('[href="/?sky=1"]'); if (again) { again.previousSibling.textContent = ''; again.remove(); } // here it was seen already
+      const part = (c) => view.querySelector(c).cloneNode(true), choice = part('.fv-doors'), ask = choice.querySelector('.fv-ask'), own = part('.fv-own'), note = part('.fv-note');
+      own.querySelector('span')?.remove(); // here the planets were seen already
       const answer = document.createElement('div'); answer.className = 'lp-answer';
       answer.innerHTML = `${answerHTML(madeUp())}<p>So began Claude’s answer on 26 December 2026. A tick means that the astronomy engine agrees. In the whole answer the check could read 5 of 6 such places, and all 5 were right.</p>`;
-      box.replaceChildren(ask, answer, own, note);
+      box.replaceChildren(choice, answer, own, note);
       el.querySelector('.lp-made').innerHTML = view.querySelector('.fv-made').innerHTML;
       ask.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); view.querySelector('.fv-ask').click(); });
       const chart = madeUp(), wheel = el.querySelector('.lp-wheel');

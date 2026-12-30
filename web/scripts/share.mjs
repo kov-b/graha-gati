@@ -19,7 +19,7 @@ await page.waitForTimeout(3000); // until the wheel is drawn
 await page.evaluate(() => {
   const wheel = document.querySelector('.wheel').cloneNode(true);
   const words = document.querySelector('.fv').cloneNode(true);
-  words.querySelectorAll('.fv-own, .fv-note').forEach((part) => part.remove());
+  words.querySelectorAll('.fv-own, .fv-note, .fv-card, .fv-mine').forEach((part) => part.remove());
   words.querySelector('.fv-lead').textContent =
     'Claude explains it in plain words. Code checks what it says about the planets.';
   const name = document.createElement('p');
@@ -38,7 +38,6 @@ await page.evaluate(() => {
     .share h1 { font-size: 78px !important; line-height: 1.02 !important; }
     .share .fv-lead { font-size: 25px !important; line-height: 1.45 !important; max-width: 500px !important; }
     .share .fv-q { font-size: 19px !important; }
-    .share .fv-go { font-size: 18px !important; }
     .share-name { font: 500 19px/1 var(--f-ui); letter-spacing: .3em; color: #f3d08a; margin: 0 0 26px; }
     .share .wheel { position: absolute !important; right: 22px !important; left: auto !important; top: 50px !important; width: 530px !important; height: 530px !important; opacity: 1 !important; transform: none !important; }`;
   document.head.append(style);

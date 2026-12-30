@@ -37,7 +37,7 @@ const front = await page.goto(`${SITE}/`);
 await page.locator('.top-actions .demo-link').waitFor({ timeout: 30000 });
 check((await page.title()).includes('Graha Gati'), 'the first page is there');
 check(front.headers()['x-robots-tag'] === 'noindex', 'it is not for search engines');
-await page.getByRole('button', { name: 'Skip to the question' }).click({ timeout: 30000 });
+await page.getByRole('button', { name: 'Ask about a chart' }).click({ timeout: 30000 });
 await page.locator('.lp.lp-end').waitFor({ timeout: 30000 });
 const first = page.locator('#launch .fv-ask');
 check(

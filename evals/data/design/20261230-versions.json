@@ -1,0 +1,1618 @@
+{
+ "about": "Pictures of each page in eight versions, on a laptop and a phone, rated 1 to 10 for clear, easy and beautiful by fresh Claude sessions. The versions were shuffled and numbered, and the sessions didn't know which one was in use. Not people.",
+ "versions": {
+  "now": "as it was",
+  "B": "one bar, small title",
+  "C": "larger letters and buttons",
+  "D": "white, one accent",
+  "E": "narrow column",
+  "F": "dark",
+  "G": "parts of a chart as a row on top",
+  "H": "B, C, D and E mixed",
+  "P0": "as it was",
+  "P1": "shorter",
+  "P2": "answer beside it",
+  "P3": "three steps",
+  "P4": "centred",
+  "P5": "two doors",
+  "P6": "link for reviewers",
+  "P7": "P1, P2 and P6 mixed"
+ },
+ "pages": {
+  "first view": [
+   {
+    "judge": "front1",
+    "best": "P5",
+    "why": "Two big, plainly labelled choices (see an example, or use your own birth details) tell a newcomer at once what to do and what will happen, where the other versions show a prefilled question that looks like an input field and hide the personal route in a small link; the chart wheel keeps its character.",
+    "scores": {
+     "P0": [
+      5,
+      4,
+      6
+     ],
+     "P1": [
+      7,
+      7,
+      8
+     ],
+     "P2": [
+      8,
+      7,
+      7
+     ],
+     "P3": [
+      7,
+      6,
+      7
+     ],
+     "P4": [
+      7,
+      6,
+      5
+     ],
+     "P5": [
+      9,
+      9,
+      8
+     ],
+     "P6": [
+      6,
+      6,
+      7
+     ],
+     "P7": [
+      7,
+      6,
+      6
+     ]
+    }
+   },
+   {
+    "judge": "front2",
+    "best": "P2",
+    "why": "It has one clear gold action and, right beside it (or just below on the phone), a real sample answer with ticks, so a newcomer sees within seconds what they will get and why to trust it, without a second headline about the sky competing for attention.",
+    "scores": {
+     "P0": [
+      5,
+      4,
+      6
+     ],
+     "P1": [
+      7,
+      7,
+      8
+     ],
+     "P2": [
+      9,
+      8,
+      7
+     ],
+     "P3": [
+      7,
+      6,
+      7
+     ],
+     "P4": [
+      7,
+      7,
+      5
+     ],
+     "P5": [
+      8,
+      8,
+      8
+     ],
+     "P6": [
+      6,
+      6,
+      7
+     ],
+     "P7": [
+      8,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "almanac": [
+   {
+    "judge": "g1",
+    "best": "G",
+    "why": "The left-aligned title shares one edge with the tabs and cards, the current section is marked, and the header is complete, so the eye runs straight down to today's content.",
+    "scores": {
+     "B": [
+      6,
+      3,
+      6
+     ],
+     "C": [
+      6,
+      3,
+      5
+     ],
+     "D": [
+      6,
+      6,
+      6
+     ],
+     "E": [
+      3,
+      2,
+      3
+     ],
+     "F": [
+      6,
+      6,
+      8
+     ],
+     "G": [
+      7,
+      7,
+      7
+     ],
+     "H": [
+      7,
+      3,
+      7
+     ],
+     "now": [
+      6,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "month": [
+   {
+    "judge": "g1",
+    "best": "G",
+    "why": "Title, month switcher and calendar share one left edge, the header is complete, and the day cells have room for their names next to a clear day panel.",
+    "scores": {
+     "B": [
+      7,
+      3,
+      7
+     ],
+     "C": [
+      6,
+      3,
+      5
+     ],
+     "D": [
+      6,
+      6,
+      6
+     ],
+     "E": [
+      3,
+      2,
+      3
+     ],
+     "F": [
+      6,
+      6,
+      8
+     ],
+     "G": [
+      7,
+      6,
+      7
+     ],
+     "H": [
+      7,
+      3,
+      6
+     ],
+     "now": [
+      6,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "events": [
+   {
+    "judge": "g1",
+    "best": "F",
+    "why": "The next event is the obvious first thing, with its date and 'in 4 days', and the night colours make the meteor picture, gold accents and week strip feel like one piece.",
+    "scores": {
+     "B": [
+      8,
+      3,
+      8
+     ],
+     "C": [
+      7,
+      3,
+      6
+     ],
+     "D": [
+      8,
+      7,
+      7
+     ],
+     "E": [
+      3,
+      3,
+      3
+     ],
+     "F": [
+      8,
+      7,
+      9
+     ],
+     "G": [
+      8,
+      7,
+      8
+     ],
+     "H": [
+      8,
+      3,
+      7
+     ],
+     "now": [
+      8,
+      7,
+      8
+     ]
+    }
+   }
+  ],
+  "find": [
+   {
+    "judge": "g1",
+    "best": "G",
+    "why": "Title, form and results follow one left edge, the dark Search button is the one clear action, and results are already visible below it.",
+    "scores": {
+     "B": [
+      8,
+      3,
+      7
+     ],
+     "C": [
+      7,
+      3,
+      6
+     ],
+     "D": [
+      7,
+      6,
+      6
+     ],
+     "E": [
+      3,
+      3,
+      3
+     ],
+     "F": [
+      8,
+      6,
+      8
+     ],
+     "G": [
+      8,
+      7,
+      7
+     ],
+     "H": [
+      8,
+      3,
+      6
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "birth": [
+   {
+    "judge": "g1",
+    "best": "E",
+    "why": "The card is only as wide as the form and sits centred under its title, so there is one question, four fields and one button with no empty half beside them.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      7
+     ],
+     "C": [
+      8,
+      3,
+      6
+     ],
+     "D": [
+      8,
+      7,
+      5
+     ],
+     "E": [
+      9,
+      8,
+      9
+     ],
+     "F": [
+      8,
+      7,
+      7
+     ],
+     "G": [
+      8,
+      7,
+      6
+     ],
+     "H": [
+      2,
+      1,
+      3
+     ],
+     "now": [
+      8,
+      7,
+      6
+     ]
+    }
+   }
+  ],
+  "settings": [
+   {
+    "judge": "g1",
+    "best": "F",
+    "why": "The settings window has the same layout and text in all eight, so only colour decides: the dark one blends calmly with the night sky behind it and its gold selected options stand out.",
+    "scores": {
+     "B": [
+      7,
+      6,
+      7
+     ],
+     "C": [
+      7,
+      6,
+      6
+     ],
+     "D": [
+      7,
+      6,
+      7
+     ],
+     "E": [
+      7,
+      6,
+      7
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      7,
+      6,
+      7
+     ],
+     "H": [
+      7,
+      6,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "glossary": [
+   {
+    "judge": "g1",
+    "best": "G",
+    "why": "This is nearly a tie, because the glossary window is the same in all the light versions; dark text on a light panel suits long small definitions best, and the page behind it is intact.",
+    "scores": {
+     "B": [
+      8,
+      6,
+      7
+     ],
+     "C": [
+      8,
+      6,
+      6
+     ],
+     "D": [
+      8,
+      6,
+      7
+     ],
+     "E": [
+      8,
+      6,
+      7
+     ],
+     "F": [
+      8,
+      5,
+      7
+     ],
+     "G": [
+      8,
+      6,
+      7
+     ],
+     "H": [
+      8,
+      6,
+      7
+     ],
+     "now": [
+      8,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "ask": [
+   {
+    "judge": "g2",
+    "best": "B",
+    "why": "One slim header instead of two brings the question field up, the dark Ask button is the one clear first action, and the current place in the side menu is visible at once.",
+    "scores": {
+     "B": [
+      8,
+      8,
+      8
+     ],
+     "C": [
+      7,
+      8,
+      5
+     ],
+     "D": [
+      2,
+      2,
+      3
+     ],
+     "E": [
+      7,
+      6,
+      6
+     ],
+     "F": [
+      8,
+      7,
+      8
+     ],
+     "G": [
+      7,
+      7,
+      7
+     ],
+     "H": [
+      5,
+      5,
+      5
+     ],
+     "now": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "answer": [
+   {
+    "judge": "g2",
+    "best": "now",
+    "why": "Question, large answer, check mark and next question follow each other in a clear order, and the header still says whose chart this is while the menu shows where I am.",
+    "scores": {
+     "B": [
+      7,
+      8,
+      8
+     ],
+     "C": [
+      6,
+      6,
+      5
+     ],
+     "D": [
+      7,
+      7,
+      6
+     ],
+     "E": [
+      7,
+      6,
+      6
+     ],
+     "F": [
+      8,
+      7,
+      8
+     ],
+     "G": [
+      7,
+      7,
+      6
+     ],
+     "H": [
+      6,
+      7,
+      6
+     ],
+     "now": [
+      8,
+      8,
+      8
+     ]
+    }
+   }
+  ],
+  "kOverview": [
+   {
+    "judge": "g2",
+    "best": "G",
+    "why": "On the laptop it shows the substance at once, with four roomy cards for rising sign, Moon sign, birth star and running period, followed by chart and planets; its phone picture is blank, however.",
+    "scores": {
+     "B": [
+      4,
+      3,
+      6
+     ],
+     "C": [
+      4,
+      3,
+      5
+     ],
+     "D": [
+      1,
+      1,
+      1
+     ],
+     "E": [
+      3,
+      3,
+      2
+     ],
+     "F": [
+      3,
+      2,
+      3
+     ],
+     "G": [
+      6,
+      5,
+      6
+     ],
+     "H": [
+      1,
+      1,
+      1
+     ],
+     "now": [
+      6,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "kChart": [
+   {
+    "judge": "g2",
+    "best": "B",
+    "why": "The whole chart, the day of birth, the running period and both fold-outs fit on the first laptop screen, in a calm frame with a single header line.",
+    "scores": {
+     "B": [
+      8,
+      8,
+      8
+     ],
+     "C": [
+      6,
+      4,
+      5
+     ],
+     "D": [
+      7,
+      7,
+      6
+     ],
+     "E": [
+      6,
+      5,
+      5
+     ],
+     "F": [
+      7,
+      7,
+      8
+     ],
+     "G": [
+      6,
+      6,
+      6
+     ],
+     "H": [
+      8,
+      8,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kPlanets": [
+   {
+    "judge": "g2",
+    "best": "H",
+    "why": "Three wide columns keep star and house on one line each, so the cards are quick to compare, and the white cards let the coloured labels carry the meaning.",
+    "scores": {
+     "B": [
+      7,
+      6,
+      7
+     ],
+     "C": [
+      7,
+      8,
+      6
+     ],
+     "D": [
+      7,
+      6,
+      5
+     ],
+     "E": [
+      6,
+      6,
+      6
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      8,
+      7,
+      7
+     ],
+     "H": [
+      8,
+      8,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kDasha": [
+   {
+    "judge": "g2",
+    "best": "G",
+    "why": "The life timeline is the largest here, with readable bands and ages that are easy to hit, so 'you are here, Jupiter then Mercury' is understood in seconds.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      5,
+      4,
+      4
+     ],
+     "D": [
+      7,
+      6,
+      6
+     ],
+     "E": [
+      6,
+      5,
+      6
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      8,
+      8,
+      7
+     ],
+     "H": [
+      7,
+      7,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kCompare": [
+   {
+    "judge": "g2",
+    "best": "B",
+    "why": "A slim header, a compact form and one dark button directly below it make the task and its order clear, and on the phone the button is visible without scrolling.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      6,
+      7,
+      5
+     ],
+     "D": [
+      7,
+      6,
+      5
+     ],
+     "E": [
+      7,
+      7,
+      6
+     ],
+     "F": [
+      8,
+      7,
+      8
+     ],
+     "G": [
+      7,
+      7,
+      7
+     ],
+     "H": [
+      7,
+      7,
+      7
+     ],
+     "now": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "kYear": [
+   {
+    "judge": "g3",
+    "best": "B",
+    "why": "The single slim header brings the year grid up so almost all twelve months show at once, and the gold frame marks the current month immediately.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      6,
+      7,
+      5
+     ],
+     "D": [
+      6,
+      6,
+      5
+     ],
+     "E": [
+      6,
+      5,
+      5
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      7,
+      6,
+      7
+     ],
+     "H": [
+      7,
+      7,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kGochara": [
+   {
+    "judge": "g3",
+    "best": "B",
+    "why": "One slim header leaves room for all nine planet cards plus the fold-out readings, and the green and red edges give the verdicts at a glance.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      6,
+      6,
+      4
+     ],
+     "D": [
+      6,
+      6,
+      5
+     ],
+     "E": [
+      7,
+      6,
+      6
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      6,
+      4,
+      5
+     ],
+     "H": [
+      7,
+      7,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kRemedies": [
+   {
+    "judge": "g3",
+    "best": "H",
+    "why": "The whole table and its safety note fit on the first laptop screen, with slightly larger intro text, well-spaced menu rows and a closing note of comfortable line length.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      6,
+      6,
+      4
+     ],
+     "D": [
+      7,
+      6,
+      6
+     ],
+     "E": [
+      6,
+      5,
+      5
+     ],
+     "F": [
+      7,
+      6,
+      7
+     ],
+     "G": [
+      7,
+      7,
+      6
+     ],
+     "H": [
+      8,
+      8,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      7
+     ]
+    }
+   }
+  ],
+  "kMatch": [
+   {
+    "judge": "g3",
+    "best": "H",
+    "why": "One heading, one sentence and one solid, larger button sit right at the top under a slim header, so the first step is unmistakable.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      7
+     ],
+     "C": [
+      7,
+      7,
+      5
+     ],
+     "D": [
+      6,
+      6,
+      4
+     ],
+     "E": [
+      6,
+      6,
+      5
+     ],
+     "F": [
+      7,
+      6,
+      8
+     ],
+     "G": [
+      8,
+      7,
+      7
+     ],
+     "H": [
+      8,
+      8,
+      7
+     ],
+     "now": [
+      7,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "kFamily": [
+   {
+    "judge": "g3",
+    "best": "H",
+    "why": "The wider person card keeps the period and all its buttons on single lines, targets are bigger, and the slim header lets the planet shapes show with their names.",
+    "scores": {
+     "B": [
+      7,
+      6,
+      7
+     ],
+     "C": [
+      5,
+      6,
+      4
+     ],
+     "D": [
+      6,
+      6,
+      5
+     ],
+     "E": [
+      6,
+      5,
+      5
+     ],
+     "F": [
+      6,
+      6,
+      7
+     ],
+     "G": [
+      6,
+      5,
+      5
+     ],
+     "H": [
+      7,
+      8,
+      7
+     ],
+     "now": [
+      6,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "kLedger": [
+   {
+    "judge": "g3",
+    "best": "B",
+    "why": "The form starts high on the page, reads in one row from When to What happened, and ends in one solid button with nothing competing.",
+    "scores": {
+     "B": [
+      8,
+      7,
+      8
+     ],
+     "C": [
+      7,
+      7,
+      5
+     ],
+     "D": [
+      7,
+      7,
+      5
+     ],
+     "E": [
+      6,
+      5,
+      5
+     ],
+     "F": [
+      8,
+      6,
+      8
+     ],
+     "G": [
+      7,
+      5,
+      6
+     ],
+     "H": [
+      8,
+      7,
+      7
+     ],
+     "now": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "kYogas": [
+   {
+    "judge": "g3",
+    "best": "B",
+    "why": "The slim header lifts the results into view, and the gold-edged cards separate what is formed in this chart from the long introduction.",
+    "scores": {
+     "B": [
+      6,
+      6,
+      8
+     ],
+     "C": [
+      5,
+      5,
+      4
+     ],
+     "D": [
+      5,
+      6,
+      5
+     ],
+     "E": [
+      5,
+      5,
+      5
+     ],
+     "F": [
+      5,
+      5,
+      7
+     ],
+     "G": [
+      4,
+      4,
+      5
+     ],
+     "H": [
+      6,
+      7,
+      6
+     ],
+     "now": [
+      5,
+      6,
+      7
+     ]
+    }
+   }
+  ]
+ },
+ "measured_before": {
+  "about-phone": {
+   "choicesFirst": 4,
+   "wordsFirst": 171,
+   "fontSizes": 6,
+   "pages": 14.4
+  },
+  "about-wide": {
+   "choicesFirst": 5,
+   "wordsFirst": 246,
+   "fontSizes": 6,
+   "pages": 8.4
+  },
+  "almanac-phone": {
+   "choicesFirst": 25,
+   "wordsFirst": 128,
+   "fontSizes": 11,
+   "pages": 8.3
+  },
+  "almanac-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 156,
+   "fontSizes": 11,
+   "pages": 4
+  },
+  "answer-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 190,
+   "fontSizes": 10,
+   "pages": 2.4
+  },
+  "answer-wide": {
+   "choicesFirst": 42,
+   "wordsFirst": 307,
+   "fontSizes": 11,
+   "pages": 1.7
+  },
+  "ask-phone": {
+   "choicesFirst": 29,
+   "wordsFirst": 177,
+   "fontSizes": 8,
+   "pages": 2.2
+  },
+  "ask-wide": {
+   "choicesFirst": 40,
+   "wordsFirst": 289,
+   "fontSizes": 9,
+   "pages": 1.5
+  },
+  "asked-phone": {
+   "choicesFirst": 37,
+   "wordsFirst": 348,
+   "fontSizes": 15,
+   "pages": 2.9
+  },
+  "asked-wide": {
+   "choicesFirst": 43,
+   "wordsFirst": 420,
+   "fontSizes": 19,
+   "pages": 2.8
+  },
+  "birth-phone": {
+   "choicesFirst": 19,
+   "wordsFirst": 94,
+   "fontSizes": 7,
+   "pages": 1.4
+  },
+  "birth-wide": {
+   "choicesFirst": 19,
+   "wordsFirst": 112,
+   "fontSizes": 8,
+   "pages": 1.2
+  },
+  "credits-phone": {
+   "choicesFirst": 5,
+   "wordsFirst": 120,
+   "fontSizes": 5,
+   "pages": 4.1
+  },
+  "credits-wide": {
+   "choicesFirst": 10,
+   "wordsFirst": 219,
+   "fontSizes": 5,
+   "pages": 2.4
+  },
+  "details-phone": {
+   "choicesFirst": 14,
+   "wordsFirst": 210,
+   "fontSizes": 10,
+   "pages": 3.7
+  },
+  "details-wide": {
+   "choicesFirst": 30,
+   "wordsFirst": 357,
+   "fontSizes": 11,
+   "pages": 2.6
+  },
+  "doors-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 191,
+   "fontSizes": 15,
+   "pages": 2.9
+  },
+  "doors-wide": {
+   "choicesFirst": 31,
+   "wordsFirst": 276,
+   "fontSizes": 19,
+   "pages": 2.8
+  },
+  "events-phone": {
+   "choicesFirst": 18,
+   "wordsFirst": 132,
+   "fontSizes": 13,
+   "pages": 9.8
+  },
+  "events-wide": {
+   "choicesFirst": 26,
+   "wordsFirst": 182,
+   "fontSizes": 12,
+   "pages": 7.4
+  },
+  "find-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 90,
+   "fontSizes": 8,
+   "pages": 5.1
+  },
+  "find-wide": {
+   "choicesFirst": 37,
+   "wordsFirst": 207,
+   "fontSizes": 9,
+   "pages": 3.1
+  },
+  "first-phone": {
+   "choicesFirst": 25,
+   "wordsFirst": 170,
+   "fontSizes": 11,
+   "pages": 2.9
+  },
+  "first-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 200,
+   "fontSizes": 13,
+   "pages": 2.8
+  },
+  "glossary-phone": {
+   "choicesFirst": 2,
+   "wordsFirst": 226,
+   "fontSizes": 4,
+   "pages": 2.9
+  },
+  "glossary-wide": {
+   "choicesFirst": 2,
+   "wordsFirst": 358,
+   "fontSizes": 4,
+   "pages": 2.8
+  },
+  "kAV-phone": {
+   "choicesFirst": 22,
+   "wordsFirst": 397,
+   "fontSizes": 8,
+   "pages": 5.1
+  },
+  "kAV-wide": {
+   "choicesFirst": 33,
+   "wordsFirst": 466,
+   "fontSizes": 9,
+   "pages": 3.8
+  },
+  "kChart-phone": {
+   "choicesFirst": 16,
+   "wordsFirst": 164,
+   "fontSizes": 10,
+   "pages": 2.4
+  },
+  "kChart-wide": {
+   "choicesFirst": 28,
+   "wordsFirst": 312,
+   "fontSizes": 11,
+   "pages": 1.4
+  },
+  "kCompare-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 122,
+   "fontSizes": 7,
+   "pages": 1.7
+  },
+  "kCompare-wide": {
+   "choicesFirst": 37,
+   "wordsFirst": 183,
+   "fontSizes": 8,
+   "pages": 1.4
+  },
+  "kDasha-phone": {
+   "choicesFirst": 21,
+   "wordsFirst": 223,
+   "fontSizes": 7,
+   "pages": 2.4
+  },
+  "kDasha-wide": {
+   "choicesFirst": 34,
+   "wordsFirst": 417,
+   "fontSizes": 9,
+   "pages": 1.4
+  },
+  "kDosha-phone": {
+   "choicesFirst": 20,
+   "wordsFirst": 204,
+   "fontSizes": 8,
+   "pages": 3.4
+  },
+  "kDosha-wide": {
+   "choicesFirst": 37,
+   "wordsFirst": 337,
+   "fontSizes": 9,
+   "pages": 2
+  },
+  "kFamily-phone": {
+   "choicesFirst": 21,
+   "wordsFirst": 165,
+   "fontSizes": 9,
+   "pages": 2.2
+  },
+  "kFamily-wide": {
+   "choicesFirst": 31,
+   "wordsFirst": 242,
+   "fontSizes": 10,
+   "pages": 1.4
+  },
+  "kGochara-phone": {
+   "choicesFirst": 25,
+   "wordsFirst": 118,
+   "fontSizes": 7,
+   "pages": 3
+  },
+  "kGochara-wide": {
+   "choicesFirst": 36,
+   "wordsFirst": 271,
+   "fontSizes": 8,
+   "pages": 1.5
+  },
+  "kJaimini-phone": {
+   "choicesFirst": 17,
+   "wordsFirst": 190,
+   "fontSizes": 8,
+   "pages": 3.8
+  },
+  "kJaimini-wide": {
+   "choicesFirst": 28,
+   "wordsFirst": 329,
+   "fontSizes": 9,
+   "pages": 2.2
+  },
+  "kLedger-phone": {
+   "choicesFirst": 20,
+   "wordsFirst": 167,
+   "fontSizes": 8,
+   "pages": 1.6
+  },
+  "kLedger-wide": {
+   "choicesFirst": 29,
+   "wordsFirst": 199,
+   "fontSizes": 9,
+   "pages": 1.4
+  },
+  "kMatch-phone": {
+   "choicesFirst": 36,
+   "wordsFirst": 155,
+   "fontSizes": 7,
+   "pages": 1
+  },
+  "kMatch-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 106,
+   "fontSizes": 8,
+   "pages": 1.4
+  },
+  "kOverview-phone": {
+   "choicesFirst": 35,
+   "wordsFirst": 180,
+   "fontSizes": 11,
+   "pages": 13
+  },
+  "kOverview-wide": {
+   "choicesFirst": 38,
+   "wordsFirst": 281,
+   "fontSizes": 13,
+   "pages": 14.6
+  },
+  "kPlanets-phone": {
+   "choicesFirst": 19,
+   "wordsFirst": 122,
+   "fontSizes": 7,
+   "pages": 3.4
+  },
+  "kPlanets-wide": {
+   "choicesFirst": 34,
+   "wordsFirst": 288,
+   "fontSizes": 8,
+   "pages": 1.5
+  },
+  "kRemedies-phone": {
+   "choicesFirst": 16,
+   "wordsFirst": 199,
+   "fontSizes": 8,
+   "pages": 2.4
+  },
+  "kRemedies-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 405,
+   "fontSizes": 9,
+   "pages": 1.4
+  },
+  "kYear-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 182,
+   "fontSizes": 9,
+   "pages": 3.1
+  },
+  "kYear-wide": {
+   "choicesFirst": 46,
+   "wordsFirst": 315,
+   "fontSizes": 10,
+   "pages": 1.7
+  },
+  "kYogas-phone": {
+   "choicesFirst": 18,
+   "wordsFirst": 218,
+   "fontSizes": 7,
+   "pages": 3.5
+  },
+  "kYogas-wide": {
+   "choicesFirst": 32,
+   "wordsFirst": 412,
+   "fontSizes": 8,
+   "pages": 2
+  },
+  "mine-phone": {
+   "choicesFirst": 23,
+   "wordsFirst": 105,
+   "fontSizes": 8,
+   "pages": 1.7
+  },
+  "mine-wide": {
+   "choicesFirst": 24,
+   "wordsFirst": 120,
+   "fontSizes": 9,
+   "pages": 1.3
+  },
+  "missing-phone": {
+   "choicesFirst": 2,
+   "wordsFirst": 20,
+   "fontSizes": 3,
+   "pages": 1
+  },
+  "missing-wide": {
+   "choicesFirst": 2,
+   "wordsFirst": 20,
+   "fontSizes": 3,
+   "pages": 1
+  },
+  "month-phone": {
+   "choicesFirst": 53,
+   "wordsFirst": 122,
+   "fontSizes": 9,
+   "pages": 2.3
+  },
+  "month-wide": {
+   "choicesFirst": 43,
+   "wordsFirst": 221,
+   "fontSizes": 9,
+   "pages": 2
+  },
+  "place-phone": {
+   "choicesFirst": 9,
+   "wordsFirst": 47,
+   "fontSizes": 4,
+   "pages": 2.9
+  },
+  "place-wide": {
+   "choicesFirst": 9,
+   "wordsFirst": 47,
+   "fontSizes": 4,
+   "pages": 2.8
+  },
+  "points-phone": {
+   "choicesFirst": 37,
+   "wordsFirst": 184,
+   "fontSizes": 9,
+   "pages": 4.3
+  },
+  "points-wide": {
+   "choicesFirst": 31,
+   "wordsFirst": 283,
+   "fontSizes": 10,
+   "pages": 3.3
+  },
+  "privacy-phone": {
+   "choicesFirst": 1,
+   "wordsFirst": 147,
+   "fontSizes": 4,
+   "pages": 4.8
+  },
+  "privacy-wide": {
+   "choicesFirst": 2,
+   "wordsFirst": 237,
+   "fontSizes": 4,
+   "pages": 2.9
+  },
+  "settings-phone": {
+   "choicesFirst": 14,
+   "wordsFirst": 118,
+   "fontSizes": 4,
+   "pages": 2.9
+  },
+  "settings-wide": {
+   "choicesFirst": 24,
+   "wordsFirst": 203,
+   "fontSizes": 4,
+   "pages": 2.8
+  },
+  "sky-phone": {
+   "choicesFirst": 27,
+   "wordsFirst": 203,
+   "fontSizes": 16,
+   "pages": 2.9
+  },
+  "sky-wide": {
+   "choicesFirst": 27,
+   "wordsFirst": 233,
+   "fontSizes": 21,
+   "pages": 2.8
+  },
+  "terms-phone": {
+   "choicesFirst": 1,
+   "wordsFirst": 146,
+   "fontSizes": 4,
+   "pages": 4.3
+  },
+  "terms-wide": {
+   "choicesFirst": 1,
+   "wordsFirst": 210,
+   "fontSizes": 4,
+   "pages": 2.6
+  },
+  "time-phone": {
+   "choicesFirst": 25,
+   "wordsFirst": 176,
+   "fontSizes": 11,
+   "pages": 5.1
+  },
+  "time-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 207,
+   "fontSizes": 16,
+   "pages": 4.4
+  },
+  "today-phone": {
+   "choicesFirst": 25,
+   "wordsFirst": 176,
+   "fontSizes": 11,
+   "pages": 4.8
+  },
+  "today-wide": {
+   "choicesFirst": 25,
+   "wordsFirst": 207,
+   "fontSizes": 16,
+   "pages": 4.2
+  }
+ }
+}
