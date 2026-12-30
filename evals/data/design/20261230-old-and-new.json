@@ -1,0 +1,216 @@
+{
+ "about": "The page as it was against the new one, on a laptop and a phone, rated 1 to 10 for clear, easy and beautiful by fresh Claude sessions that didn't know which was which. Not people.",
+ "pages": {
+  "sky": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "It puts one filled gold button right under the sentence that says what this is, while version 1 offers only 'Scroll to begin' and a faint skip link in the corner.",
+    "scores": {
+     "old": [
+      4,
+      5,
+      8
+     ],
+     "new": [
+      8,
+      8,
+      8
+     ]
+    }
+   }
+  ],
+  "first": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "Two large labelled choices and a visible sample answer with check marks show at once what you get, and the one-row header takes less room.",
+    "scores": {
+     "old": [
+      6,
+      5,
+      6
+     ],
+     "new": [
+      8,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "almanac": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "The one-row header and left-aligned title bring the Moon card into the first laptop view and put the time next to 'Change the time'.",
+    "scores": {
+     "new": [
+      7,
+      7,
+      7
+     ],
+     "old": [
+      6,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "month": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "The compact header and title show almost a full extra week of the calendar on the laptop, and the calendar is what people come for.",
+    "scores": {
+     "new": [
+      7,
+      7,
+      7
+     ],
+     "old": [
+      6,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "birth": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "The card fits the form instead of leaving half of it empty, and the larger 'Show my chart' button is an unmistakable next step.",
+    "scores": {
+     "old": [
+      7,
+      6,
+      5
+     ],
+     "new": [
+      9,
+      8,
+      8
+     ]
+    }
+   }
+  ],
+  "answer": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "On the laptop it keeps the name and worded menu in view instead of two unexplained icons, and the side menu has roomier targets; the phone views are practically the same.",
+    "scores": {
+     "old": [
+      6,
+      6,
+      6
+     ],
+     "new": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "kPlanets": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "All ten cards stand in two even rows in one laptop view, with the full tables visible below, while version 2 leaves a ragged third row at the fold.",
+    "scores": {
+     "new": [
+      7,
+      6,
+      7
+     ],
+     "old": [
+      6,
+      6,
+      6
+     ]
+    }
+   }
+  ],
+  "kChart": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "The whole chart, the birth facts and the next sections fit in one laptop view, and the phone keeps its bottom menu with 'Chart' marked.",
+    "scores": {
+     "old": [
+      3,
+      3,
+      3
+     ],
+     "new": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "kYear": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "The one-row header lets the last months of the year show their content on the laptop, and the period buttons are taller and easier to hit.",
+    "scores": {
+     "old": [
+      6,
+      6,
+      6
+     ],
+     "new": [
+      7,
+      7,
+      7
+     ]
+    }
+   }
+  ],
+  "kLedger": [
+   {
+    "judge": "g",
+    "best": "new",
+    "why": "Taller fields, a bigger button and a roomier side menu make the same form easier to use, under a calmer one-row header.",
+    "scores": {
+     "new": [
+      7,
+      7,
+      7
+     ],
+     "old": [
+      6,
+      6,
+      6
+     ]
+    }
+   }
+  ]
+ },
+ "new_was_best": 10,
+ "judgements": 10,
+ "average_of_30": {
+  "old": 16.9,
+  "new": 21.7
+ },
+ "a_visitor_from_a_resume": {
+  "about": "Two more fresh sessions saw only the first three screens, one the old ones and one the new ones.",
+  "old": {
+   "how_could_i_check_that_it_works": "The About page has a 'How to check it' button, though its content is not in the pictures. It also says each answer carries a line such as 'Positions checked: 6 of 8', with what was not checked, requests, tokens, cost and time behind a tap. There are also links to the code and to 'The auditor and its tests'.",
+   "what_is_original_here": "Nothing is explicitly claimed as original. What the pages put forward is the rule 'the engine decides every fact, Claude only writes the words', with wrong sentences corrected once or removed, and an agent that looks for faults in AI tests, built after the app's own published score of 63 of 72 turned out to be 40 on rereading.",
+   "what_confused_me": "The opening screen is mostly atmosphere, and the second screen offers many competing choices (two rows of navigation, sky tour, explore, almanac). The sky wheel says 'Over New Delhi' and shows the current sky, not the birth chart the headline promises. The agent that tests AI tests feels like a second project, and its table is hard to grasp quickly: a single Claude read finds more faults (21 of 21) but accuses 13 of 15 sound exams, and the totals change from 15 to 14 without explanation. The numbered engineering steps are dense for a one-minute look.",
+   "score_clear_1_to_10": 7
+  },
+  "new": {
+   "how_could_i_check_that_it_works": "Three things: (1) in the example chart, use 'My Sun is in Leo, isn't it?' and the answer should begin with No and name Cancer; (2) press 'Details' under an answer to see how many positions were checked, how many the check could not read, what Claude looked up and the cost; (3) open 'What is sent with each question' and find signs, houses and stars but no name, date, time or place of birth. I can also add its MCP server to my own Claude Code, or read the code.",
+   "what_is_original_here": "Under 'What is its own': a position counts as checked only if a wrong one swapped into its place would have been noticed; the engine decides a claim in the question before Claude writes, then holds the first yes or no against it; code picks the old-text stanza that fits where the planet really is; an agent audits AI tests, built after they published 63 of 72 on their own exam when only 40 were right; and old and new versions are compared by blind readers with the deciding criterion written down first.",
+   "what_confused_me": "The opening screen looks like an astrology or astronomy site, and the engineering point only becomes clear on the third page. '62 of 72 right' beside 'in 21 answers something was false' is hard to reconcile, because 'right' is not defined, and the earlier '63 of 72, and 40 were right' adds a similar number. The headings 'An old text only for the case it is about' and 'An agent that tests AI tests' are cryptic. The MCP command points to 127.0.0.1, which would not work from my computer. With much of the code made by Claude agents, I can't tell what kov personally designed or decided.",
+   "score_clear_1_to_10": 7
+  }
+ }
+}
