@@ -47,7 +47,7 @@ import {
 import { IMG_CACHE, afterFirstFrame, attachCitySearch, lateData, loadImage, nearestCity, whenCities } from '../core-load';
 import { bindEngine, bindHeritage, bindMotionQuery, bindSettings } from '../core-state';
 import { KI } from './kundali-intro.js';
-import { FOLD_STATE, kFold, setMode } from './kundali.js';
+import { FOLD_STATE, K_SECTIONS_ALL, kFold, setMode } from './kundali.js';
 import { KS } from './chart-studio.js';
 import { vaultSchedule } from './your-data.js';
 import { DV, PW, dayStartJd, invalidate, render } from './ledger.js';
@@ -2289,6 +2289,7 @@ let shadbalaCache = null;
   function setLevel(n) {
     if (typeof FOLD_STATE !== 'undefined') FOLD_STATE.clear();
     S.level = n;
+    if ((K_SECTIONS_ALL().find((x) => x[0] === S.kSec) || [0, 0, 0, 1])[3] > n) S.kSec = 'kOverview';
     if (S.explainSet == null) S.explain = n === 1;
     save(); applyLevel(); applyExplain();
     V.dayKey = ''; detailKey = ''; V.natalKey = ''; V.pancKey = ''; V.monthKey = ''; V.bandKey = ''; V.kKey = '';

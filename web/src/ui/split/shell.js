@@ -2,7 +2,8 @@
 
 import { V } from './_vars.js';
 import { $, EN, GLOSS, GLOSS_EN, MON, PN, S, WD, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, dayToYMD, enterView, esc, goNow, hm, instant, openDetail, openGloss, openLoc, reducedMotion, renderFindForm, save, setLevel, setTab, setText, st, syncSettingsUI, tFromMs, tr, userSet, ymdToDay } from './core.js';
-import { K_SECTIONS, K_SECTIONS_ALL, kSection, kToSection, kView, setMode } from './kundali.js';
+import { K_SECTIONS, K_FIRST, K_SECTIONS_ALL, kSection, kToSection, kView, setMode } from './kundali.js';
+import { openStarMap } from '../star-map';
 import { invalidate, measure, render } from './ledger.js';
 import { openMethods } from './methods.js';
 import { OP } from './opening.js';
@@ -149,7 +150,8 @@ export function init() {
         navKey = key;
         let items;
         if (km) items = [...K_NAV.map(([id, ic]) => [id, svg(ic, 'gl'), (K_SECTIONS().find((x) => x[0] === id) || [0, id])[1]]), ['more', svg(ICON.more, 'gl'), tr('More')]];
-        else items = [...document.querySelectorAll('#tabBar [data-tab]')].map((b) => [b.dataset.tab, (b.querySelector('svg') || { outerHTML: '' }).outerHTML, (b.querySelector('span') || b).textContent, b.dataset.lvl]);
+        else items = [...document.querySelectorAll('#tabBar [data-tab]')].filter((b) => S.level > 1 || !['panchang', 'find'].includes(b.dataset.tab) || b.dataset.tab === cur).map((b) => [b.dataset.tab, (b.querySelector('svg') || { outerHTML: '' }).outerHTML, (b.querySelector('span') || b).textContent, b.dataset.lvl]);
+        if (!km && S.level === 1) items.push(['more', svg(ICON.more, 'gl'), tr('More')]);
         nav.innerHTML = `<i class="bn-thumb" aria-hidden="true"></i>` + items.map(([id, ic, label, lvl]) => `<button type="button" data-bn="${id}"${lvl ? ` data-lvl="${lvl}"` : ''} aria-current="${id === cur || (id === 'more' && km && !K_NAV.some((x) => x[0] === cur)) ? 'page' : 'false'}">${ic}<span>${esc(label)}</span></button>`).join('');
       }
       nav.hidden = false;
@@ -158,7 +160,7 @@ export function init() {
     nav.addEventListener('click', (e) => {
       const b = e.target.closest('[data-bn]'); if (!b) return;
       const id = b.dataset.bn; haptic();
-      if (id === 'more') { sectionSheet(); return; }
+      if (id === 'more') { map(); return; }
       if (S.mode === 'kundali') goSection(id, 0); else if (id !== st.tab) { setTab(id); toTop(); }
     });
     const toTop = () => { try { window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' }); } catch (e) { /* ignore */ } };
@@ -186,10 +188,15 @@ export function init() {
       const f = sheetEl.querySelector('button'); if (f) setTimeout(() => f.focus(), 60);
     }
     function closeSheet() { if (!sheetEl || sheetEl.hidden) return; sheetEl.classList.remove('in'); setTimeout(() => { sheetEl.hidden = true; }, reducedMotion() ? 0 : 260); }
-    function sectionSheet() {
-      const cur = kSection();
-      sheet(`<h2 class="sheet-h">The birth chart</h2><div class="sheet-grid">${K_SECTIONS().map(([id, name, sub]) => `<button type="button" data-sheet-go="${id}" aria-current="${id === cur}"><b>${esc(name)}</b><span>${esc(sub)}</span></button>`).join('')}</div>`, 'The birth chart');
+    // ---------- the map of all pages ----------
+    const SKY_LINES = { sky: 'Where the planets are now', month: 'The Moon day by day', events: 'Eclipses, festivals, meetings of planets', natal: 'Today over your birth chart', panchang: 'Festivals, good and bad hours', find: 'Search the years for a date' };
+    function map() {
+      const pages = {};
+      for (const b of document.querySelectorAll('#tabBar [data-tab]')) { const id = b.dataset.tab; pages[id] = { name: b.textContent.trim(), line: SKY_LINES[id], level: ['panchang', 'find'].includes(id) ? 1 : 0 }; }
+      for (const [id, name, line, lvl] of K_SECTIONS_ALL()) pages[`k:${id}`] = { name, line, level: K_FIRST.includes(id) ? 0 : lvl };
+      openStarMap(pages, S.mode === 'kundali' ? `k:${kSection()}` : st.tab, (id) => { if (id.startsWith('k:')) goSection(id.slice(2), 0); else { openFromIndex(id); toTop(); } });
     }
+    document.addEventListener('click', (e) => { if (e.target.closest('[data-map-open]')) map(); });
 
     // ---------- the time dock folds to one row on a phone ----------
     const dock = $('dock'), dTop = dock.querySelector('.dock-top');

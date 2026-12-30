@@ -4,6 +4,8 @@ import { A, AB, HR, KEY, LV, NATAL_ORDER, PN, S, T, VARGA_NAME, VARGA_USE, build
 import { DIG_CLS, K, KA, KX, kNow, kRunning, setMode } from './kundali.js';
 import { NAK_SYM, nakSymSVG } from './newcomer-hooks.js';
 import { namaSyllable } from './calendars.js';
+import { KI } from './kundali-intro.js';
+import { birthSkyHTML, mountBirthSky } from '../birth-sky';
 
 // set in init(), which main.js calls in this order
 let KS;
@@ -43,8 +45,22 @@ export function init() {
     // ---------- signature cards ----------
     function sig(art, eb, title, sub, line, act, cls) {
       { const pr = String(eb).split(' · '); if (pr.length === 2 && pr[0].trim().toLowerCase() === pr[1].trim().toLowerCase()) eb = pr[0]; } // the English label alone when both names read the same
-      return `<button type="button" class="ks-sig ${cls}" data-ks-open="${act}"><span class="ks-sig-art">${art}</span><span class="ks-sig-eb">${eb}</span><b class="ks-sig-t">${title}</b><span class="ks-sig-s">${sub}</span><span class="ks-sig-l">${line}</span><span class="ks-sig-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></button>`;
+      return `<button type="button" class="ks-sig ${cls}" data-ks-open="${act}"><span class="ks-sig-art">${art}</span><span class="ks-sig-eb">${eb}</span><b class="ks-sig-t">${title}</b>${sub ? `<span class="ks-sig-s">${sub}</span>` : ''}<span class="ks-sig-l">${line}</span><span class="ks-sig-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></button>`;
     }
+    /** the same four, without a degree or a term, for whoever begins here */
+    function firstCards(nc, C, run) {
+      const L = nc.lagnaSign, M = nc.moonSign, k = nc.moonNak;
+      const cards = [
+        sig(HR.rashiArt(M, 'ks-art', false), 'Your Moon sign', rashiPrimary(M), '', `How you feel: ${NATURE[M]}. In India this is the sign people mean.`, 'planet:Moon', `ks-e-${ELEM[M % 4]}`),
+        sig(nakSymSVG(k, 'ks-art ks-nak'), 'Your birth star', nakName(k), '', `Its picture: ${esc(NAK_SYM[k][0].toLowerCase())}. It decides which planet rules which years of your life.`, 'star', 'ks-e-star'),
+      ];
+      if (!S.natal.tu) cards.unshift(sig(HR.rashiArt(L, 'ks-art', false), 'Your rising sign', rashiPrimary(L), '', `How others meet you: ${NATURE[L]}.`, `sign:${L}`, `ks-e-${ELEM[L % 4]}`));
+      if (run) cards.push(sig(`<span class="ks-pg" style="--c:var(--c-${KEY[run.md.lord]})">${glyph(run.md.lord)}</span>`, 'Your time of life', `${PN(run.md.lord)}’s years`, '', `Until ${fmtDate(run.md.ej)}. Tradition reads in them ${esc(MEANS[run.md.lord])}.`, `md:${C.dashas.indexOf(run.md)}`, 'ks-e-period'));
+      return `<div class="ks-sigs">${cards.join('')}</div>`;
+    }
+    const DOORS = [['kChart', 'The chart', 'The sky at your birth, drawn as astrologers draw it.'], ['kDasha', 'Your periods', 'Which planet rules which years.'], ['kYear', 'The year ahead', 'Twelve months, one card for each.'], ['kAsk', 'Ask Claude', 'Your question about work, love or anything else in this chart.']];
+    const doors = () => `<div class="ks-doors">${DOORS.map(([id, name, line]) => `<button type="button" data-ksec="${id}"${id === 'kAsk' ? ' class="ask"' : ''}><b>${name}</b><span>${line}</span></button>`).join('')}</div>`;
+
     function signature(nc, C, run) {
       const L = nc.lagnaSign, M = nc.moonSign, k = nc.moonNak, ns = namaSyllable(nc.pts.Moon.lon);
       const cards = [
@@ -121,7 +137,9 @@ export function init() {
     function html(nc, C, A_, X) {
       ctx = { nc, C, A_, X };
       const run = kRunning(C, kNow());
-      return `<div class="ks" data-ks>${signature(nc, C, run)}
+      const sky = birthSkyHTML(KI.helio, nc.jd, { title: 'The sky at this birth', fly: 'Fly through it' });
+      if (LV() === 1) return `<div class="ks ks-first" data-ks>${sky}${firstCards(nc, C, run)}${doors()}</div>`;
+      return `<div class="ks" data-ks>${sky}${signature(nc, C, run)}
         <div class="ks-grid">${chartCard(nc)}<div class="ks-card ks-side"><div class="ks-h"><h3>${tr('Planets')}</h3><span class="ks-sub">${tr('tap one for its story')}</span></div>${planetCards(nc, C)}</div></div>
         ${timeline(nc, C)}${LV() >= 2 ? highlights(nc, C, A_) : ''}</div>`;
     }
@@ -248,6 +266,7 @@ export function init() {
     }
     // after every re-render of a view holding the studio: bring the selection back
     function mount() {
+      mountBirthSky(KI.helio, kNow());
       if (st_.sel && document.querySelector('[data-ks-chart]')) requestAnimationFrame(() => light(st_.sel));
       // on narrow screens the life band scrolls sideways: start with today in view
       requestAnimationFrame(() => document.querySelectorAll('.ks-tl-scroll').forEach((sc) => { if (sc.scrollWidth > sc.clientWidth + 4 && !sc._placed) { sc._placed = true; sc.scrollLeft = Math.max(0, +sc.dataset.now * sc.scrollWidth - sc.clientWidth / 2); } }));
@@ -256,6 +275,7 @@ export function init() {
     // ---------- events ----------
     document.addEventListener('click', (e) => {
       const t = e.target;
+      if (t.closest('[data-ki-open]')) { KI.open(); return; }
       if (t.closest('[data-ksd-close]')) { close(); return; }
       const mg = t.closest('[data-mode-go]'); if (mg) { close(); S.kSec = mg.dataset.ksecGo || 'kOverview'; setMode(mg.dataset.modeGo); return; }
       const o = t.closest('[data-ks-open]');
