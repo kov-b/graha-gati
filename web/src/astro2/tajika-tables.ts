@@ -1,6 +1,7 @@
 // The Tajika tables.
 
-/** the hadda (term) lords of each sign: [up to degree, lord] */
+/** the hadda (term) lords of each sign: [up to degree, lord]. As Neelakantha has them: in Gemini and in Sagittarius two are the other way
+ * round than in the Greek table */
 export const HADDA: [number, string][][] = [
   [
     [6, 'Jupiter'],
@@ -18,8 +19,8 @@ export const HADDA: [number, string][][] = [
   ],
   [
     [6, 'Mercury'],
-    [12, 'Jupiter'],
-    [17, 'Venus'],
+    [12, 'Venus'],
+    [17, 'Jupiter'],
     [24, 'Mars'],
     [30, 'Saturn'],
   ],
@@ -62,8 +63,8 @@ export const HADDA: [number, string][][] = [
     [12, 'Jupiter'],
     [17, 'Venus'],
     [21, 'Mercury'],
-    [26, 'Saturn'],
-    [30, 'Mars'],
+    [26, 'Mars'],
+    [30, 'Saturn'],
   ],
   [
     [7, 'Mercury'],
@@ -104,41 +105,41 @@ export const MUNTHA_PHALA = [
   'expenses, losses, illness, wandering',
 ];
 
-/** [key, name, signification, formula A − B + C, reversed by night (true), never (false) or 'ks' (Karyasiddhi's own
- * night formula)]. A formula point: a planet, Asc, AscLord, LordSun, LordMoon, CuspN, LordN, Cancer15 or @another saham */
-export type Saham = [string, string, string, [string, string, string], boolean | 'ks'];
+/** [key, name, signification, formula A − B + C, reversed by night (true), never (false), 'ks' (Karyasiddhi's own
+ * night formula) or 'light' (Gaurava: the Sun and the Moon change places)]. A formula point: a planet, Asc, AscLord, LordSun, LordMoon, CuspN, LordN, Cancer15 or @another saham */
+export type Saham = [string, string, string, [string, string, string], boolean | 'ks' | 'light'];
 export const SAHAMS: Saham[] = [
   ['punya', 'Punya', 'fortune, merit', ['Moon', 'Sun', 'Asc'], true],
   ['vidya', 'Vidya', 'learning', ['Sun', 'Moon', 'Asc'], true],
   ['yasas', 'Yasas', 'fame', ['Jupiter', '@punya', 'Asc'], true],
-  ['mitra', 'Mitra', 'friends', ['Jupiter', '@punya', 'Venus'], true],
+  ['mitra', 'Mitra', 'friends', ['@vidya', '@punya', 'Venus'], true],
   ['mahatmya', 'Mahatmya', 'greatness', ['@punya', 'Mars', 'Asc'], true],
-  ['asha', 'Asha', 'hopes', ['Saturn', 'Mars', 'Asc'], true],
+  ['asha', 'Asha', 'hopes', ['Saturn', 'Venus', 'Asc'], true],
   ['samartha', 'Samartha', 'ability', ['Mars', 'AscLord', 'Asc'], true],
   ['bhratri', 'Bhratri', 'brothers', ['Jupiter', 'Saturn', 'Asc'], false],
-  ['gaurava', 'Gaurava', 'honour', ['Jupiter', 'Moon', 'Sun'], false],
+  ['gaurava', 'Gaurava', 'honour', ['Jupiter', 'Moon', 'Sun'], 'light'],
   ['pitri', 'Pitri', 'father', ['Saturn', 'Sun', 'Asc'], true],
   ['raja', 'Raja', 'authority, status', ['Saturn', 'Sun', 'Asc'], true],
   ['matri', 'Matri', 'mother', ['Moon', 'Venus', 'Asc'], true],
-  ['putra', 'Putra', 'children', ['Jupiter', 'Moon', 'Asc'], true],
+  ['putra', 'Putra', 'children', ['Jupiter', 'Moon', 'Asc'], false],
   ['jeeva', 'Jeeva', 'livelihood, vitality', ['Saturn', 'Jupiter', 'Asc'], true],
   ['karma', 'Karma', 'profession, action', ['Mars', 'Mercury', 'Asc'], true],
   ['roga', 'Roga', 'disease', ['Asc', 'Moon', 'Asc'], false],
   ['kali', 'Kali', 'strife', ['Jupiter', 'Mars', 'Asc'], true],
-  ['sastra', 'Sastra', 'science, scripture', ['Jupiter', 'Saturn', 'Mercury'], false],
-  ['bandhu', 'Bandhu', 'relatives', ['Mercury', 'Moon', 'Asc'], true],
-  ['mrityu', 'Mrityu', 'death, danger', ['Cusp8', 'Moon', 'Asc'], true],
-  ['paradesa', 'Paradesa', 'foreign travel', ['Cusp9', 'Lord9', 'Asc'], true],
-  ['artha', 'Artha', 'wealth', ['Cusp2', 'Lord2', 'Asc'], true],
-  ['paradara', 'Paradara', 'adultery', ['Venus', 'Sun', 'Asc'], true],
-  ['vanik', 'Vanik', 'trade', ['Moon', 'Mercury', 'Asc'], true],
+  ['sastra', 'Sastra', 'science, scripture', ['Jupiter', 'Saturn', 'Mercury'], true],
+  ['bandhu', 'Bandhu', 'relatives', ['Mercury', 'Moon', 'Asc'], false],
+  ['mrityu', 'Mrityu', 'death, danger', ['Cusp8', 'Moon', 'Saturn'], false],
+  ['paradesa', 'Paradesa', 'foreign travel', ['Cusp9', 'Lord9', 'Asc'], false],
+  ['artha', 'Artha', 'wealth', ['Cusp2', 'Lord2', 'Asc'], false],
+  ['paradara', 'Paradara', 'adultery', ['Venus', 'Sun', 'Asc'], false],
+  ['vanik', 'Vanik', 'trade', ['Moon', 'Mercury', 'Asc'], false],
   ['karyasiddhi', 'Karyasiddhi', 'success', ['Saturn', 'Sun', 'LordSun'], 'ks'],
-  ['vivaha', 'Vivaha', 'marriage', ['Venus', 'Saturn', 'Asc'], true],
-  ['santapa', 'Santapa', 'sorrow', ['Saturn', 'Moon', 'Cusp6'], true],
-  ['sraddha', 'Sraddha', 'devotion', ['Venus', 'Mars', 'Asc'], true],
-  ['preeti', 'Preeti', 'love', ['@sastra', '@punya', 'Asc'], true],
-  ['jadya', 'Jadya', 'chronic illness', ['Mars', 'Saturn', 'Mercury'], false],
-  ['vyapara', 'Vyapara', 'business', ['Mars', 'Saturn', 'Asc'], false],
+  ['vivaha', 'Vivaha', 'marriage', ['Venus', 'Saturn', 'Asc'], false],
+  ['santapa', 'Santapa', 'sorrow', ['Saturn', 'Moon', 'Cusp6'], false],
+  ['sraddha', 'Sraddha', 'devotion', ['Venus', 'Mars', 'Asc'], false],
+  ['preeti', 'Preeti', 'love', ['@vidya', '@punya', 'Asc'], false],
+  ['jadya', 'Jadya', 'chronic illness', ['Mars', 'Saturn', 'Mercury'], true],
+  ['vyapara', 'Vyapara', 'business', ['Mars', 'Mercury', 'Asc'], false],
   ['satru', 'Satru', 'enemies', ['Mars', 'Saturn', 'Asc'], true],
   ['jalapatana', 'Jalapatana', 'voyages, crossing water', ['Cancer15', 'Saturn', 'Asc'], true],
   ['bandhana', 'Bandhana', 'confinement', ['@punya', 'Saturn', 'Asc'], true],

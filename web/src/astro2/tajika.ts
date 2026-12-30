@@ -1,15 +1,21 @@
 // Tajika Varshaphal, the annual chart: the solar return, the Muntha, the five-fold strength (panchavargeeya bala),
 // the year's lord (Varshesha), the sahams, Mudda dasha and the Tajika aspects and yogas.
+// The rules are Neelakantha's (Samjnatantra) and those of the authorities beside him, as the Hayanaratna quotes them (tr. M. Gansten): 2.4-2.5
+// friendships and dignities, 4.3 sahams, 5.7-5.9 the triplicity rulers and the ruler of the year. ADR 0194; tests/year-chart.test.ts has its tables.
 import { norm } from '../engine/angles';
-import { A, EXALT, GG, graha, GRAHAS, NAK, relation, sep180, SEVEN, type Natal, type Pt, type Relation } from './base';
+import { A, EXALT, GG, graha, GRAHAS, NAK, sep180, SEVEN, type Natal, type Pt, type Relation } from './base';
 import { sunAlt } from './eclipse-local';
 import { bhavaOf, houseCusps, type Houses } from './houses';
 import { HADDA, MUNTHA_PHALA, SAHAMS } from './tajika-tables';
 
 export { HADDA, MUNTHA_PHALA, SAHAMS };
 
-/** the trirashi lords by the ascendant's element (fire, earth, air, water), by day and by night */
-export const TRI_LORD = { day: ['Sun', 'Venus', 'Saturn', 'Mars'], night: ['Jupiter', 'Moon', 'Mercury', 'Mars'] };
+const [SU, MO, MA, ME, JU, VE, SA] = SEVEN as [string, string, string, string, string, string, string];
+/** the trirashi lords of the twelve signs, by day and by night (5.7, Manittha and Tejahsimha). They are not the rulers of the four elements. */
+export const TRI_LORD = {
+  day: [SU, VE, SA, VE, JU, MO, ME, MA, SA, MA, JU, MO],
+  night: [JU, MO, ME, MA, SU, VE, SA, VE, SA, MA, JU, MO],
+};
 
 export const haddaLord = (lon: number) => {
   const l = norm(lon);
@@ -17,11 +23,12 @@ export const haddaLord = (lon: number) => {
   const d = l - s * 30;
   return HADDA[s]!.find((h) => d < h[0])![1];
 };
-const drekkanaLord = (lon: number) => {
+/** the decan's lord: from Mars, from the Sun and from Venus, sign after sign in the order of the week (Samjnatantra 1.30) */
+export const drekkanaLord = (lon: number) => {
   const l = norm(lon);
   const s = Math.floor(l / 30);
   const k = Math.floor((l - s * 30) / 10);
-  return A.SIGN_LORD[(s + 4 * k) % 12];
+  return SEVEN[(s + [2, 0, 5][k]!) % 7]!;
 };
 /** the strength from each source by relation: own, friend, neutral, enemy */
 const PV_VAL = {
@@ -31,14 +38,20 @@ const PV_VAL = {
   navamsa: [5, 3.75, 2.5, 1.25],
 };
 const relIdx = (r: Relation) => ({ own: 0, friend: 1, neutral: 2, enemy: 3 })[r];
+/** friend or enemy by where the other one stands in this year's chart (2.4), and not by nature as in Parashara */
+const tajikaRelation = (id: string, other: string, signs: Record<string, number>): Relation => {
+  if (id === other) return 'own';
+  const h = ((signs[other]! - signs[id]! + 12) % 12) + 1;
+  return [3, 5, 9, 11].includes(h) ? 'friend' : [1, 4, 7, 10].includes(h) ? 'enemy' : 'neutral';
+};
 
 /** panchavargeeya bala: from the lords of the sign, hadda, drekkana and navamsa, and exaltation; in rupas of 4 */
-export function panchavargeeya(id: string, lon: number) {
+export function panchavargeeya(id: string, lon: number, signs: Record<string, number>) {
   const sign = Math.floor(norm(lon) / 30);
-  const k = relation(id, A.SIGN_LORD[sign]);
-  const h = relation(id, haddaLord(lon));
-  const d = relation(id, drekkanaLord(lon));
-  const n = relation(id, A.SIGN_LORD[A.navamsaSign(lon)]);
+  const k = tajikaRelation(id, A.SIGN_LORD[sign]!, signs);
+  const h = tajikaRelation(id, haddaLord(lon), signs);
+  const d = tajikaRelation(id, drekkanaLord(lon), signs);
+  const n = tajikaRelation(id, A.SIGN_LORD[A.navamsaSign(lon)]!, signs);
   const uccha = sep180(lon, norm(EXALT[id]! + 180)) / 9;
   const parts = {
     kshetra: PV_VAL.kshetra[relIdx(k)]!,
@@ -145,11 +158,10 @@ export function sahams(pts: Record<string, Pt>, H: Houses | null | undefined, is
         b = 'Moon';
         c = 'LordMoon';
       }
+    } else if (rev === 'light') {
+      if (!isDay) [b, c] = [c, b];
     } else if (rev && !isDay) [a, b] = [b, a];
-    if (key === 'samartha' && ascLord === 'Mars') {
-      a = isDay ? 'Jupiter' : 'Mars';
-      b = isDay ? 'Mars' : 'Jupiter';
-    }
+    if (key === 'samartha' && ascLord === 'Mars') [a, b] = ['Jupiter', 'Mars']; // by day and by night
     const A_ = resolve(a);
     const B_ = resolve(b);
     const C_ = resolve(c);
@@ -230,8 +242,7 @@ export function varshaphal(nc: Natal, age: number, lat: number, lon: number, tru
       (g) => !g.node && tajikaAspect(pts[g.id]!.d.sign, munthaSign) && pts[g.id]!.d.sign !== munthaSign,
     ).map((g) => ({ id: g.id, asp: tajikaAspect(pts[g.id]!.d.sign, munthaSign) })),
   };
-  const triGroup = lagnaSign % 4;
-  const triLord = TRI_LORD[isDay ? 'day' : 'night'][triGroup]!;
+  const triLord = TRI_LORD[isDay ? 'day' : 'night'][lagnaSign]!;
   const dinaRatri = A.SIGN_LORD[isDay ? pts.Sun!.d.sign : pts.Moon!.d.sign]!;
   // the five office-bearers, one of whom becomes the year's lord
   const roles: Record<string, string[]> = {};
@@ -242,30 +253,37 @@ export function varshaphal(nc: Natal, age: number, lat: number, lon: number, tru
   addRole(triLord, 'trirashi lord');
   addRole(dinaRatri, isDay ? "lord of the Sun's sign (day)" : "lord of the Moon's sign (night)");
   const pv: Record<string, ReturnType<typeof panchavargeeya>> = {};
-  for (const id of SEVEN) pv[id] = panchavargeeya(id, pts[id]!.lon);
+  const signs = Object.fromEntries(SEVEN.map((id) => [id, pts[id]!.d.sign]));
+  for (const id of SEVEN) pv[id] = panchavargeeya(id, pts[id]!.lon, signs);
   const candidates = Object.keys(roles).map((id) => ({
     id,
     roles: roles[id]!,
     bala: pv[id]!,
     aspect: tajikaAspect(pts[id]!.d.sign, lagnaSign),
   }));
-  candidates.sort((a, b) => b.bala.rupa - a.bala.rupa);
+  candidates.sort((a, b) => b.bala.rupa - a.bala.rupa || b.roles.length - a.roles.length);
   // the year's lord: the strongest office-bearer that aspects the year's ascendant
   let varshesha: string;
   let why: string;
   const aspecting = candidates.filter((c) => c.aspect);
   if (aspecting.length) {
-    let pick = aspecting[0]!;
-    if (pick.id === 'Moon' && aspecting.length > 1 && aspecting[1]!.bala.rupa >= 10 && pick.bala.rupa < 15) {
-      pick = aspecting[1]!;
-      why = `the Moon, though strongest, is passed over as too mild unless extraordinarily strong; ${pick.id} is the strongest other office-bearer aspecting the year ascendant`;
-    } else {
-      why = `${pick.id} holds ${pick.roles.length} of the five offices, aspects the year ascendant (${pick.aspect!.name}) and has the highest five-fold strength (${pick.bala.rupa.toFixed(2)} rupas) among the aspecting office-bearers`;
-    }
+    const pick = aspecting[0]!;
     varshesha = pick.id;
+    why = `${pick.id} holds ${pick.roles.length} of the five offices, aspects the year ascendant (${pick.aspect!.name}) and has the highest five-fold strength (${pick.bala.rupa.toFixed(2)} rupas) among those that do`;
+    // the Moon hands the year on, unless she is its triplicity ruler: to the planet she applies to, or to the ruler of her sign (5.9)
+    if (pick.id === 'Moon' && triLord !== 'Moon') {
+      const moon = pts.Moon!.lon;
+      const applied = SEVEN.filter((id) => id !== 'Moon')
+        .map((id) => ({ id, y: tajikaYoga('Moon', moon, id, pts[id]!.lon) }))
+        .filter((x) => x.y?.yoga === 'Ithasala' || x.y?.yoga === 'Purna Ithasala')
+        .sort((a, b) => Math.abs(a.y!.diff) - Math.abs(b.y!.diff))[0];
+      varshesha = applied?.id ?? A.SIGN_LORD[pts.Moon!.d.sign]!;
+      if (varshesha !== 'Moon')
+        why = `the Moon is the strongest office-bearer that aspects the year ascendant, but not its trirashi lord, so she hands the year to ${applied ? `${varshesha}, the planet she applies to` : `${varshesha}, the lord of her sign`}`;
+    }
   } else {
-    varshesha = dinaRatri;
-    why = `no office-bearer aspects the year ascendant, so the ${isDay ? "lord of the Sun's sign" : "lord of the Moon's sign"} takes the year by the tie-break rule`;
+    varshesha = A.SIGN_LORD[lagnaSign]!;
+    why = 'no office-bearer aspects the year ascendant, so its own lord takes the year';
   }
   const sah = sahams(pts, H, isDay);
   const mudda = muddaDasha(nc, age, jd, jdNext);
