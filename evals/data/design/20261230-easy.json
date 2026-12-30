@@ -1,0 +1,399 @@
+{
+ "at": "2026-12-30",
+ "about": "Fresh Claude sessions, not people. Marks of 1 to 10 for clear, easy and beautiful; they didn't know which was which.",
+ "overview_in_eight_versions": {
+  "what": "The first page about a birth chart in eight versions, on a laptop and a phone, rated by three fresh Claude sessions that didn't know which was which. Not people.",
+  "scale": "three marks of 1 to 10: clear, easy, beautiful",
+  "versions": {
+   "doors before cards": {
+    "sums_of_30": [
+     20,
+     21,
+     20
+    ],
+    "average": 20.3
+   },
+   "tall sky, cards over it": {
+    "sums_of_30": [
+     9,
+     8,
+     9
+    ],
+    "average": 8.7
+   },
+   "without the sky": {
+    "sums_of_30": [
+     19,
+     20,
+     19
+    ],
+    "average": 19.3
+   },
+   "built": {
+    "sums_of_30": [
+     23,
+     23,
+     23
+    ],
+    "average": 23.0
+   },
+   "cards and doors side by side": {
+    "sums_of_30": [
+     12,
+     13,
+     13
+    ],
+    "average": 12.7
+   },
+   "no side menu": {
+    "sums_of_30": [
+     26,
+     26,
+     26
+    ],
+    "average": 26.0
+   },
+   "sky at the end": {
+    "sums_of_30": [
+     21,
+     21,
+     21
+    ],
+    "average": 21.0
+   },
+   "as it was": {
+    "sums_of_30": [
+     10,
+     10,
+     10
+    ],
+    "average": 10.0
+   }
+  }
+ },
+ "old_against_new": {
+  "average_of_30": {
+   "old": 14.0,
+   "new": 24.2
+  },
+  "new_was_best": 9,
+  "judgements": 9,
+  "pages": {
+   "overview": [
+    {
+     "judge": 1,
+     "best": "new",
+     "scores": {
+      "old": [
+       4,
+       4,
+       5
+      ],
+      "new": [
+       8,
+       8,
+       9
+      ]
+     },
+     "why": "Version 2 opens with one memorable sky picture and one obvious gold button, then explains four facts in plain words and offers four next steps, while version 1 puts a sidebar, a caveat, four jargon cards, a chart and a planet grid on the first screen at once."
+    },
+    {
+     "judge": 2,
+     "best": "new",
+     "scores": {
+      "old": [
+       4,
+       4,
+       5
+      ],
+      "new": [
+       8,
+       8,
+       9
+      ]
+     },
+     "why": "One memorable sky picture with a single bright button, four plain-word cards and few onward choices tell a newcomer what this is, while version 1 meets them with a sidebar, jargon, a chart and a planet grid all at once."
+    },
+    {
+     "judge": 3,
+     "best": "new",
+     "scores": {
+      "old": [
+       4,
+       4,
+       5
+      ],
+      "new": [
+       8,
+       8,
+       9
+      ]
+     },
+     "why": "Version 2 opens with one memorable sky picture and one dominant button, then four plain-language cards and four clear next steps, while version 1 puts a sidebar, a dense chart, planet tiles and jargon in front of a newcomer all at once."
+    }
+   ],
+   "chart": [
+    {
+     "judge": 1,
+     "best": "new",
+     "scores": {
+      "old": [
+       5,
+       5,
+       5
+      ],
+      "new": [
+       8,
+       7,
+       8
+      ]
+     },
+     "why": "Version 2 explains the drawing right beside it, with a legend for the abbreviations and a list of which planet stands in which part of life, while version 1 sets unexplained technical data next to the chart and crowds its header."
+    },
+    {
+     "judge": 2,
+     "best": "new",
+     "scores": {
+      "old": [
+       5,
+       5,
+       6
+      ],
+      "new": [
+       8,
+       7,
+       8
+      ]
+     },
+     "why": "It explains the drawing in plain words and puts beside it a list of which planet stands in which part of life, while version 1 sets technical calendar data next to an unexplained grid and prints a label over the lion."
+    },
+    {
+     "judge": 3,
+     "best": "new",
+     "scores": {
+      "old": [
+       5,
+       5,
+       6
+      ],
+      "new": [
+       8,
+       7,
+       8
+      ]
+     },
+     "why": "Version 2 explains the drawing right beside it, with a legend for the abbreviations and a plain list of which planet stands in which part of life, while version 1 pairs the chart with calendar terms that do not help to read it."
+    }
+   ],
+   "periods": [
+    {
+     "judge": 1,
+     "best": "new",
+     "scores": {
+      "new": [
+       8,
+       8,
+       8
+      ],
+      "old": [
+       4,
+       4,
+       5
+      ]
+     },
+     "why": "Version 1 shows the life as one coloured band with today marked and then answers now, inside them and after that in three short cards, while version 2 buries the same band among a sidebar, source badges and dense specialist paragraphs."
+    },
+    {
+     "judge": 2,
+     "best": "new",
+     "scores": {
+      "new": [
+       9,
+       8,
+       8
+      ],
+      "old": [
+       4,
+       4,
+       5
+      ]
+     },
+     "why": "The life timeline is followed at once by three short cards for now, inside them and after that, while version 2 buries the same timeline among a sidebar, source badges, technical terms and dense paragraphs."
+    },
+    {
+     "judge": 3,
+     "best": "new",
+     "scores": {
+      "new": [
+       9,
+       8,
+       8
+      ],
+      "old": [
+       5,
+       4,
+       5
+      ]
+     },
+     "why": "Version 1 answers 'where am I now and what comes next' with one coloured timeline and three short cards, while version 2 surrounds the same timeline with a long sidebar, source badges and dense technical paragraphs."
+    }
+   ]
+  }
+ },
+ "two_visitors_who_know_nothing_of_astrology": {
+  "first_try": [
+   {
+    "what_is_this": "A website that draws and explains an Indian astrology birth chart from a date, time and place of birth. It shows a sample chart for 'a made-up person', with sections on the sky, life periods, the year ahead, and a place to ask Claude questions about the chart.",
+    "what_would_you_press_first": "The yellow 'Fly through it' button in the dark planet picture. It is the brightest thing on the page and promises something fun. After that, 'Your periods' or 'Ask Claude'.",
+    "what_do_you_understand_of_your_chart_after_these": "The person has Leo rising (seems warm, proud and generous to others), the Moon in Taurus (feels steady, loyal, likes comfort), and a birth star called Rohini, pictured as a cart. They are in 'Jupiter's years' until 14 Sep 2036, linked to wisdom, teachers, children, faith and good fortune. The chart is twelve boxes for parts of life with planets placed in them: Mercury in 'you yourself', the Moon in career, and four in 'loss, sleep, far places'. I know where things stand but not what that means for the person, for example whether four planets in the loss box is bad.",
+    "what_impressed_you": "The planet picture of the real sky on the birth date, with a slider from birth to today. The four cards give a plain one-sentence meaning each. The 'All pages' map drawn as constellations is lovely, and its bright stars tell me where to begin. The 'Who stands where' list turns a cryptic grid into ordinary words.",
+    "what_confused_you": [
+     "The chart grid is full of short codes (As, Ra, Ke, Ma 27°, a red R) with no key beside it",
+     "The box numbers start at Leo on the right side and run clockwise, so I had to hunt for number 1",
+     "'As 4°' is in the Leo box but is missing from the list on the right, so I don't know what it is",
+     "Rahu and Ketu are listed like planets, but they are not in the planet picture and are not explained",
+     "The list says who stands where but not what it means for me, and 'Loss, sleep, far places' with four planets is a bit worrying",
+     "'It decides which planet rules which years of your life' does not tell me how, or what a birth star is",
+     "The page says 'your' although the chart belongs to a made-up person, and I don't see an obvious 'enter your own birth details' button, only a small 'Add another' at the bottom",
+     "'Ask' appears twice in the top bar, and a third time as the 'Ask Claude' card",
+     "Several top-right icons have no labels, and I don't know why I should set a location when the birth place is already given",
+     "The all-pages map has over 30 entries, many with names that mean nothing to me, even though I am on 'Beginner level'"
+    ],
+    "words_you_did_not_know": [
+     "Graha Gati",
+     "Rohini",
+     "Rahu",
+     "Ketu",
+     "navamsa",
+     "Yogas (in this sense)",
+     "Doshas",
+     "Ashtakavarga",
+     "Avasthas",
+     "Jaimini",
+     "KP",
+     "Muhurta",
+     "Prashna",
+     "Tithi Pravesha",
+     "Rectification (in this sense)",
+     "Divisions (in this sense)",
+     "As (in the chart)",
+     "R (in the chart)"
+    ],
+    "clear_1_to_10": 7,
+    "beautiful_1_to_10": 8,
+    "would_you_stay": "yes, because the first page is attractive and speaks plain language, and I would want to fly through the sky and try my own birth date. If I could not quickly find where to enter my own details, or if the chart page kept giving me positions without meanings, I would leave after a few minutes."
+   },
+   {
+    "what_is_this": "A website for Indian astrology. You give a birth date, time and place, and it shows the sky at that moment, a birth chart, which planet rules which years of your life, and a look at the year ahead. You can also put questions to Claude, an AI. The example is an invented person born in Hyderabad in 1990.",
+    "what_would_you_press_first": "The yellow 'Fly through it' button in the dark sky picture. It is the brightest thing on the page and promises something fun without my needing to know anything. After that, 'Your periods', to see what 'Jupiter's years' means.",
+    "what_do_you_understand_of_your_chart_after_these": "Leo was rising at birth, so others see this person as warm, proud and generous. The Moon was in Taurus, so they feel steady, loyal and fond of comfort. The birth star is Rohini, pictured as a cart, and it decides which planet rules which years. They are in Jupiter's years until 14 Sep 2036, linked with wisdom, teachers, children, faith and good fortune. The chart splits life into twelve fields with planets standing in some of them: the Moon in career, Mars in luck, father and faith, and four in loss, sleep and far places. I can see where things stand, but not what it means for the person, for example whether four planets in 'loss' is bad.",
+    "what_impressed_you": "The sky picture with the real planet positions on the birth date and a slider from birth to today. The four cards also gave me a plain-language result at once. The map of all pages drawn as constellations is lovely, and its bright stars tell me where to begin.",
+    "what_confused_you": [
+     "The chart page says who stands where but not what it means. Mercury in 'You yourself' tells me nothing yet.",
+     "Four planets in 'Loss, sleep, far places' sounds worrying, and nothing beside it explains or reassures.",
+     "The square chart is full of short codes such as As, Ke, Ra, Me and a red R, with degrees and no visible key.",
+     "The list explains only the six occupied fields. I am not told what 2, 3, 4, 7, 8 and 11 stand for.",
+     "'The planet that rules the field' is mentioned, but not which planet that is or how to find out.",
+     "The numbers in the chart start at Leo on the right side, and only the slanted line tells me where to begin.",
+     "Rahu and Ketu are listed like planets, but they are not in the sky picture and are not explained.",
+     "It says 'In India this is the sign people mean', but I know my sign by the Sun, and the Sun sign is not on the overview.",
+     "The slanted line runs through the text in the Leo box, and the words in the middle sit on top of the lion drawing, so both are harder to read.",
+     "'Ask' appears twice in the top bar and again as 'Ask Claude', and I do not know who Claude is if nobody tells me.",
+     "'Set location' is unclear, since the birth place is already given.",
+     "The page map has more than thirty entries, many with names I cannot guess, although I am at 'Beginner level'.",
+     "Several icons at the top right have no label, especially the one with the zigzag line."
+    ],
+    "words_you_did_not_know": [
+     "Graha Gati",
+     "Rohini",
+     "Rahu",
+     "Ketu",
+     "navamsa",
+     "Yogas (in this sense)",
+     "Doshas",
+     "Ashtakavarga",
+     "Avasthas",
+     "Jaimini",
+     "KP",
+     "Muhurta",
+     "Prashna",
+     "Tithi Pravesha",
+     "Rectification",
+     "Divisions (in this sense)",
+     "As (in the chart)",
+     "R (in the chart)"
+    ],
+    "clear_1_to_10": 7,
+    "beautiful_1_to_10": 8,
+    "would_you_stay": "Yes, for a while. The first page is attractive and tells me something personal in plain words, and I would want to fly through the sky and enter my own birth date. If the chart page kept giving me positions without saying what they mean for me, I would go to Ask or leave."
+   }
+  ],
+  "after_the_repairs": [
+   {
+    "what_is_this": "A website called Graha Gati that draws an Indian astrology birth chart from a date, time and place of birth and explains it in plain words. It also covers the sky today, periods of life, the year ahead, and lets you ask Claude questions. The chart on show belongs to a made-up sample person, not to me.",
+    "what_would_you_press_first": "'Fly through it', because it is the big golden button beside the planets. After that, 'Use your own birth', since the sample is not about me.",
+    "what_do_you_understand_of_your_chart_after_these": "It is a sample chart, so nothing about me yet. For this person: Leo was rising, which is how others meet them (warm, proud, generous). The Moon is in Taurus, which is how they feel (steady, loyal, fond of comfort). Their birth star is Rohini, and they are in Jupiter's years until 14 Sep 2036, which tradition links to wisdom, teachers, children and good fortune. The square chart has twelve fields for parts of life, and planets standing in a field bring their qualities to it: the Moon in career, Mars in luck, father and faith, and four planets in loss, sleep and far places. I could repeat this, but I could not say what it adds up to.",
+    "what_impressed_you": "The dark solar system panel showing where the planets really stood at the birth, with a slider from birth to today. The page menu drawn as constellations is original and lovely. The list beside the chart turns a cryptic grid into everyday words, and the line 'No field is bad in itself' is reassuring.",
+    "what_confused_you": [
+     "The cards say 'Your rising sign' and 'Your Moon sign', but the page is about a made-up person, so for a moment I thought it was about me.",
+     "'Use your own birth' is a small button in the corner, although it is what I most want to do.",
+     "In the star map many stars have no name, and all of 'Strength and patterns' is unnamed, so I do not know what is there unless I press 'Name them all'.",
+     "The top bar has two groups of links side by side with two items underlined at once, and I did not see at first how they relate.",
+     "The square grid is still hard to read: short codes such as Su, Ju and Ke, degrees, and field numbers that start at Leo on the right-hand side.",
+     "Four planets stand in 'Loss, sleep, far places', and I cannot tell whether that is worrying or what it means in practice.",
+     "The solar system picture has the Sun in the middle, while the chart is a grid of signs, and nothing shows how one becomes the other.",
+     "The birth star 'decides which planet rules which years', but not how or why.",
+     "It says the Sun stands in Cancer, but I would expect Leo for 15 August, and the reason is not given."
+    ],
+    "words_you_did_not_know": [
+     "Graha Gati",
+     "Rohini",
+     "birth star",
+     "Rahu",
+     "Ketu",
+     "ascendant (explained below the chart)",
+     "navamsa",
+     "South Indian chart",
+     "Almanac (in this context)",
+     "Remedies (in this context)",
+     "IST"
+    ],
+    "clear_1_to_10": 7,
+    "beautiful_1_to_10": 8,
+    "would_you_stay": "yes, because it looks beautiful and calm, uses mostly plain words, and makes me want to enter my own birth and see what changes. I would leave if my own chart gave me only the grid and no short summary of what it means overall."
+   },
+   {
+    "what_is_this": "A website called Graha Gati that draws and explains an Indian astrology birth chart: where the planets stood when someone was born, and what tradition says that means for their character, their periods of life and the year ahead. It opens with an example, a made-up person born in Hyderabad in 1990, and invites me to enter my own birth.",
+    "what_would_you_press_first": "'Fly through it', the big yellow button in the dark sky picture, because it promises to show the planets moving from the birth to today. Straight after that, 'Use your own birth', because the example is not about me.",
+    "what_do_you_understand_of_your_chart_after_these": "It is the example person's chart, not mine. They come across to others as warm and proud (Leo rising), feel things in a steady, comfort-loving way (Moon in Taurus), and are in 'Jupiter's years' until September 2036, which is meant to be about wisdom, teachers, children and good fortune. The square chart has twelve fields, each a part of life, and planets sit in some of them: Moon in career, Mars in luck and father, Saturn in children and ideas, and four of them in 'loss, sleep, far places'. I can read who sits where, but not what it adds up to, or whether four planets in the loss field matters.",
+    "what_impressed_you": "The dark solar system picture with the real planet positions and a slider from birth to today. The four cards give a short, plain answer straight away. The list beside the chart translates the strange square into everyday words such as career, luck and daily work, and it reassures me that no field is bad in itself. The menu drawn as constellations is lovely and unusual.",
+    "what_confused_you": [
+     "The cards say 'Your rising sign' and 'Your Moon sign', but the page is about a made-up person, so for a moment I thought it was about me.",
+     "The map of all pages has many small stars with no names, and the whole 'Strength and patterns' group has none, so I cannot tell what is there until I press 'Name them all'.",
+     "The birth star card says 'Its picture: cart. It decides which planet rules which years of your life', but not what Rohini is or what it says about the person.",
+     "The first screen shows planets circling the Sun, the chart shows a square grid, and nothing shows me how one becomes the other.",
+     "In the chart the numbers 1 to 12 are the fields, but they sit beside sign names and degrees, so it takes a while to see which number means what.",
+     "The slanted line in the Leo box runs through the text 'As 4°' and makes it harder to read.",
+     "Four planets are in 'Loss, sleep, far places' and the meanings are just strung together, with no sentence on what that means for the person.",
+     "It says the Sun is in Cancer, but I would expect a 15 August birthday to be Leo, and there is no explanation of the difference.",
+     "'Ask Claude' does not say who or what Claude is."
+    ],
+    "words_you_did_not_know": [
+     "Graha Gati",
+     "Rohini",
+     "birth star",
+     "Rahu",
+     "Ketu",
+     "ascendant (explained under the chart)",
+     "navamsa",
+     "South Indian chart",
+     "Remedies (in this context)",
+     "Almanac (in this context)"
+    ],
+    "clear_1_to_10": 7,
+    "beautiful_1_to_10": 8,
+    "would_you_stay": "yes, because it looks calm and beautiful, speaks mostly plain language, and makes me curious to put in my own birth and see the sky move. I would leave if the pages after that gave me only more tables and no simple summary of what it all means for me."
+   }
+  ]
+ }
+}

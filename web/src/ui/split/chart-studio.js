@@ -49,16 +49,19 @@ export function init() {
     }
     /** the same four, without a degree or a term, for whoever begins here */
     function firstCards(nc, C, run) {
-      const L = nc.lagnaSign, M = nc.moonSign, k = nc.moonNak;
+      const L = nc.lagnaSign, M = nc.moonSign, k = nc.moonNak, invented = S.natal.label === (window.GG_EXAMPLE || {}).label;
+      const name = (what) => (invented ? what[0].toUpperCase() + what.slice(1) : `Your ${what}`), they = invented ? 'they' : 'you';
       const cards = [
-        sig(HR.rashiArt(M, 'ks-art', false), 'Your Moon sign', rashiPrimary(M), '', `How you feel: ${NATURE[M]}. In India this is the sign people mean.`, 'planet:Moon', `ks-e-${ELEM[M % 4]}`),
-        sig(nakSymSVG(k, 'ks-art ks-nak'), 'Your birth star', nakName(k), '', `Its picture: ${esc(NAK_SYM[k][0].toLowerCase())}. It decides which planet rules which years of your life.`, 'star', 'ks-e-star'),
+        sig(HR.rashiArt(M, 'ks-art', false), name('Moon sign'), rashiPrimary(M), '', `How ${they} feel: ${NATURE[M]}. In India this is the sign people mean.`, 'planet:Moon', `ks-e-${ELEM[M % 4]}`),
+        sig(nakSymSVG(k, 'ks-art ks-nak'), name('birth star'), nakName(k), '', `The stars behind the Moon at the birth. Their picture: ${esc(NAK_SYM[k][0].toLowerCase())}. They decide which planet rules which years.`, 'star', 'ks-e-star'),
       ];
-      if (!S.natal.tu) cards.unshift(sig(HR.rashiArt(L, 'ks-art', false), 'Your rising sign', rashiPrimary(L), '', `How others meet you: ${NATURE[L]}.`, `sign:${L}`, `ks-e-${ELEM[L % 4]}`));
-      if (run) cards.push(sig(`<span class="ks-pg" style="--c:var(--c-${KEY[run.md.lord]})">${glyph(run.md.lord)}</span>`, 'Your time of life', `${PN(run.md.lord)}’s years`, '', `Until ${fmtDate(run.md.ej)}. Tradition reads in them ${esc(MEANS[run.md.lord])}.`, `md:${C.dashas.indexOf(run.md)}`, 'ks-e-period'));
+      if (!S.natal.tu) cards.unshift(sig(HR.rashiArt(L, 'ks-art', false), name('rising sign'), rashiPrimary(L), '', `How others meet ${invented ? 'them' : 'you'}: ${NATURE[L]}.`, `sign:${L}`, `ks-e-${ELEM[L % 4]}`));
+      if (run) cards.push(sig(`<span class="ks-pg" style="--c:var(--c-${KEY[run.md.lord]})">${glyph(run.md.lord)}</span>`, name('time of life'), `${PN(run.md.lord)}’s years`, '', `Until ${fmtDate(run.md.ej)}. Tradition reads in them ${esc(MEANS[run.md.lord])}.`, `md:${C.dashas.indexOf(run.md)}`, 'ks-e-period'));
       return `<div class="ks-sigs">${cards.join('')}</div>`;
     }
-    const DOORS = [['kChart', 'The chart', 'The sky at your birth, drawn as astrologers draw it.'], ['kDasha', 'Your periods', 'Which planet rules which years.'], ['kYear', 'The year ahead', 'Twelve months, one card for each.'], ['kAsk', 'Ask Claude', 'Your question about work, love or anything else in this chart.']];
+    /** the question that everybody has who knows a sign from a newspaper */
+    const otherSigns = (nc) => `<p class="ks-note">The Sun stood in <b>${rashiPrimary(nc.pts.Sun.d.sign)}</b>. A Western horoscope may say another sign: India counts from the stars, the West from the beginning of spring, and the two are about 24 degrees apart.</p>`;
+    const DOORS = [['kChart', 'The chart', 'The sky at your birth, drawn as astrologers draw it.'], ['kDasha', 'Your periods', 'Which planet rules which years.'], ['kYear', 'The year ahead', 'Twelve months, one card for each.'], ['kAsk', 'Ask Claude', 'Claude, an AI, answers on work, love or anything else in this chart.']];
     const doors = () => `<div class="ks-doors">${DOORS.map(([id, name, line]) => `<button type="button" data-ksec="${id}"${id === 'kAsk' ? ' class="ask"' : ''}><b>${name}</b><span>${line}</span></button>`).join('')}</div>`;
 
     function signature(nc, C, run) {
@@ -138,7 +141,7 @@ export function init() {
       ctx = { nc, C, A_, X };
       const run = kRunning(C, kNow());
       const sky = birthSkyHTML(KI.helio, nc.jd, { title: 'The sky at this birth', fly: 'Fly through it' });
-      if (LV() === 1) return `<div class="ks ks-first" data-ks>${sky}${firstCards(nc, C, run)}${doors()}</div>`;
+      if (LV() === 1) return `<div class="ks ks-first" data-ks>${sky}${firstCards(nc, C, run)}${doors()}${otherSigns(nc)}</div>`;
       return `<div class="ks" data-ks>${sky}${signature(nc, C, run)}
         <div class="ks-grid">${chartCard(nc)}<div class="ks-card ks-side"><div class="ks-h"><h3>${tr('Planets')}</h3><span class="ks-sub">${tr('tap one for its story')}</span></div>${planetCards(nc, C)}</div></div>
         ${timeline(nc, C)}${LV() >= 2 ? highlights(nc, C, A_) : ''}</div>`;

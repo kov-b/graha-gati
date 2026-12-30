@@ -65,6 +65,7 @@ let kGochar = null;
   ];
   // a page that somebody opened on the map stays open on every level, and the menu shows it while it is
   const K_SECTIONS = () => K_SECTIONS_ALL().filter((x) => x[3] <= LV() || x[0] === S.kSec);
+  const GG_EXAMPLE_NAME = (window.GG_EXAMPLE || { label: 'A made-up person' }).label;
   /** where to begin: the beginner's menu. The other pages of that level are on the map (ADR 0197) */
   const K_FIRST = ['kOverview', 'kChart', 'kDasha', 'kYear', 'kAsk'];
   // small line icons for the section list
@@ -564,13 +565,15 @@ export function init() {
    // the chart draws itself in when a different chart or style comes up
   /** the twelve fields in the words of somebody who doesn't know them */
   const FIELDS = ['You yourself', 'Money and speech', 'Courage, brothers and sisters', 'Home and mother', 'Children and ideas', 'Daily work, debts, illness', 'Partner', 'Change and what is hidden', 'Luck, father, faith', 'Career', 'Gains and friends', 'Loss, sleep, far places'];
+  /** what tradition says that each planet brings into its field, in a few words */
+  const BRINGS = { Sun: 'confidence and authority', Moon: 'feelings, comfort, the public', Mars: 'energy and courage', Mercury: 'a quick mind and speech', Jupiter: 'wisdom and good fortune', Venus: 'love, beauty and ease', Saturn: 'patience, work and time', Rahu: 'ambition and what is foreign', Ketu: 'insight and letting go' };
   function firstChart(C, nc, { rv, styleSeg, few, d9, glance }) {
     const here = (h) => K.G9A.filter((id) => C.H[id] === h), held = FIELDS.map((_, i) => i + 1).filter((h) => here(h).length), empty = FIELDS.map((_, i) => i + 1).filter((h) => !here(h).length);
-    const rows = held.map((h) => `<li><b class="num">${h}</b><span>${FIELDS[h - 1]}</span><span class="kf-who">${here(h).map((id) => `<span>${chipHTML(id, 'xs')} ${PN(id)}</span>`).join('')}</span></li>`).join('');
+    const rows = held.map((h) => `<li><b class="num">${h}</b><span>${FIELDS[h - 1]}</span><span class="kf-who">${here(h).map((id) => `<span>${chipHTML(id, 'xs')} ${PN(id)}</span>`).join('')}</span><small>${here(h).map((id) => BRINGS[id]).join('; ')}</small></li>`).join('');
     return `<div class="panel span2 k-first" id="kChart"><div class="panel-head"><h2>The chart</h2><div class="side">${styleSeg}</div></div>
       <p class="panel-desc">The sky at the birth, as astrologers in India draw it. The twelve fields are the parts of a life. The first has the slanted line: there the sky was rising, in ${rashiPrimary(nc.lagnaSign)}.</p>
-      <div class="kf-two"><div class="k-charts${rv}"><div class="k-chart">${kChartSVG(nc, C, 1, '', rashiPrimary(nc.lagnaSign))}</div></div>
-        <div class="kf-list"><h3>Who stands where</h3><ol>${rows}</ol><p>Nobody stands in ${kAndList(empty.map(String))}. That is usual: tradition then looks at the planet that rules the field.</p></div></div>
+      <div class="kf-two"><div class="k-charts${rv}"><div class="k-chart">${kChartSVG(nc, C, 1, '', '')}</div><p class="kf-key"><b>As</b> is the ascendant: the point that was rising. <b>Ra</b> and <b>Ke</b>, Rahu and Ketu, are where the Moon’s path crosses the Sun’s; they count as planets here. The number behind a planet is its degree in the sign${C.planets.some((p) => p.retro) ? ', <b>R</b> that it seemed to move backward' : ''}. <a href="/?sky=1">See how the sky becomes this drawing</a> <button type="button" class="lnk" data-hk="share-chart">Share it as a picture</button></p></div>
+        <div class="kf-list"><h3>Who stands where, and what tradition says they bring</h3><ol>${rows}</ol><p>No field is bad in itself. These are empty, as some are in every chart: ${empty.map((h) => `<span class="nw"><b class="num">${h}</b> ${FIELDS[h - 1].toLowerCase()}</span>`).join(', ')}.</p></div></div>
       ${kFold('The day of the birth in the Indian calendar', `<dl class="kv">${few.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`, 2)}${kFold('The finer drawing beside it (navamsa)', `<div class="k-charts">${d9}</div>`, 2)}${kFold('What an astrologer notes first', glance, 2)}</div>`;
   }
   KB.kChart = (C, A_, X, nc) => {
@@ -766,6 +769,7 @@ export function init() {
         <p class="panel-desc">Nine planets take turns ruling a life, as tradition has it. The star of the Moon at the birth decides who begins. The dot is today.</p>
         ${KS.timeline(nc, C)}
         <div class="kf-cards">${card('Now', `${PN(run.md.lord)}’s years`, `until ${fmtDate(run.md.ej)}`, run.md.lord)}${card('Inside them', PN(run.ad.lord), `until ${fmtDate(run.ad.ej)}`, run.ad.lord)}${next ? card('After that', `${PN(next.lord)}’s years`, `until ${fmtDate(next.ej)}`, next.lord) : ''}</div>
+        <p class="kf-more"><button type="button" class="lnk" data-k-dasha-ics>Put the changes of the next ten years into my calendar</button></p>
         ${kFold('What the old text says of these two', reading, 2)}${kFold('Every period with its dates', `<div class="k-tree">${tree}</div>`, 2)}</div>`;
     }
     return `<div class="panel span2" id="kDasha"><div class="panel-head"><h2>${T('dashaTitle')} <button type="button" class="help" data-gloss="dasha" aria-label="Explain">?</button></h2><div class="side"><button type="button" class="btn quiet" data-k-chain>Today</button><button type="button" class="btn quiet" data-k-dasha-ics title="Every major, sub- and sub-sub-period that begins in the next ten years, as calendar events">${tr('Period changes to calendar')}</button><span class="eyebrow">${S.dashaYear === 'savana' ? '360-day' : '365.25-day'} years</span></div></div>
@@ -823,7 +827,7 @@ export function init() {
     // the friendly first screen (studio.js): signature cards, the interactive chart, planet cards, the life timeline
   KB.kOverview = (C, A_, X, nc) => {
     const n = S.natal, born = kBornLine(n, nc);
-    return `<div class="panel span2 ks-panel" id="kOverview"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${n.tu ? 'rising sign unknown' : `${rashiPrimary(nc.lagnaSign)} rising`}</small></h2><span class="eyebrow">born ${born}</span></div>${LV() > 1 ? marginHTML(n, nc) : ''}${KS.html(nc, C, A_, X)}</div>`;
+    return `<div class="panel span2 ks-panel" id="kOverview"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${n.tu ? 'rising sign unknown' : `${rashiPrimary(nc.lagnaSign)} rising`}</small></h2><div class="side"><span class="eyebrow">born ${born}</span>${LV() === 1 && n.label === GG_EXAMPLE_NAME ? '<button type="button" class="btn primary" data-k-add>Use your own birth</button>' : ''}</div></div>${LV() > 1 ? marginHTML(n, nc) : ''}${KS.html(nc, C, A_, X)}${LV() === 1 ? marginHTML(n, nc) : ''}</div>`;
   };
   KB.kAsk = () => kAskHTML();
   KB.kFamily = () => familyHTML();

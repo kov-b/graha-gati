@@ -102,7 +102,7 @@ export function starMapHTML(pages: Record<string, Page>, here: string): string {
   };
   return `<svg class="sm-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${lines}</svg>${SKIES.map(
     ([name, x, y, stars]) =>
-      `<section><h3 style="--x:${x};--y:${y}">${esc(name)}</h3><ul>${stars.map(star).join('')}</ul></section>`,
+      `<section><h3 style="--x:${x};--y:${y}">${esc(name)}${stars.some(([id]) => pages[id]!.level < 2) ? '' : ' <small>for later</small>'}</h3><ul>${stars.map(star).join('')}</ul></section>`,
   ).join('')}`;
 }
 
@@ -110,7 +110,7 @@ export function starMapHTML(pages: Record<string, Page>, here: string): string {
 export const STARS: string[] = SKIES.flatMap(([, , , stars]) => stars.map((s) => s[0]));
 
 let dialog: HTMLDialogElement | null = null;
-export function openStarMap(pages: Record<string, Page>, here: string, go: (id: string) => void): void {
+export function openStarMap(pages: Record<string, Page>, here: string, few: boolean, go: (id: string) => void): void {
   if (!dialog) {
     dialog = document.createElement('dialog');
     dialog.className = 'modal starmap';
@@ -121,9 +121,16 @@ export function openStarMap(pages: Record<string, Page>, here: string, go: (id: 
       const star = t.closest<HTMLElement>('[data-map-go]');
       if (star || t === dialog || t.closest('[data-map-close]')) dialog!.close();
       if (star) go(star.dataset.mapGo!);
+      const names = t.closest<HTMLElement>('[data-map-names]');
+      if (names) {
+        dialog!.classList.remove('sm-few');
+        names.remove();
+      }
     });
   }
-  dialog.innerHTML = `<header><h2 id="smTitle">All pages, as a sky</h2><p>The bright stars are where to begin. The small ones go deeper.</p><button type="button" class="btn quiet sm" data-map-close>Close</button></header><div class="sm-sky">${starMapHTML(pages, here)}</div>`;
+  // whoever begins reads the names of the large stars; the small ones say theirs when they are touched, or all at once
+  dialog.classList.toggle('sm-few', few);
+  dialog.innerHTML = `<header><h2 id="smTitle">All pages, as a sky</h2><p>The bright stars are where to begin. The small ones go deeper.${few ? ' <button type="button" class="sm-all" data-map-names>Name them all</button>' : ''}</p><button type="button" class="btn quiet sm" data-map-close>Close</button></header><div class="sm-sky">${starMapHTML(pages, here)}</div>`;
   dialog.showModal();
   dialog.querySelector<HTMLElement>('[aria-current="page"]')?.focus();
 }
