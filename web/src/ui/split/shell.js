@@ -194,7 +194,7 @@ export function init() {
       const pages = {};
       for (const b of document.querySelectorAll('#tabBar [data-tab]')) { const id = b.dataset.tab; pages[id] = { name: b.textContent.trim(), line: SKY_LINES[id], level: ['panchang', 'find'].includes(id) ? 1 : 0 }; }
       for (const [id, name, line, lvl] of K_SECTIONS_ALL()) pages[`k:${id}`] = { name, line, level: K_FIRST.includes(id) ? 0 : lvl };
-      openStarMap(pages, S.mode === 'kundali' ? `k:${kSection()}` : st.tab, (id) => { if (id.startsWith('k:')) goSection(id.slice(2), 0); else { openFromIndex(id); toTop(); } });
+      openStarMap(pages, S.mode === 'kundali' ? `k:${kSection()}` : st.tab, S.level === 1, (id) => { if (id.startsWith('k:')) goSection(id.slice(2), 0); else { openFromIndex(id); toTop(); } });
     }
     document.addEventListener('click', (e) => { if (e.target.closest('[data-map-open]')) map(); });
 

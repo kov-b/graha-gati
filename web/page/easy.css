@@ -650,3 +650,89 @@ body:not(.mode-kundali) #kTabs {
     display: none;
   }
 }
+
+/* ---------- what two first-time visitors stumbled over (30 December 2026) ---------- */
+.kf-list li {
+  grid-template-rows: auto auto;
+  padding: 7px 0;
+  row-gap: 0;
+}
+.kf-list small {
+  grid-column: 2 / -1;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--fg-2);
+}
+.kf-key {
+  margin: 10px 2px 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--fg-2);
+}
+.sm-all {
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--s-gold);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.sm-few .sm-star:is(.l2, .l3) b {
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.sm-few .sm-star:is(.l2, .l3):is(:hover, :focus-visible) b {
+  opacity: 1;
+}
+@media (max-width: 899.98px), (max-height: 619.98px) {
+  .sm-few li:has(:is(.l2, .l3)) {
+    display: none;
+  }
+}
+/* in the birth chart a beginner needs neither a second "Ask", nor a second map, nor a place for tonight's sky */
+.lvl-1.mode-kundali .top-actions :is(#locBtn, .demo-link) {
+  display: none;
+}
+@media (min-width: 1000px) {
+  .lvl-1.mode-kundali #mapBtn {
+    display: none;
+  }
+}
+.kf-two .sc-centre :is(b, small, span) {
+  display: none;
+}
+
+.ks-note {
+  margin: 0 4px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--fg-2);
+  max-width: 90ch;
+}
+.kf-key :is(a, .lnk),
+.kf-more .lnk {
+  min-height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.kf-key .lnk {
+  margin-left: 10px;
+}
+.kf-more {
+  margin: 0 18px 14px;
+  font-size: 14px;
+}
+.starmap h3 small {
+  font: 400 14px var(--f-ui);
+  color: #b9bfe6;
+}
