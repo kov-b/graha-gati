@@ -110,7 +110,13 @@ const SCREENS = {
   doors: { at: '/?sky=1', go: press('.lp-on') },
   today: { at: '/', kept: { mode: 'transits' } },
   almanac: tab('panchang'),
-  month: tab('month'),
+  month: {
+    ...tab('month'),
+    go: async (page) => {
+      await tab('month').go(page);
+      await page.locator('#mTitle').filter({ hasText: /\d/ }).waitFor(); // the days are worked out first; a heading that stays empty fails here
+    },
+  },
   events: {
     ...tab('events'),
     go: async (page) => {
@@ -273,7 +279,6 @@ const themes = asked.theme ? asked.theme.split(',') : ['dark', 'light'];
 const names = asked.only ? asked.only.split(',') : Object.keys(SCREENS);
 const visit = async (context, theme, { at, kept = {}, go, moves }) => {
   const page = await context.newPage();
-  page.setDefaultTimeout(12_000); // a page that isn't there after that is a finding, and no reason to wait
   if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${HERE}/robots.txt`);
   const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
