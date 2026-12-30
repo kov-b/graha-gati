@@ -81,7 +81,7 @@
       "rashi",
       "Rashi",
       "राशि",
-      "One of twelve 30° signs of the sidereal zodiac, from Mesha to Meena. Rashi drishti (aspects) and houses in this page are counted sign to sign."
+      "One of twelve 30° signs of the sidereal zodiac, from Mesha to Meena. The aspects of the planets and the houses are counted sign to sign in this page."
     ],
     [
       "nakshatra",
@@ -123,7 +123,7 @@
       "drishti",
       "Drishti",
       "दृष्टि",
-      "Rashi aspects: every graha sees the 7th sign from itself; Mars also sees the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th. Nodal aspects vary by tradition and are not shown."
+      "Graha drishti, the aspects of the planets, counted here by whole signs: every graha sees the 7th sign from itself; Mars also sees the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th. Whether Rahu and Ketu aspect at all varies by tradition: here they do as Jupiter does, and Settings can change it. Rashi drishti is something else: the aspects of the signs in Jaimini's system."
     ],
     [
       "tithi",
@@ -285,7 +285,7 @@
       "houses",
       "Houses (bhava) and the double transit",
       "भाव",
-      "The twelve houses are counted from the ascendant (or, as a second frame, from the Moon). 1 self and body, 2 wealth and speech, 3 siblings and effort, 4 home and mother, 5 children and intellect, 6 debts and disease, 7 spouse and partnerships, 8 hidden matters, sudden change and inheritance, 9 fortune and father, 10 career and status, 11 gains, 12 losses and liberation. A house is activated in transit when a planet occupies it, when its lord is well placed, or when a planet aspects it by rashi drishti (every planet sees the 7th from itself; Mars also the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th). Jupiter and Saturn together touching the same house — by occupation or aspect — is the double transit."
+      "The twelve houses are counted from the ascendant (or, as a second frame, from the Moon). 1 self and body, 2 wealth and speech, 3 siblings and effort, 4 home and mother, 5 children and intellect, 6 debts and disease, 7 spouse and partnerships, 8 hidden matters, sudden change and inheritance, 9 fortune and father, 10 career and status, 11 gains, 12 losses and liberation. A house is activated in transit when a planet occupies it, when its lord is well placed, or when a planet aspects it (graha drishti: every planet sees the 7th from itself; Mars also the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th). Jupiter and Saturn together touching the same house — by occupation or aspect — is the double transit."
     ],
     [
       "lords",
@@ -435,7 +435,7 @@
       "ask",
       "Ask about this chart",
       "प्रश्न",
-      "The Ask box sends Claude your question, the earlier questions and answers in the box, and a short summary of this chart: the ascendant, also in the navamsa; each planet's sign, house, star and dignity, and whether it is retrograde; the house lords and the aspects; the order of the chara karakas when the birth time is known; the names of the planetary periods that run now and come next, without dates; and where the planets are today. No name, birth date, birth time, place or degree is sent, though the day of birth could be worked out from the signs and houses. \"What is sent with each question\", under the box, shows the exact text. A question that code can answer, such as which sign the Moon is in, is answered without Claude, and before an answer is shown, code checks what it says about positions against this chart. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and Claude is told never to predict lifespan."
+      "The Ask box sends Claude your question, the earlier questions and answers, and a short summary of this chart: its settings (ayanamsa, house system, nodes); the ascendant with its star, also in the navamsa; each planet's sign, house, star, lord of that star and dignity, and whether it is retrograde, combust or vargottama; the house lords and the aspects; the chara karakas, or a note when the birth time is unknown; the periods that run now and come next, without their dates; today's date and where the planets are today. No name, birth date, birth time, place or degree is sent, though the day of birth could be worked out from the signs and houses. \"What is sent with each question\", under the box, shows the exact text. What code can answer, such as the Moon's sign, is answered without Claude, and code checks the positions in an answer before it is shown. Answers are generated text in the Parashari idiom: a study aid that can be wrong, not a verdict, and Claude is told never to predict lifespan."
     ],
     [
       "ahead",
