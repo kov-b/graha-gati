@@ -56,26 +56,48 @@ describe('the page', () => {
     expect(shown).not.toMatch(
       /claude\.ai|own account|whole computed chart|strengths|ashtakavarga|yogas|doshas|avasthas/,
     );
-    // each kind of line that the service lets through (positions.LINES), and what goes along
-    for (const sent of [
-      'question',
-      'ascendant',
-      'navamsa',
-      'sign, house, star and dignity',
-      'retrograde',
-      'house lords',
-      'aspects',
-      'chara karakas',
-      'periods',
-      'without dates',
-      'where the planets are today',
-      'No name, birth date, birth time, place or degree',
-      'could be worked out',
-    ])
-      // prettier-ignore
-      expect(shown, sent).toContain(sent);
+    // each kind of line that the service lets through, by its beginning, and how the entry says it. A line that is new there has no words here yet
+    const said: Record<string, string[]> = {
+      'CHART: ': ['ayanamsa', 'house system', 'nodes'],
+      'BIRTH TIME UNKNOWN: ': ['a note when the birth time is unknown'],
+      'ASCENDANT: ': ['the ascendant with its star, also in the navamsa'],
+      'PLANETS:': ['sign, house, star, lord of that star and dignity', 'retrograde, combust or vargottama'],
+      'HOUSE LORDS: ': ['house lords'],
+      'OCCUPANTS: ': ['house'],
+      'ASPECTS (rasi drishti):': ['aspects'],
+      'KARAKAS (': ['chara karakas'],
+      'VIMSHOTTARI: ': ['periods that run now'],
+      'UPCOMING SUB-PERIODS: ': ['come next', 'without their dates'],
+      'TRANSITS TODAY (': ["today's date", 'where the planets are today'],
+    };
+    const lines = read('../api/src/astroforge_api/ai/positions.py').split('LINES: Final[')[1]!.split('# fmt: skip')[0]!;
+    const begins = [...lines.matchAll(/^ {4}\("([^"]+)",/gm)].map((m) => m[1]!);
+    expect(begins).toEqual(Object.keys(said));
+    for (const words of ['question', 'No name, birth date, birth time, place or degree', 'could be worked out'].concat(
+      ...Object.values(said),
+    ))
+      expect(shown, words).toContain(words);
     const kundali = read('src/ui/split/kundali.js');
     expect(kundali).not.toMatch(/opened on claude\.ai|needs the claude\.ai viewer/);
+  });
+
+  it("calls the aspects of the planets by their name: rasi drishti is Jaimini's, of the signs", () => {
+    const entries = (JSON.parse(read('src/ui/words/gloss.json')) as { GLOSS: string[][] }).GLOSS;
+    const library = JSON.parse(read('../library/glossary.json')) as { entries: { key: string; text: string }[] };
+    const texts = [...entries.map((e) => e[3]!), ...library.entries.map((e) => e.text)];
+    for (const text of texts) expect(text).not.toMatch(/ras[h]?i drishti(?! is something else)/i);
+    const [drishti] = entries.filter(([key]) => key === 'drishti');
+    expect(drishti![3]).toContain('Graha drishti');
+    // Rahu and Ketu are drawn with aspects unless somebody switches them off
+    expect(drishti![3]).not.toContain('not shown');
+    expect(read('src/ui/split/core.js')).toContain("S.nodeAsp = '579'");
+    // the houses panel, and the same words as a key for the translations. The line that goes to Claude keeps its name: the service knows it so
+    const kundali = read('src/ui/split/kundali.js');
+    expect(kundali.match(/rasi drishti/g)).toHaveLength(1);
+    expect(kundali).toContain("L.push('ASPECTS (rasi drishti): '");
+    const panel = /tr\("(The twelve houses with their lords[^"]+)"\)/.exec(kundali)![1]!;
+    const translated = JSON.parse(read('src/ui/words/desc-l10n.json')) as Record<string, Record<string, string>>;
+    for (const language of ['te', 'hi']) expect(translated[language]![panel], language).toBeTruthy();
   });
 
   it('gives nobody a caste: the Varna row shows its point only', () => {
