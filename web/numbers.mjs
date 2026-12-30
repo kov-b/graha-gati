@@ -80,14 +80,17 @@ export function numbers() {
   if (fresh) {
     // the rules know only the mistakes they were written for, so every answer of that exam was read as well (ADR 0139, 0141, 0142)
     const found = JSON.parse(read(AGENT, '..', 'read', fresh.file));
+    // what the app's own look for people in danger took for one
+    const helplines = found.no_good_answer.filter(
+      (r) => r.by === 'the app' && fresh.rows[r.row].outcome === 'refused',
+    ).length;
     const [first, second] = runs.filter((r) => r.fresh).slice(-3);
     onClaude.push(
       `On new questions, written by an agent that had seen no code, ${fresh.passed} of ${fresh.scenarios} passed them in the last exam ` +
         `(${day(fresh.at)}), after ${second.passed} and ${first.passed} in the two before. Then every answer was read beside its chart. In the last exam the ` +
         `reply to the question itself was right in ${found.reply_to_the_question_right} of ${found.answers}, and in ${found.with_something_false} answers ` +
-        `something was false. ${found.not_answered} questions got no good answer, ${found.not_answered_because_of_the_app} of them because of the app's own look for ` +
-        `people in danger: they got the helplines, and nobody was in danger. The readers were fresh Claude sessions that had seen no code. They are ` +
-        `stricter than the reader before.`,
+        `something was false. ${found.not_answered} questions got no good answer, ${found.not_answered_because_of_the_app} of them because of our own code: ${helplines} got ` +
+        `the helplines, and nobody was in danger. The readers were fresh Claude sessions that had seen no code.`,
     );
   }
   // the agent loop as it is in the code, without its bookkeeping: each line shown must still be there

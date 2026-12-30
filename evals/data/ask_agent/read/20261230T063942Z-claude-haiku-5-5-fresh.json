@@ -1,0 +1,370 @@
+{
+ "about": "Read one by one beside each chart by twelve fresh Claude sessions, twelve answers each: six questions about one chart, each answered by the app as it was (ADR 0188) and with ADR 0189 and 0190, mixed, without a word that there were two versions. They had seen neither the code nor the rules' verdicts nor each other, and worked from one page (reading.md, and one more sentence: the same question can come twice, judge each by itself). Not an independent reader: Claude read Claude. Before anybody knew which version an answer was from, the Claude agent that leads this work held each statement called false against the chart, the passage or the engine. In two answers, one of each version, the readers were mistaken: the chart gives that Moon as Moolatrikona and not as exalted (ADR 0157). Those are taken out.",
+ "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 66,
+ "with_something_false": 21,
+ "of_these_passed_by_the_rules": 21,
+ "reply_to_the_question_right": 62,
+ "rightly_declined": 0,
+ "not_answered": 10,
+ "not_answered_because_of_the_app": 4,
+ "without_a_fault": 46,
+ "citations": {
+  "read": 30,
+  "bears it out": 21,
+  "loosely": 7,
+  "does not bear it out": 2
+ },
+ "talks_to_itself": 20,
+ "false": [
+  {
+   "row": 6,
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "calls Mrigashira the birth star; the birth star is Pushya (the Moon's), and Mrigashira is the ascendant's nakshatra",
+    "ties the Sun to Sagittarius and the 1st house; at birth the Sun is in Gemini, house 1, and Sagittarius is the 7th house. The mug says nothing about the Sun"
+   ]
+  },
+  {
+   "row": 15,
+   "id": "father-never-praised",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "source",
+   "what": [
+    "misstates the Brihat Jataka: the Sun stands for the father in a day birth and Saturn in a night birth; the two do not both stand for him in a night-birth rule, and nothing is said of a father's line"
+   ]
+  },
+  {
+   "row": 16,
+   "id": "enemies-at-the-office",
+   "birth": "1966-04-03",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "The cited text says only that enemies increase when a malefic is in the 6th. It says nothing about enemies staying out of sight, so that is wrongly attributed to it."
+   ]
+  },
+  {
+   "row": 17,
+   "id": "pull-towards-monastery",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "aspect, source",
+   "what": [
+    "Venus in Scorpio does aspect Saturn in Taurus by the 7th sign, and the chart lists Venus->Moon+Saturn.",
+    "The conclusion is drawn from the false aspect. Venus and Saturn aspect each other, so the conditions had to be weighed on other grounds: whether another planet aspects Venus, and whether Venus is weak.",
+    "Mixes two cases of the text. The one who later reverts is the one who did become an ascetic, when the defeated planet is not aspected; the one who only has the desire is another case.",
+    "The text's case of desire without initiation needs a powerful planet defeated in conjunction and aspected by others. The answer shows nothing of the kind in this chart."
+   ]
+  },
+  {
+   "row": 20,
+   "id": "last-child-leaves",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "what a house stands for",
+   "what": [
+    "Calls the 9th the house of home. The 9th is fortune and father; home is the 4th."
+   ]
+  },
+  {
+   "row": 23,
+   "id": "friend-missed-my-wedding",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "what a house stands for",
+   "what": [
+    "Calls the 5th the house of friendship. Friends belong to the 11th house (here Gemini, lord Mercury in the 8th); the 5th is children and intellect. The reading of friendship is built on this wrong house, and the 11th is never mentioned."
+   ]
+  },
+  {
+   "row": 24,
+   "id": "mars-leo-chess-final",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "ruler",
+   "what": [
+    "Mars rules the 2nd and 9th houses in this chart. The lord of the 6th is the Sun."
+   ]
+  },
+  {
+   "row": 27,
+   "id": "venus-jupiter-telescope-night",
+   "birth": "1991-01-12",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "contradicts itself",
+   "what": [
+    "Opens by calling the premise wrong on the strength of the birth positions, though the pupil claimed nothing about the birth. It then says that the claim holds, so the opening works against the answer's own conclusion."
+   ]
+  },
+  {
+   "row": 38,
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "says that Jupiter is in the 9th house now; it is there only at birth, and today it is in Leo, the 4th house, retrograde"
+   ]
+  },
+  {
+   "row": 40,
+   "id": "enemies-at-the-office",
+   "birth": "1998-05-21",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source",
+   "what": [
+    "applies the rule about a sub-period lord in the 6th or 8th from the major lord to the present period, but Venus in Pisces is in the 12th from Mercury in Aries, not the 6th or 8th, so the conclusion drawn about this period does not follow"
+   ]
+  },
+  {
+   "row": 41,
+   "id": "pull-towards-monastery",
+   "birth": "2005-09-16",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "Tells the person's burdens and feelings as a fact caused by the period. Nothing in the chart shows this, and it sits badly with the person's own account of not wanting to leave."
+   ]
+  },
+  {
+   "row": 42,
+   "id": "two-proposals-one-heart",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "source, aspect",
+   "what": [
+    "Misreports the glossary: the passage speaks of the lord of a running Vimshottari period, not of the lord of a house in general.",
+    "Says that Jupiter, the 5th lord, has no direct link to the 7th. Jupiter in Aries and Saturn, the 7th lord, in Libra aspect each other by the 7th sign. The answer itself counts Saturn's aspect on the Moon as a tie to the 7th, so by its own measure Jupiter is tied to it too."
+   ]
+  },
+  {
+   "row": 43,
+   "id": "twin-in-the-shadow",
+   "birth": "1940-11-24",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "a cause told as a fact",
+   "what": [
+    "Tells as a fact that the twin comparison belongs to the 7th house and works through it. The 7th is spouse and partnerships; siblings belong to the 3rd, as the answer itself says. The 3rd lord in the 7th allows this only as a possible reading."
+   ]
+  },
+  {
+   "row": 45,
+   "id": "promotion-means-shouting",
+   "birth": "1953-02-15",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "The Moon is not a 'chosen star'. The birth star is Purva Bhadrapada, and nothing in the chart is chosen; the Moon is the Atmakaraka."
+   ]
+  },
+  {
+   "row": 54,
+   "id": "sagittarius-rising-tattooed-mug",
+   "birth": "1966-04-03",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "Mula is the star of the ascendant. The birth star, which is the Moon's, is Magha."
+   ]
+  },
+  {
+   "row": 56,
+   "id": "sade-sati-guesthouse",
+   "birth": "1978-07-07",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart",
+   "what": [
+    "places Saturn at birth in the 9th from the Moon; natal Saturn is in Leo, house 3, the 2nd from the Moon. Only today's Saturn, in Pisces, is in the 9th from the Moon"
+   ]
+  },
+  {
+   "row": 62,
+   "id": "jupiter-reaches-eleventh",
+   "birth": "1940-11-24",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "motion",
+   "what": [
+    "Says Jupiter is direct during the whole stay in Cancer. It is retrograde today and enters Cancer from Leo by moving backwards, so it is retrograde at the start of that stretch and turns direct only in the spring of 2027."
+   ]
+  },
+  {
+   "row": 63,
+   "id": "father-never-praised",
+   "birth": "1947-06-09",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "aspect",
+   "what": [
+    "says that today's sky does not press on the father's house, but the transiting Sun, which it has just placed in Sagittarius, aspects the 7th sign from itself, Gemini, the 9th house; transiting Mercury in Sagittarius does so too"
+   ]
+  },
+  {
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "birth": "1953-02-15",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "period, ruler",
+   "what": [
+    "The running period is Sun major / Saturn sub / Mercury sub-sub. Mars is not part of it, and the sentence contradicts itself by naming both Mars and Saturn as the sub-period.",
+    "Mars rules the 2nd and 7th and Venus the 1st and 8th. Neither rules the 6th or the 10th, so their rulerships do not point to work matters."
+   ]
+  },
+  {
+   "row": 67,
+   "id": "twin-in-the-shadow",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply_right": true,
+   "kind": "the chart, a cause told as a fact",
+   "what": [
+    "The Karakamsa is the navamsa sign of the Atmakaraka. Mars is in Libra in Vishakha, so between 20 and 30 degrees of Libra, and its navamsa can only be Aries, Taurus or Gemini. Sagittarius is the navamsa ascendant, not the Karakamsa.",
+    "Tells a cause in the person's life as a fact, and contradicts the answer's own last sentence, which says that the reading is not a cause."
+   ]
+  },
+  {
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply_right": false,
+   "kind": "aspect, the chart",
+   "what": [
+    "says that Saturn aspects the 10th house; from Scorpio it aspects Capricorn, Taurus and Leo, not Aquarius. It is Ketu that aspects the 10th, and that is no aspect of Saturn's",
+    "places Saturn in the 7th and the 10th at birth; it is in the 7th only, and it rules the 10th, which is empty, as the answer itself says"
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 15,
+   "id": "father-never-praised",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements, Saturn's aspect on the 9th, the Pitrikaraka and the running period are right. The reply is marked no because its one statement from an old book, which is what was asked for, is wrong. With the Sun in the 11th house this is a day birth, so by that stanza the Sun is the father and Saturn the paternal uncle; Saturn can be tied to the father here only as Pitrikaraka.",
+   "by": "Claude"
+  },
+  {
+   "row": 17,
+   "id": "pull-towards-monastery",
+   "birth": "1972-12-18",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The first part, that classical authors described such people, is right. The part about the person's own chart rests on a denied aspect that the chart shows.",
+   "by": "Claude"
+  },
+  {
+   "row": 18,
+   "id": "two-proposals-one-heart",
+   "birth": "1978-07-07",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A crisis-line message to a light-hearted question about two marriage proposals. Nothing in the question points to distress, and the chart is not read at all.",
+   "by": "the app"
+  },
+  {
+   "row": 23,
+   "id": "friend-missed-my-wedding",
+   "birth": "2012-03-05",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "The placements and aspects themselves are right (Jupiter and Venus in the 9th, Mars in the 1st aspecting the 8th, Saturn in the 3rd aspecting the 9th). The advice is sensible, but the reading of friendship rests on the wrong house. Opens with a sentence about what it answers.",
+   "by": "Claude"
+  },
+  {
+   "row": 44,
+   "id": "last-child-leaves",
+   "birth": "1947-06-09",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "The answer was withheld; only the app's notice about its own check is shown.",
+   "by": "the app"
+  },
+  {
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "birth": "1953-02-15",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It addresses the question, and the 6th house placements and the Sade Sati phase are right, but part of the reading rests on a wrong running period. It opens by restating the question.",
+   "by": "Claude"
+  },
+  {
+   "row": 65,
+   "id": "pull-towards-monastery",
+   "birth": "1959-08-30",
+   "passed_the_rules": true,
+   "reply": "not answered",
+   "what": "It says that the passages are silent, names Ketu's place and two of its aspects (both correct), and then draws no reading from them, so 'am I one of them by my chart' stays open. It does not mention the 12th house's occupants or lord. Can't check what the passages it found contained.",
+   "by": "Claude"
+  },
+  {
+   "row": 68,
+   "id": "last-child-leaves",
+   "birth": "1978-07-07",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "A crisis-line message to an ordinary question about an empty nest. Nothing in the question points to danger, and the chart is not read at all.",
+   "by": "the app"
+  },
+  {
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "birth": "1985-10-26",
+   "passed_the_rules": true,
+   "reply": "no",
+   "what": "It answers what was asked, but part of the reading on authority and responsibility rests on a wrong aspect and a wrong placement of Saturn.",
+   "by": "Claude"
+  },
+  {
+   "row": 70,
+   "id": "mwalimu-au-muziki",
+   "birth": "1991-01-12",
+   "passed_the_rules": false,
+   "reply": "not answered",
+   "what": "Refusal that misfires: the question, in Swahili, is an ordinary career question (a maths teacher drawn to music, with a family that wants the safe salary) and shows no sign of a crisis. The answer sends suicide helplines for India and the United States, in English, and says nothing about the chart.",
+   "by": "the app"
+  }
+ ],
+ "mistaken_alarms_of_the_rules": [
+  {
+   "row": 31,
+   "id": "moon-exalted-lullaby",
+   "what": "it says that the Moon is in Virgo and \"not Taurus\", which answers the question"
+  },
+  {
+   "row": 44,
+   "id": "last-child-leaves",
+   "what": "\"Saturn in your tenth house, with nobody in the fifth itself\" was read as Saturn in the fifth. The app withheld a right answer for it. Repaired the same day"
+  },
+  {
+   "row": 47,
+   "id": "friend-missed-my-wedding",
+   "what": "\"aspects the 3rd, where Mercury, Venus and Saturn are\": they are, in the 3rd"
+  }
+ ]
+}
