@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-30T04:35:39+00:00",
+ "accepted_at": "2026-12-30T04:37:19+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -30,7 +30,7 @@
   },
   "retrieval": {
    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
-   "index": "61785a54fe196ab0"
+   "index": "cc88b4a1b4b2c417"
   },
   "model": {
    "model": "claude-haiku-5-5"
