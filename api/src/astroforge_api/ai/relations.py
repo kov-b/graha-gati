@@ -185,9 +185,28 @@ _OCCUPIES: Final = re.compile(
 )
 
 
+# ---------- two in one place ----------
+_THESE: Final = rf"(?:the\s+|your\s+|natal\s+)*(?:{_G})\b(?!['’])(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)(?:the\s+|your\s+|natal\s+)*(?:{_G})\b(?!['’]))*"
+_ONE_PLACE: Final = r"(?:the\s+same|the|one|a|a\s+single|its|your)\s+(?:house|sign|bhava|rasi)"
+#: "Mars shares the house with Saturn", "Mars is in the same house as Saturn", "Mars and Saturn sit in one sign", "Mars is conjunct Saturn"
+_TOGETHER: Final = tuple(re.compile(p, re.IGNORECASE) for p in (
+    rf"(?P<a>{_THESE})\s+(?:also\s+)?(?:shares?|sharing)\s+{_ONE_PLACE}\s+with\s+(?P<b>{_THESE})",
+    rf"(?P<a>{_THESE})\s+(?:is|are|sits?|stands?|falls?|lies?)\s+(?:also\s+)?in\s+the\s+same\s+(?:house|sign|bhava|rasi)\s+as\s+(?P<b>{_THESE})",
+    rf"(?P<a>{_THESE})\s+(?:(?:both|all|also)\s+)*(?:are|sit|stand|fall|lie)\s+(?:both\s+|all\s+)?(?:together\s+)?in\s+(?:the\s+same|one|a\s+single)\s+(?:house|sign|bhava|rasi)\b(?P<b>)",
+    rf"(?P<a>{_THESE})\s+(?:both\s+|all\s+)?share\s+(?:the\s+same|one|a\s+single|a)\s+(?:house|sign|bhava|rasi)\b(?!\s+(?:with|lord|ruler))(?P<b>)",
+    rf"(?P<a>{_THESE})\s+(?:is|are)\s+(?:also\s+)?conjunct\b(?:\s+(?:with\s+)?(?P<b>{_THESE}))?",
+))  # fmt: skip
+
+
+#: another chart, a rule, or a time without its day, which isn't worked out here
+_ANOTHER_SKY: Final = re.compile(
+    r"\b(?:every|whenever|always|usually|generally|navamsa|D-?\d{1,2}|divisional|varga|chalit|years?|months?|until|will|neither|nor)\b|\bin (?:19|20)\d\d\b",
+    re.IGNORECASE,
+)
+
 #: a sentence with none of these words says nothing of the kind
 WORTH_IT: Final = re.compile(
-    r"\baspect|\bsees\b|\bdrishti\b|\bempty\b|\bunoccupied\b|\bvacant\b|\bno (?:natal |birth )?(?:planet|graha|occupant)|\bcombust\b|\bdebilitation\b|\bexaltation\b|\boccupies\b|\b(?:weak|strong)est\b|\bhouse (?:that |which )?(?:it|he|she) (?:also |itself )?(?:rules|owns)\b",
+    r"\bconjunct\b|\bshar(?:es?|ing) (?:\w+ ){1,3}(?:house|sign|bhava|rasi)\b|\bin (?:the same|one|a single) (?:house|sign|bhava|rasi)\b|\baspect|\bsees\b|\bdrishti\b|\bempty\b|\bunoccupied\b|\bvacant\b|\bno (?:natal |birth )?(?:planet|graha|occupant)|\bcombust\b|\bdebilitation\b|\bexaltation\b|\boccupies\b|\b(?:weak|strong)est\b|\bhouse (?:that |which )?(?:it|he|she) (?:also |itself )?(?:rules|owns)\b",
     re.IGNORECASE,
 )
 
@@ -500,6 +519,24 @@ def _states(sentence: str, chart: Chart) -> Iterable[Found]:
             )
 
 
+def _together(sentence: str, moments: Sequence[Sky], birth: Sky) -> Iterable[Found]:
+    """Two or more said to stand in one place. Wrong only when they do at none of the moments the sentence may mean, also not one of them
+    today beside the other at birth."""
+    for m in [m for pattern in _TOGETHER for m in pattern.finditer(sentence)]:
+        who = list(dict.fromkeys(_grahas(m["a"]) + _grahas(m["b"] or "")))
+        if (
+            len(who) < 2
+            or _denied(sentence[: m.start()])
+            or _OF_A_RULE.search(sentence)
+            or _ANOTHER_SKY.search(sentence)
+        ):
+            continue
+        skies = [*moments, birth]
+        so = any(all({x.signs[g], y.signs[g]} & {x.signs[who[0]]} for g in who) for x in skies for y in skies)
+        at = ", ".join(f"{g} in {SIGNS_EN[skies[0].signs[g]]}" for g in who)
+        yield Found(who[0], f"is together with {' and '.join(who[1:])}", "" if so else f"the engine has {at}")
+
+
 _IN_WORDS: Final = (
     "first",
     "second",
@@ -542,6 +579,7 @@ def read(
         *_aspects(sentence, reader),
         *_each_aspect(sentence, _Reader(chart, [*moments, *spoken_of], bool(reader.bases[1:])), uncut),
         *_states(sentence, replace(chart, combust=None) if dated else chart),
+        *_together(sentence, [*moments, *spoken_of], chart.birth),
     ]
     return (
         found

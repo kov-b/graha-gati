@@ -532,6 +532,8 @@ class PublicAsk:
             raise
         self.count(r)
         c, results = for_the_reader(r.completion), [r]
+        if not any(x.isalnum() for x in c.text):  # nothing came: no answer, so the chart's own facts stand in
+            raise GatewayError("an empty answer", [r.provider], 1)
         if health.marked(c.text):  # no answer to check: ``ask`` puts the fixed reply there
             return Written(c, [], claims.Report(), results)
         if tools is None:

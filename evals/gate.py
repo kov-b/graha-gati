@@ -31,7 +31,7 @@ from typing import Any
 
 import yaml
 
-from evals import DATA, INDEX, MODELS, ROOT, care
+from evals import DATA, INDEX, MODELS, ROOT, care, reader
 
 THRESHOLDS = DATA / "thresholds.yaml"
 BASELINE = DATA / "baseline.json"
@@ -323,6 +323,7 @@ def main() -> int:
         "care": care.care_suite,
         "tone": care.tone_suite,
         "cost": care.cost_suite,
+        "reader": lambda: reader.summary(reader.run()),
     }
     if INDEX.exists():
         suites["retrieval"] = retrieval_suite
