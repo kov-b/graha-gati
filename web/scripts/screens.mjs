@@ -85,7 +85,19 @@ const press = (selector) => async (page) => {
   await page.evaluate((s) => document.querySelector(s).click(), selector);
 };
 const tab = (name) => ({ at: '/', kept: { mode: 'transits' }, go: press(`[data-tab="${name}"]`) });
-const part = (id) => ({ at: '/?example=1', go: press(`[data-ksec="${id}"]`) });
+/** a section of the example chart. The address opens "Ask" when the page is ready, so a press before that was lost, and the check then looked
+ *  at "Ask" under another name (found on 30 December 2026). A visitor can't press that early: the menu isn't there yet */
+const ready = (page) => page.waitForFunction(() => performance.getEntriesByName('gg-ready').length > 0);
+const part = (id) => ({
+  at: '/?example=1',
+  go: async (page) => {
+    await ready(page);
+    await page.locator('#kAsk').waitFor();
+    await press(`[data-ksec="${id}"]`)(page);
+    await page.locator('#kAsk').waitFor({ state: 'detached' });
+    await page.locator(`[data-ksec="${id}"][aria-current="true"]`).first().waitFor({ state: 'attached' });
+  },
+});
 const SCREENS = {
   first: { at: '/' },
   moving: { at: '/', moves: true }, // for whoever has not asked for less motion: words that fade in must be readable, too
@@ -183,6 +195,7 @@ const SCREENS = {
         at: '/?example=1',
         kept: { level: 3 },
         go: async (page) => {
+          await ready(page);
           for (const at of ['[data-mode="transits"]', '[data-tab="natal"]', `[data-sec="${id}"]`])
             await press(at)(page);
           await page.locator(`#${id}`).first().waitFor();
@@ -194,6 +207,7 @@ const SCREENS = {
     at: '/?example=1',
     kept: { level: 3 },
     go: async (page) => {
+      await ready(page);
       for (const at of ['[data-mode="transits"]', '[data-tab="natal"]', '[data-sec="nAV"]']) {
         await press(at)(page);
         await page.waitForTimeout(300);
