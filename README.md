@@ -4,7 +4,7 @@ Graha Gati explains a birth chart in the tradition of Indian (Vedic) astrology. 
 answers in plain words. Code checks where the answer puts the planets before anybody sees it. Astrology is a tradition, not a science: the positions are
 checked, the reading is not.
 
-**Try it: <https://graha-gati.onrender.com>.** One press asks a ready question about a made-up person. Your own birth details work too. They stay in your browser:
+**Try it: <https://graha-gati.onrender.com>.** Here to look at the work? [What it is, and three things to do to check it](https://graha-gati.onrender.com/check/). One press asks a ready question about a made-up person. Your own birth details work too. They stay in your browser:
 only signs, houses, stars and the order of the chara karakas are sent. [From those anybody can work out the day of birth](docs/security-and-privacy.md). Nothing is stored here.
 
 ## Also here: an agent that tests AI tests
