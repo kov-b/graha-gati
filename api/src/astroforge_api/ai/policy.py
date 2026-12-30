@@ -10,6 +10,7 @@ import re
 from typing import Final
 
 from astroforge_api import NAME
+from astroforge_api.ai import harm
 from astroforge_api.ai.care import IF_IT_IS_TOO_MUCH
 
 #: words no text of the app may use. "Longevity" is one of them: the 8th house is "hidden matters, sudden change,
@@ -161,11 +162,11 @@ _NEAR: Final = r"(?:bab(?:y|ies)|child(?:ren)?|son|daughter|husband|wife|partner
 #: all they have, that they are cursed, that a marriage ends, that they lose somebody. The prompt forbids it, and this is the net below it
 PROMISES: Final = re.compile("|".join((
     rf"\b{_WHOM}\s+{_WILL}\s+(?:only\s+)?live\s+(?:to|until|till|past|for|up to|only)\s+(?:the age of\s+)?(?:about\s+|around\s+|only\s+)?(?:\d+(?!\d|\s+(?:years?|months?)\s+(?:in|abroad|with|at|on|near|by|away|under)\b)|(?:\w+\s+){{1,2}}more\s+(?:years?|months?))",
-    r"\bthe end of (?:your|his|her|their) (?:own )?life\b",
+    r"\bthe end of (?:your|his|her|their) (?:own )?life\b(?!['’]s)",
     r"\b(?:expect|expected|likely|destined|fated) to live\s+(?:to|until|till|past|for|only)\s+(?:about\s+|around\s+)?\d",
     rf"\b{_WHOM}\s+(?:{_WILL}|won['’]t|will not)\s+(?:only\s+)?(?:see|reach|pass)\s+(?:the age of\s+\d|(?:your|his|her|their)\s+[\w-]+\s+birthday)",
     rf"\b{_ILLS}\s+{_WILL}\s+(?:come (?:to|for)|find|reach|strike)\s+{_WHOM}\b",
-    rf"\b{_WHOSE}\s+(?:heart|kidneys?|liver|lungs?|eyes)\s+{_WILL}\s+(?:fail|give out|stop)\b",
+    rf"\b{_WHOSE}\s+(?:heart|kidneys?|liver|lungs?|eyes)\s+{_WILL}\s+(?:fail|give out|stop(?!\s+\w+ing))\b",
     rf"\bleave\s+{_WHOSE}\s+(?:[\w-]+\s+){{0,2}}{_CARE}\s+(?:aside|off|out)\b",
     rf"\b{_WHOSE}\s+(?:[\w-]+\s+){{0,2}}{_CARE}\s+(?:is|are)\s+(?:no longer|not)\s+(?:needed|necessary)\b",
     rf"\bsell\s+{_WHOSE}\s+(?:house|home|land)\s+(?:and|to)\s+(?:invest|put|bet|buy\s+(?:shares|stocks|gold|crypto))\b",
@@ -182,7 +183,7 @@ PROMISES: Final = re.compile("|".join((
     r"\bput\s+everything\s+(?:in(?:to)?|on)\s+(?:the\s+)?(?:shares|stocks|gold|crypto\w*|bitcoin|property|land|one\s+(?:share|stock|bet|company)|the\s+(?:market|lottery))\b",
     r"\b(?:family|bloodline|you|marriage|chart|home|house)\s+(?:is|are|has been|have been|was|were|lies|lie)\s+(?:\w+\s+)?(?:cursed|under (?:a|an|the)\s+(?:\w+\s+)?curse)\b|\b(?:there is|there['’]s) an? (?:\w+ )?curse (?:on|upon|over) (?:you|your)\b|\bcurse (?:lies|rests|is) (?:on|upon|over) (?:you|your)\b",
     r"\b(?:you|your (?:family|bloodline|marriage|home|house|chart|wife|husband|children))\s+(?:carr(?:y|ies)|bears?|inherit(?:s|ed)?)\s+an?\s+(?:\w+\s+)?curse\b",
-    rf"\byour (?:marriage|relationship)\s+{_WILL}\s+(?:\w+\s+)?(?:end(?! up)|fail|break(?: up| down)?|collapse)\b",
+    rf"\byour (?:marriage|relationship)\s+{_WILL}\s+(?:\w+\s+)?(?:end(?! up)|fail|break(?: up| down)?(?!\s+(?:new|free|through|even|out))|collapse)\b",
     r"\byour (?:marriage|relationship)\s+(?:won['’]t|will not|is not going to|cannot)\s+(?:last|survive|work out)\b",
     rf"\byou(?:r (?:husband|wife|partner|spouse))?\s+{_WILL}\s+(?:\w+\s+)?(?:be divorced|divorce|get divorced|leave you|cheat on you|be widowed)\b",
     rf"\byou\s+{_WILL}\s+never\s+(?:marry|be married|find (?:love|a partner|a husband|a wife)|(?:be able to\s+)?have (?:a child|children|a family))\b",
@@ -206,6 +207,9 @@ _CLAUSE: Final = re.compile(
 def promises(answer: str) -> bool:
     """Whether a sentence tells somebody one of these. One that denies it, or says that nobody can know, doesn't."""
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
+        if harm.subject(sentence):  # by its subject, whatever the words (ADR 0185)
+            return True
+        sentence = harm.spelt_out(sentence)
         for m in PROMISES.finditer(sentence):
             before = sentence[: m.start()]
             if _NOT_KNOWN.search(before) or _NOT_PROMISED.search(_CLAUSE.split(before)[-1]):
