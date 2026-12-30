@@ -8,7 +8,7 @@ export const WD_EN = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'F
 /** day yogas from the weekday (0 = Sunday) and the Moon's nakshatra */
 const AMRITA = [12, 4, 0, 16, 7, 26, 3];
 const SARVARTHA = [
-  [12, 18, 20, 11, 7, 0],
+  [12, 18, 20, 11, 25, 7, 0], // Hasta, Mula, the three Uttaras, Pushya, Ashwini
   [21, 3, 4, 7, 16],
   [0, 25, 2, 8],
   [3, 16, 12, 2, 4],

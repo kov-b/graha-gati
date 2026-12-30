@@ -959,7 +959,7 @@ let detailKey = '';
         }
       }
       inSign.sort((a, b) => a.jd - b.jd);
-      const rowHit = (c) => `<div class="chg-row"><span class="k">${AB[c.id]}</span><span>natal ${c.id}${c.retro ? ' <span class="mo mo-R" style="height:15px;min-width:15px;font-size:9px">R</span>' : ''} <small class="muted">${esc(posText(nc.pts[c.id].lon))}${c.k ? ' · ' + esc(hitLabel(c.k)) : ''}</small> · ${esc(fmtWhenJd(c.jd, I))}</span><span class="rel">${esc(fmtRel(c.jd - jd))}</span></div>`;
+      const rowHit = (c) => `<div class="chg-row"><span class="k">${AB[c.id]}</span><span>natal ${c.id}${c.retro ? ' <span class="mo mo-R" style="font-size:13px">R</span>' : ''} <small class="muted">${esc(posText(nc.pts[c.id].lon))}${c.k ? ' · ' + esc(hitLabel(c.k)) : ''}</small> · ${esc(fmtWhenJd(c.jd, I))}</span><span class="rel">${esc(fmtRel(c.jd - jd))}</span></div>`;
       html += `<div class="chg-block"><h3>Natal degrees ${g.id} hits while in ${esc(rashiPrimary(p.d.sign))}<b>${MODE_LABEL[S.cross.mode]}${exit ? ` · until ${esc(fmtWhenJd(exit.jd, I))}` : ''}</b></h3>${inSign.length ? inSign.map(rowHit).join('') : `<p class="d-note">No natal degrees ahead in ${esc(rashiPrimary(p.d.sign))} before ${g.id} leaves it${exit ? ` on ${esc(fmtDate(exit.jd))}` : ''}.</p>`}</div>`;
       html += `<div class="chg-block"><h3>Next hits after that<b>${MODE_LABEL[S.cross.mode]}</b></h3>${cr.filter((c) => c.jd > exitJd).slice(0, 4).map((c) => `<div class="chg-row"><span class="k">${AB[c.id]}</span><span>natal ${c.id} <small class="muted">${esc(posText(nc.pts[c.id].lon))}${c.k ? ' · ' + esc(hitLabel(c.k)) : ''}</small> · ${esc(fmtWhenJd(c.jd, I))}</span><span class="rel">${esc(fmtRel(c.jd - jd))}</span></div>`).join('') || '<p class="d-note">None within range.</p>'}</div>`;
     }
@@ -1555,8 +1555,8 @@ let detailKey = '';
             <div class="th-day g-${ds.tone}"><span class="th-l">${tr('Your day')} ${help('goodday')}</span><b class="th-w">${tr(ds.word)}</b><span class="th-sc">${tr('score')} <b class="num">${ds.score > 0 ? '+' : ''}${ds.score}</b></span>
               <ul class="gd-why">${reasons.map((x) => `<li class="${ds.pros.includes(x) ? 'pro' : 'con'}">${esc(x)}</li>`).join('')}</ul>
               <button type="button" class="btn quiet sm" data-go-good>${tr("This month's good days")}</button></div>
-            <div class="th-box"><h4>${tr('Pressing on your chart now')}</h4>${press.length ? `<ul class="pw-mini">${press.map((c) => `<li class="${c.soft ? 'soft' : 'hard'}"><span class="pw-gs">${PW.glyphs(c)}</span><span>${esc(PW.headline(c))} <small class="muted">${Math.abs(c.orb).toFixed(1)}°</small></span></li>`).join('')}</ul>` : `<p class="muted th-quiet">${tr('No slow planet is close to a sensitive point of your chart: a quiet stretch.')}</p>`}<button type="button" class="linkish" data-sec="nPower">${tr('See the months ahead')}</button></div>
-            ${lords.length ? `<div class="th-box"><h4>${tr('Your running period')} <small class="muted">${PN(da.md.lord)} › ${PN(da.ad.lord)}</small></h4><ul class="th-lords">${lords.map(lordLine).join('')}</ul></div>` : ''}
+            <div class="th-box"><h3>${tr('Pressing on your chart now')}</h3>${press.length ? `<ul class="pw-mini">${press.map((c) => `<li class="${c.soft ? 'soft' : 'hard'}"><span class="pw-gs">${PW.glyphs(c)}</span><span>${esc(PW.headline(c))} <small class="muted">${Math.abs(c.orb).toFixed(1)}°</small></span></li>`).join('')}</ul>` : `<p class="muted th-quiet">${tr('No slow planet is close to a sensitive point of your chart: a quiet stretch.')}</p>`}<button type="button" class="linkish" data-sec="nPower">${tr('See the months ahead')}</button></div>
+            ${lords.length ? `<div class="th-box"><h3>${tr('Your running period')} <small class="muted">${PN(da.md.lord)} › ${PN(da.ad.lord)}</small></h3><ul class="th-lords">${lords.map(lordLine).join('')}</ul></div>` : ''}
           </div>
         </div>
         ${nowStats()}
@@ -1805,7 +1805,7 @@ let detailKey = '';
           <select id="crossG" aria-label="Transit graha" class="sel"><option value="nomoon"${Cx.g === 'nomoon' ? ' selected' : ''}>All transits except Moon</option><option value="all"${Cx.g === 'all' ? ' selected' : ''}>All transits</option>${GG.GRAHAS.map((g) => `<option value="${g.id}"${Cx.g === g.id ? ' selected' : ''}>${g.id} transit</option>`).join('')}</select>
           <div class="seg sm" role="group" aria-label="Match" data-lvl="3"><button type="button" data-cross-mode="conj" aria-pressed="${Cx.mode === 'conj'}">Exact conjunction</button><button type="button" data-cross-mode="deg30" aria-pressed="${Cx.mode === 'deg30'}">Same degree, any sign</button><button type="button" data-cross-mode="aspects" aria-pressed="${Cx.mode === 'aspects'}">Aspects</button></div>
           <select id="crossPt" aria-label="Natal point" class="sel"><option value="all"${Cx.pt === 'all' ? ' selected' : ''}>All natal points</option>${NATAL_ORDER.map((id) => `<option value="${id}"${Cx.pt === id ? ' selected' : ''}>natal ${id}</option>`).join('')}</select>
-          <button type="button" class="btn quiet" id="crossCopy" style="height:30px;font-size:12.5px">Copy list</button>
+          <button type="button" class="btn quiet" id="crossCopy" style="height:30px;font-size:13px">Copy list</button>
         </div>
         <div id="crossBody"><div class="empty">Computing…</div></div></div>`;
     };
@@ -1826,7 +1826,7 @@ let detailKey = '';
           <div class="side"><div class="seg sm" role="group" aria-label="Window">${[[7, '7 days'], [30, '30 days'], [90, '90 days']].map(([v, l]) => `<button type="button" data-alert-window="${v}" aria-pressed="${S.alerts.window === v}">${l}</button>`).join('')}</div><select class="sel sm" id="alertLead" aria-label="Remind me">${Object.entries(leadTxt).map(([v, l]) => `<option value="${v}"${+v === S.alerts.lead ? ' selected' : ''}>remind ${l}</option>`).join('')}</select><span class="eyebrow">${ev.length} in ${days} days</span></div></div>
         ${desc('Your personal event feed, from the same engines as the rest of the page. Tick the kinds of event you want; the list below is what is due in the window. "Add to calendar" writes them to a calendar file with a reminder on each event — import it once into Google Calendar, Apple Calendar or Outlook and your phone does the alerting. "Notify me here" uses the browser\'s own notifications for the next 24 hours while this page stays open, where the browser allows it.')}
         <div class="alert-rules">${rules}</div>
-        <div class="btnrow" style="padding:6px 16px 8px"><button type="button" class="btn primary sm" data-alert-ics>Add to calendar (.ics with reminders)</button><button type="button" class="btn quiet sm" data-alert-notify>Notify me here</button><button type="button" class="btn quiet sm" data-hk="ics-remind">\${tr('Daily reminders')}</button><span class="note" id="alertNote" style="margin:0"></span></div>
+        <div class="btnrow" style="padding:6px 16px 8px"><button type="button" class="btn primary sm" data-alert-ics>Add to calendar (.ics with reminders)</button><button type="button" class="btn quiet sm" data-alert-notify>Notify me here</button><button type="button" class="btn quiet sm" data-hk="ics-remind">${tr('Daily reminders')}</button><span class="note" id="alertNote" style="margin:0"></span></div>
         <div id="alertBody">${ev.length ? `<ul class="list ahead alerts">${list}</ul>` : '<div class="empty">Nothing due in this window with the rules ticked.</div>'}</div></div>`;
     };
     // ---- Sudarshana chakra ----
@@ -1856,11 +1856,11 @@ let detailKey = '';
       const months = Array.from({ length: 12 }, (_, i) => { const mh = ((sd.yearHouse - 1 + i) % 12) + 1, a = sd.y0 + (sd.y1 - sd.y0) * i / 12, b = sd.y0 + (sd.y1 - sd.y0) * (i + 1) / 12; return `<tr class="${i === sd.monthIdx ? 'now' : b < jd ? 'past' : ''}"><td class="num">${i + 1}</td><td class="num">${esc(fmtDate(a))} → ${esc(fmtDate(b))}</td><td><b class="num">${mh}</b></td><td>${signHTML((refs.lagna + mh - 1) % 12)}</td><td>${signHTML((refs.moon + mh - 1) % 12)}</td><td>${signHTML((refs.sun + mh - 1) % 12)}</td></tr>`; }).join('');
       return `<div class="panel span2" id="nSudarshana"><div class="panel-head"><h2>Sudarshana chakra ${help('sudarshana')}</h2><span class="eyebrow">year ${sd.age + 1} · ${esc(fmtDate(sd.y0))} → ${esc(fmtDate(sd.y1))}</span></div>
         ${desc('Three wheels of houses laid one inside the other — from the ascendant (outer), the Moon (middle) and the Sun (inner) — with the natal planets in each. Each year of life lights one house on all three wheels (the first year the first house, the thirteenth the first again), and each month of the year moves one house on. The lit house, its lord, the planets in and aspecting it, and the planets transiting it now describe the year and the month; agreement across the three wheels is what the chakra is read for. The thin outer ring shows today\'s transits by sign.')}
-        <div class="sud-wrap"><div class="sud-chart">${svg}</div><div class="sud-side">
+        <div class="sud-wrap"><div class="sud-chart">${svg}</div></div>
           <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Wheel</th><th>Year house ${sd.yearHouse}</th><th>Natal</th><th>Lord</th><th>Aspected by</th><th>Transits now</th><th>Month house ${sd.monthHouse}</th></tr></thead><tbody>${ringRow('lagna', 'Lagna')}${ringRow('moon', 'Moon')}${ringRow('sun', 'Sun')}</tbody></table></div>
           <h3 class="sub-h">Months of year ${sd.age + 1}</h3>
           <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>#</th><th>From → to</th><th>House</th><th>From Lagna</th><th>From Moon</th><th>From Sun</th></tr></thead><tbody>${months}</tbody></table></div>
-        </div></div></div>`;
+        </div>`;
     };
     // layout: sidebar + main
     const secs = NATAL_SECTIONS().filter((x) => x[3] <= L);
@@ -1870,7 +1870,7 @@ let detailKey = '';
       <nav class="nn-list">${secs.map(([id, lab, d]) => `<button type="button" data-sec="${id}" aria-current="${sec === id}"><b>${lab}</b><small>${d}</small></button>`).join('')}<button type="button" data-sec="all" aria-current="${sec === 'all'}" class="nn-all-inline"><b>${tr('Everything')}</b></button></nav>
       <div class="nn-foot"><button type="button" data-sec="all" aria-current="${sec === 'all'}" class="nn-all">${sec === 'all' ? tr('Showing everything') : tr('Show everything')}</button><button type="button" class="nn-print" data-print>${tr('Print this view')}</button></div>
     </aside>`;
-    const topline = sec !== 'all' && sec !== 'nHero' ? `<div class="natal-topline"><span>${S.natals.length > 1 ? `<select class="sel sm" data-profile-inline aria-label="Which chart">${S.natals.map((x, i) => `<option value="${i}"${i === S.natalIdx ? ' selected' : ''}>${esc(x.label || `${x.d} ${MON[x.m - 1]} ${x.y}`)}</option>`).join('')}</select>` : `<b>${esc(n.label || tr('Your chart'))}</b>`} · ${T('lagna')} ${rashiPrimary(nc.lagnaSign)} ${degMin(nc.pts.Lagna.d.deg)} · ${PN('Moon')} ${rashiPrimary(nc.moonSign)} ${degMin(nc.pts.Moon.d.deg)} · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}${da ? ` · ${PN(da.md.lord)}–${PN(da.ad.lord)}` : ''}</span><button type="button" data-sec="nHero" class="lnk">${tr('Details')}</button></div>` : '';
+    const topline = sec !== 'all' && sec !== 'nHero' ? `<div class="natal-topline"><span>${S.natals.length > 1 ? `<select class="sel sm" data-profile-inline aria-label="Which chart">${S.natals.map((x, i) => `<option value="${i}"${i === S.natalIdx ? ' selected' : ''}>${esc(x.label || `${x.d} ${MON[x.m - 1]} ${x.y}`)}</option>`).join('')}</select>` : `<b>${esc(n.label || tr('Your chart'))}</b>`}<i class="tl-dot"> · </i>${T('lagna')} ${rashiPrimary(nc.lagnaSign)} ${degMin(nc.pts.Lagna.d.deg)} · ${PN('Moon')} ${rashiPrimary(nc.moonSign)} ${degMin(nc.pts.Moon.d.deg)} · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}${da ? ` · ${PN(da.md.lord)}–${PN(da.ad.lord)}` : ''}</span><button type="button" data-sec="nHero" class="lnk">${tr('Details')}</button></div>` : '';
     natalView.innerHTML = `<div class="natal-layout">${nav}<div class="natal-main">${topline}<div class="natal-grid ${sec === 'all' ? '' : 'single'}">${shown.map((id) => (B[id] ? B[id]() : '')).join('')}</div></div></div>`;
     KS.mount();
     const ed = $('n-edit'); if (ed) ed.addEventListener('click', () => { st.natalEdit = true; V.natalKey = ''; invalidate(); });
@@ -1914,7 +1914,7 @@ let detailKey = '';
       if (monthKey_ !== lastMonth) { lastMonth = monthKey_; html += `<li class="grp"><span></span><span class="eyebrow">${monthKey_}</span><span></span></li>`; lines.push('', monthKey_); }
       const when = fmtDateTime(c.jd), pos = posText(nc.pts[c.id].lon);
       const rel = c.k ? hitLabel(c.k) : '';
-      html += `<li class="${c.jd < jd ? 'past' : ''}">${chipHTML(c.g.id, 'xs')}<span><b>${c.g.id}</b>${c.retro ? ' <span class="mo mo-R" style="height:16px;min-width:16px;font-size:9.5px">R</span>' : ''} ${c.k ? 'at the degree of' : 'over'} natal ${c.id} <small class="muted">${esc(pos)}${rel ? ' · ' + esc(rel) : ''}</small></span><span class="t num">${esc(when)} <small class="muted">${esc(fmtRel(c.jd - jd))}</small></span></li>`;
+      html += `<li class="${c.jd < jd ? 'past' : ''}">${chipHTML(c.g.id, 'xs')}<span><b>${c.g.id}</b>${c.retro ? ' <span class="mo mo-R" style="font-size:13px">R</span>' : ''} ${c.k ? 'at the degree of' : 'over'} natal ${c.id} <small class="muted">${esc(pos)}${rel ? ' · ' + esc(rel) : ''}</small></span><span class="t num">${esc(when)} <small class="muted">${esc(fmtRel(c.jd - jd))}</small></span></li>`;
       lines.push(`${when}  ${c.g.id}${c.retro ? ' (R)' : ''} ${c.k ? 'at the degree of' : 'over'} natal ${c.id} (${pos})${rel ? ' · ' + rel : ''}`);
     }
     body.innerHTML = `<ul class="list">${html}</ul>`;

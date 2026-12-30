@@ -159,6 +159,37 @@ const SCREENS = {
       'kRect',
     ].map((id) => [id, { ...part(id), kept: { level: 3 } }]),
   ),
+  // "My day": the sky of today over a birth chart
+  ...Object.fromEntries(
+    [
+      'nHero',
+      'nPower',
+      'nWeek',
+      'nNotes',
+      'nAhead',
+      'nAlerts',
+      'nGochara',
+      'nHouses',
+      'nLords',
+      'nShani',
+      'nSudarshana',
+      'nSBC',
+      'nKota',
+      'natalCross',
+      'nVarga',
+    ].map((id) => [
+      id,
+      {
+        at: '/?example=1',
+        kept: { level: 3 },
+        go: async (page) => {
+          for (const at of ['[data-mode="transits"]', '[data-tab="natal"]', `[data-sec="${id}"]`])
+            await press(at)(page);
+          await page.locator(`#${id}`).first().waitFor();
+        },
+      },
+    ]),
+  ),
   points: {
     at: '/?example=1',
     kept: { level: 3 },
@@ -187,6 +218,8 @@ const look = () => {
   const open = document.querySelector('dialog[open]') ?? document.body;
   const headings = [...document.querySelectorAll('h1')].filter(seen).map((h) => h.textContent.trim());
   const small = new Map();
+  // what a visitor must never read: "${tr('Daily reminders')}" stood on a button (30 December 2026)
+  const code = open.innerText.match(/.{0,30}(?:\$\{|\$\(|\bNaN\b|\bundefined\b|\[object ).{0,30}/g) ?? [];
   const words = document.createTreeWalker(open, NodeFilter.SHOW_TEXT);
   while (words.nextNode()) {
     const node = words.currentNode.parentElement;
@@ -196,7 +229,7 @@ const look = () => {
     if (size < 12.95)
       small.set(`${node.tagName.toLowerCase()}.${node.className || node.parentElement.className} ${size}px`, 1);
   }
-  return { headings, small: [...small.keys()], wide: document.documentElement.scrollWidth - window.innerWidth };
+  return { headings, code, small: [...small.keys()], wide: document.documentElement.scrollWidth - window.innerWidth };
 };
 
 let failed = 0;
@@ -245,8 +278,9 @@ await Promise.all(
                 .map((n) => n.target.join(' '))
                 .join(' | ')}`,
             );
-          const { headings, small, wide } = await page.evaluate(look);
+          const { headings, code, small, wide } = await page.evaluate(look);
           if (headings.length !== 1) say(where, `${headings.length} h1: ${headings.join(' | ')}`);
+          if (code.length) say(where, `program code to read: ${code.slice(0, 3).join(' | ')}`);
           if (small.length) say(where, `text under 13 px: ${small.slice(0, 12).join(', ')}`);
           if (wide > 0) say(where, `${wide} px wider than the window`);
           if (size === 'phone') {
