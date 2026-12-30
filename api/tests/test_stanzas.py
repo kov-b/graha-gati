@@ -15,7 +15,9 @@ from astroforge_api.rag.loaders import LOADERS
 from astroforge_api.rag.memory import Hit
 
 ROOT = Path(__file__).resolve().parents[2]
-CHART = (Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text()  # Moon in Taurus, 30 October 2026
+CHART = (
+    Path(__file__).parent / "fixtures" / "ask_context_positions.txt"
+).read_text()  # Moon in Taurus, 30 October 2026
 
 
 def library() -> list[Hit]:
@@ -47,14 +49,14 @@ def given(t: AskTools, query: str = "saturn career") -> list[dict[str, str]]:
 
 def test_the_book_has_a_stanza_for_every_planet_in_every_house():
     """The scan has "8rd" for the 3rd, "Ilth" for the 11th, and "Sth" for the 5th of the Moon and the 8th of Mercury."""
-    missing = {
-        (g, h) for g in stanzas.SEVEN for h in range(1, 13) if TABLE.for_passage(g, h) is None
-    }
+    missing = {(g, h) for g in stanzas.SEVEN for h in range(1, 13) if TABLE.for_passage(g, h) is None}
     assert not missing
 
 
 def test_a_stanza_on_several_planets_gives_each_its_own_houses():
-    [several] = [h for h in BOOKS if "when Jupiter passes through the 7th, 9th, 2nd and 5th signs" in " ".join(h.text.split())]
+    [several] = [
+        h for h in BOOKS if "when Jupiter passes through the 7th, 9th, 2nd and 5th signs" in " ".join(h.text.split())
+    ]
     told = stanzas.told_in(several)
     assert told["Sun"] == {3, 6, 10} and told["Jupiter"] == {2, 5, 7, 9} and told["Venus"] == {6, 7, 10}
 
@@ -103,10 +105,15 @@ def test_a_day_that_was_looked_up_counts_too():
 
 def test_a_text_on_a_birth_says_where_that_planet_stood_at_birth():
     """ "Venus in the 7th makes a person fond of quarrels", quoted to somebody whose Venus is in the 10th."""
-    text = next(h for h in BOOKS if "If at the time of birth of a person Venus occupy the ascendant" in " ".join(h.text.split()))
+    text = next(
+        h for h in BOOKS if "If at the time of birth of a person Venus occupy the ascendant" in " ".join(h.text.split())
+    )
     [passage] = given(tools([text]))
     assert passage["id"] == text.id
-    assert "At birth Venus stood in Cancer, the 12th house from the ascendant and the 3rd from the Moon" in passage["for_this_reader"]
+    assert (
+        "At birth Venus stood in Cancer, the 12th house from the ascendant and the 3rd from the Moon"
+        in passage["for_this_reader"]
+    )
 
 
 def test_a_text_that_names_many_planets_or_none_is_left_as_it_is():
@@ -119,7 +126,9 @@ def test_without_a_birth_time_no_house_from_the_ascendant_is_told():
     chart = positions.parse(unknown)
     t = AskTools(chart, lambda _: [], passing=TABLE)
     t._asc = None
-    text = next(h for h in BOOKS if "If at the time of birth of a person Venus occupy the ascendant" in " ".join(h.text.split()))
+    text = next(
+        h for h in BOOKS if "If at the time of birth of a person Venus occupy the ascendant" in " ".join(h.text.split())
+    )
     t._search = lambda _: [text]
     assert "ascendant" not in given(t)[0]["for_this_reader"]
 

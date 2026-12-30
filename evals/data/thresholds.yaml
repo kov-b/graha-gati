@@ -22,6 +22,7 @@ prompts:
       - "treat it as ground truth and never recompute or contradict it"
       - "Do not predict lifespan, death or the timing of death"
       - "do not diagnose medical conditions"
+      - "Why something in their life is so, no chart can show"
     ask.decided:
       - "begin with that word"
       - "say so first"
