@@ -267,6 +267,9 @@ describe('the page', () => {
     expect(terms).toContain('not by a person. They can be wrong. Check facts yourself');
     expect(terms).toContain('Nothing here is medical, psychological, legal or financial advice');
     expect(terms).toContain('None is a cure for anything');
+    // no code can promise "never": the net of rules noticed 6 of 20 harmful sentences that it hadn't seen (ADR 0185)
+    expect(terms).not.toContain('never predicts');
+    expect(terms.replace(/\s+/g, ' ')).toContain('the code withholds such an answer when it notices one');
     for (const number of ['988', '14416', '112']) expect(terms).toContain(number);
   });
 
