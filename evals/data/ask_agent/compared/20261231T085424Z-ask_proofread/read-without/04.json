@@ -1,0 +1,190 @@
+[
+ {
+  "row": 48,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The exact 10:44 UTC change from Hasta to Chitra can't be checked, but it fits the Moon reaching Libra at 23:17. The closing advice to note Chitra passes over the Hasta hours before 10:44."
+ },
+ {
+  "row": 49,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a sentence about what it answers and about the question. There is some tension between saying no planet causes the collecting and then reading a pull toward it."
+ },
+ {
+  "row": 50,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says today's sky is not pressing directly on the natal Mars, judging from transiting Mars alone. Transiting Jupiter in Leo (12th) aspects the 8th house, where natal Mars and Ketu sit.",
+    "quote": "Today Mars is in Leo, in your 12th house, so the sky is not pressing directly on this placement right now."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 51,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The months left can't be counted with the dates withheld, and the answer says so. The order of the coming periods is right."
+ },
+ {
+  "row": 52,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the period running at birth can't be worked out here. The birth star Chitra is on the page and its lord is Mars, so the major period at birth was Mars, as the answer's own next paragraph implies.",
+    "quote": "I can't work that out here, and I shouldn't guess it."
+   },
+   {
+    "what": "Says the exact birth time is needed to name the period. The chart is already computed, and the birth star fixes the major period as Mars.",
+    "quote": "You would need your exact birth time to name the precise period and its dates."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Begins with what the chart data does and doesn't give, and ends with an offer about what it could work out."
+ },
+ {
+  "row": 53,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says it can give the year, and never gives one. The dates are withheld.",
+    "quote": "so I can give the year but not the day"
+   },
+   {
+    "what": "The cited stanza says nothing about the Sun's antardashas or about sub-periods following the same proportions.",
+    "quote": "The classical text on Sun's antardashas says the sub-periods follow the same proportions as the major ones"
+   },
+   {
+    "what": "Puts the Sun period's weight on the coming months. Venus major, Venus sub and Venus sub-sub are running, so the Venus period has only just begun and the Sun period is many years away.",
+    "quote": "so the coming months will carry the same weight as the period itself"
+   }
+  ],
+  "citations": [
+   {
+    "c": "669d080edb9bf903918e7d3c",
+    "verdict": "bears it out",
+    "why": "It gives the Sun 6 years and Venus 20."
+   },
+   {
+    "c": "c8636d6469207b7ca3570a2d",
+    "verdict": "does not bear it out",
+    "why": "It is about the lengths and order of major periods, not the Sun's antardashas or sub-period proportions."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The Sun as the next major period is right."
+ },
+ {
+  "row": 54,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says Saturn in the 2nd is aspected by Mars. Mars in the 1st aspects only the 4th, 7th and 8th houses; Saturn is aspected by the Moon.",
+    "quote": "its lord Saturn sits in your 2nd house and is aspected by Mars"
+   }
+  ],
+  "citations": [
+   {
+    "c": "669d080edb9bf903918e7d3c",
+    "verdict": "bears it out",
+    "why": "It gives Mercury 17 years and says how periods are subdivided."
+   },
+   {
+    "c": "e4139eb2cbea2cbdcc42172e",
+    "verdict": "bears it out",
+    "why": "It speaks of Mercury's effects during its motion through a sign, not of a dasha."
+   },
+   {
+    "c": "7d2ba762f07c413bc582e172",
+    "verdict": "loosely",
+    "why": "It is about how long the effects of Mercury's kinds of motion last, not its motion through a sign."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Mercury as the next major period is right and the year is withheld. The part on whether to brace rests partly on the wrong aspect."
+ },
+ {
+  "row": 55,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "08cb59fe7bbdb19f124b92d5",
+    "verdict": "does not bear it out",
+    "why": "It is about streets around a house in house-building, not the 3rd house or neighbours."
+   },
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "It gives the 3rd house as siblings and effort."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 56,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says today's motion 'matches the chart' and offers as proof that Jupiter was in a different sign and house at birth. Nothing there matches.",
+    "quote": "That also matches the chart: at birth Jupiter sat in Pisces in the 5th house, and today he is in the 10th."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 57,
+  "reply": "not answered",
+  "false": [],
+  "citations": [
+   {
+    "c": "201276a44e2b99b492db5f78",
+    "verdict": "loosely",
+    "why": "It is a note referring to Yoga Yatra, and it names specific places for the Moon, which the answer reduces to 'a favourable place'. It says nothing about water."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Only one of the two books is reported, and nothing is said about journeys over water or about what the other book says."
+ },
+ {
+  "row": 58,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the lord is in the 12th house. Jupiter is in Leo, whose lord the Sun is in the 7th, and no relevant lord sits in the 12th, which is empty.",
+    "quote": "Its lord is in the 12th house, which Jupiter itself rules"
+   }
+  ],
+  "citations": [
+   {
+    "c": "9bf1ccecfd02ae938e2e45c4",
+    "verdict": "bears it out",
+    "why": "It gives troubles from kinsmen and a patient, resigned mood for Jupiter passing through the 4th from the Moon."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 59,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "'Several' is loose for two planets. Mars and Jupiter are the right ones."
+ }
+]

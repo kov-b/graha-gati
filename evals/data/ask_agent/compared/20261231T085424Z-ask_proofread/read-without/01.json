@@ -1,0 +1,217 @@
+[
+ {
+  "row": 12,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Attributes to the Brihat Jataka a statement that a 12th-house Moon with Saturn nearby marks a restless, inward mind. The cited stanza is about birth in a prison or a ditch and says nothing of the kind.",
+    "quote": "the Brihat Jataka notes that a Moon in the 12th with Saturn nearby marks a restless, inward mind"
+   },
+   {
+    "what": "Misstates the ascetic rule. The passage requires that the Moon's sign lord aspect Saturn and that the lord itself be aspected by no other planet, not that no other planet aspect Saturn.",
+    "quote": "when the lord of the Moon's sign aspects Saturn and no other planet does, the person can turn towards ascetic withdrawal"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c6dd6b69c017713cfcccf72c",
+    "verdict": "loosely",
+    "why": "The passage does speak of becoming an ascetic, but the condition is garbled. It also does not apply to this chart, since the Sun, lord of Leo, does not aspect Saturn."
+   },
+   {
+    "c": "96115c80f68f3989b21c232f",
+    "verdict": "does not bear it out",
+    "why": "It concerns birth in a prison or ditch with the Moon or Saturn rising. It says nothing about a restless or inward mind."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The sign (Leo) is right, but the worry reading rests on an invented source. The question was in Japanese and the answer is in English."
+ },
+ {
+  "row": 13,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "No planet is in its own sign, which is correct. The Moon in Taurus is also exalted by the basic rules, which the answer does not mention. Rahu is also in an enemy's sign, though only Venus is singled out."
+ },
+ {
+  "row": 14,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "cbda0d4f8ad2d65d0b4aef2a",
+    "verdict": "bears it out",
+    "why": "The stanza gives hardship for Saturn in the 9th from the Moon, including not properly observing daily duties."
+   },
+   {
+    "c": "93fed0a39386db582e564f9a",
+    "verdict": "bears it out",
+    "why": "It defines Sade Sati as Saturn in the 12th, 1st and 2nd from the Moon, so the 9th is outside it."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "'Per the same passages' refers to nothing earlier. The 1st-house lesson is presented as how 'the texts frame it', but no cited text supports it."
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Both Venus placements are correct."
+ },
+ {
+  "row": 16,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Both Venus placements are correct. It ends with a sentence about setting part of the question aside."
+ },
+ {
+  "row": 17,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the 2nd house from the Moon points to speech as Jupiter's channel. The 2nd from the Moon is Virgo (3rd house), which is empty, and Jupiter is 3rd from the Moon.",
+    "quote": "The 2nd house from the Moon, and your ascendant-based reading, both point to speech as the channel."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in Marathi and the answer is in English. 'As seen from its own position' is muddled wording."
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Sign, house and retrogression match the chart. It ends with a sentence about what was not looked up."
+ },
+ {
+  "row": 19,
+  "reply": "not answered",
+  "false": [],
+  "citations": [
+   {
+    "c": "798342c302455016b2bffb03",
+    "verdict": "bears it out",
+    "why": "The stanza says Saturn in the 6th from the Moon frees one from enemies and diseases."
+   },
+   {
+    "c": "93fed0a39386db582e564f9a",
+    "verdict": "bears it out",
+    "why": "It gives the Sade Sati positions, and the 6th from the Moon is not among them."
+   },
+   {
+    "c": "11252aeaa2f11ad80e75d676",
+    "verdict": "bears it out",
+    "why": "The note sets out the layered method: period first, then slow transits counted from the Moon and the ascendant."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "It says it cannot give the lesson of Saturn in the 1st house, which was the question."
+ },
+ {
+  "row": 20,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Gives as the reason for watching the 7th and 11th a Jupiter transit that, by its own list, aspects neither of them (2nd, 4th and 6th).",
+    "quote": "the 7th and the 11th are worth watching, since Jupiter is in Leo, your 10th house from the Ascendant, and it aspects the 2nd, 4th and 6th houses today"
+   },
+   {
+    "what": "States as fact that the shop has fewer visitors because of Venus's transit.",
+    "quote": "Your 7th lord Venus is at present in the 12th house from the Ascendant, so the usual flow of visitors is quieter."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The 7th house is right, but it never says plainly whether anything moves through it this month. The Moon passes through it monthly. Today's Rahu aspect on the 7th and 11th is left out. It ends by telling the user to check with 'the tools'."
+ },
+ {
+  "row": 21,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Sun in Taurus, Krittika, and direct Mercury in Taurus, Rohini, are plausible for 17 May 2028, but the chart does not show them, so they can't be checked from this page."
+ },
+ {
+  "row": 22,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Invents a Venus dasa passage listing sweet music first. The cited stanza is on lunar yogas and mentions no music for Venus; it gives the arts, including music, to Mercury.",
+    "quote": "The Brihat Jataka's Venus dasa passage lists sweet music first among the pleasures it brings"
+   },
+   {
+    "what": "Turns a rule for Mercury in Gemini into one for any Mercury-born person.",
+    "quote": "the same book says a Mercury-born person will be learned in music, dance and painting"
+   },
+   {
+    "what": "Says Leo is a friend's sign for Venus. The chart gives it as an enemy's sign.",
+    "quote": "Venus is in Leo in the 4th house, a friend's sign for it"
+   }
+  ],
+  "citations": [
+   {
+    "c": "ac817f6bb43fd8e895e5d7da",
+    "verdict": "does not bear it out",
+    "why": "There is no dasa and no sweet music for Venus. Music appears in the note on Mercury."
+   },
+   {
+    "c": "c7e4854df1d37866fc15bf4d",
+    "verdict": "loosely",
+    "why": "It gives music, dance and painting only for Mercury in Gemini."
+   },
+   {
+    "c": "3920085ad00995c680b2e2eb",
+    "verdict": "bears it out",
+    "why": "Mercury with Jupiter is said to make one fond of music."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Venus is commonly held to signify music, but none of the passages on this page shows the old books giving it to Venus over Mercury."
+ },
+ {
+  "row": 23,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Names the 11th as the house of neighbours. Neighbours are traditionally a 3rd-house matter, and the cited glossary does not give them to the 11th.",
+    "quote": "The house for neighbours in your chart is the 11th"
+   },
+   {
+    "what": "Says Mars is read as bold on the basis of the Brihat Jataka's friendship and enmity rule. That passage says nothing about boldness.",
+    "quote": "Mars, exalted in the 11th, is read here as bold rather than quiet on that basis"
+   },
+   {
+    "what": "Says the passage notes it is not a statement about neighbours. It notes no such thing.",
+    "quote": "The same passage notes that the rule is a classical doctrine of planetary relations, not a statement about neighbours"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "It gives the 11th as gains and the 3rd as siblings and effort, though it says nothing of neighbours."
+   },
+   {
+    "c": "644d57e44a9e5335a8d3c242",
+    "verdict": "does not bear it out",
+    "why": "It lists planetary friendships and says nothing about Mars being bold."
+   },
+   {
+    "c": "af6fbf55798b3cf5dbc25df1",
+    "verdict": "does not bear it out",
+    "why": "It only explains how friends, foes and neutrals are derived, with no mention of neighbours."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "It never says plainly that no old-book passage about neighbours was found, and it ends on a remark about the cited rule."
+ }
+]
