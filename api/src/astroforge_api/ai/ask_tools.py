@@ -281,11 +281,15 @@ class AskTools:
             return self._next_in(asked, SIGNS_EN.index(asked.enters))
         changes: list[dict[str, Any]] = []
         entries: dict[int, str] = {}
+        first: dict[int, int] = {}
+        turns: list[days.Turn] = []
         for t in itertools.islice(self._coming(asked.graha, asked.from_date), FAR):
+            turns.append(t)
             if len(changes) < asked.count:
                 changes.append(self._change(t))
             entries.setdefault(t.after, f"{t.at:%Y-%m-%d}")
-            if len(entries) == len(SIGNS_EN) and len(changes) == asked.count:
+            first.setdefault(t.after, len(turns) - 1)
+            if len(entries) == len(SIGNS_EN) and len(changes) == asked.count and len(turns) > max(first.values()) + 2:
                 break
         self._step(f"When {asked.graha} next changes sign, from {_day(asked.from_date)}")
         # "When does Jupiter next come into my 4th house?" got "not within these three changes" twice in three answers (ADR 0141)
@@ -293,7 +297,16 @@ class AskTools:
             f"{self._seen(sign)} {SIGNS_EN[sign]}": at
             for sign, at in sorted(entries.items(), key=lambda e: self._seen(e[0]))
         }
-        return {"graha": asked.graha, "changes": changes, "next_enters_each_house": there}
+        # "will Saturn have left Aries by 1 November 2029?" Told only that it enters Taurus on 8 August, Claude said yes twice in three answers.
+        # It is back in Aries from 5 October to April (ADR 0210)
+        back = {
+            f"{self._seen(sign)} {SIGNS_EN[sign]}": f"in {SIGNS_EN[turns[i].before]} again from {turns[i + 1].at:%Y-%m-%d}"
+            + (f" to {turns[i + 2].at:%Y-%m-%d}" if len(turns) > i + 2 else "")
+            for sign, i in sorted(first.items(), key=lambda e: self._seen(e[0]))
+            if len(turns) > i + 1 and turns[i + 1].after == turns[i].before
+        }
+        return {"graha": asked.graha, "changes": changes, "next_enters_each_house": there,
+                **({"but_goes_back_after_entering": back} if back else {})}  # fmt: skip
 
     def _next_in(self, asked: NextSignChanges, wanted: int) -> dict[str, Any]:
         """ "When is Jupiter in Cancer again after 2027?" Asked this, Claude looked at the next three changes and said it would

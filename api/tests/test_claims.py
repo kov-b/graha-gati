@@ -1163,3 +1163,16 @@ def test_the_birth_star_is_the_moons_and_not_the_ascendants(said):
 ])  # fmt: skip
 def test_a_birth_star_that_is_denied_or_somebody_elses_is_left_alone(said):
     assert claims.examine(said, CHART, today=CHART.today).wrong == []
+
+
+@pytest.mark.parametrize(("text", "flagged"), [
+    # Claude's, on 31 December: Saturn enters Taurus on 8 August 2029, is back in Aries on 5 October, and stays there until April (ADR 0210)
+    ("Saturn moved on to Pisces in October 2027 and enters Taurus on 8 August 2029, so on 1 November 2029 it is in Taurus, your 8th house.", True),
+    ("Saturn last entered Aries on 23 February 2028 and moved on into Taurus on 8 August 2029, so by 1 November 2029 he is in Taurus, not Aries.", True),
+    ("Saturn enters Taurus on 8 August 2029, so on 1 September 2029 it is in Taurus.", False),
+    ("Saturn enters Taurus on 8 August 2029 and goes back on 5 October 2029, so on 1 November 2029 it is still in Aries.", False),
+    ("Saturn enters Taurus on 8 August 2029, and on 5 October 2029 it is in Taurus until 11:23 UTC.", False),
+])  # fmt: skip
+def test_a_sign_named_for_one_day_is_held_against_that_day(text, flagged):
+    wrong = [w for w in claims.examine(text, CHART, CHART.ayanamsa_name, CHART.today).wrong if w.kind == "sign"]
+    assert bool(wrong) is flagged

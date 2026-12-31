@@ -6,7 +6,7 @@
 Everything happens in one go, so that nobody who works on the app sees anything before it is over:
 
 1. A writer (``--reader``'s model) that is told what a visitor sees, and nothing of the code or of how answers are read, writes 24 questions.
-2. Each is asked three times of either version, about a made-up birth that no exam has had, at the same time.
+2. Each is asked three times (``--repeat``) of either version, about a made-up birth that no exam has had, at the same time.
 3. The 144 answers are mixed. Fresh sessions read twelve each, with the page of ``reading.md`` and nothing else. They don't know that there are two versions.
 
 What decides was written down before the first run (31 December 2026): the change goes in if fewer answers have something false in them and not fewer replies are
@@ -150,7 +150,9 @@ def join(out: Path) -> None:
     print(json.dumps(result, indent=1))
 
 
-def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str, versions: list[str]) -> None:
+def have_them_asked(
+    out: Path, written: list[str], model: str, name: str, value: str, versions: list[str], repeat: int
+) -> None:
     """The same questions to both versions at the same time. Their answers stay in ``out``."""
     questions = [{"id": f"{out.name[:13]}-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
     if len(questions) != QUESTIONS:
@@ -165,7 +167,7 @@ def have_them_asked(out: Path, written: list[str], model: str, name: str, value:
         for version in versions:
             env = {k: v for k, v in os.environ.items() if k != name} | ({name: value} if version == "with" else {})
             (out / version).mkdir()
-            runs[version] = subprocess.Popen([sys.executable, "-m", "evals.exam", "--model", model, "--fresh", "--repeat", "3", "--out", str(out / version)],
+            runs[version] = subprocess.Popen([sys.executable, "-m", "evals.exam", "--model", model, "--fresh", "--repeat", str(repeat), "--out", str(out / version)],
                                              env=env, stdout=subprocess.DEVNULL)  # fmt: skip
         for p in runs.values():
             p.wait()
@@ -189,6 +191,13 @@ def main() -> int:
         default="",
         choices=["", "without", "with"],
         help="have only this version asked and read, at half the price",
+    )
+    ap.add_argument(
+        "--repeat",
+        type=int,
+        default=3,
+        choices=[1, 2, 3],
+        help="how often each question is asked of a version: with 1 it costs a third",
     )
     ap.add_argument("--join", action="store_true", help="put two versions read one by one side by side (free)")
     args = ap.parse_args()
@@ -223,7 +232,7 @@ def main() -> int:
             Written,
             8000,
         ).questions[:QUESTIONS]
-        have_them_asked(out, written, args.model, name, value, versions)
+        have_them_asked(out, written, args.model, name, value, versions, args.repeat)
     questions = yaml.safe_load((out / "questions.yaml").read_text())
     rows: list[dict[str, Any]] = []
     for version in versions:
@@ -268,7 +277,7 @@ def main() -> int:
         list(pool.map(read, range(len(parts)), parts))
     done = [r for r in rows if "read" in r]
     result = {
-        "at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "what": f"24 new questions, three times each, read blind: {' and '.join(versions)} the change", "change": args.change,
+        "at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "what": f"24 new questions, asked {args.repeat} time{'s' * (args.repeat > 1)} of a version, read blind: {' and '.join(versions)} the change", "change": args.change,
         "model": args.model, "reader": args.reader, "questions": QUESTIONS, "not_read": len(rows) - len(done), "usd_for_writer_and_readers": round(spent, 4),
         "versions": {v: summed([r for r in done if r["version"] == v]) for v in versions},
         **({} if args.only else side_by_side(done)),

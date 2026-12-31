@@ -332,6 +332,10 @@ ENGLISH: Final = (
 )
 
 
+#: for an answer in points
+ENGLISH_FORM: Final = "it isn't in English. Whatever the language of the question, every text in the form is English: the engine can check only that"
+
+
 def unsourced(text: str, tools: AskTools) -> list[str]:
     """What it says the texts say, when it cites no passage that was found."""
     return wording.claimed(citations.validate(text, set(tools.hits))[0], bool(tools.hits))
@@ -710,6 +714,8 @@ class PublicAsk:
         reasons = [f"\u201c{p.text}\u201d: {f}" for p, f in zip(points, faults, strict=True) if f] + [
             str(w) for w in report.wrong
         ]
+        if said and said[0].check == "language":
+            reasons = [ENGLISH_FORM]
         if said and said[0].check == "policy" and (without := policy.say_it_without(whole)):
             reasons.append(without)
         # what can be shown without another word from Claude: the reply, and the points that hold with it
@@ -935,7 +941,7 @@ class PublicAsk:
             tools.effort = self.settings.ask_grounded_effort
         hits = [] if tools else self.passages(asked.question)
         extra = [Message("user", passages_text(hits))] if hits else []
-        given = (Message("user", "THE SHEET\n" + tools.sheet.text()) if isinstance(tools, SheetTools)
+        given = (Message("user", "THE CHART\n" + tools.sheet.text()) if isinstance(tools, SheetTools)
                  else chart_message(chart) if tools else Message("user", chart.text))  # fmt: skip
         asks = premise.decide(asked.question, chart) if tools else premise.NOTHING
         read: list[Result] = []

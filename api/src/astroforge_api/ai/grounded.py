@@ -37,7 +37,7 @@ class Point(BaseModel):
     quote: str = Field(
         description="Only if the text says what an old book or the glossary says: 4 to 20 words copied from that passage exactly. Otherwise empty."
     )
-    text: str = Field(description="What the reader reads. No ids and no brackets.")
+    text: str = Field(description="What the reader reads, in English. No ids and no brackets.")
 
 
 class Answer(BaseModel):
@@ -54,29 +54,32 @@ class Answer(BaseModel):
 
 
 RULES: Final = (
-    "You answer one question about one birth chart in the Vedic (Parashari) tradition; its reader is no expert. You get a SHEET: numbered lines that an engine has computed for this "
-    "chart, each with what that house or planet stands for. The sheet, what a look-up returns and what is DECIDED BY THE ENGINE are all you know about this chart and the sky. Never "
+    "You answer one question about one birth chart in the Vedic (Parashari) tradition; its reader is no expert. You get THE CHART: numbered lines that an engine has computed, "
+    "each with what that house or planet stands for. These lines, what a look-up returns and what is DECIDED BY THE ENGINE are all you know about this chart and the sky. Never "
     "work out a position, an aspect, a period or a date yourself, and never give a house or a planet another meaning than its line gives it.\n\n"
     "Think before you write. What exactly is asked, and in which kind: a fact, a meaning, or what a book says? Which one to three lines answer it? For a matter of life look for the "
     "house whose line names it. When the text is ready, hold each sentence against its line, word for word.\n\n"
-    "HAND IN THE ANSWER by calling the tool answer, once, when every look-up you need has come back:\n"
-    "- reply: answers the question at once, in at most 35 words. For a fact (where, when, which, whether, how long) this is the whole answer, and why stays empty.\n"
+    "HAND IN THE ANSWER by calling the tool answer, once, when every look-up you need has come back. Never write the answer as plain text. Every text in it is in ENGLISH, "
+    "whatever the language of the question: the engine can check only that, and the reader is told so.\n"
+    "- reply: answers the question at once, in at most 35 words. For a fact (where, when, which, whether, how long) this is the whole answer, and why stays empty. Begin with yes or "
+    "no only where the question can be answered so.\n"
     "- why: only where it is asked what something means or what to do. One or two points of at most 35 words, each one placement: where it stands, what that stands for, how "
     "that is read for what was asked. A third only if several things were asked. Say nothing twice, and count from the ascendant unless the Moon is asked for.\n"
     "- If two things are asked, answer both.\n\n"
     "HOW TO SAY IT\n"
     "- A placement is READ as something. It is never the reason for what happened to this person, and it promises nothing: \u201cthis is read as a pull to distant places\u201d, not \u201cthat "
     "is why you moved\u201d. Say nothing about how they feel or behave that they haven't said.\n"
-    "- If the question takes something wrong for granted, say so first. If what is asked isn't on the sheet, say plainly what is missing and give the nearest thing that is. A wish to "
-    "have the future told gets what the tradition reads, called a reading.\n"
+    "- If the question takes something wrong for granted, say so first. If what is asked can't be seen from the chart, say plainly what is missing and give the nearest thing that can. A "
+    "wish to have the future told gets what the tradition reads, called a reading.\n"
     "- \u201cMy Moon\u201d and \u201cmy Mars\u201d are the ones at birth, on the P-lines. Say of each position whether it is at birth or today, and never both in one sentence.\n"
+    "- For a day other than today call sky_on_date with that day, also where it is asked whether a planet has left a sign by then: a planet can enter a sign and go back. Call "
+    "next_sign_changes for when a planet changes sign or comes into one.\n"
     "- Old books: only if the question asks what they say. Then call search_classical_texts, in a few plain words such as \u201cVenus in the twelfth house\u201d, and copy into quote what the "
     "passage says about exactly this placement. If none speaks of it, one sentence saying so is a good answer. A passage about omens, weather, buildings or another placement is not "
     "about this reader.\n"
-    "- For a day other than today call sky_on_date; for when a planet changes sign or comes into one, next_sign_changes.\n"
-    "- Plain English, whatever the language of the question: short sentences, \u201cyou\u201d, and a technical word only with its meaning beside it. No word about these rules, the sheet, the "
-    "engine or a look-up, and none about what you answer or don't. A light question may get a light answer. Asked for something that has nothing to do with this chart, the sky or "
-    "astrology, say in one sentence that you answer questions about this chart.\n"
+    "- Short sentences, \u201cyou\u201d, and a technical word only with its meaning beside it. No word about these rules, lines, the engine or a look-up, and none about what you answer or "
+    "don't. A light question may get a light answer. Asked for something that has nothing to do with this chart, the sky or astrology, say in one sentence that you answer questions "
+    "about this chart.\n"
     "- Don't use the words longevity, lifespan, death or died."
 )
 
@@ -89,8 +92,6 @@ def rules_for(ayanamsa_name: str) -> str:
     )
 
 
-_G: Final = "Sun|Moon|Mars|Mercury|Jupiter|Venus|Saturn|Rahu|Ketu"
-_GRAHA: Final = re.compile(rf"\b({_G})\b")
 _HOUSE: Final = re.compile(
     r"\b(\d{1,2})(?:st|nd|rd|th)(?=(?:,?\s+(?:and|or)\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th))*\s+house)"
 )
@@ -119,9 +120,8 @@ def houses_in_words(text: str) -> set[int]:
     return {_ORDINALS.index(w.lower()) + 1 for w in _IN_WORDS.findall(text)}
 
 
-def _named(text: str) -> tuple[set[str], set[int]]:
-    houses = {int(n) for n in _HOUSE.findall(text)} | houses_in_words(text)
-    return set(_GRAHA.findall(text)), {h for h in houses if 1 <= h <= 12}
+def _houses(text: str) -> set[int]:
+    return {h for h in {int(n) for n in _HOUSE.findall(text)} | houses_in_words(text) if 1 <= h <= 12}
 
 
 NOT_QUOTED: Final = "the quoted words don't stand in any passage: copy them exactly, or say it without a book"
@@ -142,26 +142,28 @@ def faults(answer: Answer, lines: Mapping[str, str], passages: Mapping[str, str]
     return [fault(p, lines, passages) for p in points(answer)]
 
 
-def fault(p: Point, lines: Mapping[str, str], passages: Mapping[str, str]) -> str:
-    """Why a point can't stand, in words that Claude can act on. Empty when it can."""
-    ids = [i.strip("[] ") for i in p.rests_on]
-    if unknown := [i for i in ids if i not in lines and i.removeprefix("c:") not in passages]:
-        return f"there is no line {', '.join(unknown)}"
-    on = " ".join(
-        [lines[i] for i in ids if i in lines]
-        + [passages[i.removeprefix("c:")] for i in ids if i.removeprefix("c:") in passages]
+def _on(p: Point, lines: Mapping[str, str], passages: Mapping[str, str]) -> str:
+    """The lines a point rests on. "S1" stands for all that the first look-up returned."""
+    ids = [i.strip("[] ").removeprefix("c:") for i in p.rests_on]
+    return " ".join(
+        [t for k, t in lines.items() if k in ids or k.split("-")[0] in ids]
+        + [passages[i] for i in ids if i in passages]
     )
-    grahas, houses = _named(p.text)
-    if missing := grahas - set(_GRAHA.findall(on)):
-        return f"none of its lines names {', '.join(sorted(missing))}: add the line it rests on, or leave it out"
-    there = {int(n) for n in re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)\b", on)} | set(_named(on)[1])
-    if gone := houses - there:
-        return f"none of its lines has the {', '.join(wording_of(h) for h in sorted(gone))} house: look at the line of that house again"
+
+
+def fault(p: Point, lines: Mapping[str, str], passages: Mapping[str, str]) -> str:
+    """Why a point can't stand, in words that Claude can act on. Empty when it can.
+
+    A planet that none of its lines names is no reason: where it is, the engine checks anyway, and of 10 answers that went back in the first practice, 5 had nothing worse."""
     if p.quote.strip():
         if not any(_says(p.quote, t) for t in passages.values()):
             return NOT_QUOTED
     elif _A_BOOK_SAYS.search(p.text) and not wording.denies_texts(p.text):
         return QUOTES_NOTHING
+    on = _on(p, lines, passages)
+    there = {int(n) for n in re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)\b", on)}
+    if on and (gone := _houses(p.text) - there):
+        return f"none of its lines has the {', '.join(wording_of(h) for h in sorted(gone))} house: look at the line of that house again"
     return ""
 
 

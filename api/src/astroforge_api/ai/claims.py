@@ -2104,7 +2104,39 @@ def examine(answer: str, chart: ChartFacts, ayanamsa_name: str = "Lahiri", today
     for m in _SENTENCE.finditer(text):
         if text[m.end() : m.end() + 1] != "?":  # "Jupiter rules your 12th? No: ..."
             reader.read(m.group(0))
+    _on_the_day(text, reader)
     return reader.report
+
+
+#: "..., so on 1 November 2029 it is in Taurus": said of that very day, whatever other dates the sentence has
+_THERE_ON_IT: Final = re.compile(
+    rf",?\s+(?:(?P<it>it|he|she)|(?:the\s+|your\s+)?(?P<g>{_G}))\s+(?:is|will\s+be|stands|will\s+stand|sits|will\s+sit)\s+(?:(?:still|already|now|also|back|again|then)\s+)*in\s+(?:the\s+sign\s+of\s+)?(?P<s>{_S})\b",
+    re.IGNORECASE,
+)
+
+
+def _on_the_day(text: str, reader: Reader) -> None:
+    """A sentence with several dates is wrong only where none of them fits, and "enters Taurus on 8 August 2029, so on 1 November 2029 it is in Taurus" had one that did.
+    Saturn was back in Aries by then (ADR 0210)."""
+    report, last = reader.report, ""
+    known = {(w.graha, w.said) for w in report.wrong if w.kind == "sign"}
+    for m in _SENTENCE.finditer(text):
+        sentence = m.group(0)
+        placed = named_dates.placed(sentence)
+        for d, when in placed if len(placed) > 1 else []:
+            there = _THERE_ON_IT.match(sentence, d.end())
+            if there is None or not d["year"] or (day := when.day) is None:
+                continue
+            before = re.findall(rf"\b({_G})\b", sentence[: d.start()])
+            graha = (there["g"] or (before[-1] if before else last)).capitalize()
+            if not graha or not days.FIRST <= day <= days.LAST or named_dates.elsewhere(sentence):
+                continue
+            held = days.through(graha, "sign", (day, day + days.ONE_DAY), reader.checker.ayanamsa)
+            has, said = [SIGNS_EN[s.value] for s in held], there["s"].capitalize()
+            if said not in has and (graha, said) not in known:
+                report.wrong.append(Wrong(graha, "sign", said, " and then ".join(has), when.text))
+                report.flags += 1
+        last = (re.findall(rf"\b({_G})\b", sentence) or [last])[-1]
 
 
 #: at the start of a sentence, or after "from your ascendant". "The sign that is your 8th house" names its own

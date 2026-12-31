@@ -18,6 +18,7 @@ What it cannot decide ("Is my fourth house busier?", "Will 2027 be good?") it le
 
 from __future__ import annotations
 
+import calendar
 import datetime as dt
 import re
 from collections.abc import Sequence
@@ -732,9 +733,23 @@ def _word(yes: bool | None) -> list[str]:
     return [] if yes is None else ["Yes." if yes else "No."]
 
 
+#: "We replant in November 2029. Will Saturn have left Aries by the first of that month?"
+_OF_THAT_MONTH: Final = re.compile(
+    rf"\b(?P<my>(?P<m>{'|'.join(calendar.month_name[1:])})\s+(?P<y>(?:19|20)\d\d))\b(?P<between>.*?)\bthe\s+(?P<d>first|last|\d{{1,2}}(?:st|nd|rd|th))(?:\s+day)?\s+of\s+(?:that|the\s+same)\s+month\b",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _of_that_month(m: re.Match[str]) -> str:
+    year, month = int(m["y"]), [x.lower() for x in calendar.month_name].index(m["m"].lower())
+    last = calendar.monthrange(year, month)[1]
+    day = {"first": 1, "last": last}.get(m["d"].lower()) or int(re.sub(r"\D", "", m["d"]))
+    return f"{m['my']}{m['between']}{day} {m['my']}" if 1 <= day <= last else m[0]
+
+
 def as_read(question: str, today: dt.date | None) -> Asked:
     """The names as they are written properly, "tomorrow" as the day it is, and the rest as the engine reads it."""
-    question = _PROPER.sub(lambda m: m[0].capitalize(), question)
+    question = _OF_THAT_MONTH.sub(_of_that_month, _PROPER.sub(lambda m: m[0].capitalize(), question))
     if today is not None:
         question = _NEXT_DAY.sub(
             lambda m: f"on {days.said(today + days.ONE_DAY * (-1 if m['yesterday'] else 1))}", question

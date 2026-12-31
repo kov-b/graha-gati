@@ -490,7 +490,9 @@ def main() -> int:
         print("No new questions: scenarios_fresh.yaml says how to have some written.")  # and nothing is asked
         return 2
     who = "dummy" if args.dummy else args.model
-    result = run(who, "dummy" if args.dummy else "anthropic", args.fresh, args.repeat, args.again, args.karakas)
+    result = run(
+        who, "dummy" if args.dummy else "anthropic", args.fresh, args.repeat, args.again, args.karakas, args.first
+    )
     # apart from what Claude wrote in an exam: that is read, planted and counted, and the page shows the newest
     out = HERE / "dummy" if args.dummy else HERE / "karakas" if args.karakas else args.out
     out.mkdir(parents=True, exist_ok=True)
