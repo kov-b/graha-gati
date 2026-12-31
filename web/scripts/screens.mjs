@@ -101,6 +101,28 @@ const part = (id) => ({
     await page.locator(`#${id}`).first().waitFor();
   },
 });
+/** The Moon of the almanac has to be there, and as bright as its label says. It stayed empty when its picture didn't come, and while the time was
+ *  running it began again from the dark at every hour (found by the owner, 31 December 2026) */
+const theMoon = async (page) => {
+  await press('[data-jump="moonPanel"]')(page);
+  await page.waitForFunction(
+    () => {
+      const disc = document.querySelector('.moon-disc');
+      const share = Number(/(\d+)% lit/.exec(disc?.getAttribute('aria-label') ?? '')?.[1]) / 100;
+      if (!disc || !disc.width || Number.isNaN(share)) return false;
+      const { data } = disc.getContext('2d').getImageData(0, 0, disc.width, disc.height);
+      let [there, bright] = [0, 0];
+      for (let i = 0; i < data.length; i += 4) {
+        if (data[i + 3] > 128) there += 1;
+        if (data[i + 3] > 128 && data[i] > 70) bright += 1;
+      }
+      // the disc fills its square but for the corners. A third of the lit part may be dark ground
+      return there > 0.7 * (data.length / 4) && bright > 0.6 * share * there;
+    },
+    undefined,
+    { timeout: 6000 },
+  );
+};
 const SCREENS = {
   first: { at: '/' },
   moving: { at: '/', moves: true }, // for whoever has not asked for less motion: words that fade in must be readable, too
@@ -110,6 +132,31 @@ const SCREENS = {
   doors: { at: '/?sky=1', go: press('.lp-on') },
   today: { at: '/', kept: { mode: 'transits' } },
   almanac: tab('panchang'),
+  moon: { ...tab('panchang'), go: async (page) => (await tab('panchang').go(page), theMoon(page)) },
+  // without the picture that comes late, and while hour after hour goes by
+  moonless: {
+    ...tab('panchang'),
+    without: '**/js/sky-textures.js',
+    go: async (page) => (await tab('panchang').go(page), theMoon(page)),
+  },
+  moonruns: {
+    ...tab('panchang'),
+    moves: true,
+    go: async (page) => {
+      await tab('panchang').go(page);
+      await theMoon(page);
+      await page.evaluate(() => {
+        const time = document.querySelector('#timeIn');
+        window.runs = setInterval(() => {
+          time.value = (Number(time.value) + 61) % 1440;
+          time.dispatchEvent(new Event('input', { bubbles: true }));
+        }, 250);
+      });
+      await page.waitForTimeout(1500);
+      await theMoon(page);
+      await page.evaluate(() => clearInterval(window.runs));
+    },
+  },
   month: {
     ...tab('month'),
     go: async (page) => {
@@ -277,8 +324,9 @@ const browser = await chromium.launch({
 const sizes = asked.size ? asked.size.split(',') : Object.keys(SIZES);
 const themes = asked.theme ? asked.theme.split(',') : ['dark', 'light'];
 const names = asked.only ? asked.only.split(',') : Object.keys(SCREENS);
-const visit = async (context, theme, { at, kept = {}, go, moves }) => {
+const visit = async (context, theme, { at, kept = {}, go, moves, without }) => {
   const page = await context.newPage();
+  if (without) await page.route(without, (route) => route.abort());
   if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${HERE}/robots.txt`);
   const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
