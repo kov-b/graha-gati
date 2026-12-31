@@ -1,7 +1,7 @@
 """What people ask plainly, the engine knows, and nobody had told Claude (ADR 0207).
 
-In the exam of 31 December 23 of 72 replies weren't right, and 15 of these came from five questions: is the Moon waxing on a day, is a day
-near a new moon, which period ran at birth, how long does this one still run, which one runs in 2033. Claude had the places of the Sun and
+In the exam of 31 December 23 of 72 replies weren't right, and 15 of these came from six questions: is the Moon waxing on a day, is a day
+near a new moon, which period ran at birth, how long does this one still run, which one runs in 2033, when does the next one begin. Claude had the places of the Sun and
 the Moon, the birth star and the names of the running periods. It rightly refused to do the sums in its head. So code does them.
 
 Nothing here tells more of a birth than the summary already did: the periods are narrowed down from the names of the three that run today.

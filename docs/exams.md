@@ -15,6 +15,7 @@ Rules in code grade the answers ([`exam.py`](../evals/exam.py), [`exam_reader.py
 | [27 December, 02:49](../evals/data/ask_agent/results/20261227T024939Z-claude-haiku-5-5-fresh.json) | 61 of 72 | [61](../evals/data/ask_agent/read/20261227T024939Z-claude-haiku-5-5-fresh.json), [read again: **54**](../evals/data/ask_agent/read_again/20261227T024939Z-claude-haiku-5-5-fresh.json) | 7, read again: **20** |
 | [30 December, 05:44](../evals/data/ask_agent/results/20261230T054441Z-claude-haiku-5-5-fresh.json) | 63 of 72 | [**62**](../evals/data/ask_agent/read/20261230T054441Z-claude-haiku-5-5-fresh.json) | **23** |
 | [30 December, 06:39](../evals/data/ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json) | 66 of 72 | [**62**](../evals/data/ask_agent/read/20261230T063942Z-claude-haiku-5-5-fresh.json) | **21** |
+| [31 December, 08:58](../evals/data/ask_agent/results/20261231T085832Z-claude-haiku-5-5-fresh.json) | 71 of 72 | [**49**](../evals/data/ask_agent/read/20261231T085832Z-claude-haiku-5-5-fresh.json) | **35** |
 
 "Later" is what stricter rules made of the same saved answers ([regraded](../evals/data/ask_agent/regraded)). The result files are never changed.
 
@@ -76,13 +77,25 @@ questions only easier? This time the same 24 new questions went to [the app with
   had found three times that day: the ascendant's star called the birth star.
 - In two answers, one of each version, the readers were wrong and not the app: they didn't know that the Moon is exalted only in the first three degrees of Taurus. That was found before anybody looked up which version was which.
 
+## The 49 of 31 December: what nobody had told Claude
+
+The lowest number since we have had the answers read, while our rules passed 71 of 72. Claude wrote the questions in the run itself, so that nobody here had seen them, and other sessions than before read the answers (Claude Sonnet 5.6 through the API). Perhaps they are stricter still. That doesn't explain the misses:
+
+- **15 of the 23 replies that weren't right came from six questions about two things: the light of the Moon, and time.** "Will it be waxing on 6 April 2029?", "Is 26 January 2029 near a new moon?", "Which period ran when I was born?", "How many months are left?" Claude had the places of the Sun and the Moon,
+  the birth star and the names of the running periods, and it refused to do sums in its head. That is what we had told it to do. The engine knew all of it, and nobody had passed it on. Now [code does](../api/src/astroforge_api/ai/plain.py) (0207).
+- **Asked whether Jupiter looks at "my Moon", Claude took today's Moon** three times out of three. Now it is told who looks at whom, at birth and today.
+- **The others are the old ones:** a text quoted for something that it doesn't say (8 of 40 citations), a slip about the chart, a reason that nobody gave.
+
+**The proofreader was in the same exam.** The same 24 questions also went to the app with a second Claude that reads each answer (0205). There something was false in 29 answers, against 35. Chance alone brings about such a difference four times in ten, and what would decide had been
+[written down before](../evals/data/ask_agent/compared/20261231T085424Z-ask_proofread/before.md). So it stays off.
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
-- **Something is false in more than one answer of four**, and the check behind Claude doesn't see most of it. In the last exam all 21 such answers had passed our rules.
+- **Something is false in more than one answer of four**, and the check behind Claude doesn't see most of it. In the exam of 31 December all 35 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that
   wasn't asked.
