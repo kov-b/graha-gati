@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
+from astroforge_api import __version__
 from astroforge_api.config import Settings
 from astroforge_api.public_app import create_app
 
@@ -119,3 +120,19 @@ def test_the_free_tools_come_with_a_skill_that_explains_each():
     assert skill.name == "vedic-chart-reading" and "never from your own calculation" in skill.description
     assert all(f"`{name}`" in text for name in TOOLS)
     assert json.dumps(text)  # plain text, readable by any client
+
+
+@pytest.mark.parametrize(
+    ("commit", "version"),
+    [
+        ("212ab43c9f0b1d2e3f4a5b6c7d8e9f0a1b2c3d4e", f"{__version__}+212ab43"),
+        ("", __version__),
+        ("not a commit", __version__),
+    ],
+)
+def test_the_health_check_says_which_version_runs(monkeypatch, commit, version):
+    """It always said 1.0.0, so nobody could tell whether a change was online. Render gives each deploy the commit it was built from."""
+    monkeypatch.setenv("RENDER_GIT_COMMIT", commit)
+    with TestClient(create_app(Settings())) as client:
+        for check in ("live", "ready"):
+            assert client.get(f"/api/v1/health/{check}").json() == {"status": "ok", "version": version}

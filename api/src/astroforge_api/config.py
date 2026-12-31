@@ -27,6 +27,8 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     #: json (one object per line, for machines) or text (plain lines, for reading in a terminal)
     log_format: Literal["json", "text"] = "json"
+    #: the commit this was built from, for the health check. Render gives it to each deploy; unset: only the version is told
+    commit: str = Field("", validation_alias=AliasChoices("ASTROFORGE_COMMIT", "RENDER_GIT_COMMIT", "commit"))
 
     #: the folder of the pages (``npm run build`` in web/ writes it); unset: only the API and the MCP tools
     demo_site: str | None = None

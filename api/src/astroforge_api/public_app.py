@@ -7,6 +7,7 @@ process forgets each question once it is answered.
 
 from __future__ import annotations
 
+import re
 from collections.abc import AsyncIterator
 from contextlib import AsyncExitStack, asynccontextmanager
 from typing import Any
@@ -84,15 +85,19 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.add_middleware(SecurityHeadersMiddleware)
     app.add_middleware(RequestLogMiddleware)
 
+    # "1.0.0+212ab43": so that anybody can see whether a change is online
+    commit = re.fullmatch(r"([0-9a-f]{7})[0-9a-f]*", settings.commit)
+    running = f"{__version__}+{commit[1]}" if commit else __version__
+
     @app.get(f"{API_PREFIX}/health/live", response_model=Health, tags=["health"])
     def live() -> Health:
-        return Health(status="ok", version=__version__)
+        return Health(status="ok", version=running)
 
     @app.get(f"{API_PREFIX}/health/ready", response_model=Health, tags=["health"])
     def ready() -> Health:
         if settings.rag_index and index is None:
             raise ProblemError(503, "not-ready", "Not ready", "The corpus is not loaded.")
-        return Health(status="ok", version=__version__)
+        return Health(status="ok", version=running)
 
     app.include_router(public_router)
     if mcp is not None:
