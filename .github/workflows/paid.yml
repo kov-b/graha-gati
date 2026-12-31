@@ -55,6 +55,7 @@ jobs:
           HF_HUB_OFFLINE: "1"
           ASTROFORGE_LLM_EFFORT: low
           ASTROFORGE_LLM_THINKING: disabled
+          ASTROFORGE_ASK_GROUNDED: "true"
         run: |
           read -ra options <<< "${ARGS}"
           if [[ "${MODULE}" == *.py ]]; then uv run --frozen python "${MODULE}" "${options[@]}"; else uv run --frozen python -m "${MODULE}" "${options[@]}"; fi

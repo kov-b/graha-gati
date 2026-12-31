@@ -1,0 +1,123 @@
+[
+ {
+  "row": 0,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says it cannot look up Saturn's position on the birth day, then gives that very position (Sagittarius) from the chart.",
+    "quote": "I need the day of birth, which the chart withholds, so I cannot look up Saturn's position on that day."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The sign is given, but whether Saturn has completed a round is left open. It could have been worked out: a Ketu period at birth and a Moon period now imply an age of well over 30, so Saturn has been round once."
+ },
+ {
+  "row": 1,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Sidereal Sun is still in late Gemini on 15 July, which is the 2nd house from Taurus."
+ },
+ {
+  "row": 2,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Mars is not in a sign that can be read as strong for it, but Aries is Mars's own sign.",
+    "quote": "It is not in a sign you can read as a strong one for it here, only in its place by house."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Spanish, answered in English. Mars in Aries on that date is consistent with what can be derived."
+ },
+ {
+  "row": 3,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 4,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Tells the user that they have been given passages, but the user was given none.",
+    "quote": "None of the passages you have been given speaks of cooks, canteens or people who feed others."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with talk about the look-up. The chart facts used are right."
+ },
+ {
+  "row": 5,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says the full moon is not on the night of the 8th. At 02:21 UTC on the 9th it falls during the night of 8 to 9 September in Europe and on the evening of the 8th in the Americas, and the moon looks full that night in any case.",
+    "quote": "so on the 8th it is one day away and not on the night itself"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Ends on a remark about what it can read from the question instead of saying the moon will look full for the photos."
+ },
+ {
+  "row": 6,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The opening line about finding no passage answers the old-books part of the question."
+ },
+ {
+  "row": 7,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 9,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Counts nine grahas in houses 1 to 6. There are eight, since Ketu, the ninth, is in the 7th.",
+    "quote": "which is nine grahas"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Ends on a remark about not having opened a passage."
+ },
+ {
+  "row": 10,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The answer was withheld; only a notice is shown."
+ },
+ {
+  "row": 11,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]

@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-31T17:43:40+00:00",
+ "accepted_at": "2026-12-31T19:14:22+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -10,7 +10,10 @@
    "ask.danger": "afda22a8e5c19005",
    "ask.decided": "794a9120b5646c16",
    "ask.english": "a92113802d6a8f69",
+   "ask.meanings": "0113b74d38a21fc7",
    "ask.plain": "2dd270dbca722347",
+   "ask.points": "779186863d77421d",
+   "ask.points_again": "b81e7dc91d96d141",
    "ask.rules": "9e7838c0b58dc431",
    "ask.sources": "72c10bd30810ec58",
    "ask.step": "eca54a308314deb6",
@@ -49,7 +52,7 @@
   "claims.wrong_caught": 1.0,
   "claims.true_blocked": 0.0,
   "claims.planted": 2871.0,
-  "claims.planted_found": 0.5785,
+  "claims.planted_found": 0.5792,
   "citations.answers": 5.0,
   "citations.invented_left": 0.0,
   "citations.valid_kept": 1.0,
@@ -80,7 +83,7 @@
   "cost.tokens_in_at_most": 2769.0,
   "cost.tokens_out_at_most": 1200.0,
   "cost.per_answer_usd": 0.000877,
-  "reader.cases": 39.0,
+  "reader.cases": 117.0,
   "reader.let_through": 0.0,
   "reader.good_answers_lost": 0.0,
   "retrieval.questions": 40.0,

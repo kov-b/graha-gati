@@ -288,14 +288,15 @@ def test_a_look_up_comes_back_as_lines():
     tools = SheetTools(CHART, lambda q: [])
     said = tools.run("sky_on_date", {"date": "2027-02-20"})
     assert (
-        "[S1-Moon] Moon on 20 February 2027: Cancer, 12th house, 3rd from the birth Moon" in said
+        "[S1-Moon] Moon on 20 February 2027: Cancer, 12th house (in its own sign there), 3rd from the birth Moon"
+        in said
         and "(until 10:38 UTC); then Leo" in said
     )
     assert "[S1-Eclipse]" in said and set(tools.lines) > {"S1-Moon", "H1"}
     assert "Jupiter enters Leo, 1st house" in tools.run(
         "next_sign_changes", {"graha": "Jupiter", "from_date": "2026-10-30"}
     )
-    assert tools.lines["S2"].startswith("Changes of sign: ")
+    assert tools.lines["S2"].startswith("Counted from 30 October 2026 on: Changes of sign: ")
     assert "Jupiter is next in Taurus, 10th house" in tools.run(
         "next_sign_changes", {"graha": "Jupiter", "from_date": "2026-10-30", "enters": "Taurus"}
     )
@@ -350,3 +351,33 @@ def test_a_day_that_stands_in_the_question_need_not_stand_in_the_answer():
     a, sent = ask("Will the Moon be waxing or waning on 20 February 2027, and in which sign?",
                   _calls("answer", _answer(point("It is waxing. The Moon is in Cancer until 10:38 UTC, then in Leo.", "S1-Moon"))))  # fmt: skip
     assert a.outcome == "answered" and len(sent) == 1
+
+
+# ---------- what the blind comparison of 31 December still found ----------
+def test_a_look_up_says_how_strong_a_planet_is_there():
+    """Mars in Aries "is not in a sign you can read as a strong one": nobody had told Claude that it is his own."""
+    said = SheetTools(CHART, lambda q: []).run("sky_on_date", {"date": "2028-05-09"})
+    assert (
+        "Mars on 9 May 2028: Aries, 9th house (in its own sign there)" in said
+        and "Scorpio, 4th house (debilitated there)" in said
+    )
+
+
+def test_a_look_up_says_from_when_it_counts():
+    """ "It next enters Cancer in September 2037", counted from 2028, and Jupiter is back there in January 2027."""
+    said = SheetTools(CHART, lambda q: []).run(
+        "next_sign_changes", {"graha": "Jupiter", "from_date": "2028-01-01", "enters": "Cancer"}
+    )
+    assert "Counted from 1 January 2028 on: Jupiter is next in Cancer" in said
+
+
+def test_near_a_full_moon_it_looks_full():
+    tools = SheetTools(CHART, lambda q: [])
+    near = tools.run("sky_on_date", {"date": "2033-09-08"})
+    far = tools.run("sky_on_date", {"date": "2033-08-28"})
+    assert "looks full" in near and "looks full" not in far
+
+
+def test_nobody_is_asked_for_their_birth():
+    assert "Never ask for a date, time or place of birth, or a name" in grounded.rules_for("Lahiri")
+    assert "Saturn is, for anybody over 30" in Sheet(CHART).lines["R"]

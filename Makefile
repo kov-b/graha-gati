@@ -4,7 +4,7 @@ RUN := $(UV) run --frozen
 MODELS := models/rag
 INDEX := models/corpus.npz
 # how Claude is set on the live site (Dockerfile), so that a paid test measures what visitors get
-LIVE := ASTROFORGE_LLM_EFFORT=low ASTROFORGE_LLM_THINKING=disabled
+LIVE := ASTROFORGE_LLM_EFFORT=low ASTROFORGE_LLM_THINKING=disabled ASTROFORGE_ASK_GROUNDED=true
 .DEFAULT_GOAL := help
 .PHONY: help setup check page gate run exam audit
 
