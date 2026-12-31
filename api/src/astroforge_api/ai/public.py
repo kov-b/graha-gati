@@ -53,6 +53,7 @@ from astroforge_api.ai import (
     policy,
     positions,
     premise,
+    proof,
     reading,
     relations,
     routing,
@@ -145,6 +146,8 @@ class Written:
     #: sentences taken out of it, and whether the engine's own reply stands in front
     left_out: int = 0
     by_engine: bool = False
+    #: how many of the requests only read: a proofreader who finds nothing has corrected nothing
+    only_read: int = 0
 
 
 @dataclass(frozen=True, slots=True)
@@ -593,7 +596,52 @@ class PublicAsk:
         if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):
             c, out = replace(c, text=rest.text), rest.left_out + dropped
             return Written(c, [], rest.report, results, out, rest.by_engine)
-        return Written(c, said, report, results, by_engine=word and len(results) == 1)
+        w = Written(c, said, report, results, by_engine=word and len(results) == 1)
+        return (
+            self._proofread(w, system, messages, chart, tools, tell, asks)
+            if self.settings.ask_proofread and not said
+            else w
+        )
+
+    def _proofread(self, w: Written, system: str, messages: list[Message], chart: positions.PublicChart, tools: AskTools,
+                   tell: Callable[[Literal["checking", "correcting"]], None], asks: premise.Premise) -> Written:  # fmt: skip
+        """A request of its own reads the answer that code has let through, and what it can prove wrong goes back to the writer. When
+        nobody can be asked, or the new version is worse by code's own check, the answer stays as it was."""
+        assert self.gateway is not None  # noqa: S101 - it has just been asked
+        if not self.monthly.available():
+            return w
+        text, given = w.completion.text, "\n".join([chart_message(chart).content, *tools.found])
+        cited = [tools.hits[i] for i in dict.fromkeys(citations.cited(text)) if i in tools.hits]
+        passages = passages_text(cited) if cited else ""
+        try:
+            r = self.gateway.complete(system=proof.RULES, max_tokens=proof.MAX_TOKENS, schema=proof.Proof,
+                                      messages=[Message("user", proof.asked(messages[-1].content, given, passages, text))])  # fmt: skip
+        except GatewayError as exc:
+            self.monthly.add(exc.tokens)
+            log.warning(
+                "public ask: no proofreader",
+                extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)},
+            )
+            return w
+        self.count(r)
+        found, results = proof.proven(r.completion.text, text, given, passages), [*w.results, r]
+        log.info("public ask: proofread", extra={"objections": [o.kind for o in found]})
+        if not found:
+            return replace(w, results=results, only_read=1)
+        tell("correcting")
+        again = self._correct(system, [*messages, *looked_up(tools)], text, proof.to_put_right(found))
+        if again is None:
+            return replace(w, results=results, only_read=1)
+        self.count(again)
+        results.append(again)
+        if health.marked(again.completion.text) == "crisis":
+            return Written(again.completion, [], claims.Report(), results)
+        second = for_the_reader(again.completion, text)
+        said, report = check(second.text, chart, asks=asks)
+        if said or wording.to_us(second.text) or not any(x.isalnum() for x in second.text):
+            log.warning("public ask: the answer stays as it was", extra={"objections": [o.kind for o in found]})
+            return replace(w, results=results, only_read=1)
+        return Written(second, [], report, results, w.left_out, False, 1)
 
     def _read(
         self, question: str, chart: positions.PublicChart, asks: premise.Premise
@@ -843,11 +891,11 @@ class PublicAsk:
         text = care.with_notes(text, asked.notes, asked.lang)  # a withheld answer sends them to a professional too
         if danger == "perhaps":  # they have their answer, and nobody who needs them misses the numbers
             text = f"{text}\n\n{care.IF_IT_IS_TOO_MUCH[asked.lang]}"
-        seconds = time.monotonic() - began
+        seconds, corrected = time.monotonic() - began, len(results) - w.only_read > 1
         log.info("public ask", extra={"outcome": outcome, "provider": provider, "model": c.model,
-                                      "ms": round(seconds * 1000), "corrected": len(results) > 1})  # fmt: skip
+                                      "ms": round(seconds * 1000), "corrected": corrected})  # fmt: skip
         receipt = receipt_for(
-            [*read, *results], counted, len(results) > 1, seconds, w.left_out, w.by_engine or bool(asks.first) or unsaid
+            [*read, *results], counted, corrected, seconds, w.left_out, w.by_engine or bool(asks.first) or unsaid
         )
         used = set(citations.cited(text)) if outcome == "answered" else set()
         return PublicAnswer(text, outcome, provider, c.model, c.truncated, tuple(h for h in hits if h.id in used),

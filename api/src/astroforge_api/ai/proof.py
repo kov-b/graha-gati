@@ -67,6 +67,19 @@ def asked(question: str, chart: str, passages: str, answer: str) -> str:
     return f"<chart>\n{chart}\n</chart>\n\n{texts}<question>\n{question}\n</question>\n\n<answer>\n{answer}\n</answer>"
 
 
+def to_put_right(found: list[Objection]) -> str:
+    """What the writer is asked. The proof is the chart's, the passage's or the rule's own words; the rest is a proofreader's and may be wrong."""
+    lines = "\n".join(
+        f'- You wrote: "{o.quote}". What shows that it isn\'t so: "{o.proof}". Better: {o.right}' for o in found[:5]
+    )
+    return (
+        f"A proofreader has compared your answer with the chart and the passages:\n{lines}\n"
+        "Look at each point yourself. Where it is right, write that sentence so that it is true, or leave it out, and change what followed from it. Keep "
+        "everything else and its citations as they are, in the same language, and add nothing new. The reader has seen neither your first answer nor this "
+        "message: write only the whole answer, with no word about a correction."
+    )
+
+
 def _plain(text: str) -> str:
     """Without what a copy may differ in: quotation marks, stars, blanks, capitals."""
     text = unicodedata.normalize("NFKC", text).casefold()
