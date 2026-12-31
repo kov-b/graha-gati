@@ -3,6 +3,7 @@
     checks   the free checks of the auditor, no model
     plain    Claude gets the whole exam in one request, grader and all, and is asked what is wrong with it
     agent    the auditor: the same Claude with the desk
+    sdk      the same again, on the Claude Agent SDK instead of our own loop
 
     uv run python exam-auditor/benchmark/run.py EXAMS OUT.json --ways checks plain agent --model claude-haiku-5-5 --price 0.10 0.50 --max-usd 1.00
 
@@ -80,7 +81,16 @@ def by_agent(exam: Exam, args: argparse.Namespace) -> dict[str, Any]:
             "tries": done.desk.tries, "turned_away": done.desk.turned_away, "corrected": corrected(exam, done.desk.found)}  # fmt: skip
 
 
-WAYS = {"checks": by_checks, "plain": by_plain, "agent": by_agent}
+def by_sdk(exam: Exam, args: argparse.Namespace) -> dict[str, Any]:
+    """The same desk, rules and limits as ``agent``, with the loop of the Claude Agent SDK."""
+    from exam_auditor import with_agent_sdk
+
+    done = with_agent_sdk.audit(args.model, Desk(exam), max_usd=args.each, effort=args.effort)
+    return {"found": serious(done.desk.found), "verdict": done.verdict, "ended": done.ended, "usd": done.spent.usd, "requests": done.spent.requests,
+            "tries": done.desk.tries, "turned_away": done.desk.turned_away, "corrected": corrected(exam, done.desk.found)}  # fmt: skip
+
+
+WAYS = {"checks": by_checks, "plain": by_plain, "agent": by_agent, "sdk": by_sdk}
 
 
 def main() -> None:
