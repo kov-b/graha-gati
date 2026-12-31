@@ -187,6 +187,18 @@ def test_the_front_page_begins_with_the_version_of_today():
     )
 
 
+def test_the_page_for_other_data_has_the_numbers_of_the_files():
+    page, n = (ROOT / "docs" / "for-your-own-data.md").read_text(), of_today()
+    found = load("ask_agent/compared/20261231T190557Z-ask_grounded/result.json")
+    old, new = (found["versions"][v]["with_something_false"] for v in ("without", "with"))
+    assert f"[from {old} to {new} of 24]" in page and f"[US${found['usd_for_writer_and_readers']:.2f}]" in page
+    assert f"In {n['false']} of the last {n['answers']} answers something was false" in page
+    assert f"US${1000 * n['usd']:.2f} for 1,000" in page and f"about US${10000 * n['usd']:.0f} for Claude" in page
+    assert f"{n['seconds']:.1f} seconds is typical" in page
+    share = load("ask_agent/results/20261227T063159Z-planted-by-kind.json")["all_texts"]["now"]["ask"]["found_share"]
+    assert f"{share:.1%} of planted mistakes" in page
+
+
 def test_why_answers_were_wrong_is_counted_from_the_files():
     from evals import why_false
 
