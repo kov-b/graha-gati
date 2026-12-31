@@ -1,0 +1,125 @@
+[
+ {
+  "row": 12,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Correct, but it is a bare word in English to a question asked in Tamil."
+ },
+ {
+  "row": 13,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "says the running Moon sub-period will colour how the sign change lands, but that sub-period ends between August and November 2027, before Ketu enters Gemini in June 2028",
+    "quote": "its Moon sub-period (ending between August and November 2027) will colour how it lands for you"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The ingress dates fit the nodes' pace but can't be checked to the day. A sentence in the middle talks about the glossary and passages it looked up."
+ },
+ {
+  "row": 14,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The sentence about the Moon sign the coach 'may be thinking of' is muddled, since the coach spoke of rising signs. 'The way you shout' also misreads who shouts."
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "20983294ea87de46bbf86852",
+    "verdict": "loosely",
+    "why": "The passage gives both good and bad results for Saturn's period, but says nothing of labour, restriction or slow results as such."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 16,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "adds a suicide-crisis helpline to a casual question that shows no sign of distress, which is badly misplaced advice",
+    "quote": "If it feels as if you can't go on, please talk to someone today"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The birth sign is right. Whether Saturn has gone round is left open, though the running periods (born in Ketu, now late in the Moon period, so about 35 or older) show that it has. Asking for the birth date was unnecessary."
+ },
+ {
+  "row": 17,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Venus in Taurus and Rohini on that date agrees with a rough derivation from her cycle. The hour of the star change can't be checked."
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 19,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Calling the 12th 'the one' house for foreign lands is oversimplified."
+ },
+ {
+  "row": 20,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "says flatly that the full moon is not on the 8th, then says local time decides which side of midnight it falls; west of UTC by more than about two and a half hours it falls on the 8th",
+    "quote": "Almost, but not on that day."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The full-moon date agrees with a count of mean lunations. The exact minute can't be checked."
+ },
+ {
+  "row": 21,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 22,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "847993ece1f0a57afe7a2ce2",
+    "verdict": "bears it out",
+    "why": "The passage says a planet's good effects fail if it occupies its depression sign, as quoted."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The sentence on the 11th from the Moon is circular. The Venus paragraph was not asked for."
+ },
+ {
+  "row": 23,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Answered in English to a question asked in Tamil."
+ }
+]

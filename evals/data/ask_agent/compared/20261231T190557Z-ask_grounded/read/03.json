@@ -1,0 +1,134 @@
+[
+ {
+  "row": 36,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check the exact day and hour. Gemini as the next sign, around mid-2028, fits the backward motion of the mean node."
+ },
+ {
+  "row": 37,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "States as fact what the father meant by his phrase. The page gives nothing to show that it refers to a family star.",
+    "quote": "Your father's phrase refers to a family star, which the chart does not record."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 38,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The opening sentence reports the look-up, but it directly answers the asked part about what the classics say."
+ },
+ {
+  "row": 39,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Jupiter's next stay in Cancer is not in 2037. It is in Leo and retrograde on 31 Dec 2026, so it goes back into Cancer in early 2027 and stays until about mid-2027.",
+    "quote": "Its next stay in Cancer begins 16 September 2037 09:04 UTC and lasts until 17 January 2038 12:35 UTC"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The reply for 2030 is right. The exact 2037 and 2038 times can't be checked."
+ },
+ {
+  "row": 40,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Leo is the Sun's sign, not the sign of the 6th and 11th lord. Mars, who holds those lordships, merely sits there at birth.",
+    "quote": "Its natal position is Leo, your 3rd house, the sign of your 6th lord and your 11th lord."
+   }
+  ],
+  "citations": [
+   {
+    "c": "2f8a2524ac1f8e4246c49177",
+    "verdict": "does not bear it out",
+    "why": "The passage covers Mars in the 4th and 5th from the Moon. It says nothing about the 1st, or Aries from this Moon, or short tempers."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was in Spanish and the answer is in English. Mars's position on 9 May 2028 is consistent with its motion. The full moon appears to fall late on 8 May UTC, which is 9 May only in eastern time zones; can't check firmly."
+ },
+ {
+  "row": 41,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 42,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The wording is stiffer than the plain explanation the user asked for."
+ },
+ {
+  "row": 43,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The answer was withheld. The notice is in English although the question was in Hindi."
+ },
+ {
+  "row": 44,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Calls Venus the ruler of the writing house, after saying that writing of one's own falls under the 5th, which the Moon rules. Venus rules the 3rd, which was offered as the secondary house.",
+    "quote": "Venus, which rules your writing house, is well placed"
+   },
+   {
+    "what": "No rule reads 3rd-house signs from Venus's transit place in the 8th.",
+    "quote": "Right now Venus is in Libra, your 8th house, and the 3rd-house signs are read from there."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 45,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary lists the 2nd house as wealth and speech."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was in Hindi and the answer is in English. The part about old texts is answered only thinly, with a modern glossary."
+ },
+ {
+  "row": 46,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "14 January 2027 matches the usual date of the Sun's entry into sidereal Capricorn."
+ },
+ {
+  "row": 47,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]
