@@ -76,6 +76,7 @@ def main(argv: list[str] | None = None) -> int:
             )
             p.add_argument("--max-usd", type=float, default=0.50)
             p.add_argument("--effort", default=None)
+            p.add_argument("--agent-sdk", action="store_true", help="on the Claude Agent SDK instead of our own loop")
         if name in ("audit", "report"):
             p.add_argument("--out", type=Path)
             p.add_argument("--verdict", default="", help="two or three sentences on top")
@@ -122,14 +123,20 @@ def main(argv: list[str] | None = None) -> int:
         text = report.markdown(_desk(exam), args.verdict)
     else:
         try:
-            import anthropic
+            if args.agent_sdk:
+                from exam_auditor import with_agent_sdk
+            else:
+                import anthropic
         except ImportError:
-            parser.error("audit asks Claude and needs its package: pip install 'exam-auditor[claude]'")
+            extra = "agent-sdk" if args.agent_sdk else "claude"
+            parser.error(f"audit asks Claude and needs its package: pip install 'exam-auditor[{extra}]'")
 
-        settings = {"output_config": {"effort": args.effort}} if args.effort else {}
-        done = audit(
-            anthropic.Anthropic(), args.model, Prices(*args.price), Desk(exam), max_usd=args.max_usd, settings=settings
-        )
+        if args.agent_sdk:  # the SDK knows the prices itself
+            done = with_agent_sdk.audit(args.model, Desk(exam), max_usd=args.max_usd, effort=args.effort)
+        else:
+            settings = {"output_config": {"effort": args.effort}} if args.effort else {}
+            client = anthropic.Anthropic()
+            done = audit(client, args.model, Prices(*args.price), Desk(exam), max_usd=args.max_usd, settings=settings)
         s = done.spent
         text = report.markdown(done.desk, done.verdict, f"{args.model} made {s.requests} requests and {done.desk.tries} experiments for at most US${s.usd:.2f}; it stopped because {done.ended}. "
                                f"{done.desk.turned_away} of its findings were turned away because their proof didn't hold.")  # fmt: skip
