@@ -29,7 +29,7 @@ from typing import Any, Final, Literal, cast
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-from astroforge_api.ai import days, premise, relations, stanzas
+from astroforge_api.ai import days, plain, premise, relations, stanzas
 from astroforge_api.ai.claims import ayanamsa_named, nth
 from astroforge_api.ai.days import FIRST, LAST
 from astroforge_api.ai.guardrails import NINE
@@ -56,6 +56,8 @@ RULES: Final = (
     "For when a graha is next in one given sign or house, look at next_enters_each_house, or tell next_sign_changes the sign: it looks as "
     "far ahead as it takes, so never answer that it does not come there. "
     "Each house with its sign, its lord, who is in it and who aspects it is given with the chart, and so are the houses from the Moon and the houses each graha aspects, for a day with the look-up: use those, and name no aspect that is not among them. "
+    "Whether the Moon is waxing, and the new and full moons around a day, come with the look-up of that day. When a period ends and which one "
+    "runs in a year stand under PERIODS IN TIME, and the one at birth under PERIOD AT BIRTH: never answer that you can't tell these. "
     "A position at birth is not where the graha is today: the chart gives both. "
     "A day is the whole UTC day. Where something changes during it, you are given until when and what comes then: say both, with the time "
     "and UTC. What holds on one day of a month or a year need not hold on all of it: look up the changes before you write that a graha "
@@ -215,6 +217,7 @@ class AskTools:
             "date": day.isoformat(),
             "sade_sati": premise.sade_sati(self._moon, day, self._ayanamsa_name),
             **self._eclipse(day),
+            **plain.moonlight(day),
             "grahas": [self._graha(g, day) for g in NINE],
             **({"changes_close_to_that_day": close} if close else {}),
         }

@@ -50,6 +50,7 @@ from astroforge_api.ai import (
     emblems,
     guardrails,
     health,
+    plain,
     policy,
     positions,
     premise,
@@ -251,7 +252,10 @@ def chart_message(chart: positions.PublicChart) -> Message:
         lines.append(
             f"HOUSES EACH GRAHA ASPECTS {when}{' (from the Moon)' if asc is None else ''}, and no others: {'; '.join(each)}."
         )
+    lines += plain.looks(born, seen.get("TODAY"))
+    lines.append(plain.at_birth(chart.planet("Moon").nakshatra.name, asc is not None))
     if chart.today is not None:
+        lines += filter(None, [plain.in_time(chart.text, chart.today), plain.moonlight_today(chart.today)])
         lines.append(f"SADE SATI TODAY: {premise.sade_sati(moon, chart.today, chart.ayanamsa_name)}.")
     return Message("user", _periods_in_order(chart.text) + "\n\n" + "\n".join(lines))
 
