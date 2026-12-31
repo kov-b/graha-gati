@@ -55,6 +55,9 @@ describe('the page', () => {
     const library = JSON.parse(read('../library/glossary.json')) as { entries: { key: string; text: string }[] };
     expect(library.entries.length).toBeGreaterThan(40);
     for (const { key, text } of library.entries) if (page.has(key)) expect(text, key).toBe(page.get(key));
+    // nor what an earlier version of the page did: Claude can quote it
+    for (const { key, text } of library.entries)
+      expect(text, key).not.toMatch(/single-file|scrub forward|header value/);
   });
 
   it('says behind the "?" beside Ask what is really sent, as the privacy page does (ADR 0181)', () => {
