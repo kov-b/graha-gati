@@ -159,7 +159,7 @@ let kGochar = null;
     V.kKey = ''; applyMode(); measure(); invalidate();
     enterView(m === 'kundali' ? kView : $('view-' + st.tab));
     try { window.scrollTo({ top: 0 }); } catch (e) { /* ignore */ }
-    if (m === 'kundali') kToSection();
+    if (m === 'kundali') kToSection(true);
   }
 
   // ---------- the chart, built once per profile and calculation setting ----------
@@ -530,12 +530,13 @@ let kGochar = null;
     KS.mount();
   }
   // Build 52: opening a section scrolls to the top of the page on a wide screen; on a phone, where the title, the level
-  // switch and the section strip fill most of the first screen, it scrolls to the section itself, just under the bar
-  function kToSection() {
+  // switch and the section strip fill most of the first screen, it scrolls to the section itself, just under the bar.
+  // A page that was just opened (one of the three, or by a link) begins at its top, where the three pages have their names
+  function kToSection(opened) {
     const go = () => {
       let top = 0;
       if (S.kSec === 'kOverview' && KI.on()) { if (KI.seen()) top = KI.endY(); } // the journey plays from its start once a session
-      else if (window.matchMedia('(max-width: 760px)').matches && S.kSec !== 'all') {
+      else if (!opened && window.matchMedia('(max-width: 760px)').matches && S.kSec !== 'all') {
         const p = kView.querySelector('.k-level') || kView.querySelector('.natal-grid > .panel'), bar = $('top');
         if (p) top = Math.max(0, p.getBoundingClientRect().top + window.scrollY - ((bar ? bar.getBoundingClientRect().height : 0) + 10));
       }
