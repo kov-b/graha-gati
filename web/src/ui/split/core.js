@@ -30,7 +30,7 @@ import {
 import {
   DASHA_LEVELS, FIND_QUICK, FIND_TYPES_FN, GLOSS, GLOSS_EN, GLOSS_L10N, INTROS, MUHURTA_FROM_MEV, MUHURTA_OWN,
   NATAL_SECTIONS, OPT_GROUPS, PAUSE_SVG, PLAY_SVG, SHOWN_LANGUAGES, SPECIAL_NAMES, SRC_BOOKS, T_MAX, T_MIN, buildCells, changeTarget, citeKey,
-  clampT, dashaChain, dayOf, instant, natalPoints, natalSection, posText, sel, settingRow, signHTML, skyPoints, stylePick,
+  clampT, dashaChain, dayOf, instant, levelPick, natalPoints, natalSection, posText, sel, settingRow, signHTML, skyPoints, stylePick,
 } from '../core-tables';
 import {
   amritWindows, karanaAt, karanaStore, masaAt, masaName, masaStore, nakAt, nakStore, starWindows, tithiAt, tithiStore,
@@ -47,7 +47,7 @@ import {
 import { IMG_CACHE, afterFirstFrame, attachCitySearch, lateData, loadImage, nearestCity, whenCities } from '../core-load';
 import { bindEngine, bindHeritage, bindMotionQuery, bindSettings } from '../core-state';
 import { KI } from './kundali-intro.js';
-import { FOLD_STATE, K_SECTIONS_ALL, kFold, setMode } from './kundali.js';
+import { FOLD_STATE, K_SECTIONS_ALL, kFold, kToSection, setMode } from './kundali.js';
 import { KS } from './chart-studio.js';
 import { vaultSchedule } from './your-data.js';
 import { DV, PW, dayStartJd, invalidate, render } from './ledger.js';
@@ -2271,6 +2271,7 @@ let shadbalaCache = null;
   function applyLevel() {
     document.body.classList.remove('lvl-1', 'lvl-2', 'lvl-3');
     document.body.classList.add(`lvl-${S.level}`);
+    { const ln = $('levelNote'); if (ln) ln.innerHTML = levelPick(); }
     const hiddenTab = document.querySelector(`#tabBar [data-tab="${st.tab}"]`);
     if (hiddenTab && hiddenTab.dataset.lvl && +hiddenTab.dataset.lvl > S.level) setTab('sky');
   }
@@ -2404,7 +2405,9 @@ const NUM_FONT = "'Instrument Sans', system-ui, sans-serif";
     if (!quiet) { syncSettingsUI(); invalidate(); }
   }
   function syncSettingsUI() {
-    document.querySelectorAll('select[data-set]').forEach((b) => { b.value = String(b.dataset.set === 'crossMode' ? S.cross.mode : S[b.dataset.set]); });
+    const now = (k) => String(k === 'crossMode' ? S.cross.mode : S[k]);
+    document.querySelectorAll('button[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(now(b.dataset.set) === b.dataset.val)));
+    document.querySelectorAll('select[data-set]').forEach((b) => { b.value = now(b.dataset.set); });
     document.querySelectorAll('[data-tz]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tz === S.tz)));
     ensureOption($('tzSelect'), S.tz);
   }
@@ -3234,7 +3237,8 @@ export function init() {
   $('locBtn').addEventListener('click', openLoc);
   document.addEventListener('click', (e) => { if (e.target.closest('#mPrint')) window.print(); });
   document.addEventListener('click', (e) => { const b = e.target.closest('[data-jump]'); if (!b) return; const el = $(b.dataset.jump); if (el) { const y = el.getBoundingClientRect().top + window.scrollY - ($('top').offsetHeight + 56); window.scrollTo({ top: y, behavior: 'smooth' }); } });
-  $('tabBar').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (b) setTab(b.dataset.tab); });
+  // whoever presses the name of a page begins at its top: the Moon of the almanac stood out of sight above somebody who had scrolled before
+  $('tabBar').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (b) { setTab(b.dataset.tab); window.scrollTo({ top: 0, behavior: 'instant' }); } });
   
     // ---------- ribbon ----------
   ribbon = $('ribbon');
@@ -3305,10 +3309,16 @@ export function init() {
   for (const [gid, opts] of Object.entries(OPT_GROUPS)) {
     $(gid).insertAdjacentHTML('beforeend', opts.map(settingRow).join(''));
   }
-  // also for a dropdown that stands beside what it changes, such as the style of a chart
+  // a button in Settings, or a dropdown that stands on the page beside what it changes: the level, the style of a chart
   document.addEventListener('change', (e) => {
     const b = e.target.closest('select[data-set]'); if (!b) return;
-    const k = b.dataset.set; let v = b.value;
+    const ofChart = b.closest('#view-kundali');
+    choose(b.dataset.set, b.value);
+    // the page of a chart is drawn anew for another level: it begins at its top again, and the choice keeps the keyboard
+    if (b.dataset.set === 'level' && ofChart) requestAnimationFrame(() => requestAnimationFrame(() => { kToSection(); const now = [...document.querySelectorAll('#view-kundali .lvl-pick')].find((x) => x.offsetParent); if (now) now.focus({ preventScroll: true }); }));
+  });
+  dlg.addEventListener('click', (e) => { const b = e.target.closest('button[data-set]'); if (b) choose(b.dataset.set, b.dataset.val); });
+  function choose(k, v) {
     if (v === 'true' && (k === 'strip' || k === 'explain')) v = true; else if (v === 'false' && (k === 'strip' || k === 'explain')) v = false;
     if (k === 'crossMode') S.cross.mode = v; else if (k === 'level') setLevel(+v); else S[k] = v;
     if (k === 'names') S.namesChosen = true;
@@ -3332,7 +3342,7 @@ export function init() {
     if (k === 'region' && v) { const R = { north: ['purnimanta', 'north', 'north'], telugu: ['amanta', 'south', 'north'], tamil: ['amanta', 'south', 'south'], kerala: ['amanta', 'south', 'south'], bengal: ['amanta', 'east', 'north'] }[v]; if (R) { S.masa = R[0]; S.chartStyle = R[1]; S.matchPreset = R[2]; save(); ctxCache.clear(); V.dayKey = ''; V.pancKey = ''; V.monthKey = ''; skyChartKey = ''; V.natalKey = ''; V.kKey = ''; syncSettingsUI(); } }
     V.dayKey = ''; V.monthKey = ''; detailKey = ''; V.bandKey = ''; V.pancKey = ''; V.natalKey = '';
     syncSettingsUI(); invalidate();
-  });
+  }
   QUICK = [[DEVICE_TZ, `This device (${DEVICE_TZ.split('/').pop().replace(/_/g, ' ')})`], ['Asia/Kolkata', 'India (IST)'], ['UTC', 'UTC']];
   seenQuick = new Set();
   $('tzQuick').innerHTML = QUICK.filter(([z]) => (seenQuick.has(z) ? false : seenQuick.add(z))).map(([z, l]) => `<button type="button" class="pill" data-tz="${esc(z)}">${esc(l)}</button>`).join('');
@@ -3386,4 +3396,4 @@ export function init() {
   });
 }
 
-export { $, A, AB, BUILD, DASHA_LEVELS, DAY, DEVICE_TZ, ECL_PHASE, EN, GG, GLOSS, GLOSS_EN, HOUSE_WORD, HR, KEY, L10N, LG, LV, MON, NATAL_ORDER, PAUSE_SVG, PLAY_SVG, PL_AB, PN, PPD, RATES, S, SOUTH_ORDER, T, T_MAX, T_MIN, VARA, VARGA_NAME, VARGA_USE, WD, WD_FULL, afterFirstFrame, afterSave, allTests, ambChoices, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, attachCitySearch, bigCityIn, buildCells, charaOf, chipHTML, cite, clampT, dashaChain, dateIn, dayCache, dayCtx, dayOf, dayScore, dayToYMD, daysInMonth, degMin, drawChart, drawRibbon, ensureOption, enterView, esc, flyTo, fmtAngle, fmtDate, fmtDateTime, fmtOffset, frac, glyph, goNow, hadStored, hhmm, hm, icsText, instant, jdOfLocal, keyEventsCached, lateData, loadImage, lordShort, masaLabel, moonSVG, nakName, natalChart, natalForm, natalFormSync, natalHouse, natalPoints, ncKey, nearestCity, offerDownload, openDetail, openGloss, openLoc, ordinal, pad2, pakshaLabel, personalSpecials, phaseLabel, positions, profileMs, profileOffSec, rashiPrimary, reducedMotion, renderDay, renderDetail, renderFindForm, renderIntro, renderLocBtn, renderMonth, renderNatal, renderPStrip, renderPanchang, renderRows, renderSkyChart, renderStrip, resetProfileCaches, ribbon, root, save, saveNatal, setHTML, setLevel, setProfile, setTab, setText, setTz, shadbalaOf, sign3, signHTML, sizeRibbon, srcBrief, srcCoverage, st, startSnap, stylePick, sunDay, syncSettingsUI, tFromMs, taraName, timeIn, tithiLabel, tr, trx, tzLabel, userSet, varaOf, varjyamWindows, varshaPanel, wireNatalForm, writeHash, ymdToDay, yoginiOf, zglyph, zoomBtns };
+export { $, A, AB, BUILD, DASHA_LEVELS, DAY, DEVICE_TZ, ECL_PHASE, EN, GG, GLOSS, GLOSS_EN, HOUSE_WORD, HR, KEY, L10N, LG, LV, MON, NATAL_ORDER, PAUSE_SVG, PLAY_SVG, PL_AB, PN, PPD, RATES, S, SOUTH_ORDER, T, T_MAX, T_MIN, VARA, VARGA_NAME, VARGA_USE, WD, WD_FULL, afterFirstFrame, afterSave, allTests, ambChoices, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, attachCitySearch, bigCityIn, buildCells, charaOf, chipHTML, cite, clampT, dashaChain, dateIn, dayCache, dayCtx, dayOf, dayScore, dayToYMD, daysInMonth, degMin, drawChart, drawRibbon, ensureOption, enterView, esc, flyTo, fmtAngle, fmtDate, fmtDateTime, fmtOffset, frac, glyph, goNow, hadStored, hhmm, hm, icsText, instant, jdOfLocal, keyEventsCached, lateData, levelPick, loadImage, lordShort, masaLabel, moonSVG, nakName, natalChart, natalForm, natalFormSync, natalHouse, natalPoints, ncKey, nearestCity, offerDownload, openDetail, openGloss, openLoc, ordinal, pad2, pakshaLabel, personalSpecials, phaseLabel, positions, profileMs, profileOffSec, rashiPrimary, reducedMotion, renderDay, renderDetail, renderFindForm, renderIntro, renderLocBtn, renderMonth, renderNatal, renderPStrip, renderPanchang, renderRows, renderSkyChart, renderStrip, resetProfileCaches, ribbon, root, save, saveNatal, setHTML, setLevel, setProfile, setTab, setText, setTz, shadbalaOf, sign3, signHTML, sizeRibbon, srcBrief, srcCoverage, st, startSnap, stylePick, sunDay, syncSettingsUI, tFromMs, taraName, timeIn, tithiLabel, tr, trx, tzLabel, userSet, varaOf, varjyamWindows, varshaPanel, wireNatalForm, writeHash, ymdToDay, yoginiOf, zglyph, zoomBtns };
