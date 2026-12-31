@@ -1,6 +1,6 @@
 [project]
 name = "astroforge-api"
-version = "1.0.0"
+version = "1.1.0"
 description = "Graha Gati's service: the pages, Ask and the year ahead on Claude, and the check of every answer"
 requires-python = ">=3.12"
 license = "MIT"

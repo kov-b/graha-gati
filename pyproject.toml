@@ -1,7 +1,7 @@
 # The Python workspace (uv): four packages, each installable by itself.
 [project]
 name = "graha-gati-workspace"
-version = "1.0.0"
+version = "1.1.0"
 description = "Graha Gati: an engine that decides every fact of a birth chart, and Claude, which writes the words"
 requires-python = ">=3.12"
 dependencies = ["astrology-core", "astroforge-api", "graha-mcp", "exam-auditor"]

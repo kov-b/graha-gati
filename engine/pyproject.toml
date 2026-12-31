@@ -1,6 +1,6 @@
 [project]
 name = "astrology-core"
-version = "1.0.0"
+version = "1.1.0"
 description = "Graha Gati's engine: positions, houses, periods and the almanac, always the same for the same inputs"
 requires-python = ">=3.12"
 license = "MIT"
