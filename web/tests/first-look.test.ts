@@ -4,8 +4,8 @@ import { readFileSync } from 'node:fs';
 import '../src/engine/index';
 import { init } from '../src/engine/ephemeris';
 import type { Engine } from '../src/engine';
-import { cityOfClock } from '../src/ui/core-page';
-import { bindEngine } from '../src/ui/core-state';
+import { cityOfClock, toThem } from '../src/ui/core-page';
+import { bindEngine, bindSettings, type Settings } from '../src/ui/core-state';
 import { retrogradeAround } from '../src/ui/retrograde';
 
 const GG = (window as unknown as { GG: Engine }).GG;
@@ -48,5 +48,41 @@ describe('the place for a clock', () => {
   it('and nobody knows it for any other clock without a town', () => {
     for (const clock of ['Etc/GMT+5', 'Antarctica/Troll', '', null])
       expect(cityOfClock(clock), String(clock)).toBeFalsy();
+  });
+});
+
+describe('the page of today, with the example open', () => {
+  const said =
+    'The Moon is in Hasta today: your Janma tara, the 10th star from your birth star, which the texts count as one to go gently with.';
+  const open = (label: string | null) => bindSettings({ natal: label && { label } } as unknown as Settings);
+  beforeAll(() => Object.assign(window, { GG_EXAMPLE: { label: 'A made-up person' } }));
+
+  it('speaks of the example and not of the chart of whoever reads it', () => {
+    open('A made-up person');
+    expect(toThem(said)).toBe(
+      'The Moon is in Hasta today: the example’s Janma tara, the 10th star from its birth star, which the texts count as one to go gently with.',
+    );
+    expect(toThem('Today, for your chart')).toBe('Today, for the example’s chart');
+    expect(toThem('Your day')).toBe('The example’s day');
+  });
+  it('and of theirs, once it is theirs', () => {
+    for (const label of ['Asha', null]) {
+      open(label);
+      expect(toThem(said)).toBe(said);
+    }
+  });
+  it('in each place where it says "your"', () => {
+    const today = readFileSync('src/ui/split/newcomer-hooks.js', 'utf8');
+    const day = readFileSync('src/ui/split/core.js', 'utf8');
+    expect(today).toContain('sentence: toThem(daySentence(');
+    for (const bare of ["esc(tr('Your transits now'))", "esc(tr(t.nc ? 'Today, for your chart'"])
+      expect(today).not.toContain(bare);
+    for (const bare of [
+      "{tr('Your day')}",
+      "label: tr(nc0 ? 'Your day'",
+      "{tr('Pressing on your chart",
+      "{tr('Your running",
+    ])
+      expect(day).not.toContain(bare);
   });
 });
