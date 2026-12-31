@@ -5,12 +5,14 @@ Jupiter, the Sun and Ketu in Cancer (12). Today is 30 October 2026: Saturn in Pi
 
 from __future__ import annotations
 
+import datetime as dt
 import re
 import time
 from pathlib import Path
 
 import pytest
 
+from astroforge_api.ai import dates as named_dates
 from astroforge_api.ai import guardrails, positions, premise, routing
 
 CHART = positions.parse((Path(__file__).parent / "fixtures" / "ask_context_positions.txt").read_text())
@@ -257,3 +259,13 @@ def test_a_question_that_only_wants_a_nod_is_decided_too(question: str, yes: boo
     from evals import CHART
 
     assert premise.decide(question, positions.parse(CHART.read_text())).yes is yes
+
+
+@pytest.mark.parametrize(("question", "day"), [
+    ("We replant the orchard in November 2029. Will Saturn have left Aries by the first of that month?", "2029-11-01"),
+    ("The fair is in February 2028. Where is Mars on the last day of that month?", "2028-02-29"),
+    ("We open in June 2028, on the 3rd of the same month. Where is Venus?", "2028-06-03"),
+])  # fmt: skip
+def test_the_first_of_that_month_is_a_day(question, day):
+    """ADR 0210: nobody looked it up, and two answers of three were wrong."""
+    assert [d.isoformat() for d in named_dates.days_named(premise.spelled(question, dt.date(2026, 12, 31)))] == [day]

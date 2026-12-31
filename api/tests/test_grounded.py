@@ -134,6 +134,7 @@ def test_where_the_book_sends_its_reader_on_both_places_are_given():
 
 # ---------- the check ----------
 LINES = {
+    "S1-Saturn": "Saturn on 20 February 2027: Pisces, 8th house",
     "H5": "5th house: Sagittarius. Stands for teaching. In it at birth: Saturn.",
     "P-Saturn": "Saturn at birth: Sagittarius, 5th house.",
 }
@@ -152,8 +153,11 @@ def point(text: str, *on: str, quote: str = "") -> grounded.Point:
     (point("The old book calls such a person poor.", "ab12cd34", quote="such person will be poor, will be afflicted"), ""),
     (point("None of the old passages I found speaks of it."), ""),
     (point("Saturn stands in your 3rd house.", "P-Saturn"), "3rd house"),
-    (point("Venus helps Saturn there.", "P-Saturn"), "names Venus"),
-    (point("Saturn is slow.", "P-Saturne"), "no line P-Saturne"),
+    # what is only a missing or mistyped number is no reason to ask again: where Venus is, the engine checks anyway
+    (point("Venus helps Saturn there.", "P-Saturn"), ""),
+    (point("Saturn is slow.", "P-Saturne"), ""),
+    (point("Saturn is in your 8th house on that day.", "S1"), ""),
+    (point("Saturn is in your 7th house on that day.", "S1"), "7th house"),
     (point("The old texts read it as steady labour.", "P-Saturn"), "quotes nothing"),
     (point("The old book calls it steady.", "ab12cd34", quote="steady labour of the wise"), "don't stand in any passage"),
     (point("The old book calls it so.", "ab12cd34", quote="be poor"), "don't stand in any passage"),  # two words prove nothing
@@ -304,3 +308,25 @@ def test_a_look_up_comes_back_as_lines():
     assert "Jupiter is next in Taurus, 10th house" in tools.run(
         "next_sign_changes", {"graha": "Jupiter", "from_date": "2026-10-30", "enters": "Taurus"}
     )
+
+
+def test_an_answer_in_another_language_goes_back_once():
+    """Nine of 72 in the first practice: the reader was told to ask again, and would have got the same."""
+    foreign = point(
+        "Il Sole si trova nella tua dodicesima casa alla nascita, nel segno del Cancro, e questa casa riguarda il riposo.",
+        "P-Sun",
+    )
+    a, sent = ask("In quale casa si trova il mio Sole?", _calls("answer", _answer(foreign)),
+                  _text(json.dumps(_answer(point("Your Sun stands in your 12th house at birth, in Cancer.", "P-Sun", "H12")))))  # fmt: skip
+    assert (
+        a.outcome == "answered"
+        and a.text.startswith("Your Sun")
+        and "isn't in English" in sent[1]["messages"][-1]["content"]
+    )
+
+
+def test_a_look_up_says_that_a_planet_goes_back():
+    """Two answers of three had Saturn in Taurus on 1 November 2029, because it had entered on 8 August. It was back in Aries (ADR 0210)."""
+    said = SheetTools(CHART, lambda q: []).run("next_sign_changes", {"graha": "Saturn", "from_date": "2026-12-31"})
+    assert "(Taurus) on 8 August 2029, but it is in Aries again from 2029-10-05 to 2030-04-17" in said
+    assert "(Gemini) on 30 May 2032, but" in said or "(Gemini) on 30 May 2032," in said

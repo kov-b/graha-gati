@@ -54,6 +54,12 @@ PLANETS: Final[Mapping[str, str]] = {
     "Rahu": "ambition, appetite, the foreign and the new",
     "Ketu": "detachment, insight, the spiritual, skills already earned",
 }
+#: told only that Venus is combust, Claude made up what that does, and once that it was "too close to the Sun to be combust"
+STATES: Final = (
+    "How the state of a planet is read. Exalted: at its strongest. Own sign or moolatrikona: at home, strong. Friend's sign: at ease. Neutral sign: neither. Enemy's sign: ill at ease. "
+    "Debilitated: at its weakest, its matters take more effort. Combust: so close to the Sun that its matters are weakened, never switched off; not every planet in the Sun's sign is, only "
+    "those whose line says so. Retrograde: its matters are gone over again or turned inward. Vargottama: in the same sign in the navamsa as well, so steadier."
+)
 ANGLES: Final = (1, 4, 7, 10)
 SEVEN: Final = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")
 _GREAT: Final = {"Mars": "Ruchaka", "Mercury": "Bhadra", "Jupiter": "Hamsa", "Venus": "Malavya", "Saturn": "Sasa"}
@@ -147,6 +153,7 @@ class Sheet:
             )
         if self.chart.karakas:
             self.add("P-Karakas", "Chara karakas: " + ", ".join(f"{k} {g}" for k, g in self.chart.karakas) + ".")
+        self.add("W", STATES)
         self.add(
             "Z",
             "This chart is sidereal. The Western (tropical) zodiac now runs about 24\u00b0 ahead: the same Sun is in most cases in the NEXT sign there, so "
@@ -377,7 +384,8 @@ class SheetTools(AskTools):
             return f"{already}{out['graha']} is next in {out['sign']}{at(out)}: {stays}."
         changes = "; ".join(one(c, str(c.get("graha") or out["graha"])) for c in out["changes"])
         there = out.get("next_enters_each_house", {})
-        each = ", ".join(f"the {nth(int(k.split()[0]))} house ({k.split()[1]}) on {days.said(dt.date.fromisoformat(v))}" for k, v in there.items())  # fmt: skip
+        back = out.get("but_goes_back_after_entering", {})
+        each = ", ".join(f"the {nth(int(k.split()[0]))} house ({k.split()[1]}) on {days.said(dt.date.fromisoformat(v))}{f', but it is {back[k]}' if k in back else ''}" for k, v in there.items())  # fmt: skip
         return f"{out.get('what') or 'Changes of sign'}: {changes}." + (
             f" When it next comes into each house: {each}." if each else ""
         )
