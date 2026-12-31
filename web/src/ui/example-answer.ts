@@ -9,6 +9,7 @@ declare global {
   interface Window {
     /** the made-up person's birth, from page/demo.js */
     GG_EXAMPLE?: {
+      label: string;
       y: number;
       m: number;
       d: number;

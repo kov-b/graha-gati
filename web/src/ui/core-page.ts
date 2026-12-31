@@ -12,6 +12,17 @@ export const $ = (id: string): HTMLElement | null => document.getElementById(id)
 /** an element the page always has (read without a check) */
 const $$ = <E extends HTMLElement = HTMLElement>(id: string): E => $(id) as E;
 
+/** what a page says to somebody about their chart. While the example is open it is not their chart, and says so: "the example’s", then "its" */
+export function toThem(text: string): string {
+  if (!S.natal || !window.GG_EXAMPLE || S.natal.label !== window.GG_EXAMPLE.label) return text;
+  let named = false;
+  return text.replace(/\b([Yy])our\b/g, (_, y: string) => {
+    const whose = named ? 'its' : 'the example’s';
+    named = true;
+    return y === 'Y' ? whose[0]!.toUpperCase() + whose.slice(1) : whose;
+  });
+}
+
 // Web fonts for the Indian scripts (and the Manuscript skin's faces) come from Google Fonts, which sees the visitor's
 // address, so they load only when a language other than English or that skin is chosen. English uses the Inter and
 // Cormorant Garamond files published next to the page (fonts/, SIL OFL) and asks nothing of any other site.

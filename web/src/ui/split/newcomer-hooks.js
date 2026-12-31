@@ -7,7 +7,7 @@ import { CALC_VERSION, convHTML, convText, gradeChip } from './methods.js';
 import { SkyGL } from '../sky-gl';
 import { OP } from './opening.js';
 import { EV } from './sky-events.js';
-import { cityOfClock } from '../core-page.ts';
+import { cityOfClock, toThem } from '../core-page.ts';
 
 // set in init(), which main.js calls in this order
 let HK_RD, NAK_SYM, NAVA_SHAPE, famCache, HK_PREV_SEEN, W1;
@@ -149,7 +149,7 @@ let todayKey = '';
       else gold = { name: T('abhijit'), gloss: 'abhijit', s: sd.mu.abhijit.start, e: sd.mu.abhijit.end };
     }
     const [y, m, d, wd] = dayToYMD(dn);
-    todayData = { dn, y, m, d, wd, cx, sd, nc, tone, gold, avoid, sentence: daySentence(nc, cx, jd), paksha: cx.tithi < 15 ? 'Shukla' : 'Krishna' };
+    todayData = { dn, y, m, d, wd, cx, sd, nc, tone, gold, avoid, sentence: toThem(daySentence(nc, cx, jd)), paksha: cx.tithi < 15 ? 'Shukla' : 'Krishna' };
     return todayData;
   }
 
@@ -163,12 +163,12 @@ let todayKey = '';
     // Build 61: the tiles above ("Today in the sky") are the one place for today's almanac: tithi, star, the day's verdict,
     // Rahu kalam and Abhijit. This card keeps what is only here: the sentence about the day for your chart, and its actions
     const keep = el.querySelector(':scope > .ics-box');
-    const acts = [t.nc ? '<button type="button" class="btn sm" data-hk="my-transits">' + esc(tr('Your transits now')) + '</button>' : '<button type="button" class="btn sm" data-hk="add-birth">' + esc(tr('Add birth details')) + '</button>',
+    const acts = [t.nc ? '<button type="button" class="btn sm" data-hk="my-transits">' + esc(toThem(tr('Your transits now'))) + '</button>' : '<button type="button" class="btn sm" data-hk="add-birth">' + esc(tr('Add birth details')) + '</button>',
       t.sd && t.sd.ok ? '' : '<button type="button" class="btn quiet sm" data-open-loc>' + esc(tr('Set location')) + '</button>',
       '<button type="button" class="btn quiet sm" data-hk="share-today">' + esc(tr('Share card')) + '</button>',
       '<button type="button" class="btn quiet sm" data-hk="ics-month">' + esc(tr('Next 30 days to calendar')) + '</button>',
       '<button type="button" class="btn quiet sm" data-hk="ics-remind" title="' + esc(tr('A calendar file with an alarm at each sunrise: the tithi, Moon star, Rahu kalam and the next good day')) + '">' + esc(tr('Daily reminders')) + '</button>'].filter(Boolean).join('');
-    el.innerHTML = `<div class="td-strip"><div class="td-main"><h2>${esc(tr(t.nc ? 'Today, for your chart' : 'Today'))} <span class="muted td-date">${WD_FULL[t.wd]} ${t.d} ${MON[t.m - 1]}</span></h2>
+    el.innerHTML = `<div class="td-strip"><div class="td-main"><h2>${esc(toThem(tr(t.nc ? 'Today, for your chart' : 'Today')))} <span class="muted td-date">${WD_FULL[t.wd]} ${t.d} ${MON[t.m - 1]}</span></h2>
       <p class="td-say">${t.sentence}</p>${t.nc ? '' : `<p class="td-foot">${esc(tr('Add your birth details and this card starts reading your chart.'))}</p>`}</div>
       <div class="btnrow td-btns">${acts}</div></div>
       <p class="td-conv">${convHTML('day')}</p>`;

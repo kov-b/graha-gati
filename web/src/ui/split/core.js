@@ -42,8 +42,7 @@ import { chartHTML, skyHousesHTML } from '../core-charts';
 import {
   $, applyDensity, applyExplain, applyMotion, applyTerms, applyTextSize, bigCityIn, bigCityTz, colors, enterView,
   ensureOption, isDarkNow, loadScriptFonts, openGloss, readColors, readNatalForm, rebuildGloss, reducedMotion,
-  renderLocBtn,
-} from '../core-page';
+  renderLocBtn, toThem } from '../core-page';
 import { IMG_CACHE, afterFirstFrame, attachCitySearch, lateData, loadImage, nearestCity, whenCities } from '../core-load';
 import { bindEngine, bindHeritage, bindMotionQuery, bindSettings } from '../core-state';
 import { KI } from './kundali-intro.js';
@@ -435,7 +434,7 @@ let stripFirst = true;
       const ds = dayScore(I.dayNum, 'general'), nc0 = natalChart();
       const why0 = (ds.tone === 'bad' ? ds.cons : ds.tone === 'good' ? ds.pros : ds.pros.slice(0, 1).concat(ds.cons.slice(0, 1)))[0] || '';
       const why = /^Mrityu/.test(why0) ? `${why0}: ${MRITYU_GLOSS}` : /Yamaghanta|Visha|Hutashana|Krakacha/.test(why0) ? `${why0}: a weekday caution of the almanac` : why0;
-      card({ go: 'good', when: 'from sunrise', label: tr(nc0 ? 'Your day' : 'The day'), c: ds.tone === 'good' ? 'var(--good)' : ds.tone === 'bad' ? 'var(--bad)' : 'var(--still)', em: DV.verdict(ds.score, ds.tone), value: tr(ds.word), sub: esc(why), foot: tr('see the month'), cls: `verdict t-${ds.tone}` });
+      card({ go: 'good', when: 'from sunrise', label: toThem(tr(nc0 ? 'Your day' : 'The day')), c: ds.tone === 'good' ? 'var(--good)' : ds.tone === 'bad' ? 'var(--bad)' : 'var(--still)', em: DV.verdict(ds.score, ds.tone), value: tr(ds.word), sub: esc(why), foot: tr('see the month'), cls: `verdict t-${ds.tone}` });
     }
     // weekday: from sunrise to sunrise where the place is known
     {
@@ -1027,7 +1026,7 @@ let detailKey = '';
       ${d.tags.length ? `<div class="mcd-sec"><h4 aria-level="3">${tr('Festivals and day yogas')}</h4><ul class="mcd-list">${d.tags.map((x) => `<li class="${x.k}">${DV.special(IC[x.k])}<span><b>${esc(x.o.name)}</b>${x.o.note || x.o.why ? `<small>${esc(x.o.note || x.o.why)}</small>` : ''}</span></li>`).join('')}</ul></div>` : `<p class="mcd-none">${tr('No festival or special yoga on this day.')}</p>`}
       ${d.ing.length ? `<div class="mcd-sec"><h4 aria-level="3">${tr('Planet changes')}</h4><ul class="mcd-list">${d.ing.map((x) => `<li><span class="mcd-g" style="--c:var(--c-${KEY[x.id]})">${glyph(x.id)}</span><span>${x.kind === 'sign' ? `${PN(x.id)} enters ${esc(rashiPrimary(x.to))}` : `${PN(x.id)} turns ${x.kind === 'R' ? 'retrograde' : 'direct'}`}</span></li>`).join('')}</ul></div>` : ''}
       <div class="mcd-btns"><button type="button" class="btn sm" data-mv-go="sky">${tr('See this day in the sky')}</button><button type="button" class="btn quiet sm" data-mv-go="panchang">${tr('Open the almanac')}</button></div></div>`;
-    const legend = `<div class="cl-legend"><span><i class="lg obs"></i>${tr('Festival')}</span><span><i class="lg good"></i>${tr('Auspicious yoga')}</span>${LV() >= 2 ? `<span><i class="lg bad"></i>${tr('Caution')}</span>` : ''}${nc ? `<span><i class="lg you"></i>${tr('Your day')}</span>` : ''}<span><i class="lg ing"></i>${tr('Planet changes sign or direction')}</span></div>`;
+    const legend = `<div class="cl-legend"><span><i class="lg obs"></i>${tr('Festival')}</span><span><i class="lg good"></i>${tr('Auspicious yoga')}</span>${LV() >= 2 ? `<span><i class="lg bad"></i>${tr('Caution')}</span>` : ''}${nc ? `<span><i class="lg you"></i>${toThem(tr('Your day'))}</span>` : ''}<span><i class="lg ing"></i>${tr('Planet changes sign or direction')}</span></div>`;
     let head = '';
     if (good) {
       const cnt = { good: 0, neutral: 0, bad: 0 }; for (const x of days) cnt[x.ds.tone]++;
@@ -1548,15 +1547,15 @@ let detailKey = '';
       const reasons = (ds.tone === 'bad' ? ds.cons.concat(ds.pros) : ds.pros.concat(ds.cons)).slice(0, 4);
       const lords = da ? [da.md.lord, da.ad.lord].filter((x, i, arr) => arr.indexOf(x) === i) : [];
       const lordLine = (id) => { const q = P.byId[id], go = A.gochara(id, Object.fromEntries(GG.GRAHAS.map((g) => [g.id, natalHouse(P.byId[g.id].d.sign, nc.moonSign)]))); return `<li>${chipHTML(id, 'xs')}<span><b>${PN(id)}</b> ${tr('in')} ${esc(rashiPrimary(q.d.sign))} <small class="muted">· ${HOUSE_WORD[natalHouse(q.d.sign, nc.moonSign) - 1]} ${tr('from your Moon')}, ${HOUSE_WORD[natalHouse(q.d.sign, nc.lagnaSign) - 1]} ${tr('from your ascendant')}${q.mo === 'R' && !GG.BY_ID[id].node ? ' · ' + tr('retrograde') : ''}</small></span><span class="tag ${go.good ? 't-good' : 't-bad'}">${go.good ? tr('helpful') : tr('testing')}</span></li>`; };
-      return `<div class="panel natal-hero span2" id="nHero"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${tr("today's sky on your chart")}</small></h2><div class="side">${prof}<span class="eyebrow">${esc(fmtDateTime(jd))}</span></div></div>
+      return `<div class="panel natal-hero span2" id="nHero"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${toThem(tr("today's sky on your chart"))}</small></h2><div class="side">${prof}<span class="eyebrow">${esc(fmtDateTime(jd))}</span></div></div>
         <div class="th-grid">
           <div class="th-chart">${chart}</div>
           <div class="th-side">
-            <div class="th-day g-${ds.tone}"><span class="th-l">${tr('Your day')} ${help('goodday')}</span><b class="th-w">${tr(ds.word)}</b><span class="th-sc">${tr('score')} <b class="num">${ds.score > 0 ? '+' : ''}${ds.score}</b></span>
+            <div class="th-day g-${ds.tone}"><span class="th-l">${toThem(tr('Your day'))} ${help('goodday')}</span><b class="th-w">${tr(ds.word)}</b><span class="th-sc">${tr('score')} <b class="num">${ds.score > 0 ? '+' : ''}${ds.score}</b></span>
               <ul class="gd-why">${reasons.map((x) => `<li class="${ds.pros.includes(x) ? 'pro' : 'con'}">${esc(x)}</li>`).join('')}</ul>
               <button type="button" class="btn quiet sm" data-go-good>${tr("This month's good days")}</button></div>
-            <div class="th-box"><h3>${tr('Pressing on your chart now')}</h3>${press.length ? `<ul class="pw-mini">${press.map((c) => `<li class="${c.soft ? 'soft' : 'hard'}"><span class="pw-gs">${PW.glyphs(c)}</span><span>${esc(PW.headline(c))} <small class="muted">${Math.abs(c.orb).toFixed(1)}°</small></span></li>`).join('')}</ul>` : `<p class="muted th-quiet">${tr('No slow planet is close to a sensitive point of your chart: a quiet stretch.')}</p>`}<button type="button" class="linkish" data-sec="nPower">${tr('See the months ahead')}</button></div>
-            ${lords.length ? `<div class="th-box"><h3>${tr('Your running period')} <small class="muted">${PN(da.md.lord)} › ${PN(da.ad.lord)}</small></h3><ul class="th-lords">${lords.map(lordLine).join('')}</ul></div>` : ''}
+            <div class="th-box"><h3>${toThem(tr('Pressing on your chart now'))}</h3>${press.length ? `<ul class="pw-mini">${press.map((c) => `<li class="${c.soft ? 'soft' : 'hard'}"><span class="pw-gs">${PW.glyphs(c)}</span><span>${esc(PW.headline(c))} <small class="muted">${Math.abs(c.orb).toFixed(1)}°</small></span></li>`).join('')}</ul>` : `<p class="muted th-quiet">${toThem(tr('No slow planet is close to a sensitive point of your chart: a quiet stretch.'))}</p>`}<button type="button" class="linkish" data-sec="nPower">${tr('See the months ahead')}</button></div>
+            ${lords.length ? `<div class="th-box"><h3>${toThem(tr('Your running period'))} <small class="muted">${PN(da.md.lord)} › ${PN(da.ad.lord)}</small></h3><ul class="th-lords">${lords.map(lordLine).join('')}</ul></div>` : ''}
           </div>
         </div>
         ${nowStats()}
