@@ -1,11 +1,11 @@
 // Launch-page.
 
 import { V } from './_vars.js';
-import { A, GG, MON, PN, S, T, ambChoices, applyLevel, attachCitySearch, buildCells, dayCache, drawChart, esc, hadStored, natalChart, natalPoints, nearestCity, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, setProfile, setTz, sign3 } from './core.js';
+import { A, GG, MON, PN, S, T, ambChoices, applyLevel, attachCitySearch, buildCells, dayCache, drawChart, esc, hadStored, nakName, natalChart, natalPoints, nearestCity, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, setProfile, setTz, sign3 } from './core.js';
 import { KI } from './kundali-intro.js';
-import { setMode } from './kundali.js';
+import { openHalf } from './kundali.js';
 import { invalidate } from './ledger.js';
-import { answerHTML, doorsHTML, nextPart, partHTML, wheelSVG } from '../launch-end.ts';
+import { doorsHTML, houseOf, nextPart, partHTML, tilt, wheelSVG } from '../launch-end.ts';
 import { beside } from '../launch-names.ts';
 import { turned, turner } from '../launch-turn.ts';
 import { OP } from './opening.js';
@@ -554,7 +554,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       { k: 'time', a: 3.32, b: 3.95, h: 'Scroll, and time runs.', p: 'The Moon goes round in about 27 days, Saturn takes about 29½ years. When the Earth and a planet pass each other, the planet seems to turn back for a while and draws a loop. These are the real paths of the next two years, with the distances drawn to fit.' },
       { k: 'chart', a: 4.45, b: 4.95, h: 'Hold one moment still, and the sky becomes a chart.', p: '' },
     ];
-    const RAIL = [['I', 'Sunrise', 1.4], ['II', 'One road', 2.65], ['III', 'Motion', 3.6], ['IV', 'The chart', 4.7], ['V', 'Ask', 6]];
+    const RAIL = [['I', 'Sunrise', 1.4], ['II', 'One road', 2.65], ['III', 'Motion', 3.6], ['IV', 'The chart', 4.7], ['V', 'In figures', 6]];
     function build() {
       if (el) return;
       el = document.createElement('div'); el.className = 'lp'; el.id = 'launch'; el.hidden = true; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Graha Gati'); el.tabIndex = -1;
@@ -564,7 +564,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
           ${CAPS.map((c) => `<section class="lp-cap" data-cap="${c.k}" data-a="${c.a}" data-b="${c.b}"><h2>${c.h}</h2><p>${c.p}</p></section>`).join('')}
           <div class="lp-date num" aria-hidden="true"><b></b><span></span></div>
           <div class="lp-chartbox"><div class="lp-chart"></div></div>
-          <header class="lp-top"><button type="button" class="lp-mini" data-go="0">Graha Gati</button><button type="button" class="lp-skip" data-lp="skip">Skip to the question</button></header>
+          <header class="lp-top"><button type="button" class="lp-mini" data-go="0">Graha Gati</button><button type="button" class="lp-skip" data-lp="skip">Skip</button></header>
           <nav class="lp-rail" aria-label="Chapters">${RAIL.map(([n, l, p]) => `<button type="button" data-go="${p}" aria-label="${l}"><i>${n}</i><span>${l}</span></button>`).join('')}</nav>
         </div>
         <div class="lp-scroll">
@@ -574,33 +574,33 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
               <span class="lp-deva" lang="sa">ग्रह गति</span>
               <p class="lp-word">Graha Gati</p>
               <p class="lp-tag">The motion of the planets, seen from where you stand</p>
-              <p class="lp-what">Claude explains a birth chart. Code checks where it puts the planets.</p>
-              <div class="lp-first"><button type="button" class="lp-cta" data-lp="skip">Ask about a chart</button><a href="/check/">How to check it</a></div>
+              <p class="lp-what">Positions, charts, strengths, periods and the almanac, in exact figures.</p>
+              <div class="lp-first"><button type="button" class="lp-cta" data-lp="kundali">Your birth chart</button><button type="button" class="lp-second" data-lp="transits">Today’s sky</button></div>
             </div>
             <button type="button" class="lp-cue" data-go="1.4"><span>Or scroll, and watch the planets become a chart</span><i aria-hidden="true"></i></button>
           </section>
           <div class="lp-track" aria-hidden="true"></div>
           <section class="lp-choose lp-ask" aria-labelledby="lp-choose-h">
             <div class="lp-say">
-              <h2 id="lp-choose-h">Now ask it something.</h2>
+              <h2 id="lp-choose-h">That moment, in figures.</h2>
               <div class="fv lp-fv"></div>
             </div>
             <figure class="lp-wheel"></figure>
-            <button type="button" class="lp-on" data-go="7"><span>Or look for yourself</span><i aria-hidden="true"></i></button>
+            <button type="button" class="lp-on" data-go="7"><span>Where to begin</span><i aria-hidden="true"></i></button>
           </section>
           <section class="lp-choose lp-doors" aria-labelledby="lp-doors-h">
-            <h2 id="lp-doors-h">Where would you like to go?</h2>
+            <h2 id="lp-doors-h">Where would you like to begin?</h2>
             <nav class="lp-gates" aria-label="Open"></nav>
             <div class="lp-set">
               <button type="button" class="lp-chip" data-lp="loc">${ICON.pin}<span><small>Current location</small><b></b></span><em></em></button>
               <button type="button" class="lp-chip" data-lp="birth">${ICON.birth}<span><small>Birth details</small><b></b></span><em></em></button>
             </div>
-            <p class="lp-made"></p>
+            <p class="lp-made"><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/credits/">Credits and licences</a></p>
             <p class="lp-credit">Earth, Milky Way and planet maps: Solar System Scope, CC BY 4.0. Stars: Hipparcos (XHIP via d3-celestial)</p>
           </section>
         </div>
         <div class="lp-sheet" role="dialog" aria-modal="true" hidden><div class="lp-sh"></div></div>`;
-      askClaude(el.querySelector('.lp-fv')); doors();
+      inFigures(el.querySelector('.lp-fv')); doors();
       document.body.appendChild(el); cv = el.querySelector('.lp-cv'); sc = el.querySelector('.lp-scroll');
       for (const id of IDS) { const s = el.querySelector(`.lp-lab[data-g="${id}"]`); LAB[id] = { el: s, sub: s.querySelector('em'), r: false }; }
       for (let i = 0; i < 12; i++) LAB['s' + i] = { el: el.querySelector(`.lp-slab[data-s="${i}"]`) };
@@ -623,21 +623,17 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       });
       // the check begins when the answer is in sight, once
       const sight = new IntersectionObserver((seen) => { if (seen.some((x) => x.isIntersecting)) { sight.disconnect(); el.classList.add('lp-checked'); } }, { root: sc, threshold: 0.6 });
-      sight.observe(el.querySelector('.lp-answer') || sc);
+      sight.observe(el.querySelector('.lp-facts') || sc);
       new ResizeObserver(() => { if (el.hidden) return; size(); if (running) needSize = true; onScroll(); }).observe(el);
     }
-    // The end of the story is the question to Claude. The question, what happens to it and what one agrees to by asking are the first view's own words
-    // (index.html), so they stand in one place only, and so does the press: it goes to the first view's button (first.js)
-    function askClaude(box) {
+    // The end of the story: the chart that the sky has become, as the numbers an astrologer reads. The two ways on are the first view's own (index.html)
+    function inFigures(box) {
       const view = document.getElementById('firstView'); if (!view) return;
-      const part = (c) => view.querySelector(c).cloneNode(true), choice = part('.fv-doors'), ask = choice.querySelector('.fv-ask'), own = part('.fv-own'), note = part('.fv-note');
-      own.querySelector('span')?.remove(); // here the planets were seen already
-      const answer = document.createElement('div'); answer.className = 'lp-answer';
-      answer.innerHTML = `${answerHTML(madeUp())}<p>So began Claude’s answer on 26 December 2026. A tick means that the astronomy engine agrees. In the whole answer the check could read 5 of 6 such places, and all 5 were right.</p>`;
-      box.replaceChildren(choice, answer, own, note);
-      el.querySelector('.lp-made').innerHTML = view.querySelector('.fv-made').innerHTML;
-      ask.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); view.querySelector('.fv-ask').click(); });
+      const part = (c) => view.querySelector(c).cloneNode(true), own = part('.fv-own');
+      own.innerHTML = 'The numbers are those of a made-up person, born on 15 August 1990 in Hyderabad. <a href="/?example=chart">Open this chart</a>.';
       const chart = madeUp(), wheel = el.querySelector('.lp-wheel');
+      const facts = document.createElement('div'); facts.className = 'lp-facts'; facts.innerHTML = chart ? figures(chart) : '';
+      box.replaceChildren(facts, own);
       if (chart) wheel.innerHTML = `${wheelSVG(chart)}<figcaption aria-live="polite">A birth chart: the sky of one moment, laid over twelve parts of a life. This one belongs to a made-up person. Touch a part to see what it stands for.</figcaption>`;
       else { wheel.remove(); return; }
       const touch = (e) => {
@@ -646,20 +642,30 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
         wheel.querySelectorAll('.lw-part').forEach((x) => x.setAttribute('tabindex', x === part ? '0' : '-1'));
         wheel.querySelectorAll('.lw-part').forEach((x) => x.classList.toggle('on', x === part));
         wheel.querySelectorAll('.lw-dot').forEach((x) => x.classList.toggle('on', x.dataset.h === part.dataset.h));
+        facts.querySelectorAll('tr').forEach((x) => x.classList.toggle('on', x.dataset.h === part.dataset.h));
         wheel.querySelector('figcaption').innerHTML = partHTML(+part.dataset.h, chart);
       };
       wheel.addEventListener('click', touch); wheel.addEventListener('keydown', touch);
     }
-    // the made-up person's chart (demo.js), from the engine and at this moment, so that a tick says what it seems to say
+    // the made-up person's chart (demo.js), from the engine and at this moment
     function madeUp() {
       try {
-        const b = window.GG_EXAMPLE, jd = GG.msToJd(GG.resolveLocal(b.y, b.m, b.d, b.h, b.mi, b.s, b.tz).ms), sign = (lon) => Math.floor(lon / 30);
-        return { rising: sign(A.ascendant(jd, b.lat, b.lon)), signs: Object.fromEntries(IDS.map((id) => [id, sign(lonOf(id, jd))])) };
+        const b = window.GG_EXAMPLE, jd = GG.msToJd(GG.resolveLocal(b.y, b.m, b.d, b.h, b.mi, b.s, b.tz).ms), sign = (lon) => Math.floor(lon / 30), asc = A.ascendant(jd, b.lat, b.lon);
+        const lons = Object.fromEntries(IDS.map((id) => [id, lonOf(id, jd)]));
+        return { rising: sign(asc), asc, lons, signs: Object.fromEntries(IDS.map((id) => [id, sign(lons[id])])) };
       } catch (e) { return null; }
     }
+    function figures(chart) {
+      const row = (name, lon) => { const d = GG.describe(lon), h = houseOf(d.sign, chart.rising); return `<tr data-h="${h}"><th scope="row">${esc(name)}</th><td class="num">${GG.fmtDMS(d.deg, { noSec: false })}</td><td>${esc(rashiPrimary(d.sign))}</td><td>${esc(nakName(d.nak))} ${d.pada}</td><td class="num">${h}</td></tr>`; };
+      return `<table><thead><tr><th scope="col">Planet</th><th scope="col">Degree</th><th scope="col">Sign</th><th scope="col">Star</th><th scope="col">House</th></tr></thead><tbody>${row('Ascendant', chart.asc)}${IDS.map((id) => row(PN(id), chart.lons[id])).join('')}</tbody></table>`;
+    }
     function doors() {
-      let today = {}; try { const jd = GG.msToJd(Date.now()); today = Object.fromEntries(IDS.map((id) => [id, lonOf(id, jd)])); } catch (e) { /* the doors open without planets in them, too */ }
-      el.querySelector('.lp-gates').innerHTML = doorsHTML(today);
+      const box = el.querySelector('.lp-gates'); box.innerHTML = doorsHTML();
+      const lean = (ld, x, y) => { ld.style.setProperty('--rx', `${x}deg`); ld.style.setProperty('--ry', `${y}deg`); };
+      for (const ld of box.children) {
+        ld.addEventListener('pointermove', (e) => { if (e.pointerType !== 'mouse' || RM()) return; const r = ld.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; lean(ld, ...tilt(x, y)); ld.style.setProperty('--mx', `${x * 100}%`); ld.style.setProperty('--my', `${y * 100}%`); });
+        ld.addEventListener('pointerleave', () => lean(ld, 0, 0));
+      }
     }
     // scroll to a point of the story (in screens), or to the question
     function goTo(p) { const vh = sc.clientHeight; const top = p >= 6 ? el.querySelector(p >= 7 ? '.lp-doors' : '.lp-ask').offsetTop : p * vh; sc.scrollTo({ top, behavior: RM() ? 'auto' : 'smooth' }); }
@@ -672,21 +678,15 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       if (k === 'loc') { locSheet(); return; }
       if (k === 'birth') { birthSheet(); return; }
       if (k === 'kundali' && !S.natal) { birthSheet(k); return; }
+      if (k === 'ask' && !S.natal) { location.assign('/?example=1'); return; }
       go(k);
     }
     // ---------- leaving ----------
     function go(k) {
       if (leaving || busy) return;
       leaving = true; el.classList.add('lp-leaving');
-      if (k === 'transits') theDay();
-      if (k === 'transits' || k === 'kundali') { try { S.showWelcome = k === 'transits' && !hadStored; setMode(k); if (typeof applyLevel === 'function') applyLevel(); invalidate(); } catch (e) { /* */ } }
+      if (k === 'transits' || k === 'kundali' || k === 'ask') { try { openHalf(k); if (typeof applyLevel === 'function') applyLevel(); invalidate(); } catch (e) { /* */ } }
       setTimeout(() => { el.classList.add('lp-out'); setTimeout(hide, RM() ? 0 : 480); }, RM() ? 0 : 160);
-    }
-    // behind the door "The sky today" the first view speaks of the day: what a birth chart is and what one can ask was said on the way here
-    function theDay() {
-      const view = document.getElementById('firstView'); if (!view) return;
-      view.querySelector('h1').textContent = 'Today, from where you stand.';
-      view.querySelector('.fv-lead').textContent = 'The wheel shows the planets at this moment. Scroll on for what moves today, what changes next, and the almanac.';
     }
     function hide() { stop(); pollOff(); busy = false; leaving = false; if (!el) return; beneath(false); el.hidden = true; el.classList.remove('lp-in', 'lp-leaving', 'lp-out', 'lp-story'); document.documentElement.classList.remove('lp-open'); }
     // ---------- the two editors ----------

@@ -28,9 +28,9 @@ import {
   rashiSecondary, taraName, tithiLabel, tr, trx, varaLabel, wdShort, yogaName,
 } from '../core-words';
 import {
-  DASHA_LEVELS, FIND_QUICK, FIND_TYPES_FN, GLOSS, GLOSS_EN, GLOSS_L10N, INTROS, LEVEL_INFO, MUHURTA_FROM_MEV, MUHURTA_OWN,
+  DASHA_LEVELS, FIND_QUICK, FIND_TYPES_FN, GLOSS, GLOSS_EN, GLOSS_L10N, INTROS, MUHURTA_FROM_MEV, MUHURTA_OWN,
   NATAL_SECTIONS, OPT_GROUPS, PAUSE_SVG, PLAY_SVG, SHOWN_LANGUAGES, SPECIAL_NAMES, SRC_BOOKS, T_MAX, T_MIN, buildCells, changeTarget, citeKey,
-  clampT, dashaChain, dayOf, instant, levelLink, natalPoints, natalSection, posText, sel, signHTML, skyPoints, styleLink,
+  clampT, dashaChain, dayOf, instant, natalPoints, natalSection, posText, sel, settingRow, signHTML, skyPoints, stylePick,
 } from '../core-tables';
 import {
   amritWindows, karanaAt, karanaStore, masaAt, masaName, masaStore, nakAt, nakStore, starWindows, tithiAt, tithiStore,
@@ -333,7 +333,7 @@ let ncKey = '';
     const satH = shaniHouse(nc, P.byId.Saturn), ph = A.saturnPhase(satH);
     const goods = GG.GRAHAS.filter((g) => { const r = A.gochara(g.id, P.houses); return r.good && !r.vedha; }).map((g) => g.id);
     const da = A.dashaAt(nc.dasha, I.jd);
-    el.innerHTML = `<div class="panel-head"><h2>For you</h2><button type="button" class="btn quiet" data-tab-go="natal" style="height:28px;font-size:12px">${tr('My transits')} →</button></div>
+    el.innerHTML = `<div class="panel-head"><h2>For you</h2><button type="button" class="btn quiet" data-tab-go="natal" style="height:28px;font-size:13px">${tr('My transits')} →</button></div>
       <div class="foryou">
         <div class="stat tiny ${tb.good ? 'good' : 'bad'}"><span class="sl">${T('tarabala')}</span><span class="sv">${taraName(tb)}</span></div>
         <div class="stat tiny ${cb.good ? 'good' : cb.bad ? 'bad' : ''}"><span class="sl">${T('chandrabala')}</span><span class="sv">${cb.house === 8 ? 'Chandrashtama' : HOUSE_WORD[cb.house - 1] + ' from Moon'}</span></div>
@@ -934,7 +934,7 @@ let detailKey = '';
         const tb = A.tarabala(nc.moonNak, p.d.nak);
         gh += `<div class="chg-row"><span class="k">Tara</span><span class="${tb.good ? 'gochara-ok' : 'gochara-bad'}">${taraName(tb)} · ${ordinal(tb.count)} star from your birth star</span><span></span></div>`;
         const dv = A.dasavarga(g.id, p.lon);
-        gh += `<div class="chg-row"><span class="k">Vargas</span><span class="num" style="font-size:12px">${A.VARGAS.map((D) => `D${D} ${sign3(A.vargaSign(p.lon, D))}`).join(' · ')}</span><span></span></div>`;
+        gh += `<div class="chg-row"><span class="k">Vargas</span><span class="num" style="font-size:13px">${A.VARGAS.map((D) => `D${D} ${sign3(A.vargaSign(p.lon, D))}`).join(' · ')}</span><span></span></div>`;
         if (dv) gh += `<div class="chg-row"><span class="k">Dasavarga</span><span>own, moolatrikona or exalted in ${dv.count} of 10 vargas${dv.name ? ` · <b>${dv.name}amsa</b>` : ''}</span><span></span></div>`;
       }
       gh += '</div>';
@@ -1932,7 +1932,7 @@ let detailKey = '';
     const centre = { title: 'Sky', sub: hm(I.h, I.mi), small: `${I.d} ${MON[I.m - 1]} ${I.y}`, northLabel: ascLon != null ? `${T('lagna')} · ${sign3(refSign)}` : `Moon sign · ${sign3(refSign)}` };
     const pts = skyPoints(P, ascLon);
     el.innerHTML = `<div class="sc-chart">${drawChart(S.chartStyle, buildCells(pts, 1), ascLon != null ? refSign : (S.chartStyle === 'north' ? refSign : null), 1, centre)}</div>${skyHousesHTML(refSign, pts, ascLon != null)}`;
-    { const sl = $('skyStyleLink'); if (sl) sl.innerHTML = styleLink(); }
+    { const sl = $('skyStylePick'); if (sl) sl.innerHTML = stylePick(); }
     setText($('skyChartNote'), ascLon != null ? `${T('lagna')} ${rashiPrimary(refSign)} ${degMin(ascLon % 30)} rising at ${esc(S.loc.label)} · houses from it` : `No location set — ${S.chartStyle === 'north' ? 'houses counted from the Moon' : 'signs only'}; set a location for the rising sign`);
   }
 
@@ -2271,20 +2271,8 @@ let shadbalaCache = null;
   function applyLevel() {
     document.body.classList.remove('lvl-1', 'lvl-2', 'lvl-3');
     document.body.classList.add(`lvl-${S.level}`);
-    document.querySelectorAll('[data-level]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.level === S.level)));
-    { const ln = $('levelNote'); if (ln) ln.innerHTML = levelLink(); }
     const hiddenTab = document.querySelector(`#tabBar [data-tab="${st.tab}"]`);
     if (hiddenTab && hiddenTab.dataset.lvl && +hiddenTab.dataset.lvl > S.level) setTab('sky');
-    const nx = LEVEL_INFO[S.level + 1];
-    const dp = $('deeper');
-    if (nx) { dp.hidden = false; dp.innerHTML = `<p><b>Want more?</b> ${nx.blurb}</p><button type="button" class="btn" data-level="${S.level + 1}">Switch to ${nx.name}</button>`; }
-    else dp.hidden = true;
-    const w = $('welcome');
-    if (S.showWelcome) {
-      w.hidden = false;
-      w.innerHTML = `<h2>How deep do you want to go?</h2><p>Graha Gati shows the sidereal sky, the almanac and, if you add your birth details, how today's sky sits against your chart. Pick a level to start; you can change it any time from the buttons under the tabs.</p>
-        <div class="lvl-cards">${[1, 2, 3].map((n) => `<button type="button" class="lvl-card" data-level="${n}" data-dismiss="1"><span class="lc-n">${n}</span><b>${LEVEL_INFO[n].name}</b><span>${LEVEL_INFO[n].blurb}</span></button>`).join('')}</div>`;
-    } else w.hidden = true;
   }
   function setLevel(n) {
     if (typeof FOLD_STATE !== 'undefined') FOLD_STATE.clear();
@@ -2416,7 +2404,7 @@ const NUM_FONT = "'Instrument Sans', system-ui, sans-serif";
     if (!quiet) { syncSettingsUI(); invalidate(); }
   }
   function syncSettingsUI() {
-    document.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(String(b.dataset.set === 'crossMode' ? S.cross.mode : S[b.dataset.set]) === b.dataset.val)));
+    document.querySelectorAll('select[data-set]').forEach((b) => { b.value = String(b.dataset.set === 'crossMode' ? S.cross.mode : S[b.dataset.set]); });
     document.querySelectorAll('[data-tz]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tz === S.tz)));
     ensureOption($('tzSelect'), S.tz);
   }
@@ -2427,7 +2415,7 @@ const NUM_FONT = "'Instrument Sans', system-ui, sans-serif";
     if (!row) return;
     row.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' });
     row.classList.remove('set-hi'); void row.offsetWidth; row.classList.add('set-hi'); setTimeout(() => row.classList.remove('set-hi'), 1800);
-    const on = row.querySelector('[aria-pressed="true"]') || b; try { on.focus({ preventScroll: true }); } catch (e) { /* */ }
+    try { b.focus({ preventScroll: true }); } catch (e) { /* */ }
   }
 
 
@@ -2851,7 +2839,7 @@ export function init() {
   if (S.natal && !okProfile(S.natal)) S.natal = null;
   if (S.ledger != null && !Array.isArray(S.ledger)) S.ledger = [];
   if (Array.isArray(S.ledger)) S.ledger = S.ledger.filter((e) => e && typeof e === 'object' && typeof e.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.date));
-  if (![1, 2, 3].includes(S.level)) { S.level = hadStored ? 3 : 1; S.showWelcome = !hadStored; }
+  if (![1, 2, 3].includes(S.level)) S.level = 3; // everything, for whoever reads charts; Settings has the simpler views
   try { new Intl.DateTimeFormat('en-US', { timeZone: S.tz }).format(0); } catch (e) { S.tz = DEVICE_TZ; }
   if (!PPD[S.zoom]) S.zoom = 'days';
   if (!(S.rate >= 0 && S.rate < RATES.length)) S.rate = 1;
@@ -2962,7 +2950,6 @@ export function init() {
     R[g.id] = { el: b, rs1: q('.rs1 > span'), rsUse: q('.rs1 use'), rs2: q('.rs2'), rashi: q('.c-rashi'), deg: q('.c-deg'), nak: q('.nk'), pada: q('.pada-pill'), lords: q('.c-lords'), spd: q('.c-spd'), mo: q('.mo'), nxTo: q('.nx-to'), nxIn: q('.nx-in'), tags: q('.row-tags'), prev: null };
     b.addEventListener('click', () => openDetail(g.id, b));
   }
-  document.querySelectorAll('[data-density]').forEach((b) => b.addEventListener('click', () => { S.density = b.dataset.density; save(); applyDensity(); }));
   
     // ---------- build: sky strip ----------
   (function buildStrip() {
@@ -3245,12 +3232,6 @@ export function init() {
   $('locClose').addEventListener('click', () => locDlg.close());
   locDlg.addEventListener('click', (e) => { if (e.target === locDlg) locDlg.close(); });
   $('locBtn').addEventListener('click', openLoc);
-  document.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-level]');
-    if (!b || b.closest('[data-set]')) return;
-    if (b.dataset.dismiss) { S.showWelcome = false; }
-    setLevel(+b.dataset.level);
-  });
   document.addEventListener('click', (e) => { if (e.target.closest('#mPrint')) window.print(); });
   document.addEventListener('click', (e) => { const b = e.target.closest('[data-jump]'); if (!b) return; const el = $(b.dataset.jump); if (el) { const y = el.getBoundingClientRect().top + window.scrollY - ($('top').offsetHeight + 56); window.scrollTo({ top: y, behavior: 'smooth' }); } });
   $('tabBar').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (b) setTab(b.dataset.tab); });
@@ -3322,11 +3303,12 @@ export function init() {
     // ---------- settings dialog ----------
   dlg = $('settingsDlg');
   for (const [gid, opts] of Object.entries(OPT_GROUPS)) {
-    $(gid).insertAdjacentHTML('beforeend', opts.map((o) => `<div class="set-row${o.opts.length > 5 ? ' set-wide' : ''}"${o.lvl ? ` data-lvl="${o.lvl}"` : ''}><span>${o.label}</span><div class="seg sm${o.opts.length > 5 ? ' seg-wrap' : ''}" role="group" aria-label="${o.label}">${o.opts.map(([v, l]) => `<button type="button" data-set="${o.key}" data-val="${String(v)}">${l}</button>`).join('')}</div></div>${o.hint ? `<p class="hint"${o.lvl ? ` data-lvl="${o.lvl}"` : ''}>${o.hint}</p>` : ''}`).join(''));
+    $(gid).insertAdjacentHTML('beforeend', opts.map(settingRow).join(''));
   }
-  dlg.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-set]'); if (!b) return;
-    const k = b.dataset.set; let v = b.dataset.val;
+  // also for a dropdown that stands beside what it changes, such as the style of a chart
+  document.addEventListener('change', (e) => {
+    const b = e.target.closest('select[data-set]'); if (!b) return;
+    const k = b.dataset.set; let v = b.value;
     if (v === 'true' && (k === 'strip' || k === 'explain')) v = true; else if (v === 'false' && (k === 'strip' || k === 'explain')) v = false;
     if (k === 'crossMode') S.cross.mode = v; else if (k === 'level') setLevel(+v); else S[k] = v;
     if (k === 'names') S.namesChosen = true;
@@ -3379,12 +3361,11 @@ export function init() {
   afterFirstFrame(() => {
     const boot = allTests(), bootPass = boot.filter((r) => r.pass).length;
     $('build').textContent = `${BUILD} · self-test ${bootPass}/${boot.length}`;
-    const ft = $('footTest'); if (ft) ft.textContent = `${bootPass} of ${boot.length}`;
   });
   { const lbl = $('ayanLbl'); if (lbl) { lbl.textContent = `${GG.ayanamsaName()} ayanamsa`; lbl.parentElement.title = `${GG.ayanamsaName()} ayanamsa at this moment, ${S.ayan === 'drik' ? 'without' : 'including'} nutation${S.ayan !== 'lahiri' ? ` · ${GG.ayanamsaDelta() > 0 ? '+' : '−'}${GG.fmtDMS(Math.abs(GG.ayanamsaDelta()), { noSec: false })} from Lahiri` : ''}`; } }
     // the footer: what the numbers rest on, the conventions, the credits, and the build with its self-test
   $('foot').innerHTML = `<div class="ft-top"><div class="ft-brand"><span class="ft-name">Graha Gati</span><span class="ft-tag">The sidereal sky, computed in your browser</span></div>
-    <ul class="ft-chips"><li>NASA JPL DE440</li><li>${esc(GG.ayanamsaName())} ayanamsa</li><li>self-test <span id="footTest">…</span></li><li class="ft-priv">No ads · no account · no tracking</li></ul></div>
+    <ul class="ft-chips"><li>NASA JPL DE440</li><li>${esc(GG.ayanamsaName())} ayanamsa</li><li class="ft-priv">No ads · no account · no tracking</li></ul></div>
     <div class="ft-cols">
       <section><h3 data-tr="How the numbers are made">${tr('How the numbers are made')}</h3><p>NASA JPL's DE440 planetary ephemeris, computed into this app's own tables, Lahiri (Chitrapaksha) ayanamsa${S.ayan === 'drik' ? ', moved to Drik Panchang\'s Lahiri (23″ ahead, without nutation)' : S.ayan === 'truecitra' ? ', moved to True Chitrapaksha (Spica held at 180°, from its Hipparcos position, to within 0.03″)' : S.ayan !== 'lahiri' ? ` shifted by the constant offset of the ${GG.ayanamsaName()} ayanamsa (${GG.fmtDMS(Math.abs(GG.ayanamsaDelta()))}, as its author defined it)` : ''}, geocentric apparent positions, sampled for 1900–2100 and interpolated to within 0.05″. Sunrise, moonrise and lagna are computed from those positions for your coordinates (moonrise within a second of Swiss Ephemeris, sunrise and sunset within about a second of Swiss Ephemeris on the almanac-standard horizon of 34′ refraction, about 4 s near the Arctic Circle; Swiss Ephemeris\'s own default horizon, for 0 °C air, moves them by up to about 13 s in India and about a minute near the Arctic Circle). Times are rounded to the nearest minute, as panchangs print them. Eclipses are computed from the same JPL data, with local visibility worked out for your coordinates.</p></section>
       <section><h3 data-tr="Conventions">${tr('Conventions')}</h3><p>Festivals use amanta months and the tithi at your sunrise, midday, dusk or midnight as each tradition requires; regional almanacs can differ by a day where a tithi ends near one of those moments. Ashtakavarga follows Parashara's tables; tarabala, chandrabala, muhurta, hora, Varshaphal, Yogini and Chara dashas, Sripati and Placidus cusps, Shadbala, Sudarshana chakra, Pancha Pakshi and Gowri panchangam follow the conventions in the glossary. The Kundali half paraphrases the Brihat Parashara Hora Shastra (Girish Chand Sharma edition); lifespan reckonings are deliberately left out.</p></section>
@@ -3405,4 +3386,4 @@ export function init() {
   });
 }
 
-export { $, A, AB, BUILD, DASHA_LEVELS, DAY, DEVICE_TZ, ECL_PHASE, EN, GG, GLOSS, GLOSS_EN, HOUSE_WORD, HR, KEY, L10N, LG, LV, MON, NATAL_ORDER, PAUSE_SVG, PLAY_SVG, PL_AB, PN, PPD, RATES, S, SOUTH_ORDER, T, T_MAX, T_MIN, VARA, VARGA_NAME, VARGA_USE, WD, WD_FULL, afterFirstFrame, afterSave, allTests, ambChoices, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, attachCitySearch, bigCityIn, buildCells, charaOf, chipHTML, cite, clampT, dashaChain, dateIn, dayCache, dayCtx, dayOf, dayScore, dayToYMD, daysInMonth, degMin, drawChart, drawRibbon, ensureOption, enterView, esc, flyTo, fmtAngle, fmtDate, fmtDateTime, fmtOffset, frac, glyph, goNow, hadStored, hhmm, hm, icsText, instant, jdOfLocal, keyEventsCached, lateData, levelLink, loadImage, lordShort, masaLabel, moonSVG, nakName, natalChart, natalForm, natalFormSync, natalHouse, natalPoints, ncKey, nearestCity, offerDownload, openDetail, openGloss, openLoc, ordinal, pad2, pakshaLabel, personalSpecials, phaseLabel, positions, profileMs, profileOffSec, rashiPrimary, reducedMotion, renderDay, renderDetail, renderFindForm, renderIntro, renderLocBtn, renderMonth, renderNatal, renderPStrip, renderPanchang, renderRows, renderSkyChart, renderStrip, resetProfileCaches, ribbon, root, save, saveNatal, setHTML, setLevel, setProfile, setTab, setText, setTz, shadbalaOf, sign3, signHTML, sizeRibbon, srcBrief, srcCoverage, st, startSnap, styleLink, sunDay, syncSettingsUI, tFromMs, taraName, timeIn, tithiLabel, tr, trx, tzLabel, userSet, varaOf, varjyamWindows, varshaPanel, wireNatalForm, writeHash, ymdToDay, yoginiOf, zglyph, zoomBtns };
+export { $, A, AB, BUILD, DASHA_LEVELS, DAY, DEVICE_TZ, ECL_PHASE, EN, GG, GLOSS, GLOSS_EN, HOUSE_WORD, HR, KEY, L10N, LG, LV, MON, NATAL_ORDER, PAUSE_SVG, PLAY_SVG, PL_AB, PN, PPD, RATES, S, SOUTH_ORDER, T, T_MAX, T_MIN, VARA, VARGA_NAME, VARGA_USE, WD, WD_FULL, afterFirstFrame, afterSave, allTests, ambChoices, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, attachCitySearch, bigCityIn, buildCells, charaOf, chipHTML, cite, clampT, dashaChain, dateIn, dayCache, dayCtx, dayOf, dayScore, dayToYMD, daysInMonth, degMin, drawChart, drawRibbon, ensureOption, enterView, esc, flyTo, fmtAngle, fmtDate, fmtDateTime, fmtOffset, frac, glyph, goNow, hadStored, hhmm, hm, icsText, instant, jdOfLocal, keyEventsCached, lateData, loadImage, lordShort, masaLabel, moonSVG, nakName, natalChart, natalForm, natalFormSync, natalHouse, natalPoints, ncKey, nearestCity, offerDownload, openDetail, openGloss, openLoc, ordinal, pad2, pakshaLabel, personalSpecials, phaseLabel, positions, profileMs, profileOffSec, rashiPrimary, reducedMotion, renderDay, renderDetail, renderFindForm, renderIntro, renderLocBtn, renderMonth, renderNatal, renderPStrip, renderPanchang, renderRows, renderSkyChart, renderStrip, resetProfileCaches, ribbon, root, save, saveNatal, setHTML, setLevel, setProfile, setTab, setText, setTz, shadbalaOf, sign3, signHTML, sizeRibbon, srcBrief, srcCoverage, st, startSnap, stylePick, sunDay, syncSettingsUI, tFromMs, taraName, timeIn, tithiLabel, tr, trx, tzLabel, userSet, varaOf, varjyamWindows, varshaPanel, wireNatalForm, writeHash, ymdToDay, yoginiOf, zglyph, zoomBtns };

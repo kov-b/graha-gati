@@ -291,7 +291,7 @@
       'p',
       'panel-desc',
       'Three subjects for the next twelve months, and dates worth keeping. The planets’ positions are checked before you see it. It ' +
-        'counts as three questions, and sends the same signs and houses as Ask, never your birth details.',
+        'counts as three questions, and sends the same signs and houses as a question, never your birth details.',
     );
     var out = el('div', 'ya-out');
     out.setAttribute('aria-live', 'polite');

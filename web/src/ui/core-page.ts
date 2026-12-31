@@ -4,7 +4,7 @@
 import { esc, parseOffset, placeShort, setText } from './core-basics';
 import { EN, SCRIPT_FONTS } from './core-common';
 import { A, GG, S, rmQuery, type Profile } from './core-state';
-import { GLOSS, GLOSS_EN, GLOSS_L10N, levelLink } from './core-tables';
+import { GLOSS, GLOSS_EN, GLOSS_L10N } from './core-tables';
 import { LG, PN, T, tr } from './core-words';
 
 /** an element of the page by its id */
@@ -78,10 +78,6 @@ export function applyTerms(): void {
   document.querySelectorAll<HTMLElement>('#rows .row .nm-sa').forEach((el) => {
     el.hidden = LG() !== 'en';
   });
-  {
-    const ln = $('levelNote');
-    if (ln) ln.innerHTML = levelLink();
-  }
 }
 /** selects `value`, adding it first as an option when the select does not have it (a time zone, say) */
 export function ensureOption(select: HTMLSelectElement | null | undefined, value: string | null | undefined): void {

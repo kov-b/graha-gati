@@ -1,12 +1,10 @@
-// The end of the journey through the sky (ADR 0164): a real answer by Claude, held against the chart it is about, and two doors into the app.
-// The engine decides every fact and Claude only writes the words; here a visitor sees that happen, without knowing a word of astrology.
+// The end of the journey through the sky (ADR 0164, 0198): the chart of one moment, as a wheel of twelve parts of a life, and three doors into the app.
 
 /** Signs are numbered from Aries, 0. `rising` is the sign of the first house. */
 export interface Chart {
   rising: number;
   signs: Record<string, number>;
 }
-type Says = { graha: string; house: number } | { house: number; sign: number };
 
 const SIGNS = 'Aries Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius Capricorn Aquarius Pisces'.split(' ');
 /** the twelve houses, each by the part of life that everybody knows */
@@ -51,39 +49,7 @@ const COLOURS: Record<string, string> = {
   Ketu: '#D0A98A',
 };
 
-/** The first two sentences of the answer that the live page gave on 26 December 2026 to the question of the first view, for the made-up person.
- *  Below it stood "Positions checked: 5 of 6". Not a word is changed; `says` is what the chart can confirm. */
-export const ANSWER: { text: string; says?: Says }[] = [
-  { text: 'The ' },
-  { text: 'Moon sits in your 10th house', says: { graha: 'Moon', house: 10 } },
-  { text: ', the part of the chart about work and public standing, and it is strong there. ' },
-  { text: 'Your 10th house is Taurus', says: { house: 10, sign: 1 } },
-  { text: ', and ' },
-  { text: 'its ruler Venus sits in your 12th house', says: { graha: 'Venus', house: 12 } },
-  { text: ', which points to work that is steady and behind the scenes rather than loud.' },
-];
-
 export const houseOf = (sign: number, rising: number) => ((sign - rising + 12) % 12) + 1;
-
-export function agrees(says: Says, chart: Chart): boolean {
-  if ('graha' in says) {
-    const sign = chart.signs[says.graha];
-    return sign !== undefined && houseOf(sign, chart.rising) === says.house;
-  }
-  return (chart.rising + says.house - 1) % 12 === says.sign;
-}
-
-export function answerHTML(chart: Chart | null): string {
-  let n = 0;
-  const words = ANSWER.map(({ text, says }) => {
-    if (!says || !chart || !agrees(says, chart)) return text;
-    n += 1;
-    // the tick never stands alone on the next line
-    const cut = text.lastIndexOf(' ') + 1;
-    return `<span class="lp-true" style="--n:${n}">${text.slice(0, cut)}<span class="lp-tick">${text.slice(cut)}</span></span>`;
-  }).join('');
-  return `<blockquote>${words}</blockquote>`;
-}
 
 /** the part beside this one, in the direction of an arrow key */
 export const nextPart = (house: number, key: string) =>
@@ -128,8 +94,8 @@ export function wheelSVG(chart: Chart): string {
     grahas.map((graha, i) => {
       const turn = (i - (grahas.length - 1) / 2) * 11;
       const [x, y] = at(h, DOTS, turn);
-      const named = graha === 'Moon' || graha === 'Venus';
-      const [tx, ty] = at(h, DOTS - (graha === 'Moon' ? 32 : 44), turn);
+      const named = graha === 'Moon';
+      const [tx, ty] = at(h, DOTS - 32, turn);
       return `<g class="lw-dot${named ? ' lw-named' : ''}" data-g="${graha}" data-h="${h}" style="--c:${COLOURS[graha]}"><circle cx="${f(x)}" cy="${f(y)}" r="${named ? 8 : 5.5}"/>${named ? `<text x="${f(tx)}" y="${f(ty + 5)}">${graha}</text>` : ''}</g>`;
     }),
   );
@@ -139,73 +105,24 @@ export function wheelSVG(chart: Chart): string {
   return `<svg class="lw" viewBox="0 0 480 480" role="group" aria-label="A birth chart as a wheel with twelve parts of life: ${said}."><circle class="lw-ground" cx="240" cy="240" r="${OUT}"/>${parts}${dots.join('')}</svg>`;
 }
 
-/** a cusped arch that ends in a point, as in the gates of Rajasthan. It stands in a square frame, which door() draws */
-const ARCH = (() => {
-  const foot = 'M44 500V262';
-  const left: [number, number][] = [
-    [44, 262],
-    [58, 196],
-    [94, 144],
-    [146, 108],
-  ];
-  const lobes = (points: [number, number][]) =>
-    points
-      .slice(1)
-      .map((to, i) => {
-        const from = points[i]!;
-        const r = Math.hypot(to[0] - from[0], to[1] - from[1]) * 0.72;
-        return `A${f(r)} ${f(r)} 0 0 1 ${to[0]} ${to[1]}`;
-      })
-      .join('');
-  const right = left.map(([x, y]): [number, number] => [400 - x, y]).reverse();
-  return `${foot}${lobes(left)}C172 92 190 78 200 48C210 78 228 92 254 108${lobes(right)}V500Z`;
-})();
-/** a flower in each corner above the arch */
-const FLOWER = [72, 328]
-  .map(
-    (x) =>
-      `<g class="ld-flower">${Array.from({ length: 8 }, (_, k) => `<ellipse cx="${x}" cy="60" rx="4.4" ry="11" transform="rotate(${k * 45} ${x} 72)"/>`).join('')}<circle cx="${x}" cy="72" r="3.4"/></g>`,
-  )
-  .join('');
+/** The three pages of the site, as panes of glass over the planets, each with a fine line drawing (the owner's own design, Build 63). Their depth is in
+ *  data.css; the pane under the pointer leans towards it (tilt) and takes a light with it */
+const ICON = {
+  transits:
+    '<ellipse cx="24" cy="24" rx="19" ry="7.5" transform="rotate(-18 24 24)"/><ellipse cx="24" cy="24" rx="13" ry="4.6" transform="rotate(-18 24 24)" opacity=".55"/><circle cx="24" cy="24" r="3.4" class="f"/><circle class="lp-orb f" cx="42" cy="18" r="2.2"/>',
+  kundali: '<rect x="7" y="7" width="34" height="34" rx="1.5"/><path d="M7 7l34 34M41 7L7 41M24 7L7 24l17 17 17-17z"/>',
+  ask: '<path d="M10 10h28a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4H23l-9 8v-8h-4a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z"/><path class="f" d="M24 14l1.9 5.1L31 21l-5.1 1.9L24 28l-1.9-5.1L17 21l5.1-1.9z"/>',
+};
+const door = (key: keyof typeof ICON, title: string, words: string) =>
+  `<button type="button" class="ld" data-lp="${key}"><span class="ld-ic"><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[key]}</svg></span><span class="ld-txt"><b>${title}</b><small>${words}</small></span><i class="ld-sheen" aria-hidden="true"></i></button>`;
 
-const light = (x: number, y: number, size: number, graha: string) =>
-  `<g fill="${COLOURS[graha]}">${[3, 2.3, 1.6].map((k) => `<circle cx="${f(x)}" cy="${f(y)}" r="${f(size * k)}" opacity=".09"/>`).join('')}<circle cx="${f(x)}" cy="${f(y)}" r="${size}"/></g>`;
+export const doorsHTML = (): string =>
+  door('transits', 'The sky', 'Nine planets now, the almanac, festivals, and what changes next') +
+  door('kundali', 'Your birth chart', 'Divisions, strengths, periods and transits, every number to take along') +
+  door('ask', 'Astro AI', 'Ask about a chart in your own words. The answers are written by an AI');
 
-/** the planets where they stand today, on the part of their road that shows in the door */
-function skyInTheDoor(today: Record<string, number>): string {
-  const sun = today.Sun ?? 0;
-  const road = [150, 196].map((r) => `<circle class="ld-road" cx="200" cy="330" r="${r}"/>`).join('');
-  const seen = Object.entries(today).map(([graha, lon]) => {
-    const a = ((lon - sun + 62) * Math.PI) / 180;
-    return light(
-      200 + 173 * Math.cos(a),
-      330 - 173 * Math.sin(a),
-      graha === 'Sun' ? 14 : graha === 'Moon' ? 10 : 6,
-      graha,
-    );
-  });
-  return `<rect width="400" height="500" fill="url(#ld-dusk)"/>${road}${seen.join('')}<path class="ld-land" d="M0 372Q90 344 190 360T400 346V500H0Z"/>`;
-}
-
-/** the birth chart as it is drawn in the north of India: a square, its diagonals and a diamond */
-const CHART_IN_THE_DOOR = `<rect width="400" height="500" fill="url(#ld-night)"/><g class="ld-chart"><path d="M104 150H296V342H104ZM104 150L296 342M296 150L104 342M200 150L296 246L200 342L104 246Z"/></g>${[
-  [200, 195, 'Moon'],
-  [152, 177, 'Venus'],
-  [245, 246, 'Jupiter'],
-  [154, 252, 'Saturn'],
-  [203, 296, 'Mars'],
-  [274, 291, 'Mercury'],
-]
-  .map(([x, y, graha]) => light(x as number, y as number, 6.5, graha as string))
-  .join('')}`;
-
-const door = (key: string, title: string, words: string, view: string) =>
-  `<button type="button" class="ld" data-lp="${key}"><svg viewBox="0 0 400 500" aria-hidden="true"><defs><clipPath id="ld-${key}"><path d="${ARCH}"/></clipPath></defs><g clip-path="url(#ld-${key})"><g class="ld-view">${view}</g><rect y="250" width="400" height="250" fill="url(#ld-foot)"/></g><path class="ld-wall" d="M14 14H386V500H14Z${ARCH}"/>${FLOWER}<path class="ld-frame" d="M14 500V14H386V500M24 500V24H376V500"/><path class="ld-frame ld-arch" d="${ARCH}"/></svg><span class="ld-words"><b>${title}</b><small>${words}</small></span></button>`;
-
-export function doorsHTML(today: Record<string, number>): string {
-  return `<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
-    <linearGradient id="ld-dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1036"/><stop offset=".48" stop-color="#2C3478"/><stop offset=".7" stop-color="#B4695A"/><stop offset=".78" stop-color="#F0B25E"/></linearGradient>
-    <radialGradient id="ld-night" cx=".5" cy=".47" r=".62"><stop offset="0" stop-color="#3A2A5E"/><stop offset="1" stop-color="#0D0E2C"/></radialGradient>
-    <linearGradient id="ld-foot" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#05071A" stop-opacity="0"/><stop offset=".62" stop-color="#05071A" stop-opacity=".94"/></linearGradient>
-  </defs></svg>${door('transits', 'The sky today', 'Where the planets are now, day by day. Astrologers call this transits.', skyInTheDoor(today))}${door('kundali', 'Your birth chart', 'The sky when you were born, explained part by part. In India: kundali.', CHART_IN_THE_DOOR)}`;
-}
+/** how far a box leans, in degrees, for a pointer at x and y inside it (0 to 1): the edge under the pointer goes down */
+export const tilt = (x: number, y: number): [number, number] => {
+  const lean = (at: number) => (Math.min(1, Math.max(0, at)) - 0.5) * 14;
+  return [-lean(y) || 0, lean(x) || 0];
+};

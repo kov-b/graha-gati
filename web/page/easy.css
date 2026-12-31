@@ -487,7 +487,7 @@ body:not(.mode-kundali) #kTabs {
   display: none;
 }
 @media (min-width: 1000px) {
-  body.lvl-1.mode-kundali .top-tabs {
+  body.mode-kundali .top-tabs {
     display: block;
   }
   #kTabs {
@@ -514,7 +514,7 @@ body:not(.mode-kundali) #kTabs {
   }
 }
 @media (min-width: 1000px) {
-  .lvl-1.mode-kundali #kHead {
+  .mode-kundali:not(.mode-ask) #kHead {
     display: none !important;
   }
 }
@@ -692,10 +692,7 @@ body:not(.mode-kundali) #kTabs {
     display: none;
   }
 }
-/* in the birth chart a beginner needs neither a second "Ask", nor a second map, nor a place for tonight's sky */
-.lvl-1.mode-kundali .top-actions :is(#locBtn, .demo-link) {
-  display: none;
-}
+/* in the birth chart a beginner needs no second map */
 @media (min-width: 1000px) {
   .lvl-1.mode-kundali #mapBtn {
     display: none;

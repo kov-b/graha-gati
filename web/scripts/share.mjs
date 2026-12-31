@@ -12,16 +12,16 @@ const browser = await chromium.launch({
   ...(process.env.GG_CHROME && { executablePath: process.env.GG_CHROME }),
 });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' });
-await page.goto(`${SITE}/`);
+await page.goto(`${SITE}/?open=sky`);
 await page.locator('.fv-ask').waitFor();
 await page.locator('.wheel').first().waitFor();
 await page.waitForTimeout(3000); // until the wheel is drawn
 await page.evaluate(() => {
   const wheel = document.querySelector('.wheel').cloneNode(true);
   const words = document.querySelector('.fv').cloneNode(true);
-  words.querySelectorAll('.fv-own, .fv-note, .fv-card, .fv-mine').forEach((part) => part.remove());
+  words.querySelectorAll('.fv-own, .fv-note, .fv-now, .fv-doors').forEach((part) => part.remove());
   words.querySelector('.fv-lead').textContent =
-    'Claude explains it in plain words. Code checks what it says about the planets.';
+    'Vedic positions to the second of arc, divisional charts, strengths, periods and the almanac. Free to copy and to download.';
   const name = document.createElement('p');
   name.className = 'share-name';
   name.textContent = '✦ GRAHA GATI';

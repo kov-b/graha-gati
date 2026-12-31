@@ -1,6 +1,6 @@
 // Chart-studio.
 
-import { A, AB, HR, KEY, LV, NATAL_ORDER, PN, S, T, VARGA_NAME, VARGA_USE, buildCells, cite, degMin, drawChart, esc, flyTo, fmtDate, glyph, nakName, ordinal, rashiPrimary, reducedMotion, sign3, styleLink, tr, zglyph } from './core.js';
+import { A, AB, HR, KEY, LV, NATAL_ORDER, PN, S, T, VARGA_NAME, VARGA_USE, buildCells, cite, degMin, drawChart, esc, flyTo, fmtDate, glyph, nakName, ordinal, rashiPrimary, reducedMotion, sign3, stylePick, tr, zglyph } from './core.js';
 import { DIG_CLS, K, KA, KX, kNow, kRunning, setMode } from './kundali.js';
 import { NAK_SYM, nakSymSVG } from './newcomer-hooks.js';
 import { namaSyllable } from './calendars.js';
@@ -81,7 +81,7 @@ export function init() {
       const asc = A.vargaSign(nc.pts.Lagna.lon, D);
       const centre = { title: `D${D}`, sub: VARGA_NAME[D], small: esc(S.natal.label || tr('Your chart')), northLabel: `${T('lagna')} · ${sign3(asc)}` };
       const seg = (attr, list, cur, label) => `<div class="seg sm" role="group" aria-label="${label}">${list.map(([v, l]) => `<button type="button" ${attr}="${v}" aria-pressed="${String(cur) === String(v)}">${l}</button>`).join('')}</div>`;
-      return `<div class="ks-card ks-chartcard" data-ks-chartcard><div class="ks-ch-head">${seg('data-ks-varga', [[1, 'Rasi · D1'], [9, 'Navamsa · D9']], D, 'Which chart')}${styleLink()}</div>
+      return `<div class="ks-card ks-chartcard" data-ks-chartcard><div class="ks-ch-head">${seg('data-ks-varga', [[1, 'Rasi · D1'], [9, 'Navamsa · D9']], D, 'Which chart')}${stylePick()}</div>
         <div class="ks-chart k-reveal" data-ks-chart data-d="${D}">${drawChart(S.chartStyle, buildCells(pts, D), asc, D, centre)}<svg class="ks-ov" aria-hidden="true"></svg></div>
         <p class="ks-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4.5a5.5 5.5 0 0 1-5.5 5.5h-.8a5 5 0 0 1-3.9-1.9L5.6 15.4a1.6 1.6 0 0 1 2.5-2L9 14.5"/></svg>${tr('Tap a planet or a house')}${D === 1 ? ': lines show what a planet aspects, or where a house lord went' : ''}</p></div>`;
     }

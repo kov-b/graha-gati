@@ -18,7 +18,12 @@ import { chromium } from 'playwright';
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
 if (!existsSync(join(SITE, 'index.html'))) throw new Error('no dist/: run `npm run build` first');
 const { values: asked } = parseArgs({
-  options: { size: { type: 'string' }, theme: { type: 'string' }, only: { type: 'string' } },
+  options: {
+    size: { type: 'string' },
+    theme: { type: 'string' },
+    only: { type: 'string' },
+    count: { type: 'boolean' },
+  },
 });
 const SIZES = {
   phone: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -89,15 +94,16 @@ const tab = (name) => ({ at: '/', kept: { mode: 'transits' }, go: press(`[data-t
  *  at "Ask" under another name (found on 30 December 2026). A visitor can't press that early: the menu isn't there yet */
 const ready = (page) => page.waitForFunction(() => performance.getEntriesByName('gg-ready').length > 0);
 const part = (id) => ({
-  at: '/?example=1',
+  at: '/?example=chart',
   go: async (page) => {
     await ready(page);
-    await page.locator('#kAsk').waitFor();
-    // a beginner's menu has five pages; the way to the others is the map
+    await page.locator('#kOverview').waitFor();
+    if (id === 'kOverview') return;
+    // the simple view has four pages in the bar; the way to the others is the map
     const inMenu = `[data-ksec="${id}"]`;
     if (await page.locator(inMenu).count()) await press(inMenu)(page);
     else for (const at of ['#mapBtn', `[data-map-go="k:${id}"]`]) await press(at)(page);
-    await page.locator('#kAsk').waitFor({ state: 'detached' });
+    await page.locator('#kOverview').waitFor({ state: 'detached' });
     await page.locator(`#${id}`).first().waitFor();
   },
 });
@@ -175,6 +181,39 @@ const SCREENS = {
   mine: tab('natal'),
   birth: { at: '/', kept: { mode: 'kundali' } },
   ask: { at: '/?example=1' },
+  // the three pages of the bar, one after the other: the AI asks about the made-up person when no chart is there, and the birth chart comes back
+  astro: {
+    at: '/',
+    go: async (page) => {
+      await press('#modeSeg [data-mode="ask"]')(page);
+      await page.locator('#kAsk').waitFor();
+      await press('#modeSeg [data-mode="kundali"]')(page);
+      await page.locator('#kOverview').waitFor();
+      await press('#modeSeg [data-mode="ask"]')(page);
+      await page.locator('body.mode-ask #kAsk').waitFor();
+    },
+  },
+  // the simple view, chosen in Settings, and that nothing of it is lost
+  simple: {
+    at: '/?example=chart',
+    go: async (page) => {
+      await ready(page);
+      await press('#settingsBtn')(page);
+      await page.selectOption('#set-level', '1');
+      await press('#setClose')(page);
+      await page.locator('body.lvl-1 #kOverview').waitFor();
+    },
+  },
+  simplesky: { at: '/', kept: { mode: 'transits', level: 1 } },
+  contents: {
+    at: '/',
+    go: async (page) => {
+      await ready(page);
+      await press('[data-page="k:kMatch"]')(page);
+      await page.locator('#view-kundali').waitFor();
+    },
+  },
+  now: { at: '/?open=now', go: ready },
   answer: {
     at: '/',
     go: async (page) => {
@@ -198,6 +237,7 @@ const SCREENS = {
       'kPlanets',
       'kDasha',
       'kLedger',
+      'kData',
       'kGochara',
       'kYear',
       'kRemedies',
@@ -282,15 +322,26 @@ const SCREENS = {
       await page.waitForTimeout(900); // the stars fade in
     },
   },
-  settings: { at: '/', go: press('#settingsBtn') },
+  settings: {
+    at: '/',
+    go: async (page) => {
+      await press('#settingsBtn')(page);
+      // what each setting means is there after a tap
+      await page.evaluate(() => document.querySelectorAll('.set-why').forEach((fold) => (fold.open = true)));
+    },
+  },
   glossary: { at: '/', go: press('#glossBtn') },
   about: { at: '/about/' },
-  check: { at: '/check/' },
   terms: { at: '/terms/' },
   privacy: { at: '/privacy/' },
   credits: { at: '/credits/' },
   missing: { at: '/nowhere' },
 };
+
+if (asked.count) {
+  console.log(Object.keys(SCREENS).length); // for evals/count_work.py
+  process.exit(0);
+}
 
 /** what axe has no rule for */
 const look = () => {
@@ -329,7 +380,7 @@ const visit = async (context, theme, { at, kept = {}, go, moves, without }) => {
   if (without) await page.route(without, (route) => route.abort());
   if (moves) await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto(`${HERE}/robots.txt`);
-  const state = { level: 1, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
+  const state = { level: 3, theme, themeMigrated: true, theme46: true, theme48: true, ...kept };
   await page.evaluate((s) => {
     sessionStorage.setItem('graha-gati:v2', JSON.stringify(s));
     sessionStorage.setItem('graha-gati:sky-seen', '1'); // the journey opens the front door once in a tab; it has screens of its own below

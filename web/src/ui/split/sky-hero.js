@@ -155,6 +155,9 @@ export function init() {
         const rg = document.createRange(); rg.selectNodeContents(el);
         for (const r of rg.getClientRects()) if (r.width) boxes.push([r.left - b0.left - 2, r.top - b0.top - 1, r.right - b0.left + 2, r.bottom - b0.top + 1]);
       }
+      // the table of the nine planets covers what is behind it, so no name may look out from under its edge
+      const table = $('fvNow'), rt = table && box.classList.contains('land-sky') && table.checkVisibility({ opacityProperty: true }) ? table.getBoundingClientRect() : null;
+      if (rt && rt.width) boxes.push([rt.left - b0.left - 6, rt.top - b0.top - 6, rt.right - b0.left + 6, rt.bottom - b0.top + 6]);
       // Build 59: a disc that falls under these words is drawn faint and unnamed, so the words stay readable
       const txtB = boxes.slice(), underTxt = (b) => txtB.some((q) => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]);
       // the lagna, where the ecliptic meets the eastern horizon

@@ -1,7 +1,8 @@
 // Kundali.
 
+import { SKY_LINES, indexHTML } from '../star-map';
 import { V } from './_vars.js';
-import { $, A, DASHA_LEVELS, DAY, GG, GLOSS, HOUSE_WORD, HR, KEY, LG, LV, MON, NATAL_ORDER, PN, S, T, WD_FULL, applyLevel, attachCitySearch, charaOf, chipHTML, cite, dashaChain, degMin, drawChart, ensureOption, enterView, esc, fmtAngle, fmtDate, fmtDateTime, fmtOffset, glyph, hadStored, hm, icsText, instant, jdOfLocal, levelLink, nakName, natalChart, natalForm, natalFormSync, ncKey, offerDownload, ordinal, pad2, pakshaLabel, positions, profileOffSec, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, saveNatal, setProfile, setText, shadbalaOf, sign3, signHTML, srcBrief, st, styleLink, tithiLabel, tr, trx, tzLabel, varshaPanel, wireNatalForm, ymdToDay, yoginiOf, zglyph } from './core.js';
+import { $, A, DASHA_LEVELS, DAY, GG, GLOSS, HOUSE_WORD, HR, KEY, LG, LV, MON, NATAL_ORDER, PN, S, T, WD_FULL, applyLevel, attachCitySearch, charaOf, chipHTML, cite, dashaChain, degMin, drawChart, ensureOption, enterView, esc, fmtAngle, fmtDate, fmtDateTime, fmtOffset, glyph, hadStored, hm, icsText, instant, jdOfLocal, nakName, natalChart, natalForm, natalFormSync, ncKey, offerDownload, ordinal, pad2, pakshaLabel, positions, profileOffSec, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, saveNatal, setProfile, setText, shadbalaOf, sign3, signHTML, srcBrief, st, stylePick, tithiLabel, tr, trx, tzLabel, varshaPanel, wireNatalForm, ymdToDay, yoginiOf, zglyph } from './core.js';
 import { KI } from './kundali-intro.js';
 import { kakshyaSectionHTML } from './kakshya.js';
 import { KS } from './chart-studio.js';
@@ -34,6 +35,7 @@ let kGochar = null;
   const K_GROUPS = [['chart', 'Your chart'], ['pattern', 'Strength and patterns'], ['time', 'Timing'], ['guide', 'Guidance'], ['people', 'People and tools']];
   const K_SECTIONS_ALL = () => [
     ['kOverview', tr('Overview'), 'The short version', 1, 'chart'],
+    ['kData', tr('Raw data'), 'Every number, to copy or download', 2, 'chart'],
     ['kChart', tr('Chart'), 'The chart as a drawing', 1, 'chart'],
     ['kCompare', tr('Compare a chart'), 'Why another chart differs', 1, 'chart'],
     ['kPlanets', tr('Planets'), 'Where each one stood at birth', 1, 'chart'],
@@ -57,7 +59,7 @@ let kGochar = null;
     ['kAnnual', tr('Tithi Pravesha'), 'Lunar-solar return, Narayana dasha', 3, 'time'],
     ['kRead', tr('Classical readings'), 'Brihat Jataka on your Moon; sources', 2, 'guide'],
     ['kRemedies', tr('Remedies'), 'What the old texts advise; nothing is sold', 1, 'guide'],
-    ['kAsk', tr('Ask'), 'Questions about this chart', 1, 'guide'],
+    ['kAsk', 'Astro AI', 'Ask about a chart in your own words', 1, 'guide'],
     ['kNotes', tr('Worksheet'), 'Your notes and pinned passages', 2, 'guide'],
     ['kMatch', tr('Matching'), 'Two charts side by side, as for a marriage', 1, 'people'],
     ['kFamily', tr('Family'), 'Everyone saved, side by side', 1, 'people'],
@@ -67,11 +69,13 @@ let kGochar = null;
   const K_SECTIONS = () => K_SECTIONS_ALL().filter((x) => x[3] <= LV() || x[0] === S.kSec);
   const GG_EXAMPLE_NAME = (window.GG_EXAMPLE || { label: 'A made-up person' }).label;
   /** where to begin: the beginner's menu. The other pages of that level are on the map (ADR 0197) */
-  const K_FIRST = ['kOverview', 'kChart', 'kDasha', 'kYear', 'kAsk'];
+  const K_FIRST = ['kOverview', 'kChart', 'kDasha', 'kYear'];
+  /** the pages an astrologer opens most: in the bar, as the pages of the sky are. The others are in the menu at the side */
+  const K_TOP = ['kOverview', 'kChart', 'kPlanets', 'kVargas', 'kDasha', 'kData'];
   // small line icons for the section list
   const K_ICON = {
     kOverview: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z', kChart: 'M4 4h16v16H4zM4 9.3h16M4 14.7h16M9.3 4v16M14.7 4v16',
-    kPlanets: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM3 12c0-2.2 4-4 9-4s9 1.8 9 4-4 4-9 4-9-1.8-9-4z', kHouses: 'M4 11l8-7 8 7v9H4zM9.5 20v-6h5v6',
+    kData: 'M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14', kPlanets: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM3 12c0-2.2 4-4 9-4s9 1.8 9 4-4 4-9 4-9-1.8-9-4z', kHouses: 'M4 11l8-7 8 7v9H4zM9.5 20v-6h5v6',
     kVargas: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', kBala: 'M5 20V12M10 20V7M15 20v-9M20 20V4', kYogas: 'M8 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
     kDosha: 'M12 3l9 16H3zM12 10v4M12 17h.01', kAV: 'M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01', kAvastha: 'M12 3a9 9 0 1 0 0 18M12 3a9 9 0 0 1 0 18M12 3v18',
     kJaimini: 'M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5', kKP: 'M12 3v18M3 12h18M6 6l12 12M18 6L6 18', kPoints: 'M12 12m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0M12 3v4M12 17v4M3 12h4M17 12h4',
@@ -120,21 +124,33 @@ let kGochar = null;
     const km = S.mode === 'kundali', choose = S.mode == null;
     document.body.classList.toggle('mode-kundali', km);
     document.body.classList.toggle('mode-choose', choose);
-    document.querySelectorAll('#modeSeg [data-mode], #modeMini [data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === (S.mode || 'transits'))));
+    const half = onAI() ? 'ask' : S.mode || 'transits';
+    document.body.classList.toggle('mode-ask', onAI());
+    document.querySelectorAll('#modeSeg [data-mode], #modeMini [data-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === half)));
     kView.hidden = !km;
     if (!km) KI.sync(null);
     if (km) for (const k of ['sky', 'panchang', 'month', 'events', 'find', 'natal']) $('view-' + k).hidden = true;
     const mw = $('modeWelcome');
     if (choose && !mw.dataset.done) {
       mw.dataset.done = '1';
-      mw.innerHTML = `<h2>Two ways to go on</h2><p>Look at the sky as it is today, or start with a birth chart. The switch at the top takes you from one to the other.</p>
-        <p class="mode-free">Free, with no ads, no account and no tracking. Birth details stay in this browser.</p>
-        <div class="mode-cards">
-          <button type="button" class="mode-card" data-mode-pick="transits"><svg class="gl" aria-hidden="true"><use href="#i-sky"/></svg><b>${tr('Transits')}</b><span>Where each planet stands today, the Moon, festivals, eclipses, and the good and bad hours of the day.</span></button>
-          <button type="button" class="mode-card" data-mode-pick="kundali"><svg class="gl" aria-hidden="true"><use href="#i-natal"/></svg><b>Birth chart</b><span>From a date, a time and a town: your chart, what it says about you, the periods of your life, and answers to your own questions.</span></button>
-        </div>`;
+      const pages = {};
+      for (const b of document.querySelectorAll('#tabBar [data-tab]')) pages[b.dataset.tab] = { name: b.textContent.trim(), line: SKY_LINES[b.dataset.tab] };
+      for (const [id, name, line] of K_SECTIONS_ALL()) pages[`k:${id}`] = { name, line };
+      mw.innerHTML = `<h2>Everything here</h2><p class="mode-free">Free, with no ads, no account and no tracking. Birth details stay in this browser.</p>${indexHTML(pages)}`;
     }
     mw.hidden = !choose;
+  }
+  // Astro AI is the third page of the bar (ADR 0198). It asks about the chart that is open, and about a made-up one if there is none
+  const onAI = () => S.mode === 'kundali' && S.kSec === 'kAsk';
+  function openAI() {
+    if (!natalChart()) { location.assign('/?example=1'); return; }
+    S.kSec = 'kAsk'; setMode('kundali');
+  }
+  /** a press on one of the three pages in the bar */
+  function openHalf(m) {
+    if (m === 'ask') { openAI(); return; }
+    if (m === 'kundali' && S.kSec === 'kAsk') S.kSec = 'kOverview';
+    setMode(m);
   }
   function setMode(m) {
     S.mode = m; save();
@@ -281,7 +297,7 @@ let kGochar = null;
     const off = kSample === null;
     // signs and houses only are sent: its questions ask for nothing that is not sent, or that Claude cannot look up
     const seeds = [['Character', 'What does my chart say about my character, in plain words?'], ['Work', 'What does my chart say about my work, in plain words?'], ['Love', 'What does my chart say about love and marriage, in plain words?'], ['Money', 'What does my chart say about money, in plain words?'], ['This time of life', 'Which period of life am I in, and what does my chart say about it, in plain words?'], ['Next two years', 'When do Saturn and Jupiter change sign in the next two years, and which houses of this chart do they move into?']];
-    return `<div class="panel span2" id="kAsk"><div class="panel-head"><h2>${tr('Ask')} about this chart <button type="button" class="help" data-gloss="ask" aria-label="Explain">?</button></h2><span class="eyebrow">${off ? 'not available now' : kSample ? ('answers by Claude, an AI') : 'connecting'}</span></div>
+    return `<div class="panel span2" id="kAsk"><div class="panel-head"><h2>Astro AI <button type="button" class="help" data-gloss="ask" aria-label="Explain">?</button></h2><span class="eyebrow">${off ? 'not available now' : kSample ? ('answers by Claude, an AI') : 'connecting'}</span></div>
       <p class="panel-desc">You are asking an AI, not a person. It gets the signs and houses of this chart, never a name or birth details.</p>
       ${off ? '<p class="note" style="margin:10px 16px 16px">Ask can’t be reached just now. Everything else on the page works without it.</p>' : `<div class="k-ask">
         <div class="k-asklog" id="kAskLog">${V.kAskLog.length ? V.kAskLog.map((m) => `<div class="k-msg ${m.role === 'user' ? 'u' : ''}"><div class="who">${m.role === 'user' ? 'You asked' : 'Claude, an AI'}</div><div class="bd">${m.role === 'user' ? `<p>${esc(m.content)}</p>` : kMd(m.content)}</div></div>`).join('') : '<div class="k-msg"><div class="who">Claude, an AI</div><div class="bd"><p>Ask me about character, work, love, money, children, or the time that is coming.</p></div></div>'}</div>
@@ -482,8 +498,12 @@ let kGochar = null;
     const nav = `<aside class="natal-nav" aria-label="The birth chart">
       <div class="nn-id">${profSel()}<span class="num">${born}</span><span>${T('lagna')} <b>${rashiPrimary(nc.lagnaSign)}</b> · ${PN('Moon')} <b>${rashiPrimary(nc.moonSign)}</b> · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}</span>
         <div class="btnrow" style="margin-top:6px"><button type="button" class="btn quiet sm" data-k-edit>Edit</button><button type="button" class="btn quiet sm" data-k-add>Add</button><button type="button" class="btn quiet sm" data-k-remove>Remove</button></div></div>
-      <div class="nn-level-note">${levelLink()}</div>
-      <nav class="nn-list nn-grouped">${K_GROUPS.map(([g, gl]) => { const list = secs.filter((x) => x[4] === g); return list.length ? `<div class="nn-g"><span class="nn-gh">${tr(gl)}</span>${list.map(([id, lab, d]) => `<button type="button" data-ksec="${id}" aria-current="${sec === id}">${kIcon(id)}<span class="nn-t"><b>${lab}</b><small>${d}</small></span></button>`).join('')}</div>` : ''; }).join('')}<button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all-inline"><b>${tr('Everything')}</b></button>${LV() === 2 ? `<p class="nn-more">Advanced adds ashtakavarga, avasthas, Jaimini, KP, special points, Tithi Pravesha and rectification.</p>` : ''}</nav>
+      <nav class="nn-list nn-grouped" aria-label="More pages of the chart">${K_GROUPS.map(([g, gl]) => {
+        const list = secs.filter((x) => x[4] === g && x[0] !== 'kAsk'); if (!list.length) return '';
+        // folded, but for the group that is open: the pages one needs most stand in the bar (31 December 2026)
+        const open = kst.nn ? kst.nn.has(g) : list.some((x) => x[0] === sec && !K_TOP.includes(sec));
+        return `<div class="nn-g${open ? ' open' : ''}${list.every((x) => K_TOP.includes(x[0])) ? ' nn-top' : ''}"><button type="button" class="nn-gh" data-nn="${g}" aria-expanded="${open}">${tr(gl)}</button>${list.map(([id, lab, d]) => `<button type="button" data-ksec="${id}" aria-current="${sec === id}"${K_TOP.includes(id) ? ' class="nn-top"' : ''}>${kIcon(id)}<span class="nn-t"><b>${lab}</b><small>${d}</small></span></button>`).join('')}</div>`;
+      }).join('')}<button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all-inline"><b>${tr('Everything')}</b></button>${LV() === 2 ? `<p class="nn-more">Advanced adds ashtakavarga, avasthas, Jaimini, KP, special points, Tithi Pravesha and rectification.</p>` : ''}</nav>
       <div class="nn-foot"><button type="button" data-ksec="all" aria-current="${sec === 'all'}" class="nn-all">${sec === 'all' ? tr('Showing everything') : tr('Show everything')}</button><button type="button" class="nn-print" data-print>${tr('Print this view')}</button><button type="button" class="nn-print" data-report>${tr('Full report (print or save as PDF)')}</button></div></aside>`;
     const run = kRunning(C, kNow());
     const topline = `<div class="natal-topline"><span>${S.natals.length > 1 ? profSel('sm') : `<b>${esc(n.label || tr('Your chart'))}</b>`}<span class="k-whose"> · ${T('lagna')} ${rashiPrimary(nc.lagnaSign)} ${degMin(nc.pts.Lagna.d.deg)} · ${PN('Moon')} ${rashiPrimary(nc.moonSign)} ${degMin(nc.pts.Moon.d.deg)} · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}${run ? ` · ${PN(run.md.lord)}–${PN(run.ad.lord)}` : ''}</span></span><span class="k-topbtns"><button type="button" class="lnk" data-k-edit>Edit details</button><button type="button" class="lnk" data-k-add>Add another</button><button type="button" class="lnk" data-report>Report</button></span></div>`;
@@ -492,10 +512,11 @@ let kGochar = null;
     const gloss = sec === 'all' ? `<div class="panel span2 print-only k-report-gloss"><div class="panel-head"><h2>Glossary</h2></div><dl class="k-gl">${GLOSS.map(([, t, sa, d]) => `<dt>${esc(t)} <small>${esc(sa)}</small></dt><dd>${esc(d)}</dd>`).join('')}</dl></div>` : '';
     const panels = `<div class="natal-grid single">${shown.map((id) => (KB[id] ? KB[id](C, KA, KX, nc) : '')).join('')}${gloss}</div>`;
     // whoever begins gets the page and nothing beside it: the five pages stand in the bar, and what one rarely needs below (ADR 0197)
-    const below = `<div class="k-below"><span>${S.natals.length > 1 ? profSel('sm') : `Chart of <b>${esc(n.label || tr('Your chart'))}</b>`}</span><button type="button" class="lnk" data-k-edit>Edit</button><button type="button" class="lnk" data-k-add>Add another</button><button type="button" class="lnk" data-k-remove>Remove</button><button type="button" class="lnk" data-report>Full report</button><span class="k-below-level">${levelLink()}</span></div>`;
-    kView.innerHTML = begin ? `<div class="natal-layout k-begin"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : `<div class="natal-layout">${nav}<div class="natal-main">${cover}${topline}${tuBanner}${panels}</div></div>`;
-    const tabs = $('kTabs'); tabs.hidden = !begin;
-    if (begin) tabs.innerHTML = `${secs.filter((x) => K_FIRST.includes(x[0]) || x[0] === sec).map(([id, lab]) => `<button type="button" data-ksec="${id}"${sec === id ? ' aria-current="page"' : ''}>${lab}</button>`).join('')}<button type="button" data-map-open class="nn-map"><span class="nn-star" aria-hidden="true"></span>All pages</button>`;
+    const below = `<div class="k-below"><span>${S.natals.length > 1 ? profSel('sm') : `Chart of <b>${esc(n.label || tr('Your chart'))}</b>`}</span><button type="button" class="lnk" data-k-edit>Edit</button><button type="button" class="lnk" data-k-add>Add another</button><button type="button" class="lnk" data-k-remove>Remove</button><button type="button" class="lnk" data-report>Full report</button></div>`;
+    kView.innerHTML = onAI() ? `<div class="natal-layout k-begin k-ai"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : begin ? `<div class="natal-layout k-begin"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : `<div class="natal-layout">${nav}<div class="natal-main">${cover}${topline}${tuBanner}${panels}</div></div>`;
+    const tabs = $('kTabs'); tabs.hidden = onAI();
+    if (!begin) tabs.innerHTML = K_TOP.map((id) => secs.find((x) => x[0] === id)).filter(Boolean).map(([id, lab]) => `<button type="button" data-ksec="${id}"${sec === id ? ' aria-current="page"' : ''}>${lab}</button>`).join('');
+    if (begin) tabs.innerHTML = `${secs.filter((x) => (K_FIRST.includes(x[0]) || x[0] === sec) && x[0] !== 'kAsk').map(([id, lab]) => `<button type="button" data-ksec="${id}"${sec === id ? ' aria-current="page"' : ''}>${lab}</button>`).join('')}<button type="button" data-map-open class="nn-map"><span class="nn-star" aria-hidden="true"></span>All pages</button>`;
     const kh = $('kHead'); kh.hidden = false; kh.innerHTML = `<b>${esc(n.label || tr('Your chart'))}</b><span class="kh-sep"> · </span><span class="kh-d">${LG() === 'en' ? `${rashiPrimary(nc.lagnaSign)} rising · ${PN('Moon')} in ${nakName(nc.moonNak)}` : `${T('lagna')} ${rashiPrimary(nc.lagnaSign)} · ${PN('Moon')} ${nakName(nc.moonNak)}`}</span>`;
     if (V.kAskLog.length) kNewest();
     if (kst.focusAsk) { kst.focusAsk = false; const inp = $('kAskIn'); if (inp) inp.focus(); }
@@ -543,8 +564,8 @@ export function init() {
   K = window.KIT;
   kView = $('view-kundali');
   document.addEventListener('click', (e) => {
-    const b = e.target.closest('#modeSeg [data-mode], #modeMini [data-mode]'); if (b) { setMode(b.dataset.mode); return; }
-    const c = e.target.closest('[data-mode-pick]'); if (c) { S.showWelcome = c.dataset.modePick === 'transits' && !hadStored; setMode(c.dataset.modePick); applyLevel(); }
+    const b = e.target.closest('#modeSeg [data-mode], #modeMini [data-mode]'); if (b) { openHalf(b.dataset.mode); return; }
+    const c = e.target.closest('[data-mode-pick]'); if (c) { setMode(c.dataset.modePick); applyLevel(); }
   });
   
     // ---------- the Ask box: page/ask.js stands in for the claude.ai viewer and brings the question to this site's service ----------
@@ -579,7 +600,7 @@ export function init() {
   KB.kChart = (C, A_, X, nc) => {
     const n = S.natal, now = kNow(), run = kRunning(C, now);
     const rk = `${nc.jd}|${nc.lat}|${nc.lon}|${S.chartStyle}|${S.houseSys}`, rv = rk !== kRevealKey ? ' k-reveal' : ''; kRevealKey = rk;
-    const styleSeg = styleLink();
+    const styleSeg = stylePick();
     const pa = C.panchanga, bp = GG.tzParts(nc.ms, n.tz), birthWd = new Date(ymdToDay(bp.y, bp.m, bp.d) * DAY).getUTCDay();
     const kv = [['Lunar day', `${pakshaLabel(nc.tithi)} ${tithiLabel(nc.tithi)} <small>(${esc(pa.tithi)})</small>`], ['Weekday', `${WD_FULL[birthWd]}${pa.vara !== WD_FULL[birthWd] ? ` <small>· ${esc(pa.vara)} by sunrise</small>` : ''}, ruled by ${PN(pa.vara_lord)}`], ['Birth star', `${nakName(nc.moonNak)} · ${T('pada')} ${nc.pts.Moon.d.pada} <small>lord ${PN(A.starLord(nc.pts.Moon.lon))}</small>`], ['Name syllable', (() => { const q = namaSyllable(nc.pts.Moon.lon); return `<b>${q.en}</b> <span class="cal-nat" lang="hi">${q.dev}</span> <small>the nama akshara of ${nakName(q.nak)} quarter ${q.pada}; the star's four are ${q.all.join(', ')}</small>`; })()], ['Yoga · karana', `${esc(pa.yoga)} · ${esc(pa.karana)}`], ['Lunar month', esc(nc.masaName)], ['Moon phase', `${Math.round(pa.moon_phase)}% through the lunar month · ${nc.tithi < 15 ? 'waxing' : 'waning'}`], ['Sunrise at birth', C.sunriseGG ? `${(() => { const q = GG.tzParts(GG.jdToMs(C.sunriseGG), n.tz); return hm(q.h, q.mi); })()} <small>(${esc(tzLabel(GG.jdToMs(C.sunriseGG), n.tz))})</small>` : 'not computable at this latitude'], ['Atmakaraka', `${kPl(C.AK)} <small>Karakamsa ${esc(C.karakamsa)}${C.AK === 'Rahu' ? ` · ${esc(rahuNote())}` : ''}</small>`], ['Arudha lagna · Upapada', `${kSign(C.arudhas[0].sign)} · ${kSign(C.arudhas[11].sign)}`], ['Ayanamsa', `${esc(GG.ayanamsaName())} ${fmtAngle(GG.ayanamsa(nc.jd))}`]];
     const born = kBornLine(n, nc), first = LV() === 1, few = first ? kv.filter(([k]) => /^(?:Lunar day|Weekday|Birth star|Name syllable|Sunrise at birth)$/.test(k)) : kv;
@@ -587,9 +608,9 @@ export function init() {
     if (first) return firstChart(C, nc, { rv, styleSeg, few, d9, glance: kGlance(C, A_, X, nc, run).replace('<h3 class="sub-h">At a glance</h3>', '') });
     return `<div class="panel span2${first ? ' k-first' : ''}" id="kChart"><div class="panel-head"><h2>${esc(n.label || tr('Your chart'))} <small class="muted">· ${LG() === 'en' ? `${rashiPrimary(nc.lagnaSign)} rising` : `${T('lagna')} ${rashiPrimary(nc.lagnaSign)}`}</small></h2><div class="side">${styleSeg}<button type="button" class="btn quiet sm" data-hk="share-chart" title="${tr('An image of this chart with no name, date or place on it')}">${tr('Share chart image')}</button><span class="eyebrow">born ${born}</span></div></div>
       <p class="panel-desc">${trx("The rasi chart, the navamsa and the bhava chalit ({0} cusps) drawn in the style you read; the chart style also applies to the transit half. Houses in the tables are whole-sign from the ascendant, as Parashara counts them.", first ? 'The sky at the birth, as Indian astrologers draw it (rasi). The twelve fields are the houses, one for each part of a life.' : 'The sky at the birth, as Indian astrologers draw it (rasi), and the finer drawing they read beside it (navamsa). The twelve fields are the houses, one for each part of a life.', S.houseSys === 'placidus' ? 'Placidus' : S.houseSys === 'equal' ? 'Equal' : 'Sripati')}</p>
-      <div class="k-meta">${convHTML('chart')}${sensitivityHTML(n)}</div>
       <div class="k-charts${rv}"><div class="k-chart">${kChartSVG(nc, C, 1, 'D1', 'Rasi')}<div class="k-cap"><span>Rasi · D1</span><span class="num">${T('lagna')} ${degMin(nc.pts.Lagna.d.deg)} ${nakName(nc.pts.Lagna.d.nak)} ${nc.pts.Lagna.d.pada}</span></div></div>
         ${first ? '' : `${d9}<div class="k-chart">${kChalitSVG(nc)}<div class="k-cap"><span>Bhava chalit</span><span>planets by cusp, not by sign</span></div></div>`}</div>
+      <div class="k-meta">${convHTML('chart')}${sensitivityHTML(n)}</div>
       <div class="k-two"><div><h3 class="sub-h">${first ? 'The day of birth' : 'Panchanga and key points'}</h3><dl class="kv">${few.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>
         <div><h3 class="sub-h">Running now <small class="muted num">${esc(fmtDateTime(now))}</small></h3>${run ? `<div class="k-run"><div class="k-runline">${chipHTML(run.md.lord, 'sm')}<b>${PN(run.md.lord)}</b> › ${PN(run.ad.lord)} ${first ? '' : `› ${PN(run.pd.lord)} <small class="muted">› ${PN(run.sd.lord)} › ${PN(run.pr.lord)}</small>`}</div>
           <dl class="kv"><dt>${T('md')}</dt><dd>${PN(run.md.lord)} <small>${fmtDate(Math.max(run.md.sj, nc.jd))} → ${fmtDate(run.md.ej)}</small></dd><dt>${T('ad')}</dt><dd>${PN(run.ad.lord)} <small>${fmtDate(run.ad.sj)} → ${fmtDate(run.ad.ej)}</small></dd>${first ? '' : `<dt>${T('pd')}</dt><dd>${PN(run.pd.lord)} <small>${fmtDate(run.pd.sj)} → ${fmtDate(run.pd.ej)}</small></dd><dt>${T('sd')}</dt><dd>${PN(run.sd.lord)} <small>${fmtDateTime(run.sd.start)} → ${fmtDateTime(run.sd.end)}</small></dd><dt>${T('pr')}</dt><dd>${PN(run.pr.lord)} <small>${fmtDateTime(run.pr.start)} → ${fmtDateTime(run.pr.end)}</small></dd>`}
@@ -603,14 +624,14 @@ export function init() {
       const a = p.name === 'Ascendant', id = a ? 'Lagna' : p.name;
       const d = nc.pts[id];
       const notes = [p.combust ? kTag(`Combust ${p.sun_sep}°`, 't-asta') : '', C.vargottama.includes(p.name) ? kTag('Vargottama', 't-vargottama') : '', C.AK === p.name ? (p.name === 'Rahu' ? `<span class="tag t-natal" title="${esc(rahuNote())}">${tr('Atmakaraka')}*</span>` : kTag('Atmakaraka', 't-natal')) : '', !a && C.chara.find((c) => c.planet === p.name) && C.AK !== p.name ? kTag(esc(C.chara.find((c) => c.planet === p.name).karaka), '') : '', a ? '' : (C.benefics.includes(p.name) ? kTag('Benefic', 't-good') : kTag('Malefic', 't-bad')), !a && A.gandanta(d.lon) ? kTag('Gandanta', 't-gandanta') : ''].filter(Boolean).join('');
-      return `<tr>${td('Planet', '', kPl(id))}${td('Longitude', 'num', fmtAngle(d.d.deg))}${td('Sign · house', '', `${signHTML(d.d.sign)} <span class="muted">· ${kOrd(p.house)}</span><div class="muted" style="font-size:11px">${esc(p.element)}, ${esc(p.mode.toLowerCase())}</div>`)}${td('Star · quarter', '', `${nakName(d.d.nak)} <span class="muted">${T('padaAb')}${d.d.pada}</span><div class="muted" style="font-size:11px">star lord ${PN(A.starLord(d.lon))} · sub ${PN(A.subLord(d.lon))}</div>`)}${td('Dignity', '', a ? '<span class="muted">Rising point</span>' : kDig(p.dignity))}${td('Five-fold', 'small', a ? '<span class="muted">Not applicable</span>' : esc(p.compound))}${td('Motion', '', a ? '<span class="muted">Reference</span>' : p.retro ? kTag('Retrograde', 't-bad') : kTag('Direct', ''))}${td('Notes', '', `<span class="k-tags">${notes || '<span class="muted">none</span>'}</span>`)}</tr>`;
+      return `<tr>${td('Planet', '', kPl(id))}${td('Longitude', 'num', fmtAngle(d.d.deg))}${td('Sign · house', '', `${signHTML(d.d.sign)} <span class="muted">· ${kOrd(p.house)}</span><div class="muted" style="font-size:13px">${esc(p.element)}, ${esc(p.mode.toLowerCase())}</div>`)}${td('Star · quarter', '', `${nakName(d.d.nak)} <span class="muted">${T('padaAb')}${d.d.pada}</span><div class="muted" style="font-size:13px">star lord ${PN(A.starLord(d.lon))} · sub ${PN(A.subLord(d.lon))}</div>`)}${td('Dignity', '', a ? '<span class="muted">Rising point</span>' : kDig(p.dignity))}${td('Five-fold', 'small', a ? '<span class="muted">Not applicable</span>' : esc(p.compound))}${td('Motion', '', a ? '<span class="muted">Reference</span>' : p.retro ? kTag('Retrograde', 't-bad') : kTag('Direct', ''))}${td('Notes', '', `<span class="k-tags">${notes || '<span class="muted">none</span>'}</span>`)}</tr>`;
     }).join('');
     const rel = K.G7A.map((a) => `<tr><td>${kPl(a)}</td>${K.G7A.map((b) => (a === b ? '<td class="muted">·</td>' : `<td class="${/Great friend|Friend/.test(C.rel[a][b].compound) ? 'gochara-ok' : /enemy|Enemy/.test(C.rel[a][b].compound) ? 'gochara-bad' : 'muted'}" title="natural ${C.rel[a][b].natural}, temporal ${C.rel[a][b].temporal}">${esc(C.rel[a][b].compound)}</td>`)).join('')}</tr>`).join('');
     return `<div class="panel span2" id="kPlanets"><div class="panel-head"><h2>${tr('Planets')} <button type="button" class="help" data-gloss="dignity" aria-label="Explain">?</button></h2><span class="eyebrow">${S.node === 'true' ? 'true' : 'mean'} node · sidereal ${esc(GG.ayanamsaName())}</span></div>
       <p class="panel-desc">${tr(LV() === 1 ? 'Where each planet stood when you were born: its sign, its star, the house it occupies and how comfortable it is there. Tap a card for its story.' : `Each planet's sidereal position with its dignity in the sign (exalted, moolatrikona, own, friend's, neutral, enemy's, debilitated), the five-fold relationship with the sign's lord that combines natural and temporal friendship, its nakshatra and quarter with the Vimshottari star lord and the KP sub lord, motion, and combustion within the classical orbs. Benefic or malefic follows Parashara: Jupiter, Venus, an uncombust Mercury and the waxing Moon are benefic.`)}</p>
       ${kPlanetCards(C, nc)}
       ${kFold('The full table: longitude, five-fold relationship, KP sub lord, karakas', `<div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl k-cardsm"><thead><tr><th>Planet</th><th>Longitude</th><th>Sign · house</th><th>Star · quarter</th><th>Dignity</th><th>Five-fold</th><th>Motion</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table></div>`, 3)}
-      ${kFold('Five-fold relationships: each planet toward each other', `<div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl k-rel"><thead><tr><th></th>${K.G7A.map((b) => `<th>${PN(b)}</th>`).join('')}</tr></thead><tbody>${rel}</tbody></table></div>`, 3)}</div>`;
+      ${kFold('Five-fold relationships: each planet toward each other', `<div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl k-rel"><thead><tr><th><span class="vh">Planet</span></th>${K.G7A.map((b) => `<th>${PN(b)}</th>`).join('')}</tr></thead><tbody>${rel}</tbody></table></div>`, 3)}</div>`;
   };
   KB.kHouses = (C, A_, X, nc) => {
     const yk = X.yogakaraka;
@@ -798,7 +819,7 @@ export function init() {
     const obsCell = (s, sl) => (ref === 'moon' ? oTag(s) : ref === 'lagna' ? oTag(sl) : `<span class="k-tags">${oTag(s)}<small class="muted">Moon</small> ${oTag(sl)}<small class="muted">asc.</small></span>`);
     const houseCell = (s) => (ref === 'moon' ? `${s.house_moon} <small class="muted">· asc. ${s.house_lagna}</small>` : ref === 'lagna' ? `${s.house_lagna} <small class="muted">${A.HOUSE_MEANING[s.house_lagna - 1].split(',')[0]} · Moon ${s.house_moon}</small>` : `${s.house_lagna} · ${s.house_moon}`);
     const houseHead = ref === 'moon' ? `From ${PN('Moon')}` : ref === 'lagna' ? `From ${T('lagna').toLowerCase()}` : 'From asc. · Moon';
-    const rows = PLs.map((p) => g.periods[p].map((s, i) => { const sl = gl.periods[p][i] || s; return `<tr><td data-th="Planet">${kPl(p)}</td><td data-th="Sign">${kSign(s.sign)}</td><td data-th="From → to" class="small num">${fmtDate(s.sj)} → ${fmtDate(s.ej)}</td><td data-th="${houseHead}" class="num">${houseCell(s)}</td><td data-th="Verdict">${verdictCell(s, sl)}</td><td data-th="Obstruction" class="small">${obsCell(s, sl)}</td><td data-th="Own points" class="num">${s.bav == null ? '<span class="muted">n/a</span>' : kTag(s.bav, s.bav >= 4 ? 't-good' : s.bav <= 2 ? 't-bad' : '')}</td><td data-th="Tara" class="small">${esc(s.tara.split(' ')[0])}<div class="muted" style="font-size:11px">${esc(s.tara_q)}</div></td><td data-th="Natal there">${s.natal_here.map((q) => chipHTML(q, 'xs')).join(' ') || '<span class="muted">none</span>'}</td></tr>`; }).join('')).join('');
+    const rows = PLs.map((p) => g.periods[p].map((s, i) => { const sl = gl.periods[p][i] || s; return `<tr><td data-th="Planet">${kPl(p)}</td><td data-th="Sign">${kSign(s.sign)}</td><td data-th="From → to" class="small num">${fmtDate(s.sj)} → ${fmtDate(s.ej)}</td><td data-th="${houseHead}" class="num">${houseCell(s)}</td><td data-th="Verdict">${verdictCell(s, sl)}</td><td data-th="Obstruction" class="small">${obsCell(s, sl)}</td><td data-th="Own points" class="num">${s.bav == null ? '<span class="muted">n/a</span>' : kTag(s.bav, s.bav >= 4 ? 't-good' : s.bav <= 2 ? 't-bad' : '')}</td><td data-th="Tara" class="small">${esc(s.tara.split(' ')[0])}<div class="muted" style="font-size:13px">${esc(s.tara_q)}</div></td><td data-th="Natal there">${s.natal_here.map((q) => chipHTML(q, 'xs')).join(' ') || '<span class="muted">none</span>'}</td></tr>`; }).join('')).join('');
     const hCols = (c) => (ref === 'moon' ? `<td class="num">${c.house_moon}</td>` : ref === 'lagna' ? `<td class="num">${c.house_lagna}</td>` : `<td class="num">${c.house_lagna}</td><td class="num">${c.house_moon}</td>`);
     const hHead = ref === 'moon' ? `<th>From ${PN('Moon')}</th>` : ref === 'lagna' ? `<th>From ${T('lagna').toLowerCase()}</th>` : '<th>From asc.</th><th>From Moon</th>';
     const ev = g.events.length ? `<div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl"><thead><tr><th>Date</th><th>Planet</th><th>Event</th><th>Sign</th><th>Degree</th><th>Star</th>${hHead}</tr></thead><tbody>${g.events.map((e) => { const si = K.SGN.indexOf(e.sign), hl = ((si - C.lagna_idx + 12) % 12) + 1, hmn = ((si - C.SG.Moon + 12) % 12) + 1; return `<tr><td class="num">${fmtDate(e.jd)}</td><td>${kPl(e.planet)}</td><td>${kTag(e.type, e.type === 'turns retrograde' ? 't-bad' : 't-good')}</td><td>${kSign(e.sign)}</td><td class="num">${e.deg}°</td><td class="muted">${esc(e.nak)}</td>${hCols({ house_lagna: hl, house_moon: hmn })}</tr>`; }).join('')}</tbody></table></div>` : '<p class="panel-desc">' + tr("No station falls in this window.") + '</p>';
@@ -806,6 +827,7 @@ export function init() {
     // the written reading: Moon frame (classical), ascendant frame (the same method counted from the ascendant), or both
     let summary = ref === 'lagna' ? G.summaryL : G.summary;
     if (ref === 'lagna') summary = summary.split(/(?=<h4>)/).filter((x) => !/^<h4>From the ascendant: which departments/.test(x)).join('');
+    summary = summary.replace(/<h4/g, '<h4 aria-level="3"'); // under the heading of the page
     const lead = ref === 'moon' ? trx("counted from the Moon in {0} — the classical gochara frame, where each planet has its favourable houses, the obstruction (vedha) rule can cancel a good result, and the planet's own ashtakavarga points in the sign are the cross-check", `counted from the Moon in ${rashiPrimary(nc.moonSign)} — the classical gochara frame, where each planet has its favourable houses, the obstruction (vedha) rule can cancel a good result, and the planet's own ashtakavarga points in the sign are the cross-check`, rashiPrimary(nc.moonSign)) : ref === 'lagna' ? trx("counted from the ascendant in {0} — the frame that shows which department of life a transit touches, with the favourable-house lists and the obstruction rule applied from the ascendant, as many modern readers do; the texts themselves count from the Moon, so read this beside the Moon view", `counted from the ascendant in ${rashiPrimary(nc.lagnaSign)} — the frame that shows which department of life a transit touches, with the favourable-house lists and the obstruction rule applied from the ascendant, as many modern readers do; the texts themselves count from the Moon, so read this beside the Moon view`, rashiPrimary(nc.lagnaSign)) : trx("read from the Moon in {0} and from the ascendant in {1}. Classical gochara judges a transit from the Moon; the obstruction (vedha) rule and the planet's own ashtakavarga points in the sign it crosses are the two standard cross-checks, and tara from the birth star the weakest", `read from the Moon in ${rashiPrimary(nc.moonSign)} and from the ascendant in ${rashiPrimary(nc.lagnaSign)}. Classical gochara judges a transit from the Moon; the obstruction (vedha) rule and the planet's own ashtakavarga points in the sign it crosses are the two standard cross-checks, and tara from the birth star the weakest`, rashiPrimary(nc.moonSign), rashiPrimary(nc.lagnaSign));
     // one card per planet: where it is in this window, counted from the Moon (or the ascendant), and the verdict
     const gcCards = `<div class="gc-cards">${PLs.map((p, i) => {
@@ -844,7 +866,9 @@ export function init() {
   $('kTabs').addEventListener('click', (e) => { const b = e.target.closest('[data-ksec]'); if (b) { S.kSec = b.dataset.ksec; save(); V.kKey = ''; invalidate(); kToSection(); } });
   kView.addEventListener('click', (e) => {
     const t = e.target;
-    const sec = t.closest('[data-ksec]'); if (sec) { S.kSec = sec.dataset.ksec; save(); V.kKey = ''; invalidate(); kToSection(); return; }
+    const fold = t.closest('[data-nn]');
+    if (fold) { const g = fold.parentElement, now = !g.classList.contains('open'); g.classList.toggle('open', now); fold.setAttribute('aria-expanded', String(now)); kst.nn = new Set([...kView.querySelectorAll('.nn-g.open > [data-nn]')].map((x) => x.dataset.nn)); return; }
+    const sec = t.closest('[data-ksec]'); if (sec) { kst.nn = null; S.kSec = sec.dataset.ksec; save(); V.kKey = ''; invalidate(); kToSection(); return; }
     if (t.closest('[data-print]')) { window.print(); return; }
     // Build 63: the period changes of the next ten years as a calendar file (major and sub-periods with a reminder the day
     // before; sub-sub-periods without), from the Vimshottari periods this section shows
@@ -893,4 +917,4 @@ export function init() {
   });
 }
 
-export { DIG_CLS, FOLD_STATE, K, KA, KB, KX, K_FIRST, K_SECTIONS, K_SECTIONS_ALL, applyMode, kAndList, kBornLine, kFold, kNow, kRunning, kSection, kToSection, kView, kst, renderKundali, setMode };
+export { onAI, openAI, openHalf, DIG_CLS, FOLD_STATE, K, KA, KB, KX, K_FIRST, K_SECTIONS, K_SECTIONS_ALL, applyMode, kAndList, kBornLine, kFold, kNow, kRunning, kSection, kToSection, kView, kst, renderKundali, setMode };

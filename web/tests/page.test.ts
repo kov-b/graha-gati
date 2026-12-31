@@ -4,10 +4,12 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { languageRow, OPT_GROUPS, SHOWN_LANGUAGES } from '../src/ui/core-tables';
 import PLAIN from '../src/ui/words/plain.json';
+import { numbers } from '../numbers.mjs';
 
 const read = (path: string) => readFileSync(path, 'utf8');
 const demo = (name: string) => read(`page/${name}`).replace(/\s+/g, ' ');
-const PAGES = ['about', 'check', 'terms', 'privacy', 'credits'];
+const PAGES = ['about', 'terms', 'privacy', 'credits'];
+const doc = (name: string) => read(`../${name}`).replace(/\s+/g, ' ');
 const ui = () =>
   readdirSync('src/ui/split')
     .map((name) => read(join('src/ui/split', name)))
@@ -113,9 +115,11 @@ describe('the page', () => {
   });
 
   it('names its tab, the example and the way back from a mistyped address', () => {
-    expect(demo('index.html')).toContain('<title>Graha Gati: Vedic charts, explained by Claude</title>');
+    expect(demo('index.html')).toContain('<title>Graha Gati: Vedic charts, almanac and raw data</title>');
     expect(demo('demo.js')).toContain("birth.label = 'A made-up person'"); // "A made-up person's birth chart"
-    expect(demo('demo.js')).toContain("ask.setAttribute('aria-label', 'Ask Claude')"); // a small phone shows "Ask"
+    // the AI is the third page of the bar, and says beside its box that it is one (ADR 0198)
+    expect(demo('index.html').match(/data-mode="ask"/g)).toHaveLength(2);
+    expect(read('src/ui/split/kundali.js')).toContain('You are asking an AI, not a person.');
     expect(demo('missing.html')).toContain('href="/"');
   });
 
@@ -154,33 +158,34 @@ describe('the page', () => {
         if (size !== '0') expect(Number(size), `${sheet}: ${rule}`).toBeGreaterThanOrEqual(13);
   });
 
-  it('begins the page about itself with a part for everybody, and keeps the long one for engineers under it', () => {
-    const [everybody, engineers] = demo('about.html').split('<h2 id="engineers">');
-    const [people, auditor] = everybody!.split('<h2 id="auditor">');
-    expect(auditor).toBeTruthy(); // it stands between the two, and doesn't count as a part for everybody
-    const words = people!
-      .slice(people!.indexOf('<h1>'))
-      .replace(/<[^>]+>/g, ' ')
-      .trim()
-      .split(/\s+/);
-    expect(words.length).toBeLessThan(180);
+  it('says on the page about itself what is here, what it rests on, and what an AI can get wrong', () => {
+    const about = demo('about.html');
     for (const said of [
-      'personal project, built with AI coding agents',
-      'stores nothing',
-      'not all',
-      'tradition, not science',
+      'NASA/JPL’s DE440',
+      'written by Claude, an AI made by Anthropic',
+      'finds many mistakes, not all',
+      'This site stores nothing',
+      'somebody could work out the day of birth',
     ])
-      expect(people).toContain(said);
-    expect(people).not.toContain('{{'); // the numbers stand where they are explained
-    expect(engineers).toContain('{{claude}}');
+      expect(about, said).toContain(said);
+    // the settings it speaks of are there
+    const rows = Object.values(OPT_GROUPS).flat();
+    const choices = (key: string) => rows.find((row) => row.key === key)!.opts.length;
+    expect(about).toContain('six more ayanamsas');
+    expect(choices('ayan')).toBe(7);
+    expect(about).toContain('three kinds of cusps');
+    expect(choices('houseSys')).toBe(3);
   });
 
   it('gives the check its fair number, and says that the first one was not', () => {
-    const about = demo('about.html');
-    expect(about).toContain('sentences the check could not read had been left out of the count');
-    for (const key of ['real.first', 'kind.now', 'kind.house', 'kind.star']) expect(about).toContain(`{{pct:${key}}}`);
+    const lessons = doc('docs/lessons.md');
+    const n = numbers() as Record<string, number>;
+    const pct = (key: string) => `${(n[key]! * 100).toFixed(1)}%`;
+    expect(lessons).toContain('sentences the check could not read had been left out of the count');
+    expect(lessons).toContain(`the first version found ${pct('real.first')} of wrong signs and houses`);
+    expect(lessons).toContain(`Today's finds ${pct('kind.now')} of all kinds`);
     // and how it did on texts it had never seen, its false alarms included
-    expect(about.replace(/\s+/g, ' ')).toContain('only {{alarms.real}} of {{alarms}} alarms on new texts were real');
+    expect(lessons).toContain(`only ${n['alarms.real']} of ${n.alarms} alarms on new texts were real`);
   });
 
   it('publishes what came out of an exam: a later look may lower a number and never raise it', () => {
@@ -327,55 +332,48 @@ const built = (page: string) =>
 const CODE = 'https://github.com/kov-b/graha-gati';
 const saved = (path: string) => JSON.parse(read(`../evals/data/ask_agent/${path}`));
 
-it('says on the first screen and on the About page who built it, and shows the code', () => {
+it('speaks to people who read charts, and leaves code and makers to GitHub (ADR 0198)', () => {
+  for (const page of ['', 'about']) {
+    expect(built(page)).not.toMatch(/built by|coding agent|see the code|source code|how to check|not a science/i);
+    expect(built(page)).not.toMatch(/\[YOUR|\{\{/);
+  }
+  for (const page of PAGES) expect(built(page)).not.toMatch(/not a? ?science|\[YOUR|\{\{/i);
+  // there it stands, in the first document anybody opens
   const { name, code } = JSON.parse(demo('owner.json'));
   expect(code).toBe(CODE);
-  for (const page of ['', 'about']) {
-    expect(built(page)).toContain(`by ${name}`);
-    expect(read(page ? `dist/${page}/index.html` : 'dist/index.html')).toContain(`href="${CODE}"`);
-  }
-  for (const page of ['', ...PAGES]) expect(built(page)).not.toMatch(/\[YOUR|\{\{/);
+  expect(doc('README.md')).toContain(`${name} set the goals and the rules and built it with AI coding agents`);
 });
 
-it('tells a visitor what to do to check it, and each thing it sends them to is there', () => {
-  const check = read('dist/check/index.html');
-  const steps = check.split('<ol class="steps">')[1]!.split('</ol>')[0]!;
-  expect(steps.match(/<li>/g)).toHaveLength(3);
-  // the words it tells people to look for stand on the page itself
-  const first = read('page/first.js');
-  for (const words of ['My Sun is in Leo, isn’t it?', "'Details'"]) expect(first).toContain(words);
-  expect(steps).toContain('“My Sun is in Leo, isn’t it?”');
-  expect(read('src/ui/split/kundali.js') + read('page/ask.js')).toContain('What is sent with each question');
-  // and each piece of code it points to exists
-  const files = [...check.matchAll(/blob\/main\/([^"#]+)/g)].map((m) => m[1]!);
-  expect(new Set(files).size).toBeGreaterThan(5);
-  for (const file of files) expect(existsSync(`../${file}`), file).toBe(true);
-  const last = saved(`read/${readdirSync('../evals/data/ask_agent/read').sort().at(-1)!}`);
-  expect(check).toContain(`<b>${last.reply_to_the_question_right} of ${last.answers}</b>`);
-  for (const page of ['index.html', 'about.html']) expect(read(`page/${page}`)).toContain('href="/check/"');
+it('tells whoever wants to check it what to do, and each thing it sends them to is there', () => {
+  const steps = doc('README.md').split('## Check it in three steps')[1]!.split('##')[0]!;
+  expect(steps.match(/ \d\. \*\*/g)).toHaveLength(3);
+  expect(steps).toContain('https://graha-gati.onrender.com/?example=1');
+  expect(read('page/first.js')).toContain("'Details'");
+  expect(read('src/ui/split/kundali.js')).toContain('What is sent with each question');
 });
 
 it('takes what it says of an exam from the file of that exam', () => {
-  const about = built('about');
   const newest = readdirSync('../evals/data/ask_agent/read')
     .filter((name) => saved(`read/${name}`).citations)
     .sort()
     .at(-1)!;
   const c = saved(`read/${newest}`).citations;
-  expect(about).toContain(
-    `Of the ${c.read} citations in the last exam, ${c['bears it out']} clearly support their sentence, ${c.loosely} only loosely, and ${c['does not bear it out']} do not.`,
-  );
-  // and nobody may type "no exam has been taken since" again: it was wrong as soon as there was one
-  expect(about).not.toContain('no exam has been taken since');
-  const last = saved(`read/${newest}`);
-  expect(about).toContain(
-    `right in ${last.reply_to_the_question_right} of ${last.answers}, and in ${last.with_something_false} answers something was false`,
+  expect(doc('docs/exams.md')).toContain(
+    `Of the ${c.read} citations in the last exam, ${c['bears it out']} clearly bear out their sentence, ${c.loosely} loosely, and ${c['does not bear it out']} don't.`,
   );
   // the story of the gamblers belongs to the exam of 25 December, and not to "the last one"
   const then = saved('read/20261225T001529Z-claude-haiku-5-5-fresh.json');
-  expect(about).toContain(
+  expect(doc('docs/lessons.md')).toContain(
     `In the exam of 25 December ${then.not_answered} questions got no answer, and ${then.not_answered_because_of_the_app} of them were lost in our own code`,
   );
+});
+
+it('shows the loop and the check as they are in the code', () => {
+  const n = numbers() as Record<string, string>;
+  for (const key of ['loop', 'check']) expect(read('../docs/lessons.md')).toContain(n[key]!);
+  // and the team of agents against one, from the runs that decided it
+  for (const said of n.versus!.split('. '))
+    expect(doc('docs/lessons.md')).toContain(said.replace(' (claude-sonnet-5-6)', ''));
 });
 
 it('rounds a share once: 804 of 1,894 are 42.4%, not 42.5%', () => {
@@ -387,25 +385,35 @@ it('rounds a share once: 804 of 1,894 are 42.4%, not 42.5%', () => {
     string,
     { found: number; planted: number }
   >;
-  const about = built('about');
+  const lessons = doc('docs/lessons.md');
   const words = { sign: 'signs', house: 'houses', star: 'stars', motion: 'direct', date: 'dates of changes' };
   for (const [kind, word] of Object.entries(words))
-    expect(about).toContain(`${word} ${((100 * kinds[kind]!.found) / kinds[kind]!.planted).toFixed(1)}%`);
+    expect(lessons).toMatch(
+      new RegExp(`${word} (?:\\([^)]*\\) )?${((100 * kinds[kind]!.found) / kinds[kind]!.planted).toFixed(1)}%`),
+    );
 });
 
 it('shows the exam auditor, and also where it loses, with the numbers of its own table', () => {
-  const about = built('about');
+  const readme = doc('README.md');
   const table = read('../exam-auditor/README.md').replaceAll('*', '');
   const row = (start: string) =>
     /\| (\d+ of \d+) \| (\d+ of \d+) \|/
       .exec(table.split('\n').find((line) => line.startsWith(`| ${start}`))!)!
-      .slice(1);
-  for (const start of ['Claude (Haiku', 'The auditor', 'Only what the auditor'])
-    for (const number of row(start)) expect(about).toContain(number);
-  expect(about).toContain('We published 63 of 72 for this app');
-  expect(about).toContain('40 were right');
-  // the first view leads to the check page, and that one to it (ADR 0192)
-  expect(read('page/check.html')).toContain('href="/about/#auditor"');
+      .slice(1)
+      .map((cell) => cell.split(' of '));
+  const [plain, plainWrong] = row('Claude (Haiku');
+  const [agent, agentWrong] = row('The auditor');
+  const [own, ownWrong] = row('Only what the auditor');
+  expect(readme).toContain(
+    `found ${agent![0]} of ${agent![1]} faults and accused ${agentWrong![0]} of ${agentWrong![1]} sound exams`,
+  );
+  expect(plain![0]).toBe(plain![1]);
+  expect(readme).toContain(
+    `Claude, simply asked, found all ${plain![1]} and accused ${plainWrong![0]} of ${plainWrong![1]}.`,
+  );
+  expect(ownWrong![0]).toBe('0');
+  expect(readme).toContain(`Its agent alone found ${own![0]} of ${own![1]} and accused none.`);
+  expect(readme).toContain('We published 63 of 72 for an early exam. Read again, 40 were right');
 });
 
 it('lets its name go when the words of the end scroll under it', () => {

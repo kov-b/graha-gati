@@ -20,6 +20,7 @@ import { init as init28 } from './calendars.js';
 import { init as init29 } from './sky-events.js';
 import { init as init30 } from './year-ahead.js';
 import { init as init31 } from './shell.js';
+import { init as init32 } from './raw-data.js';
 
 init0();
 init1();
@@ -41,3 +42,4 @@ init28();
 init29();
 init30();
 init31();
+init32();

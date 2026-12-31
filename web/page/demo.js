@@ -11,9 +11,8 @@
   function kept() {
     return JSON.parse(tab.getItem('graha-gati:v2') || '{}') || {};
   }
-  // a first visit starts as a beginner's. The large interface would ask "How deep do you want to go?" on five tabs, one after the other, until
-  // somebody has chosen; the buttons under the tabs still change it
-  if (!tab.getItem('graha-gati:v2')) tab.setItem('graha-gati:v2', JSON.stringify({ level: 1 }));
+  // a first visit sees everything: the site is for people who read charts (ADR 0198). Settings has two simpler views
+  if (!tab.getItem('graha-gati:v2')) tab.setItem('graha-gati:v2', JSON.stringify({ level: 3 }));
   // the journey through the sky stands over a chart for whoever scrolls up to it. What it says comes first (ADR 0146)
   tab.setItem('graha-gati:ki-seen', '1');
   // the made-up chart: a birth of nobody's
@@ -28,8 +27,7 @@
       natals: own.concat(birth),
       natalIdx: own.length,
       natal: birth,
-      showWelcome: false,
-      level: now.level || 1, // the short menu; "Change" beside it opens the rest
+      level: now.level || 3,
       askScope: 'positions',
       guide: { transits: true, kundali: true },
     };
@@ -38,7 +36,9 @@
       if (now[key]) opened[key] = now[key];
     });
     tab.setItem('graha-gati:v2', JSON.stringify(opened));
-    history.replaceState(null, '', '/?open=k%3AkAsk'); // the large interface opens at this section (shell.js)
+    // at the AI, or with ?example=chart at the overview of the chart (shell.js)
+    var at = new URLSearchParams(location.search).get('example') === 'chart' ? 'k%3AkOverview' : 'k%3AkAsk';
+    history.replaceState(null, '', '/?open=' + at);
   }
   // who comes to ask doesn't get a tour first, whose window stood over the box
   if (new URLSearchParams(location.search).has('open'))
@@ -57,7 +57,7 @@
   // "Use your own birth details": the form for a new chart, beside any that are there (ADR 0146)
   var ownBirth = new URLSearchParams(location.search).has('birth');
   if (ownBirth) {
-    tab.setItem('graha-gati:v2', JSON.stringify(Object.assign({}, kept(), { mode: 'kundali', showWelcome: false })));
+    tab.setItem('graha-gati:v2', JSON.stringify(Object.assign({}, kept(), { mode: 'kundali' })));
     history.replaceState(null, '', '/');
   }
 
@@ -74,32 +74,6 @@
     return a;
   }
   function add() {
-    // the header's place for a link: on the full site it leads to the new pages, which the demo does not have
-    var old = document.getElementById('newSite');
-    if (old) {
-      var ask = link('/?example=1', 'Ask', 'btn quiet sm demo-link');
-      var claude = document.createElement('span'); // a small phone has room for one word
-      claude.className = 'demo-wide';
-      claude.textContent = ' Claude';
-      ask.append(claude);
-      ask.setAttribute('aria-label', 'Ask Claude');
-      // somebody who has a chart of their own open asks about that one. It led to the made-up person's every time (ADR 0153)
-      ask.addEventListener('click', function (event) {
-        // the box is on the screen already: going there again would load the page anew and lose the talk
-        var box = document.getElementById('kAsk');
-        if (box && box.getClientRects().length && !(event.metaKey || event.ctrlKey || event.shiftKey)) {
-          event.preventDefault();
-          box.scrollIntoView({ block: 'start' });
-          var words = document.getElementById('kAskIn');
-          if (words) words.focus({ preventScroll: true });
-          return;
-        }
-        var now = kept();
-        if (!now.natal || now.natal.label === birth.label) return;
-        ask.href = '/?open=k%3AkAsk';
-      });
-      old.replaceWith(ask);
-    }
     // under Ask's own button, each time the box is drawn: what asking means. The one warning on this screen
     var asking = function () {
       var bar = document.querySelector('#kAsk .k-askbar');
@@ -166,7 +140,7 @@
       if (!long) return;
       var more = document.createElement('details');
       var title = document.createElement('summary');
-      title.textContent = 'How the numbers are made, and who made what is shown';
+      title.textContent = 'How the numbers are made, conventions and credits';
       more.className = 'ft-more';
       long.before(more);
       more.append(title, long);
@@ -186,11 +160,9 @@
     var p = document.createElement('p');
     p.className = 'hint';
     p.append(
-      'A personal demo. Traditional interpretation, for study and reflection; not medical, legal or ' +
-        'financial advice. This site stores nothing you type. Not affiliated with Anthropic or NASA. ',
-      link('/check/', 'What this is, and how to check it'),
-      ' · ',
-      link('/about/', 'About, and how it uses Claude'),
+      'Traditional interpretation, for study and reflection; not medical, legal or financial advice. This site stores nothing you type. ' +
+        'Not affiliated with Anthropic or NASA. ',
+      link('/about/', 'About'),
       ' · ',
       link('/terms/', 'Terms'),
       ' · ',

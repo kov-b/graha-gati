@@ -1,0 +1,643 @@
+/* The site for people who read charts (ADR 0198): the live table of the first view, raw data, the list of all pages, Settings as dropdowns. */
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- the first view: the sky as it is this second ---------- */
+.fv-now {
+  margin: 0;
+  padding: 20px 22px 14px;
+  border: 1px solid rgba(243, 208, 138, 0.38);
+  border-radius: 6px;
+  background: rgba(12, 15, 44, 0.95);
+  color: #f5efe3;
+  box-shadow: 0 24px 60px -24px #000;
+}
+.fv-now figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding-bottom: 10px;
+}
+.fv-now figcaption b {
+  font: 600 25px/1.1 var(--f-head);
+  color: #f3d08a;
+}
+.fv-now figcaption span {
+  font: 500 13.5px/1.3 var(--f-ui);
+  color: rgba(245, 239, 227, 0.84);
+}
+.fv-now table,
+.lp-facts table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 15px/1.3 var(--f-ui);
+  font-variant-numeric: tabular-nums;
+}
+.fv-now :is(th, td),
+.lp-facts :is(th, td) {
+  padding: 7px 14px 7px 0;
+  border-top: 1px solid rgba(245, 239, 227, 0.13);
+  text-align: left;
+  white-space: nowrap;
+}
+.fv-now tbody th {
+  font-weight: 600;
+}
+.fv-now td:last-child {
+  width: 1em;
+  padding-right: 0;
+  color: #ff9d8f;
+  font-weight: 700;
+}
+.fv-now tbody i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: var(--g);
+}
+.fv-now [data-g='Sun'] {
+  --g: #f6a03b;
+}
+.fv-now [data-g='Moon'] {
+  --g: #e4e9f7;
+}
+.fv-now [data-g='Mars'] {
+  --g: #f26b5e;
+}
+.fv-now [data-g='Mercury'] {
+  --g: #4ed1a0;
+}
+.fv-now [data-g='Jupiter'] {
+  --g: #f5cf5a;
+}
+.fv-now [data-g='Venus'] {
+  --g: #f3a8dd;
+}
+.fv-now [data-g='Saturn'] {
+  --g: #8ca1f7;
+}
+.fv-now [data-g='Rahu'] {
+  --g: #b39ee6;
+}
+.fv-now [data-g='Ketu'] {
+  --g: #d0a98a;
+}
+.fv .fv-now p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(245, 239, 227, 0.13);
+}
+.fv-now :is(button, p a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #f3d08a;
+  font: 600 14.5px/1.2 var(--f-ui);
+  cursor: pointer;
+}
+.fv-now p a {
+  margin-left: auto;
+  text-underline-offset: 4px;
+}
+.fv-now :is(button, a):focus-visible {
+  outline: 2px solid #f3d08a;
+  outline-offset: 2px;
+}
+.fv-now .ics-box textarea {
+  width: 100%;
+  min-height: 90px;
+}
+.fv-doors .fv-mine {
+  border-color: transparent;
+  background: linear-gradient(180deg, #f7dc9b, #e3b04b);
+  color: #1b1430;
+}
+.fv-doors .fv-mine b {
+  color: #1b1430;
+}
+.fv-note b {
+  color: #f5efe3;
+}
+.fv-q {
+  quotes: '“' '”';
+}
+@media (min-width: 1000px) {
+  /* in front of the wheel, which comes forward when the page scrolls */
+  .fv-now {
+    --w: min(510px, 39vw);
+    position: absolute;
+    left: calc(min(1220px, 100vw - 56px) - var(--w));
+    top: 50%;
+    width: var(--w);
+    box-sizing: border-box;
+    transform: translateY(-50%);
+  }
+}
+@media (max-width: 1199.98px) and (min-width: 1000px), (max-width: 420px) {
+  .fv-now table {
+    font-size: 13.5px;
+  }
+  .fv-now :is(th, td) {
+    padding-right: 8px;
+  }
+  .fv-now tbody i {
+    margin-right: 7px;
+  }
+}
+@media (max-width: 999px) {
+  .fv-now {
+    padding: 16px 16px 8px;
+  }
+}
+
+/* ---------- the end of the journey: the same, for one birth ---------- */
+.lp-facts table {
+  font-size: clamp(14px, 1.15vw, 16.5px);
+  color: #f5efe3;
+}
+.lp-facts thead th {
+  border: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--lp-mist);
+}
+.lp-facts tbody th {
+  font-weight: 600;
+}
+.lp-facts tr.on :is(th, td) {
+  background: rgba(237, 203, 134, 0.16);
+}
+.lp-first .lp-second {
+  border: 1px solid rgba(243, 208, 138, 0.6);
+  background: rgba(8, 10, 32, 0.6);
+  color: #f3d08a;
+  cursor: pointer;
+}
+.lp-first .lp-second:hover {
+  border-color: #f3d08a;
+}
+/* three panes of glass over the planets. Light falls on their upper edge, they stand above what is behind them, lean towards the pointer, and sink when pressed */
+.lp .lp-gates {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.7vw, 24px);
+  width: min(1200px, 100%);
+  padding: 8px 0 20px;
+}
+.ld {
+  --mx: 30%;
+  --my: 0%;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  min-height: clamp(140px, 21vh, 176px);
+  padding: 26px 26px 28px;
+  border: 1px solid rgba(237, 203, 134, 0.26);
+  border-radius: 22px;
+  background: linear-gradient(160deg, rgba(30, 35, 82, 0.66), rgba(8, 9, 26, 0.66));
+  -webkit-backdrop-filter: blur(18px) saturate(1.35);
+  backdrop-filter: blur(18px) saturate(1.35);
+  color: #f5efe3;
+  text-align: left;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 220, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55),
+    0 2px 0 rgba(8, 9, 28, 0.9),
+    0 34px 60px -28px rgba(0, 0, 0, 0.95);
+  transition:
+    transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.3s ease,
+    box-shadow 0.4s ease;
+}
+.ld::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 226, 160, 0.95),
+    rgba(237, 203, 134, 0) 40%,
+    rgba(160, 172, 255, 0) 62%,
+    rgba(160, 172, 255, 0.6)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.55;
+  transition: opacity 0.4s ease;
+}
+.ld-sheen {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--mx) var(--my), rgba(255, 226, 170, 0.2), transparent 50%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.ld-ic {
+  display: grid;
+  place-items: center;
+  width: clamp(56px, 4.7vw, 68px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(237, 203, 134, 0.36);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, rgba(237, 203, 134, 0.26), rgba(237, 203, 134, 0.04) 72%);
+  box-shadow: 0 10px 22px -12px rgba(0, 0, 0, 0.9);
+  transform: translateZ(42px);
+}
+.ld-ic svg {
+  width: 62%;
+  height: 62%;
+  fill: none;
+  stroke: #edcb86;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.ld-ic .f {
+  fill: #edcb86;
+  stroke: none;
+}
+.ld-ic .lp-orb {
+  transform-origin: 24px 24px;
+}
+.ld-txt {
+  display: grid;
+  gap: 8px;
+  transform: translateZ(28px);
+}
+.ld b {
+  font:
+    600 clamp(29px, 2.5vw, 37px) / 1 'Cormorant Garamond',
+    Georgia,
+    serif;
+  letter-spacing: 0.01em;
+  color: #fbf4e4;
+}
+.ld small {
+  font:
+    400 14.5px/1.45 'Inter',
+    var(--f-ui);
+  color: #c3c9e2;
+  text-wrap: pretty;
+}
+.ld:is(:hover, :focus-visible) {
+  border-color: rgba(237, 203, 134, 0.6);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 220, 0.26),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55),
+    0 2px 0 rgba(8, 9, 28, 0.9),
+    0 44px 74px -30px rgba(0, 0, 0, 1),
+    0 0 54px -14px rgba(237, 203, 134, 0.36);
+}
+.ld:is(:hover, :focus-visible)::before,
+.ld:hover .ld-sheen {
+  opacity: 1;
+}
+body:not(.rm) .ld:hover .lp-orb {
+  animation: lp-orbit 3.2s linear infinite;
+}
+@keyframes lp-orbit {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+.ld:active {
+  transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(0.982);
+  transition-duration: 0.08s;
+}
+@media (max-width: 1080px) {
+  .lp .lp-gates {
+    grid-template-columns: minmax(0, 1fr);
+    width: min(520px, 100%);
+  }
+  .ld {
+    min-height: 104px;
+    padding: 18px 20px;
+    border-radius: 18px;
+  }
+  .ld-ic {
+    width: 54px;
+  }
+}
+
+/* ---------- everything here: the contents, as in a book ---------- */
+.ix {
+  columns: 3 280px;
+  column-gap: 44px;
+  margin-top: 22px;
+}
+.ix section {
+  break-inside: avoid;
+  padding-bottom: 26px;
+}
+.ix h3 {
+  margin: 0 0 6px;
+  font: 600 23px/1.2 var(--f-head);
+  color: var(--accent-text);
+}
+.ix ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ix button {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--fg);
+  font: 400 14px/1.4 var(--f-ui);
+  text-align: left;
+  cursor: pointer;
+}
+.ix b {
+  font-size: 15.5px;
+  font-weight: 600;
+}
+.ix small {
+  font-size: 13.5px;
+  color: var(--fg-2);
+}
+.ix button:is(:hover, :focus-visible) b {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---------- raw data ---------- */
+.rd-do {
+  padding: 4px 16px 12px;
+}
+.rd-sec {
+  padding: 18px 16px 6px;
+  border-top: 1px solid var(--line);
+}
+.rd-sec header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.rd-sec h3 {
+  margin: 0;
+  font: 600 21px/1.25 var(--f-head);
+}
+.rd-sec header .lnk {
+  min-height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 16px;
+  background: none;
+  color: var(--accent-text);
+  font: 600 14px/1.2 var(--f-ui);
+  cursor: pointer;
+}
+.rd-sec header .lnk:hover {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+}
+.rd-sec .hint {
+  margin: 4px 0 8px;
+}
+.rd-sec summary {
+  min-height: 36px;
+  color: var(--accent-text);
+  font: 600 14px/36px var(--f-ui);
+  cursor: pointer;
+}
+.rd-tbl {
+  font-variant-numeric: tabular-nums;
+}
+.rd-tbl :is(th, td) {
+  white-space: nowrap;
+}
+.rd-tbl tbody th {
+  font-weight: 600;
+  text-align: left;
+}
+#rd-patterns td:last-child,
+#rd-birth td {
+  white-space: normal;
+}
+@media (pointer: coarse) {
+  .rd-sec header .lnk,
+  .rd-sec summary {
+    min-height: 44px;
+  }
+}
+
+/* ---------- Settings: a dropdown for each, and what it means behind "?" ---------- */
+.modal .set-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 200px) 32px;
+  align-items: center;
+  gap: 0 10px;
+  min-height: 48px;
+}
+.set-row > label {
+  font-weight: 500;
+}
+.set-row > select.sel {
+  width: 100%;
+  height: 40px;
+  font-size: 14px;
+}
+.set-why {
+  display: contents;
+}
+.set-why > summary {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line-2);
+  border-radius: 50%;
+  color: var(--fg-2);
+  font: 600 14px/1 var(--f-ui);
+  list-style: none;
+  cursor: pointer;
+}
+.set-why > summary::-webkit-details-marker {
+  display: none;
+}
+.set-why > .hint {
+  grid-column: 1 / -1;
+  margin: 2px 0 10px;
+}
+@media (max-width: 480px) {
+  .modal .set-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 150px) 32px;
+  }
+}
+
+/* ---------- Astro AI, the third page ---------- */
+.k-ai .natal-main {
+  max-width: 860px;
+  margin-inline: auto;
+}
+@media (min-width: 1200px) {
+  .top-in {
+    padding-left: 484px !important;
+  }
+}
+@media (max-width: 480px) {
+  .mh-lat {
+    font-size: 13px;
+    letter-spacing: 0.07em;
+  }
+  body .mode-seg.big button {
+    padding-inline: 7px;
+  }
+  body .mode-seg.big .ms-t b {
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 700px) {
+  /* names only, two beside each other: the whole list on two screens */
+  .ix {
+    columns: 1;
+  }
+  .ix ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+  }
+  .ix small {
+    display: none;
+  }
+  .ix button {
+    align-content: center;
+  }
+}
+@media (max-width: 999px) {
+  .fv {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 430px) {
+  .fv {
+    padding-inline: 16px;
+  }
+  .fv-now {
+    padding-inline: 12px;
+  }
+  .fv-now table {
+    font-size: 13px;
+  }
+  .fv-now :is(th, td) {
+    padding-right: 6px;
+  }
+  .fv-now tbody i {
+    width: 7px;
+    height: 7px;
+    margin-right: 6px;
+  }
+}
+
+/* ---------- the menu beside a chart: groups to open, as the most used pages are in the bar ---------- */
+@media (min-width: 1100px) {
+  .nn-list :is(.nn-top, .nn-all-inline),
+  .nn-g:not(.open) > [data-ksec] {
+    display: none !important;
+  }
+  .nn-grouped .nn-g {
+    margin: 0;
+  }
+  .nn-list .nn-gh {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between !important;
+    color: var(--fg);
+    font: 600 14.5px/1.3 var(--f-ui);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .nn-gh::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    margin-right: 4px;
+    border: solid var(--fg-3);
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s;
+  }
+  .nn-g.open > .nn-gh::after {
+    transform: translateY(1px) rotate(225deg);
+  }
+  .nn-g > [data-ksec] {
+    padding-left: 18px;
+  }
+}
+/* a chart needs no place for tonight's sky, and the bar needs the room */
+@media (min-width: 1000px) {
+  body.mode-kundali .top-actions #locBtn {
+    display: none;
+  }
+}
+.rd-go {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px 14px;
+  font: 500 14px/1.3 var(--f-ui);
+}
+.rd-go select.sel {
+  height: 40px;
+  min-width: 0;
+  max-width: 320px;
+  flex: 1;
+}
+.rd-tbl tbody :is(th, td) {
+  padding-block: 7px;
+  font-size: 14px;
+  line-height: 1.4;
+  vertical-align: top;
+  border: 0;
+}
+.rd-tbl {
+  border-collapse: collapse;
+}
+.rd-tbl tbody tr {
+  border-top: 1px solid var(--line);
+}
+@media (min-width: 1200px) {
+  #kTabs button {
+    padding: 21px 10px 20px;
+    font-size: 14px;
+  }
+}

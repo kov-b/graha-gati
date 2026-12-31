@@ -34,26 +34,31 @@ page.on('pageerror', (e) => broken.push(String(e)));
 page.on('response', (r) => r.status() >= 400 && broken.push(`${r.status()} ${r.url()}`));
 
 const front = await page.goto(`${SITE}/`);
-await page.locator('.top-actions .demo-link').waitFor({ timeout: 30000 });
+await page.locator('#modeSeg [data-mode="ask"]').waitFor({ state: 'attached', timeout: 30000 });
 check((await page.title()).includes('Graha Gati'), 'the first page is there');
 check(front.headers()['x-robots-tag'] === 'noindex', 'it is not for search engines');
-await page.getByRole('button', { name: 'Ask about a chart' }).click({ timeout: 30000 });
-await page.locator('.lp.lp-end').waitFor({ timeout: 30000 });
-const first = page.locator('#launch .fv-ask');
 check(
-  (await page.locator('#launch .lp-true').count()) === 3,
-  'the engine confirms the three places in the answer that is shown there',
+  !/built by|coding agents|not a science|how to check/i.test(await page.content()),
+  'it speaks to people who read charts, and not of its code',
 );
+await page.locator('#launch [data-lp="transits"]').first().click({ timeout: 30000 });
+await page.locator('#launch').waitFor({ state: 'hidden', timeout: 30000 });
+const table = await page.locator('#fvNow tbody tr').allTextContents();
+check(
+  table.length === 9 && table.every((row) => /\d+°\d\d′\d\d″/.test(row)),
+  'the nine planets stand in the first table, to the second of arc',
+);
+const first = page.locator('#firstView .fv-ask');
 const seen = await first.evaluate((button) => {
   const at = button.getBoundingClientRect();
   return button.contains(document.elementFromPoint(at.x + at.width / 2, at.y + at.height / 2));
 });
-check(seen, 'nothing stands over the first question');
+check(seen, 'nothing stands over the way to the AI');
 await first.click();
 await page.locator('#kAskIn').waitFor({ timeout: 30000 });
 check(
   await page.locator('#kAsk').getByText('You are asking an AI, not a person.').isVisible(),
-  '"Ask Claude" opens the example chart at Ask, which says it is an AI',
+  'it opens Astro AI with the example chart, which says it is an AI',
 );
 await page.locator('[data-ask-seed]').last().click();
 const answered = await page
@@ -80,8 +85,23 @@ check((await page.locator('.k-sent pre').textContent()) === asked.chart, 'what i
 await page.goto(`${SITE}/about/`); // this page does not replace the browser's own storage: what the device really holds
 const kept = await page.evaluate(() => ({ device: window.localStorage.length, cookies: document.cookie }));
 check(kept.device === 0 && kept.cookies === '', 'nothing is kept on the device');
-const command = (await page.locator('#mcp').textContent()) ?? '';
-check(command.endsWith(`${new URL(SITE).origin}/mcp`), '"How it uses Claude" gives the MCP command for this address');
+await page.goto(`${SITE}/?example=chart`);
+await page.locator('[data-ksec="kData"]').first().waitFor({ state: 'attached', timeout: 30000 });
+await page.evaluate(() => document.querySelector('[data-ksec="kData"]').click());
+await page.locator('#kData .rd-sec').last().waitFor({ timeout: 30000 });
+check((await page.locator('#kData .rd-sec').count()) > 15, 'a chart has its raw data in tables');
+await page.evaluate(() => document.querySelector('#modeSeg [data-mode="transits"]').click());
+await page.evaluate(() => document.querySelector('[data-tab="panchang"]').click());
+await page.locator('.moon-disc').waitFor({ timeout: 30000 });
+await page.waitForTimeout(3000);
+const lit = await page.evaluate(() => {
+  const disc = document.querySelector('.moon-disc');
+  const { data } = disc.getContext('2d').getImageData(0, 0, disc.width, disc.height);
+  let there = 0;
+  for (let i = 3; i < data.length; i += 4) there += data[i] > 128 ? 1 : 0;
+  return there / (data.length / 4);
+});
+check(lit > 0.7, 'the Moon of the almanac is drawn');
 await page.goto(`${SITE}/privacy/`);
 check(await page.getByRole('heading', { name: 'What goes where' }).isVisible(), 'privacy and terms are there');
 check(broken.length === 0, `nothing failed on any page${broken.length ? `: ${broken.slice(0, 3).join('; ')}` : ''}`);

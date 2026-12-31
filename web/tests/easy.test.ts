@@ -1,4 +1,4 @@
-// The beginner's level (ADR 0197): five pages, a map with a star for every page, and a sky at the birth that is true. Run "npm run build" first.
+// The simple view (ADR 0197) and the full one (ADR 0198): the pages in the bar, a map with a star for every page, and a sky at the birth that is true. Run "npm run build" first.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import vm from 'node:vm';
@@ -34,10 +34,13 @@ describe('the map of all pages', () => {
   });
 });
 
-test('whoever begins has five pages in the menu, all of the first level', () => {
-  const first = [.../const K_FIRST = \[(.*?)\]/.exec(kundali)![1]!.matchAll(/'(\w+)'/g)].map((m) => m[1]!);
-  expect(first).toEqual(['kOverview', 'kChart', 'kDasha', 'kYear', 'kAsk']);
-  for (const id of first) expect(Object.fromEntries(sections)[id]).toBe(1);
+test('the simple view has four pages of a chart in the bar, and the full one the six that are opened most', () => {
+  const list = (name: string) =>
+    [...new RegExp(`const ${name} = \\[(.*?)\\]`).exec(kundali)![1]!.matchAll(/'(\w+)'/g)].map((m) => m[1]!);
+  expect(list('K_FIRST')).toEqual(['kOverview', 'kChart', 'kDasha', 'kYear']);
+  for (const id of list('K_FIRST')) expect(Object.fromEntries(sections)[id]).toBe(1);
+  expect(list('K_TOP')).toEqual(['kOverview', 'kChart', 'kPlanets', 'kVargas', 'kDasha', 'kData']);
+  for (const id of list('K_TOP')) expect(sections.map(([name]) => name)).toContain(id);
 });
 
 test('the words of the first pages need no term of astrology', () => {

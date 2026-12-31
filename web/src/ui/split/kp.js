@@ -175,4 +175,4 @@ export function init() {
   document.addEventListener('change', (e) => { if (e.target.id === 'kpQ') { const c = document.querySelector('.kp-custom'); if (c) c.hidden = e.target.value !== 'custom'; } });
 }
 
-export { KP_AB, kpChain, kpHTML, rulingPlanets };
+export { KP_AB, kpBuild, kpChain, kpHTML, rulingPlanets };
