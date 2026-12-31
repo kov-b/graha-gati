@@ -17,6 +17,7 @@ import { prashnaHTML, rectHTML, remediesHTML } from './workbench.js';
 import { muhurtaHTML } from './muhurta.js';
 import { annualHTML } from './tithi-pravesha.js';
 import { namaSyllable } from './calendars.js';
+import { exampleChart, exampleHTML } from '../example-answer.ts';
 
 // set in init(), which main.js calls in this order
 let K, kView, K_RULES, FOLD_STATE;
@@ -304,6 +305,7 @@ let kGochar = null;
         <div class="k-seeds">${seeds.map(([l, q]) => `<button type="button" class="pill" data-ask-seed="${esc(q)}">${l}</button>`).join('')}</div>
         <div class="k-askbar"><input type="text" id="kAskIn" class="txt" placeholder="Your question" aria-label="Your question" autocomplete="off"${kst.busy ? ' disabled' : ''}><button type="button" class="btn primary" id="kAskSend"${kst.busy || !kSample ? ' disabled' : ''}>Ask</button>${kst.busy ? '<button type="button" class="btn quiet" id="kAskStop">Stop</button>' : ''}${V.kAskLog.length && !kst.busy ? '<button type="button" class="btn quiet" id="kAskClear">Clear</button>' : ''}</div>
       </div>
+      ${exampleHTML(exampleChart())}
       ${off ? '' : `<div class="k-askopt"><span class="eyebrow">Send</span><div class="seg sm" role="group" aria-label="What to send with a question">${[['full', 'The whole chart'], ['anon', 'No name, place or dates'], ['positions', 'Signs and houses only']].map(([v, l]) => `<button type="button" data-ask-scope="${v}" aria-pressed="${askScope() === v}">${l}</button>`).join('')}</div><label class="mu-chk"><input type="checkbox" id="kAskCite"${S.askCite ? ' checked' : ''}> Ask for the rule and chapter behind each point</label></div>`}
       <p class="note" style="margin:10px 16px 6px"><b>AI-generated.</b> Answers are generated live by Claude and can be wrong: check anything important yourself. They are a study aid in the Parashari tradition, not a verdict on anyone's life, and they never predict lifespan.</p>
       <details class="k-sent"><summary>What is sent with each question</summary><p class="note">Your question, the earlier questions and answers in this box, and this summary of the chart. Nothing else from this browser is sent. No chart is anonymous: from the signs and houses alone the day of birth can be worked out, and about the hour. The narrower choices round or drop the degrees, which says less about the minute and hides nobody.</p><pre tabindex="0">${esc((() => { try { return kContext(KC, KA, KX); } catch (e) { return 'The chart summary is built when you ask.'; } })())}</pre></details>`}</div>`;
