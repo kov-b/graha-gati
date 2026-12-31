@@ -42,6 +42,7 @@ from typing import Final, Literal
 
 from astroforge_api.ai import (
     ahead,
+    basics,
     caps,
     care,
     claims,
@@ -273,6 +274,10 @@ def check(answer: str, chart: positions.PublicChart, about: Iterable[dt.date] = 
     report.checked += periods.checked + (asks.yes is not None)
     report.wrong += periods.wrong
     report.flags += len(periods.wrong)
+    known = basics.examine(answer, chart.text)
+    report.checked += known.checked
+    report.wrong += known.wrong
+    report.flags += known.flags
     named = claims.karakas(answer, chart.karakas)
     report.checked += named.checked
     report.wrong += named.wrong
