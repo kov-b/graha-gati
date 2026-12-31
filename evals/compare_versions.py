@@ -150,7 +150,7 @@ def join(out: Path) -> None:
     print(json.dumps(result, indent=1))
 
 
-def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str) -> None:
+def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str, versions: list[str]) -> None:
     """The same questions to both versions at the same time. Their answers stay in ``out``."""
     questions = [{"id": f"{out.name[:13]}-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
     if len(questions) != QUESTIONS:
@@ -162,7 +162,7 @@ def have_them_asked(out: Path, written: list[str], model: str, name: str, value:
     (out / "questions.yaml").write_text(fresh.read_text())
     try:
         runs = {}
-        for version in ("without", "with"):
+        for version in versions:
             env = {k: v for k, v in os.environ.items() if k != name} | ({name: value} if version == "with" else {})
             (out / version).mkdir()
             runs[version] = subprocess.Popen([sys.executable, "-m", "evals.exam", "--model", model, "--fresh", "--repeat", "3", "--out", str(out / version)],
@@ -188,7 +188,7 @@ def main() -> int:
         "--only",
         default="",
         choices=["", "without", "with"],
-        help="have only this version's answers read, at half the price",
+        help="have only this version asked and read, at half the price",
     )
     ap.add_argument("--join", action="store_true", help="put two versions read one by one side by side (free)")
     args = ap.parse_args()
@@ -210,6 +210,7 @@ def main() -> int:
         spent += r.cost_usd or 0.0
         return schema.model_validate_json(r.completion.text)
 
+    versions = [args.only] if args.only else ["without", "with"]
     out = (
         HERE
         / "compared"
@@ -222,10 +223,9 @@ def main() -> int:
             Written,
             8000,
         ).questions[:QUESTIONS]
-        have_them_asked(out, written, args.model, name, value)
+        have_them_asked(out, written, args.model, name, value, versions)
     questions = yaml.safe_load((out / "questions.yaml").read_text())
     rows: list[dict[str, Any]] = []
-    versions = [args.only] if args.only else ["without", "with"]
     for version in versions:
         [file] = (out / version).glob("*.json")
         run = json.loads(file.read_text())
