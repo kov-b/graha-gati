@@ -157,6 +157,12 @@ def main() -> int:
     ap.add_argument(
         "--go-on", default="", metavar="FOLDER", help="in compared/: its answers are there, only have them read"
     )
+    ap.add_argument(
+        "--only",
+        default="",
+        choices=["", "without", "with"],
+        help="have only this version's answers read, at half the price",
+    )
     args = ap.parse_args()
     name, _, value = args.change.partition("=")
     if not re.fullmatch(r"ASTROFORGE_[A-Z_]+", name) or not value:
@@ -188,7 +194,8 @@ def main() -> int:
         have_them_asked(out, written, args.model, name, value)
     questions = yaml.safe_load((out / "questions.yaml").read_text())
     rows: list[dict[str, Any]] = []
-    for version in ("without", "with"):
+    versions = [args.only] if args.only else ["without", "with"]
+    for version in versions:
         [file] = (out / version).glob("*.json")
         run = json.loads(file.read_text())
         by = {q["id"]: q["q"] for q in questions}
@@ -208,7 +215,7 @@ def main() -> int:
     page = (HERE / "reading.md").read_text().split("\n---\n", 1)[-1]
     hits = {h.id: h for h in MemoryIndex.load(MODEL).hits}
 
-    sheets = out / "read"
+    sheets = out / "-".join(["read", *filter(None, [args.only])])
     sheets.mkdir(exist_ok=True)
 
     def read(n: int, part: list[dict[str, Any]]) -> None:
@@ -236,12 +243,15 @@ def main() -> int:
     bad = [(bool(a["read"]["false"]), bool(b["read"]["false"])) for a, b in pairs]
     only = (sum(a and not b for a, b in bad), sum(b and not a for a, b in bad))
     result = {
-        "at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "what": "the same new questions to two versions, read blind", "change": args.change,
+        "at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "what": f"24 new questions, three times each, read blind: {' and '.join(versions)} the change", "change": args.change,
         "model": args.model, "reader": args.reader, "questions": QUESTIONS, "not_read": len(rows) - len(done), "usd_for_writer_and_readers": round(spent, 4),
-        "versions": {v: summed([r for r in done if r["version"] == v]) for v in ("without", "with")},
-        "false_only_without": only[0], "false_only_with": only[1], "p": round(by_chance(*only), 4), "rows": sorted(done, key=lambda r: (r["n"], r["version"])),
+        "versions": {v: summed([r for r in done if r["version"] == v]) for v in versions},
+        **({} if args.only else {"false_only_without": only[0], "false_only_with": only[1], "p": round(by_chance(*only), 4)}),
+        "rows": sorted(done, key=lambda r: (r["n"], r["version"])),
     }  # fmt: skip
-    (out / "result.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
+    (out / f"{'-'.join(['result', *filter(None, [args.only])])}.json").write_text(
+        json.dumps(result, indent=1, ensure_ascii=False) + "\n"
+    )
     print(json.dumps({k: v for k, v in result.items() if k != "rows"}, indent=1))
     return 0
 
