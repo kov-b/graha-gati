@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-31",
+ "what": "the original program, Build 63 of 5 October 2026, and today's page: 24 births from 1905 to 2060, from São Paulo and Sydney to Stockholm, through the same functions of both",
+ "births": 24,
+ "values_the_same": 255608,
+ "values_within_two_thousandths": 51132,
+ "values_that_differ": 27177,
+ "largest_difference_of_a_position_in_arcseconds": {
+  "Sun": 0.22,
+  "Moon": 2.99,
+  "Mars": 0.17,
+  "Mercury": 0.46,
+  "Jupiter": 0.05,
+  "Venus": 0.07,
+  "Saturn": 0.03,
+  "Rahu": 0.1,
+  "Ketu": 0.1,
+  "Lagna": 0.01
+ },
+ "why": [
+  {
+   "decision": "0127",
+   "reason": "the start of a period follows from the Moon's place, and the planets now come from NASA/JPL's DE440",
+   "values": 23020,
+   "largest": 0.2655923692509532
+  },
+  {
+   "decision": "0127",
+   "reason": "the planets now come from NASA/JPL's DE440",
+   "values": 79,
+   "largest": 0.004297826075685407
+  },
+  {
+   "decision": "0127",
+   "reason": "the eclipses were computed anew from DE440",
+   "values": 259,
+   "largest": 0.7999999999999998
+  },
+  {
+   "decision": "0157",
+   "reason": "the exact degrees of exaltation, and the moolatrikonas of the nodes, by Parashara",
+   "values": 206,
+   "largest": 365.25
+  },
+  {
+   "decision": "0195",
+   "reason": "the six strengths, held part by part against two printed tables",
+   "values": 1794,
+   "largest": 177.0462851169487
+  },
+  {
+   "decision": "0194",
+   "reason": "the year chart by Neelakantha, whom the page names",
+   "values": 1168,
+   "largest": 301.80558943094536
+  },
+  {
+   "decision": "0151, 0177, 0179",
+   "reason": "the yogas and the states of the planets by the book that the page names",
+   "values": 151,
+   "largest": 0.0
+  },
+  {
+   "decision": "0177",
+   "reason": "the Nabhasa yogas by the Brihat Jataka",
+   "values": 17,
+   "largest": 0.0
+  },
+  {
+   "decision": "words",
+   "reason": "a milder word for the fifth state of the five birds",
+   "values": 480,
+   "largest": 0.0
+  },
+  {
+   "decision": "words",
+   "reason": "names and notes of festivals and days",
+   "values": 3,
+   "largest": 0.0
+  }
+ ],
+ "unexplained": 0
+}

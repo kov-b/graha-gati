@@ -1,0 +1,157 @@
+{
+ "config": {
+  "vocab": 14002,
+  "d_model": 256,
+  "layers": 6,
+  "heads": 4,
+  "context": 512,
+  "ffn_mult": 2.6666666666666665,
+  "dropout": 0.0,
+  "rope_base": 10000.0
+ },
+ "parameters": 8404736,
+ "hyper": {
+  "steps": 800,
+  "batch": 16,
+  "accumulate": 2,
+  "lr": 0.0006,
+  "min_lr": 6e-05,
+  "warmup": 150,
+  "weight_decay": 0.1,
+  "clip": 1.0,
+  "eval_every": 100,
+  "eval_batches": 20,
+  "checkpoint_every": 500,
+  "seed": 20261021,
+  "device": "mps"
+ },
+ "tokens": {
+  "train": 962783,
+  "valid": 50620
+ },
+ "weights_from_step": 800,
+ "tokens_seen": 13107200,
+ "evaluations": [
+  {
+   "step": 100,
+   "loss": 2.6541678309440613,
+   "valid_loss": 2.3947759866714478,
+   "valid_perplexity": 10.965741311707335,
+   "elapsed_s": 162.1
+  },
+  {
+   "step": 200,
+   "loss": 1.0920090079307556,
+   "valid_loss": 1.568452501296997,
+   "valid_perplexity": 4.7992156643276145,
+   "elapsed_s": 311.4
+  },
+  {
+   "step": 300,
+   "loss": 1.9602197408676147,
+   "valid_loss": 1.39602689743042,
+   "valid_perplexity": 4.039120205858398,
+   "elapsed_s": 463.4
+  },
+  {
+   "step": 400,
+   "loss": 1.504184901714325,
+   "valid_loss": 1.3088720053434373,
+   "valid_perplexity": 3.7019955249959757,
+   "elapsed_s": 613.3
+  },
+  {
+   "step": 500,
+   "loss": 1.1739822030067444,
+   "valid_loss": 1.4571671813726426,
+   "valid_perplexity": 4.293778787045816,
+   "elapsed_s": 762.9
+  },
+  {
+   "step": 600,
+   "loss": 0.8915422856807709,
+   "valid_loss": 1.4310068130493163,
+   "valid_perplexity": 4.182908479426065,
+   "elapsed_s": 915.5
+  },
+  {
+   "step": 700,
+   "loss": 1.0545663237571716,
+   "valid_loss": 1.2807228922843934,
+   "valid_perplexity": 3.59924064865699,
+   "elapsed_s": 1068.8
+  },
+  {
+   "step": 800,
+   "loss": 1.0310888290405273,
+   "valid_loss": 1.139084066450596,
+   "valid_perplexity": 3.123905764315482,
+   "elapsed_s": 1219.8
+  }
+ ],
+ "best_validation": {
+  "step": 800,
+  "loss": 1.139084066450596,
+  "perplexity": 3.123905764315482
+ },
+ "uniform_baseline_perplexity": 14002,
+ "validation_by_source": {
+  "brihat-jataka-1885": {
+   "tokens": 3004,
+   "loss": 3.2697,
+   "perplexity": 26.3
+  },
+  "brihat-samhita-1884": {
+   "tokens": 10451,
+   "loss": 4.0002,
+   "perplexity": 54.61
+  },
+  "engine-descriptions": {
+   "tokens": 36662,
+   "loss": 0.2917,
+   "perplexity": 1.34
+  },
+  "graha-gati-glossary": {
+   "tokens": 499,
+   "loss": 6.4615,
+   "perplexity": 640.02
+  }
+ },
+ "factual_check": {
+  "sentences": 199,
+  "rulership_right": 199,
+  "nakshatra_sign_right": 199,
+  "retrograde_checked": 88,
+  "retrograde_right": 65,
+  "continuations": 40,
+  "prompt": "Sun is in",
+  "temperature": 0.8
+ },
+ "samples": [
+  {
+   "prompt": "The ascendant rises in Leo",
+   "greedy": "The ascendant rises in Leo, a sign ruled by Sun, in Magha nakshatra, pada 1. Sun is in Libra (ruled by Venus), in the 12th house, in Swati nakshatra, pada 3. Moon is in Virgo (ruled by Mercury), in the 1st house, in Hasta nakshatra, pada 3. Mars is in Libra (ruled by Venus), in the 4th house, in Swati nakshatra, pada 3.",
+   "sampled": "The ascendant rises in Leo, a sign ruled by Sun, in Magha nakshatra, pada 4. Sun is in Cancer (ruled by Moon), in the 12th house, in Pushya nakshatra, pada 1. Moon is in Virgo (ruled by Mercury), in the 3rd house, in Uttara Phalguni nakshatra, pada 3. Mars is in Taurus (ruled by Venus), in the 1st house, in Mrigashira nakshatra, pada 1"
+  },
+  {
+   "prompt": "Saturn is in",
+   "greedy": "Saturn is in Aquarius (ruled by Saturn), in the 4th house, in Shatabhisha nakshatra, pada 1. Mars is in Taurus (ruled by Venus), in the 10th house, in Rohini nakshatra, pada 3. Mercury is in Aries (ruled by Mars), in the 6th house, in Bharani nakshatra, pada 1. Jupiter is in Sagittarius (ruled by Jupiter), in the 6th house, in Purva",
+   "sampled": "Saturn is in Aquarius (ruled by Saturn), in the 12th house, in Purva Bhadrapada nakshatra, pada 1. It is retrograde. Ketu is in Leo (ruled by Sun), in the 12th house, in Magha nakshatra, pada 3. It is retrograde."
+  },
+  {
+   "prompt": "Moon is in Taurus (ruled by",
+   "greedy": "Moon is in Taurus (ruled by Venus), in the 10th house, in Rohini nakshatra, pada 1. It is retrograde.",
+   "sampled": "Moon is in Taurus (ruled by Venus), in the 6th house, in Krittika nakshatra, pada 3. Saturn is in Virgo (ruled by Mercury), in the 12th house, in Hasta nakshatra, pada 4. Rahu is in Sagittarius (ruled by Jupiter), in the 12th house, in Mula nakshatra, pada 2. It is retrograde. Ketu is in Gemini (ruled by Mercury), in the 9th house, in Punarvasu"
+  },
+  {
+   "prompt": "When Jupiter occupies the lagna",
+   "greedy": "When Jupiter occupies the lagna of the\nplanets in the case of the planets, the planets occupy the\nMoon the number of years. The planets occupy the number of\nthe planets occupying the number of years by the planets\nand the planets occupying the rising sign at the time of\nthe planets occupying the rising sign at the time of\nthe time of birth.\n\nNotes.\n\n(a). The number of",
+   "sampled": "When Jupiter occupies the lagna of his\nyoga (a)\n\nNotes.\n\n(a). The rising sign or Navamsa is of Cancer or Aries, at the time\nof birth of a person’s life.\n(c). The lord of the sign or Leo at the time of\ngreat or of birth of a man and the rising sign or Mars (a),\n\n(c) The other planets"
+  },
+  {
+   "prompt": "The nakshatra",
+   "greedy": "The nakshatra, pada 3. Sun is in Taurus (ruled by Venus), in the 12th house, in Rohini nakshatra, pada 1. Moon is in Gemini (ruled by Mercury), in the 12th house, in Ardra nakshatra, pada 2. Mars is in Gemini (ruled by Mercury), in the 11th house, in Ardra nakshatra, pada 2. Mercury is in Taurus (ruled by Venus), in",
+   "sampled": "The nakshatra, pada 1. Sun is in Leo (ruled by Sun), in the 12th house, in Purva Phalguni nakshatra, pada 2. Moon is in Virgo (ruled by Mercury), in the 5th house, in Hasta nakshatra, pada 2. Mars is in Scorpio (ruled by Mars), in the 4th house, in Jyeshtha nakshatra, pada 1. Mercury is in Leo (ruled by Sun),"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "at": "2026-12-31",
+ "what": "The service with the page, asked 'What does my chart say about my work, in plain words?' in a browser, with a stand-in at Claude's address",
+ "claude_turns_everybody_away_529": {"seconds": 2.0, "the_visitor_gets": "The assistant could not be reached just now, and the chart's own facts"},
+ "claude_takes_the_question_and_never_answers": {
+  "before": {"seconds": "more than 91, then the trial was stopped", "the_visitor_gets": "Thinking"},
+  "now": {"seconds": 21.3, "the_visitor_gets": "The assistant could not be reached just now, and the chart's own facts"}
+ }
+}
