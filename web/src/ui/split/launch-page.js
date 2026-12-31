@@ -8,6 +8,7 @@ import { invalidate } from './ledger.js';
 import { doorsHTML, houseOf, nextPart, partHTML, tilt, wheelSVG } from '../launch-end.ts';
 import { beside } from '../launch-names.ts';
 import { turned, turner } from '../launch-turn.ts';
+import { retrogradeAround } from '../retrograde.ts';
 import { OP } from './opening.js';
 
 // set in init(), which main.js calls in this order
@@ -479,9 +480,9 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
     function emblem() {
       const T = (x) => x.toFixed(2); let loop = '', when = '', dotXY = null;
       try {
-        const now = GG.msToJd(Date.now()); let a = null, b = null;
-        for (let d = 0; d < 900 && b == null; d += 2) { const r = retroOf('Mars', now + d); if (r && a == null) a = now + d; if (!r && a != null) b = now + d; }
-        if (a != null && b != null) {
+        const spell = retrogradeAround('Mars', GG.msToJd(Date.now()));
+        if (spell) {
+          const a = spell.from, b = spell.to;
           const pts = []; for (let jd = a - 70; jd <= b + 70; jd += 1.5) { const g = geo('Mars', jd); pts.push([g[0], -g[2]]); }
           const f = pts[0], l = pts[pts.length - 1], ang = Math.atan2(l[1] - f[1], l[0] - f[0]), ca = Math.cos(-ang), sa = Math.sin(-ang);
           const rp = pts.map(([x, y]) => [x * ca - y * sa, x * sa + y * ca]); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (const [x, y] of rp) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
