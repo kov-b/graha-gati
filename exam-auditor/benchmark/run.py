@@ -107,6 +107,7 @@ def main() -> None:
     )
     p.add_argument("--each", type=float, default=0.10, help="for one audit")
     args = p.parse_args()
+    args.out.parent.mkdir(parents=True, exist_ok=True)
     args.client, args.settings = None, {"output_config": {"effort": args.effort}} if args.effort else {}
     if set(args.ways) - {"checks"}:
         if not (args.model and args.price and args.max_usd):

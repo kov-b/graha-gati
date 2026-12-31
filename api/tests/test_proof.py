@@ -46,6 +46,7 @@ def test_an_objection_with_its_proof_counts_also_when_stars_and_capitals_differ(
         {"proof": "Mars has a red colour"},  # true, and in the wrong place for this kind
         {"kind": "contradiction", "proof": "in your 8th house at birth"},  # a sentence can't prove itself wrong
         {"proof": "7th"},  # too little to prove anything
+        {"right": "Saturn is in the 7th, so the statement is correct"},  # it takes it back itself
     ],
 )
 def test_what_it_cant_prove_is_dropped(changes: dict[str, str]) -> None:
