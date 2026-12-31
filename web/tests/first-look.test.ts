@@ -1,9 +1,10 @@
-// What the opening says before anybody has typed a word: when Mars goes backwards next. It was
+// What the opening says before anybody has typed a word: when Mars goes backwards next, and whose sky it shows to a clock without a town. Both were
 // wrong on 30 December 2026. The real engine, with its real tables.
 import { readFileSync } from 'node:fs';
 import '../src/engine/index';
 import { init } from '../src/engine/ephemeris';
 import type { Engine } from '../src/engine';
+import { cityOfClock } from '../src/ui/core-page';
 import { bindEngine } from '../src/ui/core-state';
 import { retrogradeAround } from '../src/ui/retrograde';
 
@@ -28,5 +29,24 @@ describe('Mars on the first page', () => {
     const spell = retrogradeAround('Mars', at('2027-02-20T12:00Z'))!;
     expect([day(spell.from), day(spell.to)]).toEqual(['2027-01-10', '2027-04-01']);
     expect(day(retrogradeAround('Mars', at('2027-04-03T00:00Z'))!.from)).toMatch(/^2029-02/);
+  });
+});
+
+describe('the place for a clock', () => {
+  beforeAll(() => {
+    Object.assign(window, {
+      GG_TZBIG: { 'Asia/Kolkata': ['Mumbai', 19.07, 72.88], 'Europe/London': ['London', 51.51, -0.13] },
+    });
+  });
+  it('is the largest town that keeps that time', () => {
+    expect(cityOfClock('Asia/Kolkata')!.name).toBe('Mumbai');
+  });
+  it('is London where the clock runs on UTC: Delhi showed a sunrise at 01:43', () => {
+    for (const clock of ['UTC', 'Etc/UTC', 'GMT', 'Etc/GMT', 'Etc/UCT', 'Zulu', 'Universal', 'Greenwich'])
+      expect(cityOfClock(clock)?.name, clock).toBe('London');
+  });
+  it('and nobody knows it for any other clock without a town', () => {
+    for (const clock of ['Etc/GMT+5', 'Antarctica/Troll', '', null])
+      expect(cityOfClock(clock), String(clock)).toBeFalsy();
   });
 });

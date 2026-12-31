@@ -7,6 +7,7 @@ import { CALC_VERSION, convHTML, convText, gradeChip } from './methods.js';
 import { SkyGL } from '../sky-gl';
 import { OP } from './opening.js';
 import { EV } from './sky-events.js';
+import { cityOfClock } from '../core-page.ts';
 
 // set in init(), which main.js calls in this order
 let HK_RD, NAK_SYM, NAVA_SHAPE, famCache, HK_PREV_SEEN, W1;
@@ -73,7 +74,7 @@ let HK_RD, NAK_SYM, NAVA_SHAPE, famCache, HK_PREV_SEEN, W1;
   const guessPlaceApp = () => guessPlace();
   function guessPlace() {
     if (S.loc) return { lat: S.loc.lat, lon: S.loc.lon, label: S.loc.label, guessed: false };
-    const best = bigCityIn(S.tz) || bigCityIn(DEVICE_TZ);
+    const best = bigCityIn(S.tz) || bigCityIn(DEVICE_TZ) || cityOfClock(S.tz) || cityOfClock(DEVICE_TZ);
     return best ? { lat: best.lat, lon: best.lon, label: best.name, guessed: true } : { lat: 28.61, lon: 77.21, label: 'New Delhi', guessed: true };
   }
   const moonIllum = (jd) => { const el = A.elong(jd); return { illum: (1 - Math.cos(el * HK_RD)) / 2, waxing: el < 180 }; };

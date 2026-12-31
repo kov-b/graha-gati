@@ -54,6 +54,11 @@ export function bigCityIn(tz: string | null | undefined): City | null | undefine
   return (bigCityTz[tz] = best);
 }
 
+/** The town for a clock. One that runs on UTC keeps no town's time: with London its sunrise reads as one, and with Delhi it read 01:43 */
+export const cityOfClock = (tz: string | null | undefined): City | null | undefined =>
+  bigCityIn(tz) ||
+  (/^(?:Etc\/)?(?:UTC|GMT|UCT|Zulu|Universal|Greenwich)$/.test(tz ?? '') ? bigCityIn('Europe/London') : null);
+
 // ---------- the settings the page shows directly ----------
 export function applyTerms(): void {
   document.querySelectorAll<HTMLElement>('[data-t]').forEach((el) => {
