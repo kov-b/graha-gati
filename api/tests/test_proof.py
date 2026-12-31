@@ -47,6 +47,7 @@ def test_an_objection_with_its_proof_counts_also_when_stars_and_capitals_differ(
         {"kind": "contradiction", "proof": "in your 8th house at birth"},  # a sentence can't prove itself wrong
         {"proof": "7th"},  # too little to prove anything
         {"right": "Saturn is in the 7th, so the statement is correct"},  # it takes it back itself
+        {"right": "Leave it out."},  # against the chart, and it can't say what the chart has
     ],
 )
 def test_what_it_cant_prove_is_dropped(changes: dict[str, str]) -> None:
@@ -86,6 +87,8 @@ def test_what_the_proofreader_can_prove_goes_back_to_the_writer_and_the_new_vers
     a = ask.ask("v", A_CHART, QUESTION, [])
     assert a.outcome == "answered" and "left home" not in a.text and "ninth house" in a.text
     assert SAID in seen[1]["messages"][-1]["content"] and "tools" not in seen[1]
+    # it was measured with thinking, and the writer of the public site has none
+    assert seen[1]["thinking"] == {"type": "adaptive"} != seen[0].get("thinking")
     assert "No chart shows why" in seen[2]["messages"][-1]["content"]
     assert a.receipt is not None and a.receipt.corrected and a.receipt.requests == 3
 

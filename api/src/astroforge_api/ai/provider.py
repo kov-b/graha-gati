@@ -191,11 +191,14 @@ class AnthropicProvider:
         return self._read(self._send(self._request(system, messages, max_tokens)))
 
     def complete_json(
-        self, system: str, messages: list[Message], max_tokens: int, schema: dict[str, Any]
+        self, system: str, messages: list[Message], max_tokens: int, schema: dict[str, Any], think: bool = False
     ) -> Completion:
         """An answer held to a JSON schema by the API itself (structured outputs, generally available). A refusal or
-        ``max_tokens`` can still end it early, so the gateway validates it all the same."""
+        ``max_tokens`` can still end it early, so the gateway validates it all the same. ``think``: whoever looks for a mistake has to look it up first,
+        also where the writer answers without thinking."""
         request = self._request(system, messages, max_tokens)
+        if think:
+            request["thinking"] = {"type": "adaptive"}
         return self._read(self._send(request | {"output_config": self._form(request, schema)}))
 
     @staticmethod
