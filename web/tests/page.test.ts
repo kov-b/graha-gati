@@ -194,13 +194,15 @@ describe('the page', () => {
     expect(choices('houseSys')).toBe(3);
   });
 
-  it('says on that page how often the AI was right, from the last exam that was read, and where to look it up', () => {
+  it('says on that page how often the version that answers here was right, in all of its exams, and where to look it up', () => {
     const about = read('dist/about/index.html').replace(/\s+/g, ' ');
-    const kept = '../evals/data/ask_agent/read';
-    const last = JSON.parse(read(join(kept, readdirSync(kept).sort().at(-1)!))) as Record<string, number>;
+    const n = numbers() as Record<string, number>;
     expect(about).toContain(
-      `right in ${last.reply_to_the_question_right} of ${last.answers} answers, and in ${last.with_something_false} something was wrong`,
+      `got ${n['today.answers']} questions that were new to it. The reply was right in ${n['today.right']}, and in ${n['today.false']} answers something was wrong`,
     );
+    // the same as on the front page of the code, which has its own test: until 31 December this page spoke of the version before
+    expect(doc('README.md')).toContain(`**${n['today.right']} of ${n['today.answers']}**`);
+    expect(doc('README.md')).toContain(`In ${n['today.false']} answers something was false`);
     expect(about).toContain('Claude read them, not a person');
     expect(about).toContain('<a href="https://github.com/kov-b/graha-gati">');
   });

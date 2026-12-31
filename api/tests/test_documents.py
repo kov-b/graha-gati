@@ -157,15 +157,14 @@ def test_the_comparison_of_the_numbered_facts_is_told_as_it_was():
 
 
 def of_today() -> dict[str, Any]:
-    """Every answer of the version that is online to a question that was new: two runs, each question once, all of them read."""
-    runs = [
-        load(f"ask_agent/compared/{name}")
-        for name in (
-            "20261231T190557Z-ask_grounded/result.json",
-            "20261231T201805Z-ask_grounded/result-with-complete.json",
-        )
-    ]
-    assert not any(run["not_read"] for run in runs)
+    """Every answer of the version that is online to a question that was new: all of its exams (web/numbers.mjs adds up the same for the page), each read to its end.
+    A new exam turns the tests below red until the front page and the history have it."""
+    runs = []
+    for folder in sorted((DATA / "ask_agent" / "compared").glob("*-ask_grounded")):
+        found = [json.loads(p.read_text()) for p in sorted(folder.glob("result*.json"))]
+        whole = [run for run in found if "with" in run["versions"] and not run.get("not_read")]
+        assert whole, f"{folder.name}: no result in which every answer was read"
+        runs.append(whole[0])
     rows = [row for run in runs for row in run["rows"] if row["version"] == "with"]
     right = [row["read"]["reply"].strip().lower() == "yes" for row in rows]
     false = [bool(row["read"]["false"]) for row in rows]

@@ -41,6 +41,28 @@ function auditor() {
   return Object.fromEntries(Object.entries(sum).map(([k, [n, of]]) => [`auditor.${k}`, `${n} of ${of}`]));
 }
 
+/** Every answer of the version that is online to a question that was new, all exams of it together: whoever adds one can't leave out the worse one. The change that
+ *  made this version names the folders; the next version has a name of its own. The README and docs/exams.md are held to the same (api/tests/test_documents.py) */
+const ONLINE = '-ask_grounded';
+function ofToday() {
+  const COMPARED = join(DATA, 'ask_agent', 'compared');
+  const rows = readdirSync(COMPARED)
+    .filter((n) => n.endsWith(ONLINE))
+    .sort()
+    .flatMap((n) => {
+      const files = readdirSync(join(COMPARED, n)).filter((f) => /^result.*\.json$/.test(f));
+      const whole = files.map((f) => JSON.parse(read(COMPARED, n, f))).filter((r) => r.versions.with && !r.not_read);
+      if (!whole.length) throw new Error(`${n}: no result in which every answer was read`);
+      return whole[0].rows.filter((r) => r.version === 'with');
+    });
+  const right = (r) => r.read.reply.trim().toLowerCase() === 'yes';
+  return {
+    'today.answers': rows.length,
+    'today.right': rows.filter(right).length,
+    'today.false': rows.filter((r) => r.read.false.length).length,
+  };
+}
+
 export function numbers() {
   const DECISIONS = join(DATA, 'decisions');
   const records = readdirSync(DECISIONS)
@@ -173,7 +195,6 @@ export function numbers() {
     .sort()
     .map((name) => JSON.parse(read(READ, name)));
   const cited = readings.filter((r) => r.citations).at(-1).citations;
-  const last = readings.at(-1);
   const christmas = readings.find((r) => r.run.startsWith('20261225'));
   const believed = JSON.parse(read(AGENT, '20261223T155535Z-claude-haiku-5-5-fresh.json'));
   const really = JSON.parse(
@@ -195,9 +216,7 @@ export function numbers() {
     'cite.yes': cited['bears it out'],
     'cite.loosely': cited.loosely,
     'cite.no': cited['does not bear it out'],
-    'last.right': last.reply_to_the_question_right,
-    'last.answers': last.answers,
-    'last.false': last.with_something_false,
+    ...ofToday(),
     'christmas.none': christmas.not_answered,
     'christmas.ours': christmas.not_answered_because_of_the_app,
     updated: day(owner.updated),
