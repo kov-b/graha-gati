@@ -1,0 +1,41 @@
+[
+  {
+    "at": "2026-12-31T22:34:00+00:00",
+    "model": "claude-haiku-5-5",
+    "question": "My Sun is in Leo, isn't it? And what does that say about my work?",
+    "answer": "No. In this chart your Sun is in Cancer, the sign before the Western Leo, because the zodiac used here is sidereal. At birth it sits in your 12th house.\n\nAt birth the Sun aspects your 6th house, of daily work and service. Read as your sense of purpose and confidence being put to work through steady, everyday duties.\n\nThe Sun in the 12th house is read as a pull toward work out of public view, behind the scenes or in distant places. Your 10th house of career is Taurus, with the Moon in it at birth.\n\nWestern astrology counts the signs from another starting point, about 24 degrees away: there it is often the next sign, so both can be right in their own way of counting.",
+    "facts": [
+      {
+        "id": "P-Sun",
+        "says": "Sun at birth: Cancer, 12th house, 3rd from the Moon, star Ashlesha (16°40'–30°00' of Cancer; the exact degree isn't sent). Friend's sign, direct. Rules the 1st house. Aspects the 6th house. Aspected by: Mars, Rahu. Stands for the soul, father, authority, vitality, confidence."
+      },
+      {
+        "id": "Z",
+        "says": "This chart is sidereal. The Western (tropical) zodiac now runs about 24° ahead: the same Sun is in most cases in the NEXT sign there, so the sidereal sign is the one before the Western sun sign. Neither is a mistake. The same holds for the rising sign and every planet. A sign that is two or more away isn't explained by the zodiac: then the other chart was made for another time or place of birth."
+      },
+      {
+        "id": "H6",
+        "says": "6th house: Capricorn. Stands for daily work and service, debts, illness, enemies and quarrels, competition, small animals. Its lord Saturn is in the 5th house. In it at birth: Rahu. Aspected at birth by: Sun, Jupiter, Venus, Ketu. In it today: Rahu."
+      },
+      {
+        "id": "H12",
+        "says": "12th house: Cancer. Stands for losses, expenses, sleep and rest, retreat, foreign lands, liberation. Its lord Moon is in the 10th house. In it at birth: Sun, Jupiter, Venus, Ketu. Aspected at birth by: Mars, Rahu. In it today: Ketu."
+      },
+      {
+        "id": "H10",
+        "says": "10th house: Taurus. Stands for career, status, public life, karma, authority. Its lord Venus is in the 12th house. In it at birth: Moon. Aspected at birth by: Rahu."
+      },
+      {
+        "id": "P-Moon",
+        "says": "Moon at birth: Taurus, 10th house, 1st from the Moon, star Rohini (10°00'–23°20' of Taurus; the exact degree isn't sent). Moolatrikona, direct, vargottama. Rules the 12th house. Aspects the 4th house. Aspected by: Rahu. Stands for the mind, mother, feelings, comfort, the public. Which quarter (pada) of the star it is isn't sent: the page shows it under Birth chart."
+      }
+    ],
+    "checked": 6,
+    "positions": 7,
+    "corrected": false,
+    "seconds": 5.9,
+    "usd": null,
+    "faults": [],
+    "read": ""
+  }
+]
