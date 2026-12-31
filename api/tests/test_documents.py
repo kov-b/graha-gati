@@ -58,18 +58,21 @@ def test_the_front_page_has_all_of_the_last_three_exams_and_not_the_best():
 
 def test_the_work_is_counted_and_not_guessed():
     newest = sorted((DATA / "work").iterdir())[-1]
-    readme = (ROOT / "README.md").read_text()
-    assert f"evals/data/work/{newest.name}" in readme
+    counted = (ROOT / "docs" / "how-it-is-checked.md").read_text()
+    assert f"evals/data/work/{newest.name}" in counted
     n = json.loads(newest.read_text())["counted"]
     tests = [n[f"tests of the {part}"] for part in ("engine", "service", "site", "tools around it")]
     assert (
         f"**{sum(tests):,} automatic tests** | {tests[0]:,} for the engine, {tests[1]:,} for the service, {tests[2]:,} for the site and {tests[3]:,}"
-        in readme
+        in counted
     )
+    # the front page has three of these numbers, and a link to the others
+    said = f"{sum(tests):,} automatic tests, {n['answers kept from them']:,} kept answers by Claude and {n['mistakes planted']:,} planted mistakes"
+    assert said in (ROOT / "README.md").read_text()
     for key, words in (("screens looked at in a browser", "**{:,} screens**"), ("answers kept from them", "**{:,} answers by Claude**"), ("runs with Claude", "kept from {:,} runs"),
                        ("answers read one by one", "{:,} of them were read one by one"), ("mistakes planted", "**{:,} planted mistakes**"), ("values of raw data held against the other engine", "**{:,} numbers**"),
                        ("festivals held against the official calendar", "**{:,} festivals**"), ("decisions written down", "**{:,} decisions**")):  # fmt: skip
-        assert words.format(n[key]) in readme, key
+        assert words.format(n[key]) in counted, key
 
 
 def test_the_history_of_the_exams_is_told_as_it_was():
