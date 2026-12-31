@@ -12,6 +12,7 @@ from pydantic import BaseModel
 
 from astroforge_api.ai.gateway import Gateway, GatewayError, Route, SchemaError
 from astroforge_api.ai.provider import Completion, Message, ProviderError
+from astroforge_api.config import Settings
 
 MSG = [Message("user", "chart"), Message("user", "question")]
 
@@ -85,6 +86,28 @@ def test_no_attempt_starts_after_the_deadline():
     )
     with pytest.raises(GatewayError, match="deadline"):
         g.complete(system="s", messages=MSG, max_tokens=10)
+
+
+def test_a_claude_that_hangs_costs_a_visitor_seconds_and_the_fourth_one_nothing():
+    """A drill of 31 December 2026: Claude took the question and never answered, and "Thinking" stood there for more than 90 seconds. Of 1,199
+    answers in our exams 99 of 100 were complete after 14 seconds. So one call gets 20, and after a hang there is no second try."""
+    cfg = Settings()
+    now, waited = [0.0], []
+
+    def hangs(*_: object) -> Completion:
+        now[0] += cfg.llm_timeout_seconds
+        raise ProviderError("timeout", retryable=True)
+
+    a = Scripted("a")
+    a.complete = hangs  # type: ignore[method-assign]
+    g = Gateway([Route(a)], retries=cfg.llm_retries, deadline_seconds=cfg.llm_deadline_seconds, clock=lambda: now[0],
+                breaker_cooldown_seconds=cfg.llm_breaker_cooldown_seconds, sleep=lambda s: None)  # fmt: skip
+    for _ in range(4):
+        began = now[0]
+        with pytest.raises(GatewayError):
+            g.complete(system="s", messages=MSG, max_tokens=10)
+        waited.append(now[0] - began)
+    assert waited == [20, 20, 20, 0]
 
 
 class Verdict(BaseModel):

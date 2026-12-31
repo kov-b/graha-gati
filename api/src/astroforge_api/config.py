@@ -51,7 +51,8 @@ class Settings(BaseSettings):
     #: one, Claude Haiku 5.5 included
     anthropic_refusal_fallback: bool = True
     llm_max_output_tokens: int = Field(1200, ge=64, le=8000)
-    llm_timeout_seconds: float = Field(60, gt=0, le=300)
+    #: for one call. In our exams 99 of 100 whole answers, of several calls each, were there after 14 seconds (ADR 0200)
+    llm_timeout_seconds: float = Field(20, gt=0, le=300)
     #: US dollars per million tokens, from the price list; unset: costs are not shown (never guessed)
     llm_price_input_per_mtok: float | None = Field(None, ge=0)
     llm_price_output_per_mtok: float | None = Field(None, ge=0)
@@ -59,8 +60,9 @@ class Settings(BaseSettings):
     llm_fallbacks: str = ""
     #: retries of a failure worth repeating, before the next model
     llm_retries: int = Field(2, ge=0, le=5)
-    #: no new attempt starts after this long, whichever model it would be
-    llm_deadline_seconds: float = Field(120, gt=0, le=600)
+    #: no new attempt starts after this long, whichever model it would be. Shorter than one call may take: after a hang
+    #: nobody waits for a second one
+    llm_deadline_seconds: float = Field(15, gt=0, le=600)
     #: how long a model that failed three calls in a row is skipped
     llm_breaker_cooldown_seconds: float = Field(10, gt=0, le=600)
 
