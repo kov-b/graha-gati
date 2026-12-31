@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-31T23:03:33+00:00",
+ "counted_by": "evals/count_work.py",
+ "counted": {
+  "tests of the engine": 2939,
+  "tests of the service": 3467,
+  "tests of the tools around it": 59,
+  "tests of the site": 228,
+  "screens looked at in a browser": 78,
+  "runs with Claude": 26,
+  "answers kept from them": 1451,
+  "answers kept from trials of one change": 472,
+  "trials of one change": 11,
+  "changes held against the version without them, read blind": 3,
+  "all answers kept": 1923,
+  "changes": 152,
+  "repairs": 48,
+  "pull requests that went in": 47,
+  "decisions of the release gate": 26,
+  "releases that it refused": 2,
+  "answers read one by one": 576,
+  "mistakes planted": 23864,
+  "festivals held against the official calendar": 45,
+  "values of raw data held against the other engine": 2327,
+  "decisions written down": 91
+ }
+}

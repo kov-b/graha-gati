@@ -1,0 +1,599 @@
+{
+ "at": "2026-12-31T22:50:06+00:00",
+ "what": "24 new questions, asked 1 time of a version, read blind: with the change",
+ "change": "ASTROFORGE_ASK_GROUNDED=true",
+ "model": "claude-haiku-5-5",
+ "reader": "claude-sonnet-5-6",
+ "questions": 24,
+ "not_read": 0,
+ "usd_for_writer_and_readers": 0.3693,
+ "versions": {
+  "with": {
+   "answers": 24,
+   "with_something_false": 5,
+   "reply_to_the_question_right": 22,
+   "right_and_nothing_false": 19,
+   "quotes_that_dont_bear_it_out": 1,
+   "usd_per_answer": 0.002175,
+   "median_seconds": 5.69
+  }
+ },
+ "rows": [
+  {
+   "version": "with",
+   "n": 0,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "how many of my planets were going backwards when i was born? asking as someone who reverses into the same bollard every week",
+   "id": "20261231T2246-00",
+   "birth": "1936-04-18",
+   "answer": "Three planets were going backwards at birth: Jupiter, which was retrograde, and Rahu and Ketu, which always run backward.",
+   "outcome": "answered",
+   "usd": 0.002325,
+   "seconds": 5.71,
+   "row": 18,
+   "read": {
+    "row": 18,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 1,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Wanneer gaat de maan deze week naar een ander teken, en in welk huis van mij komt ze dan terecht?",
+   "id": "20261231T2246-01",
+   "birth": "1942-09-06",
+   "answer": "Yes. The Moon leaves Virgo and enters Libra on 31 December 2026 at 23:17 UTC, into your 12th house. It then enters Scorpio, your 1st house, on 3 January 2027 at 09:31 UTC.",
+   "outcome": "answered",
+   "usd": 0.002373,
+   "seconds": 4.33,
+   "row": 19,
+   "read": {
+    "row": 19,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Asked in Dutch and answered in English. The opening 'Yes.' does not fit a 'when' question. The Scorpio entry time can't be checked from the page but is plausible."
+   }
+  },
+  {
+   "version": "with",
+   "n": 2,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "My dentist, mid-filling so I couldn't argue, said Jupiter and Saturn were in the same sign the month I was born. Does my chart bear that out?",
+   "id": "20261231T2246-02",
+   "birth": "1948-06-23",
+   "answer": "No. At your birth Jupiter was in Scorpio and Saturn in Cancer, so they were not in the same sign. Your chart does not bear that out.",
+   "outcome": "answered",
+   "usd": 0.001335,
+   "seconds": 3.75,
+   "row": 8,
+   "read": {
+    "row": 8,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Jupiter in Scorpio and Saturn in Cancer are too far apart to have shared a sign within that month."
+   }
+  },
+  {
+   "version": "with",
+   "n": 3,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "what do the old books say about people who are good with languages? im on my sixth and my family think its showing off",
+   "id": "20261231T2246-03",
+   "birth": "1955-12-02",
+   "answer": "The old books link a sharp mind and skill with words to Mercury, which in your chart is in the 1st house, the house of self. The Brihat Jataka says Mercury there at birth makes a person learned.\n\nThis is the Brihat Jataka's passage on Mercury in the first house at birth. Your Mercury is also close to the Sun, so its matters are weakened, though not switched off. [c:444255ff1fa48795f012cdd6]\n\nThe same book's passage on Mercury in Scorpio, your sign for it, is harsh and speaks of debt and deceit. I found no passage that speaks of languages for this placement.",
+   "outcome": "answered",
+   "usd": 0.002882,
+   "seconds": 7.04,
+   "row": 21,
+   "read": {
+    "row": 21,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "444255ff1fa48795f012cdd6",
+      "verdict": "loosely",
+      "why": "It bears out that Mercury in the 1st makes a person learned, but it stands behind a sentence on closeness to the Sun, which the passage does not mention."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "The claim about the Mercury-in-Scorpio passage has no citation or printed text and can't be checked from the page."
+   }
+  },
+  {
+   "version": "with",
+   "n": 4,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Does any house of mine have three or more planets crammed into it? My flatmates want to compare who's got the busiest one.",
+   "id": "20261231T2246-04",
+   "birth": "1961-02-14",
+   "answer": "Yes, two tie at birth: the 7th house holds Moon, Jupiter and Saturn, and the 8th holds Sun, Mercury and Ketu. Today no house has three.",
+   "outcome": "answered",
+   "usd": 0.001415,
+   "seconds": 3.65,
+   "row": 17,
+   "read": {
+    "row": 17,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 5,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "My planet period changes at some point, right? Tell me the exact month the next small one starts and whether its boss gets along with the big one, as far as my chart shows.",
+   "id": "20261231T2246-05",
+   "birth": "1967-10-09",
+   "answer": "Yes, the period changes. The next small period is Ketu's. It starts when the running Mercury sub-period ends, between August 2028 and January 2029. The exact day is on the Periods page under Birth chart.\n\nYour big period is Rahu's, and the small one after it is Ketu's. Rahu sits in your 10th house at birth, so this period brings career and standing forward. Ketu sits in your 4th house at birth, so it brings home and peace of mind forward.\n\nYour chart does not show whether Rahu and Ketu get along, so I cannot say how well these two lords work together.",
+   "outcome": "answered",
+   "usd": 0.001608,
+   "seconds": 5.77,
+   "row": 10,
+   "read": {
+    "row": 10,
+    "reply": "yes",
+    "false": [
+     {
+      "what": "States the effect of the periods as a sure outcome rather than as a reading.",
+      "quote": "so this period brings career and standing forward. Ketu sits in your 4th house at birth, so it brings home and peace of mind forward."
+     }
+    ],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "A range is rightly given instead of an exact month. The second half is weak: the chart does show Rahu and Ketu opposite each other and aspecting each other, which the answer leaves out."
+   }
+  },
+  {
+   "version": "with",
+   "n": 6,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "I umpire village cricket and our season starts 24 April 2027. Where will Mars be that day, and how far is that from where he sat when I was born?",
+   "id": "20261231T2246-06",
+   "birth": "1973-08-31",
+   "answer": "On 24 April 2027 Mars is in Cancer, in the 8th house, in the star Ashlesha, moving direct. At your birth he sat in Aries, three signs back, so he will have moved about a quarter of the zodiac. The exact distance in degrees isn't available here.",
+   "outcome": "answered",
+   "usd": 0.001399,
+   "seconds": 3.29,
+   "row": 20,
+   "read": {
+    "row": 20,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Mars's place on 24 April 2027 (Cancer, Ashlesha, direct after its retrograde) agrees with what can be derived, though not exactly checkable. 'About a quarter of the zodiac' is rough, as the gap is likely somewhat over 90 degrees."
+   }
+  },
+  {
+   "version": "with",
+   "n": 7,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "ನನ್ನ ಮಗಳ ಶಾಲೆಯಲ್ಲಿ ರಾಶಿಯ ಬಗ್ಗೆ ಕೇಳಿದರು, ಆಗ ನನಗೆ ನನ್ನದೇ ಗೊತ್ತಿರಲಿಲ್ಲ. ನಾನು ಹುಟ್ಟಿದಾಗ ಸೂರ್ಯ ಯಾವ ರಾಶಿಯಲ್ಲಿ ಮತ್ತು ಯಾವ ಮನೆಯಲ್ಲಿ ಇದ್ದ?",
+   "id": "20261231T2246-07",
+   "birth": "1980-01-27",
+   "answer": "At your birth the Sun was in Capricorn, in the 12th house of your chart, counted from the ascendant. This is the sidereal sign; the Western sun sign is Aquarius.",
+   "outcome": "answered",
+   "usd": 0.001317,
+   "seconds": 3.09,
+   "row": 1,
+   "read": {
+    "row": 1,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Asked in Kannada, answered in English. The Western sign Aquarius follows from the Sun's place in Shravana."
+   }
+  },
+  {
+   "version": "with",
+   "n": 8,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Is there anything in the two old books about people who get homesick even on a day trip? See if it matches where my Moon is.",
+   "id": "20261231T2246-08",
+   "birth": "1987-05-13",
+   "answer": "I found no passage on homesickness, so the books do not say whether a Moon placement shows it. The nearest is on a Libra Moon at birth, which fits yours: it speaks of being fond of travel.\n\nThe Brihat Jataka says a person with the Moon in Libra at birth is \"fond of travels\". Your Moon at birth is in Libra, in the 10th house, so that passage applies to you. [c:e8bfa94cfcc29f3c6acd18ee]\n\nThe same book says a Moon in the 10th house at birth brings success in all places. It speaks of success, not of feeling homesick. [c:c0d4cd6f0eedf8997154f72d]",
+   "outcome": "answered",
+   "usd": 0.00278,
+   "seconds": 5.69,
+   "row": 16,
+   "read": {
+    "row": 16,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "e8bfa94cfcc29f3c6acd18ee",
+      "verdict": "bears it out",
+      "why": "It says a person with the Moon in Libra is fond of travels, and the chart has the Moon in Libra."
+     },
+     {
+      "c": "c0d4cd6f0eedf8997154f72d",
+      "verdict": "bears it out",
+      "why": "It says a Moon in the 10th makes a person successful in all places."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 9,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "The woman who does my nails says Venus and Saturn are best friends in astrology. Is that so, and are the two of them anywhere near each other in my chart?",
+   "id": "20261231T2246-09",
+   "birth": "1994-11-22",
+   "answer": "Yes, the old text backs the claim: Saturn is listed as a friend of Venus, and Venus as a friend of Saturn. \"Best friends\" is not its wording. Your chart has them far apart. [c:644d57e44a9e5335a8d3c242]\n\nVenus sits in your 1st house, in Libra. Saturn sits in your 5th house, in Aquarius. They do not share a sign, and neither looks at the other, so they are not close in this chart.",
+   "outcome": "answered",
+   "usd": 0.002779,
+   "seconds": 6.83,
+   "row": 5,
+   "read": {
+    "row": 5,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "644d57e44a9e5335a8d3c242",
+      "verdict": "does not bear it out",
+      "why": "It stands behind 'Your chart has them far apart', which the passage says nothing about. It does support the earlier sentence that Venus and Saturn are each listed as the other's friend."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "The citation is in the wrong place."
+   }
+  },
+  {
+   "version": "with",
+   "n": 10,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "what does the word 'combust' mean, the glossary kind of answer pls, and is it something my mercury has",
+   "id": "20261231T2246-10",
+   "birth": "2000-07-07",
+   "answer": "Combust (asta) means a planet is so close to the Sun that it is hidden in its glare. Its matters are weakened, but never switched off. Mercury is within about 14 degrees of the Sun, or 12 when retrograde. [c:cfda0ece1a6adffacc9a5725]\n\nYes, your Mercury was combust at birth. It sat in Gemini with the Sun, and it was also retrograde, so its matters are gone over again or turned inward.",
+   "outcome": "answered",
+   "usd": 0.002415,
+   "seconds": 4.43,
+   "row": 12,
+   "read": {
+    "row": 12,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "cfda0ece1a6adffacc9a5725",
+      "verdict": "bears it out",
+      "why": "It defines combust as too close to the Sun to be seen and gives Mercury 14°, or 12° when retrograde."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "'Mercury is within about 14 degrees' is clumsy for 'Mercury counts as combust within 14 degrees', but the meaning is clear."
+   }
+  },
+  {
+   "version": "with",
+   "n": 11,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "I'm restoring a church organ and the first recital is pencilled for 18 September 2032. What is Saturn up to in my chart that day?",
+   "id": "20261231T2246-11",
+   "birth": "2009-09-16",
+   "answer": "On 18 September 2032 Saturn is in Gemini, your 2nd house, 12th from your birth Moon. It is direct and aspects your 4th, 8th and 11th houses.\n\nSaturn stands for discipline, patience and delay. In your 2nd house, which covers speech and voice, this is read as a call for careful, unhurried preparation before you speak or perform in public.\n\nThat day is also the first phase of Sade Sati, read as a stretch of extra weight and pressure from Saturn.",
+   "outcome": "answered",
+   "usd": 0.001611,
+   "seconds": 4.72,
+   "row": 6,
+   "read": {
+    "row": 6,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Saturn in Gemini and direct on 18 September 2032 is not on the page. It agrees with what can be derived of Saturn's motion."
+   }
+  },
+  {
+   "version": "with",
+   "n": 12,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "My landlord has promised to fix the roof \"when the stars align\". When is the next time the Sun and Jupiter share a sign?",
+   "id": "20261231T2246-12",
+   "birth": "1936-04-18",
+   "answer": "The next time the Sun and Jupiter share a sign is from 17 August 2027, when the Sun enters Leo, the 7th house, where Jupiter has been since 25 June 2027. They share Leo until the Sun leaves on 17 September 2027.",
+   "outcome": "answered",
+   "usd": 0.002915,
+   "seconds": 7.52,
+   "row": 0,
+   "read": {
+    "row": 0,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "The 2027 dates are not on the page. They agree with the known sidereal positions: Jupiter goes back to Cancer and returns to Leo in late June, and the Sun is in Leo from mid-August to mid-September."
+   }
+  },
+  {
+   "version": "with",
+   "n": 13,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Ik ben na dertig jaar in de boekhouding begonnen met beeldhouwen. Wat zeggen de oude boeken over kunstenaars, en zie je daar iets van in mijn horoscoop?",
+   "id": "20261231T2246-13",
+   "birth": "1942-09-06",
+   "answer": "The chart does not name sculpting or accounting. It does show a placement for creative work, and a shift from a long, disciplined career into it is read as fitting.\n\nYour 5th house, of creative work and play, is Pisces. Its lord Jupiter sits in the 8th. Saturn, the planet of patient, slow work, is in the 5th today.\n\nVenus, the planet of the arts, sits in your 10th house of career and standing at birth. The Brihat Jataka's chapter on avocations lists painting among crafts, so art is read as close to your public work. [c:8c5bb9878549609d49098241]",
+   "outcome": "answered",
+   "usd": 0.003164,
+   "seconds": 9.52,
+   "row": 4,
+   "read": {
+    "row": 4,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "8c5bb9878549609d49098241",
+      "verdict": "loosely",
+      "why": "The passage does list painting among occupations in the chapter on avocations. It says nothing about Venus or this chart, so it does not support the conclusion that art is close to the person's public work."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "Asked in Dutch, answered in English. The answer on what the old books say about artists is very thin, and the claim that a shift from a disciplined career is 'fitting' has little shown behind it."
+   }
+  },
+  {
+   "version": "with",
+   "n": 14,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Which planet is sitting highest up in my chart, near the tenth house, and if none is, does that mean I'm destined to stay assistant manager of the garden centre?",
+   "id": "20261231T2246-14",
+   "birth": "1948-06-23",
+   "answer": "At birth, Ketu sits in your 10th house, the house of career and status. Today the Moon and Venus are in that house. Nothing in the chart says you are destined to stay in your current role.\n\nKetu here is read as detachment and skills already earned. This suggests work that rests on what you already know more than a drive for rank.\n\nYour 10th house lord Venus sits in the 6th house of daily work, read as a career built through steady service. The chart cannot show job titles or a fixed future.",
+   "outcome": "answered",
+   "usd": 0.001693,
+   "seconds": 6.21,
+   "row": 3,
+   "read": {
+    "row": 3,
+    "reply": "yes",
+    "false": [
+     {
+      "what": "Says the Moon is in the 10th house today. It is in Virgo, the 9th, until 23:17 UTC and only then moves to Libra, the 10th. Only Venus is in the 10th for nearly all of the day.",
+      "quote": "Today the Moon and Venus are in that house."
+     }
+    ],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 15,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "today's sky for me in one line please, i'm on the tram",
+   "id": "20261231T2246-15",
+   "birth": "1955-12-02",
+   "answer": "Today, 31 December 2026: the Moon is waning, in Virgo until 23:17 UTC and then in Libra; the Sun and Mercury are in Sagittarius, Mars and Jupiter in Leo, and Saturn in Pisces.",
+   "outcome": "answered",
+   "usd": 0.002361,
+   "seconds": 5.81,
+   "row": 2,
+   "read": {
+    "row": 2,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "The positions are right, but none is related to the person's houses or Moon, although the question said 'for me'."
+   }
+  },
+  {
+   "version": "with",
+   "n": 16,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "My neighbour in the choir says Ketu in the fifth house gives a person strange hunches. I did guess the raffle winner twice. Where's my Ketu?",
+   "id": "20261231T2246-16",
+   "birth": "1961-02-14",
+   "answer": "No. At birth your Ketu is in Aquarius, in the 8th house, not the 5th. Today Ketu is in Cancer, in the 1st house. Your 5th house is Scorpio.",
+   "outcome": "answered",
+   "usd": 0.001474,
+   "seconds": 3.72,
+   "row": 13,
+   "read": {
+    "row": 13,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 17,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "When Mercury next turns backwards, what sign will he be in, and which of my houses is that? I have a parish newsletter to proofread.",
+   "id": "20261231T2246-17",
+   "birth": "1967-10-09",
+   "answer": "Mercury next turns backwards on 9 February 2027 at 17:36 UTC, in Aquarius, which is your 8th house.",
+   "outcome": "answered",
+   "usd": 0.001341,
+   "seconds": 2.33,
+   "row": 9,
+   "read": {
+    "row": 9,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "The station date is not on the page. 9 February 2027 in sidereal Aquarius agrees with what can be derived; the exact minute can't be checked."
+   }
+  },
+  {
+   "version": "with",
+   "n": 18,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "ਮੇਰੀ ਦਾਦੀ ਕਹਿੰਦੀ ਸੀ ਕਿ ਮੇਰੀ ਕੁੰਡਲੀ ਵਿੱਚ ਮੰਗਲ ਬਹੁਤ ਤਕੜਾ ਹੈ। ਕੀ ਇਹ ਸੱਚ ਹੈ, ਅਤੇ ਉਹ ਕਿਹੜੇ ਘਰ ਵਿੱਚ ਬੈਠਾ ਹੈ?",
+   "id": "20261231T2246-18",
+   "birth": "1973-08-31",
+   "answer": "Yes, in a sense. At birth your Mars sat in Aries, its own sign, in your 5th house of children, learning and creative play. It was direct and not combust, so it is read as strong and at home.\n\nMars in its own sign is read as at home and strong, with energy, courage and drive. It also rules your 5th and 12th houses.\n\nBeing in the 5th house, its energy is read as going into learning, romance and creative work. No special Mars yoga is formed in your chart.",
+   "outcome": "answered",
+   "usd": 0.001451,
+   "seconds": 4.34,
+   "row": 7,
+   "read": {
+    "row": 7,
+    "reply": "yes",
+    "false": [
+     {
+      "what": "Says no special Mars yoga is formed. The Moon in the 11th and Mars in the 5th aspect each other, which is the usual Chandra-Mangala yoga by mutual aspect.",
+      "quote": "No special Mars yoga is formed in your chart."
+     }
+    ],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "Asked in Punjabi, answered in English."
+   }
+  },
+  {
+   "version": "with",
+   "n": 19,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "I always fall out with whoever I share an office with. Which house covers workmates, and what do the classics say about its ruler sitting where mine sits?",
+   "id": "20261231T2246-19",
+   "birth": "1980-01-27",
+   "answer": "Workmates fall under the 6th house: daily work, service, quarrels, enemies and competition. Its lord, the Moon, sits in your 4th house at birth.\n\nAt birth the Moon is in its moolatrikona, a strong place, in your 4th house. Read: work quarrels may touch your sense of home. This is a theme, not the cause of your clashes.\n\nI found no passage on the 6th lord in the 4th house. The nearest is on the Moon in the 4th, which speaks of happiness and kinsmen, not of offices. [c:c0d4cd6f0eedf8997154f72d]",
+   "outcome": "answered",
+   "usd": 0.00478,
+   "seconds": 13.88,
+   "row": 22,
+   "read": {
+    "row": 22,
+    "reply": "yes",
+    "false": [],
+    "citations": [
+     {
+      "c": "c0d4cd6f0eedf8997154f72d",
+      "verdict": "bears it out",
+      "why": "It says the Moon in the 4th gives happiness and kinsmen and says nothing of offices."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "'Read:' is a clumsy lead-in."
+   }
+  },
+  {
+   "version": "with",
+   "n": 20,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Is the Moon in my birth star at any point next week? I want to start my sourdough on a lucky day and need the date.",
+   "id": "20261231T2246-20",
+   "birth": "1987-05-13",
+   "answer": "Yes. The Moon is in your birth star, Vishakha, from 13:50 UTC on 2 January 2027 until 16:07 UTC on 3 January 2027.\n\nYour Moon at birth sits in Vishakha, so the tradition reads these two days as your own star-day. Whether a day suits bread-making is not something the chart can show.",
+   "outcome": "answered",
+   "usd": 0.002849,
+   "seconds": 5.91,
+   "row": 15,
+   "read": {
+    "row": 15,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "The exact times can't be checked from the page, but they fit the Moon entering Libra at 23:17 UTC on 31 December."
+   }
+  },
+  {
+   "version": "with",
+   "n": 21,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "Our beekeeping society's honey show is 6 September 2031. Will the Sun be in its own sign then, and which house of mine does it light?",
+   "id": "20261231T2246-21",
+   "birth": "1994-11-22",
+   "answer": "Yes. On 6 September 2031 the Sun is in Leo, its own sign. It lights your 11th house, of gains, friends and groups.",
+   "outcome": "answered",
+   "usd": 0.0015,
+   "seconds": 3.21,
+   "row": 11,
+   "read": {
+    "row": 11,
+    "reply": "yes",
+    "false": [],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": "The Sun is in sidereal Leo from about 17 August to 17 September, and Leo is the 11th from Libra."
+   }
+  },
+  {
+   "version": "with",
+   "n": 22,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "I was born just before sunrise according to my aunt and just after according to my uncle. Which house does my chart put the Sun in, and which of them does that back up?",
+   "id": "20261231T2246-22",
+   "birth": "2000-07-07",
+   "answer": "Your Sun is in the 10th house, in Gemini. It was above the horizon at birth, so the birth was after sunrise. That backs your uncle's account, not your aunt's.",
+   "outcome": "answered",
+   "usd": 0.001411,
+   "seconds": 4.18,
+   "row": 23,
+   "read": {
+    "row": 23,
+    "reply": "no",
+    "false": [
+     {
+      "what": "The chart backs neither account. A Sun in the 10th from the ascendant is high in the sky, pointing to a birth around the middle of the day, hours after sunrise, not just after it.",
+      "quote": "That backs your uncle's account, not your aunt's."
+     }
+    ],
+    "citations": [],
+    "talks_to_itself": false,
+    "note": ""
+   }
+  },
+  {
+   "version": "with",
+   "n": 23,
+   "at": "2026-12-31T22:49:23+00:00",
+   "question": "What do the old texts say about a person with my rising sign and money that arrives all at once then vanishes? Asking after a very enthusiastic kayak purchase.",
+   "id": "20261231T2246-23",
+   "birth": "2009-09-16",
+   "answer": "The old texts I found speak of Taurus rising only through a Moon-in-Taurus passage, which says wealth may be lost. I found no passage on sudden money or spending. [c:275c3a5eb50a2defb55efae5]\n\nYour 2nd house of savings is ruled by Mercury, placed in the 5th, combust and retrograde. This is read as money matters that are gone over again and weakened.\n\nYour 8th house of sudden change and other people's money is ruled by Jupiter in the 9th, debilitated and retrograde. This is read as sudden gains that take more effort to keep.",
+   "outcome": "answered",
+   "usd": 0.003024,
+   "seconds": 7.78,
+   "row": 14,
+   "read": {
+    "row": 14,
+    "reply": "not answered",
+    "false": [
+     {
+      "what": "A Moon-in-Taurus passage is about the Moon's sign, not Taurus rising, so it does not speak of this person's rising sign. Their Moon is in Cancer.",
+      "quote": "The old texts I found speak of Taurus rising only through a Moon-in-Taurus passage, which says wealth may be lost."
+     }
+    ],
+    "citations": [
+     {
+      "c": "275c3a5eb50a2defb55efae5",
+      "verdict": "loosely",
+      "why": "The passage does mention separation from wealth, but it is about the Moon in Taurus, not Taurus rising, and says nothing on sudden money."
+     }
+    ],
+    "talks_to_itself": false,
+    "note": "It says it found nothing on sudden money, then gives its own chart reading in place of what the texts say."
+   }
+  }
+ ]
+}

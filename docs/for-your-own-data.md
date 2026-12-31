@@ -23,7 +23,7 @@ We have built it for one kind of data and for no customer yet. The numbers are f
 
 ## What it costs
 
-- **An answer:** US$1.78 for 1,000 with Claude Haiku 5.5, checks included. So 10,000 questions a month are about US$18 for Claude. Hosting and people are not in it.
+- **An answer:** US$1.91 for 1,000 with Claude Haiku 5.5, checks included. So 10,000 questions a month are about US$19 for Claude. Hosting and people are not in it.
 - **Waiting:** 5.6 seconds is typical, because nothing is shown before it is checked.
 - **An exam of 24 new questions** with both versions, read blind: [US$0.84](../evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json) for writing the questions and reading the answers.
 
@@ -39,7 +39,7 @@ Five things to ask first: Which system is right when two disagree? What does one
 
 ## What it doesn't do
 
-- **It isn't free of mistakes.** In 7 of the last 48 answers something was false, and the check doesn't see most of that. Where one wrong answer costs a lot, a person reads it before it goes out.
+- **It isn't free of mistakes.** In 12 of the last 72 answers something was false, and the check doesn't see most of that. Where one wrong answer costs a lot, a person reads it before it goes out.
 - **It can't say whether the advice is good,** only whether the figures are right.
 - **It reads English.** Answers in another language need rules of their own.
 - **Our readers are Claude too.** Yours should be people who know the matter.

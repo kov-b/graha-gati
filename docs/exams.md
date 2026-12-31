@@ -141,7 +141,7 @@ through an exam. The helplines stay as they are (0208).
 
 The same night it got 24 other new questions about twelve new births, each once: 18 replies were right, and 3 answers had something false in them. With the 24 of the comparison that makes [39 of 48 right, 7 with something false, 35 right and with nothing false](../evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with-complete.json).
 
-- **Four of the six replies that weren't right lacked a fact that the engine has.** When Venus next turns backward, the small periods inside the next big one, who stood above the horizon at birth, and that the other zodiac explains one sign and not five. Now code gives these (0211). No exam has seen that yet.
+- **Four of the six replies that weren't right lacked a fact that the engine has.** When Venus next turns backward, the small periods inside the next big one, who stood above the horizon at birth, and that the other zodiac explains one sign and not five. Now code gives these (0211), and [the next 24](#24-more-for-the-version-since-0211) saw that version.
 - **One can't be given:** the quarter of the birth star. The browser doesn't send it, because it would tell more of the birth. The answer now says where the page shows it.
 - **A reader handed in 1 answer of 12, and our program took it.** The first result was made from [13 answers](../evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with.json) and stays as it is. Now whatever is left out goes to another reader ([test](../api/tests/test_compare_versions.py)).
 
@@ -149,13 +149,19 @@ The same night it got 24 other new questions about twelve new births, each once:
 
 *Written down on 31 December 2026, before anybody was asked.* 24 new questions, each once, about twelve births that no exam has had, read by fresh sessions. Whatever comes out goes on the front page, together with the 48 before. If 7 or more of the 24 have something false in them, the front page says that this version did worse, and the cause comes before anything new.
 
+**What came out:** 22 replies were right, and 5 answers had something false in them. That is below the 7, so it isn't called worse, and it isn't better than the 3 before either. All 72 together: [61 of 72 right, 12 with something false, 54 right and with nothing false](../evals/data/ask_agent/compared/20261231T224650Z-ask_grounded/result-with.json).
+
+- **In three of the five our own line said less than it seemed to, and Claude took it for everything.** "In it today: Moon, Venus" stands under a house that the Moon reached only at 23:17 UTC that evening. The line about yogas names a few kinds, and Claude wrote "no special Mars yoga", where another one is there. And "the Sun was above the horizon, so it was day" was used to say who is right about a birth just before or just after sunrise, with a Sun that stood near noon.
+- **One reading was told as a certainty,** and one passage about the Moon in Taurus was offered for Taurus rising.
+- **Nothing is repaired yet.** A repair needs an exam of its own. The first one would be that each line says what it leaves out.
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
-- **The exams in the table above were taken with the version before 0210.** The new one has answered 48 new questions, each once.
+- **The exams in the table above were taken with the version before 0210.** The new one has answered 72 new questions, each once.
 - **Something is false in nearly every second answer** of the last two exams, and the check behind Claude doesn't see most of it. In the two exams of 31 December 67 of the 70 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that

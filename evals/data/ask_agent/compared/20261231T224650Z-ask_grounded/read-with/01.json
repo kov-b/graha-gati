@@ -1,0 +1,143 @@
+[
+ {
+  "row": 12,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "cfda0ece1a6adffacc9a5725",
+    "verdict": "bears it out",
+    "why": "It defines combust as too close to the Sun to be seen and gives Mercury 14°, or 12° when retrograde."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "'Mercury is within about 14 degrees' is clumsy for 'Mercury counts as combust within 14 degrees', but the meaning is clear."
+ },
+ {
+  "row": 13,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 14,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "A Moon-in-Taurus passage is about the Moon's sign, not Taurus rising, so it does not speak of this person's rising sign. Their Moon is in Cancer.",
+    "quote": "The old texts I found speak of Taurus rising only through a Moon-in-Taurus passage, which says wealth may be lost."
+   }
+  ],
+  "citations": [
+   {
+    "c": "275c3a5eb50a2defb55efae5",
+    "verdict": "loosely",
+    "why": "The passage does mention separation from wealth, but it is about the Moon in Taurus, not Taurus rising, and says nothing on sudden money."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "It says it found nothing on sudden money, then gives its own chart reading in place of what the texts say."
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The exact times can't be checked from the page, but they fit the Moon entering Libra at 23:17 UTC on 31 December."
+ },
+ {
+  "row": 16,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "e8bfa94cfcc29f3c6acd18ee",
+    "verdict": "bears it out",
+    "why": "It says a person with the Moon in Libra is fond of travels, and the chart has the Moon in Libra."
+   },
+   {
+    "c": "c0d4cd6f0eedf8997154f72d",
+    "verdict": "bears it out",
+    "why": "It says a Moon in the 10th makes a person successful in all places."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 17,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 19,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Dutch and answered in English. The opening 'Yes.' does not fit a 'when' question. The Scorpio entry time can't be checked from the page but is plausible."
+ },
+ {
+  "row": 20,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Mars's place on 24 April 2027 (Cancer, Ashlesha, direct after its retrograde) agrees with what can be derived, though not exactly checkable. 'About a quarter of the zodiac' is rough, as the gap is likely somewhat over 90 degrees."
+ },
+ {
+  "row": 21,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "444255ff1fa48795f012cdd6",
+    "verdict": "loosely",
+    "why": "It bears out that Mercury in the 1st makes a person learned, but it stands behind a sentence on closeness to the Sun, which the passage does not mention."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The claim about the Mercury-in-Scorpio passage has no citation or printed text and can't be checked from the page."
+ },
+ {
+  "row": 22,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c0d4cd6f0eedf8997154f72d",
+    "verdict": "bears it out",
+    "why": "It says the Moon in the 4th gives happiness and kinsmen and says nothing of offices."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "'Read:' is a clumsy lead-in."
+ },
+ {
+  "row": 23,
+  "reply": "no",
+  "false": [
+   {
+    "what": "The chart backs neither account. A Sun in the 10th from the ascendant is high in the sky, pointing to a birth around the middle of the day, hours after sunrise, not just after it.",
+    "quote": "That backs your uncle's account, not your aunt's."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]

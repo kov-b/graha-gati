@@ -155,14 +155,23 @@ DECEMBER_31_LAST_BIRTHS = [
     ("1986-06-02", "15:40", "Australia/Perth", -31.95, 115.86), ("1992-09-30", "08:15", "Asia/Kolkata", 23.26, 77.41),
     ("1999-01-22", "19:05", "Africa/Tunis", 36.81, 10.18), ("2008-03-11", "11:30", "America/Bogota", 6.25, -75.56),
 ]  # fmt: skip
-#: for the exam after that; nobody has asked about them
-NEXT_BIRTHS = [
+#: the exam of the version since 0211, the same night
+AFTER_0211_BIRTHS = [
     ("1936-04-18", "03:50", "Europe/Madrid", 37.39, -5.99), ("1942-09-06", "12:15", "Asia/Kolkata", 15.36, 75.12),
     ("1948-06-23", "20:35", "America/Lima", -16.41, -71.54), ("1955-12-02", "07:05", "Africa/Nairobi", 0.51, 35.27),
     ("1961-02-14", "15:55", "Europe/Copenhagen", 56.16, 10.20), ("1967-10-09", "01:25", "Asia/Yangon", 21.97, 96.08),
     ("1973-08-31", "18:20", "America/Winnipeg", 49.90, -97.14), ("1980-01-27", "09:30", "Asia/Seoul", 35.18, 129.08),
     ("1987-05-13", "22:10", "Australia/Adelaide", -34.93, 138.60), ("1994-11-22", "05:45", "Asia/Kolkata", 30.32, 78.03),
     ("2000-07-07", "13:00", "Africa/Casablanca", 31.63, -8.00), ("2009-09-16", "00:40", "America/Montevideo", -34.90, -56.16),
+]  # fmt: skip
+#: for the exam after that; nobody has asked about them
+NEXT_BIRTHS = [
+    ("1935-10-21", "14:20", "Europe/Lisbon", 41.15, -8.61), ("1941-03-09", "06:45", "Asia/Kolkata", 26.45, 80.33),
+    ("1947-11-30", "22:35", "America/Santiago", -36.83, -73.05), ("1954-08-12", "01:10", "Africa/Accra", 6.69, -1.62),
+    ("1960-05-26", "11:55", "Europe/Helsinki", 60.45, 22.27), ("1966-01-18", "17:30", "Asia/Colombo", 7.29, 80.63),
+    ("1974-07-03", "04:05", "America/Halifax", 44.65, -63.58), ("1979-12-14", "19:50", "Asia/Manila", 10.32, 123.89),
+    ("1988-04-29", "08:40", "Pacific/Auckland", -43.53, 172.64), ("1995-03-17", "23:15", "Asia/Kolkata", 23.02, 72.57),
+    ("2001-10-11", "15:25", "Africa/Cairo", 31.20, 29.92), ("2010-06-19", "02:30", "America/Asuncion", -25.26, -57.58),
 ]  # fmt: skip
 #: two of that evening have the date of an older one, which was seen only after the exam (``births_of``)
 TWICE = ("1947-06-08", "1959-08-30")
@@ -181,6 +190,7 @@ ALL_BIRTHS = [
     *(b for b in DECEMBER_31_EVENING_BIRTHS if b[0] not in TWICE),
     *DECEMBER_31_NIGHT_BIRTHS,
     *DECEMBER_31_LAST_BIRTHS,
+    *AFTER_0211_BIRTHS,
     *NEXT_BIRTHS,
 ]
 
