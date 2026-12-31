@@ -2,7 +2,7 @@
 
 import { SKY_LINES, indexHTML } from '../star-map';
 import { V } from './_vars.js';
-import { $, A, DASHA_LEVELS, DAY, GG, GLOSS, HOUSE_WORD, HR, KEY, LG, LV, MON, NATAL_ORDER, PN, S, T, WD_FULL, applyLevel, attachCitySearch, charaOf, chipHTML, cite, dashaChain, degMin, drawChart, ensureOption, enterView, esc, fmtAngle, fmtDate, fmtDateTime, fmtOffset, glyph, hadStored, hm, icsText, instant, jdOfLocal, nakName, natalChart, natalForm, natalFormSync, ncKey, offerDownload, ordinal, pad2, pakshaLabel, positions, profileOffSec, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, saveNatal, setProfile, setText, shadbalaOf, sign3, signHTML, srcBrief, st, stylePick, tithiLabel, tr, trx, tzLabel, varshaPanel, wireNatalForm, ymdToDay, yoginiOf, zglyph } from './core.js';
+import { $, A, DASHA_LEVELS, levelPick, DAY, GG, GLOSS, HOUSE_WORD, HR, KEY, LG, LV, MON, NATAL_ORDER, PN, S, T, WD_FULL, applyLevel, attachCitySearch, charaOf, chipHTML, cite, dashaChain, degMin, drawChart, ensureOption, enterView, esc, fmtAngle, fmtDate, fmtDateTime, fmtOffset, glyph, hadStored, hm, icsText, instant, jdOfLocal, nakName, natalChart, natalForm, natalFormSync, ncKey, offerDownload, ordinal, pad2, pakshaLabel, positions, profileOffSec, rashiPrimary, reducedMotion, renderFindForm, resetProfileCaches, save, saveNatal, setProfile, setText, shadbalaOf, sign3, signHTML, srcBrief, st, stylePick, tithiLabel, tr, trx, tzLabel, varshaPanel, wireNatalForm, ymdToDay, yoginiOf, zglyph } from './core.js';
 import { KI } from './kundali-intro.js';
 import { kakshyaSectionHTML } from './kakshya.js';
 import { KS } from './chart-studio.js';
@@ -498,6 +498,7 @@ let kGochar = null;
     const nav = `<aside class="natal-nav" aria-label="The birth chart">
       <div class="nn-id">${profSel()}<span class="num">${born}</span><span>${T('lagna')} <b>${rashiPrimary(nc.lagnaSign)}</b> · ${PN('Moon')} <b>${rashiPrimary(nc.moonSign)}</b> · ${nakName(nc.moonNak)} ${nc.pts.Moon.d.pada}</span>
         <div class="btnrow" style="margin-top:6px"><button type="button" class="btn quiet sm" data-k-edit>Edit</button><button type="button" class="btn quiet sm" data-k-add>Add</button><button type="button" class="btn quiet sm" data-k-remove>Remove</button></div></div>
+      <div class="nn-level-note">${levelPick()}</div>
       <nav class="nn-list nn-grouped" aria-label="More pages of the chart">${K_GROUPS.map(([g, gl]) => {
         const list = secs.filter((x) => x[4] === g && x[0] !== 'kAsk'); if (!list.length) return '';
         // folded, but for the group that is open: the pages one needs most stand in the bar (31 December 2026)
@@ -512,8 +513,10 @@ let kGochar = null;
     const gloss = sec === 'all' ? `<div class="panel span2 print-only k-report-gloss"><div class="panel-head"><h2>Glossary</h2></div><dl class="k-gl">${GLOSS.map(([, t, sa, d]) => `<dt>${esc(t)} <small>${esc(sa)}</small></dt><dd>${esc(d)}</dd>`).join('')}</dl></div>` : '';
     const panels = `<div class="natal-grid single">${shown.map((id) => (KB[id] ? KB[id](C, KA, KX, nc) : '')).join('')}${gloss}</div>`;
     // whoever begins gets the page and nothing beside it: the five pages stand in the bar, and what one rarely needs below (ADR 0197)
+    // beside the chart stands a column with the level in it, but not on a phone and not for a beginner
+    const lvl = `<div class="k-level">${levelPick()}</div>`;
     const below = `<div class="k-below"><span>${S.natals.length > 1 ? profSel('sm') : `Chart of <b>${esc(n.label || tr('Your chart'))}</b>`}</span><button type="button" class="lnk" data-k-edit>Edit</button><button type="button" class="lnk" data-k-add>Add another</button><button type="button" class="lnk" data-k-remove>Remove</button><button type="button" class="lnk" data-report>Full report</button></div>`;
-    kView.innerHTML = onAI() ? `<div class="natal-layout k-begin k-ai"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : begin ? `<div class="natal-layout k-begin"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : `<div class="natal-layout">${nav}<div class="natal-main">${cover}${topline}${tuBanner}${panels}</div></div>`;
+    kView.innerHTML = onAI() ? `<div class="natal-layout k-begin k-ai"><div class="natal-main">${cover}${tuBanner}${panels}${below}</div></div>` : begin ? `<div class="natal-layout k-begin"><div class="natal-main">${cover}${tuBanner}${lvl}${panels}${below}</div></div>` : `<div class="natal-layout">${nav}<div class="natal-main">${cover}${topline}${tuBanner}${lvl}${panels}</div></div>`;
     const tabs = $('kTabs'); tabs.hidden = onAI();
     if (!begin) tabs.innerHTML = K_TOP.map((id) => secs.find((x) => x[0] === id)).filter(Boolean).map(([id, lab]) => `<button type="button" data-ksec="${id}"${sec === id ? ' aria-current="page"' : ''}>${lab}</button>`).join('');
     if (begin) tabs.innerHTML = `${secs.filter((x) => (K_FIRST.includes(x[0]) || x[0] === sec) && x[0] !== 'kAsk').map(([id, lab]) => `<button type="button" data-ksec="${id}"${sec === id ? ' aria-current="page"' : ''}>${lab}</button>`).join('')}<button type="button" data-map-open class="nn-map"><span class="nn-star" aria-hidden="true"></span>All pages</button>`;
@@ -531,7 +534,7 @@ let kGochar = null;
       let top = 0;
       if (S.kSec === 'kOverview' && KI.on()) { if (KI.seen()) top = KI.endY(); } // the journey plays from its start once a session
       else if (window.matchMedia('(max-width: 760px)').matches && S.kSec !== 'all') {
-        const p = kView.querySelector('.natal-grid > .panel'), bar = $('top');
+        const p = kView.querySelector('.k-level') || kView.querySelector('.natal-grid > .panel'), bar = $('top');
         if (p) top = Math.max(0, p.getBoundingClientRect().top + window.scrollY - ((bar ? bar.getBoundingClientRect().height : 0) + 10));
       }
       const far = Math.abs(top - window.scrollY) > window.innerHeight * 3; // a long way (past the journey) goes at once

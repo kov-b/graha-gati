@@ -2,6 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import vm from 'node:vm';
+import { bindSettings, type Settings } from '../src/ui/core-state';
+import { OPT_GROUPS, levelPick } from '../src/ui/core-tables';
 
 const read = (file: string) => readFileSync(file, 'utf8');
 const kundali = read('src/ui/split/kundali.js');
@@ -76,5 +78,45 @@ describe('the sky at a birth', () => {
       }
     expect(worst).toBeLessThan(1 / 3);
     expect(worst).toBeGreaterThan(0);
+  });
+});
+
+// The owner's wish of 31 December 2026: a press on "Beginner" led to Settings, and should open the other two right there
+describe('the level', () => {
+  const pick = (level: number): HTMLSelectElement => {
+    bindSettings({ level } as Settings);
+    const box = document.createElement('div');
+    box.innerHTML = levelPick();
+    return box.querySelector('select')!;
+  };
+  it('is chosen where it stands, among all three', () => {
+    for (const level of [1, 2, 3]) {
+      const now = pick(level);
+      expect([...now.options].map((o) => o.text)).toEqual(['Beginner', 'Intermediate', 'Advanced']);
+      expect(now.value).toBe(String(level));
+      expect(now.dataset.set).toBe('level');
+      expect(now.closest('[data-open-settings]')).toBeNull();
+    }
+  });
+  it('stands on the pages of the sky, and on those of a chart for a beginner as well', () => {
+    expect(read('page/index.html')).toContain('id="levelNote"');
+    expect(read('src/ui/split/core.js')).toContain("$('levelNote'); if (ln) ln.innerHTML = levelPick()");
+    const begins = kundali.slice(kundali.indexOf('k-begin"><div class="natal-main">'));
+    expect(begins.slice(0, 80)).toContain('${lvl}');
+  });
+  it('has the same three names in Settings', () => {
+    const level = OPT_GROUPS.setDisplay!.find((o) => o.key === 'level')!;
+    expect(level.opts).toEqual([
+      [1, 'Beginner'],
+      [2, 'Intermediate'],
+      [3, 'Advanced'],
+    ]);
+  });
+  it('leaves no page in the bar of a phone that a beginner does not have', () => {
+    const shell = read('src/ui/split/shell.js');
+    const bar = /const K_NAV = \(\) => (\[.*\]);/.exec(shell)![1]!;
+    const pages = new Function('S', 'ICON', `return ${bar}`) as (s: object, icon: object) => [string, string][];
+    for (const level of [1, 2, 3])
+      for (const [id] of pages({ level }, {})) expect(Object.fromEntries(sections)[id], id).toBeLessThanOrEqual(level);
   });
 });

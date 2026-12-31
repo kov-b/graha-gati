@@ -199,7 +199,7 @@ const SCREENS = {
     go: async (page) => {
       await ready(page);
       await press('#settingsBtn')(page);
-      await page.selectOption('#set-level', '1');
+      await press('#settingsDlg [data-set="level"][data-val="1"]')(page);
       await press('#setClose')(page);
       await page.locator('body.lvl-1 #kOverview').waitFor();
     },
@@ -322,14 +322,7 @@ const SCREENS = {
       await page.waitForTimeout(900); // the stars fade in
     },
   },
-  settings: {
-    at: '/',
-    go: async (page) => {
-      await press('#settingsBtn')(page);
-      // what each setting means is there after a tap
-      await page.evaluate(() => document.querySelectorAll('.set-why').forEach((fold) => (fold.open = true)));
-    },
-  },
+  settings: { at: '/', go: press('#settingsBtn') },
   glossary: { at: '/', go: press('#glossBtn') },
   about: { at: '/about/' },
   terms: { at: '/terms/' },

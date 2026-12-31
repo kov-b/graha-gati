@@ -51,15 +51,40 @@ export function changeTarget(e: { to: number; signCh?: boolean }): string {
 export const signHTML = (i: number, txt?: string | null): string =>
   `<span class="zg">${zglyph(i)}<span>${txt == null ? rashiPrimary(i) : txt}</span></span>`;
 
+/** a choice that stands on the page itself, beside what it changes. It is the same setting as in Settings */
+const pick = (
+  key: string,
+  label: string,
+  options: readonly (readonly [string, string])[],
+  now: string,
+  cls = '',
+): string =>
+  `<select class="sel sm${cls}" data-set="${key}" aria-label="${esc(tr(label))}">${options.map(([value, name]) => `<option value="${value}"${value === now ? ' selected' : ''}>${esc(tr(name))}</option>`).join('')}</select>`;
 /** the style of the charts, chosen beside a chart: the same setting as in Settings */
-export function stylePick(): string {
-  const styles = [
-    ['south', 'South Indian'],
-    ['north', 'North Indian'],
-    ['east', 'East Indian'],
-  ] as const;
-  return `<select class="sel sm" data-set="chartStyle" aria-label="${esc(tr('Chart style'))}">${styles.map(([value, name]) => `<option value="${value}"${value === (S.chartStyle || 'south') ? ' selected' : ''}>${esc(tr(name))}</option>`).join('')}</select>`;
-}
+export const stylePick = (): string =>
+  pick(
+    'chartStyle',
+    'Chart style',
+    [
+      ['south', 'South Indian'],
+      ['north', 'North Indian'],
+      ['east', 'East Indian'],
+    ],
+    S.chartStyle || 'south',
+  );
+/** how deep the pages go. A press opens the other two right there, and nobody is sent to Settings for it (the owner's wish, 31 December 2026) */
+export const levelPick = (): string =>
+  pick(
+    'level',
+    'Experience level',
+    [
+      ['1', 'Beginner'],
+      ['2', 'Intermediate'],
+      ['3', 'Advanced'],
+    ],
+    String(S.level),
+    ' lvl-pick',
+  );
 // every other page opens with a plain title, the way a product page does
 export const INTROS: Record<string, [string, (pl?: string | null, nm?: string | null) => string]> = {
   panchang: [
@@ -335,9 +360,15 @@ export interface OptRow {
   hint?: string;
   lvl?: number;
 }
-/** one setting: its name, a dropdown, and what it means behind a "?" */
-export const settingRow = (o: OptRow): string =>
-  `<div class="set-row"${o.lvl ? ` data-lvl="${o.lvl}"` : ''}><label for="set-${o.key}">${o.label}</label><select class="sel" id="set-${o.key}" data-set="${o.key}">${o.opts.map(([value, name]) => `<option value="${esc(String(value))}">${name}</option>`).join('')}</select>${o.hint ? `<details class="set-why"><summary aria-label="${esc(o.label)}: what it means">?</summary><p class="hint">${o.hint}</p></details>` : ''}</div>`;
+/** one setting: its name, its choices side by side, and what they mean below */
+export const settingRow = (o: OptRow): string => {
+  const wide = o.opts.length > 5,
+    at = o.lvl ? ` data-lvl="${o.lvl}"` : '';
+  const choices = o.opts
+    .map(([value, name]) => `<button type="button" data-set="${o.key}" data-val="${String(value)}">${name}</button>`)
+    .join('');
+  return `<div class="set-row${wide ? ' set-wide' : ''}"${at}><span>${o.label}</span><div class="seg sm${wide ? ' seg-wrap' : ''}" role="group" aria-label="${o.label}">${choices}</div></div>${o.hint ? `<p class="hint"${at}>${o.hint}</p>` : ''}`;
+};
 /** The languages that can be chosen. The other eight stay in words/ and come back when they are named here (ADR 0175) */
 export const SHOWN_LANGUAGES: string[] = ['en'];
 export const languageRow: OptRow = {
@@ -361,13 +392,13 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
     ...(SHOWN_LANGUAGES.length > 1 ? [languageRow] : []),
     {
       key: 'level',
-      label: 'How much to show',
+      label: 'Experience level',
       opts: [
-        [3, 'Everything'],
-        [2, 'The main parts'],
-        [1, 'Simple, in plain words'],
+        [1, 'Beginner'],
+        [2, 'Intermediate'],
+        [3, 'Advanced'],
       ],
-      hint: 'Everything: star and sub lords, aspects, ashtakavarga, dasha detail, natal hits and all calculation options. The main parts: dignities, the full almanac, month view, search and the basics of the birth chart. Simple: the essentials, in plain words.',
+      hint: 'Beginner shows the essentials in plain words. Intermediate adds dignities, the full almanac, month view, search and the birth-chart basics. Advanced opens everything: star and sub lords, aspects, ashtakavarga, dasha detail, natal hits and calculation options.',
     },
     {
       key: 'terms',

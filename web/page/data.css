@@ -459,50 +459,6 @@ body:not(.rm) .ld:hover .lp-orb {
   }
 }
 
-/* ---------- Settings: a dropdown for each, and what it means behind "?" ---------- */
-.modal .set-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 200px) 32px;
-  align-items: center;
-  gap: 0 10px;
-  min-height: 48px;
-}
-.set-row > label {
-  font-weight: 500;
-}
-.set-row > select.sel {
-  width: 100%;
-  height: 40px;
-  font-size: 14px;
-}
-.set-why {
-  display: contents;
-}
-.set-why > summary {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--line-2);
-  border-radius: 50%;
-  color: var(--fg-2);
-  font: 600 14px/1 var(--f-ui);
-  list-style: none;
-  cursor: pointer;
-}
-.set-why > summary::-webkit-details-marker {
-  display: none;
-}
-.set-why > .hint {
-  grid-column: 1 / -1;
-  margin: 2px 0 10px;
-}
-@media (max-width: 480px) {
-  .modal .set-row {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 150px) 32px;
-  }
-}
-
 /* ---------- Astro AI, the third page ---------- */
 .k-ai .natal-main {
   max-width: 860px;
@@ -639,5 +595,47 @@ body:not(.rm) .ld:hover .lp-orb {
   #kTabs button {
     padding: 21px 10px 20px;
     font-size: 14px;
+  }
+}
+
+/* ---------- the level, chosen where it stands ---------- */
+.lvl-pick.sel {
+  width: auto;
+  min-height: 34px;
+  padding: 6px 30px 6px 13px;
+  border: 1px solid var(--accent-line);
+  border-radius: 999px;
+  color: var(--accent-text);
+  font: 600 13px/1.3 var(--f-ui);
+  cursor: pointer;
+}
+.nn-level-note .lvl-pick.sel {
+  width: 100%;
+  border-radius: 12px;
+}
+@media (pointer: coarse) {
+  .lvl-pick.sel {
+    min-height: 44px;
+  }
+}
+.k-level {
+  display: none;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.k-begin .k-level {
+  display: flex;
+}
+@media (max-width: 1099px) {
+  .k-level {
+    display: flex;
+  }
+  .nn-level-note {
+    display: none;
+  }
+}
+@media print {
+  .k-level {
+    display: none !important;
   }
 }

@@ -52,6 +52,7 @@ test('tables: the tables built in the chosen language, and the links', () => {
           check(s, `signHTML ${i}`, (m) => [m.signHTML(i), m.signHTML(i, '<b>x</b>'), m.signHTML(i, null)]);
         for (const chartStyle of ['south', 'north', 'east', 'west', undefined])
           check({ ...s, chartStyle }, `the choice of a style ${chartStyle}`, (m) => m.stylePick());
+        for (const level of [1, 2, 3]) check({ ...s, level }, `the choice of a level ${level}`, (m) => m.levelPick());
         for (const level of [1, 2, 3])
           for (const natalSec of ['all', 'nHero', 'nGochara', 'nVarga', 'nope', undefined])
             check({ ...s, level, natalSec }, `natalSection ${level} ${natalSec}`, (m) => m.natalSection());

@@ -49,9 +49,10 @@ check(
   'the nine planets stand in the first table, to the second of arc',
 );
 const first = page.locator('#firstView .fv-ask');
-const seen = await first.evaluate((button) => {
-  const at = button.getBoundingClientRect();
-  return button.contains(document.elementFromPoint(at.x + at.width / 2, at.y + at.height / 2));
+// the link runs over two lines, and the middle of the box around both is the gap between them
+const seen = await first.evaluate((link) => {
+  const [line] = [...link.getClientRects()].sort((a, b) => b.width - a.width);
+  return link.contains(document.elementFromPoint(line.x + line.width / 2, line.y + line.height / 2));
 });
 check(seen, 'nothing stands over the way to the AI');
 await first.click();
@@ -91,7 +92,17 @@ await page.evaluate(() => document.querySelector('[data-ksec="kData"]').click())
 await page.locator('#kData .rd-sec').last().waitFor({ timeout: 30000 });
 check((await page.locator('#kData .rd-sec').count()) > 15, 'a chart has its raw data in tables');
 await page.evaluate(() => document.querySelector('#modeSeg [data-mode="transits"]').click());
+const level = page.locator('#levelNote select');
+await level.selectOption({ label: 'Beginner' });
+const simple = await page.evaluate(() => document.body.classList.contains('lvl-1'));
+await level.selectOption({ label: 'Advanced' });
+check(
+  simple && !(await page.locator('#settingsDlg').isVisible()),
+  'the level is chosen where it stands, without a way through Settings',
+);
+await page.evaluate(() => window.scrollTo({ top: 1500, behavior: 'instant' }));
 await page.evaluate(() => document.querySelector('[data-tab="panchang"]').click());
+check((await page.evaluate(() => window.scrollY)) === 0, 'a page begins at its top');
 await page.locator('.moon-disc').waitFor({ timeout: 30000 });
 await page.waitForTimeout(3000);
 const lit = await page.evaluate(() => {

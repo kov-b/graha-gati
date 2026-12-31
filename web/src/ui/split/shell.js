@@ -139,7 +139,8 @@ export function init() {
     // ---------- the phone tab bar ----------
     const nav = document.createElement('nav'); nav.className = 'bnav'; nav.id = 'bnav'; nav.setAttribute('aria-label', 'Pages'); nav.hidden = true;
     document.body.appendChild(nav);
-    const K_NAV = [['kOverview', '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'], ['kChart', ICON.chart], ['kDasha', ICON.periods], ['kData', '<path d="M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14"/>']];
+    // a beginner has no page of raw data, and the bar showed its inner name, "kData"
+    const K_NAV = () => [['kOverview', '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'], ['kChart', ICON.chart], ['kDasha', ICON.periods], S.level === 1 ? ['kYear', '<path d="M4 6h16v14H4zM4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'] : ['kData', '<path d="M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14"/>']];
     const tabList = () => [...document.querySelectorAll('#tabBar [data-tab]')].filter((b) => getComputedStyle(b).display !== 'none').map((b) => b.dataset.tab);
     let navKey = '';
     function renderNav() {
@@ -151,10 +152,10 @@ export function init() {
       if (key !== navKey) {
         navKey = key;
         let items;
-        if (km) items = [...K_NAV.map(([id, ic]) => [id, svg(ic, 'gl'), (K_SECTIONS().find((x) => x[0] === id) || [0, id])[1]]), ['more', svg(ICON.more, 'gl'), tr('More')]];
+        if (km) items = [...K_NAV().map(([id, ic]) => [id, svg(ic, 'gl'), (K_SECTIONS().find((x) => x[0] === id) || [0, id])[1]]), ['more', svg(ICON.more, 'gl'), tr('More')]];
         else items = [...document.querySelectorAll('#tabBar [data-tab]')].filter((b) => S.level > 1 || !['panchang', 'find'].includes(b.dataset.tab) || b.dataset.tab === cur).map((b) => [b.dataset.tab, (b.querySelector('svg') || { outerHTML: '' }).outerHTML, (b.querySelector('span') || b).textContent, b.dataset.lvl]);
         if (!km && S.level === 1) items.push(['more', svg(ICON.more, 'gl'), tr('More')]);
-        nav.innerHTML = `<i class="bn-thumb" aria-hidden="true"></i>` + items.map(([id, ic, label, lvl]) => `<button type="button" data-bn="${id}"${lvl ? ` data-lvl="${lvl}"` : ''} aria-current="${id === cur || (id === 'more' && km && cur !== 'kAsk' && !K_NAV.some((x) => x[0] === cur)) ? 'page' : 'false'}">${ic}<span>${esc(label)}</span></button>`).join('');
+        nav.innerHTML = `<i class="bn-thumb" aria-hidden="true"></i>` + items.map(([id, ic, label, lvl]) => `<button type="button" data-bn="${id}"${lvl ? ` data-lvl="${lvl}"` : ''} aria-current="${id === cur || (id === 'more' && km && cur !== 'kAsk' && !K_NAV().some((x) => x[0] === cur)) ? 'page' : 'false'}">${ic}<span>${esc(label)}</span></button>`).join('');
       }
       nav.hidden = false;
       requestAnimationFrame(() => { document.documentElement.style.setProperty('--bnav-h', `${nav.offsetHeight}px`); thumb(nav, nav.querySelector('[aria-current=page]'), '.bn-thumb'); });
