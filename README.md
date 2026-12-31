@@ -1,8 +1,10 @@
 # Graha Gati
 
-**An agent on the Claude API that explains a Vedic birth chart. An engine computes the sky, and code compares what Claude says with it before you read the answer.**
+<picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 178 of 216 replies right in three exams. 23,864 mistakes planted as a test. 1,307 answers kept as evidence. US$1.43 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
 
 [**Open the site**](https://graha-gati.onrender.com) · [Try it from Claude Code](#check-it-in-three-steps) · [Architecture](#how-it-works) · [Evaluation, also the bad results](#results-and-what-they-dont-say) · [Decisions and their price](docs/decisions.md)
+
+An agent on the Claude API that explains a Vedic birth chart. An engine computes the sky, and code compares what Claude says with it before you read the answer.
 
 ## The problem
 
@@ -49,6 +51,20 @@ flowchart LR
 
 More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it-is-checked.md) · [lessons to copy](docs/lessons.md) · [two earlier versions](docs/first-version.md)
 
+## The hard parts
+
+| The question | What we did | What it showed |
+|---|---|---|
+| **Can code read what Claude claims?** | It takes signs, houses, dates and motion [out of free text](api/src/astroforge_api/ai/claims.py), and we planted 23,864 mistakes to test it | It finds 60.5%. So the page says what was checked and never "all correct" |
+| **What if the question is wrong?** | "My Sun is in Leo, isn't it?" [is decided by the engine](api/src/astroforge_api/ai/premise.py) before Claude writes a word | Claude explains the no instead of agreeing |
+| **Is the engine right?** | Built twice, [in Python and in TypeScript](docs/how-it-is-checked.md), on NASA/JPL's positions, and held against each other and the official calendar | 2,327 numbers the same but for one dignity, and 45 festivals |
+| **Can our own score be believed?** | We read every answer again | 63 of 72 [was really 40](docs/exams.md). So we built [an agent that audits such tests](exam-auditor/README.md) |
+| **Who is asking?** | Somebody in danger [gets helplines and no horoscope](docs/security-and-privacy.md#people-in-danger), and a birth never leaves the browser | 39 of 40 rehearsed messages were caught |
+
+**And what we threw away:** a team of five Claude agents. In a blind comparison one agent was preferred 10 times, the team once, for two thirds of the cost. [The lessons, to copy](docs/lessons.md)
+
+**The work behind it,** counted by a script: 6,558 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+
 ## Results, and what they don't say
 
 | | | What it doesn't say |
@@ -59,10 +75,6 @@ More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 
 And what a position *means* nobody can check. That part is tradition.
-
-**Built, measured, thrown away:** a team of five Claude agents, which a blind comparison preferred once in 19 times, and our own published 63 of 72, of which 40 were right. [What else, and what replaced it](docs/lessons.md#built-measured-thrown-away)
-
-**The work behind it** is counted by a script: 6,558 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Check it in three steps
 

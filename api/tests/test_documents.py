@@ -117,3 +117,21 @@ def test_how_the_team_of_five_was_beaten_is_told_as_the_files_have_it():
     decisions = (ROOT / "docs" / "decisions.md").read_text()
     assert f"the one {one} times and the team {team} times, with {tie} ties, [in {len(rows)} charts]" in decisions
     assert f"In {only_the_team} of the {team} only the team had" in decisions
+
+
+@pytest.mark.parametrize("picture", ["hero", "hero-phone"])
+def test_the_picture_at_the_top_has_the_numbers_of_the_results(picture):
+    """A picture can't carry a link to its file, so its four numbers are held here."""
+    big = re.findall(r'font-size="3[78]"[^>]*>([^<]+)</text>', (ROOT / f"docs/pictures/{picture}.svg").read_text())
+    exams = [last_reading(p) for p in sorted((DATA / "ask_agent" / "read").iterdir())[-3:]]
+    counted = json.loads(sorted((DATA / "work").iterdir())[-1].read_text())["counted"]
+    cost = load("ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json")["usd_per_answer"]
+    right, asked = (sum(e[k] for e in exams) for k in ("reply_to_the_question_right", "answers"))
+    assert big == [
+        f"{right} of {asked}",
+        f"{counted['mistakes planted']:,}",
+        f"{counted['answers kept from them']:,}",
+        f"US${1000 * cost:.2f}",
+    ]
+    alt = re.search(r'src="docs/pictures/hero.svg"[^>]*alt="([^"]+)"', (ROOT / "README.md").read_text())
+    assert all(number in alt[1] for number in big)
