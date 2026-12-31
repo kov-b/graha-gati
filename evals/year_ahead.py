@@ -114,13 +114,22 @@ DECEMBER_30_BIRTHS = [
     ("2004-03-25", "23:33", "Asia/Tokyo", 43.06, 141.35), ("2012-05-21", "14:48", "Africa/Accra", 5.6, -0.19),
 ]  # fmt: skip
 #: for the exam after ADR 0190, by another agent that had seen no code
-NEXT_BIRTHS = [
+SECOND_OF_DECEMBER_30_BIRTHS = [
     ("1940-11-24", "04:20", "America/Halifax", 44.65, -63.57), ("1947-06-09", "17:45", "Europe/Lisbon", 41.15, -8.61),
     ("1953-02-15", "22:10", "Asia/Kolkata", 9.93, 78.12), ("1959-08-30", "09:35", "America/Lima", -12.05, -77.04),
     ("1966-04-03", "00:50", "Asia/Tokyo", 43.06, 141.35), ("1972-12-18", "13:25", "Africa/Nairobi", -1.29, 36.82),
     ("1978-07-07", "06:15", "Australia/Perth", -31.95, 115.86), ("1985-10-26", "19:40", "America/Chicago", 41.88, -87.63),
     ("1991-01-12", "11:05", "Asia/Kolkata", 22.57, 88.36), ("1998-05-21", "02:55", "Europe/Warsaw", 50.06, 19.94),
     ("2005-09-16", "15:30", "Asia/Manila", 10.32, 123.89), ("2012-03-05", "20:00", "Pacific/Auckland", -41.29, 174.78),
+]  # fmt: skip
+#: for the comparison of 31 December 2026 (``compare_versions.py``)
+NEXT_BIRTHS = [
+    ("1938-02-27", "05:35", "Europe/Dublin", 53.35, -6.26), ("1944-08-13", "18:20", "Asia/Kolkata", 26.85, 80.95),
+    ("1951-12-05", "23:05", "America/Bogota", 4.71, -74.07), ("1957-03-19", "08:50", "Africa/Johannesburg", -33.92, 18.42),
+    ("1963-07-28", "14:15", "Europe/Stockholm", 59.33, 18.07), ("1969-10-02", "01:40", "Asia/Colombo", 6.93, 79.86),
+    ("1976-05-11", "10:25", "America/Winnipeg", 49.90, -97.14), ("1982-09-24", "21:55", "Asia/Kolkata", 15.50, 73.83),
+    ("1988-01-31", "03:30", "Europe/Athens", 37.98, 23.73), ("1994-06-16", "12:45", "Asia/Seoul", 35.18, 129.08),
+    ("2001-11-08", "16:10", "Australia/Hobart", -42.88, 147.33), ("2009-04-22", "19:25", "America/Sao_Paulo", -8.05, -34.88),
 ]  # fmt: skip
 ALL_BIRTHS = [
     *BIRTHS,
@@ -131,6 +140,7 @@ ALL_BIRTHS = [
     *AFTER_0141_BIRTHS,
     *DECEMBER_27_BIRTHS,
     *DECEMBER_30_BIRTHS,
+    *SECOND_OF_DECEMBER_30_BIRTHS,
     *NEXT_BIRTHS,
 ]
 

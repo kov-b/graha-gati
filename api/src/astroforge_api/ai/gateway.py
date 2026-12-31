@@ -153,7 +153,8 @@ class Gateway:
                     held = getattr(route.provider, "complete_json", None) if schema is not None else None
                     c = (agent(system, messages, max_tokens, tools,
                                **({} if schema is None else {"schema": schema.model_json_schema()})) if agent
-                         else held(system, messages, max_tokens, schema.model_json_schema()) if held and schema
+                         else held(system, messages, max_tokens, schema.model_json_schema(),
+                                   **({"think": True} if getattr(schema, "THINKS", False) else {})) if held and schema
                          else route.provider.complete(system, messages, max_tokens))  # fmt: skip
                 except ProviderError as exc:
                     lost += exc.tokens

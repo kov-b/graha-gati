@@ -100,7 +100,7 @@ def main() -> int:
             r = gateway.complete(
                 system=proof.RULES,
                 messages=[Message("user", given)],
-                max_tokens=proof.MAX_TOKENS + 4000,
+                max_tokens=proof.MAX_TOKENS,
                 schema=proof.Proof,
             )
         except GatewayError as exc:

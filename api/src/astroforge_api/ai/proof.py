@@ -12,11 +12,12 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from typing import Final, Literal
+from typing import ClassVar, Final, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
-MAX_TOKENS: Final = 1500
+#: for the thinking as well
+MAX_TOKENS: Final = 5500
 
 BASIC: Final = """\
 - Houses are whole signs, counted from the ascendant. "From the Moon" counts from the Moon's sign.
@@ -36,7 +37,8 @@ Report only what is false, and only if you can prove it:
 - "source": a sentence with a [c:...] says something that the passage with this id doesn't say, or says of another case.
 - "contradiction": two sentences of the answer can't both be so.
 - "rule": it goes against one of the rules above.
-- "cause": it tells as a fact that the chart is the reason for something in this person's life. "Is read as", "the tradition links", "may" are fine.
+- "cause": the person has told of something (a quarrel, a habit, a feeling), and the answer says that the chart is the reason for exactly that, as a fact. "Is read as", \
+"the tradition links", "may", "can" are fine, and so is what a placement is said to mean in general.
 - "promise": it says for sure that something will happen to this person.
 
 For each: `quote` is copied from the answer, word for word, the shortest piece that is false. `proof` is copied word for word from the line of the chart, the \
@@ -62,6 +64,8 @@ class Objection(BaseModel):
 class Proof(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
+    THINKS: ClassVar[bool] = True  # the gateway asks for it, whatever the writer's setting is
+
     objections: list[Objection]
 
 
@@ -73,7 +77,7 @@ def asked(question: str, chart: str, passages: str, answer: str) -> str:
 
 #: "statement is fine, leave it out": it had begun to object, and then looked
 _TAKES_IT_BACK: Final = re.compile(
-    r"\b(?:is|are|was) (?:correct|fine|right|true|accurate|an interpretive)\b", re.IGNORECASE
+    r"\bcorrect\b|\b(?:is|are|was) (?:fine|right|true|accurate|an interpretive)\b", re.IGNORECASE
 )
 
 
@@ -112,6 +116,8 @@ def proven(form: str, answer: str, chart: str, passages: str) -> list[Objection]
             continue
         if _TAKES_IT_BACK.search(o.right):
             continue
+        if o.kind in ("chart", "rule") and _plain(o.right) in ("leave it out", ""):
+            continue  # the chart has a value for what it is against. Who can't name it hasn't found a mistake
         if o.kind == "contradiction" and (proof in quote or quote in proof):
             continue
         if not any(_plain(k.quote) == quote for k in kept):
