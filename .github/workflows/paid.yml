@@ -8,7 +8,7 @@ on:
       module:
         description: "Which script. Each has a limit of its own in dollars and says at its top what it costs"
         type: choice
-        options: [evals.proofread, evals.exam, evals.reading, evals.compare_versions, exam-auditor/benchmark/run.py]
+        options: [evals.proofread, evals.exam, evals.reading, evals.compare_versions, evals.second_look, exam-auditor/benchmark/run.py]
       args:
         description: "Its options, such as --part practice --effort medium"
         default: ""
