@@ -38,7 +38,7 @@ from astroforge_api.rag.memory import MemoryIndex
 from evals import DATA
 from evals.care import prices
 from evals.proofread import MODEL
-from evals.year_ahead import ALL_BIRTHS, summary
+from evals.year_ahead import births_of, summary
 
 HERE = DATA / "ask_agent"
 QUESTIONS = 24
@@ -103,10 +103,10 @@ def by_chance(only_before: int, only_after: int) -> float:
 
 
 def sheet(rows: list[dict[str, Any]], hits: dict[str, Any]) -> str:
-    births, parts = {b[0]: b for b in ALL_BIRTHS}, []
+    parts = []
     for r in rows:
         chart = public.chart_message(
-            positions.parse(summary(births[r["birth"]], dt.datetime.fromisoformat(r["at"])))
+            positions.parse(summary(births_of(r["at"])[r["birth"]], dt.datetime.fromisoformat(r["at"])))
         ).content
         cited = [hits[i] for i in dict.fromkeys(re.findall(r"\[c:([0-9a-f]+)\]", r["answer"])) if i in hits]
         parts.append(

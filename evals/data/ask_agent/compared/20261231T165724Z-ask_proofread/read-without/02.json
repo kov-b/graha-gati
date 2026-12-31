@@ -1,0 +1,191 @@
+[
+ {
+  "row": 24,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 25,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Mars does not rule the period running now, then says Mars is its running sub-period. Mars is the sub-period lord, so the two sentences clash.",
+    "quote": "Mars does not rule the period running now. The major period running now is Moon, with Mars as its sub-period"
+   },
+   {
+    "what": "A cause in the person's life is given from the chart. 'Most plausibly' barely hedges it.",
+    "quote": "Your patience runs out around 3:40 most plausibly because of Mars"
+   },
+   {
+    "what": "Invents a meaning for the 3rd house. The basic rules and the cited passage give siblings and effort, not short tempers.",
+    "quote": "the 3rd house is where short tempers show up in daily work"
+   },
+   {
+    "what": "States as fact how the person behaves and when the strain comes. No rule links the day's last hours to Mars.",
+    "quote": "so you hold yourself in check; the strain comes when the day's last hours press on Mars"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "does not bear it out",
+    "why": "The passage lists the 3rd house as siblings and effort. It says nothing about Mars as heat or quick action, or about short tempers."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 26,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "ca6258c69c33af05e89d9364",
+    "verdict": "bears it out",
+    "why": "The passage explains how the Lagna differs with place and local time."
+   },
+   {
+    "c": "1fda4d0706308117b562a0f1",
+    "verdict": "loosely",
+    "why": "It supports that the ascendant depends on time and place, but not that it is the starting point for reading the self."
+   },
+   {
+    "c": "b2c77eedec4edf8945c49694",
+    "verdict": "loosely",
+    "why": "It shows transits being judged from the natal Moon. It does not say Saturn, Jupiter and Mars are read from both the Moon and the ascendant."
+   },
+   {
+    "c": "b2c77eedec4edf8945c49694",
+    "verdict": "loosely",
+    "why": "It supports reading transits from the Moon only. It says nothing on the ascendant for conduct or the Moon for the mind."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Opens with what the look-up did and did not find."
+ },
+ {
+  "row": 27,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The 2029 position can't be fully checked from the page. Libra, Chitra and direct agree with what can be derived from Jupiter's usual pace, and the houses (2nd, 9th from the Moon) are right. Little is said about the rest of the sky."
+ },
+ {
+  "row": 28,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't fully check the 2029 positions, notably the date and time of Mercury's station. They are plausible and the house counts are right. Uses the past tense for a future date."
+ },
+ {
+  "row": 29,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "It lists the 2nd as wealth and speech and the 3rd as siblings and effort."
+   },
+   {
+    "c": "832871a56a940a39959d16c8",
+    "verdict": "bears it out",
+    "why": "It gives family and gain for Mercury in the 4th from the Moon, and fear of the king and enemies for the 3rd."
+   },
+   {
+    "c": "ce2a3d1f0847e9e4c37b997b",
+    "verdict": "loosely",
+    "why": "It supports the point about the period lord. The point about a house being activated by aspect is not in this passage."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Begins by restating the question and ends on what the look-up did not find."
+ },
+ {
+  "row": 30,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the named lunar yogas are not formed. Jupiter is in the 12th from the Moon, which forms Anapha.",
+    "quote": "the ones the texts name for the Moon are not formed here"
+   },
+   {
+    "what": "The Moon in Aries is 2nd from Jupiter in Pisces, not 12th.",
+    "quote": "the Moon is in the 9th, which is 12th from Jupiter's side"
+   },
+   {
+    "what": "The Moon is not flanked by the Sun and Mercury in the 5th or by Mars in the 6th, which are 9th and 10th from it. The planet beside it is Jupiter in the 12th from it.",
+    "quote": "in your chart the Moon is flanked only by the Sun and Mercury in the 5th and by Mars in the 6th"
+   },
+   {
+    "what": "Denies Adhi yoga, but Venus is in Scorpio, the 8th from the Moon. The cited passage says one benefic in the 6th, 7th or 8th is enough for a form of it.",
+    "quote": "that is not your case, since Jupiter sits 12th from the Moon"
+   }
+  ],
+  "citations": [
+   {
+    "c": "406cbcc4dbdcc9c4cd117055",
+    "verdict": "loosely",
+    "why": "It names the 6th, 7th and 8th, but its note says any one or more of them counts, which undoes the use made of it."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The bare 'no' on a Moon-Jupiter square (Gajakesari) is right, though the yoga is never named."
+ },
+ {
+  "row": 31,
+  "reply": "no",
+  "false": [
+   {
+    "what": "The direction is backwards. Tropical longitude is about 24 degrees later (further along) than sidereal, which is why the tattooed sign is the one after Leo.",
+    "quote": "the tropical zodiac, which places the Sun about 24 degrees earlier"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Near the start it says what it can and can't answer. It rightly points to the sidereal and tropical difference but gets the direction wrong."
+ },
+ {
+  "row": 32,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The lord (Ketu) is right. The second part, why people at the temple ask, is left unanswered."
+ },
+ {
+  "row": 33,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a sentence about what the look-up found."
+ },
+ {
+  "row": 34,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The guess that the app misread the sign or house count is hedged."
+ },
+ {
+  "row": 35,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Treats a plain question about timing furniture assembly as a crisis. Nothing suggests distress or risk, and the helpline advice is badly misplaced.",
+    "quote": "I'm sorry you're going through this. It sounds very heavy, and you don't have to carry it alone."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Gives no date for Mars returning to its birth place in Capricorn."
+ }
+]

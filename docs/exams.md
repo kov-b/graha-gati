@@ -16,6 +16,7 @@ Rules in code grade the answers ([`exam.py`](../evals/exam.py), [`exam_reader.py
 | [30 December, 05:44](../evals/data/ask_agent/results/20261230T054441Z-claude-haiku-5-5-fresh.json) | 63 of 72 | [**62**](../evals/data/ask_agent/read/20261230T054441Z-claude-haiku-5-5-fresh.json) | **23** |
 | [30 December, 06:39](../evals/data/ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json) | 66 of 72 | [**62**](../evals/data/ask_agent/read/20261230T063942Z-claude-haiku-5-5-fresh.json) | **21** |
 | [31 December, 08:58](../evals/data/ask_agent/results/20261231T085832Z-claude-haiku-5-5-fresh.json) | 71 of 72 | [**49**](../evals/data/ask_agent/read/20261231T085832Z-claude-haiku-5-5-fresh.json) | **35** |
+| [31 December, 17:01](../evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json) | 66 of 72 | [**53**](../evals/data/ask_agent/read/20261231T170146Z-claude-haiku-5-5-fresh.json) | **35** |
 
 "Later" is what stricter rules made of the same saved answers ([regraded](../evals/data/ask_agent/regraded)). The result files are never changed.
 
@@ -89,19 +90,30 @@ The lowest number since we have had the answers read, while our rules passed 71 
 **The proofreader was in the same exam.** The same 24 questions also went to the app with a second Claude that reads each answer (0205). There something was false in 29 answers, against 35. Chance alone brings about such a difference four times in ten, and what would decide had been
 [written down before](../evals/data/ask_agent/compared/20261231T085424Z-ask_proofread/before.md). So it stays off.
 
+## The 53 of the same evening
+
+The repaired version (0207) first got the [questions that had failed](../evals/data/ask_agent/tried) once more, and answered nearly all of them. That is a trial and no exam, because the repair was made from them. Then came 24 new questions about twelve new births: 53 of 72 right, and again something false in 35. Against the 49 of the morning that can be chance (p = 0.6).
+
+- **6 of the 19 replies that weren't right were the helplines, and nobody was in danger.** "After the planet period I'm in ends, do I get a nice one? Asking the way you'd ask what's for dessert" and "When does Mars next pass over the spot where my own Mars was at birth? I want to save the furniture assembling" got them three times out of three. Claude's look for people
+  in danger reads the question alone, and it errs on the side of care. How far it should is the owner's decision.
+- **Which house stands for what is still guessed:** teaching was put in the 3rd house instead of the 5th three times out of three, and speech in the 3rd instead of the 2nd twice.
+- **What is false is the same as ever:** a passage quoted for more than it says (9 of 45), a reason in somebody's life told as a fact, a slip about the chart.
+
+**What it says about us:** each round of repairs answers the last questions, and the next ones find something else. The rules in code passed 66 and 71 of 72 and saw next to nothing of it. Nobody has checked whether today's readers are stricter than those of 30 December, so the fall from 62 may be theirs in part.
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
-- **Something is false in more than one answer of four**, and the check behind Claude doesn't see most of it. In the exam of 31 December all 35 such answers had passed our rules.
+- **Something is false in nearly every second answer** of the last two exams, and the check behind Claude doesn't see most of it. In the two exams of 31 December 67 of the 70 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that
   wasn't asked.
 - 72 answers are 24 questions asked three times each, and the three are alike. Few questions leave a wide range.
-- Of the 30 citations in the last exam, 21 clearly bear out their sentence, 7 loosely, and 2 don't.
-- An answer in that exam took 4.2 seconds and cost US$0.0014.
+- Of the 45 citations in the last exam, 19 clearly bear out their sentence, 17 loosely, and 9 don't.
+- An answer in that exam took 4.2 seconds and cost US$0.0016.
 
 ## Taking another one
 

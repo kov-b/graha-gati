@@ -289,10 +289,10 @@ def regrade(path: Path, as_now: bool = False) -> dict[str, Any]:
     from types import SimpleNamespace
 
     from astroforge_api.ai import positions
-    from evals.year_ahead import ALL_BIRTHS, summary
+    from evals.year_ahead import births_of, summary
 
     run = json.loads(path.read_text())
-    births, at = {b[0]: b for b in ALL_BIRTHS}, dt.datetime.fromisoformat(run["at"])
+    births, at = births_of(run["at"]), dt.datetime.fromisoformat(run["at"])
     by, rows = asked_before(run["rows"], path.name), []
     for r in run["rows"]:
         if (s := by.get(r["id"])) is None:
@@ -372,7 +372,7 @@ def run(
     from astroforge_api.rag.memory import MemoryIndex
     from evals.care import cost_usd, prices
     from evals.gate import claude
-    from evals.year_ahead import ALL_BIRTHS, NEXT_BIRTHS, summary
+    from evals.year_ahead import NEXT_BIRTHS, births_of, summary
 
     settings = Settings(ask_tools=True, rag_model_dir=str(MODELS))
     month = caps.MonthlyTokens(10**12)
@@ -392,7 +392,8 @@ def run(
     versions = recorded(ask)
     now, rows = dt.datetime.now(dt.UTC), []
     if again:
-        earlier, births = json.loads(again.read_text())["rows"], {b[0]: b for b in ALL_BIRTHS}
+        before = json.loads(again.read_text())
+        earlier, births = before["rows"], births_of(before["at"])
         by = asked_before(earlier, again.name)
         questions = [(by[r["id"]], births.get(r.get("birth", ""))) for r in earlier]
     else:

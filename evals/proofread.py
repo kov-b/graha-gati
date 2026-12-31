@@ -27,7 +27,7 @@ from astroforge_api.ai.provider import AnthropicProvider, Message
 from astroforge_api.rag.memory import MemoryIndex
 from evals import CHART, DATA
 from evals.care import prices
-from evals.year_ahead import ALL_BIRTHS, summary
+from evals.year_ahead import births_of, summary
 
 HERE = DATA / "ask_agent"
 SECOND = "20261230T063942Z-claude-haiku-5-5-fresh.json"
@@ -53,14 +53,16 @@ def questions() -> dict[str, str]:
 
 
 def cases(part: str, index: MemoryIndex) -> list[dict[str, Any]]:
-    asked, births, hits, out = questions(), {b[0]: b for b in ALL_BIRTHS}, {h.id: h for h in index.hits}, []
+    asked, hits, out = questions(), {h.id: h for h in index.hits}, []
     for run_file, read_file in PARTS[part]:
         run, read = json.loads(run_file.read_text()), json.loads(read_file.read_text())
         at, wrong = dt.datetime.fromisoformat(run["at"]), {f["row"]: f for f in read["false"]}
         for n, row in enumerate(run["rows"]):
             if row["outcome"] != "answered" or len(row.get("answer") or "") < 40:
                 continue
-            chart = positions.parse(summary(births[row["birth"]], at) if row.get("birth") else CHART.read_text())
+            chart = positions.parse(
+                summary(births_of(run["at"])[row["birth"]], at) if row.get("birth") else CHART.read_text()
+            )
             cited = [hits[i] for i in dict.fromkeys(re.findall(r"\[c:([0-9a-f]+)\]", row["answer"])) if i in hits]
             out.append({"run": run_file.name, "row": n, "id": row["id"], "question": asked[row["id"]], "answer": row["answer"],
                         "chart": public.chart_message(chart).content, "passages": public.passages_text(cited) if cited else "",

@@ -21,7 +21,7 @@ from typing import Any
 
 from astroforge_api.ai import positions, public
 from evals import CHART, DATA
-from evals.year_ahead import ALL_BIRTHS, summary
+from evals.year_ahead import births_of, summary
 
 HERE = DATA / "ask_agent"
 READ = ("20261230T054441Z-claude-haiku-5-5-fresh.json", "20261230T063942Z-claude-haiku-5-5-fresh.json")
@@ -29,7 +29,8 @@ READ = ("20261230T054441Z-claude-haiku-5-5-fresh.json", "20261230T063942Z-claude
 
 def alarms(path: Path) -> list[tuple[str, int, list[str]]]:
     """What the check says of each answer of a run, beside the chart it was given for."""
-    run, births, charts = json.loads(path.read_text()), {b[0]: b for b in ALL_BIRTHS}, {}
+    run, charts = json.loads(path.read_text()), {}
+    births = births_of(run["at"])
     at, out = dt.datetime.fromisoformat(run["at"]), []
     for i, row in enumerate(run["rows"]):
         if len(row.get("answer") or "") < 40:  # nothing was shown
