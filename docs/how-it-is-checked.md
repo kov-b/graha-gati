@@ -9,6 +9,7 @@ There are three kinds of check: one on every answer, one on every change of the 
 - which sign, house and star a planet is in, at birth, today or on a named day;
 - whether it is retrograde, and when it changes;
 - which planet rules a house, looks at a house or shares one, and whether a house is empty.
+- since 31 December also [six plain facts](../api/src/astroforge_api/ai/basics.py) that aren't positions, such as what a house stands for or whose sign the Moon is in.
 
 Something wrong goes back to Claude once, with the engine's value. A sentence that is still wrong is taken out, and the page says so. If that was the reply itself, the
 engine answers where it can, and otherwise no answer is shown. A sentence about "what the classical texts say" needs a passage that was really found
@@ -26,6 +27,9 @@ Code may make an answer less sure, never surer. A doubt that Claude wrote stays.
 |---|---|---|
 | Mistakes planted in Claude's own texts that it finds | 60.5% of 23,864: signs 70.8%, houses 57.3%, stars 68.8%, motion 42.4%, dates 69.2% | [planted by kind](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json) |
 | Alarms on new texts that were real mistakes | 11 of 59 | [judged one by one](../evals/data/ask_agent/claims/judged-alarms-last-exam.json) |
+| Answers that readers called false in the last two exams, and that it notices | [3 of 44](../evals/data/ask_agent/noticed/20261231T050424Z-answers.json) until 31 December, [13 of 44](../evals/data/ask_agent/noticed/20261231T050537Z-answers.json) now | [`noticed.py`](../evals/noticed.py) |
+
+The last row flatters it: the new rules were written from these same answers. What they do on new ones, only a new exam can say. Many of the other 31 misread a source or tell an opinion as a fact, and no rule finds that.
 
 So it misses four mistakes of ten, and most of its alarms are its own misreading. That is why an alarm costs one sentence and not the answer, and why the page says how many
 positions were checked. A position counts only when the check would also have noticed another sign, another house and another planet in its place

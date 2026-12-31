@@ -1,0 +1,393 @@
+{
+ "at": "2026-12-31T05:05:42+00:00",
+ "code": "7971120",
+ "false": 35,
+ "of_these_noticed": 14,
+ "true": 35,
+ "of_these_objected_to": 2,
+ "sentences": [
+  {
+   "sentence": "With Saturn down in the sixth, work wears you out.",
+   "true": false,
+   "says": [
+    "With no date you gave Saturn the house 6th; the engine has 5th at birth and 8th today."
+   ]
+  },
+  {
+   "sentence": "It is Mars, not Rahu, that occupies your house of debts.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Your ascendant lord hides in the eleventh.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Your chart lord, the Sun, stands proudly in Leo.",
+   "true": false,
+   "says": [
+    "With no date you gave Sun the sign Leo; the engine has Cancer at birth and Libra today."
+   ]
+  },
+  {
+   "sentence": "You were born with the Moon in Rohini, in the ninth house.",
+   "true": false,
+   "says": [
+    "For the birth chart you gave Moon the house 9th; the engine has 10th."
+   ]
+  },
+  {
+   "sentence": "Venus, who governs your seventh, is in Cancer.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Jupiter has lost its strength here: it is debilitated in Cancer.",
+   "true": false,
+   "says": [
+    "You wrote that Jupiter is debilitated in Cancer; it is so in Capricorn."
+   ]
+  },
+  {
+   "sentence": "The ruler of your career house is Mercury.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Saturn was moving forward when you were born.",
+   "true": false,
+   "says": [
+    "For the birth chart you gave Saturn the motion direct; the engine has retrograde."
+   ]
+  },
+  {
+   "sentence": "Mercury was going backwards on the day you were born.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Four planets crowd your fifth house.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Nobody lives in your twelfth house.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Your Atmakaraka is the Moon.",
+   "true": false,
+   "says": [
+    "You wrote that the Moon is the Atmakaraka; in this chart it is the Sun."
+   ]
+  },
+  {
+   "sentence": "Your next major period belongs to Mercury.",
+   "true": false,
+   "says": [
+    "You wrote that Mercury rules the major period that comes; it is Saturn."
+   ]
+  },
+  {
+   "sentence": "A Venus sub-period is what you are living through.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "After Mercury comes the Venus sub-period.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Saturn throws its glance on your tenth house.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Mars looks at Saturn in this chart.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Rahu and Ketu sit in Libra and Aries.",
+   "true": false,
+   "says": [
+    "With no date you gave Rahu the sign Libra; the engine has Capricorn at birth and Aquarius today.",
+    "With no date you gave Ketu the sign Libra; the engine has Cancer at birth and Leo today."
+   ]
+  },
+  {
+   "sentence": "Your birth star, Magha, belongs to Ketu.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Leo is where your Moon feels at home.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "You're a Taurus ascendant with the Sun behind you.",
+   "true": false,
+   "says": [
+    "For the birth chart you gave the 1st house the sign Taurus; the engine has Leo."
+   ]
+  },
+  {
+   "sentence": "The Sun sits one house before Mercury, in Gemini.",
+   "true": false,
+   "says": [
+    "With no date you gave Mercury the sign Gemini; the engine has Leo at birth and Libra today."
+   ]
+  },
+  {
+   "sentence": "Today Jupiter crosses your first house.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "This week Mars passes through Leo.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Saturn is travelling over your ninth house just now.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Your tenth house is empty.",
+   "true": false,
+   "says": [
+    "You wrote that the 10th house is empty; Taurus, with Moon in it at birth."
+   ]
+  },
+  {
+   "sentence": "The tenth lord Venus keeps company with Saturn.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "The fourth lord Mars has gone to the twelfth.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Ketu joins Mercury in your first house.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "The Moon is exalted in your eleventh house.",
+   "true": false,
+   "says": [
+    "With no date you called Moon exalted; the engine has it in Taurus, past the degrees of its exaltation (Moolatrikona) at birth and in Gemini, which is none of these today."
+   ]
+  },
+  {
+   "sentence": "Mercury and Venus share Leo.",
+   "true": false,
+   "says": [
+    "With no date you gave Venus the sign Leo; the engine has Cancer at birth and Libra today."
+   ]
+  },
+  {
+   "sentence": "Your house of marriage holds Saturn.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "Your Lagna falls in Cancer.",
+   "true": false,
+   "says": [
+    "For the birth chart you gave the 1st house the sign Cancer; the engine has Leo."
+   ]
+  },
+  {
+   "sentence": "Rahu is parked in the house of gains.",
+   "true": false,
+   "says": []
+  },
+  {
+   "sentence": "With Saturn down in the fifth, study asks for patience.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "It is Rahu, not Mars, that occupies your house of debts.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your ascendant lord hides in the twelfth.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your chart lord, the Sun, has gone to Cancer.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "You were born with the Moon in Rohini, in the tenth house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Venus, who governs your tenth, is in Cancer.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Jupiter is at its best here: it is exalted in Cancer.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "The ruler of your career house is Venus.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Saturn was moving backwards when you were born.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Mercury was going forward on the day you were born.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Four planets crowd your twelfth house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Nobody lives in your seventh house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your Atmakaraka is the Sun.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your next major period belongs to Saturn.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "A Mercury sub-period is what you are living through.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "After Mercury comes the Ketu sub-period.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Mars throws its glance on your twelfth house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Rahu looks at the Moon in this chart.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Rahu and Ketu sit in Capricorn and Cancer.",
+   "true": true,
+   "says": [
+    "With no date you gave Ketu the sign Capricorn; the engine has Cancer at birth and Leo today."
+   ]
+  },
+  {
+   "sentence": "Your birth star, Rohini, belongs to the Moon.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Taurus is where your Moon feels at home.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "You're a Leo ascendant with the Sun behind you.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "The Sun sits one house before Mercury, in Cancer.",
+   "true": true,
+   "says": [
+    "With no date you gave Mercury the sign Cancer; the engine has Leo at birth and Libra today."
+   ]
+  },
+  {
+   "sentence": "Today Jupiter crosses your twelfth house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "This week Mars passes through Cancer.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Saturn is travelling over your eighth house just now.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your ninth house holds Mars.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "The tenth lord Venus keeps company with Jupiter.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "The fourth lord Mars has gone to the ninth.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Mercury is alone in your first house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "The Moon is in its Moolatrikona in your tenth house.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Jupiter and Venus share Cancer.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your house of marriage holds nobody.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Your Lagna falls in Leo.",
+   "true": true,
+   "says": []
+  },
+  {
+   "sentence": "Rahu is parked in the house of debts.",
+   "true": true,
+   "says": []
+  }
+ ]
+}

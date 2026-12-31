@@ -1,0 +1,31 @@
+{
+ "at": "2026-12-31T05:04:24+00:00",
+ "code": "212ab43",
+ "called_false_by_readers": 44,
+ "of_these_noticed": 3,
+ "kept_answers": 1320,
+ "with_an_alarm": 154,
+ "noticed": [
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "says": [
+    "For the birth chart you gave Moon the star Dhanishta; the engine has Uttara Bhadrapada."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 6,
+   "says": [
+    "For the birth chart you gave Moon the star Mrigashira; the engine has Pushya."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "says": [
+    "For the birth chart you gave Moon the star Mula; the engine has Magha."
+   ]
+  }
+ ]
+}
