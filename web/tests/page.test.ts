@@ -48,6 +48,15 @@ describe('the page', () => {
     expect(ui()).toContain("if (!SHOWN_LANGUAGES.includes(S.lang)) S.lang = 'en';");
   });
 
+  it('gives Claude the same glossary as the page: Rahu and Ketu in the 10th were corrected in one of the two only', () => {
+    const page = new Map(
+      (JSON.parse(read('src/ui/words/gloss.json')) as { GLOSS: string[][] }).GLOSS.map((e) => [e[0], e[3]]),
+    );
+    const library = JSON.parse(read('../library/glossary.json')) as { entries: { key: string; text: string }[] };
+    expect(library.entries.length).toBeGreaterThan(40);
+    for (const { key, text } of library.entries) if (page.has(key)) expect(text, key).toBe(page.get(key));
+  });
+
   it('says behind the "?" beside Ask what is really sent, as the privacy page does (ADR 0181)', () => {
     const entries = (JSON.parse(read('src/ui/words/gloss.json')) as { GLOSS: string[][] }).GLOSS;
     const shown = entries.find(([key]) => key === 'ask')![3]!;
