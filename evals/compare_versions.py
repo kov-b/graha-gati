@@ -123,6 +123,33 @@ def summed(rows: list[dict[str, Any]]) -> dict[str, Any]:
             "usd_per_answer": round(sum(r["usd"] for r in rows) / len(rows), 6), "median_seconds": sorted(r["seconds"] for r in rows)[len(rows) // 2]}  # fmt: skip
 
 
+def side_by_side(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Answer by answer: the same question about the same birth, in the same place of the run."""
+    of = {(r["version"], r["n"]): bool(r["read"]["false"]) for r in rows}
+    pairs = [(of["without", n], of["with", n]) for v, n in of if v == "without" and ("with", n) in of]
+    only = (sum(a and not b for a, b in pairs), sum(b and not a for a, b in pairs))
+    return {
+        "pairs": len(pairs),
+        "false_only_without": only[0],
+        "false_only_with": only[1],
+        "p": round(by_chance(*only), 4),
+    }
+
+
+def join(out: Path) -> None:
+    """Both versions were read in runs of their own. This puts them side by side, and is free."""
+    both = [json.loads((out / f"result-{v}.json").read_text()) for v in ("without", "with")]
+    rows = [r for one in both for r in one["rows"]]
+    result = {
+        "what": "24 new questions, three times each, to two versions, each read blind in sessions of its own",
+        **{k: both[0][k] for k in ("change", "model", "reader", "questions")},
+        "versions": both[0]["versions"] | both[1]["versions"],
+        **side_by_side(rows),
+    }
+    (out / "result.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
+    print(json.dumps(result, indent=1))
+
+
 def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str) -> None:
     """The same questions to both versions at the same time. Their answers stay in ``out``."""
     questions = [{"id": f"new-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
@@ -163,7 +190,11 @@ def main() -> int:
         choices=["", "without", "with"],
         help="have only this version's answers read, at half the price",
     )
+    ap.add_argument("--join", action="store_true", help="put two versions read one by one side by side (free)")
     args = ap.parse_args()
+    if args.join:
+        join(HERE / "compared" / args.go_on)
+        return 0
     name, _, value = args.change.partition("=")
     if not re.fullmatch(r"ASTROFORGE_[A-Z_]+", name) or not value:
         ap.error("--change takes one setting of the app, as NAME=value")
@@ -236,17 +267,11 @@ def main() -> int:
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(read, range(len(parts)), parts))
     done = [r for r in rows if "read" in r]
-    of = {(r["version"], r["n"]): r for r in done}
-    pairs = [
-        (of["without", n], of["with", n]) for n in range(QUESTIONS * 3) if ("without", n) in of and ("with", n) in of
-    ]
-    bad = [(bool(a["read"]["false"]), bool(b["read"]["false"])) for a, b in pairs]
-    only = (sum(a and not b for a, b in bad), sum(b and not a for a, b in bad))
     result = {
         "at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "what": f"24 new questions, three times each, read blind: {' and '.join(versions)} the change", "change": args.change,
         "model": args.model, "reader": args.reader, "questions": QUESTIONS, "not_read": len(rows) - len(done), "usd_for_writer_and_readers": round(spent, 4),
         "versions": {v: summed([r for r in done if r["version"] == v]) for v in versions},
-        **({} if args.only else {"false_only_without": only[0], "false_only_with": only[1], "p": round(by_chance(*only), 4)}),
+        **({} if args.only else side_by_side(done)),
         "rows": sorted(done, key=lambda r: (r["n"], r["version"])),
     }  # fmt: skip
     (out / f"{'-'.join(['result', *filter(None, [args.only])])}.json").write_text(
