@@ -469,7 +469,7 @@ let kGochar = null;
       const key = `form|${st.natalEdit}|${st.natalNew}|${!!S.natal}|${S.natals.length}|${S.lang}`;
       if (V.kKey === key) return;
       V.kKey = key;
-      kView.innerHTML = (nc ? '' : `<div class="panel natal-hero"><div class="hd"><h2>Kundali: add the birth details</h2><span class="sub">computed in your browser · shared with the transit half</span></div>
+      kView.innerHTML = (nc ? '' : `<div class="panel natal-hero"><div class="hd"><h2>Your birth chart: add the birth details</h2><span class="sub">computed in your browser · shared with the transit half</span></div>
         <div class="stats">
           <div class="stat"><span class="sl">Charts</span><span class="sv">Rasi, navamsa and all sixteen divisions</span><span class="ss">South, North or East Indian style, with bhava chalit</span></div>
           <div class="stat"><span class="sl">Parashara</span><span class="sv">Houses, lords and their verdicts</span><span class="ss">functional benefics, avasthas, yogas and doshas with the exact positions</span></div>

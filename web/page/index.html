@@ -64,7 +64,7 @@
 <section class="masthead" id="masthead" aria-label="Graha Gati">
   <div class="wrap mh-in">
     <a class="mh-name" href="/?home=1"><span class="mh-lat">Graha Gati</span></a>
-    <div class="seg mode-seg big" id="modeSeg" role="group" aria-label="The three pages"><button type="button" data-mode="transits" aria-pressed="true"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span class="ms-t"><b data-tr="Transits">Transits</b><small data-tr="the planets moving now">the planets moving now</small></span></button><button type="button" data-mode="kundali" aria-pressed="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span class="ms-t"><b data-tr="Kundali">Kundali</b><small data-tr="your birth chart, read">your birth chart, read</small></span></button><button type="button" data-mode="ask" aria-pressed="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-ai"/></svg><span class="ms-t"><b>Astro AI</b><small>ask about a chart</small></span></button></div>
+    <div class="seg mode-seg big" id="modeSeg" role="group" aria-label="The three pages"><button type="button" data-mode="transits" aria-pressed="true"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span class="ms-t"><b data-tr="Transits">The sky</b><small data-tr="the planets moving now">where the planets are now</small></span></button><button type="button" data-mode="kundali" aria-pressed="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span class="ms-t"><b data-tr="Kundali">Birth chart</b><small data-tr="your birth chart, read">yours, explained (kundali)</small></span></button><button type="button" data-mode="ask" aria-pressed="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-ai"/></svg><span class="ms-t"><b>Astro AI</b><small>ask about a chart</small></span></button></div>
   </div>
 </section>
 <header class="top" id="top">
@@ -91,17 +91,17 @@
     </div>
     <nav class="top-tabs" aria-label="Sections">
       <div class="seg" role="tablist" aria-label="View" id="tabBar">
-        <button type="button" role="tab" data-tab="sky" aria-selected="true"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span data-tr="Sky">Sky</span></button>
+        <button type="button" role="tab" data-tab="sky" aria-selected="true"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span data-tr="Sky">Today</span></button>
         <button type="button" role="tab" data-tab="panchang" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-almanac"/></svg><span data-t="tabPanchang">Almanac</span></button>
         <button type="button" role="tab" data-tab="month" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-month"/></svg><span data-tr="Month">Month</span></button>
         <button type="button" role="tab" data-tab="events" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-events"/></svg><span data-tr="Events">Events</span></button>
         <button type="button" role="tab" data-tab="find" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-find"/></svg><span data-tr="Find">Find</span></button>
-        <button type="button" role="tab" data-tab="natal" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span data-t="tabNatal">My transits</span></button>
+        <button type="button" role="tab" data-tab="natal" aria-selected="false"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span data-t="tabNatal">My day</span></button>
       </div>
       <div class="seg" role="group" aria-label="Pages of the birth chart" id="kTabs" hidden></div>
     </nav>
     <div class="when">
-      <div class="seg sm mode-mini" id="modeMini" role="group" aria-label="The three pages"><button type="button" data-mode="transits" aria-pressed="true" aria-label="Transits"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span data-tr="Transits">Transits</span></button><button type="button" data-mode="kundali" aria-pressed="false" aria-label="Kundali"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span data-tr="Kundali">Kundali</span></button><button type="button" data-mode="ask" aria-pressed="false" aria-label="Astro AI"><svg class="gl tabico" aria-hidden="true"><use href="#i-ai"/></svg><span>Astro AI</span></button></div>
+      <div class="seg sm mode-mini" id="modeMini" role="group" aria-label="The three pages"><button type="button" data-mode="transits" aria-pressed="true" aria-label="The sky"><svg class="gl tabico" aria-hidden="true"><use href="#i-sky"/></svg><span data-tr="Transits">The sky</span></button><button type="button" data-mode="kundali" aria-pressed="false" aria-label="Birth chart"><svg class="gl tabico" aria-hidden="true"><use href="#i-natal"/></svg><span data-tr="Kundali">Birth chart</span></button><button type="button" data-mode="ask" aria-pressed="false" aria-label="Astro AI"><svg class="gl tabico" aria-hidden="true"><use href="#i-ai"/></svg><span>Astro AI</span></button></div>
       <span class="k-head" id="kHead" hidden></span>
       <span class="when-date" id="whenDate">&nbsp;</span>
       <span class="when-time num" id="whenTime"></span>
@@ -276,9 +276,9 @@
   </section>
 
   <section class="view" id="view-panchang" role="tabpanel" hidden>
-    <nav class="subnav" aria-label="Almanac sections"><button type="button" data-jump="specialPanel" data-tr="Special today">Special today</button><button type="button" data-jump="moonPanel">Moon</button><button type="button" data-jump="calPanel" data-tr="Calendars">Calendars</button><button type="button" data-jump="sunPanel" data-t="sunMuhurta">Sun &amp; timings</button><button type="button" data-jump="pancPanel" data-t="panchanga">Five limbs</button><button type="button" data-jump="chogPanel" data-tr="Choghadiya">Choghadiya</button><button type="button" data-lvl="2" data-jump="gowriPanel" data-tr="Gowri panchangam">Gowri panchangam</button><button type="button" data-lvl="2" data-jump="pakshiPanel" data-tr="Pancha Pakshi">Pancha Pakshi</button><button type="button" data-jump="rashiPanel" data-tr="Today by Moon sign">By Moon sign</button><button type="button" data-jump="lagnaPanel" data-lvl="2" data-t="lagna">Ascendant</button><button type="button" data-jump="horaPanel" data-lvl="2" data-t="hora">Planetary hours</button></nav>
+    <nav class="subnav" aria-label="Almanac sections"><button type="button" data-jump="specialPanel" data-tr="Special today">Special days</button><button type="button" data-jump="moonPanel">Moon</button><button type="button" data-jump="calPanel" data-tr="Calendars">Calendars</button><button type="button" data-jump="sunPanel" data-t="sunMuhurta">Sun &amp; timings</button><button type="button" data-jump="pancPanel" data-t="panchanga">Five limbs</button><button type="button" data-jump="chogPanel" data-tr="Choghadiya">Good and bad hours (choghadiya)</button><button type="button" data-lvl="2" data-jump="gowriPanel" data-tr="Gowri panchangam">Tamil hours (Gowri panchangam)</button><button type="button" data-lvl="2" data-jump="pakshiPanel" data-tr="Pancha Pakshi">Five birds (Pancha Pakshi)</button><button type="button" data-jump="rashiPanel" data-tr="Today by Moon sign">By Moon sign</button><button type="button" data-jump="lagnaPanel" data-lvl="2" data-t="lagna">Ascendant</button><button type="button" data-jump="horaPanel" data-lvl="2" data-t="hora">Planetary hours</button></nav>
     <div class="panel special" id="specialPanel">
-      <div class="panel-head"><h2><span data-tr="Special today">Special today</span> <button type="button" class="help" data-gloss="specials" aria-label="Explain">?</button></h2><span class="eyebrow" id="specialNote"></span></div>
+      <div class="panel-head"><h2><span data-tr="Special today">Special days</span> <button type="button" class="help" data-gloss="specials" aria-label="Explain">?</button></h2><span class="eyebrow" id="specialNote"></span></div>
       <p class="panel-desc" data-desc hidden>What tradition finds special about this day: festivals, fasts, and lucky or unlucky meetings of weekday, Moon and stars.</p>
       <div id="specialBody"></div>
     </div>
@@ -303,17 +303,17 @@
         <div id="pancBody"></div>
       </div>
       <div class="panel" id="chogPanel">
-        <div class="panel-head"><h2><span data-tr="Choghadiya">Choghadiya</span> <button type="button" class="help" data-gloss="choghadiya" aria-label="Explain">?</button></h2><span class="eyebrow" id="chogNow"></span></div>
+        <div class="panel-head"><h2><span data-tr="Choghadiya">Good and bad hours (choghadiya)</span> <button type="button" class="help" data-gloss="choghadiya" aria-label="Explain">?</button></h2><span class="eyebrow" id="chogNow"></span></div>
         <p class="panel-desc" data-desc hidden>Day and night, each in eight parts, good ones and ones to avoid. Many families in the north and west of India go by them.</p>
         <div id="chogBody"></div>
       </div>
       <div class="panel" id="gowriPanel" data-lvl="2">
-        <div class="panel-head"><h2><span data-tr="Gowri panchangam">Gowri panchangam</span> <button type="button" class="help" data-gloss="gowri" aria-label="Explain">?</button></h2><span class="eyebrow" id="gowriNow"></span></div>
+        <div class="panel-head"><h2><span data-tr="Gowri panchangam">Tamil hours (Gowri panchangam)</span> <button type="button" class="help" data-gloss="gowri" aria-label="Explain">?</button></h2><span class="eyebrow" id="gowriNow"></span></div>
         <p class="panel-desc" data-desc hidden>The Tamil daily muhurta table: eight parts of the day from sunrise and eight of the night from sunset, named for their quality. Amirtham, Udhayam, Laabam, Dhanam and Sugam are good; Rogam, Sooram and Visham are avoided. The order is fixed for each weekday.</p>
         <div id="gowriBody"></div>
       </div>
       <div class="panel" id="pakshiPanel" data-lvl="2">
-        <div class="panel-head"><h2><span data-tr="Pancha Pakshi">Pancha Pakshi</span> <button type="button" class="help" data-gloss="pakshi" aria-label="Explain">?</button></h2><span class="eyebrow" id="pakshiNow"></span></div>
+        <div class="panel-head"><h2><span data-tr="Pancha Pakshi">Five birds (Pancha Pakshi)</span> <button type="button" class="help" data-gloss="pakshi" aria-label="Explain">?</button></h2><span class="eyebrow" id="pakshiNow"></span></div>
         <p class="panel-desc" data-desc hidden>The five-bird timing of the Tamil almanac: your bird (from your birth star and fortnight) passes through Ruling, Eating, Walking, Sleeping and Weakest with the other four birds through the ten yamas of day and night. Its ruling and eating stretches are the best times for you; its weakest part is avoided.</p>
         <div id="pakshiBody"></div>
       </div>

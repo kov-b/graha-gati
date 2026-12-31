@@ -287,7 +287,7 @@ export function init() {
       add('Actions', 'Explore the sky now', 'The sky over your place at the moment shown', () => { const h = document.querySelector('[data-hk=hero-explore]'); if (h) h.click(); else OP.tonight(); }, 'explorer telescope zoom planets moon');
       add('Actions', 'Set location', 'For sunrise, muhurtas and the sky', () => openLoc(), 'place city');
       add('Actions', 'Add birth details', 'A new chart', () => { setMode('kundali'); st.natalEdit = true; st.natalNew = true; V.kKey = ''; invalidate(); }, 'profile person chart new');
-      add('Actions', 'Print or save the full report', 'All Kundali sections', () => { setMode('kundali'); S.kSec = 'all'; save(); V.kKey = ''; invalidate(); setTimeout(() => window.print(), 700); }, 'pdf report print');
+      add('Actions', 'Print or save the full report', 'All sections of the birth chart', () => { setMode('kundali'); S.kSec = 'all'; save(); V.kKey = ''; invalidate(); setTimeout(() => window.print(), 700); }, 'pdf report print');
       add('Actions', 'Jump to now', 'Back to the live moment', () => goNow(), 'today live');
       add('Actions', 'Methods and accuracy', 'How the numbers are made', () => openMethods(), 'trust accuracy changelog');
       add('Actions', 'Glossary', 'Every term explained', () => openGloss(null), 'terms dictionary');
@@ -425,7 +425,7 @@ export function init() {
         [() => '#glossBtn', 'Words you don\'t know', 'Underlined words in the explanations open a short definition; this book lists them all. The gear next to it holds Settings: level, chart style and language.'],
       ],
       kundali: [
-        [() => (phone() ? '#bnav' : '.natal-nav'), 'Your chart, section by section', 'Start with Overview, then Chart, Planets and Periods. More sections open at the Intermediate and Advanced levels (in Settings).'],
+        [() => (phone() ? '#bnav' : '.natal-nav'), 'Your chart, section by section', 'Start with Overview, then Chart, Planets and Periods. More sections open at the Intermediate and Advanced levels. The level is chosen in the box above.'],
         [() => '#glossBtn', 'Words you don\'t know', 'Underlined words in the explanations open a short definition; this book lists them all.'],
       ],
     };
