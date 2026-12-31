@@ -451,3 +451,19 @@ it('goes on so after the page is loaded anew, and says how to go on', async () =
   load();
   expect(await say('Where is Venus?')).toContain('a reading');
 });
+
+// On a slow phone the words of the loading screen stand for seconds. They were still those of an older version
+it('says while it loads what the page then is, and nothing about the AI', () => {
+  const styles = readFileSync('page/classic.css', 'utf8');
+  const waiting = /html\.lp-boot::after \{ content: "([^"]+)"/.exec(styles)![1]!;
+  expect(readFileSync('src/ui/split/launch-page.js', 'utf8')).toContain(waiting);
+  expect(waiting).not.toMatch(/claude|\bAI\b|code/i);
+});
+
+it('has the same names while it loads as when it is finished', () => {
+  const plain = JSON.parse(readFileSync('src/ui/words/plain.json', 'utf8')) as Record<string, string>;
+  const words = [...read('index.html').matchAll(/data-tr="([^"]+)">([^<]+)</g)];
+  expect(words.length).toBeGreaterThan(20);
+  for (const [, name, shown] of words) expect(shown, name).toBe(plain[name!] ?? shown);
+  expect(read('index.html')).not.toMatch(/My transits|aria-label="(?:Transits|Kundali)"/);
+});

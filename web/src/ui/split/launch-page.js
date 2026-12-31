@@ -723,7 +723,7 @@ void main(){ vec3 c0=texture(uS,vUv).rgb;
       const n = S.natal, F = { city: n ? { lat: n.lat, lon: n.lon, tz: n.tz, label: n.place || '' } : null, offSec: n && n.offSec != null ? n.offSec : null };
       const v = n ? { date: `${n.y}-${String(n.m).padStart(2, '0')}-${String(n.d).padStart(2, '0')}`, time: n.tu ? '' : `${String(n.h).padStart(2, '0')}:${String(n.mi).padStart(2, '0')}`, tu: !!n.tu, label: n.label || '' } : { date: '', time: '', tu: false, label: '' };
       const b = sheet(`<div class="lp-shh"><h2>${n ? 'Birth details' : 'When and where were you born?'}</h2><button type="button" class="lp-x" data-sh="close" aria-label="Close">×</button></div>
-        ${then ? '<p class="lp-note">The Kundali is drawn from these.</p>' : ''}
+        ${then ? '<p class="lp-note">Your chart is drawn from these.</p>' : ''}
         <div class="lp-grid">
           <label class="lp-f"><span>Name <small>optional</small></span><input type="text" id="lp-name" maxlength="40" autocomplete="off" value="${esc(v.label)}"></label>
           <label class="lp-f"><span>Date of birth</span><input type="date" id="lp-date" min="1900-01-01" max="2100-12-31" value="${esc(v.date)}"></label>

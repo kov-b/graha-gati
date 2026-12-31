@@ -61,7 +61,7 @@ export function init() {
     }
     /** the question that everybody has who knows a sign from a newspaper */
     const otherSigns = (nc) => `<p class="ks-note">The Sun stood in <b>${rashiPrimary(nc.pts.Sun.d.sign)}</b>. A Western horoscope may say another sign: India counts from the stars, the West from the beginning of spring, and the two are about 24 degrees apart.</p>`;
-    const DOORS = [['kChart', 'The chart', 'The sky at your birth, drawn as astrologers draw it.'], ['kDasha', 'Your periods', 'Which planet rules which years.'], ['kYear', 'The year ahead', 'Twelve months, one card for each.'], ['kAsk', 'Ask Claude', 'Claude, an AI, answers on work, love or anything else in this chart.']];
+    const DOORS = [['kChart', 'The chart', 'The sky at your birth, drawn as astrologers draw it.'], ['kDasha', 'Your periods', 'Which planet rules which years.'], ['kYear', 'The year ahead', 'Twelve months, one card for each.'], ['kAsk', 'Astro AI', 'Claude, an AI, answers on work, love or anything else in this chart.']];
     const doors = () => `<div class="ks-doors">${DOORS.map(([id, name, line]) => `<button type="button" data-ksec="${id}"${id === 'kAsk' ? ' class="ask"' : ''}><b>${name}</b><span>${line}</span></button>`).join('')}</div>`;
 
     function signature(nc, C, run) {

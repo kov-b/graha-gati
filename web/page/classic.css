@@ -3506,7 +3506,7 @@ body.ki-on main.wrap { padding-top: 0; }
 html.lp-boot, html.lp-boot body { background: #02030A !important; }
 html.lp-boot body > :not(.lp):not(script) { visibility: hidden; }
 html.lp-boot::before { content: "Graha Gati"; position: fixed; inset: 0; z-index: 1; display: grid; place-items: center; font: 500 clamp(40px, 7vw, 84px)/1 'Cormorant Garamond', Georgia, serif; color: #EDCB86; opacity: 0; animation: lp-wait 1.2s ease .5s forwards; }
-html.lp-boot::after { content: "Claude explains a birth chart. Code checks where it puts the planets."; position: fixed; inset: calc(50% + 48px) 24px auto; z-index: 1; text-align: center; font: 500 16px/1.5 'Inter', var(--f-ui); color: #ECE8F5; opacity: 0; animation: lp-wait 1.2s ease .5s forwards; }
+html.lp-boot::after { content: "Positions, charts, strengths, periods and the almanac, in exact figures."; position: fixed; inset: calc(50% + 48px) 24px auto; z-index: 1; text-align: center; font: 500 16px/1.5 'Inter', var(--f-ui); color: #ECE8F5; opacity: 0; animation: lp-wait 1.2s ease .5s forwards; }
 @keyframes lp-wait { to { opacity: .85; } }
 html.lp-open, html.lp-open body { overflow: hidden; }
 .lp { --lp-gold: #EDCB86; --lp-gold-2: #C99A48; --lp-ivory: #F5EFE3; --lp-mist: #A9B0CC; --lp-dim: #7D86AA; --lp-line: rgba(237, 203, 134, .2);

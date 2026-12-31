@@ -343,7 +343,11 @@ const look = () => {
   const headings = [...document.querySelectorAll('h1')].filter(seen).map((h) => h.textContent.trim());
   const small = new Map();
   // what a visitor must never read: "${tr('Daily reminders')}" stood on a button (30 December 2026)
-  const code = open.innerText.match(/.{0,30}(?:\$\{|\$\(|\bNaN\b|\bundefined\b|\[object ).{0,30}/g) ?? [];
+  // Nor a name of an earlier version, or an inner one: a beginner's phone had a page called "kData" (31 December 2026)
+  const code =
+    open.innerText.match(
+      /.{0,30}(?:\$\{|\$\(|\bNaN\b|\bundefined\b|\[object |\bk[A-Z][a-z]{3,}\b|Kundali half|Ask box|Ask Claude|My transits).{0,30}/g,
+    ) ?? [];
   const words = document.createTreeWalker(open, NodeFilter.SHOW_TEXT);
   while (words.nextNode()) {
     const node = words.currentNode.parentElement;
