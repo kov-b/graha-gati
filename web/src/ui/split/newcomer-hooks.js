@@ -349,7 +349,7 @@ let w1Key = '';
       if (A_.sat && B_.sat && /sade/.test(A_.sat.key) && /sade/.test(B_.sat.key)) both.push('Both are in Sade Sati at the same time.');
       return `<h3 class="sub-h">${esc(tr('Transits side by side'))}</h3>
         <p class="panel-desc">${esc(tr('Two people, the same moment (now): the Moon star of the day counted from each birth star, Saturn, Jupiter, Rahu and Ketu counted from each natal Moon with the classical favourable houses and obstruction, and each running period. The full reading for one person is in My transits.'))}</p>
-        <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl fam-cmp"><thead><tr><th></th><th>${sel(0, ia)}</th><th>${sel(1, ib)}</th></tr></thead><tbody>${rows.map(([l, f]) => `<tr><th scope="row">${esc(tr(l))}</th><td>${f(A_)}</td><td>${f(B_)}</td></tr>`).join('')}</tbody></table></div>
+        <div class="tbl-scroll" tabindex="0" role="group" aria-label="Table"><table class="tbl fam-cmp"><thead><tr><th><span class="vh">What</span></th><th>${sel(0, ia)}</th><th>${sel(1, ib)}</th></tr></thead><tbody>${rows.map(([l, f]) => `<tr><th scope="row">${esc(tr(l))}</th><td>${f(A_)}</td><td>${f(B_)}</td></tr>`).join('')}</tbody></table></div>
         ${both.length ? `<p class="note fam-both">${both.join(' ')}</p>` : ''}`;
     })();
     return `<div class="panel span2" id="kFamily"><div class="panel-head"><h2>Family</h2><div class="side"><button type="button" class="btn quiet" data-k-add>Add a person</button></div></div>

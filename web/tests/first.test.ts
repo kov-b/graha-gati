@@ -1,6 +1,5 @@
 // The first visit: what a stranger reads and presses, held to what the site really does.
 import { readFileSync } from 'node:fs';
-import { answerHTML } from '../src/ui/launch-end';
 
 const read = (name: string) => readFileSync(`page/${name}`, 'utf8');
 const [DEMO, FIRST, ASK] = [read('demo.js'), read('first.js'), read('ask.js')];
@@ -77,14 +76,13 @@ function press() {
   ask.click();
 }
 
-it('opens every tab at once, as a beginner, and asks nobody how deep they want to go', () => {
-  // the page would ask that on five tabs in turn while nothing is kept yet
+it('shows everything to whoever comes first, and keeps what somebody chose in Settings', () => {
   open('/', FRONT);
-  expect(kept()).toEqual({ level: 1 });
+  expect(kept()).toEqual({ level: 3 });
   // what somebody has chosen stays
-  sessionStorage.setItem(STATE, JSON.stringify({ level: 3, theme: 'light' }));
+  sessionStorage.setItem(STATE, JSON.stringify({ level: 1, theme: 'light' }));
   open('/', FRONT);
-  expect(kept()).toEqual({ level: 3, theme: 'light' });
+  expect(kept()).toEqual({ level: 1, theme: 'light' });
 });
 
 it('has its first words in the page itself, and the question on the button is the one that is asked', () => {
@@ -166,46 +164,40 @@ it('shows the day under "Today in the sky" before a half is chosen', () => {
   expect(read('first.css')).toMatch(/body\.mode-choose\.front #pstrip \{\s*display: grid !important;/);
 });
 
-it('says in plain words what this is, what it is not, and what asking means, beside the one thing to press', () => {
+it('says to people who read charts what they get, and what asking the AI means, beside the button that asks', () => {
   open('/', FRONT);
   const view = $('#firstView');
-  // what a visitor gets comes first, and how it is done in the second line
-  expect(view.querySelector('h1')!.textContent).toBe('Your birth chart, explained.');
+  expect(view.querySelector('h1')!.textContent).toBe('The numbers behind the reading.');
   const words = view.textContent!.replace(/\s+/g, ' ');
   for (const said of [
-    'Claude, an AI, answers from Indian (Vedic) astrology',
-    'code compares what it says about the planets',
-    'a tradition, not a science',
-    'the check can miss a mistake; the reading isn’t',
-    'for a made-up person',
+    'to the second of arc',
+    'sixteen divisional charts',
+    'from 1900 to 2100',
+    'They stay in your browser',
   ])
     expect(words).toContain(said);
   expect(words).toContain('By asking, you confirm that you are 18 or over and accept the terms');
   expect(words).toContain('is sent to Anthropic, whose AI answers it (privacy)');
+  expect(words).not.toMatch(/science|coding|check it|see the code/i);
   const links = [...view.querySelectorAll('a')].map((a) => a.getAttribute('href'));
   expect(links).toEqual([
-    '/?example=1', // the two doors come first
-    '/?birth=1',
+    '/?birth=1', // the two doors come first
+    '/?open=now',
+    '/?example=chart',
     '/?sky=1',
+    '/?open=now',
+    '/?example=1',
     '/terms/',
     '/privacy/',
-    '/check/', // for whoever comes to look at the work
-    'https://github.com/kov-b/graha-gati',
   ]);
-  expect(words).not.toMatch(/retrograde|kundali|transit|ascendant/i); // nothing one has to look up
 });
 
-it('shows a checked answer before anything is pressed, in the words that Claude wrote', () => {
+it('has a row for each of the nine planets in its first table, which the engine fills', () => {
   open('/', FRONT);
-  const card = $('.fv-card');
-  const said = (node: Element) => node.textContent!.replace(/✓/g, '').replace(/\s+/g, ' ').trim();
-  // the end of the journey shows the same answer, and there each tick is worked out from the made-up chart
-  const journey = document.createElement('div');
-  journey.innerHTML = answerHTML({ rising: 4, signs: { Moon: 1, Venus: 3 } } as never);
-  expect(said(card.querySelector('blockquote')!)).toBe(said(journey));
-  expect(journey.querySelectorAll('.lp-true')).toHaveLength(3);
-  expect(card.querySelectorAll('blockquote i')).toHaveLength(3);
-  expect(said(card)).toContain('the check could read 5 of 6 such places, and all 5 were right');
+  const rows = [...document.querySelectorAll<HTMLElement>('#fvNow tbody tr')];
+  expect(rows.map((row) => row.dataset.g)).toEqual('Sun Moon Mars Mercury Jupiter Venus Saturn Rahu Ketu'.split(' '));
+  for (const row of rows) expect(row.querySelector('th')!.textContent).toBe(row.dataset.g);
+  expect($('#fvNow [data-rd="sky-copy"]').textContent).toBe('Copy');
 });
 
 it('asks after a press on the page, once, and never because of an address', () => {
@@ -340,19 +332,22 @@ it('opens an empty form for one’s own birth, also beside a chart that is there
   expect(kept().natals).toHaveLength(1); // nothing is lost
 });
 
-it('offers something false to ask for the made-up chart only: for another birth it may be true', () => {
+it('shows the way to one’s own chart under the made-up one only', () => {
   open('/?example=1', BOX);
-  expect([...document.querySelectorAll('.fv-trap .pill')].map((pill) => pill.textContent)).toEqual([
-    'My Sun is in Leo, isn’t it?',
-    'The Moon rules my tenth house, right?',
-    'Is Mars moving backward on 20 February 2027?',
-  ]);
   expect($('.k-seeds .fv-own a').getAttribute('href')).toBe('/?birth=1');
   const state = kept();
   state.natals[0].h = 18;
   sessionStorage.setItem(STATE, JSON.stringify(state));
   open('/', BOX);
-  expect($('.fv-trap')).toBeNull();
+  expect($('.k-seeds .fv-own')).toBeNull();
+});
+
+it('opens the example at the AI, or at the chart itself for whoever came for that', () => {
+  open('/?example=1', BOX);
+  expect(location.search).toBe('?open=k%3AkAsk');
+  open('/?example=chart', BOX);
+  expect(location.search).toBe('?open=k%3AkOverview');
+  expect(asked).toEqual([]);
 });
 
 it('opens the made-up chart beside what the visitor already has, and in their colours', () => {
@@ -373,24 +368,6 @@ it('says of an answer that could not be checked just that, and not "the other 3"
     'Not checked: the 3 places of planets in it, which the check could not read',
   );
   expect($('.an-foot').textContent).not.toMatch(/0 of 3|the other/);
-});
-
-it('asks about the visitor’s own chart when that is open, and about the made-up person otherwise', () => {
-  const header = () => {
-    open('/', '<a id="newSite" href="/"></a>');
-    document.dispatchEvent(new Event('DOMContentLoaded'));
-    const ask = $('.demo-link') as HTMLAnchorElement;
-    ask.addEventListener('click', (event) => event.preventDefault());
-    ask.click();
-    return ask.getAttribute('href');
-  };
-  expect(header()).toBe('/?example=1');
-  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
-  expect(header()).toBe('/?open=k%3AkAsk');
-  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'transits', natal: { label: 'Mine' } })); // from the other half, too
-  expect(header()).toBe('/?open=k%3AkAsk');
-  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'A made-up person' } }));
-  expect(header()).toBe('/?example=1');
 });
 
 it('shows no tour to somebody who came to ask', () => {
@@ -473,22 +450,4 @@ it('goes on so after the page is loaded anew, and says how to go on', async () =
   clear();
   load();
   expect(await say('Where is Venus?')).toContain('a reading');
-});
-
-it('goes to the box that is on the screen, and keeps the talk in it', () => {
-  sessionStorage.setItem(STATE, JSON.stringify({ mode: 'kundali', natal: { label: 'Mine' } }));
-  open('/?open=k%3AkAsk', `<a id="newSite" href="/"></a>${BOX}`);
-  document.dispatchEvent(new Event('DOMContentLoaded'));
-  const box = document.getElementById('kAsk')!;
-  box.scrollIntoView = vi.fn();
-  const press = () => {
-    const click = new MouseEvent('click', { cancelable: true, bubbles: true });
-    document.querySelector('.demo-link')!.dispatchEvent(click);
-    return click.defaultPrevented;
-  };
-  box.getClientRects = () => [] as unknown as DOMRectList; // in the page, but on another tab of it
-  expect(press()).toBe(false);
-  box.getClientRects = () => [{}] as unknown as DOMRectList;
-  expect(press()).toBe(true);
-  expect(box.scrollIntoView).toHaveBeenCalled();
 });

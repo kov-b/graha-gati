@@ -7,9 +7,6 @@
 #kAsk .demo-terms {
   margin: 0;
 }
-.demo-link {
-  text-decoration: none;
-}
 /* the links follow the skin: gold, violet, vermilion, and only red at night */
 #foot .hint a,
 #kAsk .demo-terms a {
@@ -18,18 +15,6 @@
 /* "Set location" is a button: a long place name may be cut, these two words may not */
 .top-in > .top-actions > .loc-btn.unset {
   flex: none;
-}
-@media (max-width: 480px) {
-  .demo-wide,
-  body.mode-kundali .top-actions .demo-link {
-    display: none; /* one word, and none beside a chart's name: Ask is a section of the chart */
-  }
-}
-/* between the tabs and the edge there is just room for one word */
-@media (min-width: 1181px) and (max-width: 1360px) {
-  .demo-wide {
-    display: none;
-  }
 }
 @media (min-width: 1181px) and (max-width: 1270px) {
   .top-in > .top-actions > .loc-btn.unset {
@@ -577,9 +562,6 @@ body.lvl-1 {
     font-size: 14px;
   }
   #tabBar .tabico {
-    display: none;
-  }
-  .top-actions .btn .demo-wide {
     display: none;
   }
 }

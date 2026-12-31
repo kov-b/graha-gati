@@ -11,10 +11,10 @@ const SKIES: [string, number, number, Star[]][] = [
     9,
     [
       ['sky', 8, 22],
+      ['panchang', 9, 45, 'month'],
       ['month', 18, 33, 'sky'],
       ['events', 29, 21, 'month'],
       ['natal', 39, 32, 'events'],
-      ['panchang', 9, 45, 'month'],
       ['find', 30, 46, 'month'],
     ],
   ],
@@ -24,6 +24,7 @@ const SKIES: [string, number, number, Star[]][] = [
     60,
     [
       ['k:kOverview', 12, 73],
+      ['k:kData', 27, 95, 'k:kHouses'],
       ['k:kChart', 26, 65, 'k:kOverview'],
       ['k:kPlanets', 38, 74, 'k:kChart'],
       ['k:kHouses', 28, 84, 'k:kPlanets'],
@@ -105,6 +106,28 @@ export function starMapHTML(pages: Record<string, Page>, here: string): string {
       `<section><h3 style="--x:${x};--y:${y}">${esc(name)}${stars.some(([id]) => pages[id]!.level < 2) ? '' : ' <small>for later</small>'}</h3><ul>${stars.map(star).join('')}</ul></section>`,
   ).join('')}`;
 }
+
+/** what each page of the sky is for */
+export const SKY_LINES: Record<string, string> = {
+  sky: 'Nine planets now: degree, star, speed, next change',
+  panchang: 'Tithi, star, yoga, karana, hours, calendars',
+  month: 'Day by day, with an ephemeris table',
+  events: 'Eclipses, festivals, stations, meetings',
+  find: 'Search the years for a position',
+  natal: 'Today over a birth chart',
+};
+
+/** the same pages as a list, like the contents of a book: all that is here, at one look */
+export const indexHTML = (pages: Record<string, { name: string; line: string }>): string =>
+  `<div class="ix">${SKIES.map(
+    ([name, , , stars]) =>
+      `<section><h3>${esc(name)}</h3><ul>${stars
+        .map(([id]) => {
+          const p = pages[id]!;
+          return `<li><button type="button" data-page="${id}"><b>${esc(p.name)}</b><small>${esc(p.line)}</small></button></li>`;
+        })
+        .join('')}</ul></section>`,
+  ).join('')}</div>`;
 
 /** every page that has a star: a test holds it against the pages there are */
 export const STARS: string[] = SKIES.flatMap(([, , , stars]) => stars.map((s) => s[0]));

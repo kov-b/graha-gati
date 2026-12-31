@@ -51,13 +51,14 @@ export function changeTarget(e: { to: number; signCh?: boolean }): string {
 export const signHTML = (i: number, txt?: string | null): string =>
   `<span class="zg">${zglyph(i)}<span>${txt == null ? rashiPrimary(i) : txt}</span></span>`;
 
-// Build 61: the experience level and the chart style each live in one place, Settings; pages show which one is in
-// use with a quiet link that opens Settings at that row (they had their own switches in up to four places)
-export function styleLink(): string {
-  return `<button type="button" class="set-link" data-open-settings="chartStyle" title="${esc(tr('Change the chart style in Settings'))}">${esc(tr(({ south: 'South Indian', north: 'North Indian', east: 'East Indian' } as Record<string, string>)[S.chartStyle!] || 'South Indian'))} ${esc(tr('chart'))}<span>${esc(tr('Change'))}</span></button>`;
-}
-export function levelLink(): string {
-  return `<button type="button" class="set-link" data-open-settings="level" title="${esc(tr('Change the level in Settings'))}">${esc(tr(['', 'Beginner', 'Intermediate', 'Advanced'][S.level] || 'Beginner'))} ${esc(tr('level'))}<span>${esc(tr('Change'))}</span></button>`;
+/** the style of the charts, chosen beside a chart: the same setting as in Settings */
+export function stylePick(): string {
+  const styles = [
+    ['south', 'South Indian'],
+    ['north', 'North Indian'],
+    ['east', 'East Indian'],
+  ] as const;
+  return `<select class="sel sm" data-set="chartStyle" aria-label="${esc(tr('Chart style'))}">${styles.map(([value, name]) => `<option value="${value}"${value === (S.chartStyle || 'south') ? ' selected' : ''}>${esc(tr(name))}</option>`).join('')}</select>`;
 }
 // every other page opens with a plain title, the way a product page does
 export const INTROS: Record<string, [string, (pl?: string | null, nm?: string | null) => string]> = {
@@ -334,6 +335,9 @@ export interface OptRow {
   hint?: string;
   lvl?: number;
 }
+/** one setting: its name, a dropdown, and what it means behind a "?" */
+export const settingRow = (o: OptRow): string =>
+  `<div class="set-row"${o.lvl ? ` data-lvl="${o.lvl}"` : ''}><label for="set-${o.key}">${o.label}</label><select class="sel" id="set-${o.key}" data-set="${o.key}">${o.opts.map(([value, name]) => `<option value="${esc(String(value))}">${name}</option>`).join('')}</select>${o.hint ? `<details class="set-why"><summary aria-label="${esc(o.label)}: what it means">?</summary><p class="hint">${o.hint}</p></details>` : ''}</div>`;
 /** The languages that can be chosen. The other eight stay in words/ and come back when they are named here (ADR 0175) */
 export const SHOWN_LANGUAGES: string[] = ['en'];
 export const languageRow: OptRow = {
@@ -357,13 +361,13 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
     ...(SHOWN_LANGUAGES.length > 1 ? [languageRow] : []),
     {
       key: 'level',
-      label: 'Experience level',
+      label: 'How much to show',
       opts: [
-        [1, 'Beginner'],
-        [2, 'Intermediate'],
-        [3, 'Advanced'],
+        [3, 'Everything'],
+        [2, 'The main parts'],
+        [1, 'Simple, in plain words'],
       ],
-      hint: 'Beginner shows the essentials in plain words. Intermediate adds dignities, the full almanac, month view, search and the birth-chart basics. Advanced opens everything: star and sub lords, aspects, ashtakavarga, dasha detail, natal hits and calculation options.',
+      hint: 'Everything: star and sub lords, aspects, ashtakavarga, dasha detail, natal hits and all calculation options. The main parts: dignities, the full almanac, month view, search and the basics of the birth chart. Simple: the essentials, in plain words.',
     },
     {
       key: 'terms',
@@ -505,7 +509,7 @@ export const OPT_GROUPS: Record<string, OptRow[]> = {
         ['7', '7th only'],
         ['none', 'None'],
       ],
-      hint: 'Traditions differ on whether the nodes cast aspects. Many give them the 5th, 7th and 9th, like Jupiter; some the 7th only; others none. The choice applies on every screen and in Ask.',
+      hint: 'Traditions differ on whether the nodes cast aspects. Many give them the 5th, 7th and 9th, like Jupiter; some the 7th only; others none. The choice applies on every screen and in Astro AI.',
       lvl: 2,
     },
     {

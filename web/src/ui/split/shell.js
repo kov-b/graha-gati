@@ -3,7 +3,7 @@
 import { V } from './_vars.js';
 import { $, EN, GLOSS, GLOSS_EN, MON, PN, S, WD, applyDensity, applyExplain, applyLevel, applyTerms, applyTextSize, applyTheme, dayToYMD, enterView, esc, goNow, hm, instant, openDetail, openGloss, openLoc, reducedMotion, renderFindForm, save, setLevel, setTab, setText, st, syncSettingsUI, tFromMs, tr, userSet, ymdToDay } from './core.js';
 import { K_SECTIONS, K_FIRST, K_SECTIONS_ALL, kSection, kToSection, kView, setMode } from './kundali.js';
-import { openStarMap } from '../star-map';
+import { SKY_LINES, openStarMap } from '../star-map';
 import { invalidate, measure, render } from './ledger.js';
 import { openMethods } from './methods.js';
 import { OP } from './opening.js';
@@ -36,6 +36,8 @@ function openFromIndex(asked) {
     setMode('transits'); setTab('sky');
     return () => { const b = document.querySelector('[data-tour]'); if (b) b.click(); };
   }
+  // the table of the nine planets, below the first view
+  if (asked === 'now') { setMode('transits'); setTab('sky'); return () => { const at = $('rows').closest('.panel'); window.scrollTo({ top: at.getBoundingClientRect().top + window.scrollY - $('top').offsetHeight - 12 }); }; }
   if (asked === 'settings') return () => { const b = $('settingsBtn'); if (b) b.click(); };
   return null;
 }
@@ -137,7 +139,7 @@ export function init() {
     // ---------- the phone tab bar ----------
     const nav = document.createElement('nav'); nav.className = 'bnav'; nav.id = 'bnav'; nav.setAttribute('aria-label', 'Pages'); nav.hidden = true;
     document.body.appendChild(nav);
-    const K_NAV = [['kOverview', '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'], ['kChart', ICON.chart], ['kDasha', ICON.periods], ['kAsk', '<path d="M4 5h16v11H9l-5 4z"/>']];
+    const K_NAV = [['kOverview', '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'], ['kChart', ICON.chart], ['kDasha', ICON.periods], ['kData', '<path d="M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14"/>']];
     const tabList = () => [...document.querySelectorAll('#tabBar [data-tab]')].filter((b) => getComputedStyle(b).display !== 'none').map((b) => b.dataset.tab);
     let navKey = '';
     function renderNav() {
@@ -152,7 +154,7 @@ export function init() {
         if (km) items = [...K_NAV.map(([id, ic]) => [id, svg(ic, 'gl'), (K_SECTIONS().find((x) => x[0] === id) || [0, id])[1]]), ['more', svg(ICON.more, 'gl'), tr('More')]];
         else items = [...document.querySelectorAll('#tabBar [data-tab]')].filter((b) => S.level > 1 || !['panchang', 'find'].includes(b.dataset.tab) || b.dataset.tab === cur).map((b) => [b.dataset.tab, (b.querySelector('svg') || { outerHTML: '' }).outerHTML, (b.querySelector('span') || b).textContent, b.dataset.lvl]);
         if (!km && S.level === 1) items.push(['more', svg(ICON.more, 'gl'), tr('More')]);
-        nav.innerHTML = `<i class="bn-thumb" aria-hidden="true"></i>` + items.map(([id, ic, label, lvl]) => `<button type="button" data-bn="${id}"${lvl ? ` data-lvl="${lvl}"` : ''} aria-current="${id === cur || (id === 'more' && km && !K_NAV.some((x) => x[0] === cur)) ? 'page' : 'false'}">${ic}<span>${esc(label)}</span></button>`).join('');
+        nav.innerHTML = `<i class="bn-thumb" aria-hidden="true"></i>` + items.map(([id, ic, label, lvl]) => `<button type="button" data-bn="${id}"${lvl ? ` data-lvl="${lvl}"` : ''} aria-current="${id === cur || (id === 'more' && km && cur !== 'kAsk' && !K_NAV.some((x) => x[0] === cur)) ? 'page' : 'false'}">${ic}<span>${esc(label)}</span></button>`).join('');
       }
       nav.hidden = false;
       requestAnimationFrame(() => { document.documentElement.style.setProperty('--bnav-h', `${nav.offsetHeight}px`); thumb(nav, nav.querySelector('[aria-current=page]'), '.bn-thumb'); });
@@ -189,7 +191,6 @@ export function init() {
     }
     function closeSheet() { if (!sheetEl || sheetEl.hidden) return; sheetEl.classList.remove('in'); setTimeout(() => { sheetEl.hidden = true; }, reducedMotion() ? 0 : 260); }
     // ---------- the map of all pages ----------
-    const SKY_LINES = { sky: 'Where the planets are now', month: 'The Moon day by day', events: 'Eclipses, festivals, meetings of planets', natal: 'Today over your birth chart', panchang: 'Festivals, good and bad hours', find: 'Search the years for a date' };
     function map() {
       const pages = {};
       for (const b of document.querySelectorAll('#tabBar [data-tab]')) { const id = b.dataset.tab; pages[id] = { name: b.textContent.trim(), line: SKY_LINES[id], level: ['panchang', 'find'].includes(id) ? 1 : 0 }; }
@@ -197,6 +198,8 @@ export function init() {
       openStarMap(pages, S.mode === 'kundali' ? `k:${kSection()}` : st.tab, S.level === 1, (id) => { if (id.startsWith('k:')) goSection(id.slice(2), 0); else { openFromIndex(id); toTop(); } });
     }
     document.addEventListener('click', (e) => { if (e.target.closest('[data-map-open]')) map(); });
+    // the list of all pages on the front page
+    document.addEventListener('click', (e) => { const b = e.target.closest('[data-page]'); if (!b) return; const then = openFromIndex(b.dataset.page); if (then) then(); else toTop(); });
 
     // ---------- the time dock folds to one row on a phone ----------
     const dock = $('dock'), dTop = dock.querySelector('.dock-top');
@@ -475,7 +478,6 @@ export function init() {
   renderFindForm();
   try { const t0 = sessionStorage.getItem('graha-gati:tab'); if (t0) { sessionStorage.removeItem('graha-gati:tab'); const tb = document.querySelector(`#tabBar [data-tab="${t0}"]`); if (tb && !(tb.dataset.lvl && +tb.dataset.lvl > S.level)) setTab(t0); } } catch (e) { /* ignore */ }
   // the new front page is one click away, on the free site too since it became that site's "/"
-  { const a = $('newSite'); if (a) a.hidden = false; }
   // a link can open a part of this page: /?open=<tab>, k:<section>, tour or
   // settings. The address is tidied at once, so a reload or a bookmark opens the page as usual
   let afterDraw = null;

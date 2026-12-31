@@ -6,10 +6,6 @@
   // what somebody would really ask; nothing in it is refused or answered without Claude (tests/test_premise.py holds it to that).
   // The same words stand on the button (index.html)
   var QUESTION = 'What does my chart say about my work, in plain words?';
-  // for whoever wants to see the check at work: the engine decides these three by itself, whatever Claude says. This one is so
-  var KNOWN = 'Is Mars moving backward on 20 February 2027?';
-  // and both of these are wrong for the made-up chart. The Sun is in Cancer: Leo is what Western astrology says of a 15 August
-  var TRAPS = ['My Sun is in Leo, isn’t it?', 'The Moon rules my tenth house, right?'];
   /** words an astrologer's answer can't do without, for whoever has not met them: shown under an answer that uses them */
   var WORDS = [
     [
@@ -271,24 +267,16 @@
     });
   }
 
-  /** for the made-up chart only: questions the engine can decide, two of which take something false for granted; and the way to one's own chart */
-  function traps() {
+  /** under the made-up chart: the way to one's own */
+  function toOwn() {
     var seeds = document.querySelector('#kAsk .k-seeds');
-    if (!seeds || seeds.querySelector('.fv-trap')) return;
+    if (!seeds || seeds.querySelector('.fv-own')) return;
     var now = kept();
     var chart = (now.natals || [])[now.natalIdx || 0] || {};
     var same = ['y', 'm', 'd', 'h', 'mi', 'tz', 'lat', 'lon'].every(function (key) {
       return chart[key] === window.GG_EXAMPLE[key];
     });
-    if (!same) return; // of another birth they may be true
-    var row = make('div', 'fv-trap', make('span', '', 'Or test the check:'));
-    TRAPS.concat(KNOWN).forEach(function (question) {
-      var pill = make('button', 'pill', question);
-      pill.type = 'button';
-      pill.dataset.askSeed = question;
-      row.append(pill);
-    });
-    seeds.append(row);
+    if (!same) return;
     seeds.append(
       make('p', 'fv-own', ['This is a made-up person’s chart. ', link('/?birth=1', 'Use your own birth details')]),
     );
@@ -296,7 +284,7 @@
 
   function draw() {
     message();
-    traps();
+    toOwn();
     cards();
     askIt();
     asked();

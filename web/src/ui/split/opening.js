@@ -770,7 +770,7 @@ export function init() {
       S.openingSeen = true; save();
       if (O.phase !== 'off') close();
       if (typeof LP !== 'undefined' && !location.hash && !V.fromIndex) LP.show();
-      else if (mode) { S.showWelcome = mode === 'transits' && !hadStored; setMode(mode); applyLevel(); }
+      else if (mode) { setMode(mode); applyLevel(); }
       invalidate();
     }
     function skip() {

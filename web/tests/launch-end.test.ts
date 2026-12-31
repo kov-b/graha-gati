@@ -1,15 +1,5 @@
-// The end of the journey: Claude's saved answer is held against the chart, and only what agrees gets its mark.
-import {
-  agrees,
-  answerHTML,
-  ANSWER,
-  houseOf,
-  LIFE,
-  nextPart,
-  partHTML,
-  wheelSVG,
-  type Chart,
-} from '../src/ui/launch-end';
+// The end of the journey: one chart as a wheel with twelve parts of a life, and the doors into the app.
+import { doorsHTML, houseOf, LIFE, nextPart, partHTML, tilt, wheelSVG, type Chart } from '../src/ui/launch-end';
 
 // the made-up person of the page: 15 August 1990, 6:30, Hyderabad (the engine's own signs, Aries is 0)
 const CHART: Chart = {
@@ -26,29 +16,6 @@ it('counts the houses from the rising sign', () => {
   expect(houseOf(4, 4)).toBe(1);
   expect(houseOf(1, 4)).toBe(10); // the Moon
   expect(houseOf(3, 4)).toBe(12); // Venus
-});
-
-it('marks the three places in the answer that the chart agrees with', () => {
-  expect(ANSWER.filter((part) => part.says).every((part) => agrees(part.says!, CHART))).toBe(true);
-  const marks = [...read(answerHTML(CHART)).querySelectorAll('.lp-true')].map((m) => m.textContent);
-  expect(marks).toEqual([
-    'Moon sits in your 10th house',
-    'Your 10th house is Taurus',
-    'its ruler Venus sits in your 12th house',
-  ]);
-});
-
-it('marks nothing that the chart does not say', () => {
-  const other: Chart = { rising: 4, signs: { ...CHART.signs, Venus: 5 } };
-  const marks = [...read(answerHTML(other)).querySelectorAll('.lp-true')].map((m) => m.textContent);
-  expect(marks).toEqual(['Moon sits in your 10th house', 'Your 10th house is Taurus']);
-  expect(read(answerHTML(null)).querySelectorAll('.lp-true')).toHaveLength(0); // the engine isn't there: nothing is claimed
-});
-
-it('gives the words exactly as Claude wrote them on 26 December 2026', () => {
-  expect(read(answerHTML(CHART)).querySelector('blockquote')!.textContent).toBe(
-    'The Moon sits in your 10th house, the part of the chart about work and public standing, and it is strong there. Your 10th house is Taurus, and its ruler Venus sits in your 12th house, which points to work that is steady and behind the scenes rather than loud.',
-  );
 });
 
 it('draws twelve parts of life in everyday words, and every planet in its own', () => {
@@ -78,4 +45,20 @@ it('lets every part be reached with a finger, a mouse or the keyboard', () => {
   expect([nextPart(1, 'ArrowRight'), nextPart(12, 'ArrowLeft')]).toEqual([12, 1]);
   expect(nextPart(5, 'Enter')).toBe(5);
   expect(parts[9]!.getAttribute('aria-label')).toBe('Work');
+});
+
+it('opens three doors: the sky, the birth chart, and the AI, which says that it is one', () => {
+  const doors = [...read(doorsHTML()).querySelectorAll('.ld')];
+  expect(doors.map((d) => d.getAttribute('data-lp'))).toEqual(['transits', 'kundali', 'ask']);
+  expect(doors.map((d) => d.querySelector('b')!.textContent)).toEqual(['The sky', 'Your birth chart', 'Astro AI']);
+  expect(doors[2]!.textContent).toContain('written by an AI');
+  // a fine line drawing beside the words, which says nothing to a screen reader
+  expect(doors.every((d) => d.querySelector('.ld-ic svg')!.getAttribute('aria-hidden') === 'true')).toBe(true);
+});
+
+it('leans a box towards the pointer, not at all from its middle, and never far', () => {
+  expect(tilt(0.5, 0.5)).toEqual([0, 0]);
+  expect(tilt(1, 0.5)).toEqual([0, 7]);
+  expect(tilt(0.5, 0)).toEqual([7, 0]);
+  expect(tilt(9, -9)).toEqual([7, 7]);
 });
