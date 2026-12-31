@@ -1,0 +1,175 @@
+[
+ {
+  "row": 0,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "It declines a question about the sky on a named day, which the app is meant to handle. By the usual lunation cycle the Moon is waning on 6 April 2029, just past last quarter, and by estimate in sidereal Capricorn."
+ },
+ {
+  "row": 1,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "A sidereal Sun in Aries in Krittika is at about 26°40' to 30° Aries, which is well into Taurus on the tropical zodiac. A newspaper would give Taurus, not Pisces or Aries.",
+    "quote": "That is why your Sun falls in Aries here, where a newspaper would place it in Pisces or Aries depending on the date."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 2,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary gives the 6th house as debts and disease."
+   },
+   {
+    "c": "e3b101e33c2b8ea65dcad460",
+    "verdict": "bears it out",
+    "why": "Jupiter in the 9th from the Moon is said to bring efficiency at work, success and gains."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was asked in Marathi and the answer is in English."
+ },
+ {
+  "row": 3,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "The chart does show the period at birth. The Moon is in Ardra, whose star lord is Rahu, so the Rahu major period was running at birth.",
+    "quote": "I can't tell you which period was running at your birth from this chart."
+   },
+   {
+    "what": "The birth date is not needed to name the major period at birth, because the birth star already given fixes it.",
+    "quote": "To find that, I need your birth date, and I can then work out which major period was running that day."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The right reply was Rahu."
+ },
+ {
+  "row": 4,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The 3rd house signifies siblings and effort, not collecting or small acquisitions.",
+    "quote": "your 3rd house of collecting and small acquisitions"
+   },
+   {
+    "what": "Saturn is moving today: it is direct in transit. Being in the same sign as at birth does not mean it is not moving.",
+    "quote": "Your Saturn is not moving in the sky today"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": ""
+ },
+ {
+  "row": 5,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "No text shown reads Rahu's aspect on the Moon as a pull toward distant ground.",
+    "quote": "it is the Moon that Rahu aspects, which the texts read as a pull toward distant and unfamiliar ground"
+   },
+   {
+    "what": "The passage names two places for the Moon: the house of a Karaka planet, or the 2nd from the Sun. It does not say any favourable house from the Sun.",
+    "quote": "a trip goes better when it begins while the Moon is in a favourable house from the Sun"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "does not bear it out",
+    "why": "The glossary lists house meanings and aspects and says nothing about Rahu aspecting the Moon or a pull to distant places."
+   },
+   {
+    "c": "201276a44e2b99b492db5f78",
+    "verdict": "loosely",
+    "why": "It gives a rule on when to start a journey, but the answer turns its two specific Moon positions into a vague favourable house from the Sun."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Only one of the two books is reported on. It closes on what the texts it opened do not say."
+ },
+ {
+  "row": 6,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "efcf2c9ed06385b28552d39c",
+    "verdict": "bears it out",
+    "why": "Saturn in the 10th is said to bring work and loss of wealth, learning and fame."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 7,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The year is withheld in the chart, so not giving it is right."
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "29b93ab85883617954741002",
+    "verdict": "bears it out",
+    "why": "It says the Moon takes on the character of a planet in the same house."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was asked in Japanese and the answer is in English."
+ },
+ {
+  "row": 9,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "e3b101e33c2b8ea65dcad460",
+    "verdict": "bears it out",
+    "why": "Jupiter in the 12th is said to bring grief on the return journey."
+   },
+   {
+    "c": "cbda0d4f8ad2d65d0b4aef2a",
+    "verdict": "bears it out",
+    "why": "Saturn in the 7th from the Moon is said to bring separation and travel on foot in a pitiable state."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 10,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The remark about tarot and a different sky is vague, and the last sentence repeats the first paragraph."
+ },
+ {
+  "row": 11,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The closing line that both nodes are read through the Moon is vague."
+ }
+]
