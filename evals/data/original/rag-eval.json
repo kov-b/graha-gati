@@ -1,0 +1,32 @@
+{
+ "questions": 40,
+ "chunks": 71,
+ "k": 5,
+ "build_seconds": 28.9,
+ "modes": {
+  "keyword": {
+   "recall@5": 0.212,
+   "mrr": 0.233,
+   "ndcg@5": 0.208,
+   "ms_median": 2.1
+  },
+  "vector": {
+   "recall@5": 0.825,
+   "mrr": 0.757,
+   "ndcg@5": 0.744,
+   "ms_median": 81.9
+  },
+  "hybrid": {
+   "recall@5": 0.875,
+   "mrr": 0.797,
+   "ndcg@5": 0.783,
+   "ms_median": 53.6
+  },
+  "hybrid + rerank": {
+   "recall@5": 0.9,
+   "mrr": 0.861,
+   "ndcg@5": 0.856,
+   "ms_median": 1556.3
+  }
+ }
+}
