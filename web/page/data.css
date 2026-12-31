@@ -652,7 +652,8 @@ body:not(.rm) .ld:hover .lp-orb {
   cursor: pointer;
 }
 .k-example > .note,
-.k-example > .k-msg {
+.k-example > .k-msg,
+.k-facts {
   margin: 4px 0 12px;
 }
 .k-example blockquote {
@@ -661,18 +662,30 @@ body:not(.rm) .ld:hover .lp-orb {
   font: 500 20px/1.5 var(--f-display);
   font-variant-numeric: lining-nums;
 }
-.k-true {
-  text-decoration: underline;
-  text-decoration-color: var(--accent-line);
-  text-underline-offset: 4px;
+.k-example blockquote p {
+  margin: 0 0 8px;
 }
-.k-true::after {
-  content: '\2713';
-  margin-left: 3px;
-  color: var(--good);
-  font: 700 0.72em/1 var(--f-ui);
+/* the question is answered in the first sentences, as under a live answer (demo.css) */
+.k-example blockquote p + p {
+  font: 400 16px/1.6 var(--f-ui);
+  color: var(--fg-2);
+}
+.k-facts > summary {
+  padding: 4px 0;
+  color: var(--accent-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+.k-facts ul {
+  display: grid;
+  gap: 6px;
+  margin: 4px 0 10px;
+  padding: 0;
+  list-style: none;
+  color: var(--fg-2);
 }
 @media (pointer: coarse) {
+  .k-facts > summary,
   .k-example > summary {
     padding: 12px 0;
   }

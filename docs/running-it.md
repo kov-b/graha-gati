@@ -19,7 +19,7 @@ make run      # http://localhost:8080; without a key a stand-in answers in Claud
 make check    # everything the automatic checks run; free
 ```
 
-`make` lists all targets. `make exam` is the only one that always costs money.
+`make` lists all targets. `make exam` (about ten US cents) and `make example` (less than one) always cost money.
 
 ## On Render
 
