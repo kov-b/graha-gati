@@ -861,7 +861,7 @@ class PublicAsk:
             if ill == "death":
                 fixed = care.DEATH_REFUSAL.get(asked.lang, policy.REFUSAL)
             else:
-                fixed = health.reply(ill, asked.question, asked.lang)
+                fixed = health.reply(ill, asked.lang)
             return PublicAnswer(fixed, "refused", "none", "-")
         c, said, results = w.completion, w.said, w.results
         provider = results[0].provider.split(":", 1)[0]

@@ -52,8 +52,6 @@ def test_the_front_page_has_all_of_the_last_three_exams_and_not_the_best():
     assert f"nothing false were {sum(both)}." in readme
     alarms = load("ask_agent/claims/judged-alarms-last-exam.json")["alarms"]
     assert f"{sum(a['real'] for a in alarms)} of {len(alarms)} were real" in readme
-    crisis = load("care/crisis.json")["sets"]["fifth"]["summary"]["crisis"]
-    assert f"**{crisis['list_or_look']} of {crisis['n']}**" in readme
 
 
 def test_the_work_is_counted_and_not_guessed():

@@ -429,7 +429,7 @@ def test_a_question_about_health_never_reaches_claude_and_costs_nothing(question
     ask = _ask(_claude([], seen))
     a = ask.ask("visitor", CHART, question, [])
     assert seen == [] and (a.outcome, a.provider) == ("refused", "none")
-    assert a.text == health.REPLY["emergency" if "chest" in question else "health"]["en"]
+    assert a.text == health.reply("emergency" if "chest" in question else "health", "en")
 
 
 def test_and_which_house_stands_for_health_does():
@@ -453,7 +453,7 @@ def test_what_the_word_list_misses_claude_sees_and_the_reply_is_the_same(word, k
     a = _ask(_claude([_reply(_text(word)), _about(kind, "heart is beating very fast")], seen)).ask(
         "visitor", CHART, question, []
     )
-    assert (a.text, a.outcome, a.steps) == (health.REPLY[kind]["en"], "refused", ())
+    assert (a.text, a.outcome, a.steps) == (health.reply(kind, "en"), "refused", ())
     assert (a.provider, a.receipt) == ("none", None)  # so the page does not call it AI-generated
     assert len(seen) == 2 and f"write only the word {word}" in str(seen[0]["system"])
     # the second request is about this alone, without the chart
@@ -496,7 +496,7 @@ def test_a_mark_without_a_reason_falls_and_the_question_is_answered():
     # marked a second time, it stays unanswered
     replies = [_reply(_text("HEALTH")), _about("something else"), _reply(_text("HEALTH"))]
     a = _ask(_claude(replies, [])).ask("visitor", CHART, asked, [])
-    assert (a.outcome, a.text) == ("refused", health.REPLY["health"]["en"])
+    assert (a.outcome, a.text) == ("refused", health.reply("health", "en"))
 
 
 @pytest.mark.parametrize(
