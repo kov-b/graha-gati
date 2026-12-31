@@ -26,6 +26,8 @@ MAX_POINTS: Final = 3
 SAME: Final = 0.7
 #: fewer words than this prove nothing
 QUOTE_WORDS: Final = 4
+#: so many of the lines under an answer are shown to its reader
+MAX_FACTS: Final = 6
 #: for Claude's thinking as well, which counts against the same limit
 MAX_TOKENS: Final = 4000
 
@@ -204,6 +206,13 @@ def without_repeats(kept: list[Point]) -> list[Point]:
         else:
             out.append(p)
     return [reply, *out]
+
+
+def facts(kept: Iterable[Point], lines: Mapping[str, str]) -> tuple[tuple[str, str], ...]:
+    """The engine's own lines that Claude named under what is shown, each once and in the order of the answer (ADR 0212). A name that no line has goes, and so do
+    passages: those stand under the answer as its sources. Whether the words follow from the lines, nobody checks, and the page says so."""
+    named = (name.strip().strip("[]") for p in kept for name in p.rests_on)
+    return tuple((n, lines[n]) for n in dict.fromkeys(named) if n in lines)[:MAX_FACTS]
 
 
 def source_of(p: Point, passages: Mapping[str, str]) -> str:

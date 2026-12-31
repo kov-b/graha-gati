@@ -74,18 +74,26 @@
   // what this page adds around an answer: Claude is not sent it back as if it had said it
   var LOOKED = '*Looked up: ';
   var SOURCES = '\n\n**Sources: ';
+  var FACTS = '\n\n**The facts it rests on**';
   var MADE = '\n\n*How this was made: ';
   // under whom to call, in every such reply: nobody could know that the box stays like this until it is cleared (ADR 0158)
   var GO_ON = '\n\nWhen you want to go on, press Clear.';
   function bare(text) {
     var said = String(text);
     if (said.indexOf(LOOKED) === 0) said = said.slice(said.indexOf('\n\n') + 2);
-    [SOURCES, MADE, GO_ON].forEach(function (mark) {
+    [SOURCES, FACTS, MADE, GO_ON].forEach(function (mark) {
       if (said.indexOf(mark) > 0) said = said.slice(0, said.indexOf(mark));
     });
     return said;
   }
 
+  /** the engine's own lines that Claude named under its answer (ADR 0212), one below the other */
+  function facts(a) {
+    var lines = (a.facts || []).map(function (f) {
+      return '\n' + f.says;
+    });
+    return lines.length ? FACTS + lines.join('') : '';
+  }
   /** how the answer was made (ADR 0130), in one line: how many of its positions the engine checked (ADR 0139), and what it took */
   function made(r) {
     if (!r) return '';
@@ -204,7 +212,10 @@
       .then(function (a) {
         if (a.keep_question && !held()) hold(question);
         // a model's answer is labelled as AI-generated; the chart's own facts (a limit reached) are not
-        var text = withSources(a) + (a.outcome === 'answered' ? made(a.receipt) : '') + (a.keep_question ? GO_ON : '');
+        var text =
+          withSources(a) +
+          (a.outcome === 'answered' ? facts(a) + made(a.receipt) : '') +
+          (a.keep_question ? GO_ON : '');
         if (a.ai_generated) text += '\n\n*' + a.disclaimer + '*';
         // whole or not at all: a shortened answer would no longer match its seal
         if (a.seal && a.answer.length <= 6000) sealed[text] = { role: 'assistant', content: a.answer, seal: a.seal };

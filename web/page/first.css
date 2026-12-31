@@ -112,6 +112,7 @@
   }
   #kAsk .k-seeds .pill,
   .an-foot > summary,
+  .an-facts > summary,
   .an-words > summary {
     min-height: 44px;
   }
@@ -272,12 +273,14 @@ body.rm .land .land-stage {
 }
 /* how an answer was made, folded away under it: one line, and the rest after a tap */
 .an-foot,
+.an-facts,
 .an-words {
   max-width: 68ch;
   font: 400 14.5px/1.55 var(--f-ui);
   color: var(--fg-2);
 }
 .an-foot > summary,
+.an-facts > summary,
 .an-words > summary {
   display: flex;
   align-items: center;
@@ -288,6 +291,7 @@ body.rm .land .land-stage {
   list-style: none;
 }
 .an-foot > summary::-webkit-details-marker,
+.an-facts > summary::-webkit-details-marker,
 .an-words > summary::-webkit-details-marker {
   display: none;
 }
@@ -306,6 +310,7 @@ body.rm .land .land-stage {
   color: var(--fg);
 }
 .an-do,
+.an-facts > summary,
 .an-words > summary {
   color: var(--accent-text);
   font-weight: 600;
@@ -316,6 +321,7 @@ body.rm .land .land-stage {
   color: var(--fg-3);
 }
 .an-foot p,
+.an-facts p,
 .an-list,
 .an-words dl {
   margin: 0 0 10px;

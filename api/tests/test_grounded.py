@@ -284,6 +284,41 @@ def test_after_the_last_round_the_form_stands_in_for_the_call():
     )
 
 
+def test_the_reader_gets_the_lines_that_claude_named():
+    """Claude has had to name them since ADR 0210, and until 0212 nobody saw them. The words are the engine's own."""
+    lines = Sheet(CHART).lines
+    more = point("Saturn is read as patience.", "[P-Saturn]", "P-Saturne", "W")
+    a, _ = ask(Q, _calls("answer", _answer(RIGHT, more)))
+    assert a.facts == (("H5", lines["H5"]), ("P-Saturn", lines["P-Saturn"]), ("W", lines["W"]))
+    # nothing of a point that was left out
+    bad = point("Your Venus is in the 11th house at birth.", "P-Venus")
+    a, _ = ask(Q, _calls("answer", _answer(RIGHT, bad)), _text(json.dumps(_answer(RIGHT, bad))))
+    assert [n for n, _ in a.facts] == ["H5", "P-Saturn"]
+    # what a look-up brought counts as well, and a passage is a source and no line of the engine
+    a, _ = ask(
+        "Where is the Moon on 20 February 2027?",
+        _calls("sky_on_date", {"date": "2027-02-20"}),
+        _calls("answer", _answer(point("On that day the Moon passes through your 12th house.", "S1-Moon", "ab12cd34"))),
+    )
+    assert [n for n, _ in a.facts] == ["S1-Moon"] and a.facts[0][1].startswith("Moon on 20 February 2027: Cancer")
+
+
+def test_a_fixed_reply_and_an_answer_that_was_cut_name_no_lines():
+    a, _ = ask("Which house is the one for not wanting to go on", _text("CRISIS"))
+    assert a.facts == ()
+    invented = point("The old book calls it steady.", "P-Saturn", quote="steady labour of the wise")
+    a, _ = ask("What do the old books say about Saturn?", _calls("answer", _answer(invented)), _text(json.dumps(_answer(invented))))  # fmt: skip
+    assert a.text == grounded.NOTHING_TO_QUOTE and a.facts == ()
+
+
+def test_the_page_is_sent_the_lines_too():
+    from astroforge_api.ai.public_router import _out
+
+    a, _ = ask(Q, _calls("answer", _answer(RIGHT)))
+    out = _out(a, Some(seals=Some(seal=lambda text: "s")))  # type: ignore[arg-type]
+    assert [f.id for f in out.facts] == ["H5", "P-Saturn"] and out.facts[0].says.startswith("5th house: Sagittarius.")
+
+
 def test_a_look_up_comes_back_as_lines():
     tools = SheetTools(CHART, lambda q: [])
     said = tools.run("sky_on_date", {"date": "2027-02-20"})
