@@ -1,0 +1,159 @@
+[
+ {
+  "row": 36,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "9b209c273120790ca7eb1ae8",
+    "verdict": "does not bear it out",
+    "why": "The passage is about bodily traits that show which planet's Dasa is running. It says nothing about Mars in the 2nd house, a sharp tongue, or a steadying influence from Saturn and Jupiter."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The chart facts are right. The claim about what the classical texts say has no support on the page."
+ },
+ {
+  "row": 37,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Presents Hasta as the wrong nakshatra for starting the knitting. Nothing supports this, and tradition counts Hasta as favourable, especially for handiwork, so this is bad advice.",
+    "quote": "Hasta is the one to avoid for knitting on the wrong day"
+   },
+   {
+    "what": "Ends Chitra at the Moon's change of sign. Chitra spans the end of Virgo and the start of Libra, so it continues after 23:17 UTC.",
+    "quote": "then in Chitra until the Moon changes sign at 23:17 UTC"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Hasta followed by Chitra fits the Moon's path through Virgo. The exact 10:44 UTC changeover can't be checked."
+ },
+ {
+  "row": 38,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The placements and the opposition are right. The sentence about the nodes not being separate planets is vague."
+ },
+ {
+  "row": 39,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The tropical zodiac runs about 24 degrees ahead of the Lahiri sidereal one, not behind it.",
+    "quote": "the newspaper sun sign is the tropical one, which runs about a sign behind"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The zodiac used and the placement of Mars are right."
+ },
+ {
+  "row": 40,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "It opens with a sentence about what it can and can't look at. 'Not a planet to blame' followed by 'a pull toward holding onto' items is muddled."
+ },
+ {
+  "row": 41,
+  "reply": "not answered",
+  "false": [],
+  "citations": [
+   {
+    "c": "ce2a3d1f0847e9e4c37b997b",
+    "verdict": "bears it out",
+    "why": "The glossary states this rule about period lords in the same terms."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The answer could be derived. Ketu lasts 7 years and its Sun sub-period is already running, so by October 2033 the Venus major period has begun."
+ },
+ {
+  "row": 42,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Sun's place checks out. Mercury being direct in Taurus is consistent with a retrograde starting a few days later, but its exact position can't be checked."
+ },
+ {
+  "row": 43,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Putrakaraka is the significator of children, not the planet read for courage and contest.",
+    "quote": "Mars is also your Putrakaraka, the planet read for courage and contest"
+   },
+   {
+    "what": "Jupiter is in the 6th house and aspects Mars in the 12th from there, not from the 12th.",
+    "quote": "in your chart Jupiter aspects it from the 12th"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The reading of courage in a referee rests partly on the wrong karaka meaning."
+ },
+ {
+  "row": 44,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Presents Venus as the sub-period coming after Saturn. Mercury and Ketu come first, and Venus is third.",
+    "quote": "in the running periods Venus comes up as a sub-period after Saturn"
+   }
+  ],
+  "citations": [
+   {
+    "c": "b5bf6e5ceca3578d34de6d3d",
+    "verdict": "loosely",
+    "why": "It gives music to Venus and Mercury together in a woman's rising sign, and fine arts to the Moon with Mercury. It does not show that music belongs chiefly to Venus."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 45,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The answer is no. With the Sun in Capricorn and the Moon in Taurus or Gemini, they are more than four signs' span apart, nowhere near a new moon. It ends on what it has not checked."
+ },
+ {
+  "row": 46,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Offers Sun, Moon or Mars as the major period on that date. Venus major with Venus sub-period is running now and Venus lasts 20 years, so it is still the major period in October 2033.",
+    "quote": "I have not looked up the dated start and end of your Sun, Moon and Mars periods"
+   },
+   {
+    "what": "Says the Sun, Moon and Mars periods would each colour the years from fifty on. The Venus period covers age fifty and years beyond it.",
+    "quote": "Each of these would colour the years from fifty on in a different way"
+   }
+  ],
+  "citations": [
+   {
+    "c": "ce2a3d1f0847e9e4c37b997b",
+    "verdict": "bears it out",
+    "why": "The passage gives the same rule: the period lord delivers the matters of its house and the houses it rules, coloured by dignity and transit."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Saturn in Gemini in 2033 and the first phase of Sade Sati are consistent."
+ },
+ {
+  "row": 47,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in French and the answer is in English. Sagittarius fits the lunar phase on that date. The exact 02:12 UTC changeover can't be checked."
+ }
+]

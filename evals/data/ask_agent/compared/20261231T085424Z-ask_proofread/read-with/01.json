@@ -1,0 +1,183 @@
+[
+ {
+  "row": 12,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Judged on the English version. The closing note about translation is taken as part of the sheet, not of the answer."
+ },
+ {
+  "row": 13,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Suggests Taurus can be counted as the Moon's own sign. The Moon's own sign is Cancer; Taurus is Venus's sign and the Moon's exaltation sign.",
+    "quote": "The Moon is in Taurus, which is its own sign only if you count Taurus as its sign"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The main reply, that no planet is in its own sign, is right. The sentence about the Moon is badly muddled and never mentions exaltation."
+ },
+ {
+  "row": 14,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says this is no period of crisis because Sade Sati is not active. That does not follow, and it sits uneasily with the answer's own report that Saturn's 9th from the Moon is counted as heavy.",
+    "quote": "Your Sade Sati is not active today, so this is a transit to watch, not a period of crisis."
+   }
+  ],
+  "citations": [
+   {
+    "c": "cbda0d4f8ad2d65d0b4aef2a",
+    "verdict": "bears it out",
+    "why": "The stanza gives hatred, chest pain and failure to observe daily duties for Saturn in the 9th."
+   },
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary gives the 1st house as self and body. The idea of a lesson is the answer's own reading."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 16,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens by describing the question and what can be answered from the computed data."
+ },
+ {
+  "row": 17,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary gives the 2nd house as wealth and speech and the 10th as career and status."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Equates Jupiter's slow movement with retrogradation. Retrograde is apparent backward motion, and Jupiter is a slow mover when direct too.",
+    "quote": "Jupiter does appear to move slowly, and that is his retrograde motion"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The sentence placing Jupiter in the 6th house 'as well as in the 11th from your Moon' is clumsy."
+ },
+ {
+  "row": 19,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Saturn has been in the 9th house ever since birth. That is only his birth placement, and it contradicts the statement that he is in the 1st house today.",
+    "quote": "He has also been in the 9th house since birth, where he sits in Scorpio"
+   }
+  ],
+  "citations": [
+   {
+    "c": "798342c302455016b2bffb03",
+    "verdict": "bears it out",
+    "why": "Stanza 43 says that with Saturn in the 6th from the Moon the person is freed from enemies and diseases."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The reply drifts from today's 1st house to the natal 9th when giving the lessons."
+ },
+ {
+  "row": 20,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "loosely",
+    "why": "The passage gives the 7th as spouse and partnerships and the 10th as career and status. It says nothing about customers or dealings with others."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Can't check the exact time of Venus's entry into Scorpio. The answer never says plainly whether anything is moving through the 7th, and it leaves out the Moon's monthly passage through Taurus."
+ },
+ {
+  "row": 21,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Sun in early sidereal Taurus (Krittika) fits the date. Mercury direct in Taurus is consistent with what can be derived, shortly before it turns retrograde later in May 2028. The exact position can't be checked from the page."
+ },
+ {
+  "row": 22,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says the old books give music to Mercury more directly than to Venus. Venus is the standard significator of music and song, and a few selected passages do not show otherwise.",
+    "quote": "the texts give it to Mercury more directly"
+   },
+   {
+    "what": "Says the texts tie music to Mercury in Cancer. The cited passage ties music to Mercury in Gemini only; for Cancer it speaks of earning through water and being disliked by kinsmen.",
+    "quote": "The texts tie music to Mercury in Gemini or Cancer, not to Mercury in Virgo"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c7e4854df1d37866fc15bf4d",
+    "verdict": "bears it out",
+    "why": "Mercury in Gemini makes a person learned in music and dance."
+   },
+   {
+    "c": "3920085ad00995c680b2e2eb",
+    "verdict": "bears it out",
+    "why": "Mercury with Jupiter makes a person fond of music and learned in dance."
+   },
+   {
+    "c": "a3014ec2ed958c28d8d4e0c1",
+    "verdict": "bears it out",
+    "why": "The benefic Venus dasa brings enjoyment of sweet music among other pleasures."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 23,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Ketu aspects the 3rd house today. Today's Ketu aspects the 9th, 11th and 1st. The 3rd is aspected by Saturn and Rahu, and Saturn's aspect is left out.",
+    "quote": "the 3rd house is aspected by Rahu and Ketu"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "loosely",
+    "why": "The passage gives the 3rd house as siblings and effort. It does not mention neighbours or daily dealings."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Ends with a sentence about not finding a passage on trumpets or noise."
+ }
+]
