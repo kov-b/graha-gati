@@ -11,7 +11,13 @@ uv run exam-auditor check  EXAM             # free, no model: leads
 uv run exam-auditor audit  EXAM --price READ WRITTEN --out REPORT.md   # Claude looks; US$ per million tokens, needs ANTHROPIC_API_KEY
 ```
 
-In Claude Code it needs no key: the Skill in [`skills/audit-an-exam`](skills/audit-an-exam/SKILL.md) uses the same desk.
+In Claude Code it needs no key. Install it, then say what you want to know: "Can I believe this evaluation?"
+
+```
+/plugin install exam-auditor --marketplace kov-b/graha-gati
+```
+
+The [Skill](skills/audit-an-exam/SKILL.md) uses the same desk as the agent. Its command needs [uv](https://docs.astral.sh/uv/).
 
 ## How it works
 
@@ -47,6 +53,11 @@ In 2023 the Open LLM Leaderboard published DROP scores near zero and [took the b
 are public. `benchmark/drop_count.py` grades all 9,536 again with the grader of that time: 15 right (0.2%), as published. With the same grader and only the first line of each
 answer it is 4,244 (44.5%) ([result](benchmark/results/2026-12-26-drop/count.json)). Given 60 of them, the agent named that cause. It had found only 9 of the 33 answers that show it, which is why the
 desk now says how many are still unread. Claude may have read about the case, so this shows that it can find such a fault, not how often it does.
+
+### Our own published number
+
+On 31 December 2026 it looked at the final test of the sister project: "209 of 212 questions right". [The number held, and the grader didn't](https://github.com/kov-b/governed-news-rag/blob/main/evals/audit/REPORT.md):
+it passed answers such as "The record does not set a ceiling of 596.1", because the figure is in them. No saved answer had got through that way. The grader is repaired.
 
 ## What it can't do
 

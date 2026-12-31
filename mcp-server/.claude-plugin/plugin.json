@@ -1,0 +1,12 @@
+{
+  "name": "vedic-charts",
+  "version": "1.0.0",
+  "description": "Exact Vedic charts, almanac and transits from a computed sky, with a Skill that explains them. No key",
+  "author": { "name": "kov" },
+  "homepage": "https://graha-gati.onrender.com",
+  "repository": "https://github.com/kov-b/graha-gati",
+  "license": "MIT",
+  "keywords": ["mcp", "astronomy", "jyotish"],
+  "skills": "./src/graha_mcp/skills/",
+  "mcpServers": { "graha-gati": { "type": "http", "url": "https://graha-gati.onrender.com/mcp" } }
+}

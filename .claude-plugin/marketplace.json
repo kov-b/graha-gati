@@ -1,0 +1,17 @@
+{
+  "name": "graha-gati",
+  "owner": { "name": "kov" },
+  "description": "An auditor for the evaluations of AI applications, and an engine for Vedic charts",
+  "plugins": [
+    {
+      "name": "exam-auditor",
+      "source": "./exam-auditor",
+      "description": "Find out whether an evaluation of an AI application can be believed. Every finding has a proof that code repeats"
+    },
+    {
+      "name": "vedic-charts",
+      "source": "./mcp-server",
+      "description": "Exact Vedic charts, almanac and transits from a computed sky, with a Skill that explains them. No key"
+    }
+  ]
+}

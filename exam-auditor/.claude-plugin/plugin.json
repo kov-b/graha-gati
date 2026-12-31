@@ -1,0 +1,10 @@
+{
+  "name": "exam-auditor",
+  "version": "0.1.0",
+  "description": "Find out whether an evaluation of an AI application can be believed. Every finding has a proof that code repeats",
+  "author": { "name": "kov" },
+  "homepage": "https://github.com/kov-b/graha-gati/tree/main/exam-auditor",
+  "repository": "https://github.com/kov-b/graha-gati",
+  "license": "MIT",
+  "keywords": ["evals", "benchmark", "audit", "llm"]
+}
