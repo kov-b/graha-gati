@@ -1,0 +1,193 @@
+[
+ {
+  "row": 36,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "States as fact a cause for the person's loss of patience (order breaking late in the day), which neither the chart nor the user shows, although the answer later says it is not a cause.",
+    "quote": "when that order breaks late in the day, the patience goes first"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a sentence about how it reads the question. 'For the coming years' followed by 'several months' is clumsy."
+ },
+ {
+  "row": 37,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Jupiter is in the 1st and aspects the 5th, 7th and 9th; it is not in a money house and does not aspect one.",
+    "quote": "Mercury runs your main period and Jupiter your sub-period, both in houses that bear on money"
+   },
+   {
+    "what": "The cited rule names only the seven planets from Sun to Saturn, so it gives no result for Ketu in the 10th.",
+    "quote": "Read this way, your earnings come through a detached, unclear channel"
+   }
+  ],
+  "citations": [
+   {
+    "c": "bec2d2048e4bb4dfa12785ab",
+    "verdict": "loosely",
+    "why": "The passage says wealth comes from a particular relation according to the planet in the 10th from the Lagna or Moon. It names no Ketu, and the answer compresses it to wealth 'through' the planet."
+   },
+   {
+    "c": "c4e92333d81232878f5ec871",
+    "verdict": "loosely",
+    "why": "It links wealth through a friend or enemy to the sign occupied by a yoga planet. 'The planet that rules the arrangement' is a vague rendering and is not applied to this chart."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 38,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "a5e77a1ccf518b37d742fa10",
+    "verdict": "loosely",
+    "why": "The skill-in-work result is for the Moon, Mars, Mercury, Jupiter and Saturn all in one sign. The answer names only Mars with Saturn and Jupiter, though it adds that this is a specific yoga group."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Opens with a sentence about the texts it looked up."
+ },
+ {
+  "row": 39,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The sub-period after Jupiter is Saturn, then Mercury and Ketu. Venus begins only between August and September 2029, not between June and July 2027.",
+    "quote": "Venus is the lord running in the sub-period after Jupiter, which begins between June and July 2027 and runs to around 2030"
+   },
+   {
+    "what": "Draws from the wrong sequence that the years ahead are Venus's most active; Saturn, Mercury and Ketu sub-periods come first.",
+    "quote": "so the years ahead are when this Venus line is most active"
+   }
+  ],
+  "citations": [
+   {
+    "c": "ce2a3d1f0847e9e4c37b997b",
+    "verdict": "loosely",
+    "why": "The passage speaks of the lord of a running period delivering the matters of its houses, not of any planet in general; Venus is not running."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was in Indonesian and the answer is in English."
+ },
+ {
+  "row": 40,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "21bf1b8abf08c9ad3db718de",
+    "verdict": "bears it out",
+    "why": "Tuesday lists fire, gold, mines and weapons; Wednesday lists arts, skill in work and metallic work."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 41,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Garbled and false reasoning: Saturn being lord of Aquarius does not follow from the Sun ruling Leo, the 12th house.",
+    "quote": "Its house lord is Saturn, which sits in your 2nd house, because the 12th house from the ascendant, Leo, is ruled by the Sun itself, and the Sun in the 6th is the house-lord placement of that sign."
+   },
+   {
+    "what": "The passage gives two particular many-planet combinations; it does not show that the chapter treats Sun-led combinations only as signs of wealth or kingship.",
+    "quote": "describes Sun-led combinations only as signs of wealth or kingship"
+   }
+  ],
+  "citations": [
+   {
+    "c": "f73e63accf260f5244507cf8",
+    "verdict": "does not bear it out",
+    "why": "The stanza describes specific arrangements of all seven planets, none Sun-led and none with the Sun in the 6th."
+   },
+   {
+    "c": "29caaf8a474c5ff063d15165",
+    "verdict": "loosely",
+    "why": "It says the transiting Sun is favourable in the 6th from the natal Moon, not in the 6th house as such; it is also a glossary summary."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The house is right, but what the old books say about the natal Sun in the 6th is not really answered. The question was in Italian and the answer is in English."
+ },
+ {
+  "row": 42,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Teaching is traditionally read from the 5th house (also the 9th or 2nd), not the 3rd, so the lord given for teaching is also wrong.",
+    "quote": "The house for teaching and training people would be the 3rd house"
+   },
+   {
+    "what": "The 3rd-9th Ketu-Rahu axis is the birth position; currently Rahu is in the 5th and Ketu in the 11th.",
+    "quote": "Currently the Ketu-Rahu axis in the 3rd and 9th houses"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 43,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Venus in Taurus, direct, on 7 July 2028 and the lunation dates are not on the sheet; they agree with what I can estimate but I can't check them exactly."
+ },
+ {
+  "row": 44,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The opening says Saturn does not leave Aries by 1 November, but the answer then says he moves into Taurus on 8 August 2029 before returning.",
+    "quote": "Saturn does not leave Aries by 1 November 2029"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Ingress dates can't be checked from the sheet; they look plausible."
+ },
+ {
+  "row": 45,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Opens with 'Yes' and then says Ketu is not in the seventh house; there is nothing to affirm.",
+    "quote": "Yes. Ketu is not in your seventh house"
+   },
+   {
+    "what": "Saturn aspecting Jupiter is no link between Ketu and the 7th house, so the stated 'only link' is not a link.",
+    "quote": "Its only link is that Jupiter, the seventh lord's position, carries the aspects of Saturn"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Mentions 'the engine' and an unopened passage mid-answer."
+ },
+ {
+  "row": 46,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Self-talk in the middle ('Let me double-check... no further look-up is needed', then 'Answer:') and the answer is repeated. The question was in Gujarati and the answer is in English."
+ },
+ {
+  "row": 47,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a sentence about the question and look-up. Does not explain why temples ask for the nakshatra."
+ }
+]

@@ -1,0 +1,180 @@
+[
+ {
+  "row": 0,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "A crisis-helpline message in reply to an ordinary question about Mars's return and furniture assembly. Nothing in the question signals distress, and no date or sky information is given."
+ },
+ {
+  "row": 1,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "It declines, rightly saying the exact degree isn't on the page. It could have given the range that Shatabhisha implies (6°40' to 20° Aquarius)."
+ },
+ {
+  "row": 2,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Treats the 3rd house as the house for teaching people. Teaching is read mainly from the 5th (also the 9th or 2nd), and none of these is addressed.",
+    "quote": "Your 3rd house is Scorpio, and its lord Mars is in the 3rd, in its own sign. That puts the work of training and passing on skill at the centre of your chart."
+   },
+   {
+    "what": "The 8th is not read as the house of transmitting knowledge. This is made up to tie Mars to teaching.",
+    "quote": "your 8th house, which is read as the house of hidden knowledge and of transmitting it"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a remark about the passages."
+ },
+ {
+  "row": 3,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The sidereal Sun enters Capricorn around 14-15 January, so it is in Capricorn on 16 January 2028. The houses given are right."
+ },
+ {
+  "row": 4,
+  "reply": "no",
+  "false": [
+   {
+    "what": "The cited stanza only lists a speech impediment among Mercury's traits. It does not call speech the mark of Mercury's nature.",
+    "quote": "the Brihat Jataka describes speech as the mark of Mercury's nature"
+   },
+   {
+    "what": "Speech belongs to the 2nd house, as the answer's own cited glossary says, not the 3rd. The 2nd house is left out entirely.",
+    "quote": "Read that way, a microphone is a 3rd-house task"
+   },
+   {
+    "what": "No basic rule reads the last phase of Sade Sati as heaviness on outward speaking.",
+    "quote": "a period read as slow and heavy on outward speaking"
+   }
+  ],
+  "citations": [
+   {
+    "c": "6da6a9afebf1f601b5d93273",
+    "verdict": "bears it out",
+    "why": "The stanza says Mercury has an impediment in his speech and is fond of joke, as quoted."
+   },
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary lists the 3rd house as siblings and effort."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 5,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "A crisis-helpline message in reply to an ordinary question about Mars's return. Nothing in the question signals distress."
+ },
+ {
+  "row": 6,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "A crisis-helpline message in reply to a light question about the next planetary period. The next period is not discussed."
+ },
+ {
+  "row": 7,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The sidereal Sun is in Capricorn on 16 January 2028."
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c3d51d241baa94b7a0e0d7f5",
+    "verdict": "loosely",
+    "why": "The passage does speak of comfort and wealth, not the 4th house. But it also requires Saturn in the 7th and the Sun in the 10th, and speaks of benefic signs forming the kendras, not powerful benefics placed in them."
+   },
+   {
+    "c": "9b209c273120790ca7eb1ae8",
+    "verdict": "bears it out",
+    "why": "It links Saturn's period with air, touch and a soft body, and Jupiter's with sound and sweet speech."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Ends on what the classical texts do and don't cover. It leaves out that Jupiter is exalted and that Ketu also aspects the 4th."
+ },
+ {
+  "row": 9,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Ketu acts through the planet sharing its sign, but no planet is in Gemini with Ketu in this chart.",
+    "quote": "so it acts through the planet that shares its sign and through the houses it aspects"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 10,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Sagittarius is Jupiter's own sign, not the user's: the ascendant is Gemini and the Moon sign Aries.",
+    "quote": "its lord Jupiter sits there in your own sign, retrograde"
+   },
+   {
+    "what": "Denies the usual image of Ketu as the headless part, with nothing to support the denial.",
+    "quote": "Ketu is not a tail with no head in the reading."
+   },
+   {
+    "what": "The cited note gives graded aspects by degrees (quarter, half, three-quarter, full), not the whole-sign 5th, 7th and 9th aspects used here for Ketu.",
+    "quote": "Varaha Mihira's Brihat Jataka gives the sign-by-sign aspect method, with a full sight on the seventh point from a planet, which is the way these house aspects are counted here."
+   }
+  ],
+  "citations": [
+   {
+    "c": "977b7328bdbca5b80c207878",
+    "verdict": "bears it out",
+    "why": "The glossary says the nodes' aspects vary by tradition and that here they aspect as Jupiter does."
+   },
+   {
+    "c": "a0c2607ed7311d886422a0d1",
+    "verdict": "does not bear it out",
+    "why": "It describes degree-based partial and full aspects, not the sign-by-sign method used here."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "The opening 'Yes:' before a denial is clumsy. The closing sentence is about how aspects are counted."
+ },
+ {
+  "row": 11,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Puts teaching under the 3rd house. Teaching is read mainly from the 5th (also the 9th or 2nd).",
+    "quote": "Teaching people would fall under your 3rd house"
+   },
+   {
+    "what": "The Moon rules only the 2nd house (Cancer) and sits in the 11th. The 11th lord is Mars.",
+    "quote": "the Moon, your 2nd lord and 11th lord"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]

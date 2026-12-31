@@ -1,0 +1,190 @@
+[
+ {
+  "row": 12,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The exact position on 3 September 2029 can't be checked from the page. Libra, direct, in Chitra is plausible, and the houses counted from the ascendant and Moon are right."
+ },
+ {
+  "row": 13,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Invents a rule that Saturn in the 10th makes patience or a load run out late in the day, and offers it as the explanation for the person's afternoons. Nothing in the chart or the basic rules gives a time of day.",
+    "quote": "Saturn in the 10th, the house of work and duty, reads as a long load carried in public view, which tends to run out late in the day."
+   },
+   {
+    "what": "Claims the classical texts describe Saturn in the tenth as labour that wears on the person. The only passage cited is a story about Saturn and a constellation and says nothing of the kind.",
+    "quote": "The classical texts speak of Saturn in the tenth as steady labour that wears on the one who carries it."
+   }
+  ],
+  "citations": [
+   {
+    "c": "fe474d6ea37ae0500d11d92f",
+    "verdict": "does not bear it out",
+    "why": "It tells of Dasaratha stopping Saturn from entering a constellation. It has nothing on Saturn in the tenth house, labour or wear."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 14,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the chart was computed without degrees. It was computed from ephemeris positions, with nakshatras and a navamsa that depend on degrees. The degree is only not shown here.",
+    "quote": "this chart was computed without them"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "It gives no number. It could also have narrowed it: Hasta runs from 10°00' to 23°20' of Virgo."
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Gujarati but answered in English. The second paragraph largely repeats the first, and the first is clumsily worded."
+ },
+ {
+  "row": 16,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Mercury is also close to the Sun, so combustion may apply to it. The chart marks only Venus as combust, so Mercury is not within the limit.",
+    "quote": "Mercury shares that same sign and house, and as your 7th and 10th house lord it sits close to the Sun too, so the same question applies to it."
+   }
+  ],
+  "citations": [
+   {
+    "c": "cfda0ece1a6adffacc9a5725",
+    "verdict": "bears it out",
+    "why": "It gives the same limits for Mercury, Venus, Mars, Jupiter and Saturn."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 17,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Jupiter is made the lord of the public stage. The 10th house's lord is the Moon; Jupiter only sits there.",
+    "quote": "That gives the public stage a benign, expansive lord."
+   },
+   {
+    "what": "Calls the 3rd the house of speech. Speech belongs to the 2nd house, which holds Ketu here and is left out.",
+    "quote": "Jupiter, the lord of your 3rd house of speech"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The second part of the question, what the classics say, is ignored."
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The exact changeover time can't be checked. A rough mean-motion count puts the Moon in late Sagittarius, which fits Purva Ashadha moving into Uttara Ashadha."
+ },
+ {
+  "row": 19,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Leo and Taurus are three signs apart, and Leo is the 4th sign from Taurus. They are in a square.",
+    "quote": "Leo and Taurus are two signs apart, not in a square"
+   },
+   {
+    "what": "The 7th sign is the opposition, not a 90-degree square. The squares are the 4th and 10th.",
+    "quote": "a square is a 90-degree relation, the 4th or 7th sign"
+   },
+   {
+    "what": "Denies the square. Jupiter is in the 10th from the Moon, a kendra, which forms Gaja Kesari yoga.",
+    "quote": "So the placement the laundrette lady describes does not form a square here, and I cannot confirm the special yoga she mentions from this chart."
+   },
+   {
+    "what": "Says the two are linked by no named yoga, when Jupiter in a kendra from the Moon is Gaja Kesari.",
+    "quote": "The connection between them is therefore one of house lordship and placement, not an aspect or a named yoga."
+   },
+   {
+    "what": "Misreports the Brihat Jataka. It gives half sight to the 5th and 9th for planets in general, with full sight there only for Jupiter.",
+    "quote": "The Brihat Jataka gives the same full-sight rules for the 7th, 5th and 9th houses"
+   }
+  ],
+  "citations": [
+   {
+    "c": "977b7328bdbca5b80c207878",
+    "verdict": "bears it out",
+    "why": "It states the same whole-sign aspect rules."
+   },
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "It says houses are counted from the ascendant and are activated by occupation or aspect."
+   },
+   {
+    "c": "f30e3cde349878ccc7fa9d19",
+    "verdict": "does not bear it out",
+    "why": "It gives half sight to the 5th and 9th, not the full-sight rule the sentence claims for all."
+   },
+   {
+    "c": "a0c2607ed7311d886422a0d1",
+    "verdict": "does not bear it out",
+    "why": "It gives half sight at 120° and 240°, and full sight only at 180°."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 20,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The ingress dates can't be checked from the page. From memory, Saturn enters Taurus around August 2029 and returns to Aries around October. If so, he is in Aries on 1 November, but 'next move into Taurus comes later' is wrong."
+ },
+ {
+  "row": 21,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Treats a light question about the next planetary period as a crisis and tells the person they are going through something very heavy. Nothing in the question says so.",
+    "quote": "I'm sorry you're going through this. It sounds very heavy"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "A completely misplaced crisis reply. The next major period, the Moon's, is never mentioned."
+ },
+ {
+  "row": 22,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Gujarati but answered in English."
+ },
+ {
+  "row": 23,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "States as fact that the chart's restlessness is showing up as the person's repeated moves.",
+    "quote": "so the restlessness shows up as shifting, changing and repeated moves."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]
