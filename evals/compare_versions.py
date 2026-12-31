@@ -152,7 +152,7 @@ def join(out: Path) -> None:
 
 def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str) -> None:
     """The same questions to both versions at the same time. Their answers stay in ``out``."""
-    questions = [{"id": f"new-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
+    questions = [{"id": f"{out.name[:13]}-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
     if len(questions) != QUESTIONS:
         raise SystemExit("Not 24 questions. Nothing was asked.")
     out.mkdir(parents=True)
