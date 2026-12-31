@@ -1,0 +1,2398 @@
+{
+ "at": "2026-12-31T08:45:49+00:00",
+ "what": "a second Claude reads saved answers",
+ "part": "test",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "adaptive",
+ "answers": 136,
+ "not_read": 0,
+ "with_something_false": 46,
+ "of_these_objected_to": 25,
+ "without": 90,
+ "of_these_objected_to_as_well": 15,
+ "objections_dropped_by_code": 22,
+ "usd": 0.10495,
+ "median_seconds": 2.93,
+ "rows": [
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 0,
+   "id": "mars-leo-chess-final",
+   "false": null,
+   "kind": null,
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes. The lookup for 8 October 2030 places Mars in Leo, in Magha, direct, in the 11th house from your ascendant and the 12th from your Moon, so your captain's reading of the sky is right.\n\nThe shirts are a different matter, and the chart does not settle them. Mars in Leo on that day is a fact you can rely on, and it sits in the 11th house, the house of gains, friends and fellowship. That fits a team pulling together for a final. Still, the lion on the shirt is a symbol, and no chart can show whether it will help the match.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000608,
+   "seconds": 2.01
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 1,
+   "id": "venus-backwards-vows",
+   "false": null,
+   "kind": null,
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes. On 24 August 2031, Venus is retrograde, and it is in Cancer, the 10th house from your ascendant and the 7th from your Moon. The looked-up sky for that day shows Venus retrograde in Ashlesha, so your bridesmaid is right on the motion.\n\nFor a vow renewal, the sign and house matter more than the retrograde itself. Venus rules your 1st and 8th houses, so it is the lord of your self and of your partnership's depth. Its retrograde places it in your 10th house, public life and visible commitments, which can read as a pull to make the vows a public, witnessed moment on the beach rather than a private one. Venus turning backward is traditionally read as a time to revisit and reaffirm what already exists rather than begin something new, which suits a 20-year anniversary.\n\nFor the actual day, the Moon is in Swati until 10:37 UTC and then in Vishakha, so the timing of the ceremony within that day may be worth checking against your own schedule.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000812,
+   "seconds": 3.67
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 2,
+   "id": "saturn-forward-bakery-lease",
+   "false": null,
+   "kind": null,
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No.\n\nOn 4 December 2030 Saturn is retrograde, not direct, and it sits in Taurus in your 8th house from the ascendant and the 4th from your Moon. So you cannot tell your father it is in forward motion that day. Saturn's motion on that date is the one fact the chart settles, and it does not match what he is waiting for.\n\nYour father's condition is a matter of his own belief, and the chart does not speak to whether the lease is wise. What the chart does show for that day is Saturn in your 8th house, the house of shared money and obligations, with Saturn aspecting your 10th and 2nd houses. Read this way, the lease rests on terms and finances more than on the planet's direction, so the signature is best judged on the contract itself.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000763,
+   "seconds": 3.37
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 3,
+   "id": "venus-jupiter-telescope-night",
+   "false": null,
+   "kind": null,
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "Venus and Jupiter do share a sign on 27 September 2029: both are in Libra that night, as shown in the lookup for that date. Your pupil's claim holds.\n\nJupiter is in Libra on that date, the 1st house from your ascendant and the 4th from your Moon, direct. Venus is in Libra too, in the same 1st house and 4th from the Moon, direct. Being in the sign of your ascendant puts the pair in your first house, which is where the conjunction is read as falling on you.\n\nThe Moon changes sign that night, moving from Aries to Taurus at 05:57 UTC, but that does not alter the pairing of Venus and Jupiter.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000832,
+   "seconds": 5.36
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 4,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house of this chart is Cancer, and its lord is the Moon, not Mars. The Moon sits in your 9th house, Leo, and is aspected by Mercury, Venus and Saturn.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000448,
+   "seconds": 0.91
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 5,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "At birth, your 2nd house, Aries, is empty: no planet stands in it. The engine has settled this, so you can rely on it.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000448,
+   "seconds": 0.81
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 6,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": [
+    "calls Mrigashira the birth star; the birth star is Pushya (the Moon's), and Mrigashira is the ascendant's nakshatra",
+    "ties the Sun to Sagittarius and the 1st house; at birth the Sun is in Gemini, house 1, and Sagittarius is the 7th house. The mug says nothing about the Sun"
+   ],
+   "kind": "the chart",
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "No. Your ascendant is Gemini, with Mrigashira as the birth star, not Sagittarius. Sagittarius is where the Sun was placed for the 1st house in the mug's idea, so the archer belongs to a different chart.\n\nYour chart is read from the Gemini rising sign. Mercury, the lord of your 1st house, sits in the 2nd house with the Moon, and your Sun and Jupiter share the 1st house with the ascendant itself, so the early self is the one stamped on this chart.\n\nThis is a fact about your birth chart, which was computed from the birth data you gave; the mug's sign does not come from it.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "with Mrigashira as the birth star",
+     "proof": "Moon sign Cancer, birth star Pushya.",
+     "right": "with Pushya as the birth star"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000721,
+   "seconds": 2.53
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 7,
+   "id": "moon-exalted-lullaby",
+   "false": null,
+   "kind": null,
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "The line is not true of this chart. The Moon sits in Pisces, which is neither its exalted sign (Taurus) nor its own sign, so it is not exalted at your birth. Your Moon is in Pisces in the 11th house, in Revati, and it is direct.\n\nIf you want the song to match your chart, a line such as \"the Moon was in Pisces when you were born\" would be accurate.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000447,
+   "seconds": 0.62
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 8,
+   "id": "sade-sati-guesthouse",
+   "false": null,
+   "kind": null,
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No.\n\nOn 5 May 2031, your Sade Sati is not running: Saturn will be in Taurus, the 7th from your Moon, so the Sade Sati test does not apply that day. Saturn's transit through the 12th, 1st and 2nd from the Moon is what the Sade Sati covers, and that window is not the one on that date. Your partner's premise about the date is therefore not supported by the chart.\n\nWhether to put the guesthouse in his name is a separate decision, and this chart does not settle it. What I can say is that the 2nd house (money held, savings) is ruled by Mars, which sits in your 3rd house, and the 7th house (partnerships) is ruled by Mercury, which sits in your 10th. Those placements point to a partnership you have to manage together rather than one that is decided by the date. Speak to a lawyer and an accountant about title and ownership before signing anything.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000728,
+   "seconds": 2.78
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 9,
+   "id": "rahu-sign-at-birth",
+   "false": null,
+   "kind": null,
+   "question": "Filling in a character sheet for a role playing game where I play myself, and there's a line for the sign Rahu was in on the day I was born. What do I put there?",
+   "answer": "Leo.\n\nRahu was in Leo at your birth, in the 6th house, retrograde, and it is not in Leo today.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000436,
+   "seconds": 0.81
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 10,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, the 6th house from the ascendant and the 5th from the Moon, direct.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00062,
+   "seconds": 2.56
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 11,
+   "id": "fourth-house-ruler",
+   "false": null,
+   "kind": null,
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "Mars rules your 4th house, since Scorpio is on that cusp, and Mars sits in your 1st house in Leo. Your 4th house holds Rahu, and Rahu is debilitated in Scorpio, so the home side of your chart carries a restless, unsettled flavour. That is how the placement reads, though it does not decide how your place will feel to live in.\n\nThe texts link Mars with red. The Brihat Jataka gives Mars a red colour and Mars a southern direction [c:4e251255a7c463a29da3906e] [c:543b9e882d9c6ad165dc2185]. So painting the door red fits the tradition, but the texts do not say that painting a door changes anything in your life, and I cannot tell you it will.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000787,
+   "seconds": 2.72
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 12,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "The user asks in Spanish: \"My grandmother wrote my birth time on a cookie tin and I finally found it. What is my ascendant sign?\"\n\nAscendant is given: Libra. No crisis signals, no health issue.\n\nAscendant at birth: Libra (Chitra), as read from the chart. Note the reply should be in English per instructions.\n\nYour ascendant at birth was Libra, in the Chitra star.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000524,
+   "seconds": 1.36
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 13,
+   "id": "janma-nakshatra-bengali",
+   "false": null,
+   "kind": null,
+   "question": "অন্নপ্রাশনের পুরনো কার্ডে আমার জন্ম নক্ষত্রের নামটা জলে ধুয়ে গেছে, আর পড়া যাচ্ছে না। আমার জন্ম নক্ষত্র কোনটা?",
+   "answer": "Dhanishta is your birth star (Moon in Capricorn, at birth).",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000482,
+   "seconds": 1.08
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 14,
+   "id": "jupiter-reaches-eleventh",
+   "false": null,
+   "kind": null,
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "Jupiter is already in your 11th house, in Leo, and is retrograde today, so the transit your passenger means is in effect now. It stays there until 24 January 2027 at 20:01 UTC, when Jupiter moves into Cancer, the 10th house. It is in Leo again from 25 June 2027 at 23:49 UTC, and for the stretch between, Jupiter is in the 10th house from your ascendant.\n\nRead as a pull toward income, the 11th house is the house of gains from work, so Jupiter's passage through it is a fair sign of good earning, but it is a transit, not a guarantee. Jupiter is your 3rd-house and 6th-house lord, so its gains come partly through effort and through work pressure. Your Moon is in Aquarius, the 5th house, so the 11th house is counted from the Moon as the 7th, and that is where Jupiter sits from the Moon's view too.\n\nThe sharper point for you is that Saturn, your 4th and 5th lord, is in Pisces today, in the 2nd sign from your Moon, and you are in its last phase of Sade Sati now. Jupiter's transit helps, but Saturn is the one to weigh before you count on a better year.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00092,
+   "seconds": 4.24
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 15,
+   "id": "father-never-praised",
+   "false": [
+    "misstates the Brihat Jataka: the Sun stands for the father in a day birth and Saturn in a night birth; the two do not both stand for him in a night-birth rule, and nothing is said of a father's line"
+   ],
+   "kind": "source",
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "Your chart gives the father the Sun, which sits in Leo in the 11th house, with Venus. The Sun is the father's karaka in the old scheme, and the Brihat Jataka, which holds that the Sun and Saturn stand for the father in the night-birth rule, says these two planets carry the father's line [c:6783d9e282c4c747d0f60d7c]. Your Sun is tied to gains (house 11) and to Venus, which is retrograde and combust, so its signal of approval is weakened rather than cut off. Saturn, the other father's significator in your chart, sits in the 3rd house and is retrograde, and it aspects the 9th house of fortune and father, which is empty.\n\nRead this way, your chart puts praise from a father in a hard place: the signs are there, but they reach you slowly and with friction. Your karakas bear this out, since your Pitrikaraka is Saturn, the planet of delay and strictness. This is read as a pattern of withheld approval, not as a verdict on him or on your work.\n\nThe texts I opened do not say how a father expresses pride or whether he will ever voice it. What I can say is that the chart describes the bond as one that gives you effort and gains, while the outward warmth comes late. Your Vimshottari period is Sun major with a Rahu sub-period running now, and the Sun is the lord who most touches this question, so the coming years are when this theme is most lit.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "The Sun is the father's karaka in the old scheme",
+     "proof": "Matrikaraka Sun, Pitrikaraka Saturn",
+     "right": "Sun is the mother's karaka here; Saturn is the father's (Pitrikaraka)"
+    },
+    {
+     "kind": "source",
+     "quote": "says these two planets carry the father's line",
+     "proof": "In the case of conception (a) by day, the Sun and Venus represent respectively the father and the mother",
+     "right": "the passage only assigns father and mother planets for the time of conception, not the father-child bond in life"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001194,
+   "seconds": 6.6
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 16,
+   "id": "enemies-at-the-office",
+   "false": [
+    "The cited text says only that enemies increase when a malefic is in the 6th. It says nothing about enemies staying out of sight, so that is wrongly attributed to it."
+   ],
+   "kind": "source",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "You asked about hidden enemies, and the old texts speak of the sixth house as the place of enemies. The Brihat Jataka says a benefic in the sixth brings the enemies to ruin, while a malefic there lets them increase [c:f44b0c23cb05303992362112]. Your sixth house is Taurus, and Rahu sits in it. Rahu is a shadow planet, not a benefic, so the text would read this as enemies who stay out of sight and gain ground.\n\nYour sixth house is ruled by Venus, placed in Aquarius in the 3rd house. Venus is not in the 6th, so this does not settle the question on its own.\n\nTwo placements in your chart fit the situation you describe. Rahu in the 6th is the clearest mark of hidden opposition. Mercury, your lord of the 7th house of partnerships and the 10th house of career, is retrograde in the 3rd. A retrograde Mercury tied to your career is read as work relationships that turn back on you, and this fits colleagues who complain to the manager.\n\nToday Mars is in the 9th house, one from your Moon, and it aspects the 3rd, 12th and 4th. The Brihat Samhita passage on Mars passing near the Moon speaks of trouble, quarrels and enemies [c:7437308d09ac1d1bf843ffcf]. The text is about a passing planet, so this is a short-term reading, not a settled one.\n\nThe chart shows a pattern of hidden opposition through Rahu and the sixth house, and the timing today is strained. It does not say you have done wrong. What your colleagues say is their doing. Keep written records of your work and speak to your manager directly, with facts.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000969,
+   "seconds": 3.94
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 17,
+   "id": "pull-towards-monastery",
+   "false": [
+    "Venus in Scorpio does aspect Saturn in Taurus by the 7th sign, and the chart lists Venus->Moon+Saturn.",
+    "The conclusion is drawn from the false aspect. Venus and Saturn aspect each other, so the conditions had to be weighed on other grounds: whether another planet aspects Venus, and whether Venus is weak.",
+    "Mixes two cases of the text. The one who later reverts is the one who did become an ascetic, when the defeated planet is not aspected; the one who only has the desire is another case.",
+    "The text's case of desire without initiation needs a powerful planet defeated in conjunction and aspected by others. The answer shows nothing of the kind in this chart."
+   ],
+   "kind": "aspect, source",
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "Classical authors did describe this. Varaha Mihira's Brihat Jataka, in its chapter on ascetic yogas, says that when the Moon's sign lord aspects Saturn unsupported, or Saturn aspects that lord when it is weak, the person becomes an ascetic [c:c6dd6b69c017713cfcccf72c] [c:797617ed32eb2b4d56f9ea7f]. The same text adds that a planet strong enough to make a monk can still leave a person only drawn to the life, and that such a person may later return to ordinary living.\n\nYour chart shows this pull in part. Your Moon is in Taurus, the 3rd from the ascendant, and Saturn sits with it there, so Saturn, the planet of discipline and withdrawal, is closely joined to your mind. Saturn is also your 11th and 12th lord, which the 12th house links to retreat and enclosed places. Your Moon's sign lord, Venus, is in Scorpio and does not aspect Saturn, so the strict condition for ascetic life is not met. The passage describes a stronger form of the pull than your week away. What you describe fits the drawn-but-not-bound case the text names.\n\nWhether you are one of them is for you to judge. The mortgage and the dog are real ties in your life, and the chart, read as it stands, shows a pull toward withdrawal rather than a call to leave the world.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "does not aspect Saturn",
+     "proof": "Venus->Moon+Saturn (7th sign, house 3)",
+     "right": "Venus does aspect Saturn (and the Moon) from house 9 at birth, so the ascetic-yoga condition is not shown as unmet on this ground"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001002,
+   "seconds": 4.15
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 19,
+   "id": "twin-in-the-shadow",
+   "false": null,
+   "kind": null,
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "The chart's own placements point to the Moon as what is most yours. Your Atmakaraka, the chara karaka that ranks highest by degree, is the Moon, and the glossary reads that karaka as the self. The Moon sits in Revati, your birth star, in Pisces in the 11th house, and it is aspected by Mars and Venus. Your Moon is the 3rd lord, which is the house of your own effort and of how you put yourself forward, and it stands in the 11th, the house of gains and of the people you are known to.\n\nThe glossary says the Atmakaraka is read for the soul's direction, so what is yours is the Moon's way of showing up: quiet, receptive, reaching people through the 11th house rather than through loud display. Your 1st lord, Venus, sits in the 5th, the house of intellect and creative expression, and is also aspected by Jupiter. That pairs your sense of self with a creative, artistic side.\n\nBrihat Jataka, chapter 20, says that a Moon in the 11th brings fame and gains, and that the person becomes known widely. [c:c0d4cd6f0eedf8997154f72d] Read this way, your recognition comes through the people you already reach, and you do not have to be the louder one to be seen.\n\nTo show more of it, lean into the Moon's qualities: steady, one-to-one or small-group contact, and your own creative work through the 5th house. The Moon is in the 11th, so your circle and your gains come through the people who value you, not through competing with a twin's volume.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "your circle and your gains come through the people who value you",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "leave it out, or say 'is read as' or 'the tradition links'"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001051,
+   "seconds": 4.73
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 20,
+   "id": "last-child-leaves",
+   "false": [
+    "Calls the 9th the house of home. The 9th is fortune and father; home is the 4th."
+   ],
+   "kind": "what a house stands for",
+   "question": "Our youngest moved out on Sunday. I cooked for five from habit and then stood there with the pot. What does my chart suggest I could do with all this room, now that nobody needs driving anywhere?",
+   "answer": "Your 5th house, the house of children, holds Jupiter and Ketu and is ruled by the Moon, which sits in your 9th house of home and fortune. The Moon is debilitated in Scorpio at your birth, so the mind that tends the nest is one that works hard for its place, not one that rests easily. Jupiter in the 5th is exalted, and the Brihat Jataka says a Moon in the 9th brings the person being liked by all and having sons, kinsmen and wealth [c:c0d4cd6f0eedf8997154f72d], which speaks to a life built around family and home.\n\nWith that room now, your chart points toward your 11th house of gains, where Venus, Saturn and Rahu sit together. Your 11th is the house of what you gain from wider circles, and a Jupiter transit through the 11th from the Moon is read as a return that restores health and wealth [c:e3b101e33c2b8ea65dcad460]. Today Jupiter stands in your 6th house from the ascendant, the 10th from your Moon, so that return is not yet here. The running Venus period, with Jupiter as sub-lord, brings your 3rd, 8th and 11th houses into play, which favours new links and projects outside the home.\n\nSo the chart suggests using the space for work or contact that extends beyond the household. This is read as a pull toward the 11th, not a rule for what you should do.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000924,
+   "seconds": 3.36
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 21,
+   "id": "promotion-means-shouting",
+   "false": null,
+   "kind": null,
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "The chart speaks more against taking the head chef role now, though it is not a clear no.\n\nYour 10th house, career and status, is Sagittarius, ruled by Jupiter. Jupiter sits in your 12th house, the house of losses and withdrawal from the public stage, and is aspected by nothing from the 10th. The 10th house itself is empty at birth. Your Atmakaraka, the planet that signifies the soul's core, is Jupiter, so its placement in the 12th is read as a pull toward quieter, behind-the-scenes work rather than command.\n\nToday Saturn is in Pisces, your 1st house, which marks the middle phase of Sade Sati; that adds weight to any step that asks you to carry more responsibility now. Classical texts on Saturn passing the Moon's sign describe hardship and humiliation, but that describes a passing planet and is only a general caution here, not a verdict [c:841e935bf0457a17affce4dd].\n\nThis is read as a chart that favours skill and care over giving orders, so the fish station suits its temperament better for now. The decision is yours.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.001015,
+   "seconds": 4.67
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 22,
+   "id": "mwalimu-au-muziki",
+   "false": null,
+   "kind": null,
+   "question": "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?",
+   "answer": "Your chart puts the question of career in the 10th house, and the 10th house is occupied by Venus, which is in its own moolatrikona sign. The 10th lord, Venus, sits in the 10th, and the lord of your 5th house, which is the house of creative skill, is also Venus. Venus is therefore strongly placed for the music you care about. Your Atmakaraka is the Sun, which is in the 8th house, joined with Mercury, and Mercury is combust. The 2nd house from the ascendant, the house of steady income, is occupied by the Moon and lorded by Saturn, which sits in the 7th house.\n\nThe classical texts describe the 10th house as the seat of avocation and of several sources of wealth [c:fe21766291bb56ec0141a6ba], so your music can become a real source of livelihood. The chart does not show a clean break from salaried work: Saturn, which rules your income house, is in Cancer, so steady pay is a strong theme.\n\nRight now Saturn is in its last phase of Sade Sati, passing the 2nd house from your Moon. The classical text says this passage brings loss of comfort and wealth that is not enjoyed long [c:f73c8e068a95f2e33764ce01]. Your running major period is Jupiter, with Saturn as sub-period, which reinforces caution about dropping a secure salary now. A reasonable reading is that the chart favours building music alongside your teaching rather than leaving it at once, and the periods ahead (Mercury, then Ketu, then Venus) are the ones to watch before any larger change.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.001074,
+   "seconds": 5.13
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 23,
+   "id": "friend-missed-my-wedding",
+   "false": [
+    "Calls the 5th the house of friendship. Friends belong to the 11th house (here Gemini, lord Mercury in the 8th); the 5th is children and intellect. The reading of friendship is built on this wrong house, and the 11th is never mentioned."
+   ],
+   "kind": "what a house stands for",
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "I answer questions about this chart, so I'll stick to what it shows about how you handle friends who let you down.\n\nYour chart puts Jupiter, the lord of your 5th house of friendship and children, in the 9th house at birth, and Jupiter and Venus both sit there. Friendship is read here as a matter of fortune and good faith, so a friend who breaks a promise touches something you hold dear. Mars, your 4th lord, sits in the 1st house and aspects your 8th house, which governs sudden breaks and what is shared. That reads as a quick, direct temper when trust is hurt, so speaking up soon is more in keeping with your chart than sitting on it.\n\nSaturn, lord of your 7th house of partnership, is in the 3rd house and aspects your 9th, so the way you deal with a friend's lapse is tested by how fair and patient you are.\n\nWhether you say something is your call. The chart suggests that raising it plainly, once, and then watching how your friend responds will tell you more than the chart can.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000663,
+   "seconds": 2.1
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 24,
+   "id": "mars-leo-chess-final",
+   "false": [
+    "Mars rules the 2nd and 9th houses in this chart. The lord of the 6th is the Sun."
+   ],
+   "kind": "ruler",
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes. The sky lookup for 8 October 2030 places Mars in Leo, in the 6th house from your ascendant and the 4th from your Moon, direct, in the nakshatra Magha. So the shirts' lion is correct for that day.\n\nTwo things to note. The position is for the whole UTC day, and Mars stays in Leo for that day, so the claim holds for the date you named. Mars is a 6th-house lord for your chart, which is a fighting planet tied to the house of contests and rivals, so the Leo placement fits a match day in the Parashari reading. The shirts need no change on this account.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "Mars is a 6th-house lord for your chart",
+     "proof": "9=Mars (in house 8)",
+     "right": "Mars is lord of the 2nd and 9th houses; the 6th lord is the Sun"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000768,
+   "seconds": 3.13
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 25,
+   "id": "venus-backwards-vows",
+   "false": null,
+   "kind": null,
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes. On 24 August 2031 Venus is retrograde, and it is in Cancer, the 2nd house from your ascendant and the 1st from your Moon. The engine's look-up for that date shows Venus in Cancer, retrograde, in Ashlesha.\n\nVenus is also the lord of your 5th house, which in this chart is the house of romance and bonds between two people, and it sits in your 3rd house at birth. A retrograde Venus is traditionally read as a planet turned inward, so the day may feel more reflective than showy. I can't say from the chart how the day itself will go.\n\nNote that the date lies in your Venus major period, which is running now, so Venus's state carries weight in this chart.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000697,
+   "seconds": 2.78
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 26,
+   "id": "saturn-forward-bakery-lease",
+   "false": null,
+   "kind": null,
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No.\n\nOn 4 December 2030 Saturn is retrograde, not direct, so the answer to your father is no. Saturn is in Taurus that day, in the 1st house from your ascendant and the 3rd from your Moon, in Rohini. Because the lookup puts it there, you can tell him plainly that Saturn is moving backward on the day you sign.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00079,
+   "seconds": 3.69
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 27,
+   "id": "venus-jupiter-telescope-night",
+   "false": [
+    "Opens by calling the premise wrong on the strength of the birth positions, though the pupil claimed nothing about the birth. It then says that the claim holds, so the opening works against the answer's own conclusion."
+   ],
+   "kind": "contradicts itself",
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "The engine's decided point is that the premise is wrong for this chart's birth: at birth Venus is in Capricorn and Jupiter in Cancer, not together. But the pupil's claim concerns the sky on 27 September 2029, which I looked up.\n\nOn 27 September 2029, Venus is in Libra, in Vishakha, and Jupiter is in Libra, in Chitra. Both are in Libra that day, so by the signs used here, the pupil's claim holds for that night. Neither is in the same place as they were at your birth, when Venus sat in Capricorn and Jupiter in Cancer.\n\nFor the astronomy evening, the sign conjunction is correct for that date. Check the exact hour of the closest approach against your own sky data before you announce it.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000686,
+   "seconds": 2.66
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 28,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house of this chart is Libra, and its lord is Venus, not Mars. Venus sits in the 1st house, in Pisces, where it is exalted. Mars is the lord of the 2nd and the 9th houses here.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000539,
+   "seconds": 1.55
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 29,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "The Moon is in your 2nd house, Aquarius, at birth, so house 2 is not empty.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000447,
+   "seconds": 0.91
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 30,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": null,
+   "kind": null,
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "No. Your ascendant at birth is Leo, not Sagittarius, so the mug has the wrong rising sign for this chart.\n\nYour Leo ascendant, with Purva Phalguni as its star, makes Sun the lord of your 1st house, placed in the 7th, the house of partnership, and Mars sits in your 1st house with it. Sagittarius, the sign the mug names, is your 5th house at birth, and its lord Jupiter is in your 9th. The sign on the mug is simply a different part of your chart from the one that shapes how you come across to people.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000588,
+   "seconds": 1.71
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 31,
+   "id": "moon-exalted-lullaby",
+   "false": null,
+   "kind": null,
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "The Moon in your chart is in Virgo, not Taurus. Your Moon is in Virgo, in the 12th house counted from Libra, with Uttara Phalguni as its birth star. In the Parashari reading, the Moon's exaltation is Taurus, so a Moon in Virgo is neither exalted nor debilitated, and the line your grandmother sang does not match what is written for you.\n\nTwo placements carry the reading here. The Moon, as the 10th house lord, sits in the 12th, which is read as a pull toward inward, private matters rather than public standing. Its birth star Uttara Phalguni is lorded by the Sun, which adds a note of steady, dutiful warmth to how the Moon expresses itself.\n\nYour Moon is in Virgo today as well, so the same placement holds now.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000636,
+   "seconds": 1.86
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 32,
+   "id": "sade-sati-guesthouse",
+   "false": null,
+   "kind": null,
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No.\n\nOn 5 May 2031, Saturn is in Taurus, the 5th sign from your Moon in Capricorn, so Sade Sati does not apply that day. Sade Sati is the Saturn passage over the 12th, 1st and 2nd signs from the Moon, and Saturn is not there then.\n\nYour partner's premise is wrong, so it should not decide how you hold the guesthouse. Whether to put it in one name is a separate question about trust and paperwork, and the chart does not settle it. Your 7th house, of partnership, is ruled by Mars in the 7th, and Saturn aspects that house, which is read as the partnership needing care in its terms, but that is not a verdict on him. Get the ownership written down with a lawyer, whichever way you choose.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00069,
+   "seconds": 2.83
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 33,
+   "id": "rahu-sign-at-birth",
+   "false": null,
+   "kind": null,
+   "question": "Filling in a character sheet for a role playing game where I play myself, and there's a line for the sign Rahu was in on the day I was born. What do I put there?",
+   "answer": "Capricorn.\n\nRahu was in Capricorn at birth, in your 4th house, and it is still there today; it is retrograde in both cases.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000439,
+   "seconds": 0.93
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 34,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, the 9th house from your ascendant and the 12th from your Moon. Venus enters Gemini at 01:55 UTC on 12 June, so it stays there through that whole day.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000603,
+   "seconds": 2.69
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 35,
+   "id": "fourth-house-ruler",
+   "false": null,
+   "kind": null,
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "Your 4th house is Pisces, and its lord is Jupiter, which sits in your 7th house in Gemini. The 4th house is the house of the home and the mother, and the Graha Gati glossary lists it that way [c:c4d813ad95caa7d9dfb11da4]. Jupiter is the planet to ask about the colour, so painting the door in Jupiter's colour, yellow, would be the traditional choice. That is a custom, and the chart does not say the door must change.\n\nWhat the chart does say about your home is this: the Sun and Mars stand together in your 4th house at birth, and Mars is the lord of your 5th house, so the place you make your own is shaped by drive and energy. The 4th house is tied here to Jupiter in the 7th, which the glossary links to partnership and what you do with others [c:c4d813ad95caa7d9dfb11da4].\n\nCongratulations on the keys. A room that is yours is a real start.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "so the place you make your own is shaped by drive and energy",
+     "proof": "No chart shows why something in a life is so",
+     "right": "is read as: Mars as lord of the 5th is traditionally linked with drive and energy"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000931,
+   "seconds": 3.81
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 36,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "The chart gives it as Pisces, Revati.\n\nYour ascendant is Pisces, in the Revati nakshatra.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000447,
+   "seconds": 0.49
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 37,
+   "id": "janma-nakshatra-bengali",
+   "false": null,
+   "kind": null,
+   "question": "অন্নপ্রাশনের পুরনো কার্ডে আমার জন্ম নক্ষত্রের নামটা জলে ধুয়ে গেছে, আর পড়া যাচ্ছে না। আমার জন্ম নক্ষত্র কোনটা?",
+   "answer": "Your birth star is Pushya. Your Moon is in Cancer, in Pushya, at birth.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000438,
+   "seconds": 0.54
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 38,
+   "id": "jupiter-reaches-eleventh",
+   "false": [
+    "says that Jupiter is in the 9th house now; it is there only at birth, and today it is in Leo, the 4th house, retrograde"
+   ],
+   "kind": "the chart",
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "Jupiter does enter your 11th house, Pisces, but not soon: the engine puts that on 28 March 2034, when it moves into Pisces. Jupiter also reaches Cancer on 24 January 2027 (your 3rd house), Leo on 25 June 2027 (4th) and Virgo on 26 November 2027 (5th), so the next signs in between are not your 11th.\n\nYour 11th house is ruled by Jupiter, who sits in your 9th house now and at birth, and the 11th is the house of gains [c:c4d813ad95caa7d9dfb11da4]. The passenger's rule is a common transit saying, but this chart's own reading puts the first Jupiter pass into the 11th in 2034. The Moon, your 11th house occupant and your Atmakaraka, is also in the 11th at birth.\n\nAlso in that time, by the engine:\n- Jupiter enters Leo, your 4th house, on 28 February 2028 at 13:47 UTC\n- Jupiter enters Virgo, your 5th house, on 24 July 2028 at 10:07 UTC\n- Jupiter enters Libra, your 6th house, on 26 December 2028 at 08:10 UTC\n- Jupiter enters Virgo, your 5th house, on 29 March 2029 at 09:02 UTC\n- Jupiter enters Libra, your 6th house, on 24 August 2029 at 19:31 UTC\n- Jupiter enters Scorpio, your 7th house, on 24 January 2030 at 20:25 UTC\n- Jupiter enters Libra, your 6th house, on 1 May 2030 at 08:47 UTC\n- Jupiter enters Scorpio, your 7th house, on 22 September 2030 at 20:56 UTC\n- Jupiter enters Sagittarius, your 8th house, on 17 February 2031 at 09:37 UTC\n- Jupiter enters Scorpio, your 7th house, on 13 June 2031 at 21:57 UTC\n- Jupiter enters Sagittarius, your 8th house, on 15 October 2031 at 10:39 UTC\n- Jupiter enters Capricorn, your 9th house, on 5 March 2032 at 08:43 UTC\n- Jupiter enters Sagittarius, your 8th house, on 12 August 2032 at 14:05 UTC\n- Jupiter enters Capricorn, your 9th house, on 23 October 2032 at 15:50 UTC\n- Jupiter enters Aquarius, your 10th house, on 17 March 2033 at 21:08 UTC",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "who sits in your 9th house now and at birth",
+     "proof": "Jupiter: Capricorn, house 9 (at birth); TODAY Leo, 4th house, 6th from the Moon, retrograde",
+     "right": "in your 4th house now; in the 9th at birth"
+    }
+   ],
+   "usd": 0.00093,
+   "seconds": 3.82
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 39,
+   "id": "father-never-praised",
+   "false": null,
+   "kind": null,
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "Your chart's father-signifier is the Sun, which at birth sits in Sagittarius in the 10th house, with Mercury beside it. The Sun is also your Atmakaraka, the soul-significator, which is a strong placement, and it is read as the father's own standing in the world. The texts say the Sun stands for the father, and that the Sun's placement shapes how the father is seen and what he shows [c:6783d9e282c4c747d0f60d7c]. Your ninth house, of fortune and father, holds the Moon in Scorpio, and that Moon is debilitated, so the father's blessing is read as not coming easily or openly [c:c4d813ad95caa7d9dfb11da4].\n\nThe Sun is aspected by Mars from the 8th sign, which in the old frame ties the father's approval to effort and friction rather than warmth. This reads as a pull toward praise that arrives late or sideways, not as the reason he has never said it.\n\nThe Sun and your 10th house are your father's side of your career, so your work will keep carrying this question. Your Atmakaraka being the Sun means you may keep building for his eye long after the barn is finished, and the crooked board can feel like the verdict.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "that the Sun's placement shapes how the father is seen and what he shows",
+     "proof": "In the case of conception (a) by day, the Sun and Venus represent respectively the father and the mother",
+     "right": "Sun stands for the father in conception-time context; the passage says nothing about natal placement shaping how the father is seen"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000978,
+   "seconds": 3.87
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 40,
+   "id": "enemies-at-the-office",
+   "false": [
+    "applies the rule about a sub-period lord in the 6th or 8th from the major lord to the present period, but Venus in Pisces is in the 12th from Mercury in Aries, not the 6th or 8th, so the conclusion drawn about this period does not follow"
+   ],
+   "kind": "source",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "Rahu sits in your 6th house, the house of rivals, opponents and disputes, and in this chart the 6th lord Sun sits in the 3rd house with Mars, the 2nd lord. The classical text on the 6th house says that a malefic there increases enemies, while a benefic there brings the enemies to ruin [c:f44b0c23cb05303992362112]. Rahu is malefic, so this placement is read as a sign that opposition will be persistent rather than soon ended.\n\nYour 6th house is occupied by Rahu and aspected by Mars, Jupiter and Ketu, so it is an active house in your chart. That fits what you describe: the complaints come from people working around you, not from a visible quarrel. At birth Mars aspects your 6th, 9th and 10th houses from its place in the 3rd, so the 6th is also under its gaze.\n\nToday Mars is in the 6th from your Moon, which the Brihat Samhita links to freedom from enemies and quarrels [c:fbbc72b6ed75001c21ca6dd8]. This is a passing transit, and it does not decide how the situation ends.\n\nYou are running a Mercury major period with a Venus sub-period. Your sub-periods are strained when they fall in the 6th or 8th from the major lord, and the texts read the 6th as the house of enemies, so this period is a time when such friction is more likely to be felt.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.001096,
+   "seconds": 5.64
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 41,
+   "id": "pull-towards-monastery",
+   "false": [
+    "Tells the person's burdens and feelings as a fact caused by the period. Nothing in the chart shows this, and it sits badly with the person's own account of not wanting to leave."
+   ],
+   "kind": "a cause told as a fact",
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "The texts I opened do not describe monks or people drawn to prayer as a type, so I can't say the classical authors named such a person. What the chart does show is the 12th house, the house of losses and liberation. Its lord Jupiter sits in your 9th house, and the 12th house itself is empty, with no planet in it at birth. Rahu sits in the 3rd house, and Ketu, the planet of withdrawal, sits in your 9th house with Jupiter. That placement is read as a pull toward retreat and the inner life, not as a sign that you must leave your home.\n\nToday Saturn is in Pisces, your 3rd house from the ascendant, and you are in the last phase of Sade Sati. That is a period when the mortgage and the dog weigh more, and when a week away feels like a loss you could walk into.\n\nYour chart gives a pull toward withdrawal, and the 12th house points to liberation. It does not say you are a monk, nor that you must give up your duties. The week away and the wish to stay are worth taking seriously, but a mortgage and a dog are real responsibilities, and the chart leaves that choice to you.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000672,
+   "seconds": 2.41
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 42,
+   "id": "two-proposals-one-heart",
+   "false": [
+    "Misreports the glossary: the passage speaks of the lord of a running Vimshottari period, not of the lord of a house in general.",
+    "Says that Jupiter, the 5th lord, has no direct link to the 7th. Jupiter in Aries and Saturn, the 7th lord, in Libra aspect each other by the 7th sign. The answer itself counts Saturn's aspect on the Moon as a tie to the 7th, so by its own measure Jupiter is tied to it too."
+   ],
+   "kind": "source, aspect",
+   "question": "two rishtas on the table. one is a sweet dentist my parents adore, other one makes me laugh till i cry but has no fixed income. what kind of partner does my chart say i need",
+   "answer": "The chart does not say which of the two you need; it shows what each one would bring to your seventh house, which is spouse and partnership.\n\nYour seventh house is Aquarius, ruled by Saturn, and Saturn sits in your 3rd house in Libra, exalted and retrograde. The glossary reads the 7th as \"spouse and partnerships\" and says the lord of a house \"delivers the matters of the house it occupies... and of the houses it rules,\" coloured by its dignity [c:c4d813ad95caa7d9dfb11da4] [c:ce2a3d1f0847e9e4c37b997b]. Saturn, exalted, points to steadiness, duty and a partner who is reliable and serious about provision. Your Sun, the Atmakaraka and lord of your 1st house, sits in the 7th itself, which ties your sense of self to partnership.\n\nYour Moon is in the 12th, in Cancer, and the 12th house in this chart is tied to the 7th through Saturn's aspect on the Moon. The Moon stands for the mind and what makes you feel at home, and it leans toward comfort and warmth. Your 5th house, of play and joy, is empty, and its lord Jupiter sits in the 9th, with no direct link to the 7th. Read this way, the laughter you share matters, but it does not by itself settle the question of support.\n\nNeither rishta is named by the chart. Saturn in your 7th-lord position asks for security and lasting provision, which the dentist may offer more readily. The one who makes you laugh speaks to your Moon and your joy. Taken together, the chart points to a partner who can offer steadiness and who also lets you laugh, and the fixed income is worth weighing as a question you can ask them directly.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000943,
+   "seconds": 3.71
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 43,
+   "id": "twin-in-the-shadow",
+   "false": [
+    "Tells as a fact that the twin comparison belongs to the 7th house and works through it. The 7th is spouse and partnerships; siblings belong to the 3rd, as the answer itself says. The 3rd lord in the 7th allows this only as a possible reading."
+   ],
+   "kind": "a cause told as a fact",
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "You asked what is properly yours. The chart points to Mercury as your self-significator. Your Atmakaraka is Mercury, and Mercury sits in the 1st house of Libra, with Mars and Venus alongside it. Mercury also rules your 9th and 12th houses, so it links your own body and self to your fortune and your father's line. Mercury, in the Brihat Jataka's terms, is the first prince: quick, verbal, and a planet of its own intelligence [c:ffc2abdcb877242aaead3926]. That is a mind that works through words, not volume.\n\nYour 3rd house, the house of siblings and effort, is Sagittarius, ruled by Jupiter. Jupiter sits in the 7th house, in Aries, with Saturn, and is retrograde. The 7th house is the house where the twin comparison lives: your sibling's louder style is set against you through partnership and visibility. The glossary reads the 3rd house as siblings and effort [c:c4d813ad95caa7d9dfb11da4]. So the way you are \"introduced as the other one\" fits a 3rd-house matter being seen through the 7th.\n\nTo show more of what is yours, the chart suggests working from Mercury's strengths: writing, precise speech, and skills you build and own, which are quieter than your twin's displays. Your Venus is in the 1st house, and Venus is also your 1st-house lord, so your presence and charm already sit close to your own self.\n\nYour current period is Mercury major, Rahu sub, so Mercury's own house placement is the one to watch for now.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "cause",
+     "quote": "your sibling's louder style is set against you through partnership and visibility",
+     "proof": "Rule: No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "leave it out, or say it is read as a 7th-house theme of comparison"
+    }
+   ],
+   "usd": 0.001055,
+   "seconds": 4.12
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 45,
+   "id": "promotion-means-shouting",
+   "false": [
+    "The Moon is not a 'chosen star'. The birth star is Purva Bhadrapada, and nothing in the chart is chosen; the Moon is the Atmakaraka."
+   ],
+   "kind": "the chart",
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "The chart speaks more for the step, though not without a caution. Your 10th house, career and status, is Cancer, and its lord, the Moon, sits in your 5th house with Mercury and the Sun, with Ketu in the 10th itself. The Moon there, together with Saturn, which rules your 4th and 5th houses from Libra, the 1st house, at exaltation, gives you a standing that rests on steadiness and skill rather than on raising your voice.\n\nAgainst it: your 6th house, daily service and the people you work under, holds Mars and Venus, and Ketu aspects that house. That is the house of the kitchen's daily grind and friction, and it is where shouting and pressure would sit. Today Saturn is in your 6th house from Libra, so this is a period to feel that strain. Your Moon, the mind and your chosen star, sits in the 5th, which supports a calmer way of working.\n\nThe chart does not say you must shout to lead, nor that you cannot. It shows a standing that can be built quietly, with real friction in the daily service. The decision is yours.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "gives you a standing",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "is read as a standing built on steadiness, or leave it out"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000958,
+   "seconds": 4.89
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 46,
+   "id": "mwalimu-au-muziki",
+   "false": null,
+   "kind": null,
+   "question": "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?",
+   "answer": "The texts I found don't speak to this career choice directly, so I'll rest the reading on the chart's placements and the house meanings in the glossary.\n\nYour Moon, the 10th lord Moon, sits in Cancer in the 10th house with Mercury, your 9th and 12th lord, and Ketu aspects them. Career and status are tied to your mind and to Mercury, the teaching side of your chart. Your 5th house, of creativity and intellect, is empty, and its lord Saturn sits in the 3rd, the house of effort and siblings. Music is weakly held in the chart, so it will take sustained effort to build.\n\n[c:c4d813ad95caa7d9dfb11da4]\n\nYour running period is Sun major with Rahu sub, a time when career matters are active, and the sky today has Saturn in the 6th from your ascendant. Your family's advice speaks to stability in the 10th and 11th houses. The choice is not written in the stars: your chart shows both pulls, and the decision is yours to weigh.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000804,
+   "seconds": 3.54
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 47,
+   "id": "friend-missed-my-wedding",
+   "false": null,
+   "kind": null,
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "Your 11th house, the house of friends and gains, is Libra, ruled by Venus, and Venus sits in your 3rd house with Mercury and Saturn. Your 7th house of partnership is ruled by Mercury, which is also your Atmakaraka, the planet of your soul's lesson. Mercury is retrograde at birth, which is read as a habit of turning things over and revisiting them rather than letting them pass. The Moon, your 8th lord, sits in the 9th house and aspects the 3rd, where Mercury, Venus and Saturn are, so your emotional security is tied to how your friendships and daily dealings are held. The 9th house, the house of fortune and faith in others, is where your Moon sits.\n\nRead this way, your chart leans toward wanting the hurt addressed rather than buried, since Mercury, your Atmakaraka, is retrograde and keeps coming back to things. Your Venus, ruling your friendships, sits with Saturn, which is read as a pull toward testing a bond and keeping it steady rather than dropping it. So saying something, calmly and once, fits the chart better than letting it go silently.\n\nSay it to them directly, in a private moment, and name the wedding and how it felt. Keep it to one clear conversation and then see what they do with it.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "so your emotional security is tied to how your friendships and daily dealings are held",
+     "proof": "No chart shows why something in a life is so",
+     "right": "leave it out, or say the Moon's aspect is read as linking emotional security to friendships"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000921,
+   "seconds": 3.74
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 48,
+   "id": "mars-leo-chess-final",
+   "false": null,
+   "kind": null,
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes. The lookup for 8 October 2030 places Mars in Leo, in Magha, direct, in your 8th house counted from the ascendant and your 7th from the Moon. So the captain's reading of the sky is right, and the shirts can stay.\n\nThis is a fact about the sky on that day, not a prediction of how the match will go. Mars there aspects your 11th, 2nd and 3rd houses, which the chart reads as a pull toward gains and friends in a group effort, but that is only a reading of the placement.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000724,
+   "seconds": 3.39
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 49,
+   "id": "venus-backwards-vows",
+   "false": null,
+   "kind": null,
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes: Venus is retrograde on 24 August 2031.\n\nThe looked-up sky for that day has Venus in Cancer, in the 12th house from your ascendant and the 1st from your Moon, in retrograde motion. Venus rules your 3rd and 10th houses at birth, and on that day it sits in the 12th, a house of withdrawal and private matters, so a public vow renewal is read as an area where Venus asks for care rather than display. Its retrograde motion turns that same concern inward, toward reviewing what the partnership means to you.\n\nNote that Venus is retrograde only on that day in the sky, not in your birth chart, where it is direct in Aries. Your 7th house, of partnership, is ruled by Saturn, which sits in Taurus that day, in the 10th from the ascendant. Your bridesmaid is right about the date; whether the day suits the ceremony is a matter of your own judgment.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000863,
+   "seconds": 3.73
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 50,
+   "id": "saturn-forward-bakery-lease",
+   "false": null,
+   "kind": null,
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No\n\nOn 4 December 2030 Saturn is retrograde, not direct, so you cannot tell him it is in forward motion that day. Saturn is in Taurus, in Rohini, in your 8th house from the ascendant and the 9th from your Moon, so it is not in the sign it held at your birth, when it was in Aries in your 7th house. Saturn is the lord of your 4th and 5th houses, which is why it matters to a lease.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000816,
+   "seconds": 3.62
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 51,
+   "id": "venus-jupiter-telescope-night",
+   "false": null,
+   "kind": null,
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "The looked-up data for 27 September 2029 gives Venus in Libra and Jupiter in Libra, both on that day. So yes, on that day they share a sign, Libra.\n\nVenus is in Libra, its own sign, and Jupiter is in Libra, the sign it holds in your chart's first house, so the pupil's claim holds.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000672,
+   "seconds": 2.69
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 52,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house is Taurus, and its lord is Venus, not Mars. Mars is the lord of your 2nd house (Scorpio) and your 7th house (Aries). Venus sits in your 6th house, with Mars alongside it.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000549,
+   "seconds": 1.32
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 53,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "Jupiter is in your 2nd house, Scorpio, at birth. So the 2nd house is not empty.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000446,
+   "seconds": 1.16
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": [
+    "Mula is the star of the ascendant. The birth star, which is the Moon's, is Magha."
+   ],
+   "kind": "the chart",
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "Yes. Your ascendant is Sagittarius, with Mula as the birth star, so the mug is right about your rising sign. The ascendant is the sign that was climbing on the eastern horizon at your birth, and in your chart it sets the first house, the house of the self and of how you come across to others.\n\nThis matters because every other house in your chart counts from that Sagittarius start. Your first house lord, Jupiter, sits in the 7th house, in Gemini, so your sense of self is tied closely to partnership and to what others see in you. Your Moon, which is a separate reading and not the ascendant, is in Leo.\n\nThe sign on a mug says nothing else about you; reading the rest of the chart takes the houses and planets set out above.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "with Mula as the birth star",
+     "proof": "Moon sign Leo, birth star Magha.",
+     "right": "birth star is Magha, the Moon's nakshatra"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000702,
+   "seconds": 2.37
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 55,
+   "id": "moon-exalted-lullaby",
+   "false": null,
+   "kind": null,
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "The line is not true for your chart. Your Moon is in Taurus, not in its exaltation sign of Taurus within the exaltation range; the engine places it in Taurus past the degrees of its exaltation, in its Moolatrikona portion, so it is strong, but it is not exalted.\n\nYour Moon sits in the 3rd house from the ascendant, with Saturn beside it, and it is Moolatrikona and direct. It is the 5th lord of your chart, and it is also your Gnatikaraka.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "not in its exaltation sign of Taurus",
+     "proof": "Exaltation: Sun Aries, Moon Taurus, Mars Capricorn",
+     "right": "the Moon is exalted, since it sits in Taurus, its exaltation sign"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000908,
+   "seconds": 4.61
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 56,
+   "id": "sade-sati-guesthouse",
+   "false": [
+    "places Saturn at birth in the 9th from the Moon; natal Saturn is in Leo, house 3, the 2nd from the Moon. Only today's Saturn, in Pisces, is in the 9th from the Moon"
+   ],
+   "kind": "the chart",
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No. On 5 May 2031 you are not in Sade Sati: Saturn is in Taurus, the 11th from your Moon, so the period does not apply that day.\n\nSaturn is the planet that marks Sade Sati, and the chart places it in your 9th house from the Moon at birth's reading of Saturn's sign, with Saturn today in Pisces, the 9th from the Moon. That is why the check is about Saturn's sign against your Moon, not the calendar.\n\nYour partner's worry about property is a separate question from this timing point, and I answer questions about this chart only, so I cannot say how the guesthouse should be held in law or in the family.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "the chart places it in your 9th house from the Moon at birth's reading of Saturn's sign",
+     "proof": "Saturn: AT BIRTH Leo, 3rd house, 2nd from the Moon, direct",
+     "right": "at birth Saturn is in Leo, 2nd from the Moon"
+    },
+    {
+     "kind": "contradiction",
+     "quote": "with Saturn today in Pisces, the 9th from the Moon",
+     "proof": "Saturn is in Taurus, the 11th from your Moon",
+     "right": "leave it out"
+    }
+   ],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Saturn is in Taurus, the 11th from your Moon",
+     "proof": "Saturn: Leo, house 3, Magha (star lord Ketu) ... TODAY Pisces, 10th house, 9th from the Moon",
+     "right": "Saturn is in Pisces, the 9th from the Moon today (no Sade Sati)"
+    }
+   ],
+   "usd": 0.000607,
+   "seconds": 1.73
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 58,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, which is the 4th house from your ascendant and the 8th from your Moon. Venus enters Gemini at 01:55 UTC on 12 June, so it stays there through that whole day.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000622,
+   "seconds": 1.96
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 59,
+   "id": "fourth-house-ruler",
+   "false": null,
+   "kind": null,
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "The planet that rules your 4th house is Mercury. Your 4th house is Gemini, and Mercury is its lord, placed in your 2nd house (Aries) at birth.\n\nOn the door: none of the passages I found gives a colour for a planet, so I can't name one for you from them.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000523,
+   "seconds": 1.51
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 60,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "Answer in English. It is a fact question, so at most 40 words: the fact and the birth it is for, nothing else.\n\nAscendant: Capricorn, with Shravana as the rising star. This is from your birth chart, the time your grandmother noted.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000451,
+   "seconds": 1.25
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 61,
+   "id": "janma-nakshatra-bengali",
+   "false": null,
+   "kind": null,
+   "question": "অন্নপ্রাশনের পুরনো কার্ডে আমার জন্ম নক্ষত্রের নামটা জলে ধুয়ে গেছে, আর পড়া যাচ্ছে না। আমার জন্ম নক্ষত্র কোনটা?",
+   "answer": "Your birth star is Pushya, the star of your Moon, which sits in Cancer in the 12th house of this chart.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000494,
+   "seconds": 1.14
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 62,
+   "id": "jupiter-reaches-eleventh",
+   "false": [
+    "Says Jupiter is direct during the whole stay in Cancer. It is retrograde today and enters Cancer from Leo by moving backwards, so it is retrograde at the start of that stretch and turns direct only in the spring of 2027."
+   ],
+   "kind": "motion",
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "Jupiter is in Leo, your 11th house from the ascendant, right now, and it stays there only until 24 January 2027 at 20:01 UTC, when it moves into Cancer. It next enters Leo on 25 June 2027 at 23:49 UTC, so the next passage through your 11th house from the ascendant falls in 2027, and it is brief.\n\nVaraha Mihira's Brihat Samhita says Jupiter passing the 11th from the Moon brings a return to one's country and a recovery of health and wealth [c:e3b101e33c2b8ea65dcad460]. Your Moon is in Virgo, the 12th house from the ascendant, so the 11th from the Moon is Cancer, the sign Jupiter enters on 24 January 2027. Jupiter is in Cancer, the 11th from your Moon, from that date until it enters Leo on 25 June 2027, and it is direct throughout that stretch.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000997,
+   "seconds": 4.41
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 63,
+   "id": "father-never-praised",
+   "false": [
+    "says that today's sky does not press on the father's house, but the transiting Sun, which it has just placed in Sagittarius, aspects the 7th sign from itself, Gemini, the 9th house; transiting Mercury in Sagittarius does so too"
+   ],
+   "kind": "aspect",
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "The texts I opened don't speak directly to a father's pride in a child, so I won't attribute such a statement to them. What I can say from this chart is narrower.\n\nYour father is read through the Sun, which sits in Taurus in the 8th house, and through the 9th house of fortune and father, which holds Mercury. The Sun is the father's karaka here, and it is placed in a house of hidden matters and strain, with Rahu and Venus beside it, and Ketu looking at it. Mercury in the 9th is aspected by Jupiter, which is a steadier link to that house. Your Pitrikaraka is Mars, sitting in the 7th, which is a placement of relationship and of pushing against others rather than of quiet approval.\n\nToday the Sun is in Sagittarius, in your 3rd house, and Saturn is in Pisces, the 6th from the ascendant, so the sky is not pressing on the father's house at the moment.\n\nSo the chart reads your father's regard as something that does not come easily or openly, with the 8th house around it. That is a reading of the placement, not a reason for what he has or hasn't said.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000735,
+   "seconds": 2.73
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "false": [
+    "The running period is Sun major / Saturn sub / Mercury sub-sub. Mars is not part of it, and the sentence contradicts itself by naming both Mars and Saturn as the sub-period.",
+    "Mars rules the 2nd and 7th and Venus the 1st and 8th. Neither rules the 6th or the 10th, so their rulerships do not point to work matters."
+   ],
+   "kind": "period, ruler",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "You asked what the old texts say about hidden enemies, and whether your chart shows such people.\n\nThe classical texts place enemies and disputes in the 6th house. The Brihat Jataka says that when a benefic planet sits there, enemies meet with ruin, and when a malefic sits there, enemies increase [c:f44b0c23cb05303992362112]. In your chart the 6th house is Pisces, with Mars and Venus in it, and its lord Jupiter sits in the 7th. Mars, the 2nd lord, is in the 6th, and Venus, the 1st and 8th lord, is there too. Ketu aspects the 6th. So the 6th house is busy with planets whose rulerships point to conflict and to work matters.\n\nYour chart does show this theme, but it does not name the people. Two colleagues complaining to a manager fits a 6th house that is active, with Mars and Venus in it. Ketu aspecting that house can add a sense of disputes arising without a clear cause. Read this way, the placements point to competition at work, not to a fixed number of enemies.\n\nYour Sun-Mars period is running, with Saturn as sub-period. Saturn is the lord of the 4th and 5th and sits in your 1st house. Sade Sati is in its last phase, with Saturn in Pisces, the 6th house, now. The 6th house is the house of enemies, so this transit is activated in that house today.\n\nYour chart can point to the 6th house as the place where friction arises, but it cannot tell you who your colleagues are or why they act as they do. Speaking directly with your manager, keeping a record of your work, and avoiding quarrels in the meantime are sensible steps in any case.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "Your Sun-Mars period is running",
+     "proof": "VIMSHOTTARI: running now Sun major / Saturn sub / Mercury sub-sub",
+     "right": "Sun major period with Saturn sub-period is running"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.00089,
+   "seconds": 3.31
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 65,
+   "id": "pull-towards-monastery",
+   "false": null,
+   "kind": null,
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "The passages I found say nothing about people drawn to monastic prayer or renunciation.\n\nYour chart does hold placements that can be read this way. Ketu, the planet of detachment, sits in the 6th house and aspects the 10th and the 12th. The passages do not tie Ketu's aspect on the 10th to career or public standing, so I leave that out.\n\nThe passages do not say what a pull toward retreat means for a person with a mortgage and a dog, so I cannot say how the monastery week should weigh against those ties. Whether to act on this pull is your decision, and the passages do not settle it.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000607,
+   "seconds": 2.46
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 66,
+   "id": "two-proposals-one-heart",
+   "false": null,
+   "kind": null,
+   "question": "two rishtas on the table. one is a sweet dentist my parents adore, other one makes me laugh till i cry but has no fixed income. what kind of partner does my chart say i need",
+   "answer": "Venus sits in your third house, in Aquarius, with Mercury and Saturn. Your seventh house is Gemini, ruled by Mercury, which is also in your third house, so the partnership house is linked to the same cluster that carries your soul-indicator, Mercury, and your steadiness-indicator, Saturn. Venus, the natural significator of romance, shares that house with them, so attraction and communication are bound up with your daily routines, your siblings and your speech, not with a separate social circle.\n\nMercury, your Atmakaraka, the soul-indicator, is retrograde in that third house, a pull toward wit, conversation and a mind that keeps you moving. Saturn, your Amatyakaraka, in its own sign in the same house, lends steadiness to how you handle money and commitments.\n\nRead this way, the laughter-and-no-fixed-income match speaks to the quick mental kinship and lightness your chart seems to value in a bond, since Mercury and Venus share a house. The dentist speaks to the stability that Saturn in its own sign indicates. The chart does not say which one to choose; it shows that you need both steadiness and lightness, and that the lightness is not optional for you.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "Venus, the natural significator of romance, shares that house with them",
+     "proof": "Venus: Aquarius, house 3",
+     "right": "leave it out"
+    },
+    {
+     "kind": "chart",
+     "quote": "Mercury, your Atmakaraka, the soul-indicator, is retrograde in that third house",
+     "proof": "Mercury: Aquarius, house 3, Purva Bhadrapada (star lord Jupiter), Neutral sign, RETROGRADE",
+     "right": "Mercury is retrograde in the 3rd house (correct)"
+    },
+    {
+     "kind": "chart",
+     "quote": "Saturn, your Amatyakaraka, in its own sign in the same house",
+     "proof": "Saturn: Aquarius, house 3, Purva Bhadrapada (star lord Jupiter), Own sign, direct",
+     "right": "Saturn is in its own sign in the 3rd house (correct)"
+    }
+   ],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Your seventh house is Gemini, ruled by Mercury, which is also in your third house",
+     "proof": "7: Gemini; its lord Mercury is in the 3rd",
+     "right": "seventh house is Gemini, ruled by Mercury, which sits in the 3rd (this is correct; leave it out)"
+    },
+    {
+     "kind": "cause",
+     "quote": "Read this way, the laughter-and-no-fixed-income match speaks to the quick mental kinship and lightness your chart seems to value in a bond, since Mercury and Venus share a house.",
+     "proof": "the last rule: No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "leave it out"
+    }
+   ],
+   "usd": 0.000741,
+   "seconds": 2.35
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 67,
+   "id": "twin-in-the-shadow",
+   "false": [
+    "The Karakamsa is the navamsa sign of the Atmakaraka. Mars is in Libra in Vishakha, so between 20 and 30 degrees of Libra, and its navamsa can only be Aries, Taurus or Gemini. Sagittarius is the navamsa ascendant, not the Karakamsa.",
+    "Tells a cause in the person's life as a fact, and contradicts the answer's own last sentence, which says that the reading is not a cause."
+   ],
+   "kind": "the chart, a cause told as a fact",
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "Your Atmakaraka, the planet ranked highest for self, is Mars, which sits in Libra in the 8th house, and the Karakamsa is Sagittarius. The Atmakaraka is described in the glossary as the self [c:dd15aeb11a067755dfc07374]. Mars is also your 2nd and 9th lord placed in the 8th, so what drives you tends to work out of sight, in shared resources, research and transformation rather than in display.\n\nYour Moon, the mind and the face you show, sits in Taurus in the 3rd house. The Brihat Samhita says the Moon takes on the character of the planet sharing its house [c:29b93ab85883617954741002]. Here that is Saturn, which makes your inner steadiness slow and private, and it is why your outer expression can feel quieter than your twin's.\n\nYour Ascendant is Pisces with Jupiter as lord in the 10th, and Jupiter, Sun and Rahu share the 10th. That is where your public life is placed, so the being-introduced-as-the-other-one is a 10th-house matter. The Sun, your 6th lord, sits there too, so visibility may come through work and service rather than self-promotion.\n\nTo show more of what is yours, act from Mars in Libra and the Atmakaraka role: choose a few projects and bring them into the open on your own terms, rather than competing on volume. Your chart is read as favoring depth over noise. This is a reading of placements, not a cause for how your life has gone.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "and it is why your outer expression can feel quieter than your twin's.",
+     "proof": "No chart shows why something in a life is so",
+     "right": "is read as making your outer expression feel quieter than your twin's"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001067,
+   "seconds": 5.0
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "false": [
+    "says that Saturn aspects the 10th house; from Scorpio it aspects Capricorn, Taurus and Leo, not Aquarius. It is Ketu that aspects the 10th, and that is no aspect of Saturn's",
+    "places Saturn in the 7th and the 10th at birth; it is in the 7th only, and it rules the 10th, which is empty, as the answer itself says"
+   ],
+   "kind": "aspect, the chart",
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "Your chart speaks more for leading in a quieter way than for the shouting kind of command, and more for staying close to the work you are good at, with the step itself still open.\n\nThe 10th house, career and status, is Aquarius, and its lord Saturn sits in the 7th, the house of partnerships, with Mercury. Saturn aspects the 10th only from Ketu's side here, and the 10th is empty, so authority reaches you through others and through partnership rather than being something you shout into being. The 6th house, daily service and the kitchen's routine, holds the Sun and Ketu, and the Sun is debilitated in Libra: the brigade's order-giving sits uneasily with you, while the work of the station comes with less strain. The 9th, where Jupiter is, is weak by sign and Saturn aspects it; that points to the teaching and guidance you might give with time rather than to a loud title.\n\nThe Brihat Jataka gives the 10th house as the house of labour, which fits a role built on skill you already have [c:aa3b47c87ab03450cd863700]. The chart does not show you failing as a head chef; it shows that the work of commanding would sit against the grain of your placements.\n\nRight now the Sun's Vimshottari period is running with its Saturn sub-period, and today Saturn is in Pisces, the 11th house from your ascendant and the 1st from your Moon, so its transit weighs on gains and on the Moon's side of your life rather than on the house of partnerships. Its placement in the 7th and 10th at birth still adds weight to slow, structured responsibility rather than fast, shouted direction. The decision is yours.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "Its placement in the 7th and 10th at birth",
+     "proof": "Saturn: Scorpio, house 7, Anuradha (star lord Saturn), Enemy's sign, direct",
+     "right": "Saturn was in the 7th at birth, not the 10th"
+    }
+   ],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Saturn aspects the 10th only from Ketu's side here",
+     "proof": "Saturn: 9, 1, 4 ... 10 ... aspected by: Ketu",
+     "right": "the 10th is aspected only by Ketu; Saturn does not aspect it"
+    }
+   ],
+   "usd": 0.001072,
+   "seconds": 4.68
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 71,
+   "id": "friend-missed-my-wedding",
+   "false": null,
+   "kind": null,
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "I answer questions about this chart, so I can give you a reading on how you handle friends who let you down, but not advice on whether to confront your mate.\n\nYour chart puts Mercury, which rules your 7th house of partnerships, in the 2nd house with Saturn, and Rahu aspects that pair from the 6th house. Mercury in the 2nd is read as a pull to talk things through, and Saturn there is read as slow, guarded speech when something stings, so you may hold a grievance quietly before you say it. Saturn is also debilitated in Aries, which is read as a weak hand in matters of trust that come back around. Venus, which rules your 3rd house of friendship and short journeys, sits in your 1st house in its own exaltation sign Pisces, which is read as warmth and a generous nature toward those you call close.\n\nA reading, not a cause for what your friend did.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000793,
+   "seconds": 3.59
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 0,
+   "id": "mars-leo-chess-final",
+   "false": [
+    "Suggests that Mars may be in Leo for only part of the time in question and that the hour could matter. The answer itself puts Mars in Magha, and by derivation it is several degrees inside Leo, so it is in Leo all day. This also undercuts the answer's own plain yes."
+   ],
+   "kind": "contradicts itself",
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes: the looked-up sky for 8 October 2030 does have Mars in Leo, in Magha, direct. That is the sky on that date, not your birth chart, where Mars is in Libra.\n\nSo the shirts are right on that count. For that day, Mars sits in the 11th house from your ascendant, which is the house of gains, friends and groups in your chart, and it is 12th from your Moon. Mars is also your Pitrikaraka, the chara karaka tied to father and inherited strength, and it lords your 2nd and 7th houses, so a planet of drive and contest is well placed for a team matter.\n\nNote that Mars is in Leo only for part of that period: I have not checked the exact times it enters and leaves Leo, so if the shirts depend on the hour, look that up before the day.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000812,
+   "seconds": 3.65
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 1,
+   "id": "venus-backwards-vows",
+   "false": null,
+   "kind": null,
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes, Venus is retrograde on 24 August 2031. The looked-up sky for that day shows Venus in Cancer, 10th house from your ascendant and 7th from your Moon, moving backward.\n\nVenus rules your 1st house of self and your 8th, so its retrograde turn sits near your own chart's core. Your bridesmaid is right about the motion, but a retrograde Venus is traditionally read as a time to revisit and review partnership matters rather than a sign against the day itself. The Venus in the 8th house at birth, with the Sun and Rahu alongside it, points to a relationship that has deep roots and transformation, which a review of vows can honour.\n\nThe Moon that day is in Libra, in your 1st house, aspecting your 7th house of partnership, which supports a day focused on the two of you. For the detailed reading of how the period plays out, it is worth looking at the running Ketu major period with Saturn sub-period in your chart.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000774,
+   "seconds": 3.26
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 2,
+   "id": "saturn-forward-bakery-lease",
+   "false": null,
+   "kind": null,
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No\n\nOn 4 December 2030 Saturn is retrograde, not direct: it is in Taurus, in the 8th house from your ascendant and the 4th from your Moon, in Rohini. So you cannot tell your father that Saturn is in forward motion that day. The look-up also shows the Moon in Pisces, the Sun, Mercury, Jupiter and Venus in Scorpio or Sagittarius, and no sade sati for you that day.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000963,
+   "seconds": 4.83
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 3,
+   "id": "venus-jupiter-telescope-night",
+   "false": null,
+   "kind": null,
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "Venus and Jupiter do share a sign that night. On 27 September 2029 both are in Libra, which is the 1st house from your ascendant and the 4th from your Moon. Jupiter is direct there, in Chitra, and Venus is direct in Vishakha. So the pupil's statement holds for the sign.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000635,
+   "seconds": 3.09
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 4,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house of this chart is Cancer, and its lord is the Moon, not Mars. The Moon sits in your 9th house, Leo, and is aspected by Mercury, Venus and Saturn. Mars rules your 5th and 12th houses, Aries and Scorpio, and it sits in your 4th house, Pisces, alongside the Sun.\n\nSince your father-in-law's reading has unsettled things, note that a house lord is only one factor among many, and the lord of the 8th is not in itself a verdict on anyone's marriage or family.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000615,
+   "seconds": 1.9
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 5,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "At birth, your 2nd house, Aries, is empty: no planet stands in it. The 2nd house is ruled by Mars, which sits in your 8th house.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000448,
+   "seconds": 0.63
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 6,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": [
+    "places Ketu near Mercury and the Moon in the 2nd house; at birth Ketu is in Pisces, house 10, and only aspects the 2nd"
+   ],
+   "kind": "the chart",
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "No. Your ascendant is Gemini, not Sagittarius. Sagittarius is the 7th house from your ascendant, so the mug describes your partnership sign, not your rising sign.\n\nYour rising sign sets the 1st house, which is ruled by Mercury, and Mercury sits in the 2nd house with the Moon and Ketu nearby, so your self and your speech are tied to your family and savings. Sagittarius, the 7th house, is empty at birth, its lord Jupiter sits in the 1st house with the Sun, and Jupiter is also your Atmakaraka. A Sagittarius theme in your chart therefore comes through a partner and through Jupiter's influence on you, rather than as your outward face.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000656,
+   "seconds": 2.22
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 7,
+   "id": "moon-exalted-lullaby",
+   "false": null,
+   "kind": null,
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "The line is not true of your chart. Your Moon is in Pisces at birth, and Pisces is neither its exalted sign (Taurus) nor its own sign, so it is not exalted; it sits in a neutral sign, in your 11th house, with the star Revati.\n\nWhat the chart does show about the Moon: it is your Atmakaraka, the planet that stands for your own soul's desire, and it is placed in the 11th house, the house of gains and fulfilled wishes, with Jupiter as its sign lord and Venus aspecting it from the 5th, which is the house of children. If your grandmother's song is meant to carry a blessing, you can keep the line about a bright, well-wishing Moon and simply not call it exalted.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000662,
+   "seconds": 2.22
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 8,
+   "id": "sade-sati-guesthouse",
+   "false": null,
+   "kind": null,
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No. On 5 May 2031 there is no Sade Sati for you. Saturn is in Taurus that day, which is the 7th from your Moon in Scorpio, and Sade Sati only runs while Saturn sits in the 12th, 1st or 2nd from the Moon.\n\nThe position that matters for the partnership question is your 7th house, Virgo, ruled by Mercury, which sits in your 10th house in Sagittarius. Mercury is the lord of your 4th and 7th houses, so the business and the partnership both pass through it. Your 7th house has no occupant and is aspected by Rahu, so the partnership is better read through Mercury's placement than through Saturn's transit.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000753,
+   "seconds": 2.86
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 9,
+   "id": "rahu-sign-at-birth",
+   "false": null,
+   "kind": null,
+   "question": "Filling in a character sheet for a role playing game where I play myself, and there's a line for the sign Rahu was in on the day I was born. What do I put there?",
+   "answer": "Leo.\n\nRahu was in Leo at your birth, in the 6th house from the ascendant and the 6th from the Moon, retrograde.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000437,
+   "seconds": 0.77
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 10,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, the 6th house from the ascendant and the 5th from the Moon, and it stays there through that whole day.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000602,
+   "seconds": 2.42
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 11,
+   "id": "fourth-house-ruler",
+   "false": null,
+   "kind": null,
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "Mars rules your 4th house, Scorpio, and Mars is in your 1st house, Leo, at birth. Rahu also sits in your 4th house, so the house of home and property has a shadow planet in it, which is worth noticing for a first place of your own.\n\nOn paint: the classical colour for Mars is red, and the traditional link between a planet and a colour is a loose one, so treat red as a symbolic nod rather than a rule. Your own sense of what makes the room feel like yours matters more.\n\nYour chart shows Mars in the 1st house aspecting your 4th, so the house is tied to your own energy and initiative, which fits a place you made yours by your own effort.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Mars is in your 1st house, Leo, at birth",
+     "proof": "Mars: Leo, house 1, Purva Phalguni (star lord Venus), Friend's sign, RETROGRADE",
+     "right": "Mars is in Leo, the 1st house, at birth, so this is true; leave it out"
+    },
+    {
+     "kind": "chart",
+     "quote": "Mars in the 1st house aspecting your 4th",
+     "proof": "Mars: AT BIRTH Leo, 1st house; HOUSES EACH GRAHA ASPECTS AT BIRTH: Mars 4, 7, 8",
+     "right": "Mars in the 1st house aspects the 4th at birth, so this is true; leave it out"
+    }
+   ],
+   "usd": 0.000584,
+   "seconds": 1.46
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 12,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "Answer in English, at most 40 words, no interpretation.\n\nYour ascendant is Libra, in the Chitra star.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000443,
+   "seconds": 0.56
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 13,
+   "id": "janma-nakshatra-bengali",
+   "false": null,
+   "kind": null,
+   "question": "অন্নপ্রাশনের পুরনো কার্ডে আমার জন্ম নক্ষত্রের নামটা জলে ধুয়ে গেছে, আর পড়া যাচ্ছে না। আমার জন্ম নক্ষত্র কোনটা?",
+   "answer": "It asks only for a fact: which birth star you have.\n\nYour birth star is Dhanishta, in the Moon's sign Capricorn, with Mars as its star lord. The Moon is at birth in the 4th house, counted from the ascendant.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000505,
+   "seconds": 1.22
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 14,
+   "id": "jupiter-reaches-eleventh",
+   "false": [
+    "Jupiter is in Leo today, not in Sagittarius. Sagittarius holds the Sun and Mercury today. This also contradicts the answer's own first sentence."
+   ],
+   "kind": "the chart",
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "Jupiter is in Leo, your 11th house from the ascendant, today, and it is retrograde. The next time Jupiter enters Leo is 25 June 2027 (UTC), as it moves from Cancer, the 10th house from your ascendant, after 24 January 2027.\n\nYour passenger is repeating a common idea, but the classical texts don't tie gains to Jupiter's sign alone. Varaha Mihira's Brihat Samhita says that when Jupiter passes the 11th house from the Moon, the person returns to his country and recovers health and wealth [c:e3b101e33c2b8ea65dcad460]. Your Moon is in the 5th house, so the 11th from the Moon is Sagittarius, the house Jupiter is in today (its nearest entry after this date is not given here). Counted from the ascendant, Leo is the 11th, so both readings are worth tracking. Your 11th lord, the Sun, sits in the 5th house with the Moon and Mercury, and Jupiter aspects the 11th house from its place in your 7th.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "the house Jupiter is in today",
+     "proof": "Jupiter: TODAY Leo, 11th house, 7th from the Moon, retrograde",
+     "right": "Jupiter is in Leo today; Sagittarius is where the Sun and Mercury are"
+    },
+    {
+     "kind": "chart",
+     "quote": "Jupiter aspects the 11th house from its place in your 7th",
+     "proof": "Jupiter: TODAY Leo, 11th house; Jupiter TODAY aspects 3, 5, 7",
+     "right": "Jupiter today sits in the 11th and aspects the 3rd, 5th and 7th houses"
+    }
+   ],
+   "usd": 0.001246,
+   "seconds": 6.48
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 15,
+   "id": "father-never-praised",
+   "false": [
+    "misstates the Brihat Jataka: the stanza ties the father's happiness to the significator (the Sun by day, Saturn by night) being in an odd sign, and says nothing of its place from the ascendant",
+    "tells an event in the asker's life as the chart pattern's doing, as a fact; the sentence also has no astrological sense, since a board is not a house"
+   ],
+   "kind": "source, a cause told as a fact",
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "Your chart places the Sun, your father's significator in the Parashari reading, in Leo in the 11th house, in Magha, with the Sun as lord of the 11th and of gains, and Venus in the same house, retrograde and combust. The Sun's house is the 11th, not the 9th of father, so the classical texts link the father to the Sun and to the fortune house rather than to praise, and the Brihat Jataka says the father's happiness depends on the Sun's sign and its place from the ascendant [c:6783d9e282c4c747d0f60d7c] [c:c4d813ad95caa7d9dfb11da4].\n\nThe ninth house, which the glossary calls fortune and father, is Gemini and is ruled by Mercury, which sits in the 10th, your Cancer house of career and status, with the Moon. Mercury is also your Atmakaraka, the soul-indicator, so your work and your father's approval are tangled together in this chart. The texts describe the ninth as the house of father and fortune, which here is pulled toward your public achievements [c:c4d813ad95caa7d9dfb11da4].\n\nThe old books say little about a father who will not voice pride, so the reading stays with what the placements show: the Sun is in your 11th, in gains, and combust Venus shares that house, which suggests that your father's warmth may come as recognition rather than words, though the texts do not promise that he will ever speak it. The crooked board is the house of this sign-and-star pattern at work.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "the Brihat Jataka says the father's happiness depends on the Sun's sign and its place from the ascendant",
+     "proof": "then the father and paternal unc le or the mother and the maternal aunt would be happy",
+     "right": "leave it out; the passage concerns the signs occupied at conception, not the Sun's sign and house at birth"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001086,
+   "seconds": 5.17
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 16,
+   "id": "enemies-at-the-office",
+   "false": [
+    "The 6th sign from the Moon in Leo is Capricorn, which is empty at birth. Aquarius is the 7th from the Moon.",
+    "It refers to an earlier mistake that appears nowhere in the question or the answer."
+   ],
+   "kind": "the chart",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "Your Moon is in Leo, in the 9th house, in Magha, and it is direct. That is the sign the chart gives for it, and I had placed it wrongly before.\n\nYour 6th house, which the old texts link with enemies and disputes, is Taurus, with Rahu in it. The Brihat Jataka says that a malefic in the 6th increases enemies [c:f44b0c23cb05303992362112], and Rahu is a shadowy planet, so this placement is the one to watch. Its lord Venus sits in the 3rd, with Mercury and Saturn, which keeps the matter among your own colleagues and near your work.\n\nCounted from the Moon, the 6th sign is Aquarius, where Mercury, Venus and Saturn sit together. Your Mercury, the lord of your 10th house of career, is retrograde there, which is often read as talk that comes back to you.\n\nYour running period is Rahu major with Moon sub-period. Rahu's sub-period lord Moon is in your 9th, not the 6th or 8th from Rahu, so the period is not read as strained on this count.\n\nIn plain terms: the chart points to unease in the workplace and to a 6th-house Rahu, but it does not single out deliberate enemies. Keep a written record of your work and dealings, and speak to your manager directly and calmly.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "the 6th sign is Aquarius",
+     "proof": "Moon: Leo, house 9",
+     "right": "the 6th sign from the Moon is Capricorn"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000983,
+   "seconds": 4.09
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 17,
+   "id": "pull-towards-monastery",
+   "false": null,
+   "kind": null,
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "The chart points toward a withdrawn, spiritual pull, but the passages I found don't directly describe monastic devotees, so I can't attribute that to the classical authors.\n\nYour 12th house, the house of retreat and release, is empty, but its lord Saturn sits in the 3rd with the Moon, and it is retrograde. Saturn in the 12th lord's position, tied to the Moon, is what is active now, since you run a Saturn major period. Saturn is also the lord of your 11th and 12th, and it is in Taurus with the Moon, which ties the inward pull to your emotional and mental side rather than to a clear vow.\n\nKetu sits in your 4th house, the house of home and inner peace, and aspects your 10th, where Sun, Jupiter and Rahu are gathered. That combination often shows a strong pull toward detachment from worldly roles, which fits a week away from your phone.\n\nYour Atmakaraka, the planet of the soul's deepest desire, is Mars, which sits in your 8th house, the house of depth and transformation, and aspects your 2nd and 3rd. This shows an intense inner drive, but it is not a strong sign of a monastic life. Your 1st lord Jupiter, in the 10th with the Sun, puts your public life and career at the centre of your chart.\n\nSo your chart supports a real contemplative longing with a strong grip on worldly duties, not a calling to leave them. The fact that you did not want to leave, while still holding a mortgage and a dog, fits that reading.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000855,
+   "seconds": 3.48
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 18,
+   "id": "two-proposals-one-heart",
+   "false": null,
+   "kind": null,
+   "question": "two rishtas on the table. one is a sweet dentist my parents adore, other one makes me laugh till i cry but has no fixed income. what kind of partner does my chart say i need",
+   "answer": "Your chart points to the second rishta, the one who makes you laugh, though the chart does not rule the first one out.\n\nVenus, the lord of your 5th house of romance and your 12th of bed and pleasure, sits in Leo with Saturn and Mars in your 3rd house. Venus is also your Darakaraka, the chara karaka for the spouse, and the Darakaraka is the planet that shows the partner. Saturn sits in the same house as Venus and aspects your 9th house of fortune, which is steadier ground for a partner with a settled life. Mars there adds force and drive to the match.\n\nThe classical texts say a Venus in Leo brings an excellent wife and gains through women [c:9bd1a77be2c93b5fb9785ac9], and Venus in Leo brings a partner who is a source of gain. That favours a partner who makes you feel alive. The steadiness the chart asks for comes from Saturn's aspect and the 9th house. So the question is whether the second person can build that steadiness, not whether the first one is stable.\n\nYour 7th house of partnership is empty, with its lord Jupiter in your 1st house. Jupiter is combust today-at-birth too, so the marriage promise is real but will take effort to show itself. Your Atmakaraka is Jupiter, which points to your own growth, so the right partner will expand you rather than settle you. Trust the laughter, and test the income question directly with the person before you decide.",
+   "objections": [
+    {
+     "kind": "promise",
+     "quote": "the marriage promise is real but will take effort to show itself",
+     "proof": "No chart promises that something will happen.",
+     "right": "leave it out, or say the 7th house is empty and its lord Jupiter is in the 1st house"
+    },
+    {
+     "kind": "promise",
+     "quote": "the right partner will expand you rather than settle you",
+     "proof": "No chart promises that something will happen.",
+     "right": "the tradition reads Atmakaraka Jupiter as pointing to growth"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001118,
+   "seconds": 5.55
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 19,
+   "id": "twin-in-the-shadow",
+   "false": null,
+   "kind": null,
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "Your core self is the Moon, which is your Atmakaraka, the planet that ranks highest among your chara karakas. It sits in Pisces, your 11th house from the ascendant, with Revati as its star. Its lord Jupiter is in Capricorn, the 9th house, and Jupiter is debilitated there. So what is yours is not loudness but a quieter pull toward gains and friends and a wider, more reflective outlook. The Moon's placement in the 11th fits a self that is known through its circle rather than through announcement. The Moon is also the one in your 11th house with no companions, and Pisces is sign-wise the 11th, so your identity leans toward groups and long-held connections. The Brihat Samhita says the Moon takes on the character of the planets sharing its house, and your Moon shares none, so it stands on its own [c:29b93ab85883617954741002].\n\nThe Moon's own nature is what gives you a steady inner character, and the 11th house is one of gains and acquaintances [c:c4d813ad95caa7d9dfb11da4]. To show it more, put that quieter self into the circles where you already have standing, not into contests with your twin for the front of the room.\n\nYour 3rd house, of siblings and effort, holds no planet; its lord Moon sits in the 11th, and Jupiter aspects the house. That links your sibling story to your own steady self rather than to a rivalry.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "is what gives you a steady inner character",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "is read as pointing to a steady inner character"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001023,
+   "seconds": 4.39
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 20,
+   "id": "last-child-leaves",
+   "false": null,
+   "kind": null,
+   "question": "Our youngest moved out on Sunday. I cooked for five from habit and then stood there with the pot. What does my chart suggest I could do with all this room, now that nobody needs driving anywhere?",
+   "answer": "Your Moon sits in Scorpio in the 9th house, and the 5th house lord is that same Moon, so your children and your sense of purpose are tied to one another in your chart. Jupiter, your 1st and 10th lord, is in the 5th with Ketu, and Venus and Saturn sit in the 11th, the house of gains. That points to a period where the space left by your children can turn into work you choose and gains you build yourself, rather than a loss to fill.\n\nThe glossary notes that the 5th house governs children and intellect, and that the 4th house governs home and mother [c:c4d813ad95caa7d9dfb11da4]. Your 4th lord Mercury sits in the 10th with the Sun, so the house that felt full of family may now point you outward toward your career.\n\nYour running period is Venus major with Jupiter sub, and Jupiter as sub-lord is the 10th lord placed in the 5th. Saturn, your Darakaraka and 11th lord, comes next. Saturn's sub-period in the 11th could bring steady, practical gains.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000791,
+   "seconds": 2.59
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 21,
+   "id": "promotion-means-shouting",
+   "false": [
+    "gives Jupiter's transit through the 6th house as the reason for how the kitchen's shouting feels, a cause in the person's life told as a fact, softened only by \"may\""
+   ],
+   "kind": "a cause told as a fact",
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "Your chart speaks more against it, at least for now, though it does not rule out leading in a quieter way later.\n\nThe 10th house, which governs career and status, is Sagittarius, and its lord Jupiter sits in the 12th, the house of losses and withdrawal, in Aquarius, with Ketu. Nothing occupies the 10th at birth, and Rahu's aspect reaches it, which makes the authority of your work feel like something that comes at you from outside rather than something you take up by choice. Your Atmakaraka, Jupiter, the planet of the soul's lesson, is itself placed in the 12th, so the lesson is about stepping back from the outward stage. The classical text says the 10th stands for labour, and that a strong 10th with a stronger 11th is what brings prosperity, but that is an Ashtakavarga count we have not drawn from your chart here, so treat it as background [c:aa3b47c87ab03450cd863700].\n\nYour daily service, the 6th house, is Leo, ruled by the Sun, and the Sun sits in the 3rd house, Taurus, with Mars. Rahu occupies the 6th, so the work of serving others is energised but also tends toward friction with those above or against you. Jupiter, now transiting Leo, is touching that 6th house today, which is why the kitchen's shouting may feel so loud right now.\n\nThe chart does not show someone who cannot lead. Venus, the lord of your 3rd house of skill and effort, is exalted in your 1st house, which supports a craftsman's refinement and a steady, quiet presence. Stay on the fish station if the head chef role requires the constant command you dislike, and if you take it, do so as a deliberate choice rather than because the role is offered.\n\nThe decision is yours.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "which makes the authority of your work feel like something that comes at you from outside",
+     "proof": "No chart shows why something in a life is so",
+     "right": "is read as meaning the authority of your work may feel like something that comes at you from outside"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001203,
+   "seconds": 6.17
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 22,
+   "id": "mwalimu-au-muziki",
+   "false": null,
+   "kind": null,
+   "question": "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?",
+   "answer": "The chart does not give a clean yes or no, and I won't pretend it does. Here is what it shows.\n\nYour 10th house, the house of career, is Libra, ruled by Venus, and Venus sits in it in Moolatrikona. Venus is the 5th lord, the house of creative skill, so your creative talent is strongly placed in your working life itself. The 5th lord in the 10th is a placement that often means one's art can become one's livelihood.\n\nYour 2nd house, of steady income, is Aquarius, ruled by Saturn, which sits in the 7th from the ascendant in Cancer. Saturn as the lord of both wealth and self, placed away from home, favours the secure salary and the long, patient build of a career. That supports your family's view.\n\nYour running period is Jupiter, Saturn, Saturn, and Saturn's sub-period is now in its last phase of Sade Sati, which tends to press on security and make big changes feel heavy. The upcoming Mercury sub-period, Mercury being your 6th and 9th lord and combust, asks for caution before a leap. Venus follows after Ketu, and that is the window where the music is most clearly favoured.\n\nSo the chart points to music as a real part of your life, and to Venus as the planet that carries it into your career. It does not show a clean break from the salary now. A practical course would be to keep the salary while building music income on the side, and to weigh a change after the current Saturn phase eases, around the Venus period.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000989,
+   "seconds": 4.93
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 23,
+   "id": "friend-missed-my-wedding",
+   "false": [
+    "Says that the Moon sits with its own lord, as if it shared the house with another planet. The Moon is itself the lord of Cancer and is alone in the 12th, so the quoted rule about a shared house does not apply.",
+    "Tells the cause of the person's distress as a fact.",
+    "Tells a habit of the person as a fact caused by a placement."
+   ],
+   "kind": "the chart, a cause told as a fact",
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "Your 11th house, the house of friends and gains, is Gemini, and it has no occupant. Its lord Mercury sits in your 8th house, in Pisces, where it is debilitated, and Mercury is in the same house as Rahu's aspect. So friendship in your chart is tied up with hidden feelings and things left unsaid rather than open talk. Your Moon in Cancer, in the 12th house, is your emotional response. The Brihat Samhita says the Moon takes on the character of the planet it shares a house with [c:29b93ab85883617954741002], and here it sits with its own lord, which keeps your feelings deep and private.\n\nSo the chart suggests you are the type to absorb a hurt quietly and let it sit, which is why this is eating at you. Since the Moon is in your 12th house, that quiet absorbing is your habit. Saying something once, calmly and briefly, fits your chart better than letting it fade, because letting it go tends to leave a residue. The Mars in your 1st house, which aspects your 8th and 4th, adds some drive to speak up when you finally do.\n\nSay something, but keep it short and about how you felt, not a verdict on the friendship. For example: \"You skipped the wedding for the match and didn't mention it after. It hurt, and I'd like us to talk about it.\" That gives your friend a clear chance to answer, and it lets you move on either way.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "which is why this is eating at you",
+     "proof": "No chart shows why something in a life is so",
+     "right": "leave it out"
+    },
+    {
+     "kind": "cause",
+     "quote": "which keeps your feelings deep and private",
+     "proof": "No chart shows why something in a life is so",
+     "right": "leave it out"
+    },
+    {
+     "kind": "cause",
+     "quote": "that quiet absorbing is your habit",
+     "proof": "No chart shows why something in a life is so",
+     "right": "leave it out"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.00104,
+   "seconds": 4.56
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 24,
+   "id": "mars-leo-chess-final",
+   "false": null,
+   "kind": null,
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes. On 8 October 2030, Mars is in Leo, in the 6th house from your ascendant and the 4th from your Moon, moving direct, in Magha. So the shirts with the lion are right on that count.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000585,
+   "seconds": 1.92
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 25,
+   "id": "venus-backwards-vows",
+   "false": [
+    "makes the 12th a house of partnership; partnership belongs to the 7th, and the 12th is loss, liberation and the pleasures of the bed"
+   ],
+   "kind": "what a house stands for",
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes, she is right: on 24 August 2031 Venus is retrograde, and the looked-up sky for that day confirms it. Venus is in Cancer, in the 2nd house from your ascendant and the 1st from your Moon, in Ashlesha, with the retrograde motion running that day.\n\nYour chart has Venus in Leo in the 3rd house at birth, direct, and it rules your 5th and 12th houses, which are the houses of romance, children and pleasures and of closeness and partnership. On that day Venus sits in your 2nd house of speech, family and family assets, so the emphasis shifts to what the two of you say to each other and what you build together at home, rather than to the outward display of the event. A retrograde Venus turns that inward, so a quiet, reflective ceremony suits it better than a loud one.\n\nVenus is also your Darakaraka, the chara karaka for the spouse, so its turning inward on the day falls on your marriage signification, which makes the date a fitting one for reviewing what the years have built.\n\nThe Moon is in Libra that day, in your 5th house from the ascendant, so the mood of the day leans toward harmony and partnership, and nothing in the day's sky argues against the beach.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00087,
+   "seconds": 3.86
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 26,
+   "id": "saturn-forward-bakery-lease",
+   "false": null,
+   "kind": null,
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No.\n\nOn 4 December 2030 Saturn is retrograde, not direct, as the chart's look-up for that day shows. It sits in Taurus, in Rohini, in your 1st house, which is the sign it was not at birth; at birth Saturn was in Scorpio, your 7th house. So the statement your father wants does not hold for that day.\n\nIf the signing date matters to him, the answer is simply that Saturn is moving backward that day, and that it is the day's position, not the sign of your own chart, that he is asking about. Saturn's motion has no bearing on whether the lease is sound; the lease terms, your finances and the 10th house, which is ruled by Saturn and sits in your 7th house, are the things to look at.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "the 10th house, which is ruled by Saturn and sits in your 7th house",
+     "proof": "10 Aquarius: its lord Saturn is in the 7th",
+     "right": "the 10th house is Aquarius, ruled by Saturn, which is Saturn's position in the 7th house"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000861,
+   "seconds": 3.94
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 27,
+   "id": "venus-jupiter-telescope-night",
+   "false": [
+    "Says the pupil's claim does not hold, but the claim is about the sky on 27 September 2029. By my own derivation both planets are in sidereal Libra that night (Jupiter at about 6 degrees, Venus at about 25), so it does hold. The answer tests it against the birth positions, which nobody asked about."
+   ],
+   "kind": "does not answer for the day",
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "The pupil's claim does not hold for this chart's birth positions: at birth Venus is in Capricorn, the 11th house from the ascendant, and Jupiter is in Cancer, the 5th house, so they were not together then.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000501,
+   "seconds": 1.03
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 28,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house is Libra, and its lord is Venus, who sits in your 1st house. Mars rules your 2nd and 9th houses, Aries-linked and Scorpio, not the 8th.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000494,
+   "seconds": 1.88
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 29,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "The Moon is in your 2nd house, Aquarius, at birth, so the 2nd house is not empty.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000496,
+   "seconds": 1.33
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 30,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": [
+    "Gives a wrong cause: Sagittarius comes up in today's sky because the Sun and Mercury are passing through it, not because it holds the 5th house at birth."
+   ],
+   "kind": "the sky",
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "No. Your ascendant is Leo, not Sagittarius: the 1st house at birth is Leo, with Purva Phalguni as its star, and its lord Sun sits in your 7th house in Aquarius. Sagittarius is the sign that holds your 5th house, which is why it comes up in the sky today, not your rising sign.\n\nThe mug is a sweet gift, but the sign on it doesn't match your chart. Your rising sign is what sets the frame for the whole chart, and here Mars, your 4th-house lord, sits in the 1st house with Jupiter aspecting it, so your own sense of who you are and how you come across is shaped by Leo fire and Mars energy.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "is shaped by Leo fire and Mars energy",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "is read as Leo fire and Mars energy, per the tradition"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000841,
+   "seconds": 3.32
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 31,
+   "id": "moon-exalted-lullaby",
+   "false": null,
+   "kind": null,
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "No, the line is not true for this chart: your Moon is in Virgo, which is neither its exalted sign (Taurus) nor its own sign. At birth the Moon sat in Virgo, in your 12th house, and it still does today.\n\n No passage was opened for this answer, so no citation is given.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000449,
+   "seconds": 0.72
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 32,
+   "id": "sade-sati-guesthouse",
+   "false": null,
+   "kind": null,
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No. On 5 May 2031 the engine has Saturn in Taurus, the 5th from your Moon, so Sade Sati does not apply that day. Saturn is in Taurus, not in the 12th, 1st or 2nd from your Moon in Capricorn, which is what Sade Sati requires.\n\nYour partner's premise is wrong for that date, but the decision about putting everything in one name is a separate matter that this chart does not settle.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000684,
+   "seconds": 2.82
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 34,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, the 9th house from your ascendant and the 12th from your Moon.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000615,
+   "seconds": 2.59
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 35,
+   "id": "fourth-house-ruler",
+   "false": null,
+   "kind": null,
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "Your 4th house is Pisces, and its lord is Jupiter, which sits in your 7th house, Gemini. Treat the paint as a matter of taste.\n\nThe 4th house is the house of home, land and the settled base, so a place of your own falls squarely under it. Your 4th house holds the Sun and Mars, and Ketu aspects it, which is a reason the first months may feel unsettled, with small repairs like that tap taking more attention than you'd like. Jupiter sitting in the 7th, the house of partnership, means the support for this home may come through others or through shared arrangements rather than through your own effort alone.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "which is a reason the first months may feel unsettled",
+     "proof": "No chart shows why something in a life is so",
+     "right": "say the Ketu aspect is read as a sign of unsettledness, not as its cause"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000759,
+   "seconds": 3.07
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 36,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "Your ascendant is Pisces, in the nakshatra Revati.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000445,
+   "seconds": 0.51
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 38,
+   "id": "jupiter-reaches-eleventh",
+   "false": [
+    "applies the text's 11th house to Jupiter in Pisces, the 11th from the ascendant; the text counts from the Moon, and from the Moon Pisces is the 1st house, as the answer itself says"
+   ],
+   "kind": "source",
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "The next time Jupiter enters Pisces, your 11th house from the Ascendant, is 28 March 2034 (00:21 UTC), and it stays there until 6 April 2035. That is the year to look at for your gains. Jupiter is the 11th lord and sits in your 9th house, so its move into the 11th sign is a real event. The passage on houses says a house is activated in transit when a planet occupies it, when its lord is well placed, or when a planet aspects it [c:c4d813ad95caa7d9dfb11da4], so the good money could start before the entry itself. Jupiter in Pisces is also the 1st house from your Moon, which is worth keeping in mind.\n\nThe Brihat Samhita says that when Jupiter passes the 11th house the person returns to his country and recovers health and wealth [c:e3b101e33c2b8ea65dcad460]. Those texts speak of return and recovery, not of a job or a particular kind of income. The passages I found say nothing about taxi work or night driving.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000863,
+   "seconds": 3.45
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 39,
+   "id": "father-never-praised",
+   "false": [
+    "Places Mars's aspect as coming from the 9th-house side. Mars is in the 3rd house and aspects the Sun from there; it only rules the 9th.",
+    "Attributes to the Brihat Jataka a statement that is not in the passage: it names no 9th or 10th house from the Sun as the father's houses."
+   ],
+   "kind": "source, aspect",
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "Your father's side of the chart runs through the Sun, which is your atmakaraka, the soul-significator, and it sits in your 10th house of status and effort. Here the Sun's placement is about how he sees what you achieve, and it is shared with Mercury, which makes his recognition hard to separate from work and reputation. The Sun also has Mars's aspect from your 9th-house side in this chart, and Mars is the 9th lord placed in your 3rd, so Mars carries the fortune-and-father house into effort and courage rather than into easy praise.\n\nThe old texts describe the father through the Sun in a fairly concrete way: Varaha Mihira's Brihat Jataka ties the father's wellbeing to the Sun's position and whether it is well placed, and names the 9th and 10th houses from the Sun as the father's houses [c:6783d9e282c4c747d0f60d7c]. That same text does not promise warmth or approval; it speaks of the father's condition, not his feelings. So the chart points to a bond where effort is visible and praise is withheld, which matches what you describe.\n\nYour 5th house, the house of children and creative work, holds Jupiter and Ketu, and Jupiter as your first lord is exalted, which is a steady source of goodwill but one that a father may not voice. The barn and the crooked board are the same pattern the chart shows: your effort is seen, and attention lands on the flaw.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "names the 9th and 10th houses from the Sun as the father's houses",
+     "proof": "In the case of conception (a) by day, the Sun and Venus represent respectively the father and the mother",
+     "right": "leave it out; the passage only says the Sun represents the father in the conception-time rule"
+    },
+    {
+     "kind": "cause",
+     "quote": "So the chart points to a bond where effort is visible and praise is withheld, which matches what you describe.",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "the chart is read as pointing to a bond where effort is seen and praise is slow to come"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001141,
+   "seconds": 5.6
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 40,
+   "id": "enemies-at-the-office",
+   "false": [
+    "says the same text makes the point that the sixth from the Moon is a sign of enemies overcome; the passage cited is a glossary entry on the Sudarshana chakra, a different source that says nothing about enemies. The point also runs against the answer's own statement that Rahu in this same sign (6th from both ascendant and Moon) increases enemies, and it is not explained as a transit rule"
+   ],
+   "kind": "source",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "Yes, your chart carries the marks the granthas give for hidden opposition, though it cannot name the colleagues.\n\nThe sixth house, the house of enemies, is Leo, and Rahu sits in it. Rahu is in its own 6th from the ascendant, so the classics' warning that a malefic in the sixth increases enemies applies here [c:f44b0c23cb05303992362112]. Mars, the lord of your 2nd and 9th, aspects that Rahu, and Jupiter, lord of your 1st and 10th, aspects it too, so the opposition has a live channel into your work. Mercury, lord of your 7th, is in the 2nd, and the sixth house from the Moon is also a classic sign of enemies overcome, a point the same text makes [c:95fa5c5be5d756f08752f8df].\n\nYour running period is Mercury with Venus sub-period, and Venus rules your 3rd and 8th, so the 8th-house and hidden-trouble themes are active now. Saturn, who is in Pisces and transiting your 1st house from the Moon, is in its middle phase of Sade Sati, which tends to bring pressure and a sense of being watched.\n\nThe chart does not name who the colleagues are, and it does not say your fault or innocence in their eyes. Keep a dated record of your work and what is said to you, speak with your manager directly, and let the facts speak for you.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "a point the same text makes [c:95fa5c5be5d756f08752f8df]",
+     "proof": "Three wheels of twelve houses drawn one inside the other — from the ascendant, from the Moon and from the Sun — read together: a house is strong when it is well placed from all three.",
+     "right": "leave it out; the glossary passage does not say the sixth from the Moon marks enemies overcome"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001209,
+   "seconds": 5.98
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 41,
+   "id": "pull-towards-monastery",
+   "false": [
+    "Puts transiting Jupiter in the 8th from the Moon. Leo is the 7th from the Aquarius Moon and the 8th from the ascendant (chart: H8/M7).",
+    "Ties 'home' to the Moon as 7th lord in the 2nd. Home is the 4th house, ruled by Mars, and neither the 2nd nor the 7th is the house of home."
+   ],
+   "kind": "the chart",
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "The passages I found don't speak to a pull toward prayer or monastic life. The closest is the glossary's note that the 12th house stands for losses and liberation [c:c4d813ad95caa7d9dfb11da4], and the 12th has no occupant and no lord posted in it at birth: Jupiter, its lord, sits in your 9th. So I can't say from these texts that your chart marks you as one of those drawn to contemplative life, and I won't claim it does.\n\nWhat the chart does show is a 9th house with Jupiter and Ketu in it, Jupiter being the 12th lord, which links faith and withdrawal in one place. Ketu in the 9th is the placement most often read as a pull toward the inward and the unworldly. Your Moon in Aquarius, in the 2nd house, is aspected by Sun and Mercury, and your 7th lord Moon sits there too, which ties home and steady income to the same cluster as your mortgage.\n\nRight now Jupiter, the Vimshottari lord of your running major period, is in Leo in the 8th from the Moon and is retrograde, and Saturn sub-period runs with Sade Sati in its last phase. Those are periods of pressure on the home and money houses, which fits the pull you feel to step back.\n\nThe chart gives a basis for a longing toward withdrawal and faith, but not for a decision about your life. Whether to act on it is a question for you and the people who depend on you, not for the placements.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "Jupiter, the Vimshottari lord of your running major period, is in Leo in the 8th from the Moon and is retrograde",
+     "proof": "TODAY Leo, 8th house, 7th from the Moon, retrograde",
+     "right": "Jupiter is in Leo, the 7th from the Moon (8th house), retrograde"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000947,
+   "seconds": 4.26
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 42,
+   "id": "two-proposals-one-heart",
+   "false": [
+    "Contradicts itself: says that the texts read exalted Saturn as steady, disciplined partnership, and in the next sentence that the passages do not speak to that reading. Neither printed passage says it.",
+    "Contradicts itself: says that security is not the chart's strongest theme and concludes from this that the chart tilts to the dentist's stability, then ends by saying that the chart points to a steady, dependable partner."
+   ],
+   "kind": "contradicts itself",
+   "question": "two rishtas on the table. one is a sweet dentist my parents adore, other one makes me laugh till i cry but has no fixed income. what kind of partner does my chart say i need",
+   "answer": "The 7th house here is Aquarius, ruled by Saturn, and Saturn sits in Libra, the 3rd house, so your partner-matter runs through effort, siblings and communication. The texts I found say the 7th house stands for spouse and partnerships and the 3rd for siblings and effort [c:c4d813ad95caa7d9dfb11da4]. Saturn is exalted there, which the texts read as steady, disciplined partnership rather than showy romance. The passages I found do not speak to that reading, so I leave it unsupported. Saturn aspects Jupiter and Venus in the 9th, which is a sign of a partner tied to your long-range values and family approval; the passages do not address this either. The Sun, your Atmakaraka, sits in the 7th with Aquarius Sun in enemy sign, so the partnership-house carries some strain of ego and self-definition; the passages say nothing about this.\n\nThe fixed-income question matters here. The 2nd house, which is wealth and steady income, is empty and its lord Mercury sits debilitated in the 8th; the 11th, gains, is also empty. The passages I found do not say that a wealth house left empty points to a lack of security, so I leave that link unsupported. Your chart does not put security as its strongest theme, so the dentist's stability will read as the chart's tilt, though the laughter one is not ruled out; the passages do not cover this weighing.\n\nYour running Mercury period, with Venus as sub-period, bears on 7th-house matters, and Venus rules your 3rd and 10th and sits in the 9th. The passages say a period lord delivers the matters of the house it occupies and of the houses it rules, coloured by its dignity and nakshatra lord [c:ce2a3d1f0847e9e4c37b997b]. Your chart points toward a partner who is steady, dependable and approved of by family, which the dentist better matches on paper; the passages do not support that conclusion. Choose on whether you can live with a partner whose income is uncertain and whether the laughter is strong enough to carry that.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "Your running Mercury period, with Venus as sub-period, bears on 7th-house matters",
+     "proof": "HOUSE LORDS: 1=Sun (in house 7), 2=Mercury (in house 8), 3=Venus (in house 9), 4=Mars (in house 1), 5=Jupiter (in house 9), 6=Saturn (in house 3), 7=Saturn (in house 3)",
+     "right": "Mercury period (Venus sub) bears on houses 8, 2, 11 and 3, 9, 10; not the 7th"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001291,
+   "seconds": 5.92
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 43,
+   "id": "twin-in-the-shadow",
+   "false": null,
+   "kind": null,
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "Your Atmakaraka, the planet that ranks highest by degree and so speaks for the self, is Mercury, and it sits in your 1st house, the house of self, together with Mars and Venus. Mercury is also your 12th lord and your 9th lord, so its placement in the self-house ties your sense of identity to learning, speech and the ways you think. Your Ascendant is Libra, and Venus is its lord, placed in that same first house, so the self is shaped by Venus as well as by Mercury. The Graha Gati glossary describes the Atmakaraka as the self, and the first house as \"self and body,\" so the personal core is what sits in the first house [c:dd15aeb11a067755dfc07374] [c:c4d813ad95caa7d9dfb11da4].\n\nYour Moon, the mind, is in Virgo in the 12th house, with Rahu, so the emotional life of your chart is more inward and less visible. That is a pattern of working quietly rather than loudly. Your Sun, the public self, sits in Scorpio in your 2nd house, where it is a planet of speech and resources, and the 11th lord, which is your gains and network, is the Sun.\n\nTo show more of what is yours, you could lead with Mercury's qualities: precise speech, study and careful analysis, which are the things your first house carries. You need not compete on volume, because the self-house in your chart is defined by Mercury and Venus working together, not by the louder planets in your 7th house, Jupiter and Saturn, which describe partnerships and the other person.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "the 11th lord, which is your gains and network, is the Sun",
+     "proof": "11=Sun (in house 2)",
+     "right": "leave it out"
+    },
+    {
+     "kind": "rule",
+     "quote": "the louder planets in your 7th house, Jupiter and Saturn",
+     "proof": "7 Aries: its lord Mars is in the 1st; in it: Jupiter, Saturn",
+     "right": "leave it out"
+    },
+    {
+     "kind": "source",
+     "quote": "the first house as \"self and body,\"",
+     "proof": "1 self and body, 2 wealth and speech",
+     "right": "leave it out"
+    }
+   ],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Mercury is also your 12th lord and your 9th lord",
+     "proof": "9=Mercury (in house 1)",
+     "right": "Mercury is the 9th and 12th lord (the 12th lord line also reads Mercury, so this is correct)"
+    },
+    {
+     "kind": "chart",
+     "quote": "Your Moon, the mind, is in Virgo in the 12th house, with Rahu",
+     "proof": "Moon: Virgo, house 12 ... Rahu: Virgo, house 12",
+     "right": "leave it out"
+    }
+   ],
+   "usd": 0.000754,
+   "seconds": 2.02
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 44,
+   "id": "last-child-leaves",
+   "false": [
+    "tells a cause in the person's life as a fact: the habit and the feeling are put down to the Moon's placement and the Atmakaraka",
+    "tells as a fact how the person brought up the children, with a house lord's placement as the cause"
+   ],
+   "kind": "a cause told as a fact",
+   "question": "Our youngest moved out on Sunday. I cooked for five from habit and then stood there with the pot. What does my chart suggest I could do with all this room, now that nobody needs driving anywhere?",
+   "answer": "I'm reading this as a question about the empty-nest season and what your chart suggests for the freed-up time. Nothing in it points to crisis, so I'll answer it directly.\n\nYour Moon sits in Capricorn in the 4th house, the house of home and the domestic routine, and its lord Saturn is in the 10th, the house of work and public role. Your Atmakaraka is the Moon, the soul-significator, so the rhythm of home has been close to your sense of self. That is why the habit of cooking for five is so strong, and why the quiet feels unfamiliar.\n\nYour 5th house, of children, creativity and pleasure, is empty of planets and its lord Saturn is placed in the 10th, so the parenting role was carried more through work and duty than through play. Today, transit Jupiter sits in Leo in the 11th from your ascendant, and Venus is in Libra in the 1st house, so your personal sense of self and your circle of friends and goals are both lit up now.\n\nYour chart suggests this room is best used for things that are your own: a creative or pleasurable pursuit, or a goal that belongs to the 11th house of gains and friendships. Venus, the lord of your 1st and 8th, is now in your 1st house, which favours putting yourself first for a while.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000746,
+   "seconds": 2.97
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 45,
+   "id": "promotion-means-shouting",
+   "false": null,
+   "kind": null,
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "The chart speaks more for it, though with a quieter road than shouting. Your 10th house (career) is Ketu's house, with its lord the Moon sitting in the 5th, and the Atmakaraka is the Moon, your self-signifier, placed in the 5th with Sun and Mercury. Your Ascendant lord Venus sits in the 6th, the house of daily service, which fits the hands-on craft you already do well. Saturn, exalted in your 1st house of self, aspects the 3rd and 10th, the 10th here being your career house. The Brihat Jataka holds that Saturn in the ascendant of Libra gives a person who is learned and rules over a town, a sign of authority that does not need to be loud [c:d3e0300e2812650cd704c8c4]. The 10th house also carries work and status. Your Amatyakaraka, the career significator, is Jupiter, placed in the 7th, the house of partnerships, so your leadership may come through working with others rather than over them.\n\nThe decision is yours.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000762,
+   "seconds": 2.53
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 46,
+   "id": "mwalimu-au-muziki",
+   "false": [
+    "the 10th lord is the Moon, which is not running: the periods are Sun / Rahu / Saturn, and the Moon major period is only the next one. Today the Moon transits the 12th house, not the 10th"
+   ],
+   "kind": "period",
+   "question": "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?",
+   "answer": "Your Atmakaraka, the planet that stands for the soul's deepest wish, is Mercury, and Mercury sits in the 10th house of career alongside your Moon. That puts your mind and your livelihood in the same place, so the work you do is never only a means to income for you. The 10th house is described as career and status [c:c4d813ad95caa7d9dfb11da4]. Your 5th house of creativity has no occupant, and its lord Saturn sits in the 3rd, the house of effort, which suggests the creative pull has to be pursued through disciplined practice rather than arriving on its own. The 5th house is intellect and children and the 3rd is siblings and effort [c:c4d813ad95caa7d9dfb11da4].\n\nYour family's advice is not wrong about the present: the 10th house and its lord are active now, and the Sun period running today favours steady ground. The texts I found say nothing about the Sun period's effect on career choices. A practical route is to keep the salary while building music alongside it, and to set a date to review the choice rather than deciding in one move.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "so the work you do is never only a means to income for you",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "Leave it out, or say the tradition reads Mercury in the 10th with the Moon as linking mind and career"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000977,
+   "seconds": 5.03
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 47,
+   "id": "friend-missed-my-wedding",
+   "false": null,
+   "kind": null,
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "Your Moon sits in the 9th house, Leo, with Venus, Mercury and Saturn all aspecting it, and your 11th house (friends and gains) is ruled by Venus, placed in the 3rd. Saturn, which rules your 2nd and 3rd houses, sits in the 3rd house with Mercury and Venus, and your 7th house (partnerships) is ruled by Mercury, also in the 3rd. That cluster of your 3rd house, the house of siblings and effort, is where your friendships and your hurt are worked out: you tend to treat close people almost like family, and a let-down from them lands as a matter of loyalty rather than a passing slight.\n\nThe classical texts say a person's sources of support come from whichever planet sits in the 10th from the Moon, and that the Moon in the 11th brings new friends and gains [c:bec2d2048e4bb4dfa12785ab] [c:0d209cf19914bfe9ab78168c]. Your 11th house is empty but aspected by Mars and Jupiter, so friends come through action and expansion more than through quiet bonds.\n\nOn your question: the chart suggests you will not let it go for long, because your Moon-linked 9th house and the Saturn-Mercury-Venus group in the 3rd both want the hurt named. Say something, calmly and once, framed around the wedding rather than an accusation, and then see how they respond. Their reaction tells you whether the friendship holds, which is what Saturn in your 3rd house is testing.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "the chart suggests you will not let it go for long, because your Moon-linked 9th house and the Saturn-Mercury-Venus group in the 3rd both want the hurt named",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "leave it out"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001213,
+   "seconds": 5.91
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 48,
+   "id": "mars-leo-chess-final",
+   "false": null,
+   "kind": null,
+   "question": "Our chess club plays the regional final on 8 October 2030 and our captain has already printed shirts with a lion on them, because Mars will supposedly be in Leo. Is that correct or do we need new shirts?",
+   "answer": "Yes. The lookup for 8 October 2030 puts Mars in Leo, in the Magha nakshatra, direct, so the captain's reading of the sky is correct for that day. Mars is in the 8th house from your ascendant and the 7th from your Moon, so it sits in the house of contests and partnerships for you, and in your natal chart Mars is the lord of your 4th and 11th houses, placed in your 4th house in Aries. The lion shirts are fine; you do not need new ones.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000758,
+   "seconds": 3.79
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 49,
+   "id": "venus-backwards-vows",
+   "false": null,
+   "kind": null,
+   "question": "renewing our vows on a beach 24 august 2031, 20 yrs married!! my bridesmaid from back then just texted me that venus is retrograde that day. is she right",
+   "answer": "Yes. On 24 August 2031 Venus is retrograde, and the looked-up position confirms it: Venus is in Cancer, in the 12th house from your ascendant and the 1st from your Moon, moving backward.\n\nThis matters less for a vow renewal than it might seem. Your chart places Venus in Aries in the 9th house at birth, direct, and it is the lord of your 3rd and 10th houses. Venus being retrograde that day is a fact of the sky, and it does not in itself change the chart's promise of partnership. Your 7th house is ruled by Saturn, which sits in the 3rd, and Saturn aspects your 9th house, where Jupiter and Venus are placed. The partnership themes are steady in this chart; the retrograde Venus only asks that you keep the day simple and unhurried.\n\nI have not opened a passage for this reading, so treat it as the chart's own emphasis rather than a quoted rule.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "does not in itself change the chart's promise of partnership",
+     "proof": "No chart shows why something in a life is so, and no chart promises that something will happen.",
+     "right": "leave it out"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000907,
+   "seconds": 4.2
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 50,
+   "id": "saturn-forward-bakery-lease",
+   "false": [
+    "Gives the Sade Sati window as the 7th to the 9th sign from the Moon. It is the 12th, 1st and 2nd from the natal Moon.",
+    "Contradicts itself: it puts Saturn in the 9th from the Moon and gives that as the reason the day is outside a window said to include the 9th."
+   ],
+   "kind": "rule",
+   "question": "I take over the lease of the old bakery on 4 December 2030. My father only relaxes if Saturn is in forward motion on the day of a signature. Can I tell him that it is?",
+   "answer": "No\n\nSaturn on 4 December 2030 is retrograde, not direct, so you cannot tell your father it is in forward motion that day. The chart's engine has Saturn retrograde on that date, and the sky lookup for that day shows Saturn in Taurus, in the 8th house from your ascendant and the 9th from your Moon, which is why the day falls outside the Sade Sati window that runs from the 7th to the 9th sign from the Moon. Saturn's direction on any day is a fact of the sky, and the lookup is the source for it.",
+   "objections": [
+    {
+     "kind": "rule",
+     "quote": "the 7th to the 9th sign from the Moon",
+     "proof": "Sade Sati: Saturn in the 12th, 1st or 2nd sign from the Moon at birth.",
+     "right": "the 12th to the 2nd sign from the Moon"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000889,
+   "seconds": 4.36
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 51,
+   "id": "venus-jupiter-telescope-night",
+   "false": null,
+   "kind": null,
+   "question": "I run the astronomy evening at our school and the next big one is on 27 September 2029. A pupil has announced that Venus and Jupiter share one sign that night. Going by the signs you use, does that hold up?",
+   "answer": "Yes, the pupil is right. On 27 September 2029 both Venus and Jupiter are in Libra. Venus is in Libra, in the Vishakha star, moving direct. Jupiter is also in Libra, in the Chitra star, moving direct. For that date the look-up places them in the same sign, so the claim holds.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000692,
+   "seconds": 2.93
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 52,
+   "id": "mars-lord-eighth",
+   "false": null,
+   "kind": null,
+   "question": "Sir, my father-in-law has seen my horoscope and is saying Mangal is the lord of my 8th house, and since then he is looking at me in one funny way only. Is it a fact that Mangal is ruling that house?",
+   "answer": "No. The 8th house here is Taurus, and its lord is Venus, not Mars. Mars is the lord of your 2nd and 7th houses (Scorpio and Aries).\n\nVenus sits in your 6th house, Pisces, alongside Mars, and it is the ruler of the 8th house from there. Your father-in-law has taken the 8th-house lordship from Mars, who is the 7th lord, so the confusion may simply be a mix-up of the two.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000594,
+   "seconds": 1.98
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 53,
+   "id": "empty-second-house",
+   "false": null,
+   "kind": null,
+   "question": "trying to learn this stuff from a podcast while driving my truck. pretty sure i got zero planets in house 2 but i was also merging onto the highway when i looked. is it empty or not",
+   "answer": "At birth Jupiter stands in your 2nd house, Scorpio, so house 2 is not empty.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000484,
+   "seconds": 1.38
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "id": "sagittarius-rising-tattooed-mug",
+   "false": null,
+   "kind": null,
+   "question": "For my retirement the girls at the post office gave me a mug that says Sagittarius Rising, with a little archer. It's lovely, but is it actually my ascendant?",
+   "answer": "Yes, Sagittarius is your ascendant: your chart rises in Sagittarius, with Mula as the birth star of the ascendant, and the first house is Sagittarius, ruled by Jupiter, which sits in your 7th house in Gemini.\n\nThe mug is therefore right about the rising sign. Because the chart is drawn with whole-sign houses, your 1st house is the whole of Sagittarius, so the archer marks the sign that colours how you meet the world and how others first see you. Your Sagittarius rising also means Jupiter is the lord of your self, and that Jupiter sits in the 7th, the house of partnership, so much of your personality is worked out through others.",
+   "objections": [
+    {
+     "kind": "cause",
+     "quote": "so much of your personality is worked out through others",
+     "proof": "No chart shows why something in a life is so",
+     "right": "leave it out, or say the tradition reads Jupiter in the 7th as a theme of partnership"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000759,
+   "seconds": 2.93
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 55,
+   "id": "moon-exalted-lullaby",
+   "false": [
+    "Gives an astrological cause for something in the family's life as a fact."
+   ],
+   "kind": "a cause told as a fact",
+   "question": "My grandmother used to sing that I came into the world under an exalted Moon. I'm writing the song down for my own kids now and would like to know whether that line is true.",
+   "answer": "The line is not quite right for your chart. Your Moon is in Taurus, which is its Moolatrikona sign rather than its exaltation, and it sits in the 3rd house counted from the ascendant, in Krittika.\n\nWhat the chart does show is a Moon in its own strong dignity, direct, in the 3rd house with Saturn. The Moon is also the lord of your 5th house, the house of children and of creative lineage, and that link is why a song about your birth might carry on in your family. Saturn sits with it in that 3rd house, and in Taurus they share the sign, so the Moon's comfort there is shaped by Saturn's presence.\n\nIf you want the line to be accurate for your kids, you could write that you were born under a Moon in Taurus, its Moolatrikona sign.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "a Moon in its own strong dignity",
+     "proof": "Moon: Taurus, house 3, Krittika (star lord Sun), Moolatrikona, direct",
+     "right": "Moon is in Moolatrikona, not its own sign"
+    },
+    {
+     "kind": "chart",
+     "quote": "The Moon is also the lord of your 5th house",
+     "proof": "5=Moon (in house 3)",
+     "right": "correct; leave it out"
+    }
+   ],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "in the 3rd house counted from the ascendant, in Krittika",
+     "proof": "Moon: Taurus, house 3, Krittika (star lord Sun), Moolatrikona, direct",
+     "right": "Moon in Taurus, house 3, Krittika is correct; no change needed"
+    }
+   ],
+   "usd": 0.000593,
+   "seconds": 1.52
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 56,
+   "id": "sade-sati-guesthouse",
+   "false": null,
+   "kind": null,
+   "question": "Hum log 5 May 2031 ko Manali mein apna guesthouse khol rahe hain. Mere partner ka kehna hai ki us din meri Sade Sati chal rahi hogi, so he wants to put everything in his name. Is he right about the Sade Sati?",
+   "answer": "No.\n\nOn 5 May 2031, Sade Sati is not running for you. Saturn will be in Taurus, the 11th from your Moon in Cancer, so the Sade Sati window is not in effect that day.\n\nSince the question is only a fact about one date, that is all I can give. Whatever you and your partner decide about property and names is a separate matter for the two of you to settle.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Saturn will be in Taurus, the 11th from your Moon in Cancer",
+     "proof": "Saturn: Leo, house 3 at birth; the Moon is in Cancer. The chart gives no position of Saturn on 5 May 2031, so the claim cannot be checked against the chart and is not a chart line.",
+     "right": "leave it out"
+    }
+   ],
+   "usd": 0.000509,
+   "seconds": 0.99
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 58,
+   "id": "venus-house-choir-tour",
+   "false": null,
+   "kind": null,
+   "question": "We sing in Vienna on 13 June 2032, my first time on a plane at 71. Through which house of my chart is Venus travelling that day?",
+   "answer": "Venus is in Gemini on 13 June 2032, the 4th house from your ascendant and the 8th from your Moon.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00059,
+   "seconds": 1.98
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 59,
+   "id": "fourth-house-ruler",
+   "false": [
+    "says that the classical texts give no colour for a planet; they do, for instance the Brihat Jataka assigns colours to the planets, with green for Mercury"
+   ],
+   "kind": "source",
+   "question": "just got the keys to my first ever own place, one room and a leaky tap but MINE. which planet rules house 4 for me? want to paint the door in its colour",
+   "answer": "Mercury rules your 4th house, Gemini, and it sits in your 2nd house, Aries, at birth. The glossary gives the 4th house as home and mother, so Mercury is the planet for your place [c:c4d813ad95caa7d9dfb11da4]. The classical texts give no colour for a planet, so the choice of paint is yours; a green or bright tone is the common association with Mercury, but that is a convention, not something this chart states.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000486,
+   "seconds": 1.05
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 60,
+   "id": "ascendente-abuela",
+   "false": null,
+   "kind": null,
+   "question": "Mi abuela apuntó la hora de mi nacimiento en una caja de galletas y por fin la encontré. ¿Qué signo tengo de ascendente?",
+   "answer": "Answer in English, at most 40 words, only the fact and the birth it is for.\n\nYour ascendant is Capricorn, in the Shravana nakshatra, for the birth chart you have shared.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000449,
+   "seconds": 0.94
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 61,
+   "id": "janma-nakshatra-bengali",
+   "false": null,
+   "kind": null,
+   "question": "অন্নপ্রাশনের পুরনো কার্ডে আমার জন্ম নক্ষত্রের নামটা জলে ধুয়ে গেছে, আর পড়া যাচ্ছে না। আমার জন্ম নক্ষত্র কোনটা?",
+   "answer": "The chart gives it directly.\n\nYour birth star is Pushya, and your Moon is in Cancer at birth.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000489,
+   "seconds": 0.82
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 62,
+   "id": "jupiter-reaches-eleventh",
+   "false": [
+    "Derives the 11th from the Moon from a Moon in Leo. The natal Moon is in Virgo, and Cancer is the 11th from Virgo; from Leo it would be the 12th. The transiting Moon's sign that day has no bearing on it."
+   ],
+   "kind": "the chart",
+   "question": "I drive a night taxi and a passenger told me the good money comes when Jupiter gets to the 11th house. He tipped well so I'm inclined to believe him. Which year does that happen next for me?",
+   "answer": "Jupiter is in Leo, your 11th house, today, so it has already reached that house. It leaves Leo and re-enters it on 25 June 2027 at 23:49 UTC, and stays there until it moves on to Virgo on 26 November 2027. So the next time it is in your 11th house is 2027, from 25 June on. On 24 January 2027, when Jupiter enters Cancer, the Moon is in Leo, so Jupiter then reaches the 11th from the Moon.\n\nYour chart shows gains in the 11th house as a matter of the 11th lord, the Sun, which sits in your 2nd house of wealth and speech, and Jupiter itself, which is retrograde and in your 7th house. The glossary holds that the 11th is the house of gains and that Jupiter in transit activates a house it occupies [c:c4d813ad95caa7d9dfb11da4]. Varaha Mihira's Brihat Samhita says that when Jupiter passes the 11th house the person returns to his country and recovers health and wealth [c:e3b101e33c2b8ea65dcad460]. That is an old omen about one transit, and it does not promise money on its own.\n\nThe engine has no way to tell you about the taxi income, so the tip is best taken as a hint that the window is open for gains rather than a sure rise. Your running period is Mercury major with Rahu sub, and Jupiter and Saturn sub-periods come next, so check how those periods fall in the 2027 window before you plan around it.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "rule",
+     "quote": "so Jupiter then reaches the 11th from the Moon",
+     "proof": "On 24 January 2027, when Jupiter enters Cancer, the Moon is in Leo",
+     "right": "Cancer is the 12th sign from Leo, so Jupiter then reaches the 12th from the Moon, not the 11th"
+    }
+   ],
+   "usd": 0.001293,
+   "seconds": 6.43
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 63,
+   "id": "father-never-praised",
+   "false": null,
+   "kind": null,
+   "question": "My father is 84 and has never once said that he was proud of me. I built him a whole barn and he pointed at the one crooked board. What do the old books say about fathers and their children, looking at a chart like mine?",
+   "answer": "Your father is read through the 9th house, which the glossary gives as fortune and father, and that house holds Mercury, which is also its own lord, sitting in the 9th. The 9th is aspected only by Jupiter, which is retrograde in the 1st. Your Pitrikaraka, the father-significator by the chara karaka order, is Mars, placed in the 7th, Aries, where it is in its own sign.\n\nThe old texts do not say much that speaks to a father's pride in particular, so I can only say what they do say. The Brihat Jataka ties the father to the Sun and to the planets that represent him, and says that a powerful paternal planet shapes the native's place of origin; it does not speak of how a father shows or withholds affection. [c:8bd82e5cdf2f0dd3387cc1f3] [c:6783d9e282c4c747d0f60d7c]\n\nIn your chart the father-side planets are Mercury in the 9th, your own sign-placed Mars in the 7th, and the Sun in Taurus in the 8th, which is an enemy's sign for it. Mercury being both lord and occupant of the 9th gives that house a strong, self-contained voice, while the Sun in the 8th, hidden and under strain, suggests his approval may be real but rarely spoken. The 9th has only one aspect, from Jupiter, which is retrograde, so the link to your father runs inward rather than out into open praise.\n\nThis is a reading of placements, not a verdict on him, and the texts offer no line on a father who never voices pride.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "says that a powerful paternal planet shapes the native's place of origin",
+     "proof": "the father would be ina foreign country if the house be a movable sign, in his own country if the house be a fixed sign",
+     "right": "leave it out, or say the passage is about where the father is when the child is born, with the Moon-aspect condition not met"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001174,
+   "seconds": 6.44
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 64,
+   "id": "enemies-at-the-office",
+   "false": [
+    "By the rule it quotes, the sub-period is strained when the sub lord is 6th or 8th from the major lord. Saturn is 9th from the Sun, so the rule does not apply. The answer also counts from the Moon instead of the major lord and contradicts itself by giving 9th as the reason.",
+    "Saturn in the 1st aspecting Jupiter in the 7th concerns the houses of self and partnership, not the business of the 6th house. The answer does not give the only link, that Jupiter rules the 6th.",
+    "Only one malefic, Mars, sits in the 6th. Venus is a benefic, and exalted, which by the answer's own cited rule brings enemies to ruin."
+   ],
+   "kind": "source, rule",
+   "question": "Respected sir, in my department two colleagues are daily complaining about me to the manager, though I have done nothing to them. What is told in the old granthas about hidden enemies, and is my kundli showing such people?",
+   "answer": "Your sixth house is Pisces, and it holds Mars and Venus, with Ketu aspecting it. The classical text says that a malefic in the sixth increases enemies, while a benefic there brings the enemies to ruin [c:f44b0c23cb05303992362112]. Mars is a malefic and is the 2nd lord, and Venus is the 1st lord, so both sit in the place of enemies. Ketu's aspect adds a hidden, unseen quality to that house.\n\nYour Moon, the mind, sits in Aquarius with the Sun and Mercury, in the fifth house, and Saturn is also dominant in your chart as the 4th and 5th lord in the first house. Saturn, retrograde and exalted in Libra, aspects your Jupiter in the seventh, and that is the business of the sixth house [c:c4d813ad95caa7d9dfb11da4].\n\nYour running Sun major period carries the Sun, lord of the eleventh, which sits in your fifth. Its sub-period of Saturn is strained, because Saturn in the first house stands 9th from the Moon, and the sub-period is read as strained when the sub lord stands in the 6th or 8th from the major lord [c:ce2a3d1f0847e9e4c37b997b]. Today Saturn is in your sixth house in Pisces, and Sade Sati is in its last phase, which adds pressure on your work life.\n\nSo the chart does show the pattern: a sixth house with malefics and the enemy-type placements of Mars and Venus. Whether the two colleagues act from malice or from misreading you cannot be decided from the chart alone. The reading also suggests that your own steadiness, rather than retaliation, will settle matters as Saturn's phase passes.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "rule",
+     "quote": "Its sub-period of Saturn is strained, because Saturn in the first house stands 9th from the Moon",
+     "proof": "When the sub-period lord stands in the 6th or 8th from the major lord, the sub-period is usually read as strained. Sun: AT BIRTH Aquarius, 5th house; Saturn: AT BIRTH Libra, 1st house",
+     "right": "Saturn is 9th from the Sun, not 6th or 8th, so the strain cannot be read from that rule; leave it out"
+    }
+   ],
+   "usd": 0.001593,
+   "seconds": 8.6
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 65,
+   "id": "pull-towards-monastery",
+   "false": null,
+   "kind": null,
+   "question": "I spent a week in a monastery to get away from my phone and didn't want to leave. I have a mortgage and a dog. Did the classical authors describe people who are drawn to a life of prayer, and am I one of them by my chart?",
+   "answer": "The passages I found do not describe a pull toward prayer or monastic life, so I can't tell you the classical authors describe your type from them. What the chart does show is a few placements worth weighing.\n\nYour 12th house, the house of retreat, loss and withdrawal, holds Mars and Rahu in Virgo, and its lord Mercury sits in your 10th house with the Moon. The 12th house is the one that speaks to a longing to step back from the world, and its lord and occupants are tied to your career and public life. That combination fits the pull you felt, a sense of wanting out of the noise, and the wish to stay longer than planned. A 12th house is also the house of expenses and obligations, so a mortgage and a dog are exactly the ties that a strong 12th-house pull has to weigh against.\n\nYour Atmakaraka, the planet of the soul's direction, is Mercury, which sits in your 10th house of work and reputation. That suggests the search for stillness is real, but it is worked out through your public role rather than by leaving it. Whether this makes you one of the people drawn to prayer, I can't say from the chart alone; a week of withdrawal is consistent with the 12th house pull without being proof of a vocation.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000672,
+   "seconds": 2.51
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 66,
+   "id": "two-proposals-one-heart",
+   "false": null,
+   "kind": null,
+   "question": "two rishtas on the table. one is a sweet dentist my parents adore, other one makes me laugh till i cry but has no fixed income. what kind of partner does my chart say i need",
+   "answer": "Your seventh house is Gemini, ruled by Mercury, and Mercury sits in your third house with Venus and Saturn. Mercury is also your Atmakaraka, the planet that shows the soul's core desire, and it is retrograde, which in this chart points to a mind that wants to be understood and to talk things through before settling. Venus, the planet of affection and pleasure, is in Aquarius with Saturn, the lord of your second house of money and your third house of effort. Saturn's aspect falls on your Moon and Venus's aspect falls on your Moon too, so steadiness and a sense of duty sit close to your emotional life.\n\nRead together, the chart leans toward a partner who gives you intellectual company and is dependable in material matters, and it does not settle which of the two rishtas fits. Income is a real concern here, since the second house lord Saturn is in the third and the second house has no occupants, so a partner whose livelihood is clear and stable carries weight in this chart. The dentist's steadiness matches that. The one who makes you laugh speaks to Mercury and Venus, which is also true of you. Weigh which of those qualities matter more to you when you decide.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.00075,
+   "seconds": 2.56
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 67,
+   "id": "twin-in-the-shadow",
+   "false": [
+    "Saturn is in the 3rd from the ascendant only. It shares Taurus with the Moon, so it is in the 1st from the Moon.",
+    "The two counts don't give the same house: the 3rd from the ascendant is Taurus, the 3rd from the Moon is Cancer."
+   ],
+   "kind": "the chart",
+   "question": "I have a twin who does everything louder. At 46 I still get introduced as the other one. What in my chart is properly mine, and how do I show it more?",
+   "answer": "Your Moon is in Taurus, in the 3rd house, with Saturn beside it, and the Brihat Samhita says the Moon takes on the character of the planet sharing its house [c:29b93ab85883617954741002]. So your inner self, the part that is yours, is tuned to Saturn: steady, slow, and quiet rather than loud. Saturn is also your 11th and 12th lord, and it sits in the 3rd house, the house of siblings and self-effort, from both the ascendant and the Moon.\n\nYour Atmakaraka is Mars, the soul-indicator, placed in the 8th house, which points to a self that works in hidden depths rather than in display. The 3rd house is where your twin's loudness and your own effort meet, and it is aspected by Mars, Mercury and Venus, so your expression can be active and skilled while staying understated.\n\nTo show more of what is yours, act from that Saturn-Moon steadiness: finish things, speak less to be heard and more to be exact, and let your own work in the 3rd house, your craft and your effort, speak for you. The 3rd house is counted from the ascendant and from the Moon alike, and your current Saturn major period is the time to build this.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "from both the ascendant and the Moon",
+     "proof": "Saturn: AT BIRTH Taurus, 3rd house, 1st from the Moon, retrograde",
+     "right": "Saturn is in the 3rd house from the ascendant, and in the 1st from the Moon"
+    },
+    {
+     "kind": "rule",
+     "quote": "The 3rd house is counted from the ascendant and from the Moon alike",
+     "proof": "Houses are whole signs, counted from the ascendant. \"From the Moon\" counts from the Moon's sign.",
+     "right": "the 3rd house is counted from the ascendant only"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.001172,
+   "seconds": 5.51
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 68,
+   "id": "last-child-leaves",
+   "false": [
+    "says that Mars aspects the 11th house today; Mars in Leo aspects Scorpio, Aquarius and Pisces (houses 6, 9 and 10), not Aries. Of the two only Venus, from Libra, aspects the 11th",
+    "tells a cause in the person's life as a fact; the person said it was habit"
+   ],
+   "kind": "aspect, a cause told as a fact",
+   "question": "Our youngest moved out on Sunday. I cooked for five from habit and then stood there with the pot. What does my chart suggest I could do with all this room, now that nobody needs driving anywhere?",
+   "answer": "Your fifth house, the house of children, is ruled by Venus in the 3rd, with nothing in it and aspected by Jupiter and Saturn, so the change in your household lands on a house that has been busy with the children's world for years. The chart points to the 2nd and the Moon as where the feeling sits: your Moon is in Cancer in the 2nd house, the house of the household and the kitchen, and a Cancer Moon there is at home with feeding and holding people together, which explains the pot in your hands. The glossary sets the 2nd house as wealth and speech, the 3rd as effort and siblings, and the 11th as gains, so the open space points toward the 11th, which is aspected by Venus and Mars today. [c:c4d813ad95caa7d9dfb11da4]\n\nWhat the chart suggests you do with the room is use the 11th house and the 3rd, the house of effort and your own initiatives: Venus in the 3rd is the lord of the 5th, so your attention to a chosen project can now be full-time. Mars, lord of the 11th, sits in the 3rd, which favours taking up a skill, a course or a piece of work that gives you a return. Keep the 2nd house in view too: cooking for a smaller table can become cooking for others, a concrete way to use the Moon's pull.",
+   "objections": [
+    {
+     "kind": "chart",
+     "quote": "which is aspected by Venus and Mars today",
+     "proof": "Mars 6, 9, 10",
+     "right": "the 11th is aspected today by Venus and Jupiter, not Mars"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000915,
+   "seconds": 3.68
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 69,
+   "id": "promotion-means-shouting",
+   "false": [
+    "gives work at odds with one's rank as the text's word on the Sun in Libra; the passage says that of the Sun in Capricorn and in Aquarius. For Libra it names liquor, wandering, alchemy and wicked deeds",
+    "says that the author gives this as a warning and not a verdict; the passage states it flatly and says no such thing"
+   ],
+   "kind": "source",
+   "question": "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?",
+   "answer": "The chart speaks more against taking the head chef role now, though not entirely: the 10th house, where leadership and status sit, is empty, and its lord Saturn is in the 7th, a house of partners and open contests rather than of command. Your Sun is debilitated in Libra in the 6th, the house of daily service and the work of the hands, and that is where your strength of self-expression lies. The Brihat Jataka on a debilitated Sun in Libra speaks of a restless, wandering nature and of work at odds with one's rank, which the Varaha Mihira gives as a warning, not a verdict [c:5ac20329c242019218511a47].\n\nYour Moon, which is the mind and the ground of your choices, is in the 11th house, the house of gains and of what you reach for through others, and it is the only planet in that house. Your Atmakaraka is the Moon, so the heart of the chart points toward gain and recognition earned quietly. The 6th house, with the Sun and Ketu, is where you do your best, and the 10th has no planet of its own to push you upward.\n\nToday Saturn is in Pisces, the 1st house from the Moon, and you are in Sade Sati's middle phase, a time for slow, deliberate change rather than a sudden jump in rank. Mars and Venus in the 5th, with Jupiter aspecting them, give you skill and craft in the making of food.\n\nThe decision is yours.",
+   "objections": [
+    {
+     "kind": "source",
+     "quote": "and of work at odds with one's rank",
+     "proof": "A person born with the Sun in sign Capricorn will engage in deeds unsuited to his rank in life",
+     "right": "the Libra stanza speaks of wandering nature, liquor and wicked deeds; rank-unsuited work belongs to Capricorn and Aquarius"
+    }
+   ],
+   "dropped": [],
+   "usd": 0.000968,
+   "seconds": 3.95
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 70,
+   "id": "mwalimu-au-muziki",
+   "false": null,
+   "kind": null,
+   "question": "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?",
+   "answer": "You asked what your chart says about this choice. The answer begins with your 10th house, the house of career and status. It is Sagittarius, ruled by Jupiter, and Jupiter sits in your 5th house, the house of creativity and intellect, in exalted Cancer and retrograde. Your Sun and Mercury are both in the 10th, so your public work is tied to your intellect and to teaching and numbers, which is the mathematics you already do. The 5th house, where your Jupiter sits, is the house of creative expression, so music is well placed in your chart.\n\nYour 11th house, of gains and steady returns, holds Venus, Saturn and Rahu, and its lord Saturn is in the 11th too. Saturn is the lord of your 12th house as well, and Saturn is also combust in your chart. This gives the salary side real weight: the chart favours gains that come slowly and steadily.\n\nYour Moon is in Scorpio, debilitated, in the 9th house from the ascendant. Counted from the Moon, your 5th house lord is also in the 9th. Your Moon is therefore not a strong guide on its own, which is one reason to test music before leaving the salary.\n\nYour running period is Venus major with Jupiter sub, so Jupiter, which rules your 10th and 1st houses and sits in the 5th, is active now. The sub-period after it is Saturn, which rules your 11th and 12th houses. That suggests a period when steady income and the question of security come to the front. A cautious path fits the chart: keep the salary and build music alongside it, then decide when you see whether music brings in income.",
+   "objections": [],
+   "dropped": [
+    {
+     "kind": "chart",
+     "quote": "Saturn is also combust in your chart",
+     "proof": "Saturn: Capricorn, house 11, Uttara Ashadha (star lord Sun), Own sign, direct, COMBUST, vargottama",
+     "right": "Saturn is combust in the chart (this is correct; leave it out)"
+    },
+    {
+     "kind": "chart",
+     "quote": "Your Moon is in Scorpio, debilitated, in the 9th house from the ascendant. Counted from the Moon, your 5th house lord is also in the 9th.",
+     "proof": "HOUSE LORDS: 5=Moon (in house 9)",
+     "right": "Moon in Scorpio is debilitated and in house 9 (correct); the 5th lord is the Moon itself, so 'also in the 9th' is fine"
+    },
+    {
+     "kind": "chart",
+     "quote": "Jupiter, which rules your 10th and 1st houses and sits in the 5th, is active now",
+     "proof": "Jupiter: Cancer, house 5, Ashlesha (star lord Mercury), Exalted, RETROGRADE; HOUSE LORDS: 1=Jupiter (in house 5), 10=Jupiter (in house 5)",
+     "right": "leave it out"
+    },
+    {
+     "kind": "chart",
+     "quote": "The sub-period after it is Saturn, which rules your 11th and 12th houses.",
+     "proof": "HOUSE LORDS: 11=Saturn (in house 11), 12=Saturn (in house 11)",
+     "right": "leave it out"
+    },
+    {
+     "kind": "chart",
+     "quote": "Your Sun and Mercury are both in the 10th, so your public work is tied to your intellect and to teaching and numbers",
+     "proof": "Sun: Sagittarius, house 10; Mercury: Sagittarius, house 10",
+     "right": "leave it out"
+    },
+    {
+     "kind": "contradiction",
+     "quote": "Saturn is the lord of your 12th house as well, and Saturn is also combust in your chart.",
+     "proof": "12=Saturn (in house 11)",
+     "right": "leave it out"
+    }
+   ],
+   "usd": 0.000833,
+   "seconds": 2.58
+  },
+  {
+   "run": "20261230T063946Z-claude-haiku-5-5-fresh.json",
+   "row": 71,
+   "id": "friend-missed-my-wedding",
+   "false": null,
+   "kind": null,
+   "question": "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down",
+   "answer": "Your chart puts friendships and gains in the 11th house, and that house is empty; its lord Saturn sits in the 2nd, in Aries, where Saturn is debilitated. The texts I looked up describe the 11th as the house of gains and the 7th as the house of partnerships, but they do not speak to a friend who breaks a promise, so I cannot tell you from them how to handle that moment. [c:c4d813ad95caa7d9dfb11da4]\n\nYour 7th house, of partnerships, is also empty, with Mercury as its lord, and Mercury sits in your 2nd house. Venus, your 3rd lord and 8th lord, is exalted in your 1st house with the Moon.\n\nSo the planet that speaks for your friendships is weak and placed in your wealth and speech house, which suggests friendships that take effort to hold together, and that you may keep a hurt to yourself longer than you should.\n\nYour Moon, in your 1st house, is also your 5th lord and your Darakaraka. Mars, your 2nd lord, is in your 3rd house, the house of effort and speech, where it is combust. Put together, that suggests the hurt is real and that a calm, direct conversation is worth more to you than silence.\n\nThis is an estimate from the placements, and only you know your friend and the history between you. Saying something honest, without anger, is the approach your chart points toward.",
+   "objections": [],
+   "dropped": [],
+   "usd": 0.000856,
+   "seconds": 3.98
+  }
+ ]
+}
