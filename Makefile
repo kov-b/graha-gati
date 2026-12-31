@@ -6,7 +6,7 @@ INDEX := models/corpus.npz
 # how Claude is set on the live site (Dockerfile), so that a paid test measures what visitors get
 LIVE := ASTROFORGE_LLM_EFFORT=low ASTROFORGE_LLM_THINKING=disabled ASTROFORGE_ASK_GROUNDED=true
 .DEFAULT_GOAL := help
-.PHONY: help setup check page gate run exam audit
+.PHONY: help setup check page gate run exam example audit
 
 help:
 	@grep -hE '^[a-z]+:.*##' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-8s %s\n", $$1, $$2}'
@@ -41,6 +41,9 @@ run: page ## the service at http://localhost:8080. With ANTHROPIC_API_KEY Claude
 
 exam: $(INDEX) ## PAID, about 10 US cents: ask Claude the questions of the exam and keep the result. It needs new questions: docs/exams.md. KARAKAS=1: 8 questions, 1 cent
 	$(LIVE) $(RUN) python -m evals.exam $(if $(KARAKAS),--karakas,--fresh)
+
+example: $(INDEX) ## PAID, less than 1 US cent: the answer that Astro AI shows as an example. FALSE="what is false in it" asks once more, three times at most
+	$(LIVE) $(RUN) python -m evals.example_answer $(if $(FALSE),--false "$(FALSE)")
 
 audit: ## can our own exam of 23 December be believed? The exam auditor's free checks (exam-auditor/README.md)
 	$(RUN) exam-auditor check exam-auditor/cases/ours-23-december
