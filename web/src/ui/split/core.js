@@ -2542,6 +2542,7 @@ export function init() {
     // ---------- the Moon, drawn from the lunar map ----------
     // Lommel-Seeliger shading (the full Moon looks flat, as it does), a soft terminator, earthshine on the dark side.
     const MT = { tex: null, hi: false, p: null, cans: new Set() };
+    const PLAIN_MOON = { w: 2, h: 2, d: new Uint8ClampedArray(16).fill(178) }; // even grey ground, for as long as there is no map
     function texOf(img) {
       const c = document.createElement('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight;
       const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0);
@@ -2550,23 +2551,28 @@ export function init() {
     const assetUrl = (u) => (window.GG_ASSETS && window.GG_ASSETS[u]) || u;
     function moonTex() {
       if (MT.p) return MT.p;
-      MT.p = new Promise((res) => lateData('GG_SKYTEX', () => { // the small embedded map streams in just after the app
-        const im = new Image();
-        im.onload = () => { try { MT.tex = texOf(im); } catch (e) { MT.tex = null; } res(MT.tex); upgrade(); };
-        im.onerror = () => { res(null); upgrade(); };
-        im.src = GG_SKYTEX.moon || assetUrl('sky/moon.jpg');
-      }));
+      // the small embedded map streams in just after the app. Whoever looks at the Moon doesn't wait for it: its large picture is asked for at once,
+      // and until one of the two is there the disc is drawn plain, with its true phase (31 December 2026: it stayed blank when the small one failed)
+      MT.p = new Promise((res) => {
+        lateData('GG_SKYTEX', () => {
+          if (MT.hi || !GG_SKYTEX.moon) return;
+          const im = new Image();
+          im.onload = () => { try { if (!MT.hi) MT.tex = texOf(im); } catch (e) { /* the plain disc stays */ } res(MT.tex); again(); };
+          im.src = GG_SKYTEX.moon;
+        });
+        upgrade(res);
+      });
       return MT.p;
     }
     // the 2048 px map replaces the small one when the page may read it (not from a local file)
-    function upgrade() {
-      if (MT.up) return; MT.up = true;
+    function again() { for (const c of MT.cans) if (c._m && !c._moving) paintNow(c, c._m, 1); }
+    function upgrade(res) {
       const im = new Image();
-      im.onload = () => { try { MT.tex = texOf(im); MT.hi = true; for (const c of MT.cans) if (c.isConnected && c._seen) paintNow(c, c._m, 1); } catch (e) { /* a local file taints the canvas: keep the small map */ } };
+      im.onload = () => { try { MT.tex = texOf(im); MT.hi = true; } catch (e) { /* a local file taints the canvas: keep the small map */ } res(MT.tex); again(); };
       im.src = assetUrl('sky/moon.jpg');
     }
     function paintDisc(cv, o, scale) {
-      const tex = MT.tex; if (!tex) return;
+      const tex = MT.tex || PLAIN_MOON;
       const W = Math.max(40, Math.round(cv._px * (scale || 1)));
       if (cv.width !== W) { cv.width = W; cv.height = W; }
       const ctx = cv.getContext('2d'), img = ctx.createImageData(W, W), px = img.data;
@@ -2604,29 +2610,33 @@ export function init() {
       ctx.putImageData(img, 0, 0);
     }
     function paintNow(cv, o, scale) { cv._m = o; paintDisc(cv, o, scale); }
-    // animate the phase in from new the first time a card comes into view
+    // The phase grows from new when the Moon first comes into view. After that it goes from the phase it shows to the next one, also while the
+    // time is running: it began again from the dark at every hour, and so it was never bright (31 December 2026)
     let io = null;
     function watch(cv) {
       MT.cans.add(cv);
-      if (!io && 'IntersectionObserver' in window) io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); reveal(e.target); } }, { threshold: 0.25 });
-      if (io) io.observe(cv); else reveal(cv);
+      if (!io && 'IntersectionObserver' in window) io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); move(e.target, 179, 1500); } }, { threshold: 0.25 });
+      if (io && !reducedMotion()) io.observe(cv);
     }
-    function reveal(cv) {
-      cv._seen = true;
-      moonTex().then(() => {
-        const o = cv._m; if (!o) return;
-        if (reducedMotion() || cv._shown) { paintNow(cv, o, 1); cv._shown = true; return; }
-        cv._shown = true; const t0 = performance.now(), dur = 1500, from = 179;
-        const step = (now) => {
-          const f = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - f, 3);
-          if (f < 1) { paintDisc(cv, { ...o, i: from + (o.i - from) * e }, 0.34); requestAnimationFrame(step); } else paintNow(cv, o, 1);
-        };
-        requestAnimationFrame(step);
-      });
+    function move(cv, from, dur) {
+      if (reducedMotion() || !cv._m) return;
+      const t0 = performance.now(), run = (cv._moving = {});
+      const step = (now) => {
+        if (cv._moving !== run) return; // another one has begun
+        const f = Math.min(1, Math.max(0, (now - t0) / dur)), e = 1 - Math.pow(1 - f, 3), o = cv._m;
+        if (f < 1) { paintDisc(cv, { ...o, i: from + (o.i - from) * e }, 0.34); requestAnimationFrame(step); } else { cv._moving = null; paintNow(cv, o, 1); }
+      };
+      requestAnimationFrame(step);
     }
-    function setMoon(cv, o) { cv._m = o; if (cv._seen) moonTex().then(() => paintNow(cv, o, 1)); }
+    // small and at once while the time is running, and in full as soon as it rests
+    function setMoon(cv, o) {
+      const first = !cv._m; cv._m = o; moonTex();
+      if (cv._moving) return;
+      clearTimeout(cv._rest); paintDisc(cv, o, first ? 1 : 0.34);
+      if (!first) cv._rest = setTimeout(() => { if (!cv._moving) paintNow(cv, cv._m, 1); }, 140);
+    }
     // a small painted Moon for the almanac strip and the Five limbs: north up, the lit limb toward the Sun's side
-    function miniMoon(cv, el) { const o = { i: 180 - (el <= 180 ? el : 360 - el), th: el < 180 ? Math.PI / 2 : -Math.PI / 2, rot: 0 }; cv._m = o; moonTex().then(() => { if (cv._m === o) paintNow(cv, o, 1); }); }
+    function miniMoon(cv, el) { MT.cans.add(cv); setMoon(cv, { i: 180 - (el <= 180 ? el : 360 - el), th: el < 180 ? Math.PI / 2 : -Math.PI / 2, rot: 0 }); }
 
     // where the lit limb and the Moon's north point on the sky, for someone facing the Moon
     const RDh = Math.PI / 180;
@@ -2685,7 +2695,7 @@ export function init() {
       return { masa: cx.masaName, mi, fest: o ? o[2] : '', note: o ? o[3] : '' };
     }
     const POND = '<svg class="mc-pond" viewBox="0 0 320 64" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M0 44c20-6 40-6 60 0s40 6 60 0 40-6 60 0 40 6 60 0 40-6 60 0 20 3 20 3M0 56c20-5 40-5 60 0s40 5 60 0 40-5 60 0 40 5 60 0 40-5 60 0 20 2 20 2" class="w"/><path d="M92 42c-2-10 4-18 12-22 2 9-2 17-12 22zM92 42c-8-5-12-13-9-21 7 3 11 11 9 21zM92 42c8-3 16-1 20 6-8 2-15-1-20-6zM92 42c-7 1-14 5-16 11 7 1 13-4 16-11z"/><path d="M92 42v12" class="w"/><path d="M226 46c0-8 4-13 9-16 1 7-2 12-9 16zM226 46c-5-4-7-10-5-15 5 2 7 8 5 15z"/><path d="M226 46v9" class="w"/><path d="M146 50c10-8 26-8 34 0-12 4-24 4-34 0zM252 52c8-5 18-5 24 0-8 3-16 3-24 0z" class="lf"/></svg>';
-    let moonKey = '';
+    let moonKey = '', moonDisc = null;
     function renderMoon(I) {
       const body = $('moonBody'); if (!body) return;
       const pl = guessPlace(), tn = S.node === 'true';
@@ -2723,9 +2733,10 @@ export function init() {
           ${sharad ? `<p class="mc-sharad"><b>Sharad Pournami ${sharadNow ? 'tonight' : inDays(nf.jd, jd)}.</b> The full Moon of Ashvayuja, the clearest of the autumn; Kojagari in Bengal and Maharashtra. In many homes rice kheer is set out in its light overnight.</p>` : ''}
           <p class="mc-foot muted">Moonrise and moonset for the Moon's upper edge with refraction at ${esc(pl.label)}, between this sunrise and the next; the picture uses the lunar map of Solar System Scope (CC BY 4.0), lit from the Sun's true direction.</p>
         </div></div>`;
-      const cv = body.querySelector('canvas'); cv._px = px;
-      setMoon(cv, { i: ph, th, rot });
-      watch(cv);
+      const fresh = body.querySelector('canvas');
+      if (moonDisc && moonDisc._px === px) { moonDisc.setAttribute('aria-label', fresh.getAttribute('aria-label')); fresh.replaceWith(moonDisc); }
+      else { moonDisc = fresh; moonDisc._px = px; watch(moonDisc); }
+      setMoon(moonDisc, { i: ph, th, rot });
       setText($('moonNote'), `${hhmm(jd)} · ${tzLabel(I.ms)}`);
     }
 
