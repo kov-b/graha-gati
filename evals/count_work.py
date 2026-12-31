@@ -1,6 +1,6 @@
 """What went into this project, counted from its own files: ``uv run python evals/count_work.py``.
 
-The README says these numbers, and api/tests/test_documents.py holds it to the newest file in evals/data/work.
+docs/how-it-is-checked.md says these numbers, the README three of them, and api/tests/test_documents.py holds both to the newest file in evals/data/work.
 """
 
 from __future__ import annotations

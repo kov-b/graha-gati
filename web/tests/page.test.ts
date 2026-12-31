@@ -419,7 +419,8 @@ it('rounds a share once: 804 of 1,894 are 42.4%, not 42.5%', () => {
 });
 
 it('shows the exam auditor, and also where it loses, with the numbers of its own table', () => {
-  const readme = doc('README.md');
+  expect(doc('README.md')).toContain('](exam-auditor/README.md)');
+  const lessons = doc('docs/lessons.md');
   const table = read('../exam-auditor/README.md').replaceAll('*', '');
   const row = (start: string) =>
     /\| (\d+ of \d+) \| (\d+ of \d+) \|/
@@ -429,16 +430,16 @@ it('shows the exam auditor, and also where it loses, with the numbers of its own
   const [plain, plainWrong] = row('Claude (Haiku');
   const [agent, agentWrong] = row('The auditor');
   const [own, ownWrong] = row('Only what the auditor');
-  expect(readme).toContain(
+  expect(lessons).toContain(
     `found ${agent![0]} of ${agent![1]} faults and accused ${agentWrong![0]} of ${agentWrong![1]} sound exams`,
   );
   expect(plain![0]).toBe(plain![1]);
-  expect(readme).toContain(
+  expect(lessons).toContain(
     `Claude, simply asked, found all ${plain![1]} and accused ${plainWrong![0]} of ${plainWrong![1]}.`,
   );
   expect(ownWrong![0]).toBe('0');
-  expect(readme).toContain(`Its agent alone found ${own![0]} of ${own![1]} and accused none.`);
-  expect(readme).toContain('We published 63 of 72 for an early exam. Read again, 40 were right');
+  expect(lessons).toContain(`Its agent alone found ${own![0]} of ${own![1]} and accused none.`);
+  expect(lessons).toContain('We published 63 of 72 for an early exam. Read again, 40 were right');
 });
 
 it('lets its name go when the words of the end scroll under it', () => {

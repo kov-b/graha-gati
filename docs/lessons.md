@@ -71,3 +71,10 @@ if said and said[0].check == "facts" and (rest := rest_of(c.text, chart, asks)):
     c, out = replace(c, text=rest.text), rest.left_out + dropped
     return Written(c, [], rest.report, results, out, rest.by_engine)
 ```
+
+## Built, measured, thrown away
+
+- **A team of five Claude agents** for the year ahead. In a blind comparison one agent was preferred 10 times, the team once, with 8 ties, for two thirds of the cost. [The team went](decisions.md).
+- **Our own good number.** We published 63 of 72 for an early exam. Read again, 40 were right: the grader asked too little. [The history](exams.md)
+- **So now an agent tests such tests.** On 36 locked exams the [exam auditor](../exam-auditor/README.md) found 17 of 21 faults and accused 7 of 14 sound exams, all of these through our own fixed checks. Claude, simply asked, found all 21 and accused 13 of 15.
+  Its agent alone found 15 of 21 and accused none. What was changed since isn't measured yet.

@@ -1,5 +1,17 @@
 # Security and privacy
 
+## Why it is safe to use
+
+- **Nothing is stored.** There is no database, no account, no cookie and no tracker, so there is nothing here to lose or to leak. Birth details live in the browser tab and are gone when it closes ([test](../web/tests/page.test.ts)).
+- **A birth never leaves the browser.** The page computes the chart itself, and the files it offers are made there. A question goes out with signs, houses and stars only, and the service refuses anything else ([`positions.py`](../api/src/astroforge_api/ai/positions.py)).
+- **Nothing is logged:** no question, no answer, no chart, no address. To count questions, a hash of the address stays in memory for a day at most.
+- **No other site learns of a visit.** The page loads nothing from elsewhere, and its security policy forbids it ([test](../api/tests/test_demo_site.py)).
+- **The AI can only read.** Its three tools can't write, send or remember, and none has a field for a birth. Orders hidden in a question or a book change nothing they may do ([test](../api/tests/test_guardrails.py)).
+- **It says so when the AI is away.** We let a stand-in for Claude hang and turn people away. The visitor hears that the assistant can't be reached and gets the chart's own facts, [after 2 or 21 seconds](../evals/data/drills/20261231-claude-away.json). The sky, the almanac and the charts don't need the AI at all.
+- **People in danger get help and no horoscope.** Whoever may be thinking of suicide gets helplines. Claude is told never to predict death or illness or to recommend a gem, and rules behind it hold such an answer back when they notice one ([how, and what they miss](#people-in-danger)).
+
+What it can't promise: the hosting company sees the address of each visit, as with any website. A question to Astro AI is sent to Anthropic and handled there by [their rules](https://www.anthropic.com/legal/privacy), and from the signs and houses of a chart the day of birth can be worked out. The page says both before anybody asks.
+
 ## What goes where
 
 | What | Where it goes |
