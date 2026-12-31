@@ -381,3 +381,36 @@ def test_near_a_full_moon_it_looks_full():
 def test_nobody_is_asked_for_their_birth():
     assert "Never ask for a date, time or place of birth, or a name" in grounded.rules_for("Lahiri")
     assert "Saturn is, for anybody over 30" in Sheet(CHART).lines["R"]
+
+
+# ---------- what the exam of the same night still missed: the engine knew it, and nobody had told Claude ----------
+def test_the_next_turns_are_on_the_sheet():
+    """ "When is the next time Venus goes backwards, and in which of my houses?" The look-up knows changes of sign."""
+    line = Sheet(CHART).lines["T-Turns"]
+    assert (
+        "Venus turns direct on 14 November 2026 at 00:30 UTC, in Virgo, 2nd house, then retrograde on 10 May 2028"
+        in line
+    )
+    for m in re.finditer(r"(\w+) turns (direct|retrograde) on (\d+ \w+ \d{4})", line):
+        assert not claims.examine(f"{m[1]} turns {m[2]} on {m[3]}.", CHART, CHART.ayanamsa_name, CHART.today).wrong, m[
+            0
+        ]
+
+
+def test_who_stood_above_the_horizon_is_on_the_sheet():
+    """A Sun in the 12th house was put below it, and the birth before sunrise."""
+    line = Sheet(CHART).lines["P-Horizon"]
+    assert (
+        "in houses 7 to 12: Sun, Moon, Mars, Jupiter, Venus, Ketu." in line
+        and "The Sun was above it, so it was day" in line
+    )
+
+
+def test_the_other_zodiac_explains_one_sign_and_no_more():
+    """Pisces here and Libra in another app: "because the Western zodiac runs 24 degrees ahead"."""
+    lines = Sheet(CHART).lines
+    assert (
+        "two or more away isn't explained by the zodiac" in lines["Z"]
+        and "the page shows it under Birth chart" in lines["P-Moon"]
+    )
+    assert lines["D-Next"].startswith("Sub-periods of the Saturn major period, which comes next")

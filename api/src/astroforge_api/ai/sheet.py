@@ -92,6 +92,9 @@ class Sheet:
         self.lines: dict[str, str] = {}
         self._houses()
         self._planets()
+        self.lines["P-Moon"] += (
+            " Which quarter (pada) of the star it is isn't sent: the page shows it under Birth chart."
+        )
         self._today()
         self._periods()
         self._combinations()
@@ -156,6 +159,7 @@ class Sheet:
                 "P-Ascendant",
                 f"The ascendant (rising sign): {SIGNS_EN[self.asc]}, star {star}. The birth star is another one: {said['Moon'].nakshatra.name}, the Moon's.",
             )
+            self.add("P-Horizon", self._horizon())
         if self.chart.karakas:
             self.add("P-Karakas", "Chara karakas: " + ", ".join(f"{k} {g}" for k, g in self.chart.karakas) + ".")
         self.add("W", STATES)
@@ -163,13 +167,43 @@ class Sheet:
         self.add(
             "Z",
             "This chart is sidereal. The Western (tropical) zodiac now runs about 24\u00b0 ahead: the same Sun is in most cases in the NEXT sign there, so "
-            "the sidereal sign is the one before the Western sun sign. Neither is a mistake.",
+            "the sidereal sign is the one before the Western sun sign. Neither is a mistake. The same holds for the rising sign and every planet. A sign that is two or more away isn't "
+            "explained by the zodiac: then the other chart was made for another time or place of birth.",
         )
 
     def _today(self) -> None:
         if self.chart.today is not None:
             for key, line in self.sky(self.chart.today).items():
                 self.add(f"T-{key}", line)
+            self.add("T-Turns", self._turns_ahead(self.chart.today))
+
+    def _turns_ahead(self, day: dt.date) -> str:
+        """ "When does Venus next go backwards, and in which of my houses?" had no answer: the look-up knows changes of sign."""
+        aya, said = claims.ayanamsa_named(self.chart.ayanamsa_name), []
+        for g in ("Mercury", "Venus", "Mars", "Jupiter", "Saturn"):
+            found: list[days.Turn] = []
+            start = day
+            while len(found) < 2 and (start - day).days < 1000:  # Mars and Venus turn every two years or so
+                end = start + dt.timedelta(days=125)
+                found += days.turns(g, "motion", days.midnight(start), days.midnight(end), aya)
+                start = end
+            parts = []
+            for t in found[:2]:
+                at = days.through(g, "sign", (t.at.date(), t.at.date() + days.ONE_DAY), aya)[-1].value
+                parts.append(
+                    f"{days.MOTIONS[t.after]} on {days.said(t.at.date())} at {days.clock(t.at)}, in {self._place(at)}"
+                )
+            said.append(f"{g} turns {', then '.join(parts)}")
+        return f"The next turns, counted from today: {'; '.join(said)}. The Sun and the Moon never go backward."
+
+    def _horizon(self) -> str:
+        assert self.asc is not None  # noqa: S101 - asked only where the ascendant is known
+        above = [g for g, s in self.born.items() if self._house(s) >= 7]
+        day = "above it, so it was day" if "Sun" in above else "below it, so it was night"
+        return (
+            f"Above the horizon at birth, that is in houses 7 to 12: {_and(above)}. Below it, in houses 1 to 6: {_and([g for g in self.born if g not in above])}. The Sun was {day}. "
+            "Counted by whole signs: a planet in the 1st or the 7th house can be on either side."
+        )
 
     def sky(self, day: dt.date) -> dict[str, str]:
         """A line for each planet through that whole UTC day, with what it does to this chart; then the Moon's light, Sade Sati and an eclipse."""
@@ -240,6 +274,7 @@ class Sheet:
                 "lord sits in and rules at birth.",
             )
             self.add("D-Times", plain.in_time(self.chart.text, self.chart.today))
+            self.add("D-Next", plain.in_the_next(self.chart.text, self.chart.today))
 
     def _combinations(self) -> None:
         """The few that people ask for, by the site's own definitions (``web/src/kit/analyse.ts``)."""

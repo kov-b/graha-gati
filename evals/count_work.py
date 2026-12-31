@@ -95,6 +95,7 @@ def count() -> dict[str, int]:
         "runs with Claude": len(asked),
         "answers kept from them": sum(len(r["rows"]) for r in asked),
         **trials(),
+        "all answers kept": sum(len(r["rows"]) for r in asked) + trials()["answers kept from trials of one change"],
         **history(),
         "answers read one by one": sum(r["answers"] for r in read),
         "mistakes planted": sum(k["planted"] for k in planted.values()),

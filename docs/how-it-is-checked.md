@@ -88,18 +88,19 @@ Sarvatobhadra, the keeper of the Kota chakra (PyJHora has another rule), and thr
 
 ## The work behind it
 
-Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T191537Z.json)):
+Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T202903Z.json)):
 
 | | |
 |---|---|
-| **6,676 automatic tests** | 2,939 for the engine, 3,450 for the service, 228 for the site and 59 for the tools around them |
+| **6,684 automatic tests** | 2,939 for the engine, 3,458 for the service, 228 for the site and 59 for the tools around them |
 | **78 screens** | each opened in a real browser four ways, on a phone and a laptop, light and dark, and searched for what a screen reader or weak eyes would stumble over |
-| **1,451 answers by Claude** | kept from 26 runs. 576 of them were read one by one beside their chart |
+| **1,899 answers by Claude** | kept: 1,451 from exams and practice runs, 448 from trials of one change. 576 of them were read one by one beside their chart, and 72 more in the blind comparisons of 31 December |
 | **23,864 planted mistakes** | put into Claude's own texts one at a time, to measure what the check finds |
 | **2,327 numbers** | of six births, as somebody downloads them, held against a second engine in another language: the same, but for one dignity |
 | **333,917 values** | of 24 births held against the original program: [306,740 the same or within two thousandths, and a reason for each kind of the rest](first-version.md) |
 | **45 festivals** | held against India's official calendar, with page and printed name |
-| **88 decisions** | written down, each with what it cost and what was not chosen |
+| **89 decisions** | written down, each with what it cost and what was not chosen |
+| **48 repairs** | of 150 changes, each in a commit of its own. 46 pull requests went in, each after four checks on GitHub. The release gate refused 2 of 26 versions |
 
 ## What was tried, and what became of it
 
