@@ -3,7 +3,7 @@
   {
    "key": "ayanamsa",
    "title": "Ayanamsa (precession offset)",
-   "text": "The angle between the tropical zodiac (tied to the equinox) and the sidereal zodiac (tied to the stars). Lahiri, the Indian government standard, places 0° Mesha opposite the star Chitra. It grows about 50″ a year, so the header value slowly rises as you scrub forward. Settings offer the other ayanamsas in common use — Krishnamurti (KP), Raman, Yukteshwar and Bhasin — which differ from Lahiri by a fixed amount, so every position shifts by exactly that amount when you switch."
+   "text": "The angle between the tropical zodiac (tied to the equinox) and the sidereal zodiac (tied to the stars). Lahiri, the Indian government standard, places 0° Mesha opposite the star Chitra. It grows about 50″ a year. Settings offer the other ayanamsas in common use — Krishnamurti (KP), Raman, Yukteshwar and Bhasin — which differ from Lahiri by a fixed amount, so every position shifts by exactly that amount when you switch."
   },
   {
    "key": "graha",
@@ -173,7 +173,7 @@
   {
    "key": "alerts",
    "title": "Alerts and reminders",
-   "text": "A personal event feed built from the engines behind this page: Chandrashtama windows, the Moon in your birth star, sign entries of the slow planets, stations, exact hits on your natal degrees, eclipses (optionally only those visible from your location), the start of new periods, Sade Sati phase changes, festivals and your star and tithi days. Switch each rule on or off and set how far ahead to look. A single-file page cannot ring a phone by itself, so the feed exports as a calendar file with a reminder attached to every event; import it once and your calendar does the alerting. While the page is open in a browser that allows it, the same alerts can also be shown as notifications."
+   "text": "A personal event feed built from the engines behind this page: Chandrashtama windows, the Moon in your birth star, sign entries of the slow planets, stations, exact hits on your natal degrees, eclipses (optionally only those visible from your location), the start of new periods, Sade Sati phase changes, festivals and your star and tithi days. Switch each rule on or off and set how far ahead to look. A page in a browser can’t ring a phone, so the feed exports as a calendar file with a reminder attached to every event; import it once and your calendar does the alerting. While the page is open in a browser that allows it, the same alerts can also be shown as notifications."
   },
   {
    "key": "notes",
