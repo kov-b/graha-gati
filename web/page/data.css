@@ -639,3 +639,41 @@ body:not(.rm) .ld:hover .lp-orb {
     display: none !important;
   }
 }
+
+/* ---------- Astro AI: one answer, to see before asking ---------- */
+.k-example {
+  margin: 10px 16px 0;
+  font-size: 14px;
+}
+.k-example > summary {
+  padding: 6px 0;
+  color: var(--accent-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+.k-example > .note,
+.k-example > .k-msg {
+  margin: 4px 0 12px;
+}
+.k-example blockquote {
+  margin: 0;
+  color: var(--fg-1);
+  font: 500 20px/1.5 var(--f-display);
+  font-variant-numeric: lining-nums;
+}
+.k-true {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: 4px;
+}
+.k-true::after {
+  content: '\2713';
+  margin-left: 3px;
+  color: var(--good);
+  font: 700 0.72em/1 var(--f-ui);
+}
+@media (pointer: coarse) {
+  .k-example > summary {
+    padding: 12px 0;
+  }
+}
