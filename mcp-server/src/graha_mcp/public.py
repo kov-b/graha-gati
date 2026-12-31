@@ -229,7 +229,7 @@ def _strict(name: str, fn: Callable[..., Awaitable[dict[str, Any]]]) -> McpTool:
 def build() -> MCPServer:
     # the SDK logs whole requests (a birth included) at debug level: never here, whatever the service's level
     logging.getLogger("mcp").setLevel(logging.WARNING)
-    return MCPServer(name="graha-gati-free", title=f"{NAME} (free tools)", instructions=INSTRUCTIONS, version="1.0.0",
+    return MCPServer(name="graha-gati-free", title=f"{NAME} (free tools)", instructions=INSTRUCTIONS, version="1.1.0",
                      tools=[_strict(n, f) for n, f in TOOLS.items()], extensions=[Skills(SKILLS_DIR)])  # fmt: skip
 
 

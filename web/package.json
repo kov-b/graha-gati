@@ -1,6 +1,6 @@
 {
   "name": "graha-gati-web",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "license": "MIT",
   "description": "Graha Gati's page: the chart, the sky and Ask, computed in the browser",

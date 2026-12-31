@@ -1,6 +1,6 @@
 [project]
 name = "graha-mcp"
-version = "1.0.0"
+version = "1.1.0"
 description = "Graha Gati's MCP server: the engine as five read-only tools, with an Agent Skill"
 requires-python = ">=3.12"
 license = "MIT"

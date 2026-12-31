@@ -142,7 +142,7 @@ wheels = [
 
 [[package]]
 name = "astroforge-api"
-version = "1.0.0"
+version = "1.1.0"
 source = { editable = "api" }
 dependencies = [
     { name = "anthropic" },
@@ -171,7 +171,7 @@ requires-dist = [
 
 [[package]]
 name = "astrology-core"
-version = "1.0.0"
+version = "1.1.0"
 source = { editable = "engine" }
 dependencies = [
     { name = "tzdata" },
@@ -714,7 +714,7 @@ wheels = [
 
 [[package]]
 name = "graha-gati-workspace"
-version = "1.0.0"
+version = "1.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "astroforge-api" },
@@ -765,7 +765,7 @@ ephemeris = [
 
 [[package]]
 name = "graha-mcp"
-version = "1.0.0"
+version = "1.1.0"
 source = { editable = "mcp-server" }
 dependencies = [
     { name = "astroforge-api" },
