@@ -1,0 +1,75 @@
+name: Paid runs on Claude
+
+# Calls Claude and costs money, so it only runs when someone presses the button: Actions > Paid runs on Claude > Run workflow.
+# It needs the repository secret ANTHROPIC_API_KEY. Results come back on a branch of their own, whatever they say.
+on:
+  workflow_dispatch:
+    inputs:
+      module:
+        description: "Which script. Each has a limit of its own in dollars and says at its top what it costs"
+        type: choice
+        options: [evals.proofread, evals.exam, evals.reading, evals.compare_versions, exam-auditor/benchmark/run.py]
+      args:
+        description: "Its options, such as --part practice --effort medium"
+        default: ""
+
+concurrency:
+  group: paid-runs
+
+permissions:
+  contents: read
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write # the results branch
+    env:
+      MODULE: ${{ inputs.module }}
+      ARGS: ${{ inputs.args }}
+      HF_HUB_OFFLINE: "0"
+    steps:
+      - name: Is the key there, and are these options and nothing else?
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          [[ -n "${ANTHROPIC_API_KEY}" ]] || { echo "::error::Add the secret ANTHROPIC_API_KEY under Settings > Secrets and variables > Actions."; exit 1; }
+          [[ "${ARGS}" =~ ^[A-Za-z0-9\ ._/=-]*$ ]] || { echo "::error::Only letters, digits and - _ . / = in the options"; exit 1; }
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: true
+          python-version: "3.13"
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: models
+          key: models-${{ hashFiles('library/**', 'api/src/astroforge_api/rag/*.py', 'uv.lock') }}
+      - name: The search model and the index
+        run: make models/corpus.npz
+      - name: Ask
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          HF_HUB_OFFLINE: "1"
+          ASTROFORGE_LLM_EFFORT: low
+          ASTROFORGE_LLM_THINKING: disabled
+        run: |
+          read -ra options <<< "${ARGS}"
+          if [[ "${MODULE}" == *.py ]]; then uv run --frozen python "${MODULE}" "${options[@]}"; else uv run --frozen python -m "${MODULE}" "${options[@]}"; fi
+      - name: Keep the results on their own branch, whatever they say
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: results/paid-${{ github.run_id }}
+        run: |
+          git add evals/data exam-auditor/benchmark
+          if git diff --cached --quiet; then echo "No results were written."; exit 0; fi
+          # Money was spent on them. So they are in the log as well, should the push fail.
+          echo "::group::The results, packed: base64 -d | tar xz"
+          git diff --cached --name-only -z | tar cz --null -T - | base64
+          echo "::endgroup::"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "eval: ${MODULE} on Claude"
+          git push origin "HEAD:refs/heads/${BRANCH}"
