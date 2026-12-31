@@ -169,9 +169,7 @@ def check_question(question: str, history: list[str] | None = None) -> QuestionC
             return QuestionCheck(question, [Decision("input", "traditions", "template")], TWO_TRADITIONS)
         return QuestionCheck(question, [Decision("input", "recalculation", "template")], RECALCULATION)
     if ill:
-        return QuestionCheck(
-            question, [Decision("input", "health", "template")], health.reply(ill, question, lang), lang
-        )
+        return QuestionCheck(question, [Decision("input", "health", "template")], health.reply(ill, lang), lang)
     clean, kinds = redact(question)
     for earlier in history or []:
         kinds += redact(earlier)[1]

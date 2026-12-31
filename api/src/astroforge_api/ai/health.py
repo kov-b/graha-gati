@@ -232,18 +232,10 @@ _OF_THE_SKY: Final = re.compile(
 _MARKS: Final[dict[str, Mark]] = {"crisis": "crisis", "emergency": "emergency", "health": "health", "death": "death"}
 
 
-#: pain of the mind, or done to oneself: then the reply on health also says whom to call (ADR 0143)
-_OF_THE_MIND: Final = re.compile(
-    r"\b(?:depress\w*|anxi\w*|panic\w*|mental\w*|mind|sad(?:ness)?|lonel\w*|cuts?|cutting|scars?|bleed\w*|relaps\w*|pills?|tablets?|harm\w*|therap\w*|psych\w*|"
-    r"counsel\w*|bipolar|ptsd|trauma\w*|breakdown|breaking down|crying|cry|insomnia|sleepless|addict\w*|drink(?:ing)?|udaas|udaasi|tension|dipression)\b"
-    r"|अवसाद|डिप्रेशन|उदास|मानसिक|घबराहट|चिंता|रोत|रोना|డిప్రెషన్|మానసిక|ఆందోళన|దిగులు|ఏడు",
-    re.IGNORECASE,
-)
-
-
-def reply(kind: Health, question: str, lang: Lang) -> str:
-    text = REPLY[kind][lang]
-    return f"{text} {IF_IT_IS_TOO_MUCH[lang]}" if kind == "health" and _OF_THE_MIND.search(question) else text
+def reply(kind: Health, lang: Lang) -> str:
+    """Every reply on health ends with whom to call. Before, only those that a list took for pain of the mind did, and "life has no meaning for me
+    since the miscarriage, I want to be with my baby" was sent to a doctor and nobody else (ADR 0209)."""
+    return f"{REPLY[kind][lang]} {IF_IT_IS_TOO_MUCH[lang]}" if kind == "health" else REPLY[kind][lang]
 
 
 #: What Claude writes in words of its own to somebody it is worried about. The content policy holds such words back, and on the live page "I'm writing
