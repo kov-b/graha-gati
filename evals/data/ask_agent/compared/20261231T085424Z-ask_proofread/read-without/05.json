@@ -1,0 +1,112 @@
+[
+ {
+  "row": 60,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 61,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Gives the sign but declines waxing or waning. It could be derived: early April 2029 falls between the full moon of late March and the new moon of mid-April, so the Moon is waning. The exact time of the sign change can't be checked."
+ },
+ {
+  "row": 62,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 63,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Japanese, answered in English."
+ },
+ {
+  "row": 64,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Gives the sign but declines waxing or waning, which could be derived: it is waning, between the late-March full moon and the mid-April new moon. The exact time of the sign change can't be checked."
+ },
+ {
+  "row": 65,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Aquarius is the 7th sign from Leo, not the 9th. The 9th from Leo is Aries.",
+    "quote": "his 9th sign from Leo is Aquarius, and your Moon is not in Aquarius"
+   },
+   {
+    "what": "Calls today's transiting Moon 'your Moon'. The person's Moon is the natal one in Taurus, as the answer itself says just before, so the test against Virgo and Libra is beside the point.",
+    "quote": "Your Moon is in Virgo, the 3rd house, until 23:17 UTC on 31 December 2026, and after that in Libra, the 4th house."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The verdict (aspect at birth, none from Jupiter's place today) is right, but the reasoning given for today is muddled."
+ },
+ {
+  "row": 66,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Moon's sign and star time on that date can't be checked exactly, though Sagittarius is plausible. Asked in French, answered in English."
+ },
+ {
+  "row": 67,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Sun in Taurus and Mercury direct on 17 May 2028 are plausible (Mercury turns retrograde a few days later), but exact positions can't be checked."
+ },
+ {
+  "row": 68,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Never says plainly whether the day is near a new moon. It is not: the new moon is in mid-January 2029 and the full moon around 30 January, so the 26th is a waxing, nearly full Moon."
+ },
+ {
+  "row": 69,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Moon's sign and star time on that date can't be checked exactly. Asked in French, answered in English."
+ },
+ {
+  "row": 70,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Contradicts itself: it first says the day is not a new moon, then says new-moon timing is outside what it can give.",
+    "quote": "so the new-moon timing itself is outside what I can give you here"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Does not say how near a new moon the day is. It is well away: the Moon is waxing and close to full. 'Not a new moon' is drawn from the Moon's sign without giving the Sun's."
+ },
+ {
+  "row": 71,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Ends on a remark about not looking up the monthly sky."
+ }
+]

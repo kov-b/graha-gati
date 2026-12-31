@@ -1,0 +1,180 @@
+[
+ {
+  "row": 24,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Contradicts itself: it says the placement does not point toward the classroom on its own, then says the placement points toward teaching.",
+    "quote": "so the placement does not point toward the classroom on its own ... so the placement points toward it"
+   },
+   {
+    "what": "Says Jupiter has no direct hand in the house of teaching (the 5th). Jupiter is the lord of the 5th, as the answer itself says, so only its aspect is missing.",
+    "quote": "does not give it a direct hand in the house of teaching"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was asked in Marathi and the answer is in English."
+ },
+ {
+  "row": 25,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "b5bf6e5ceca3578d34de6d3d",
+    "verdict": "bears it out",
+    "why": "The passage says a woman with Venus and Mercury in the rising sign is learned in vocal and instrumental music."
+   },
+   {
+    "c": "3920085ad00995c680b2e2eb",
+    "verdict": "bears it out",
+    "why": "The passage says Mercury with Jupiter makes a person fond of music and learned in dance."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The closing remark that the native's Mercury placement fits the choir director's view is weak reasoning, since one chart cannot settle what the old books assign."
+ },
+ {
+  "row": 26,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the person will be in the Mercury period by that date, then says it cannot tell whether Mercury has begun by then. Mercury must have begun, since only the last sub-period of Saturn remains before it.",
+    "quote": "by then you will be in the Mercury major period ... so I cannot say whether Mercury has begun by that day"
+   }
+  ],
+  "citations": [
+   {
+    "c": "a7317de82cff46f1d9203542",
+    "verdict": "bears it out",
+    "why": "The passage gives Mercury's transit effects counted from the Moon, not dasha effects."
+   },
+   {
+    "c": "6fbcd0a8e5992b35dc1f3853",
+    "verdict": "bears it out",
+    "why": "The passage says each dasa is divided in proportion, with the first sub-period belonging to the dasa lord."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Ends on a general rule about sub-period order that does not answer the question. The 2033 places of Mercury and Jupiter can't be checked exactly, though they are plausible."
+ },
+ {
+  "row": 27,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Treats today's transiting Moon as the user's Moon. The user's natal Moon is in Libra in the 8th house and does not move at 23:17 UTC.",
+    "quote": "Today, 31 Dec 2026, your Moon is in Virgo, in the 7th house from the ascendant"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The verdict that Jupiter does not aspect the Moon is right, for the natal Moon in Libra as well."
+ },
+ {
+  "row": 28,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the Moon leaves Chitra when it enters Libra at 23:17 UTC. Chitra spans the last part of Virgo and the first part of Libra, so the Moon stays in Chitra past the sign change.",
+    "quote": "and then in Chitra for the rest of the UTC day, when it moves on as the Moon enters Libra at 23:17 UTC"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The 10:44 UTC change from Hasta to Chitra is consistent with the 23:17 sign change."
+ },
+ {
+  "row": 29,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "loosely",
+    "why": "The glossary gives the 7th as spouse and partnerships. It says nothing of dealings with others or customers."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Never says outright whether any planet is transiting the 7th this month, and speaks only of aspects. The Venus move on 1 January 2027 can't be checked."
+ },
+ {
+  "row": 30,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The middle paragraph is clumsy talk about the look-up, but both placements are right."
+ },
+ {
+  "row": 31,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the glossary reads a major lord in the 8th as strained. The glossary says this of a sub-period lord in the 6th or 8th from the major lord.",
+    "quote": "The glossary reads a major lord in the 8th as strained"
+   },
+   {
+    "what": "Says a Venus-in-Venus stretch can feel brief because its length is shortened. Venus-Venus is the longest Vimshottari sub-period, and the cited shortening rule belongs to another dasa scheme.",
+    "quote": "which is why a Venus-in-Venus stretch can feel brief and crowded"
+   }
+  ],
+  "citations": [
+   {
+    "c": "ce2a3d1f0847e9e4c37b997b",
+    "verdict": "does not bear it out",
+    "why": "It speaks of a sub-period being strained, not of its length being shortened or of Venus-in-Venus feeling brief."
+   },
+   {
+    "c": "12f2d246526b47d4a4155d29",
+    "verdict": "loosely",
+    "why": "It gives fractional lengths by the sub-lord's place from the dasa lord, in the Brihat Jataka's own scheme, and nothing on Venus-in-Venus in Vimshottari."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "The next sub-period (Sun) is right. The months are declined, though a rough range could have been worked out from the running sub-sub-period."
+ },
+ {
+  "row": 32,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 33,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Offers to check the end of the sub-period against the sky. A dasha period's end is reckoned from its start and length, not from anything in the sky.",
+    "quote": "if you give me the start date of the Moon sub-period, I can check the end against the sky"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The order of the coming periods is right. The months are declined, though a rough range could have been worked out from the running sub-sub-period."
+ },
+ {
+  "row": 34,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 35,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the birth-time period can't be stated from the chart. The birth star is Mrigashira, whose lord is Mars, so the Mars period was running at birth.",
+    "quote": "I can't state which planet ruled at your birth from what I have."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The chart's running Venus period does not fit an age of about 30 with a Mars period at birth. This is an oddity in the sheet, not something the answer raised."
+ }
+]
