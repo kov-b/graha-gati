@@ -1,6 +1,6 @@
 # Graha Gati
 
-**A workbench for Vedic astrology, and an AI in it that can't get away with inventing a planet.**
+**A workbench for Vedic astrology, with an AI whose answers are compared with the computed sky before you read them.**
 
 [**Open the site**](https://graha-gati.onrender.com) · [Check it in three steps](#check-it-in-three-steps) · [How it works](#how-it-works) · [Results, also the bad ones](#results-and-what-they-dont-say)
 
@@ -76,7 +76,7 @@ What it can't promise: the hosting company sees the address of each visit, as wi
 | | | What it doesn't say |
 |---|---|---|
 | **178 of 216** | answers to new questions had the reply itself right, in the last three exams, one on 27 and two on 30 December 2026: 54, 62 and 62 of 72. In 64, something in the answer was false. Right and with nothing false were 134. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them, and more strictly than the Claude agent that led the work: [its 184 became 174](docs/exams.md#the-63-of-30-december-and-a-stricter-reader). Claude still reads Claude: of independent people, nobody has. The last repairs were [tried against the version without them](docs/exams.md#the-66-of-30-december-old-against-new): a little better, and it may be chance. |
-| **60.5%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
+| **60.5%** | of the mistakes that were planted in Claude's own texts, [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others: in the last exam all [21 answers with something false](docs/exams.md#the-66-of-30-december-old-against-new) had passed it, often a slip about the chart, a misread source or a cause told as a fact. And most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)), so an alarm costs one sentence and not the answer. |
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 
 And what a position *means* nobody can check. That part is tradition.
