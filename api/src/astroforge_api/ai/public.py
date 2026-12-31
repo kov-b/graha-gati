@@ -655,7 +655,7 @@ class PublicAsk:
             if health.marked(r.completion.text):
                 return Written(r.completion, [], claims.Report(), results)
             answer = grounded.read(r.completion.text)
-        if answer is None:
+        if answer is None or not grounded.says_something(answer):  # the chart's own facts stand in
             raise GatewayError("no answer in the form", [r.provider], 1)
         tell("checking")
         now = self._judged(answer, chart, tools, asks)
@@ -674,7 +674,7 @@ class PublicAsk:
                 results.append(r)
                 if health.marked(r.completion.text) == "crisis":
                     return Written(r.completion, [], claims.Report(), results)
-                if (second := grounded.read(r.completion.text)) is not None:
+                if (second := grounded.read(r.completion.text)) is not None and grounded.says_something(second):
                     then = self._judged(second, chart, tools, asks)
                     if len(then.reasons) < len(now.reasons) or (then.reasons and not now.stands):
                         now = then
@@ -734,6 +734,8 @@ class PublicAsk:
         left_out = len(points) - len(kept)
         text = grounded.composed(grounded.without_repeats(kept), passages)
         shown, fine = check(text, chart, about, asks)
+        if faults[0] == grounded.TO_US:  # the reply speaks to us, and nobody can be shown that
+            shown = said = [guardrails.Decision("output", "language", "withhold"), *said]
         return Judged(
             whole,
             text,

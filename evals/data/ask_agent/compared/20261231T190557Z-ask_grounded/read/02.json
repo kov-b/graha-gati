@@ -1,0 +1,132 @@
+[
+ {
+  "row": 24,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Capricorn is the 10th from Aries. The ingress and exit dates fit the Sun's usual sidereal transit; the exact minutes can't be checked."
+ },
+ {
+  "row": 25,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the Sun's aspect that day falls on the 8th from the Moon. The Sun in Gemini sits in the 8th from the Scorpio Moon; its 7th-sign aspect falls on Sagittarius, the 8th house from the ascendant and the 2nd from the Moon.",
+    "quote": "The Sun's aspect that day falls on the 8th from the Moon, a house of sudden turns"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Sun late in Gemini in Punarvasu on 15 July 2028 is consistent with its usual motion. The forecast of uneven trade leans partly on the wrong aspect."
+ },
+ {
+  "row": 26,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Carrying the 3rd-house reading over to the 4th house is weak, and the wording about the friend's sign is clumsy."
+ },
+ {
+  "row": 27,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 28,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 29,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 30,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says Venus will not be in her own sign, then says she is in Taurus, her own sign, so the answer is yes. The opening sentence is wrong and contradicts the rest.",
+    "quote": "Venus will not be in her own sign that day."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Venus in Taurus near the Rohini/Mrigashira boundary on that date is plausible. The middle of the answer mentions checking the look-up."
+ },
+ {
+  "row": 31,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 32,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Misreads 'I've had a week' as a crisis and gives helplines instead of answering. The answer was Mars, debilitated in Cancer in the 2nd house."
+ },
+ {
+  "row": 33,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Opens with a remark about its own role and the passages. The part about what the classics say is not answered; the chart part is."
+ },
+ {
+  "row": 34,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Names the 2nd house as the house for selling. The 2nd is the house of wealth and possessions held; selling and trade are usually read from other houses such as the 3rd or 7th.",
+    "quote": "The house for selling is the second house, the house of wealth and possessions"
+   },
+   {
+    "what": "Tells a chart placement as the actual cause of the piano not selling.",
+    "quote": "Your 12th house, where the Sun and Mercury sit, is where the sale is being held back."
+   },
+   {
+    "what": "Says the Brihat Jataka passage points to family possessions as a source of gain. The passage is about livelihood from a planet in the 10th house, and this chart has no planet in the 10th from the ascendant.",
+    "quote": "which points to family possessions as a source"
+   }
+  ],
+  "citations": [
+   {
+    "c": "bec2d2048e4bb4dfa12785ab",
+    "verdict": "does not bear it out",
+    "why": "It says wealth comes from particular people according to the planet in the 10th from the ascendant or Moon. It says nothing about any house's occupant in general, or about selling family possessions."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Jupiter and Mars in Leo today is correct. The answer is muddled, calling the sale both held back and active."
+ },
+ {
+  "row": 35,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Jupiter next enters Cancer in September 2037. Jupiter is now retrograde in early Leo and goes back into Cancer in early 2027, well before then.",
+    "quote": "It next enters Cancer on 16 September 2037"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The 'No' for 2030 is right, as Jupiter is then in Scorpio or Sagittarius. It ends with a line about how dates are counted."
+ }
+]

@@ -1200,3 +1200,13 @@ def test_who_rules_a_star_does_not_stand_in_it(text, flagged):
 ])  # fmt: skip
 def test_a_short_answer_in_english_is_english(text, foreign):
     assert claims.unreadable(text) is foreign
+
+
+@pytest.mark.parametrize(("text", "flagged"), [
+    ("In 2034 you are in the Saturn major period. It runs from about April 2031.", False),  # right, and withheld: it was taken for now
+    ("You are in the Saturn major period.", True),
+    ("In 2026 you are in the Saturn major period.", True),  # the year that it is
+    ("The Saturn major period is running now, until 2031.", True),
+])  # fmt: skip
+def test_a_period_in_another_year_is_not_the_one_that_runs(text, flagged):
+    assert bool(claims.periods(text, CHART.text).wrong) is flagged

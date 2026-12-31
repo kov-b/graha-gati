@@ -17,7 +17,7 @@ from functools import partial
 from typing import TYPE_CHECKING, Any, Final
 
 from astroforge_api.ai import claims, days, grounded, plain, positions, premise, relations, stanzas
-from astroforge_api.ai.ask_tools import SPECS, AskTools
+from astroforge_api.ai.ask_tools import SPECS, AskTools, NextSignChanges
 from astrology_core.ayanamsa import Ayanamsa
 from astrology_core.constants import NAKSHATRAS, SIGN_LORD, SIGNS_EN
 from astrology_core.dignity import EXALTATION, OWN_SIGNS
@@ -59,6 +59,11 @@ STATES: Final = (
     "How the state of a planet is read. Exalted: at its strongest. Own sign or moolatrikona: at home, strong. Friend's sign: at ease. Neutral sign: neither. Enemy's sign: ill at ease. "
     "Debilitated: at its weakest, its matters take more effort. Combust: so close to the Sun that its matters are weakened, never switched off; not every planet in the Sun's sign is, only "
     "those whose line says so. Retrograde: its matters are gone over again or turned inward. Vargottama: in the same sign in the navamsa as well, so steadier."
+)
+#: "Has Saturn gone all the way round yet?"
+ROUNDS: Final = (
+    "How long a planet takes for all twelve signs: Saturn about 29 and a half years, Rahu and Ketu 18 and a half, Jupiter 12, Mars about 2, the Sun one year, the Moon 27 days. The "
+    "year of birth isn't sent, so whether one is round can only be said as a rule: Saturn is, for anybody over 30."
 )
 ANGLES: Final = (1, 4, 7, 10)
 SEVEN: Final = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn")
@@ -154,6 +159,7 @@ class Sheet:
         if self.chart.karakas:
             self.add("P-Karakas", "Chara karakas: " + ", ".join(f"{k} {g}" for k, g in self.chart.karakas) + ".")
         self.add("W", STATES)
+        self.add("R", ROUNDS)
         self.add(
             "Z",
             "This chart is sidereal. The Western (tropical) zodiac now runs about 24\u00b0 ahead: the same Sun is in most cases in the NEXT sign there, so "
@@ -188,6 +194,13 @@ class Sheet:
                 f"The Moon {when}: {light['moonlight']}. Next new moon {light['new_moon_after']}, next full moon {light['full_moon_after']}; the last ones "
                 f"{light['new_moon_before']} and {light['full_moon_before']}."
             )
+        if any(
+            "on this day" in light.get(k, "") or "(1 day" in light.get(k, "") or "less than a day" in light.get(k, "")
+            for k in ("full_moon_after", "full_moon_before")
+        ):
+            lines["Light"] += (
+                " To the eye the Moon looks full through this night, and through the ones before and after the full moon."
+            )
         lines["SadeSati"] = f"Sade Sati {when}: {premise.sade_sati(self.moon, day, self.chart.ayanamsa_name)}."
         if found := premise.eclipse_on(day, self.chart.ayanamsa_name):
             what, sign, at = found
@@ -204,8 +217,10 @@ class Sheet:
     def _doing(self, graha: str, sign: int) -> str:
         on = [b for b, at in self.born.items() if at == sign]
         sees = [b for b, at in self.born.items() if at in relations.seen_by(graha, sign)]
+        strong = "exalted" if graha in EXALTATION and sign == EXALTATION[graha] // 30 else "in its own sign" if sign in OWN_SIGNS.get(graha, ()) else (
+            "debilitated" if graha in EXALTATION and sign == (EXALTATION[graha] // 30 + 6) % 12 else "")  # fmt: skip
         return (
-            f"{self._place(sign)}, {nth((sign - self.moon) % 12 + 1)} from the birth Moon; aspects the {_and([nth(self._house(x)) for x in relations.seen_by(graha, sign)])} house"
+            f"{self._place(sign)}{f' ({strong} there)' if strong else ''}, {nth((sign - self.moon) % 12 + 1)} from the birth Moon; aspects the {_and([nth(self._house(x)) for x in relations.seen_by(graha, sign)])} house"
             + (f"; in the sign where {_and(on)} stood at birth" if on else "")
             + (f"; aspects the sign where {_and(sees)} stood at birth" if sees else "")
         )
@@ -287,6 +302,7 @@ class SheetTools(AskTools):
         self.found_lines: dict[str, str] = {}
         self._lines_given: dict[str, str] = {}
         self._as_printed: dict[str, list[str]] = {}
+        self._from = ""
         super().__init__(chart, search, ayanamsa_name, tell, passing)
         self.specs = [*SPECS, grounded.SPEC]
 
@@ -344,8 +360,15 @@ class SheetTools(AskTools):
         self.found_lines.update(new)
         return "\n".join(f"[{k}] {v}" for k, v in new.items())
 
+    def _changes(self, asked: NextSignChanges) -> dict[str, Any]:
+        # "It next enters Cancer in 2037", counted from 2028, when it will be back there in a month (ADR 0210)
+        self._from = days.said(asked.from_date)
+        return super()._changes(asked)
+
     def _told(self, out: dict[str, Any]) -> str:
         n = len({k.split("-")[0] for k in self.found_lines}) + 1
+        if "in_it_already_on" in out or "next_there" in out or "next_enters_each_house" in out:
+            return self._said([(f"S{n}", f"Counted from {self._from} on: {self._turns(out)}")])
         if "grahas" in out:
             day = dt.date.fromisoformat(out["date"])
             return self._said((f"S{n}-{k}", v) for k, v in self.sheet.sky(day).items())

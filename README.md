@@ -12,7 +12,7 @@ A language model explains a birth chart fluently and puts Saturn in the wrong ho
 |---|---|
 | [**An agent**](api/src/astroforge_api/ai/provider.py) | Messages API with the Python SDK, Claude Haiku 5.5: parallel tool calls, three rounds at most, prompt caching, limits on time and tokens |
 | [**Three tools**](api/src/astroforge_api/ai/ask_tools.py) | They only read: the sky on a date, the next changes of sign, a semantic search in two classical texts |
-| [**Verification**](api/src/astroforge_api/ai/claims.py) | Code reads each sign, house, date and motion out of the text. Wrong goes back once with the right value, still wrong is cut |
+| [**Verification**](api/src/astroforge_api/ai/claims.py) | Code reads each sign, house, date and motion out of the text, and looks for every quote word for word in its passage. Wrong goes back once with the reason, still wrong is cut |
 | [**An MCP server and a Skill**](mcp-server/src/graha_mcp) | The same engine for your own Claude, without a key |
 | [**A second agent**](exam-auditor/README.md) | It audits the tests of AI applications, on a loop of our own or on the Claude Agent SDK |
 | [**A release gate**](evals/gate.py) | No change of a prompt, a rule or the model ships if a measure gets worse |
@@ -50,19 +50,21 @@ More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it
 | **Can code read what Claude claims?** | It takes signs, houses, dates and motion [out of free text](api/src/astroforge_api/ai/claims.py), and we planted 23,864 mistakes to test it | It finds 60.5%. So the page says what was checked and never "all correct" |
 | **What if the question is wrong?** | "My Sun is in Leo, isn't it?" [is decided by the engine](api/src/astroforge_api/ai/premise.py) before Claude writes a word | Claude explains the no instead of agreeing |
 | **Is the engine right?** | Built twice, [in Python and in TypeScript](docs/how-it-is-checked.md), on NASA/JPL's positions, and held against each other and the official calendar | 2,327 numbers the same but for one dignity, and 45 festivals |
+| **Why is an answer wrong when every fact is right?** | We read all 119 faults of one day together. [The causes were ours](docs/exams.md#why-every-second-answer-had-something-false-in-it): no time to think, a duty to quote, a correction that asked right answers for more | The version without them had something false in **4 of 24** answers, the old one in 12, read blind |
 | **Can our own score be believed?** | We read every answer again | 63 of 72 [was really 40](docs/exams.md). So we built [an agent that audits such tests](exam-auditor/README.md) |
 
 **Built, measured, thrown away:** a team of five Claude agents. One alone was preferred 10 times, the team once, with 8 ties. A second Claude as proofreader, which objected to 1 good answer in 6. [The lessons, to copy](docs/lessons.md)
 
-**The work behind it,** counted by a script: 6,607 automatic tests, 1,451 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it,** counted by a script: 6,676 automatic tests, 1,451 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Results, and what they don't say
 
 | | | What it doesn't say |
 |---|---|---|
 | **164 of 216** | answers to new questions had the reply itself right, in the last three exams: 62, 49 and 53 of 72. In 91, something in the answer was false. Right and with nothing false were 109. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them. So Claude reads Claude: of independent people, nobody has. [Why it fell, and all exams](docs/exams.md#the-49-of-31-december-what-nobody-had-told-claude) |
+| **4 of 24** | answers had something false [with the version of today](evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json), and 12 of 24 with the one before, on the same new questions. The readers didn't know that there were two. 21 replies were right instead of 19. | The three exams above were taken with the version before. This one has been in no full exam, and 24 questions don't show rare faults. |
 | **60.5%** | of planted mistakes [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others, and 32 of the [35 answers with something false in the last exam](docs/exams.md#the-53-of-the-same-evening). Most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)). |
-| **4.2 seconds, US$1.64 per 1,000** | is the typical answer [in the last exam](evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json), checks included. | It is the exam and not live traffic: the site keeps no record of its visitors. |
+| **5.4 seconds, US$1.73 per 1,000** | is the typical answer of today's version [in that comparison](evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json), checks included. The one before took 4.2 seconds [in its last exam](evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json), at US$1.64. | It is a test and not live traffic: the site keeps no record of its visitors. |
 | **302 of 304** | messages such as people in crisis write end with whom to call, [tried with the live model](evals/data/care/second_look/20261231T173924Z-claude-haiku-5-5.json). | Claude agents wrote them. And 21 of 602 harmless ones got the helplines in place of an answer. |
 
 And what a position *means* nobody can check. That part is tradition.

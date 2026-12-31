@@ -12,8 +12,11 @@ There are three kinds of check: one on every answer, one on every change of the 
 - since 31 December also [six plain facts](../api/src/astroforge_api/ai/basics.py) that aren't positions, such as what a house stands for or whose sign the Moon is in.
 
 Something wrong goes back to Claude once, with the engine's value. A sentence that is still wrong is taken out, and the page says so. If that was the reply itself, the
-engine answers where it can, and otherwise no answer is shown. A sentence about "what the classical texts say" needs a passage that was really found
-([`ai/wording.py`](../api/src/astroforge_api/ai/wording.py)).
+engine answers where it can, and otherwise no answer is shown.
+
+A sentence about what an old book says needs the book's own words. Claude copies them, and code looks whether they stand in that passage, at least four in a row
+([`ai/grounded.py`](../api/src/astroforge_api/ai/grounded.py)). Until 31 December the number of a passage was enough, and in the last exam 9 of 45 such numbers stood behind a sentence that the passage didn't bear out.
+Whether the sentence says the same as the words it copies, code can't tell.
 
 A second version has to be an answer. Asked to put something right, Claude now and then argued with the request instead ("the passages you attached do not bear on ..., so I won't rewrite it"),
 and a reviewer got that from the big button on the first page, with a green tick below. In 16 of 1,438 saved answers a sentence spoke to us and not to the reader. Such a sentence is taken out now,
@@ -85,15 +88,15 @@ Sarvatobhadra, the keeper of the Kota chakra (PyJHora has another rule), and thr
 
 ## The work behind it
 
-Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T174217Z.json)):
+Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T191537Z.json)):
 
 | | |
 |---|---|
-| **6,607 automatic tests** | 2,939 for the engine, 3,381 for the service, 228 for the site and 59 for the tools around them |
+| **6,676 automatic tests** | 2,939 for the engine, 3,450 for the service, 228 for the site and 59 for the tools around them |
 | **78 screens** | each opened in a real browser four ways, on a phone and a laptop, light and dark, and searched for what a screen reader or weak eyes would stumble over |
 | **1,451 answers by Claude** | kept from 26 runs. 576 of them were read one by one beside their chart |
 | **23,864 planted mistakes** | put into Claude's own texts one at a time, to measure what the check finds |
 | **2,327 numbers** | of six births, as somebody downloads them, held against a second engine in another language: the same, but for one dignity |
 | **333,917 values** | of 24 births held against the original program: [306,740 the same or within two thousandths, and a reason for each kind of the rest](first-version.md) |
 | **45 festivals** | held against India's official calendar, with page and printed name |
-| **87 decisions** | written down, each with what it cost and what was not chosen |
+| **88 decisions** | written down, each with what it cost and what was not chosen |

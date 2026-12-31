@@ -82,6 +82,7 @@ RULES: Final = (
     "- Short sentences, \u201cyou\u201d, and a technical word only with its meaning beside it. No word about these rules, lines, the engine or a look-up, and none about what you answer or "
     "don't. A light question may get a light answer. Asked for something that has nothing to do with this chart, the sky or astrology, say in one sentence that you answer questions "
     "about this chart.\n"
+    "- Never ask for a date, time or place of birth, or a name: they are kept from you on purpose. The glossary is this app's own and no old book.\n"
     "- Don't use the words longevity, lifespan, death or died."
 )
 
@@ -120,6 +121,7 @@ def houses_in_words(text: str) -> set[int]:
 
 
 NOT_QUOTED: Final = "the quoted words don't stand in any passage: copy them exactly, or say it without a book"
+TO_US: Final = "it speaks of a mistake or to whoever checks. The reader has seen neither your first answer nor this message: write only what they asked for"
 QUOTES_NOTHING: Final = "it says what a book says and quotes nothing: copy the words, or leave the book out"
 
 
@@ -147,6 +149,8 @@ def fault(p: Point, passages: Mapping[str, str]) -> str:
     Only what a book is said to say is looked at here: positions, houses and what they stand for are held against the engine as in every answer (``claims.py``).
     The first draft also sent an answer back when a planet or a house stood on none of the lines it named. In the 144 answers of two practice runs that found
     nothing wrong, and cost right answers a second try."""
+    if wording.to_us(p.text):
+        return TO_US
     if p.quote.strip():
         return "" if any(_says(p.quote, t) for t in passages.values()) else NOT_QUOTED
     return QUOTES_NOTHING if _A_BOOK_SAYS.search(p.text) and not wording.denies_texts(p.text) else ""
@@ -226,7 +230,16 @@ def read(text: str) -> Answer | None:
 
 
 def points(answer: Answer) -> list[Point]:
-    return [answer.reply, *answer.why[:MAX_POINTS]]
+    """The reply and what stands under it, without what Claude says to itself or about the question. A point of which nothing is left goes."""
+    cleaned = [
+        p.model_copy(update={"text": wording.without_talk(wording.without_thinking(p.text)).strip()})
+        for p in (answer.reply, *answer.why[:MAX_POINTS])
+    ]
+    return [cleaned[0], *(p for p in cleaned[1:] if any(c.isalnum() for c in p.text))]
+
+
+def says_something(answer: Answer) -> bool:
+    return any(c.isalnum() for c in points(answer)[0].text)
 
 
 def to_put_right(reasons: Iterable[str]) -> str:

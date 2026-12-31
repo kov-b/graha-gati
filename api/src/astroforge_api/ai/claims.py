@@ -248,6 +248,19 @@ def running_periods(summary: str) -> tuple[str, str, str] | None:
     return (found[1], found[2], found[3]) if found else None
 
 
+def named_dates_today(summary: str) -> int | None:
+    """The year of the day that the summary gives the transits for."""
+    m = re.search(r"^TRANSITS TODAY \(\d{1,2} \w{3} (\d{4})\)", summary, re.MULTILINE)
+    return int(m[1]) if m else None
+
+
+#: "In 2034 you are in the Saturn major period": said of that year and not of now. A right answer was lost to it in the comparison of ADR 0210
+_IN_A_YEAR: Final = re.compile(
+    r"\b(?:in|by|during|from|on\s+[\w ]{1,16})\s+(?:(?:early|mid|late|the\s+year)[\s-]+)?(?P<y>(?:19|20)\d\d)\b\s*,?\s+(?:you|your|it|the)\b",
+    re.IGNORECASE,
+)
+
+
 def periods(answer: str, summary: str) -> Report:
     """What an answer says of the planetary periods running now, against the chart summary (ADR 0134). Only a sentence that
     says now is read: what follows, and what a text says of a period in general, is left alone."""
@@ -286,6 +299,9 @@ def periods(answer: str, summary: str) -> Report:
             if not surely:
                 continue
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):
+            continue
+        year = _IN_A_YEAR.search(sentence)
+        if year and (now := named_dates_today(summary)) and int(year["y"]) != now and not surely:
             continue
         read = " . ".join(surely) if _NOT_YET.search(sentence) or _WHEN_BORN.search(sentence) else sentence
         for m in _PERIOD.finditer(read):

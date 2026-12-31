@@ -1,0 +1,34 @@
+{
+ "what": "the answers of the two exams of 31 December 2026, and what the readers found false in them",
+ "exams": [
+  "20261231T085832Z-claude-haiku-5-5-fresh.json",
+  "20261231T170146Z-claude-haiku-5-5-fresh.json"
+ ],
+ "answers": 144,
+ "answers_shown": 137,
+ "single_faults": 119,
+ "by_length": {
+  "up to 70 words": {
+   "answers": 32,
+   "with_something_false": 5
+  },
+  "71 to 150 words": {
+   "answers": 41,
+   "with_something_false": 21
+  },
+  "more than 150 words": {
+   "answers": 64,
+   "with_something_false": 41
+  }
+ },
+ "with_a_quote": {
+  "answers": 46,
+  "with_something_false": 30
+ },
+ "without_a_quote": {
+  "answers": 91,
+  "with_something_false": 37
+ },
+ "sent_back": 44,
+ "sent_back_with_no_wrong_position": 26
+}

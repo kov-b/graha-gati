@@ -10,6 +10,10 @@ Each of these cost a wrong number or a wrong answer first. The rule behind all o
 - **Tell the model what is wrong, not just that it is.** A failed check goes back with the engine's value. Every word of that message is ours, so nothing a visitor types can hide in it.
 - **A form that is there from the start invites filling in.** Claude had three tools for the year ahead and used none, 12 times of 12. The form for the answer now comes one round later, and it looks things up.
 
+- **Before you add a check, ask why it goes wrong.** For a week each exam led to one more rule behind Claude. Then all faults of a day were read together. Not one was the engine's, and three causes were ours: no time to think, a duty to quote, and a correction that asked right answers for more. With those gone, 4 of 24 answers had something false instead of 12 ([how it was measured](exams.md#why-every-second-answer-had-something-false-in-it)).
+- **Let the model quote, and let code compare the words.** A number behind a sentence proves nothing. Four words in a row that stand in the passage do.
+- **Make the answer itself a tool.** A form that is there from the start gets filled in at once. As the last of several tools, it comes when the others have done their work.
+
 ## Checking
 
 - **Check answers with code, not with another prompt.** Plain rules can be tested, and they run on every answer.

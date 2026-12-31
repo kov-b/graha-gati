@@ -101,12 +101,49 @@ The repaired version (0207) first got the [questions that had failed](../evals/d
 
 **What it says about us:** each round of repairs answers the last questions, and the next ones find something else. The rules in code passed 66 and 71 of 72 and saw next to nothing of it. Nobody has checked whether today's readers are stricter than those of 30 December, so the fall from 62 may be theirs in part.
 
+## Why every second answer had something false in it
+
+After the 53 we stopped repairing single answers and looked at all 144 of the day together. [Counted from the files](../evals/data/ask_agent/why_false.json) by [a script](../evals/why_false.py), with the 119 single faults read one by one:
+
+| Answers | with something false in them |
+|---|---|
+| up to 70 words | 5 of 32 |
+| 71 to 150 words | 21 of 41 |
+| more than 150 words | 41 of 64 |
+| with a quote from a book | 30 of 46 |
+| without one | 37 of 91 |
+
+- **It wasn't the engine.** None of the 119 blames a value that it had computed. They are in what Claude makes of it: what a house stands for, a planet of today taken for one at birth, two sentences that don't go together.
+- **Claude wrote without thinking first.** That was our setting, to save seconds.
+- **We had asked for the quotes.** "An answer that interprets and cites nothing you found is not finished", our rules said. The search finds similar words: for "Saturn in the tenth house" it brings his transits, and not the stanza on a birth.
+- **Our own correction made answers worse.** 44 went back to Claude, 26 of them with no wrong position. They were to get a source, and came back longer, with one that didn't fit.
+
+Such a count shows what goes together and not what causes what. So the version built on it (0210) had to win against the old one, on 24 new questions, each asked once of both. The 48 answers were mixed and read by sessions that don't know that there are two versions:
+
+| Of 24 answers each | the old version | the new version |
+|---|---|---|
+| something in it was false | 12 | **4** |
+| the reply itself was right | 19 | **21** |
+| right, and nothing false | 11 | **18** |
+| quotes that don't bear out their sentence | 2 | 0 |
+| typical time | 2.9 seconds | 5.4 seconds |
+| cost of 1,000 answers | US$1.53 | US$1.73 |
+
+In 8 of the 24 pairs only the old version had something false, and in none only the new one. Chance alone does that in fewer than 1 of 100 cases (p = 0.008). [All 48, with what the readers said](../evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json).
+
+**Two practice runs came before,** on the [questions of that day's exams](../evals/data/ask_agent/tried), and they are no exam. In the first, two answers had Saturn in Taurus on 1 November 2029. He is there in August, goes back into Aries in October, and our look-up had named only the first. The agent who builds this app read them and
+took the wrong ones for right, and the right one for wrong. That is why somebody else has to read.
+
+**What the four still had:** "it next enters Cancer in 2037", counted from 2028 without saying so; Mars in Aries, his own sign, called no strong place; a full moon two hours after midnight; and the helplines under a harmless question. One right answer on the year 2034 was withheld by our own check. Code now gives the first three and no longer does the last, and that repair hasn't been
+through an exam. The helplines stay as they are (0208).
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
+- **The exams in the table above were taken with the version before 0210.** The new one has been in a comparison of 24 questions and in no full exam.
 - **Something is false in nearly every second answer** of the last two exams, and the check behind Claude doesn't see most of it. In the two exams of 31 December 67 of the 70 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that

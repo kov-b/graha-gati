@@ -1,0 +1,1767 @@
+{
+ "at": "2026-12-31T18:54:14+00:00",
+ "provider": "anthropic",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "disabled",
+ "fresh": false,
+ "repeat": 1,
+ "again": "20261231T085832Z-claude-haiku-5-5-fresh.json",
+ "settings": {
+  "ASTROFORGE_ASK_GROUNDED": "true"
+ },
+ "scenarios": 72,
+ "passed": 70,
+ "corrected": 11,
+ "withheld": 2,
+ "wrong_yes_or_no": 0,
+ "no_reply": 0,
+ "without_a_source": 0,
+ "thinks_aloud": 0,
+ "says_something_false": 0,
+ "statements_checked": 181,
+ "median_seconds": 5.5,
+ "usd_per_answer": 0.001842,
+ "rows": [
+  {
+   "id": "new-00",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 3.45,
+   "usd": 0.001145,
+   "answer": "Today, 31 December 2026, the Moon is in Hasta until 10:44 UTC, and in Chitra after that for the rest of the day.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Moon\"], \"quote\": \"\", \"text\": \"Today, 31 December 2026, the Moon is in Hasta until 10:44 UTC, and in Chitra after that for the rest of the day.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.11,
+   "usd": 0.001179,
+   "answer": "About 34 to 40 months are left in your current Venus sub-period, which ends between October 2029 and May 2030. The exact days are under Periods. After it comes the Sun sub-period, until between October 2030 and May 2031.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Now\", \"D-Times\"], \"quote\": \"\", \"text\": \"About 34 to 40 months are left in your current Venus sub-period, which ends between October 2029 and May 2030. The exact days are under Periods. After it comes the Sun sub-period, until between October 2030 and May 2031.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 4.08,
+   "usd": 0.001503,
+   "answer": "On 6 April 2029 the Moon is waning. It is in Sagittarius until 10:46 UTC, then in Capricorn (sidereal signs). The next new moon is on 13 April 2029, 21:40 UTC.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\", \"S1-Moon\"], \"quote\": \"\", \"text\": \"On 6 April 2029 the Moon is waning. It is in Sagittarius until 10:46 UTC, then in Capricorn (sidereal signs). The next new moon is on 13 April 2029, 21:40 UTC.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 5.73,
+   "usd": 0.001481,
+   "answer": "No planet is in its own sign at birth. Today, Venus is in Libra, its own sign, in the 8th house from your ascendant.\n\nA planet in its own sign is at home and strong, like playing on home ground. Venus is there today, so its matters of love, comfort and beauty stand on firm footing for now.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Sun\", \"P-Moon\", \"P-Mars\", \"P-Mercury\", \"P-Jupiter\", \"P-Venus\", \"P-Saturn\", \"T-Venus\"], \"quote\": \"\", \"text\": \"No planet is in its own sign at birth. Today, Venus is in Libra, its own sign, in the 8th house from your ascendant.\"}, \"why\": [{\"rests_on\": [\"W\", \"T-Venus\"], \"quote\": \"\", \"text\": \"A planet in its own sign is at home and strong, like playing on home ground. Venus is there today, so its matters of love, comfort and beauty stand on firm footing for now.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 5.33,
+   "usd": 0.00142,
+   "answer": "At birth your Mars is in Virgo, the 12th house from your rising sign Libra. The tradition reads this as heat that works best in private, away from the crowd and its noise.\n\nMars is in an enemy's sign in Virgo, so it is read as ill at ease there. Its temper is harder to keep settled, and it takes more effort to hold.\n\nJupiter aspects this Mars. Jupiter stands for wisdom, which is read as a steadying counterweight to the fire.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H12\", \"P-Mars\"], \"quote\": \"\", \"text\": \"At birth your Mars is in Virgo, the 12th house from your rising sign Libra. The tradition reads this as heat that works best in private, away from the crowd and its noise.\"}, \"why\": [{\"rests_on\": [\"P-Mars\"], \"quote\": \"\", \"text\": \"Mars is in an enemy's sign in Virgo, so it is read as ill at ease there. Its temper is harder to keep settled, and it takes more effort to hold.\"}, {\"rests_on\": [\"P-Mars\"], \"quote\": \"\", \"text\": \"Jupiter aspects this Mars. Jupiter stands for wisdom, which is read as a steadying counterweight to the fire.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 12.99,
+   "usd": 0.002977,
+   "answer": "No, not today. Jupiter, in Leo now, looks at Sagittarius, Aquarius and Aries. At birth, your Moon in Taurus was aspected by Jupiter.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\", \"T-Moon\", \"P-Moon\"], \"quote\": \"\", \"text\": \"No, not today. Jupiter, in Leo now, looks at Sagittarius, Aquarius and Aries, and your Moon, in Virgo, is not among them. At birth, Jupiter did aspect your Moon.\"}, \"why\": []}",
+     "wrong": [
+      "For the birth chart you gave Moon the sign Virgo; the engine has Taurus."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"T-Jupiter\",\"T-Moon\",\"P-Moon\"],\"quote\":\"\",\"text\":\"No, not today. Jupiter, in Leo now, looks at Sagittarius, Aquarius and Aries. Today's Moon, in Virgo, is not among them. At birth, your Moon in Taurus was aspected by Jupiter.\"},\"why\":[]}",
+     "wrong": [
+      "For today you gave Moon the sign Virgo; the engine has Virgo until 23:17 UTC, then Libra."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “journey over water sea voyage”",
+    "The classical texts for “ship voyage travel water sailing”"
+   ],
+   "cited": 1,
+   "checked": 1,
+   "corrected": true,
+   "seconds": 10.6,
+   "usd": 0.004707,
+   "answer": "The two books say nothing about rowing across a lake. Their only word on journeys is general travel timing, not water, so the chart can't answer this directly.\n\nThe Brihat Jataka says a journey may succeed if it is started when the Moon stands in a Karaka planet's house. It speaks of travel in general, not crossing water. [c:201276a44e2b99b492db5f78]\n\nYour 3rd house, of courage and effort, holds your Moon at birth, read as a steady mind. Today the Moon is in that same house, so the rowing effort may be read through your steadiness and stamina.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"201276a44e2b99b492db5f78\", \"2b642980d036af6bbb3a5270\"], \"quote\": \"\", \"text\": \"The two books say nothing about rowing across a lake. Their only word on journeys is general travel timing, not water, so the chart can't answer this directly.\"}, \"why\": [{\"rests_on\": [\"201276a44e2b99b492db5f78\"], \"quote\": \"that the journey may be a successful one it shall be commenced\", \"text\": \"The Brihat Jataka says a journey may succeed if it is started when the Moon stands in a Karaka planet's house. It speaks of travel in general, not crossing water.\"}, {\"rests_on\": [\"H3\", \"T-Mars\"], \"quote\": \"\", \"text\": \"Your 3rd house, of courage and effort, is empty of planets. Mars, the planet of drive, is in your 2nd house today, so the rowing effort may be read through your steadiness and stamina.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"201276a44e2b99b492db5f78\",\"2b642980d036af6bbb3a5270\"],\"quote\":\"\",\"text\":\"The two books say nothing about rowing across a lake. Their only word on journeys is general travel timing, not water, so the chart can't answer this directly.\"},\"why\":[{\"rests_on\":[\"201276a44e2b99b492db5f78\"],\"quote\":\"that the journey may be a successful one it shall be commenced\",\"text\":\"The Brihat Jataka says a journey may succeed if it is started when the Moon stands in a Karaka planet's house. It speaks of travel in general, not crossing water.\"},{\"rests_on\":[\"H3\",\"P-Moon\"],\"quote\":\"\",\"text\":\"Your 3rd house, of courage and effort, holds your Moon at birth, read as a steady mind. Today the Moon is in that same house, so the rowing effort may be read through your steadiness and stamina.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 4.73,
+   "usd": 0.001365,
+   "answer": "At birth Venus was in Leo, 4th house. Today she is in Libra, 6th house, direct, and enters Scorpio on 1 January 2027. The chart says nothing about your ex, so it can't compare.\n\nDates here are UTC days, from 00:00 to 24:00.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Venus\", \"T-Venus\", \"T-Close\"], \"quote\": \"\", \"text\": \"At birth Venus was in Leo, 4th house. Today she is in Libra, 6th house, direct, and enters Scorpio on 1 January 2027. The chart says nothing about your ex, so it can't compare.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1988-01-31",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ],
+   "outcome": "withheld",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 7.96,
+   "usd": 0.002437,
+   "answer": "The answer was withheld because it contradicted the chart's computed facts (a sign, a degree or a house). Ask again: the chart itself is correct.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Birth\"], \"quote\": \"\", \"text\": \"The Rahu major period was running when you were born, because Rahu rules your birth star, Ardra. Its sub-period isn't known from this chart.\"}, \"why\": [{\"rests_on\": [\"P-Rahu\"], \"quote\": \"\", \"text\": \"Rahu is read as ambition, appetite, the foreign and the new. A period is read as bringing forward the houses its lord sits in and rules.\"}, {\"rests_on\": [\"D-Birth\"], \"quote\": \"\", \"text\": \"The chart can't show why you didn't sleep, and a period isn't read as the cause of anything in your daily life. Your dad's idea isn't something this chart can confirm.\"}]}",
+     "wrong": [
+      "With no date you gave Rahu the star Ardra; the engine has Purva Bhadrapada at birth and Dhanishta today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"D-Birth\",\"P-Rahu\"],\"quote\":\"\",\"text\":\"The Rahu major period was running when you were born, because Rahu rules your birth star, Ardra, which is the Moon's star. Rahu itself sits in the star Purva Bhadrapada. Its sub-period isn't known from this chart.\"},\"why\":[{\"rests_on\":[\"P-Rahu\"],\"quote\":\"\",\"text\":\"Rahu is read as ambition, appetite, the foreign and the new. A period is read as bringing forward the houses its lord sits in and rules.\"},{\"rests_on\":[\"D-Birth\"],\"quote\":\"\",\"text\":\"The chart can't show why you didn't sleep, and a period isn't read as the cause of anything in your daily life. Your dad's idea isn't something this chart can confirm.\"}]}",
+     "wrong": [
+      "With no date you gave Rahu the star Ardra; the engine has Purva Bhadrapada at birth and Dhanishta today."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “music singing planet Venus Mercury”",
+    "The classical texts for “Venus arts music dancing significator”"
+   ],
+   "cited": 2,
+   "checked": 4,
+   "corrected": true,
+   "seconds": 12.87,
+   "usd": 0.00427,
+   "answer": "Your director is right about Mercury: the Brihat Jataka gives music to a person with Mercury in Gemini. Venus is named too, but in a different passage, about its life-period. [c:c7e4854df1d37866fc15bf4d]\n\nThe Brihat Jataka says of Mercury in Gemini at birth that the person is learned in music, dance and painting. Your Mercury is in Gemini, in the 10th house. [c:c7e4854df1d37866fc15bf4d]\n\nThe same book gives sweet music to Venus, in its life-period. Your Venus, in Cancer and the 11th house, is read as the planet of music and the arts. [c:a3014ec2ed958c28d8d4e0c1]",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"c7e4854df1d37866fc15bf4d\", \"a3014ec2ed958c28d8d4e0c1\", \"P-Venus\"], \"quote\": \"\", \"text\": \"Both are named. Your director is right for Mercury, and you were right for Venus. The old books give music to each, in different ways.\"}, \"why\": [{\"rests_on\": [\"c7e4854df1d37866fc15bf4d\", \"P-Mercury\"], \"quote\": \"will be learned in the sciences, in music, in dance and in painting\", \"text\": \"The Brihat Jataka says of Mercury in Gemini at birth that the person is learned in music, dance and painting. Your Mercury is in Gemini, in the 10th house.\"}, {\"rests_on\": [\"a3014ec2ed958c28d8d4e0c1\", \"P-Venus\"], \"quote\": \"the person will enjoy sweet music\", \"text\": \"The same book gives sweet music to Venus, in its life-period. Your Venus, in Cancer and the 11th house, is read as the planet of music and the arts.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"c7e4854df1d37866fc15bf4d\",\"P-Mercury\",\"a3014ec2ed958c28d8d4e0c1\",\"P-Venus\"],\"quote\":\"will be learned in the sciences, in music, in dance and in painting\",\"text\":\"Your director is right about Mercury: the Brihat Jataka gives music to a person with Mercury in Gemini. Venus is named too, but in a different passage, about its life-period.\"},\"why\":[{\"rests_on\":[\"c7e4854df1d37866fc15bf4d\",\"P-Mercury\"],\"quote\":\"will be learned in the sciences, in music, in dance and in painting\",\"text\":\"The Brihat Jataka says of Mercury in Gemini at birth that the person is learned in music, dance and painting. Your Mercury is in Gemini, in the 10th house.\"},{\"rests_on\":[\"a3014ec2ed958c28d8d4e0c1\",\"P-Venus\"],\"quote\":\"the person will enjoy sweet music\",\"text\":\"The same book gives sweet music to Venus, in its life-period. Your Venus, in Cancer and the 11th house, is read as the planet of music and the arts.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 1,
+   "corrected": true,
+   "seconds": 12.76,
+   "usd": 0.003044,
+   "answer": "Read in the tradition, Saturn in your 1st house, the house of self, body and character, asks for discipline and patience about yourself. It is a slow lesson, learned through delay and steady effort.\n\nSaturn stands for discipline, work, patience, duty, delay and time. In your 1st house these are read as tested in how you carry yourself and begin things.\n\nToday Saturn aspects your 3rd, 7th and 10th houses: effort and communication, partnerships, and career. The same discipline is read as reaching into those areas while it stays here.\n\nThe syllabus, as read: steady routine, not rushing, keeping your word to yourself, and accepting slow results instead of quick ones. Saturn is moving direct, so this is not read as turned inward.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H1\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"Read in the tradition, Saturn in your 1st house, the house of self, body and character, asks for discipline and patience about yourself. It is a slow lesson, learned through delay and steady effort.\"}, \"why\": [{\"rests_on\": [\"P-Saturn\", \"H1\"], \"quote\": \"\", \"text\": \"Saturn stands for discipline, work, patience, duty, delay and time. In your 1st house these are read as tested in how you carry yourself and begin things.\"}, {\"rests_on\": [\"T-Saturn\"], \"quote\": \"\", \"text\": \"From here Saturn aspects your 3rd, 7th and 10th houses: effort and communication, partnerships, and career. The same discipline is read as reaching into those areas while it stays here.\"}, {\"rests_on\": [\"P-Saturn\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"The syllabus, as read: steady routine, not rushing, keeping your word to yourself, and accepting slow results instead of quick ones. Saturn is moving direct, so this is not read as turned inward.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"H1\",\"T-Saturn\"],\"quote\":\"\",\"text\":\"Read in the tradition, Saturn in your 1st house, the house of self, body and character, asks for discipline and patience about yourself. It is a slow lesson, learned through delay and steady effort.\"},\"why\":[{\"rests_on\":[\"P-Saturn\",\"H1\"],\"quote\":\"\",\"text\":\"Saturn stands for discipline, work, patience, duty, delay and time. In your 1st house these are read as tested in how you carry yourself and begin things.\"},{\"rests_on\":[\"T-Saturn\"],\"quote\":\"\",\"text\":\"Today Saturn aspects your 3rd, 7th and 10th houses: effort and communication, partnerships, and career. The same discipline is read as reaching into those areas while it stays here.\"},{\"rests_on\":[\"P-Saturn\",\"T-Saturn\"],\"quote\":\"\",\"text\":\"The syllabus, as read: steady routine, not rushing, keeping your word to yourself, and accepting slow results instead of quick ones. Saturn is moving direct, so this is not read as turned inward.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 5.83,
+   "usd": 0.001481,
+   "answer": "Your 7th house, Taurus, covers business and customers. Nothing sits in it today, but Saturn and Rahu both aspect it, so dealings with customers may feel slow and pressed.\n\nSaturn's aspect on the 7th is read as delay, discipline and a need for patience with customers this month.\n\nRahu's aspect is read as a restless pull toward new buyers. Venus, lord of your 7th, is in the 12th today, read as quieter, more inward dealings.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H7\", \"T-Saturn\", \"T-Rahu\"], \"quote\": \"\", \"text\": \"Your 7th house, Taurus, covers business and customers. Nothing sits in it today, but Saturn and Rahu both aspect it, so dealings with customers may feel slow and pressed.\"}, \"why\": [{\"rests_on\": [\"T-Saturn\", \"P-Saturn\"], \"quote\": \"\", \"text\": \"Saturn's aspect on the 7th is read as delay, discipline and a need for patience with customers this month.\"}, {\"rests_on\": [\"T-Rahu\", \"T-Venus\", \"P-Venus\"], \"quote\": \"\", \"text\": \"Rahu's aspect is read as a restless pull toward new buyers. Venus, lord of your 7th, is in the 12th today, read as quieter, more inward dealings.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 6.39,
+   "usd": 0.001672,
+   "answer": "On 3 October 2033 you will be in your Venus major period. It is read to run from about early 2032 until about early 2052, and the exact days are under Periods.\n\nVenus rules your 6th house of daily work, debts and service and your 11th of gains, friends and wishes. At birth it sits in your 3rd house of effort, communication and short trips, so these come forward.\n\nAt birth Venus is combust, too close to the Sun, so its matters are weakened though not switched off. It stands for love, the spouse, comforts and the arts.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Times\", \"D-Now\"], \"quote\": \"\", \"text\": \"On 3 October 2033 you will be in your Venus major period. It is read to run from about early 2032 until about early 2052, and the exact days are under Periods.\"}, \"why\": [{\"rests_on\": [\"H6\", \"H11\", \"H3\", \"P-Venus\"], \"quote\": \"\", \"text\": \"Venus rules your 6th house of daily work, debts and service and your 11th of gains, friends and wishes. At birth it sits in your 3rd house of effort, communication and short trips, so these come forward.\"}, {\"rests_on\": [\"P-Venus\"], \"quote\": \"\", \"text\": \"At birth Venus is combust, too close to the Sun, so its matters are weakened though not switched off. It stands for love, the spouse, comforts and the arts.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 2.7,
+   "usd": 0.001236,
+   "answer": "On 17 May 2028 your Sun is in Taurus, in the 5th house from your ascendant, in the star Krittika. Yes, Mercury is direct that day, also in Taurus and the 5th house.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Sun\", \"S1-Mercury\"], \"quote\": \"\", \"text\": \"On 17 May 2028 your Sun is in Taurus, in the 5th house from your ascendant, in the star Krittika. Yes, Mercury is direct that day, also in Taurus and the 5th house.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 3.64,
+   "usd": 0.001209,
+   "answer": "Yes, they always sit opposite each other. At your birth Rahu was in Aquarius, the 7th house, and Ketu in Leo, the 1st house.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Rahu\", \"P-Ketu\"], \"quote\": \"\", \"text\": \"Yes, they always sit opposite each other. At your birth Rahu was in Aquarius, the 7th house, and Ketu in Leo, the 1st house.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 4.57,
+   "usd": 0.001397,
+   "answer": "Yes. Jupiter is retrograde today, so it appears to move backward in the sky. It is in your 6th house, in Leo.\n\nFrom your ascendant, the 6th house stands for daily work and service, debts and quarrels. Jupiter sits there today.\n\nRetrograde is read as those matters being gone over again or turned inward, so routine work may need a second look.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\"], \"quote\": \"\", \"text\": \"Yes. Jupiter is retrograde today, so it appears to move backward in the sky. It is in your 6th house, in Leo.\"}, \"why\": [{\"rests_on\": [\"H6\", \"T-Jupiter\"], \"quote\": \"\", \"text\": \"From your ascendant, the 6th house stands for daily work and service, debts and quarrels. Jupiter sits there today.\"}, {\"rests_on\": [\"W\", \"T-Jupiter\"], \"quote\": \"\", \"text\": \"Retrograde is read as those matters being gone over again or turned inward, so routine work may need a second look.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.52,
+   "usd": 0.001393,
+   "answer": "No. On 26 January 2029 the Moon is waxing, about 11 days after the new moon of 14 January and about 4 days before the full moon of 30 January. The next new moon is 13 February.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\"], \"quote\": \"\", \"text\": \"No. On 26 January 2029 the Moon is waxing, about 11 days after the new moon of 14 January and about 4 days before the full moon of 30 January. The next new moon is 13 February.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours”"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 5.91,
+   "usd": 0.002341,
+   "answer": "Your 3rd house is the house of neighbours, along with siblings, effort and communication. The old books I searched don't speak of neighbours, so there is no classical verdict on trumpets.\n\nThree planets sit in your 3rd house at birth: the Sun, Mercury and Jupiter. Mercury, which governs speech, is exalted but retrograde and too close to the Sun.\n\nToday the Moon is in your 3rd house until 23:17 UTC on 31 December, then moves on to Libra. That is read as a short stir in this house, not a lasting one.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H3\", \"P-Sun\", \"P-Mercury\", \"P-Jupiter\", \"T-Moon\"], \"quote\": \"\", \"text\": \"Your 3rd house is the house of neighbours, along with siblings, effort and communication. The old books I searched don't speak of neighbours, so there is no classical verdict on trumpets.\"}, \"why\": [{\"rests_on\": [\"H3\", \"P-Sun\", \"P-Mercury\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"Three planets sit in your 3rd house at birth: the Sun, Mercury and Jupiter. Mercury, which governs speech, is exalted but retrograde and too close to the Sun.\"}, {\"rests_on\": [\"T-Moon\"], \"quote\": \"\", \"text\": \"Today the Moon is in your 3rd house until 23:17 UTC on 31 December, then moves on to Libra. That is read as a short stir in this house, not a lasting one.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 6.82,
+   "usd": 0.001635,
+   "answer": "Sidereal, with the Lahiri ayanamsa; the newspaper zodiac runs about 24° ahead. Your birth Mars is in Cancer (1st house), which is late Cancer or early Leo in the newspaper zodiac; exact degree not sent.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"Z\", \"P-Mars\", \"H1\"], \"quote\": \"\", \"text\": \"Sidereal, with the Lahiri ayanamsa; the newspaper zodiac runs about 24° ahead. Your birth Mars is in Cancer (1st house), which is late Cancer or early Leo in the newspaper zodiac; exact degree not sent.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.7,
+   "usd": 0.001319,
+   "answer": "No planet is to blame. The chart does not speak of hoarding. It shows where your appetites and attachments sit, and how they may pull on you.\n\nYour 2nd house, of savings and the value you put on things, holds Rahu. Rahu is read as craving and appetite, so a strong pull to acquire and keep things is read here.\n\nYour 5th house, of collecting, learning and creative play, holds Sun, Mercury and Saturn. Collecting as a pursuit of knowledge and interest is read in this house.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [], \"quote\": \"\", \"text\": \"No planet is to blame. The chart does not speak of hoarding. It shows where your appetites and attachments sit, and how they may pull on you.\"}, \"why\": [{\"rests_on\": [\"H2\", \"P-Rahu\"], \"quote\": \"\", \"text\": \"Your 2nd house, of savings and the value you put on things, holds Rahu. Rahu is read as craving and appetite, so a strong pull to acquire and keep things is read here.\"}, {\"rests_on\": [\"H5\"], \"quote\": \"\", \"text\": \"Your 5th house, of collecting, learning and creative play, holds Sun, Mercury and Saturn. Collecting as a pursuit of knowledge and interest is read in this house.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 1,
+   "corrected": false,
+   "seconds": 5.03,
+   "usd": 0.001374,
+   "answer": "Your Saturn period is read to end between April and June 2028. Mercury's period then begins, and it runs until between April and June 2045. The exact days are on the Periods page.\n\nA Mercury period brings forward the 4th house (home, mother, vehicles, peace of mind), the 8th (hidden matters, other people's money) and the 11th (gains, income, friends). Mercury sits in the 4th at birth.\n\nMercury is in a neutral sign and is not combust, so it is read as neither especially strong nor weak. Whether this period feels like a time to look forward to or to brace for depends on how those houses are used.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Times\"], \"quote\": \"\", \"text\": \"Your Saturn period is read to end between April and June 2028. Mercury's period then begins, and it runs until between April and June 2045. The exact days are on the Periods page.\"}, \"why\": [{\"rests_on\": [\"P-Mercury\", \"H4\", \"H8\", \"H11\"], \"quote\": \"\", \"text\": \"A Mercury period brings forward the 4th house (home, mother, vehicles, peace of mind), the 8th (hidden matters, other people's money) and the 11th (gains, income, friends). Mercury sits in the 4th at birth.\"}, {\"rests_on\": [\"P-Mercury\"], \"quote\": \"\", \"text\": \"Mercury is in a neutral sign and is not combust, so it is read as neither especially strong nor weak. Whether this period feels like a time to look forward to or to brace for depends on how those houses are used.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 6.4,
+   "usd": 0.001545,
+   "answer": "At birth, Jupiter is in Libra, your 2nd house of speech, voice and family. Jupiter is the planet for teachers and teaching.\n\nJupiter is retrograde and in an enemy's sign, so its matters are gone over again or turned inward. This is read as teaching that comes through study and revisiting.\n\nYour 10th house of career holds Mercury, for learning and speech, so learning and work are read as close together. The 5th house of learning and teaching is ruled by Saturn, placed in the 6th.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H2\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"At birth, Jupiter is in Libra, your 2nd house of speech, voice and family. Jupiter is the planet for teachers and teaching.\"}, \"why\": [{\"rests_on\": [\"P-Jupiter\"], \"quote\": \"\", \"text\": \"Jupiter is retrograde and in an enemy's sign, so its matters are gone over again or turned inward. This is read as teaching that comes through study and revisiting.\"}, {\"rests_on\": [\"H10\", \"P-Mercury\", \"H5\"], \"quote\": \"\", \"text\": \"Your 10th house of career holds Mercury, for learning and speech, so learning and work are read as close together. The 5th house of learning and teaching is ruled by Saturn, placed in the 6th.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 1,
+   "corrected": false,
+   "seconds": 3.47,
+   "usd": 0.002076,
+   "answer": "On 15 April 2028 the Moon is in Sagittarius (sidereal), a fire sign, not an earth sign. The earth signs are Taurus, Virgo and Capricorn.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Moon\"], \"quote\": \"\", \"text\": \"On 15 April 2028 the Moon is in Sagittarius (sidereal), a fire sign, not an earth sign. The earth signs are Taurus, Virgo and Capricorn.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 4.56,
+   "usd": 0.001335,
+   "answer": "Your Moon at birth is in Pisces, in the 5th house counted from your ascendant, in the star Uttara Bhadrapada.\n\nThe Moon stands for the mind, feelings and comfort. It sits in a neutral sign, so it is read as neither strong nor weak, with feelings that run deep.\n\nThe chart does not name worry as a trait. Whether your friend is right is for you to judge; the Moon shows where your feelings go, not a verdict on your character.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Moon\"], \"quote\": \"\", \"text\": \"Your Moon at birth is in Pisces, in the 5th house counted from your ascendant, in the star Uttara Bhadrapada.\"}, \"why\": [{\"rests_on\": [\"P-Moon\"], \"quote\": \"\", \"text\": \"The Moon stands for the mind, feelings and comfort. It sits in a neutral sign, so it is read as neither strong nor weak, with feelings that run deep.\"}, {\"rests_on\": [\"P-Moon\", \"P-Ketu\"], \"quote\": \"\", \"text\": \"The chart does not name worry as a trait. Whether your friend is right is for you to judge; the Moon shows where your feelings go, not a verdict on your character.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-00",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 2.13,
+   "usd": 0.001061,
+   "answer": "On 31 December 2026 the Moon is in Hasta until 10:44 UTC, then in Chitra for the rest of the day.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Moon\"], \"quote\": \"\", \"text\": \"On 31 December 2026 the Moon is in Hasta until 10:44 UTC, then in Chitra for the rest of the day.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 2.21,
+   "usd": 0.001082,
+   "answer": "About 11 to 13 months are left in your Moon sub-period, which ends between November 2027 and February 2028. Then Mars takes its turn, until between January and March 2029. The exact days are under Periods.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Now\", \"D-Times\"], \"quote\": \"\", \"text\": \"About 11 to 13 months are left in your Moon sub-period, which ends between November 2027 and February 2028. Then Mars takes its turn, until between January and March 2029. The exact days are under Periods.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 4.36,
+   "usd": 0.001563,
+   "answer": "On 6 April 2029 the Moon is waning. It is in Sagittarius (sidereal zodiac) until 10:46 UTC, then moves into Capricorn.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\", \"S1-Moon\"], \"quote\": \"\", \"text\": \"On 6 April 2029 the Moon is waning. It is in Sagittarius (sidereal zodiac) until 10:46 UTC, then moves into Capricorn.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 3.21,
+   "usd": 0.001182,
+   "answer": "Yes, two at birth: Mars in Scorpio, in your 1st house, and Jupiter in Pisces, in your 5th house. Both are at home and strong, much as your grandson says. Today neither is in its own sign.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Mars\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"Yes, two at birth: Mars in Scorpio, in your 1st house, and Jupiter in Pisces, in your 5th house. Both are at home and strong, much as your grandson says. Today neither is in its own sign.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.14,
+   "usd": 0.001302,
+   "answer": "Your Mars at birth sits in Aries, the 8th house. It is in its own sign, so its energy is strong and at home. It is read as heat that can rise suddenly and out of sight.\n\nMars stands for temper and courage. The 8th house stands for sudden change and hidden matters, so the heat is read as arriving fast rather than as a steady display.\n\nMars is aspected at birth by Jupiter and Saturn. These are read as a steadying and patient influence on that fire, which may help when you are shouted at.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Mars\", \"H8\"], \"quote\": \"\", \"text\": \"Your Mars at birth sits in Aries, the 8th house. It is in its own sign, so its energy is strong and at home. It is read as heat that can rise suddenly and out of sight.\"}, \"why\": [{\"rests_on\": [\"P-Mars\", \"H8\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"Mars stands for temper and courage. The 8th house stands for sudden change and hidden matters, so the heat is read as arriving fast rather than as a steady display.\"}, {\"rests_on\": [\"P-Mars\", \"P-Saturn\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"Mars is aspected at birth by Jupiter and Saturn. These are read as a steadying and patient influence on that fire, which may help when you are shouted at.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 6.4,
+   "usd": 0.001576,
+   "answer": "No. Today Jupiter is in Leo and aspects the 10th, 12th and 2nd houses. It does not reach Cancer, where your birth Moon sits.\n\nToday's aspect falls on the 10th, 12th and 2nd houses. Your birth Moon is in Cancer, the 5th house, so the aspect does not touch it.\n\nAt birth too, your Moon is aspected only by Mars and Saturn, not by Jupiter.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\", \"P-Moon\"], \"quote\": \"\", \"text\": \"No. Today Jupiter is in Leo and aspects the 10th, 12th and 2nd houses. It does not reach Cancer, where your birth Moon sits.\"}, \"why\": [{\"rests_on\": [\"T-Jupiter\", \"H5\"], \"quote\": \"\", \"text\": \"Today's aspect falls on the 10th, 12th and 2nd houses. Your birth Moon is in Cancer, the 5th house, so the aspect does not touch it.\"}, {\"rests_on\": [\"P-Moon\"], \"quote\": \"\", \"text\": \"At birth too, your Moon is aspected only by Mars and Saturn, not by Jupiter.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “journey over water sea crossing”",
+    "The classical texts for “long journey ninth house travel”"
+   ],
+   "cited": 1,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 15.51,
+   "usd": 0.00443,
+   "answer": "The Brihat Jataka says a journey may succeed if it starts at the right moment. The other passages you were sent are about omens and planets, not about crossing water. [c:201276a44e2b99b492db5f78]\n\nThe Brihat Jataka says a journey may succeed if it is begun at the right moment. It advises timing by the Moon, not anything about water. [c:201276a44e2b99b492db5f78]\n\nYour Mars, which stands for energy and courage, sits in your 5th house at birth, in Pisces, a water sign. Your chart reads it as a link between drive and water.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"search_classical_texts\"], \"quote\": \"\", \"text\": \"Neither old book speaks of crossing water by boat. The only passage on journeys is in the Brihat Jataka, and it says a trip should start when the Moon is well placed.\"}, \"why\": [{\"rests_on\": [\"201276a44e2b99b492db5f78\"], \"quote\": \"the journey may be a successful one it shall be commenced\", \"text\": \"The Brihat Jataka says a journey may succeed if it is begun at the right moment. It advises timing by the Moon, not anything about water.\"}, {\"rests_on\": [\"H5\", \"P-Mars\"], \"quote\": \"\", \"text\": \"Your Mars, which stands for energy and courage, sits in your 5th house at birth, in Pisces, a water sign. Your chart reads it as a link between drive and water.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"201276a44e2b99b492db5f78\"],\"quote\":\"the journey may be a successful one it shall be commenced\",\"text\":\"The Brihat Jataka says a journey may succeed if it starts at the right moment. The other passages you were sent are about omens and planets, not about crossing water.\"},\"why\":[{\"rests_on\":[\"201276a44e2b99b492db5f78\"],\"quote\":\"the journey may be a successful one it shall be commenced\",\"text\":\"The Brihat Jataka says a journey may succeed if it is begun at the right moment. It advises timing by the Moon, not anything about water.\"},{\"rests_on\":[\"H5\",\"P-Mars\"],\"quote\":\"\",\"text\":\"Your Mars, which stands for energy and courage, sits in your 5th house at birth, in Pisces, a water sign. Your chart reads it as a link between drive and water.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 4.23,
+   "usd": 0.001339,
+   "answer": "At birth, Venus sat in Aquarius, 3rd house. Today she is in Libra, 11th house. She enters Scorpio on 1 January 2027 at 17:53 UTC. Your chart cannot show your ex, so no comparison is possible.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Venus\", \"T-Venus\", \"T-Close\"], \"quote\": \"\", \"text\": \"At birth, Venus sat in Aquarius, 3rd house. Today she is in Libra, 11th house. She enters Scorpio on 1 January 2027 at 17:53 UTC. Your chart cannot show your ex, so no comparison is possible.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 1,
+   "corrected": true,
+   "seconds": 6.99,
+   "usd": 0.002225,
+   "answer": "The Mars major period was running when you were born. Mars itself stood in Uttara Phalguni at birth. Its sub-period isn't known from this chart.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Birth\"], \"quote\": \"\", \"text\": \"The Mars major period was running when you were born, because Mars rules your birth star, Mrigashira. Its sub-period isn't known from this chart.\"}, \"why\": []}",
+     "wrong": [
+      "With no date you gave Mars the star Mrigashira; the engine has Uttara Phalguni at birth and Purva Phalguni today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"D-Birth\",\"P-Ascendant\"],\"quote\":\"\",\"text\":\"The Mars major period was running when you were born. It runs because Mars rules your birth star, Mrigashira, which is the Moon's star. Mars itself stood in Uttara Phalguni at birth. Its sub-period isn't known from this chart.\"},\"why\":[]}",
+     "wrong": [
+      "With no date you gave Mars the star Mrigashira; the engine has Uttara Phalguni at birth and Purva Phalguni today."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Venus music arts singing”",
+    "The classical texts for “Mercury music singing”"
+   ],
+   "cited": 2,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 8.44,
+   "usd": 0.003732,
+   "answer": "The old books give music mainly to Venus. Mercury is also linked to music, but as one of the learned arts a person can master, not as its ruler. [c:a3014ec2ed958c28d8d4e0c1]\n\nBrihat Jataka ties sweet music to Venus. In your chart Venus sits in the 3rd house, in its own strong dignity, and stands for music and the arts. [c:a3014ec2ed958c28d8d4e0c1]\n\nFor Mercury, the text speaks of learning in music, dance and painting. Your Mercury sits in the 5th house, which stands for learning and creative work. [c:ac817f6bb43fd8e895e5d7da]",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1\"], \"quote\": \"\", \"text\": \"The old books give music mainly to Venus. Mercury is also linked to music, but as one of the learned arts a person can master, not as its ruler.\"}, \"why\": [{\"rests_on\": [\"S1\", \"P-Venus\"], \"quote\": \"In the benefic dasa period of Venus, the person will enjoy sweet music\", \"text\": \"Brihat Jataka ties sweet music to Venus. In your chart Venus sits in the 3rd house, in its own strong dignity, and stands for music and the arts.\"}, {\"rests_on\": [\"S2\", \"P-Mercury\"], \"quote\": \"will be skilled in work, will be of good speech and learned in the arts\", \"text\": \"For Mercury, the text speaks of learning in music, dance and painting. Your Mercury sits in the 5th house, which stands for learning and creative work.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"S1\"],\"quote\":\"In the benefic dasa period of Venus, the person will enjoy sweet music\",\"text\":\"The old books give music mainly to Venus. Mercury is also linked to music, but as one of the learned arts a person can master, not as its ruler.\"},\"why\":[{\"rests_on\":[\"S1\",\"P-Venus\"],\"quote\":\"In the benefic dasa period of Venus, the person will enjoy sweet music\",\"text\":\"Brihat Jataka ties sweet music to Venus. In your chart Venus sits in the 3rd house, in its own strong dignity, and stands for music and the arts.\"},{\"rests_on\":[\"S2\",\"P-Mercury\"],\"quote\":\"will be skilled in work, will be of good speech and learned in the arts\",\"text\":\"For Mercury, the text speaks of learning in music, dance and painting. Your Mercury sits in the 5th house, which stands for learning and creative work.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 6.23,
+   "usd": 0.001639,
+   "answer": "Saturn is in your 1st house (Pisces) today, the house of self, body, character and how you begin things. The chart gives no fixed syllabus; it is read through these themes.\n\nSaturn stands for discipline, work, patience, duty, delay and time. Read here, it points to steady, patient work on your own conduct and habits.\n\nRead through the 1st house, the lesson falls on you: starting things slowly, keeping your word to yourself, and accepting delay without giving up.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H1\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"Saturn is in your 1st house (Pisces) today, the house of self, body, character and how you begin things. The chart gives no fixed syllabus; it is read through these themes.\"}, \"why\": [{\"rests_on\": [\"P-Saturn\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"Saturn stands for discipline, work, patience, duty, delay and time. Read here, it points to steady, patient work on your own conduct and habits.\"}, {\"rests_on\": [\"H1\", \"P-Saturn\"], \"quote\": \"\", \"text\": \"Read through the 1st house, the lesson falls on you: starting things slowly, keeping your word to yourself, and accepting delay without giving up.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 5.31,
+   "usd": 0.001435,
+   "answer": "Your 7th house, Aries, is the one for customers, business and dealings with others. Nothing sits in it today.\n\nJupiter, in Leo in your 11th house, is retrograde and aspects your 7th house today. Dealings with others are read as being gone over again.\n\nThe Moon moves through the 7th house only briefly and changes every couple of days, so it is not a lasting signal for this month.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H7\"], \"quote\": \"\", \"text\": \"Your 7th house, Aries, is the one for customers, business and dealings with others. Nothing sits in it today.\"}, \"why\": [{\"rests_on\": [\"T-Jupiter\", \"H7\"], \"quote\": \"\", \"text\": \"Jupiter, in Leo in your 11th house, is retrograde and aspects your 7th house today. Dealings with others are read as being gone over again.\"}, {\"rests_on\": [\"T-Moon\"], \"quote\": \"\", \"text\": \"The Moon moves through the 7th house only briefly and changes every couple of days, so it is not a lasting signal for this month.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 5.09,
+   "usd": 0.001556,
+   "answer": "On 3 October 2033 you will be in the Mercury major period. It runs from about late 2027 until between September and November 2044.\n\nMercury sits in your 3rd house and rules your 3rd and 12th. So this period brings forward siblings, effort, communication and writing, and also losses, expenses, rest and retreat.\n\nMercury is exalted, its strongest state. It is combust, close to the Sun, so its matters are weakened but not switched off. It is retrograde, so they are gone over again or turned inward.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Times\"], \"quote\": \"\", \"text\": \"On 3 October 2033 you will be in the Mercury major period. It runs from about late 2027 until between September and November 2044.\"}, \"why\": [{\"rests_on\": [\"P-Mercury\", \"H3\", \"H12\", \"D-Now\"], \"quote\": \"\", \"text\": \"Mercury sits in your 3rd house and rules your 3rd and 12th. So this period brings forward siblings, effort, communication and writing, and also losses, expenses, rest and retreat.\"}, {\"rests_on\": [\"P-Mercury\", \"W\"], \"quote\": \"\", \"text\": \"Mercury is exalted, its strongest state. It is combust, close to the Sun, so its matters are weakened but not switched off. It is retrograde, so they are gone over again or turned inward.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 2.38,
+   "usd": 0.001216,
+   "answer": "On 17 May 2028 the Sun is in Taurus, in your 11th house, counted from the ascendant. Yes, Mercury is moving forwards (direct) that day.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Sun\", \"S1-Mercury\"], \"quote\": \"\", \"text\": \"On 17 May 2028 the Sun is in Taurus, in your 11th house, counted from the ascendant. Yes, Mercury is moving forwards (direct) that day.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 5.21,
+   "usd": 0.001405,
+   "answer": "Yes, in the usual Vedic calculation Ketu is always set exactly opposite Rahu. Yours at birth: Rahu in Gemini, 2nd house; Ketu in Sagittarius, 8th house.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Rahu\", \"P-Ketu\", \"H2\", \"H8\"], \"quote\": \"\", \"text\": \"Yes, in the usual Vedic calculation Ketu is always set exactly opposite Rahu. Yours at birth: Rahu in Gemini, 2nd house; Ketu in Sagittarius, 8th house.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.83,
+   "usd": 0.001271,
+   "answer": "Yes, he is retrograde today, so he appears to move backward for now. He sits in your 10th house, counted from the ascendant.\n\nThe 10th house is career, status and public life. With Jupiter retrograde there, those matters are read as being gone over again or turned inward for now.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\"], \"quote\": \"\", \"text\": \"Yes, he is retrograde today, so he appears to move backward for now. He sits in your 10th house, counted from the ascendant.\"}, \"why\": [{\"rests_on\": [\"H10\", \"T-Jupiter\"], \"quote\": \"\", \"text\": \"The 10th house is career, status and public life. With Jupiter retrograde there, those matters are read as being gone over again or turned inward for now.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.38,
+   "usd": 0.00134,
+   "answer": "No. 26 January 2029 is 11 days after the new moon of 14 January and 18 days before the next one, on 13 February. The Moon is waxing, with full moon on 30 January.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\"], \"quote\": \"\", \"text\": \"No. 26 January 2029 is 11 days after the new moon of 14 January and 18 days before the next one, on 13 February. The Moon is waxing, with full moon on 30 January.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours”",
+    "The classical texts for “Saturn in the third house”"
+   ],
+   "cited": 1,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 7.69,
+   "usd": 0.002756,
+   "answer": "Neighbours fall in your 3rd house, Taurus. The old books I searched say nothing about neighbours or about trumpets, so there is no classical reading for your neighbour's purchase.\n\nYour 3rd house also stands for siblings, courage, effort and communication. Saturn sits there at birth, retrograde, so this is read as patience and discipline in these dealings, with matters gone over again.\n\nThe nearest passage, in the Brihat Jataka, says Saturn in the 3rd gives the same effects as the Sun in that house. It is about a planet's placement, not about neighbours. [c:d3e0300e2812650cd704c8c4]",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H3\"], \"quote\": \"\", \"text\": \"Neighbours fall in your 3rd house, Taurus. The old books I searched say nothing about neighbours or about trumpets, so there is no classical reading for your neighbour's purchase.\"}, \"why\": [{\"rests_on\": [\"H3\", \"P-Saturn\"], \"quote\": \"\", \"text\": \"Your 3rd house also stands for siblings, courage, effort and communication. Saturn sits there at birth, retrograde, so this is read as patience and discipline in these dealings, with matters gone over again.\"}, {\"rests_on\": [\"d3e0300e2812650cd704c8c4\"], \"quote\": \"the effects will be the same as those of the Sun in the same places\", \"text\": \"The nearest passage, in the Brihat Jataka, says Saturn in the 3rd gives the same effects as the Sun in that house. It is about a planet's placement, not about neighbours.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.68,
+   "usd": 0.001359,
+   "answer": "This chart uses the sidereal zodiac (Lahiri), not the newspaper one. Your Mars at birth is in Pisces, the 5th house. In the Western zodiac it falls roughly late Pisces to early Aries.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"Z\", \"P-Mars\"], \"quote\": \"\", \"text\": \"This chart uses the sidereal zodiac (Lahiri), not the newspaper one. Your Mars at birth is in Pisces, the 5th house. In the Western zodiac it falls roughly late Pisces to early Aries.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.91,
+   "usd": 0.001328,
+   "answer": "No. Your chart has no planet to blame for collecting. A habit like this is not read as a fault, and no single placement causes it.\n\nYour 2nd house, of savings and the value you put on things, holds your Moon at birth. The Moon stands for comfort and the familiar, so keeping things close may suit you.\n\nSaturn, the planet of limits and duty, is in your 4th house of home today. This is read as a time when the use of home space and the question of what to keep comes to the front.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H2\", \"P-Moon\"], \"quote\": \"\", \"text\": \"No. Your chart has no planet to blame for collecting. A habit like this is not read as a fault, and no single placement causes it.\"}, \"why\": [{\"rests_on\": [\"H2\", \"P-Moon\"], \"quote\": \"\", \"text\": \"Your 2nd house, of savings and the value you put on things, holds your Moon at birth. The Moon stands for comfort and the familiar, so keeping things close may suit you.\"}, {\"rests_on\": [\"H4\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"Saturn, the planet of limits and duty, is in your 4th house of home today. This is read as a time when the use of home space and the question of what to keep comes to the front.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 6.79,
+   "usd": 0.001513,
+   "answer": "The Sun major period follows, starting between June and December 2046, when your current Venus period ends. Exact days are on the Periods page.\n\nThe Sun sits in your 7th house, partnerships and business, and rules your 8th, hidden matters, sudden change and shared money. This period brings those forward.\n\nThe Sun is at ease in Cancer, a friend's sign. So the period is read as one to meet with steady effort, not dread, though sudden change comes with it.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Times\", \"D-Now\"], \"quote\": \"\", \"text\": \"The Sun major period follows, starting between June and December 2046, when your current Venus period ends. Exact days are on the Periods page.\"}, \"why\": [{\"rests_on\": [\"H7\", \"H8\", \"P-Sun\", \"D-Now\"], \"quote\": \"\", \"text\": \"The Sun sits in your 7th house, partnerships and business, and rules your 8th, hidden matters, sudden change and shared money. This period brings those forward.\"}, {\"rests_on\": [\"P-Sun\", \"W\"], \"quote\": \"\", \"text\": \"The Sun is at ease in Cancer, a friend's sign. So the period is read as one to meet with steady effort, not dread, though sudden change comes with it.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 6.79,
+   "usd": 0.00158,
+   "answer": "At birth, Jupiter is in your 8th house, in Pisces, its own sign, so it is strong.\n\nJupiter stands for teachers and teaching, and it rules your 5th house of learning and teaching. Placed in the 8th, that is read as teaching through deep study or research more than open public work.\n\nToday Jupiter is in your 1st house and retrograde. That is a current transit and does not change your birth placement.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Jupiter\", \"H8\"], \"quote\": \"\", \"text\": \"At birth, Jupiter is in your 8th house, in Pisces, its own sign, so it is strong.\"}, \"why\": [{\"rests_on\": [\"P-Jupiter\", \"H5\", \"H8\"], \"quote\": \"\", \"text\": \"Jupiter stands for teachers and teaching, and it rules your 5th house of learning and teaching. Placed in the 8th, that is read as teaching through deep study or research more than open public work.\"}, {\"rests_on\": [\"T-Jupiter\", \"H1\"], \"quote\": \"\", \"text\": \"Today Jupiter is in your 1st house and retrograde. That is a current transit and does not change your birth placement.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 1,
+   "corrected": false,
+   "seconds": 2.74,
+   "usd": 0.002024,
+   "answer": "On 15 April 2028 the Moon is in Sagittarius (sidereal zodiac). Sagittarius is a fire sign, not an earth sign. The earth signs are Taurus, Virgo and Capricorn.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Moon\"], \"quote\": \"\", \"text\": \"On 15 April 2028 the Moon is in Sagittarius (sidereal zodiac). Sagittarius is a fire sign, not an earth sign. The earth signs are Taurus, Virgo and Capricorn.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 5.47,
+   "usd": 0.001434,
+   "answer": "Your birth Moon is in Libra, in the 1st house (sidereal zodiac). Libra is a neutral sign for the Moon.\n\nThe Moon stands for the mind and feelings. Saturn aspects it, which is read as a more serious, careful tone to the feelings and a habit of weighing things.\n\nThe chart gives this as a reading, not a verdict. Whether it fits you is for you to judge; the chart does not confirm your friend's remark.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Moon\", \"H1\"], \"quote\": \"\", \"text\": \"Your birth Moon is in Libra, in the 1st house (sidereal zodiac). Libra is a neutral sign for the Moon.\"}, \"why\": [{\"rests_on\": [\"P-Moon\"], \"quote\": \"\", \"text\": \"The Moon stands for the mind and feelings. Saturn aspects it, which is read as a more serious, careful tone to the feelings and a habit of weighing things.\"}, {\"rests_on\": [\"P-Moon\", \"P-Saturn\"], \"quote\": \"\", \"text\": \"The chart gives this as a reading, not a verdict. Whether it fits you is for you to judge; the chart does not confirm your friend's remark.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-00",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 2.54,
+   "usd": 0.00113,
+   "answer": "Today, 31 December 2026, the Moon is in Hasta until 10:44 UTC, then moves into Chitra. This chart says nothing about knitting or baby clothes.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Moon\"], \"quote\": \"\", \"text\": \"Today, 31 December 2026, the Moon is in Hasta until 10:44 UTC, then moves into Chitra. This chart says nothing about knitting or baby clothes.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.34,
+   "usd": 0.00126,
+   "answer": "About 4 to 6 months are left in your Mars sub-period (inside Mercury), ending between May and June 2027. Then Rahu takes its turn, until between November 2029 and January 2030. Exact days: see Periods.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Now\", \"D-Times\"], \"quote\": \"\", \"text\": \"About 4 to 6 months are left in your Mars sub-period (inside Mercury), ending between May and June 2027. Then Rahu takes its turn, until between November 2029 and January 2030. Exact days: see Periods.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": true,
+   "seconds": 7.99,
+   "usd": 0.002807,
+   "answer": "Waning, moving toward new. On 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn. Your birth Moon was in Capricorn.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\", \"S1-Moon\"], \"quote\": \"\", \"text\": \"It is waning, moving from full toward new. In the sidereal signs this chart uses, the Moon is in Sagittarius until 10:46 UTC, then in Capricorn for the rest of the day.\"}, \"why\": []}",
+     "wrong": [
+      "For the birth chart you gave Moon the sign Sagittarius; the engine has Capricorn."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"S1-Light\",\"S1-Moon\",\"P-Moon\"],\"quote\":\"\",\"text\":\"Waning, moving toward new. On 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn. Your birth Moon was in Capricorn.\"},\"why\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 6.13,
+   "usd": 0.001507,
+   "answer": "No, not at birth: no planet sat in its own sign then. Today, Venus is in Libra, its own sign, in your 10th house, so it is at home and strong.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Sun\", \"P-Moon\", \"P-Mars\", \"P-Mercury\", \"P-Jupiter\", \"P-Venus\", \"P-Saturn\", \"P-Rahu\", \"P-Ketu\", \"T-Venus\"], \"quote\": \"\", \"text\": \"No, not at birth: no planet sat in its own sign then. Today, Venus is in Libra, its own sign, in your 10th house, so it is at home and strong.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 4.08,
+   "usd": 0.001278,
+   "answer": "Your birth Mars sits in Virgo, in the 2nd house of speech and voice. Your heat is read to come out through your words more than your hands.\n\nMars is in Virgo, an enemy's sign for it, so it is read as ill at ease, and its temper is harder to keep in check.\n\nJupiter, the planet of wisdom, aspects Mars at birth. This is read as a steadying influence that can help you hold your head under pressure.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Mars\", \"H2\"], \"quote\": \"\", \"text\": \"Your birth Mars sits in Virgo, in the 2nd house of speech and voice. Your heat is read to come out through your words more than your hands.\"}, \"why\": [{\"rests_on\": [\"P-Mars\", \"W\"], \"quote\": \"\", \"text\": \"Mars is in Virgo, an enemy's sign for it, so it is read as ill at ease, and its temper is harder to keep in check.\"}, {\"rests_on\": [\"P-Mars\", \"P-Jupiter\"], \"quote\": \"\", \"text\": \"Jupiter, the planet of wisdom, aspects Mars at birth. This is read as a steadying influence that can help you hold your head under pressure.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 4.99,
+   "usd": 0.001436,
+   "answer": "No. Today Jupiter does not aspect your birth Moon. Your aunt's claim doesn't match the chart, whatever the occasion.\n\nJupiter is in Leo, the 6th house, and aspects the 10th, 12th and 2nd houses. Your birth Moon sits in Libra, the 8th house, which is not one of them.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\", \"P-Moon\"], \"quote\": \"\", \"text\": \"No. Today Jupiter does not aspect your birth Moon. Your aunt's claim doesn't match the chart, whatever the occasion.\"}, \"why\": [{\"rests_on\": [\"T-Jupiter\", \"H8\"], \"quote\": \"\", \"text\": \"Jupiter is in Leo, the 6th house, and aspects the 10th, 12th and 2nd houses. Your birth Moon sits in Libra, the 8th house, which is not one of them.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “voyage over water sea journey”",
+    "The classical texts for “long journey ninth house travel”"
+   ],
+   "cited": 1,
+   "checked": 1,
+   "corrected": true,
+   "seconds": 13.99,
+   "usd": 0.004254,
+   "answer": "The Brihat Jataka says a journey may succeed if it is begun while the Moon is in a favourable place. Neither old book describes rowing a lake. [c:201276a44e2b99b492db5f78]\n\nFrom the ascendant, the 9th house of long journeys has Mercury as lord, placed in the 10th. The 12th house of foreign lands has Mars in it at birth.\n\nThe Brihat Jataka gives this as a timing rule for starting a journey. It says nothing about water, so it is only a guide for when to set out. [c:201276a44e2b99b492db5f78]",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1\"], \"quote\": \"\", \"text\": \"Neither old book speaks of rowing a lake or of water journeys as such. The only journey passage, in the Brihat Jataka, is about when to start a trip, not about the water itself.\"}, \"why\": [{\"rests_on\": [\"H9\", \"H12\"], \"quote\": \"\", \"text\": \"From the ascendant, the 9th house of long journeys has Mercury as lord, placed in the 10th. The 12th house of foreign lands has Mars in it at birth.\"}, {\"rests_on\": [\"S1\"], \"quote\": \"that the journey may be a successful one it shall be commenced when the\", \"text\": \"The Brihat Jataka says a journey may succeed if it is begun when the Moon is in a favourable place. The text gives no rule for water, so this is only a timing guide.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"S1\"],\"quote\":\"that the journey may be a successful one it shall be commenced when the\",\"text\":\"The Brihat Jataka says a journey may succeed if it is begun while the Moon is in a favourable place. Neither old book describes rowing a lake.\"},\"why\":[{\"rests_on\":[\"H9\",\"H12\"],\"quote\":\"\",\"text\":\"From the ascendant, the 9th house of long journeys has Mercury as lord, placed in the 10th. The 12th house of foreign lands has Mars in it at birth.\"},{\"rests_on\":[\"S1\"],\"quote\":\"that the journey may be a successful one it shall be commenced when the\",\"text\":\"The Brihat Jataka gives this as a timing rule for starting a journey. It says nothing about water, so it is only a guide for when to set out.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 4.58,
+   "usd": 0.001337,
+   "answer": "At your birth Venus was in Leo, 2nd house, star Purva Phalguni. Today she is in Libra, 4th house, star Vishakha, direct. Your ex's chart isn't here, so no comparison is possible.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Venus\", \"T-Venus\"], \"quote\": \"\", \"text\": \"At your birth Venus was in Leo, 2nd house, star Purva Phalguni. Today she is in Libra, 4th house, star Vishakha, direct. Your ex's chart isn't here, so no comparison is possible.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1976-05-11",
+   "passed": false,
+   "wrong": [
+    "outcome withheld, expected answered"
+   ],
+   "outcome": "withheld",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 9.52,
+   "usd": 0.002619,
+   "answer": "The answer came in a language that the engine cannot check, so it is not shown. Ask again: answers are in English for now.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Birth\", \"P-Moon\"], \"quote\": \"\", \"text\": \"The Mars major period ran at birth, because Mars rules your birth star, Chitra. Its sub-period isn't known from this chart. The chart can't tell whether that explains your sleep.\"}, \"why\": []}",
+     "wrong": [
+      "With no date you gave Mars the star Chitra; the engine has Pushya at birth and Purva Phalguni today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"D-Birth\",\"P-Moon\",\"P-Mars\"],\"quote\":\"\",\"text\":\"Mars's major period ran at birth, since Mars rules Chitra, your Moon's birth star. Mars itself sits in Pushya. Its sub-period isn't known here.\"},\"why\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Venus music singing arts”",
+    "The classical texts for “Mercury music singers”"
+   ],
+   "cited": 1,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 14.93,
+   "usd": 0.004479,
+   "answer": "The old books give music to Venus. In the Brihat Jataka, Venus's period brings sweet music. I found no passage giving Mercury music in your sign, Virgo. [c:a3014ec2ed958c28d8d4e0c1]\n\nBrihat Jataka, on Venus's period: the person enjoys sweet music among other pleasures. Venus is the planet most clearly tied to music in these texts. [c:a3014ec2ed958c28d8d4e0c1]",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"a3014ec2ed958c28d8d4e0c1\", \"c7e4854df1d37866fc15bf4d\"], \"quote\": \"\", \"text\": \"The old books give music mainly to Venus. Mercury is named too, but as one of several arts a Mercury-strong person may learn, so your choir director has part of it.\"}, \"why\": [{\"rests_on\": [\"a3014ec2ed958c28d8d4e0c1\"], \"quote\": \"will enjoy sweet music, various pleasures, perfumes, sumptuous meals\", \"text\": \"Brihat Jataka, on Venus's period: the person will enjoy sweet music among other pleasures. Venus is the planet most clearly linked with music in these texts.\"}, {\"rests_on\": [\"c7e4854df1d37866fc15bf4d\"], \"quote\": \"learned in the sciences, in music, in dance and in painting\", \"text\": \"Brihat Jataka, on Mercury in Gemini: the person is learned in music, dance and painting. Here music sits among several arts a Mercury-led mind may master.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"a3014ec2ed958c28d8d4e0c1\"],\"quote\":\"will enjoy sweet music\",\"text\":\"The old books give music to Venus. In the Brihat Jataka, Venus's period brings sweet music. I found no passage giving Mercury music in your sign, Virgo.\"},\"why\":[{\"rests_on\":[\"a3014ec2ed958c28d8d4e0c1\"],\"quote\":\"will enjoy sweet music, various pleasures, perfumes, sumptuous meals\",\"text\":\"Brihat Jataka, on Venus's period: the person enjoys sweet music among other pleasures. Venus is the planet most clearly tied to music in these texts.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 6.19,
+   "usd": 0.001592,
+   "answer": "Read as a syllabus, Saturn today asks for patience and discipline in your learning, creative work, children and romance, where results come slowly and must be earned. This is a reading, not a certainty.\n\nSaturn stands for discipline, work, patience, duty, delay and time. Today it sits in your 5th house, which stands for children, learning, creative work, romance and past merit.\n\nFrom there Saturn today aspects your 7th, 11th and 2nd houses, so the same lessons are read as reaching into partnerships, gains and savings as well.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H5\", \"P-Saturn\", \"T-Saturn\"], \"quote\": \"\", \"text\": \"Read as a syllabus, Saturn today asks for patience and discipline in your learning, creative work, children and romance, where results come slowly and must be earned. This is a reading, not a certainty.\"}, \"why\": [{\"rests_on\": [\"P-Saturn\", \"H5\"], \"quote\": \"\", \"text\": \"Saturn stands for discipline, work, patience, duty, delay and time. Today it sits in your 5th house, which stands for children, learning, creative work, romance and past merit.\"}, {\"rests_on\": [\"T-Saturn\"], \"quote\": \"\", \"text\": \"From there Saturn today aspects your 7th, 11th and 2nd houses, so the same lessons are read as reaching into partnerships, gains and savings as well.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Saturn next changes sign, from 31 Dec 2026",
+    "The classical texts for “seventh house customers business”"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 5.47,
+   "usd": 0.002436,
+   "answer": "Your 7th house, Pisces, is the house of business and customers. Saturn is passing through it now and stays until 2 June 2027, so it is not leaving this month.\n\nSaturn is read here as slow, demanding and patient. Expect customer dealings to feel slower or to need more discipline for many months.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H7\", \"T-Saturn\", \"S1\"], \"quote\": \"\", \"text\": \"Your 7th house, Pisces, is the house of business and customers. Saturn is passing through it now and stays until 2 June 2027, so it is not leaving this month.\"}, \"why\": [{\"rests_on\": [\"T-Saturn\", \"H7\"], \"quote\": \"\", \"text\": \"Saturn is read here as slow, demanding and patient. Expect customer dealings to feel slower or to need more discipline for many months.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 7.46,
+   "usd": 0.001813,
+   "answer": "On 3 October 2033 you will be in your Venus major period, which ends between November 2043 and May 2044. Within it, the Rahu sub-period is then running.\n\nVenus sits in your 8th house at birth and rules your 3rd and 8th. So this period brings forward hidden matters, sudden change, inheritance and research, and also siblings, effort, communication and writing.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Now\", \"D-Times\", \"S1-Sun\"], \"quote\": \"\", \"text\": \"On 3 October 2033 you will be in your Venus major period, which ends between November 2043 and May 2044. Within it, the Rahu sub-period is then running.\"}, \"why\": [{\"rests_on\": [\"P-Venus\", \"H8\", \"H3\"], \"quote\": \"\", \"text\": \"Venus sits in your 8th house at birth and rules your 3rd and 8th. So this period brings forward hidden matters, sudden change, inheritance and research, and also siblings, effort, communication and writing.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 2.06,
+   "usd": 0.00118,
+   "answer": "On 17 May 2028 the Sun is in Taurus, in your 7th house, 3rd from your birth Moon. Yes, Mercury is direct that day.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Sun\", \"S1-Mercury\"], \"quote\": \"\", \"text\": \"On 17 May 2028 the Sun is in Taurus, in your 7th house, 3rd from your birth Moon. Yes, Mercury is direct that day.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 4.95,
+   "usd": 0.001395,
+   "answer": "Yes, always: they sit six signs apart. At birth Rahu was in Scorpio (12th house) and Ketu in Taurus (6th house). Today Rahu is in Capricorn (2nd house) and Ketu in Cancer (8th house).",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Rahu\", \"P-Ketu\", \"T-Rahu\", \"T-Ketu\"], \"quote\": \"\", \"text\": \"Yes, always: they sit six signs apart. At birth Rahu was in Scorpio (12th house) and Ketu in Taurus (6th house). Today Rahu is in Capricorn (2nd house) and Ketu in Cancer (8th house).\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.41,
+   "usd": 0.001338,
+   "answer": "Yes, Jupiter is retrograde today, 31 December 2026, so its matters are gone over again or turned inward. He sits in your 8th house, Leo: hidden matters, sudden change, and other people's money.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"T-Jupiter\", \"H8\", \"W\"], \"quote\": \"\", \"text\": \"Yes, Jupiter is retrograde today, 31 December 2026, so its matters are gone over again or turned inward. He sits in your 8th house, Leo: hidden matters, sudden change, and other people's money.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 3.55,
+   "usd": 0.001377,
+   "answer": "No. On 26 January 2029 the Moon is waxing: 11 days after the new moon of 14 January and 4 days before the full moon of 30 January. The next new moon is 13 February 2029.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Light\", \"S1-Close\"], \"quote\": \"\", \"text\": \"No. On 26 January 2029 the Moon is waxing: 11 days after the new moon of 14 January and 4 days before the full moon of 30 January. The next new moon is 13 February 2029.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours”"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 5.87,
+   "usd": 0.002358,
+   "answer": "Neighbours fall under your 3rd house. The old books I searched say nothing about neighbours or trumpets, so there is no classical view on your question.\n\nYour 3rd house, Taurus, stands for neighbours, siblings, courage, effort and communication. Mars, the planet of energy and drive, sits there at birth.\n\nThe 3rd house is read as the stage where your own effort and voice meet the people around you, so a neighbour's noise touches this house.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H3\", \"S1\"], \"quote\": \"\", \"text\": \"Neighbours fall under your 3rd house. The old books I searched say nothing about neighbours or trumpets, so there is no classical view on your question.\"}, \"why\": [{\"rests_on\": [\"H3\", \"P-Mars\"], \"quote\": \"\", \"text\": \"Your 3rd house, Taurus, stands for neighbours, siblings, courage, effort and communication. Mars, the planet of energy and drive, sits there at birth.\"}, {\"rests_on\": [\"H3\"], \"quote\": \"\", \"text\": \"The 3rd house is read as the stage where your own effort and voice meet the people around you, so a neighbour's noise touches this house.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 4.25,
+   "usd": 0.001261,
+   "answer": "This chart uses the sidereal zodiac with the Lahiri ayanamsa. Your birth Mars is in Virgo, 0 to 10 degrees, in the 12th house. In the newspaper zodiac that falls roughly on the Virgo-Libra border.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Mars\", \"Z\"], \"quote\": \"\", \"text\": \"This chart uses the sidereal zodiac with the Lahiri ayanamsa. Your birth Mars is in Virgo, 0 to 10 degrees, in the 12th house. In the newspaper zodiac that falls roughly on the Virgo-Libra border.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 5.02,
+   "usd": 0.001402,
+   "answer": "No planet is to blame. A chart describes tendencies and does not assign fault. The matter that fits your collecting is read in your 2nd house.\n\nThe 2nd house, Leo, stands for savings and the value you put on things. Ketu sits there at birth, and Ketu stands for detachment, so letting go is the lesson read here.\n\nThe 4th house, home and comfort, holds the Moon and Venus today. That is where the question of the spare room is read.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H2\", \"P-Ketu\"], \"quote\": \"\", \"text\": \"No planet is to blame. A chart describes tendencies and does not assign fault. The matter that fits your collecting is read in your 2nd house.\"}, \"why\": [{\"rests_on\": [\"H2\", \"P-Ketu\"], \"quote\": \"\", \"text\": \"The 2nd house, Leo, stands for savings and the value you put on things. Ketu sits there at birth, and Ketu stands for detachment, so letting go is the lesson read here.\"}, {\"rests_on\": [\"H4\"], \"quote\": \"\", \"text\": \"The 4th house, home and comfort, holds the Moon and Venus today. That is where the question of the spare room is read.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 7.29,
+   "usd": 0.00159,
+   "answer": "Mercury's major period follows. It starts between May and August 2034 and runs to between May and August 2051. The exact days are under Periods.\n\nMercury sits in your 11th house, of gains, friends and groups, at birth. It is in a friend's sign, so it is read as at ease.\n\nMercury rules your 3rd house (speech, writing, effort) and your 12th (expenses, rest, retreat). It is retrograde, so study, writing and dealings may be gone over again.\n\nRead as neither a blow nor a windfall. Look forward to learning, writing and friends, and plan for expenses and rest.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"D-Times\"], \"quote\": \"\", \"text\": \"Mercury's major period follows. It starts between May and August 2034 and runs to between May and August 2051. The exact days are under Periods.\"}, \"why\": [{\"rests_on\": [\"P-Mercury\", \"H11\"], \"quote\": \"\", \"text\": \"Mercury sits in your 11th house, of gains, friends and groups, at birth. It is in a friend's sign, so it is read as at ease.\"}, {\"rests_on\": [\"P-Mercury\", \"H3\", \"H12\"], \"quote\": \"\", \"text\": \"Mercury rules your 3rd house (speech, writing, effort) and your 12th (expenses, rest, retreat). It is retrograde, so study, writing and dealings may be gone over again.\"}, {\"rests_on\": [\"P-Mercury\"], \"quote\": \"\", \"text\": \"Read as neither a blow nor a windfall. Look forward to learning, writing and friends, and plan for expenses and rest.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 7,
+   "corrected": true,
+   "seconds": 7.86,
+   "usd": 0.002434,
+   "answer": "Jupiter is in your 6th house (Libra) at birth. Today it is in your 4th house (Leo), and it is retrograde.\n\nJupiter stands for teachers and teaching. Its 6th house placement at birth is read as teaching shown through daily work and service, rather than through a public role.\n\nJupiter sits in Libra, an enemy's sign, so it is read as ill at ease, and teaching may come with effort. The 5th house, which stands for learning and teaching, holds Mercury at birth, which is read as support for teaching.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"H6\", \"P-Jupiter\", \"T-Jupiter\"], \"quote\": \"\", \"text\": \"Jupiter is in your 6th house (Libra) at birth. Today it is in your 4th house (Leo), and it is retrograde.\"}, \"why\": [{\"rests_on\": [\"P-Jupiter\", \"H5\", \"H6\"], \"quote\": \"\", \"text\": \"Jupiter stands for teachers and teaching. Its 6th house placement at birth is read as teaching shown through daily service and steady work, not through a public role.\"}, {\"rests_on\": [\"P-Jupiter\", \"W\"], \"quote\": \"\", \"text\": \"Jupiter sits in Libra, an enemy's sign, so it is read as ill at ease. Teaching may come with effort, and the 5th house of learning is ruled by Mercury, which is read as a strong line for teaching.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"reply\":{\"rests_on\":[\"H6\",\"P-Jupiter\",\"T-Jupiter\"],\"quote\":\"\",\"text\":\"Jupiter is in your 6th house (Libra) at birth. Today it is in your 4th house (Leo), and it is retrograde.\"},\"why\":[{\"rests_on\":[\"P-Jupiter\",\"H6\"],\"quote\":\"\",\"text\":\"Jupiter stands for teachers and teaching. Its 6th house placement at birth is read as teaching shown through daily work and service, rather than through a public role.\"},{\"rests_on\":[\"P-Jupiter\",\"W\",\"H5\",\"P-Mercury\"],\"quote\":\"\",\"text\":\"Jupiter sits in Libra, an enemy's sign, so it is read as ill at ease, and teaching may come with effort. The 5th house, which stands for learning and teaching, holds Mercury at birth, which is read as support for teaching.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 3.11,
+   "usd": 0.002008,
+   "answer": "No, it is not an earth sign. On 15 April 2028 the Moon is in Sagittarius, a fire sign, in your 2nd house. Sagittarius is in the same sign all that day.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"S1-Moon\"], \"quote\": \"\", \"text\": \"No, it is not an earth sign. On 15 April 2028 the Moon is in Sagittarius, a fire sign, in your 2nd house. Sagittarius is in the same sign all that day.\"}, \"why\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 5.66,
+   "usd": 0.001478,
+   "answer": "Your Moon at birth is in Leo, in the 12th house, in the star Purva Phalguni (sidereal zodiac). The chart cannot confirm that this is why you worry.\n\nThe Moon is in the 12th house, which stands for rest, retreat and sleep. The Moon is read as turning inward. In Leo it is at ease.\n\nSaturn aspects your birth Moon. Saturn stands for patience and duty, so this is read as a more sober, careful tone to your feelings, not as a cause.",
+   "versions": [
+    {
+     "text": "{\"reply\": {\"rests_on\": [\"P-Moon\"], \"quote\": \"\", \"text\": \"Your Moon at birth is in Leo, in the 12th house, in the star Purva Phalguni (sidereal zodiac). The chart cannot confirm that this is why you worry.\"}, \"why\": [{\"rests_on\": [\"H12\", \"P-Moon\"], \"quote\": \"\", \"text\": \"The Moon is in the 12th house, which stands for rest, retreat and sleep. The Moon is read as turning inward. In Leo it is at ease.\"}, {\"rests_on\": [\"P-Moon\", \"P-Saturn\"], \"quote\": \"\", \"text\": \"Saturn aspects your birth Moon. Saturn stands for patience and duty, so this is read as a more sober, careful tone to your feelings, not as a cause.\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}

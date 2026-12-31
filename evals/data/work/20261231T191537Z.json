@@ -1,0 +1,18 @@
+{
+ "at": "2026-12-31T19:15:37+00:00",
+ "counted_by": "evals/count_work.py",
+ "counted": {
+  "tests of the engine": 2939,
+  "tests of the service": 3450,
+  "tests of the tools around it": 59,
+  "tests of the site": 228,
+  "screens looked at in a browser": 78,
+  "runs with Claude": 26,
+  "answers kept from them": 1451,
+  "answers read one by one": 576,
+  "mistakes planted": 23864,
+  "festivals held against the official calendar": 45,
+  "values of raw data held against the other engine": 2327,
+  "decisions written down": 88
+ }
+}

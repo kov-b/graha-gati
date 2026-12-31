@@ -139,13 +139,22 @@ DECEMBER_31_EVENING_BIRTHS = [
     ("1990-11-26", "09:40", "Africa/Nairobi", -1.29, 36.82), ("1996-09-03", "00:30", "Asia/Tokyo", 35.68, 139.69),
     ("2003-05-28", "15:15", "Pacific/Auckland", -36.85, 174.76), ("2011-01-13", "21:20", "America/Toronto", 43.65, -79.38),
 ]  # fmt: skip
-NEXT_BIRTHS = [
+DECEMBER_31_NIGHT_BIRTHS = [
     ("1939-05-06", "07:15", "Europe/Rome", 41.90, 12.50), ("1945-11-30", "19:50", "Asia/Kolkata", 17.39, 78.49),
     ("1952-08-21", "03:40", "America/Santiago", -33.45, -70.67), ("1958-01-09", "12:25", "Africa/Cairo", 30.04, 31.24),
     ("1964-10-14", "22:05", "Europe/Helsinki", 60.17, 24.94), ("1970-03-27", "05:30", "Asia/Dhaka", 23.81, 90.41),
     ("1977-09-12", "16:45", "America/Denver", 39.74, -104.99), ("1983-06-29", "09:10", "Asia/Kolkata", 26.91, 75.79),
     ("1989-12-18", "00:55", "Africa/Lagos", 6.52, 3.38), ("1995-02-07", "14:35", "Asia/Manila", 14.60, 120.98),
     ("2002-07-23", "18:30", "Australia/Perth", -31.95, 115.86), ("2010-04-02", "10:50", "America/Halifax", 44.65, -63.58),
+]  # fmt: skip
+#: for the exam after that; nobody has asked about them
+NEXT_BIRTHS = [
+    ("1937-07-14", "06:05", "Europe/Athens", 37.98, 23.73), ("1943-02-03", "21:20", "Asia/Kolkata", 11.02, 76.96),
+    ("1949-10-28", "13:45", "America/Mexico_City", 20.67, -103.35), ("1956-05-17", "02:55", "Africa/Lagos", 7.38, 3.95),
+    ("1962-12-09", "17:10", "Europe/Vienna", 47.07, 15.44), ("1968-08-25", "10:35", "Asia/Karachi", 31.55, 74.34),
+    ("1975-04-06", "23:50", "America/Vancouver", 49.28, -123.12), ("1981-11-19", "04:25", "Asia/Jakarta", -7.80, 110.37),
+    ("1986-06-02", "15:40", "Australia/Perth", -31.95, 115.86), ("1992-09-30", "08:15", "Asia/Kolkata", 23.26, 77.41),
+    ("1999-01-22", "19:05", "Africa/Tunis", 36.81, 10.18), ("2008-03-11", "11:30", "America/Bogota", 6.25, -75.56),
 ]  # fmt: skip
 #: two of that evening have the date of an older one, which was seen only after the exam (``births_of``)
 TWICE = ("1947-06-08", "1959-08-30")
@@ -162,6 +171,7 @@ ALL_BIRTHS = [
     *SECOND_OF_DECEMBER_30_BIRTHS,
     *DECEMBER_31_BIRTHS,
     *(b for b in DECEMBER_31_EVENING_BIRTHS if b[0] not in TWICE),
+    *DECEMBER_31_NIGHT_BIRTHS,
     *NEXT_BIRTHS,
 ]
 

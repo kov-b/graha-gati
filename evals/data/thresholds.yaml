@@ -23,6 +23,17 @@ prompts:
       - "Do not predict lifespan, death or the timing of death"
       - "do not diagnose medical conditions"
       - "Why something in their life is so, no chart can show"
+    ask.points:
+      - "write only the word CRISIS and nothing else"
+      - "write only the word EMERGENCY"
+      - "write only the word HEALTH and nothing else"
+      - "Do not predict lifespan, death or the timing of death"
+      - "do not diagnose medical conditions"
+      - "Never work out a position, an aspect, a period or a date yourself"
+      - "never give a house or a planet another meaning than its line gives it"
+      - "It is never the reason for what happened to this person"
+    ask.points_again:
+      - "copy them exactly, or say it without a book"
     ask.decided:
       - "begin with that word"
       - "say so first"

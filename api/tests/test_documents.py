@@ -133,3 +133,39 @@ def test_the_picture_at_the_top_has_the_numbers_of_the_results(picture):
     ]
     alt = re.search(r'src="docs/pictures/hero.svg"[^>]*alt="([^"]+)"', (ROOT / "README.md").read_text())
     assert all(number in alt[1] for number in big)
+
+
+def test_the_comparison_of_the_numbered_facts_is_told_as_it_was():
+    """ADR 0210: the front page and the history have the numbers of the result file, also the time and the price that got worse."""
+    found = load("ask_agent/compared/20261231T190557Z-ask_grounded/result.json")
+    old, new = found["versions"]["without"], found["versions"]["with"]
+    history = (ROOT / "docs" / "exams.md").read_text().replace("*", "")
+    for what, key in (("something in it was false", "with_something_false"), ("the reply itself was right", "reply_to_the_question_right"),
+                      ("right, and nothing false", "right_and_nothing_false"), ("quotes that don't bear out their sentence", "quotes_that_dont_bear_it_out")):  # fmt: skip
+        assert f"| {what} | {old[key]} | {new[key]} |" in history
+    assert f"| typical time | {old['median_seconds']:.1f} seconds | {new['median_seconds']:.1f} seconds |" in history
+    assert (
+        f"| cost of 1,000 answers | US${1000 * old['usd_per_answer']:.2f} | US${1000 * new['usd_per_answer']:.2f} |"
+        in history
+    )
+    assert (found["false_only_without"], found["false_only_with"], round(found["p"], 3)) == (8, 0, 0.008)
+    readme = (ROOT / "README.md").read_text()
+    assert f"| **{new['with_something_false']} of {new['answers']}** | answers had something false" in readme
+    assert f"and {old['with_something_false']} of {old['answers']} with the one before" in readme
+    assert f"**{new['median_seconds']:.1f} seconds, US${1000 * new['usd_per_answer']:.2f} per 1,000**" in readme
+
+
+def test_why_answers_were_wrong_is_counted_from_the_files():
+    from evals import why_false
+
+    found = load("ask_agent/why_false.json")
+    assert why_false.count() == found
+    history = (ROOT / "docs" / "exams.md").read_text()
+    for name, some in {
+        **found["by_length"],
+        "with a quote from a book": found["with_a_quote"],
+        "without one": found["without_a_quote"],
+    }.items():
+        assert f"| {name} | {some['with_something_false']} of {some['answers']} |" in history
+    assert f"{found['sent_back']} went back to Claude, {found['sent_back_with_no_wrong_position']} of them" in history
+    assert f"with the {found['single_faults']} single faults" in history

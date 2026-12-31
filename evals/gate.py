@@ -65,7 +65,7 @@ def test_chart() -> Any:
 
 
 def prompt_texts() -> dict[str, str]:
-    from astroforge_api.ai import ask_tools, care, claims, health, policy, premise, public, rules, year
+    from astroforge_api.ai import ask_tools, care, claims, grounded, health, policy, premise, public, rules, sheet, year
 
     return {
         "ask.rules": rules.rules_for("Lahiri"),
@@ -88,6 +88,18 @@ def prompt_texts() -> dict[str, str]:
         "ask.english": public.ENGLISH,
         "ask.without": policy.SAY_IT_WITHOUT,
         "ask.correction": public.correction([claims.Wrong("Saturn", "house", "10th", "9th", "1 March 2028")]),
+        # an answer in points (ADR 0210)
+        "ask.points": grounded.rules_for("Lahiri"),
+        "ask.points_again": "\n".join(
+            (
+                grounded.to_put_right(()),
+                grounded.NOT_QUOTED,
+                grounded.QUOTES_NOTHING,
+                grounded.TO_US,
+                public.ENGLISH_FORM,
+            )
+        ),
+        "ask.meanings": "\n".join((sheet.STATES, *sheet.HOUSES, *sheet.PLANETS.values())),
         "year.rules": year.rules("Lahiri"),
         "year.writer": year.WRITER,
     }
