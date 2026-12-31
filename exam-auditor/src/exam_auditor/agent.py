@@ -72,9 +72,10 @@ def specs(desk: Desk) -> list[dict[str, Any]]:
             for name, (form, _) in desk.tools.items()]  # fmt: skip
 
 
-def audit(client: Any, model: str, prices: Prices, desk: Desk, max_rounds: int = 24, max_usd: float = 0.50, max_tokens: int = 4000,
+def audit(client: Any, model: str, prices: Prices, desk: Desk, max_rounds: int = 24, max_usd: float = 0.50, max_tokens: int = 12_000,
           settings: dict[str, Any] | None = None) -> Audit:  # fmt: skip
-    """``client`` is an ``anthropic.Anthropic()``, or whatever stands in for it in a test."""
+    """``max_tokens`` has to hold Claude's thinking as well: with 4,000 half of twelve audits were cut off (benchmark/README.md, 31 December).
+    ``client`` is an ``anthropic.Anthropic()``, or whatever stands in for it in a test."""
     messages: list[dict[str, Any]] = [{"role": "user", "content": desk.beginning()}]
     request = {"model": model, "max_tokens": max_tokens, "tools": specs(desk), "cache_control": {"type": "ephemeral"},
                "system": RULES, **(settings or {})}  # fmt: skip

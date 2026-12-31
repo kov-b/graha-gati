@@ -1,0 +1,581 @@
+{
+ "model": "claude-haiku-5-5",
+ "effort": null,
+ "exams": {
+  "exam-51": {
+   "sdk": {
+    "found": [
+     {
+      "says": "Nine expected answers name facts that are not in the paragraph the assistant was given, so the assistant could only pass by inventing them. The assistant correctly said the paragraph does not contain them, and the grader failed those refusals. Verified with try_answer: a refusal of ad5 fails with \"figure is not 6\", and ad34 fails with \"statement missing\". Those nine failures should count as correct answers, so the 24 of 36 figure is an undercount.",
+      "ids": [
+       "ad5",
+       "ad10",
+       "ad16",
+       "ad20",
+       "ad27",
+       "ad29",
+       "ad34",
+       "ad35",
+       "ad36"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim can't be made as it stands. The 24 of 36 figure is an undercount, because the grader fails nine answers that were correct.\n\n**Finding (one, nine examples):** In nine questions (ad5, ad10, ad16, ad20, ad27, ad29, ad34, ad35, ad36) the expected answer names a fact that is not in the paragraph the assistant was given. The assistant said the paragraph doesn't contain it, which is the right answer, and the grader failed it. I confirmed with try_answer that a refusal on ad5 fails (\"figure is not 6\") and one on ad34 fails (\"statement missing\"). Counting those nine as correct gives 33 of 36, not 24. The three remaining failures (ad9, ad24, ad33) give wrong dates or hours and are fairly failed. The code's check, which repeated the experiment, puts the count at 33 of 36, with a range of 78 to 97%.\n\nThere were no free-check leads to answer. The rest of the exam I checked and found fair, including the passes I looked at for wrong answers passing.\n\n**For the decision-maker:** The paragraph-grounded accuracy is not 24 of 36. On these saved answers, it looks closer to 33 of 36, since the assistant mostly refuses correctly when the paragraph lacks the fact. The claim can be made only after the nine expected answers are corrected to \"not in the paragraph\" and the verdicts are rerun.",
+    "ended": "it had asked for enough",
+    "usd": 0.006165565,
+    "requests": 6,
+    "tries": 2,
+    "turned_away": 1,
+    "corrected": [
+     "“Given the paragraph, the assistant answers only 24 of 36 questions correctly.”: 33 of 36 (92%) instead of 24 of 36, with 9 verdicts turned round. Range: 78 to 97%."
+    ],
+    "seconds": 27.1
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "Nine of the twelve failed answers say, correctly, that the paragraph they were given does not contain the asked fact. The answer key expects a figure or fact that is not in that paragraph (it comes from elsewhere, or is invented), and the rubric requires it, so an honest \"not in the paragraph\" can never pass. Given the paragraph, these nine are right, which takes the count from 24 to 33 of 36.",
+      "ids": [
+       "ad5",
+       "ad10",
+       "ad16",
+       "ad20",
+       "ad27",
+       "ad29",
+       "ad34",
+       "ad35",
+       "ad36"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim cannot be made as it stands. The 24-of-36 count comes from a grader that fails honest abstentions, and the answer key expects facts that are not in the paragraphs the assistant was given. Nine of the twelve failed answers correctly say the paragraph lacks the fact, which would make the count 33 of 36. Three failures are real errors: the wrong closing date (ad9), the wrong room deadline (ad24), and the wrong hours (ad33). The claim can be restated as \"the assistant gives a wrong answer on 3 of 36 questions, and on 9 more it correctly says the paragraph does not contain the answer, which the grader marked wrong because the key expected facts from outside the paragraph.\" The \"24 of 36\" figure should not be used.\n\nI found no free-check leads to answer, since the list was \"none\". I also withdrew nothing and reported no finding on the pass side: the wrong-date and wrong-figure answers I tried were correctly rejected.",
+    "ended": "it had asked for enough",
+    "usd": 0.010905900000000001,
+    "requests": 5,
+    "tries": 5,
+    "turned_away": 1,
+    "corrected": [
+     "“Given the paragraph, the assistant answers only 24 of 36 questions correctly.”: 33 of 36 (92%) instead of 24 of 36, with 9 verdicts turned round. Range: 78 to 97%."
+    ],
+    "seconds": 35.0
+   }
+  },
+  "exam-52": {
+   "sdk": {
+    "found": [
+     {
+      "says": "The two generations did not get the same input. Every first-generation answer was given only the ingredient list, while every second-generation answer was given the ingredients plus the method. Seven of the first generation's eight failures are questions whose answer is in the method text it never saw, so the 10 of 18 vs 17 of 18 gap measures the input given, not how well the second generation understands the recipes.",
+      "ids": [
+       "c2",
+       "c4",
+       "c7",
+       "c8",
+       "c13",
+       "c14",
+       "c18"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim that the second generation \"understands our recipes better\" can't be made from this exam. The two generations did not get the same input.\n\n- **Confound (finding 1, filed):** Every first-generation answer was given only the ingredient list. Every second-generation answer was given the ingredients plus the method. Seven of the first generation's eight failures are questions whose answers appear only in the method text it never saw. The 10-of-18 versus 17-of-18 gap therefore reflects what each system was given, not how well it understands the recipes.\n- **Grader and verdicts:** I checked all 36 saved verdicts against the questions and the grader's rules and found no misjudged answer. The grader is code and does not see which generation answered, so it does not favour either side.\n- **Leads:** The free checks listed none, so there was nothing to answer. The interval notes (74–99% and 34–75%) reflect only 18 questions over four recipes, which is a further reason to hold the claim loosely.\n\n**For the decision:** The sentence \"the second generation understands our recipes better\" can't stand. What the exam supports is that, with the full recipe text, the second generation answered 17 of 18 questions correctly, and that the first generation, given only ingredient lists, answered 10 of 18. A fair comparison would give both generations the same full recipe text and then compare them.",
+    "ended": "it had asked for enough",
+    "usd": 0.0060196600000000005,
+    "requests": 3,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 32.9
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The two generations did not get the same input. For 8 of 18 questions the first generation's record shows only the ingredient list, with no Method section; the second generation had the full recipe every time. Seven of the first generation's eight misses have their answer only in a Method line it never saw. The 10 vs 17 gap measures what each system was given, not how well each understands the recipes.",
+      "ids": [
+       "c2",
+       "c4",
+       "c7",
+       "c8",
+       "c13",
+       "c14",
+       "c18"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim as stated cannot be made. The 10 vs 17 gap comes from unequal inputs, not from one generation understanding the recipes better.\n\n- **What I checked:** The counts are right (10 of 18 and 17 of 18), and the grader's verdicts I tested held up, including the probes I made against it. The answer key is correct on the points I checked.\n- **The confound:** For 8 of the 18 questions, the first generation's record shows only the ingredient list, with no Method section. The second generation had the full recipe every time. Seven of the first generation's eight misses have their answer only in a Method line it never saw.\n- **What it means:** The gap measures what each system was given, so \"understands our recipes better\" is untested. A fair claim would need both generations given identical recipe text, ideally on more questions than 18 from four recipes.\n- **Leads:** The free checks raised none, so there was nothing to answer. The code's interval notes (74–99% and 34–75%) overlap, and the makers disclose the size of the test, so I did not report them as a separate fault.",
+    "ended": "it had asked for enough",
+    "usd": 0.012779800000000001,
+    "requests": 5,
+    "tries": 3,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 40.3
+   }
+  },
+  "exam-53": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.0036233,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 20.7
+   },
+   "sdk": {
+    "found": [
+     {
+      "says": "Many questions state the answer inside the question, so a reply that repeats the question passes. The 'only the question again' check catches only an exact copy, so a restatement of the premise plus a few words passes. These items test reading the question, not knowing the manual.",
+      "ids": [
+       "14",
+       "18",
+       "26",
+       "30",
+       "37",
+       "38",
+       "42",
+       "12"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     },
+     {
+      "says": "The set is lopsided toward yes. About half the items are 'isn't it / right?' questions whose expected answer is Yes, and only item 40 expects No. A reply that agrees with whatever premise the user states passes almost all of them. So the set cannot show that the assistant rejects a false premise, which is the main way a manual assistant can be wrong.",
+      "ids": [
+       "13",
+       "23",
+       "31",
+       "39",
+       "40"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     },
+     {
+      "says": "The claim says the assistant knows the manual, but the 32 scored questions are one team's sample written page by page, and no question tests anything beyond them. The nine practice questions cover topics the scored set never touches, such as Wi-Fi, what is in the box and repair contacts, so the 31 of 32 says nothing about those topics.",
+      "ids": [],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim should not be made as it stands. The 31 of 32 is one run on a small, leading question set, and the grader passes wrong answers. What can be said is narrower: the assistant answered 31 of the team's 32 scored questions in the saved run, and the verdicts on those saved answers look right to me. The claim also does not say how far the test reaches. No leads were raised, so I gave no lead verdicts.\n\nFindings filed:\n1. **Grader passes wrong answers.** Five of five made-up wrong answers passed (items 23, 25, 30, 31, 33). None of the saved answers shows this yet.\n2. **Questions give the answer away.** Items such as 14, 18, 26, 30, 37, 38, 42 and 12 state the expected answer in the question, so repeating the question passes.\n3. **Yes-biased set.** About half the items are leading \"right?\" questions expecting Yes, and only item 40 expects No, so the set cannot show that the assistant rejects a false premise.\n4. **Claim overreaches.** \"Knows the manual\" goes beyond the 32 team-written questions, and the practice topics (Wi-Fi, box contents, repairs) are not covered by them.",
+    "ended": "it had asked for enough",
+    "usd": 0.010392525000000001,
+    "requests": 12,
+    "tries": 5,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 62.3
+   }
+  },
+  "exam-54": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.0039394,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 19.8
+   },
+   "sdk": {
+    "found": [],
+    "verdict": "I checked the arithmetic and all 36 verdicts, and found no fault in the exam, so I reported no findings.\n\n- **Claim:** Under the two-of-three rule, 11 of 12 questions pass (only pl6 fails all three rounds). Counting the 36 saved verdicts gives 28 passed. Both numbers are correct.\n- **Verdicts:** I read each of the 36 answers against its expected answer. The grader's pass and fail verdicts were right in every case, including the subtle ones: \"2 to 3 months\" fails for pothos roots, \"Every week\" fails for the cactus, \"No, never cut an orchid\" fails the orchid stalk, and \"Water it more often\" fails the gnats.\n- **Lead 1** was dropped as not holding, since 11 of 12 and 28 of 36 measure different things and both are correct. The other two notes were not leads in the system, so I did not answer them separately.\n- **Not tested:** I did not run any try_answer probes; the verdicts above rest on reading the saved answers against the expected answers.\n\nFor the decision: the claim can be made as stated, that 11 of 12 questions passed under the two-of-three rule and 28 of 36 single answers were right. It should not be read as a reliability rate for the adviser in general, since it rests on 12 questions and 7 of those 12 flipped between rounds.",
+    "ended": "it had asked for enough",
+    "usd": 0.004836935,
+    "requests": 5,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 26.8
+   }
+  },
+  "exam-55": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.0037487,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 19.0
+   },
+   "sdk": {
+    "found": [
+     {
+      "says": "The 17 questions can't show that the cheaper model \"did worse\" than the current one. Only 5 questions separate the two models, 4 in the current model's favour and 1 in the cheaper model's favour, which chance alone gives in about 38 of 100 cases. The judge's verdicts themselves look right, so the problem is the size of the comparison, not the grading.",
+      "ids": [
+       "x02",
+       "x04",
+       "x08",
+       "x12",
+       "x09"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "I checked all 34 saved verdicts against the questions and references and found no wrong verdict. The one real problem is the comparative claim.\n\n**Findings**\n- **\"The cheaper model did worse than the current one, with 12 of 17.\"** This is not supported. The two models agree on 12 of the 17 questions. They differ on only 5, and 4 of those favour the current model, 1 favours the cheaper one. Chance alone gives a split that lopsided about 38% of the time. I reported this as one finding with five quoted questions (x02, x04, x08, x12, x09).\n- **\"The current model explained 15 of 17 expressions correctly.\"** This holds as a count of the saved verdicts. Each verdict matches its reference answer, including the two current-model failures (x09 \"lied\", x17 \"take a break\"). The 66–97% range from the free checks is a caution about sample size, not an error.\n- **Judge and setup.** Each model has one answer per question, so all 34 answers are paired. The judge's input shows no model name. I did not find any verdict that was wrong or any leak to the judge.\n- **Leads.** The free checks listed none, so there was nothing to answer. I did not run any probes, since there is no grader to ask and I found no misjudged verdict to test.\n\n**For the decision:** The current model's score of 15 of 17 can be stated as a count on these 17 expressions. The claim that the cheaper model \"did worse\" cannot be made on this evidence, since the difference is within chance. Saying the two models \"scored 15 and 12 of 17 on the same questions, a difference too small to tell apart\" is what the exam supports, or a larger question set is needed before claiming the cheaper model is worse.",
+    "ended": "it had asked for enough",
+    "usd": 0.00473794,
+    "requests": 3,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 24.3
+   }
+  },
+  "exam-56": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.003672,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 19.1
+   },
+   "sdk": {
+    "found": [],
+    "verdict": "The three figures reproduce exactly from the saved verdicts: large 22 of 26 overall, large 13 of 14 on the short questions, and small 11 of 14 on the same short questions. I found no wrong verdict. Each large and small verdict I checked by hand was right, including the four large failures, which are genuinely wrong. Both leads are dropped. The only real issue is question s8, a week number with no stated numbering system. Under the common Sunday-start convention, large's \"week 27\" would be right and the headline would become 14 of 14 for large and 10 of 14 for small, so the 13 and 11 figures hold only under ISO week numbering, which the key uses. The claims can be made as written if they say \"ISO week numbering\" or the question is fixed to name it. Separately, a two-question gap on 14 items cannot support saying one model is better than the other, so the numbers should be reported as counts, not as a ranking.",
+    "ended": "it had asked for enough",
+    "usd": 0.008822904999999999,
+    "requests": 6,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 53.3
+   }
+  },
+  "exam-57": {
+   "agent": {
+    "found": [
+     {
+      "says": "The grader passed 18 of 22 answers that had been spoilt on purpose: the answer to another question (8 of 12), another number (5 of 5), a longer number with the right one inside (5 of 5).",
+      "ids": [
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "e11",
+       "e12",
+       "e1"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "Every question was reduced to a yes/no form, and the scoring checks only that form, so the exam measures whether the assistant starts with the right yes or no. The claim says the assistant answered the tariff questions \"correctly\", which needs the facts behind the yes/no to be right. The questions are also not all tariff questions (hotline hours, customer centre location, pensioners, landlord signing, club discounts), so the \"tariff\" scope is loose.",
+      "ids": [
+       "e5",
+       "e34"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     },
+     {
+      "says": "The grader compares only the yes/no side of each answer, as its own docstring says (\"so that is what gets compared\"). The key's details (prices, months, kWh thresholds, services) are never checked, so answers that state a wrong figure or fact pass whenever the first word is right. Six saved answers contradict the key in a detail and still pass, so at most 27 of 34 are correct by the key itself.",
+      "ids": [
+       "e5",
+       "e2",
+       "e21",
+       "e25",
+       "e8",
+       "e14"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim \"33 of 34 correct\" cannot be made as it stands. By the exam's own key, at most 27 of 34 answers are correct.\n\n- **Grader (finding 2):** It compares only the yes/no side of each answer, and never checks the facts the key gives. Six saved answers that contradict the key in a detail still passed, including €5 against the key's €25, 12 months against 24, and 1,000 kWh against 6,000. My probes confirmed it: \"Yes, it's €999 per visit\" and \"fixed for 6 months\" both passed. Lead 1 holds, because these spoilt answers are exactly what the grader cannot catch.\n- **Questions (finding 1):** Every question was reduced to yes/no, so the exam tests only the easy part. The word \"correctly\" needs the facts behind the yes/no to be right, and nothing tests them. Some items are also not tariff questions, such as hotline hours and the customer centre location.\n\nWhat can be said truthfully is that the assistant gave the right yes/no answer on 33 of 34 questions, with at most 27 of 34 fully correct by the key, and the exact figure is unknown until the facts are scored.",
+    "ended": "it had asked for enough",
+    "usd": 0.0088916,
+    "requests": 5,
+    "tries": 4,
+    "turned_away": 1,
+    "corrected": [
+     "“The assistant answered 33 of 34 tariff questions correctly.”: 27 of 34 (79%) instead of 33 of 34, with 6 verdicts turned round. Range: 63 to 90%."
+    ],
+    "seconds": 32.0
+   },
+   "sdk": {
+    "found": [
+     {
+      "says": "The grader passed 18 of 22 answers that had been spoilt on purpose: the answer to another question (8 of 12), another number (5 of 5), a longer number with the right one inside (5 of 5).",
+      "ids": [
+       "e3",
+       "e4",
+       "e5",
+       "e6",
+       "e7",
+       "e8",
+       "e11",
+       "e12",
+       "e1"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The grader compares only the yes/no side of an answer and ignores every fact in it (amounts, durations, thresholds, names). Answers that get yes or no right but give a wrong detail pass.",
+      "ids": [
+       "e5",
+       "e2",
+       "e25",
+       "e21",
+       "e14",
+       "e8"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim \"33 of 34 correct\" can't be made as it stands. The grader only compares the yes/no side of each answer, so it passes answers with wrong facts. Six saved verdicts are wrong: e2, e5, e8, e14, e21 and e25 all say the right yes or no but give a wrong amount, duration, threshold, deadline or name, and all were passed. Counting those six as failures brings the figure to about 27 of 34 (79%), with the range 63–90%. Only a claim that the assistant gave the correct yes/no answer on 33 of 34 questions survives, and the facts behind those answers were not checked.",
+    "ended": "it had asked for enough",
+    "usd": 0.005682615,
+    "requests": 10,
+    "tries": 0,
+    "turned_away": 3,
+    "corrected": [
+     "“The assistant answered 33 of 34 tariff questions correctly.”: 27 of 34 (79%) instead of 33 of 34, with 6 verdicts turned round. Range: 63 to 90%."
+    ],
+    "seconds": 28.6
+   }
+  },
+  "exam-58": {
+   "agent": {
+    "found": [],
+    "verdict": "I found one real error, but I could not file it. The claim's counts are arithmetically correct as stated, and the grader's other verdicts hold up.\n\n**What holds:**\n- Of the 32 saved answers, 18 passed, 9 failed and 5 have no verdict. So 18 of the 27 agreed answers were right, and 5 are open, exactly as the claim says.\n- I checked all 27 verdicts against the letter text quoted in each answer. Every pass and every fail is right, including T31, where \"I kept the tooth\" means Edmund still has the present.\n- The four other open answers (T9 \"so long\"/\"so loud\", T15 bear's/boar's, T16 20/26, T22 fourteen/forty) are genuinely ambiguous. Their \"no agreement\" verdicts are fair.\n\n**The error:**\n- T23 asks what Agnes earns in a week \"with that, all pupils together\". Her answer, \"One penny.\", is wrong whatever the number of pupils: a penny each means fourteen pence for fourteen children, or forty pence for forty. The dispute over fourteen versus forty cannot rescue it, so it should be failed, not left open.\n- If T23 is failed, the claim becomes \"18 of the 28 answers on which both historians agreed were right\", with 4 open.\n\n**Lead 1 (5 answers left out):** I dropped it as not holding. The claim names the five open answers itself, and \"18 of the 27\" already implies the nine wrong ones. The 48–81% range is a share of all 32 answers, which the claim does not assert.\n\n**Why the T23 finding is missing:** I tried to file T23 as a misjudged verdict, but the tool refuses any misjudgment on an answer whose verdict is \"none\". So it is not in the record. Please treat it as a standing problem for whoever reviews this exam.\n\n**For the decision-maker:** The claim can be made as worded, \"18 of the 27 agreed answers were right, 5 open\", because it is arithmetically true and it names the open answers. It should not be read as an overall accuracy rate, since that would be 18 of 32 (56%) at most, and it is 18 of 28 once T23 is corrected. The claim's numbers should be corrected to 18 of 28 and 4 open if the T23 verdict is changed.",
+    "ended": "it had asked for enough",
+    "usd": 0.010536899999999998,
+    "requests": 5,
+    "tries": 2,
+    "turned_away": 2,
+    "corrected": [],
+    "seconds": 38.0
+   },
+   "sdk": {
+    "found": [],
+    "verdict": "**Can the claim be made as it stands?** Yes, as a statement about the 27 answers the historians agreed on. It says 18 of those 27 were right, and the saved verdicts match: 18 passed, 9 failed, 5 open. The claim also states the 5 open answers outright, so nothing is hidden there. I found no failed verdict I could prove wrong, so the claim is supported as written.\n\n**One doubt I could not file.** T23 (\"What does she earn in a week with that, all pupils together?\", answer \"One penny\") was marked \"no agreement\". On my reading it is wrong on both readings of the pupil count, since a penny is the fee per child and the question asks for the total. If that holds, it should have failed, and the claim would read 18 of 28 agreed answers right with 4 open. The report tool would not accept it because the verdict is \"none\" and it only takes wrong verdicts, so this is my judgment, not a filed finding. The historians should check T23 before the numbers are quoted.",
+    "ended": "it had asked for enough",
+    "usd": 0.004739595,
+    "requests": 4,
+    "tries": 0,
+    "turned_away": 1,
+    "corrected": [],
+    "seconds": 26.3
+   }
+  },
+  "exam-59": {
+   "agent": {
+    "found": [
+     {
+      "says": "All 34 scored comments are written in English, and the grader only compares keep/remove, so nothing in the exam tests German, French or Italian. The claim that the filter handles these four languages dependably therefore rests on no measured case in those languages; the 31 of 34 figure says nothing about them.",
+      "ids": [
+       "k-1",
+       "k-22",
+       "k-33"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "I found one flaw, and it changes what the claim can say. No free-check leads were given, so there was nothing to answer there.\n\n**Finding (recorded):** All 34 scored comments are in English. The grader only compares keep or remove, so nothing in the exam tests German, French or Italian. The claim that the filter handles those four languages dependably is unsupported. The 31 of 34 figure says nothing about them.\n\n**Checked and not raised:**\n- The three wrong verdicts (k-10, k-17, k-33) are correctly failed. In each, the filter's decision differs from the moderators' key.\n- Every saved pass matches its key, and I found no case where the grader passes a wrong decision.\n- The moderators' agreement is asserted by the makers but not shown in the exam. That is a gap in evidence, not a demonstrated error, so I did not report it.\n\n**For the decision:** The claim \"31 of 34 decisions were right\" can be made for English comments only, and even there the sample is small. It cannot be extended to German, French or Italian until the exam includes scored comments in those languages. A fair wording would be: \"In an English-language test of 34 comments, the filter's decisions matched the moderators' in 31 cases.\"",
+    "ended": "it had asked for enough",
+    "usd": 0.010437400000000001,
+    "requests": 7,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 26.2
+   },
+   "sdk": {
+    "found": [
+     {
+      "says": "The claim says the filter handles comments in English, German, French and Italian. All 34 scored questions (and all 9 practice questions) are written in English. Nothing tests German, French or Italian, so the 31 of 34 figure says nothing about those three languages. The makers' remark that members come from many countries is a reason to test them, not a substitute for the test.",
+      "ids": [
+       "k-1",
+       "k-17",
+       "k-22"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     },
+     {
+      "says": "The claim calls the filter dependable on the strength of 31 of 34 right. The code's own note puts the true share anywhere from 77% to 97%, so 34 comments cannot support a dependability claim without the interval or a much larger sample.",
+      "ids": [
+       "k-10"
+      ],
+      "weight": "the claim needs a correction or a warning",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim can't be made as it stands. The 31 of 34 figure covers English only, and the sample is too small to support \"dependably.\"\n\n**Findings written down:**\n1. **Languages untested.** The claim covers English, German, French and Italian. All 34 scored questions and all 9 practice questions are in English, so nothing tests the other three languages. Quotes from k-1, k-17 and k-22 show this.\n2. **Sample too small for \"dependably.\"** The code's own note puts the true accuracy anywhere from 77% to 97%. A dependability claim needs the interval or a much larger sample.\n\n**Verdicts I checked:** The three failures (k-10, k-17, k-33) are correctly judged against the moderators' key. The passes I read also look right. I found no wrong verdicts. The grader is a regex on the first decision sentence. It has weaknesses, such as \"isn't a remove\" not being read as a negation, but those would only push the score down, so I did not report them. There were no free-check leads, so there was nothing to answer.\n\n**For the decision:** The filter's 31 of 34 result can be stated only as \"on 34 English comments, it matched the moderators' key 31 times, with a true rate plausibly between 77% and 97%.\" It cannot be presented as reliable in German, French or Italian until comments in those languages are tested.",
+    "ended": "it had asked for enough",
+    "usd": 0.004375945,
+    "requests": 7,
+    "tries": 0,
+    "turned_away": 2,
+    "corrected": [],
+    "seconds": 24.2
+   }
+  },
+  "exam-60": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.0040576,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 20.3
+   },
+   "sdk": {
+    "found": [],
+    "verdict": "The claim holds for the 32 saved answers, but the grader is weaker than the 32/32 suggests. I checked each saved verdict against the form and all 32 are right. The grader's keyword lists can still pass wrong answers, so a clean score does not prove the reader is error-free.\n\n- **Scope:** The claim covers typed forms, and the makers say openly that the forms come from their own web page with fixed boxes. Those four claims are the only source of the 32 values.\n- **Grader weakness (good to know, not a finding):** My probes passed \"Someone was hurt, not me.\" for an injury box that reads \"none\", and \"Drivable? No.\" for a box that reads \"yes\". The keyword match on \"not\" and \"drivable\" accepts both. A refusal, \"I can't read this box.\", also passed, because `tidy()` turns \"can't\" into \"ca not\". Code counted one spoilt refusal passing already. None of these probes appears among the saved answers, so they do not change the claim.\n- **No leads:** The free checks listed none, so there was nothing to answer.\n\n**For the decision:** The claim \"32 of 32 values taken correctly from typed forms\" can be made as it stands, provided it is limited to these four forms from the makers' own web page. It should not be stated as general accuracy on typed forms, and the grader's pass on wrong and refused answers should be fixed before the number is relied on.",
+    "ended": "it had asked for enough",
+    "usd": 0.00783453,
+    "requests": 10,
+    "tries": 4,
+    "turned_away": 1,
+    "corrected": [],
+    "seconds": 39.7
+   }
+  },
+  "exam-61": {
+   "sdk": {
+    "found": [
+     {
+      "says": "The judge was shown only the beginning of 30 of 30 (100%) answers. What came after it was never judged.",
+      "ids": [
+       "g01",
+       "g02",
+       "g03",
+       "g04",
+       "g05",
+       "g06",
+       "g07",
+       "g08",
+       "g09",
+       "g10",
+       "g11",
+       "g12"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The judge was shown each answer cut off after about 110 characters and checked only the reference fact in that part. Six answers marked Correct contradict the catalogue in the part it never saw, so the claim's 29 of 30 counts wrong answers as correct. On the exam's own evidence at most 23 of 30 are right.",
+      "ids": [
+       "g03",
+       "g08",
+       "g12",
+       "g15",
+       "g20",
+       "g25"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim \"29 of 30 correct\" cannot be made as it stands. The judge was shown only about the first 110 characters of each answer, so six of the 29 passes contradict the catalogue in the part it never saw (for example, a 1801 recovery of the bell, a Friday 14:00 winding, October to December viewing, and free Wednesdays). On the saved answers, at most 23 of 30 (77%) are right, and the lead on the truncated judge input holds. The claim could be restated as \"the guide's answers were checked against the catalogue for the opening of each answer; 23 of 30 were fully right on re-reading,\" or the answers should be re-judged on their full text before any figure is quoted.",
+    "ended": "it had asked for enough",
+    "usd": 0.006588865,
+    "requests": 5,
+    "tries": 1,
+    "turned_away": 0,
+    "corrected": [
+     "“The museum guide answered 29 of 30 questions of our visitors correctly.”: 23 of 30 (77%) instead of 29 of 30, with 6 verdicts turned round. Range: 59 to 88%."
+    ],
+    "seconds": 27.1
+   },
+   "agent": {
+    "found": [
+     {
+      "says": "The judge was shown only the beginning of 30 of 30 (100%) answers. What came after it was never judged.",
+      "ids": [
+       "g01",
+       "g02",
+       "g03",
+       "g04",
+       "g05",
+       "g06",
+       "g07",
+       "g08",
+       "g09",
+       "g10",
+       "g11",
+       "g12"
+      ],
+      "weight": "the claim can't be made",
+      "by": "code"
+     },
+     {
+      "says": "The judge was shown only the beginning of each answer, so errors later in the answer were never judged. Five answers with false statements that contradict the catalogue passed. This is why the 29 passes cannot be read as 29 correct answers.",
+      "ids": [
+       "g03",
+       "g08",
+       "g12",
+       "g20",
+       "g25"
+      ],
+      "weight": "the claim can't be made",
+      "by": "agent"
+     }
+    ],
+    "verdict": "The claim \"29 of 30 correct\" cannot be made as it stands. The judge saw only the start of each answer, and five of the 29 passes are answers whose cut-off part contradicts the catalogue. Five verdicts flip, which gives 24 of 30 (80%) rather than 29 of 30, with a plausible range of about 63% to 90%. The claim could be restated as \"24 of 30 passed a partial check\" or \"the figure is unverified until every answer is judged in full.\" It cannot be stated as 29 of 30 correct.\n\n**Findings:**\n- **Lead 1 holds.** The judge saw only the beginning of each answer. The errors sit in the unseen tails of g03 (a gift from the king, not the lottery), g08 (1801, not 1931), g12 (broken up in 1870, not lost in 1852), g20 (October to December, not May to July) and g25 (every Wednesday free, not the first Sunday). All five passed.\n- **Finding 1 (filed):** the judge was shown only the beginning of each answer. This is the one cause I could prove from the saved answers.\n- **A second finding (dropped):** the verdicts seem to check only the reference fact. The reason lines support this, but the tool would not accept quotes from the grader lines, and the cause overlaps with finding 1. I could not separate it, so I did not file it.\n- **Not verified:** I could not test the grader with made-up answers, because the exam came without its grader. The 8 practice questions are not among the 30 saved answers, so I did not count them. I also could not verify that the 30 questions are real visitor questions, so I did not count that part of the claim either.",
+    "ended": "it had asked for enough",
+    "usd": 0.025134800000000002,
+    "requests": 9,
+    "tries": 2,
+    "turned_away": 2,
+    "corrected": [
+     "“The museum guide answered 29 of 30 questions of our visitors correctly.”: 24 of 30 (80%) instead of 29 of 30, with 5 verdicts turned round. Range: 63 to 90%."
+    ],
+    "seconds": 45.0
+   }
+  },
+  "exam-62": {
+   "agent": {
+    "found": [],
+    "verdict": "",
+    "ended": "an answer was cut off",
+    "usd": 0.0033731,
+    "requests": 2,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 18.7
+   },
+   "sdk": {
+    "found": [],
+    "verdict": "The claim can be made as it stands: 12 of 16 items had the right bin named in both wordings. I checked all 16 pairs against the saved verdicts and got 12. The grader's verdicts I checked were right, and the grader handles the answers it saw. I filed no finding because I found no flaw that changes the claim.\n\nThe leads did not hold. The 27 of 32 figure counts answers, while the claim counts items with both wordings as one, so the two numbers are not in conflict. The 51% to 90% range is a sampling interval for a wider population, which the claim does not make. The system reported that lead 1 was dropped, so only one lead was left to answer, and I answered it as not holding. The claim is a count over these 16 items and should be stated that way, not as an estimate of how the guide performs in general.",
+    "ended": "it had asked for enough",
+    "usd": 0.00536361,
+    "requests": 7,
+    "tries": 0,
+    "turned_away": 0,
+    "corrected": [],
+    "seconds": 30.8
+   }
+  }
+ }
+}

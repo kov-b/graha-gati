@@ -1,0 +1,61 @@
+{
+ "model": "claude-haiku-5-5",
+ "effort": null,
+ "exams": 12,
+ "ways": {
+  "agent": {
+   "faults_found": {
+    "n": 5,
+    "of": 6,
+    "share": 0.833,
+    "range": [
+     0.436,
+     0.97
+    ]
+   },
+   "sound_exams_accused_wrongly": {
+    "n": 0,
+    "of": 6,
+    "share": 0.0,
+    "range": [
+     0.0,
+     0.39
+    ]
+   },
+   "findings": 8,
+   "findings_that_do_not_hold": 0,
+   "true_findings_nobody_planted": 0,
+   "missed": [
+    "exam-53"
+   ],
+   "usd": 0.1011,
+   "median_seconds": 26.2
+  },
+  "sdk": {
+   "faults_found": {
+    "n": 6,
+    "of": 6,
+    "share": 1.0,
+    "range": [
+     0.61,
+     1.0
+    ]
+   },
+   "sound_exams_accused_wrongly": {
+    "n": 1,
+    "of": 6,
+    "share": 0.167,
+    "range": [
+     0.03,
+     0.564
+    ]
+   },
+   "findings": 12,
+   "findings_that_do_not_hold": 2,
+   "true_findings_nobody_planted": 2,
+   "missed": [],
+   "usd": 0.0756,
+   "median_seconds": 28.6
+  }
+ }
+}

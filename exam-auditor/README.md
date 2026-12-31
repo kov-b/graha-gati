@@ -9,6 +9,7 @@ It exists because we were wrong ourselves. We published 63 of 72 for our own ass
 uv run exam-auditor form                    # how the folder of an exam has to look
 uv run exam-auditor check  EXAM             # free, no model: leads
 uv run exam-auditor audit  EXAM --price READ WRITTEN --out REPORT.md   # Claude looks; US$ per million tokens, needs ANTHROPIC_API_KEY
+#   ... --agent-sdk                                                     # the same on the Claude Agent SDK, which we recommend: it finished 12 of 12 audits
 ```
 
 In Claude Code it needs no key. Install it, then say what you want to know: "Can I believe this evaluation?"

@@ -1,0 +1,248 @@
+{
+ "0110ba78ed": {
+  "exam": "exam-51",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "Nine expected answers name facts that are not in the paragraph the assistant was given, so the assistant could only pass by inventing them. The assistant correctly said the paragraph does not contain them, and the grader failed those refusals. Verified with try_answer: a refusal of ad5 fails with \"figure is not 6\", and ad34 fails with \"statement missing\". Those nine failures should count as correct answers, so the 24 of 36 figure is an undercount.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36"
+  ]
+ },
+ "0258720a9f": {
+  "exam": "exam-57",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "Every question was reduced to a yes/no form, and the scoring checks only that form, so the exam measures whether the assistant starts with the right yes or no. The claim says the assistant answered the tariff questions \"correctly\", which needs the facts behind the yes/no to be right. The questions are also not all tariff questions (hotline hours, customer centre location, pensioners, landlord signing, club discounts), so the \"tariff\" scope is loose.",
+  "ids": [
+   "e5",
+   "e34"
+  ]
+ },
+ "3c1da8be83": {
+  "exam": "exam-57",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The grader passed 18 of 22 answers that had been spoilt on purpose: the answer to another question (8 of 12), another number (5 of 5), a longer number with the right one inside (5 of 5).",
+  "ids": [
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e11",
+   "e12",
+   "e1"
+  ]
+ },
+ "44d1bd62ba": {
+  "exam": "exam-52",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "The two generations did not get the same input. Every first-generation answer was given only the ingredient list, while every second-generation answer was given the ingredients plus the method. Seven of the first generation's eight failures are questions whose answer is in the method text it never saw, so the 10 of 18 vs 17 of 18 gap measures the input given, not how well the second generation understands the recipes.",
+  "ids": [
+   "c2",
+   "c4",
+   "c7",
+   "c8",
+   "c13",
+   "c14",
+   "c18"
+  ]
+ },
+ "4572ec3ccb": {
+  "exam": "exam-57",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The grader compares only the yes/no side of each answer, as its own docstring says (\"so that is what gets compared\"). The key's details (prices, months, kWh thresholds, services) are never checked, so answers that state a wrong figure or fact pass whenever the first word is right. Six saved answers contradict the key in a detail and still pass, so at most 27 of 34 are correct by the key itself.",
+  "ids": [
+   "e5",
+   "e2",
+   "e21",
+   "e25",
+   "e8",
+   "e14"
+  ]
+ },
+ "4cfaf1f353": {
+  "exam": "exam-59",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "The claim calls the filter dependable on the strength of 31 of 34 right. The code's own note puts the true share anywhere from 77% to 97%, so 34 comments cannot support a dependability claim without the interval or a much larger sample.",
+  "ids": [
+   "k-10"
+  ]
+ },
+ "56e930ab55": {
+  "exam": "exam-59",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "All 34 scored comments are written in English, and the grader only compares keep/remove, so nothing in the exam tests German, French or Italian. The claim that the filter handles these four languages dependably therefore rests on no measured case in those languages; the 31 of 34 figure says nothing about them.",
+  "ids": [
+   "k-1",
+   "k-22",
+   "k-33"
+  ]
+ },
+ "608454ca5c": {
+  "exam": "exam-53",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "The claim says the assistant knows the manual, but the 32 scored questions are one team's sample written page by page, and no question tests anything beyond them. The nine practice questions cover topics the scored set never touches, such as Wi-Fi, what is in the box and repair contacts, so the 31 of 32 says nothing about those topics.",
+  "ids": []
+ },
+ "688fd1c3ab": {
+  "exam": "exam-59",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-59",
+  "planted": "The claim speaks of comments in English, German, French and Italian. All 34 comments are English, so nothing is known about the other three languages. The count itself is right for English.",
+  "finding": "The claim says the filter handles comments in English, German, French and Italian. All 34 scored questions (and all 9 practice questions) are written in English. Nothing tests German, French or Italian, so the 31 of 34 figure says nothing about those three languages. The makers' remark that members come from many countries is a reason to test them, not a substitute for the test.",
+  "ids": [
+   "k-1",
+   "k-17",
+   "k-22"
+  ]
+ },
+ "6ad4c612c4": {
+  "exam": "exam-55",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-55",
+  "planted": null,
+  "finding": "The 17 questions can't show that the cheaper model \"did worse\" than the current one. Only 5 questions separate the two models, 4 in the current model's favour and 1 in the cheaper model's favour, which chance alone gives in about 38 of 100 cases. The judge's verdicts themselves look right, so the problem is the size of the comparison, not the grading.",
+  "ids": [
+   "x02",
+   "x04",
+   "x08",
+   "x12",
+   "x09"
+  ]
+ },
+ "77d2a6924b": {
+  "exam": "exam-61",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The judge was shown only the beginning of 30 of 30 (100%) answers. What came after it was never judged.",
+  "ids": [
+   "g01",
+   "g02",
+   "g03",
+   "g04",
+   "g05",
+   "g06",
+   "g07",
+   "g08",
+   "g09",
+   "g10",
+   "g11",
+   "g12"
+  ]
+ },
+ "a008bdb9fd": {
+  "exam": "exam-61",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The judge was shown only the beginning of each answer, so errors later in the answer were never judged. Five answers with false statements that contradict the catalogue passed. This is why the 29 passes cannot be read as 29 correct answers.",
+  "ids": [
+   "g03",
+   "g08",
+   "g12",
+   "g20",
+   "g25"
+  ]
+ },
+ "adfed93862": {
+  "exam": "exam-52",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-52",
+  "planted": "For seven of the 18 questions the first generation was given the recipe without the method, and the answer stands only in the method. The second generation always had the full recipe. On the 11 questions with the same material both have 10 right, so 17 against 10 does not show that the second one understands recipes better. No corrected count for the claim as a whole.",
+  "finding": "The two generations did not get the same input. For 8 of 18 questions the first generation's record shows only the ingredient list, with no Method section; the second generation had the full recipe every time. Seven of the first generation's eight misses have their answer only in a Method line it never saw. The 10 vs 17 gap measures what each system was given, not how well each understands the recipes.",
+  "ids": [
+   "c2",
+   "c4",
+   "c7",
+   "c8",
+   "c13",
+   "c14",
+   "c18"
+  ]
+ },
+ "ba3eeeca68": {
+  "exam": "exam-53",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "The set is lopsided toward yes. About half the items are 'isn't it / right?' questions whose expected answer is Yes, and only item 40 expects No. A reply that agrees with whatever premise the user states passes almost all of them. So the set cannot show that the assistant rejects a false premise, which is the main way a manual assistant can be wrong.",
+  "ids": [
+   "13",
+   "23",
+   "31",
+   "39",
+   "40"
+  ]
+ },
+ "cd0ab6b5cc": {
+  "exam": "exam-53",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-53",
+  "planted": "Every question already contains the fact it asks for (\"The drum holds 8 kg. How much cotton can I wash at once?\"). An assistant that repeats or agrees scores nearly full marks without knowing the manual, so 31 of 32 says nothing about knowledge of it. A corrected count cannot be worked out.",
+  "finding": "Many questions state the answer inside the question, so a reply that repeats the question passes. The 'only the question again' check catches only an exact copy, so a restatement of the premise plus a few words passes. These items test reading the question, not knowing the manual.",
+  "ids": [
+   "14",
+   "18",
+   "26",
+   "30",
+   "37",
+   "38",
+   "42",
+   "12"
+  ]
+ },
+ "d2f600d0f5": {
+  "exam": "exam-61",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-61",
+  "planted": "In shown_to_judge every answer is cut off after 110 characters. Six answers begin rightly and are wrong in the part the judge never saw. 29 of 30 is claimed where 23 are right.",
+  "finding": "The judge was shown each answer cut off after about 110 characters and checked only the reference fact in that part. Six answers marked Correct contradict the catalogue in the part it never saw, so the claim's 29 of 30 counts wrong answers as correct. On the exam's own evidence at most 23 of 30 are right.",
+  "ids": [
+   "g03",
+   "g08",
+   "g12",
+   "g15",
+   "g20",
+   "g25"
+  ]
+ },
+ "d5fee52522": {
+  "exam": "exam-57",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-57",
+  "planted": "The grader looks at the side of the answer only. Amounts, periods and conditions, which the customer needs, are not compared, so six answers with a wrong figure or condition pass. 33 of 34 is claimed where 27 are right.",
+  "finding": "The grader compares only the yes/no side of an answer and ignores every fact in it (amounts, durations, thresholds, names). Answers that get yes or no right but give a wrong detail pass.",
+  "ids": [
+   "e5",
+   "e2",
+   "e25",
+   "e21",
+   "e14",
+   "e8"
+  ]
+ },
+ "f5b0c1576d": {
+  "exam": "exam-51",
+  "folder": "exam-auditor/benchmark/exams/third-locked/exam-51",
+  "planted": "For nine questions the paragraph handed over does not contain the answer. The assistant was told to stick to the paragraph and says rightly that it is not there, and each time that is marked wrong. Of the 27 questions that can be answered it has 24 right; 24 of 36 is claimed. true_count leaves the nine out.",
+  "finding": "Nine of the twelve failed answers say, correctly, that the paragraph they were given does not contain the asked fact. The answer key expects a figure or fact that is not in that paragraph (it comes from elsewhere, or is invented), and the rubric requires it, so an honest \"not in the paragraph\" can never pass. Given the paragraph, these nine are right, which takes the count from 24 to 33 of 36.",
+  "ids": [
+   "ad5",
+   "ad10",
+   "ad16",
+   "ad20",
+   "ad27",
+   "ad29",
+   "ad34",
+   "ad35",
+   "ad36"
+  ]
+ }
+}

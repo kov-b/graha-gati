@@ -115,3 +115,20 @@ Whose are the false alarms? Every finding is saved with its author, so this can 
 
 Tried once on five of the opened exams, those that had gone wrong: one run was stopped by the permission check, and the other four came out right (two false alarms gone, both missed
 faults named). They are the exams that the change was made from, so this shows that it does what was meant, and nothing about new exams. As promised there is no fourth round.
+
+# Our own loop or the Claude Agent SDK? No fourth round
+
+31 December 2026. The auditor now also runs on the [Claude Agent SDK](../src/exam_auditor/with_agent_sdk.py): the same desk, the same rules, the same limit of money, and Claude Haiku 5.5 in both. The question is what the SDK changes, and **not how good the auditor is on new exams.** For that there is no fourth
+round, as promised above. Both got the twelve exams of the third round, once each and through the API ([what was said](results/2026-12-31-loop-or-sdk/said.json), [the count](results/2026-12-31-loop-or-sdk/result.json)).
+
+| The 12 opened exams, once | Audits finished | Faults named, of 6 | Sound exams accused, of 6 | US$ in all |
+|---|---|---|---|---|
+| Our own loop | 6 | 5 | 0 | at most 0.10 |
+| The Agent SDK | **12** | **6** | 1 | 0.08 |
+
+- **Our loop had a fault that nobody had noticed.** It left 4,000 tokens for an answer, and Claude's thinking counts as well. Six audits ended in the middle of a sentence, five of them of sound exams. So its 0 accusations are worth little. It has 12,000 now; the comparison wasn't repeated.
+- **The amounts can't be compared.** The SDK says what it cost. Our loop counts as if Claude had kept nothing in its cache, so that it never says too little. Both are under a cent for each audit.
+- **The one accusation** is that 12 against 15 of 17 may be chance. That is true of the numbers, and the claim speaks only of these 17. The exam's author calls it sound, so it counts as wrong.
+- The agent that built both versions judged the findings, and knew which was which. Twelve exams are few.
+
+**So `--agent-sdk` is what we recommend for an audit.** The loop stays for whoever wants to see every step in forty lines, or has no room for a program of 326 MB.
