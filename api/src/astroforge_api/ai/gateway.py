@@ -144,6 +144,8 @@ class Gateway:
             tried.append(route.name)
             for attempt in range(self.retries + 1):
                 if self.clock() - began > self.deadline_seconds:
+                    if attempt:  # what took so long was this one: the next visitor needn't find out as well
+                        self._failed(route)
                     raise GatewayError("the deadline passed", tried, attempts, lost, why)
                 attempts += 1
                 try:
