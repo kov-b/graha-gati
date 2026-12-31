@@ -6,6 +6,8 @@ import json
 from typing import Any
 
 import pytest
+from test_ask_tools import CHART as A_CHART
+from test_ask_tools import QUESTION, RIGHT, _ask, _claude, _reply, _text
 
 from astroforge_api.ai import proof
 
@@ -61,3 +63,54 @@ def test_it_is_told_the_rules_that_a_proof_may_name() -> None:
     given = proof.asked("Where is Saturn?", CHART, PASSAGE, ANSWER)
     assert all(part in given for part in (CHART, PASSAGE, ANSWER, "Where is Saturn?"))
     assert "<passages>" not in proof.asked("q", CHART, "", ANSWER)
+
+
+# ---------- in the app ----------
+SAID = f"{RIGHT} That is the reason why you left home."
+OBJECTS = {
+    "kind": "cause",
+    "quote": "That is the reason why you left home",
+    "proof": "No chart shows why something in a life is so",
+    "right": "leave it out",
+}
+
+
+def _objecting(*objections: dict[str, str]) -> Any:
+    return _reply(_text(json.dumps({"objections": list(objections)})))
+
+
+def test_what_the_proofreader_can_prove_goes_back_to_the_writer_and_the_new_version_is_shown() -> None:
+    seen: list[dict[str, Any]] = []
+    ask = _ask(_claude([_reply(_text(SAID)), _objecting(OBJECTS), _reply(_text(RIGHT))], seen), ask_proofread=True)
+    a = ask.ask("v", A_CHART, QUESTION, [])
+    assert a.outcome == "answered" and "left home" not in a.text and "ninth house" in a.text
+    assert SAID in seen[1]["messages"][-1]["content"] and "tools" not in seen[1]
+    assert "No chart shows why" in seen[2]["messages"][-1]["content"]
+    assert a.receipt is not None and a.receipt.corrected and a.receipt.requests == 3
+
+
+def test_an_answer_that_nobody_objects_to_is_shown_as_it_is_and_counts_as_not_corrected() -> None:
+    for objections in ([], [OBJECTS | {"proof": "Charts are never wrong about homes"}]):
+        a = _ask(_claude([_reply(_text(SAID)), _objecting(*objections)], []), ask_proofread=True).ask(
+            "v", A_CHART, QUESTION, []
+        )
+        assert a.outcome == "answered" and "left home" in a.text
+        assert a.receipt is not None and not a.receipt.corrected and a.receipt.requests == 2
+
+
+def test_no_proofreader_and_a_worse_new_version_cost_nobody_their_answer() -> None:
+    for rest in (
+        [],
+        [_objecting(OBJECTS)],
+        [_objecting(OBJECTS), _reply(_text("On 20 August 2027 Saturn is in Aries, your tenth house."))],
+    ):
+        a = _ask(_claude([_reply(_text(SAID)), *rest], []), ask_proofread=True).ask("v", A_CHART, QUESTION, [])
+        assert a.outcome == "answered" and "ninth house" in a.text
+
+
+def test_it_is_off_until_it_is_asked_for() -> None:
+    seen: list[dict[str, Any]] = []
+    assert (
+        _ask(_claude([_reply(_text(SAID))], seen)).ask("v", A_CHART, QUESTION, []).outcome == "answered"
+        and len(seen) == 1
+    )

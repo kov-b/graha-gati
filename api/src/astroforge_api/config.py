@@ -86,6 +86,8 @@ class Settings(BaseSettings):
     ask_read: bool = True
     #: with tools, a request of its own asks beside the answer whether somebody may be in danger (ADR 0145)
     ask_watch: bool = True
+    #: with tools, a second Claude reads the finished answer beside the chart, and what it can prove wrong is put right (``ai/proof.py``)
+    ask_proofread: bool = False
     #: the year ahead (ADR 0134): two to five requests to the model for one reading
     year_ahead: bool = False
 
