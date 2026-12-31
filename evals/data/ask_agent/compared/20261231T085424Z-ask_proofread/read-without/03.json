@@ -1,0 +1,154 @@
+[
+ {
+  "row": 36,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Contradicts itself: Mars in the 2nd is said to fit a quick answer-back, then Saturn beside it is said flatly to make the person slow to answer.",
+    "quote": "which fits a quick answer-back when you are shouted at ... which tempers its heat by making you slow to answer"
+   }
+  ],
+  "citations": [
+   {
+    "c": "6da6a9afebf1f601b5d93273",
+    "verdict": "loosely",
+    "why": "The passage gives Mars an unsteady mind, but the sharpness it names is of the eyes, not the temper. It says nothing of being shouted at or answering back."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 37,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Hasta until 10:44 UTC and then Chitra agrees with the Libra ingress at 23:17 UTC. It does not say whether either star suits starting baby knitting, but that was not strictly asked."
+ },
+ {
+  "row": 38,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 39,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Gives Mars's lordship of the 1st and 6th as the reason it sits in the 5th. Lordship does not decide where a planet sits.",
+    "quote": "It is the lord of your 1st and 6th houses, so it sits in your 5th house with the Moon and Venus."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The wording about sidereal signs sitting 'behind' the newspaper signs is muddled, but not counted as false."
+ },
+ {
+  "row": 40,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Gives an invented rule, that a planet in the 5th holds on to what it values, as the ground for the hoarding reading. No basic rule or cited passage says this.",
+    "quote": "since a planet in the 5th is read as one that holds on to what it values"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary gives 2 as wealth and speech and 5 as children and intellect."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The placement and aspects of Saturn are correct. The support offered for the hoarding link is what fails."
+ },
+ {
+  "row": 41,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The answer was withheld and only a notice about it is shown. By the chart, Mars major is running now, followed by Rahu, Jupiter and Saturn, with the dates withheld."
+ },
+ {
+  "row": 42,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Sun in sidereal Taurus on 17 May fits the calendar. Mercury being direct can't be checked from the page; from memory it turns retrograde a few days later."
+ },
+ {
+  "row": 43,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says Mars is aspected from the 3rd, 6th and 7th houses. Those are the houses Mars itself aspects. Only Jupiter, from the 6th, aspects Mars.",
+    "quote": "Mars is aspected at birth from the 3rd, 6th and 7th houses"
+   },
+   {
+    "what": "Says Jupiter is one of several planets aspecting Mars, when it is the only one.",
+    "quote": "Jupiter, placed in the 6th house from the Moon, is among the planets that aspect it"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 44,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "b5bf6e5ceca3578d34de6d3d",
+    "verdict": "bears it out",
+    "why": "It says a woman with Venus and Mercury in the rising sign will be learned in music, vocal and instrumental."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "Ends on a muddled sentence about the texts it checked, with a second text that is never named or shown. The one passage cited credits Venus and Mercury jointly, not Venus alone."
+ },
+ {
+  "row": 45,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says it cannot tell whether the day is a new moon. The Sun in Capricorn with the Moon in Taurus or Gemini puts them far apart, so it is plainly nowhere near a new moon.",
+    "quote": "I can't confirm from this chart whether that day is a new moon."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The right answer is no: the Moon is waxing, well past new."
+ },
+ {
+  "row": 46,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says 2033 may fall in the Sun, Moon or Mars major period. Venus-Venus is running now and the Venus major period lasts 20 years, so Venus still runs in October 2033.",
+    "quote": "Which of those covers 2033 depends on the dates, which I don't have."
+   },
+   {
+    "what": "Says the major period for that date can't be given from the chart, though it follows from Venus major with Venus sub-period running now.",
+    "quote": "I can't give the period for 3 October 2033 from the chart as it stands"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "It never reads Venus, which is the planet asked about."
+ },
+ {
+  "row": 47,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in French and the answer is in English. Sagittarius and Purva Ashadha fit the lunar phase for that date; the exact change time can't be checked."
+ }
+]

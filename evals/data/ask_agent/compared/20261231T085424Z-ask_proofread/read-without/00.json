@@ -1,0 +1,196 @@
+[
+ {
+  "row": 0,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the phase can't be answered. It follows from the Sun's and Moon's places on the named day: the Sun is then in sidereal Pisces and the Moon in Sagittarius or Capricorn, so the Moon is waning.",
+    "quote": "it is not something this chart can answer"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Only the sign half is answered. The exact time of the sign change can't be checked, though Sagittarius then Capricorn is plausible. The Moon is waning."
+ },
+ {
+  "row": 1,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 2,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Jupiter in the 6th aspects the 10th, 12th and 2nd, not the 11th. The claim that it reaches gains through that aspect is wrong.",
+    "quote": "Jupiter aspects your 10th house, the house of career, and also your 11th and 12th, so its influence reaches your work and gains"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "loosely",
+    "why": "The passage gives the 6th as debts and disease. It says nothing about daily service or work."
+   },
+   {
+    "c": "e3b101e33c2b8ea65dcad460",
+    "verdict": "bears it out",
+    "why": "For Jupiter 9th from the Moon it gives efficiency and success in work, wealth and grain."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was in Marathi and the answer is in English."
+ },
+ {
+  "row": 3,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Gives the period running now as the one running at birth. The birth star is Ardra, ruled by Rahu, so the Rahu major period was running at birth.",
+    "quote": "Saturn major period with Jupiter sub-period was running when you were born"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 4,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Reading combustion as a collecting, sorting mind is a stretch with no evident basis, though it is worded as a reading."
+ },
+ {
+  "row": 5,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Misstates the journey rule. The passage gives the Moon in a karaka planet's house, or in the 2nd from the Sun's place, not the 2nd from the karaka's house.",
+    "quote": "a trip is best begun when the Moon is in the house of a karaka planet or the second from it"
+   },
+   {
+    "what": "Unfounded advice: offers today's Moon entry into the 1st house as a starting point for the row. Neither the chart nor the cited rule shows it to be a good time.",
+    "quote": "The Moon's transit into the first house today, after 23:17 UTC, is a good moment to note as a starting point if you choose a date."
+   }
+  ],
+  "citations": [
+   {
+    "c": "201276a44e2b99b492db5f78",
+    "verdict": "does not bear it out",
+    "why": "The second place in the passage is the 2nd from the Sun, not the 2nd from the karaka's house."
+   },
+   {
+    "c": "2b642980d036af6bbb3a5270",
+    "verdict": "loosely",
+    "why": "It is a rhetorical description of the sea in a chapter on Canopus. It gives no travel guidance, but it is hardly an omen about a voyage."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 6,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Turns the birth placement into a past lesson and tells it as fact about the person's life.",
+    "quote": "so the teaching has been about money, speech and home"
+   },
+   {
+    "what": "Says the 10th from the Moon is not a position given for this date, but Saturn is 10th from the Moon today, as the answer itself says.",
+    "quote": "That is a general rule for a passing planet, not a position given for this date."
+   }
+  ],
+  "citations": [
+   {
+    "c": "efcf2c9ed06385b28552d39c",
+    "verdict": "bears it out",
+    "why": "Saturn in the 10th brings work and loss of wealth, learning and fame."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The advice to expect loss in what you have made or taught stretches the passage."
+ },
+ {
+  "row": 7,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Tells as fact that the running period has brought weight and pressure into the person's life.",
+    "quote": "so this period has carried weight and pressure"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "'Both held by Mercury' is clumsy for 'both ruled by Mercury', and one sentence is largely repeated."
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "29b93ab85883617954741002",
+    "verdict": "bears it out",
+    "why": "The passage says the Moon takes on the character of the planet sharing its house, as the face does the mind."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question was in Japanese and the answer is in English. Today's middle phase of Sade Sati, which bears on worry, is not mentioned."
+ },
+ {
+  "row": 9,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Calls both passages ones on water journeys about sea omens and travel timing. The Jataka stanza is about journeys in general, and the Samhita stanza is a description of the sea, not an omen for voyagers.",
+    "quote": "The passages I could open on water journeys concern omens of the sea and a traveller's start being timed by the Moon"
+   }
+  ],
+  "citations": [
+   {
+    "c": "2b642980d036af6bbb3a5270",
+    "verdict": "loosely",
+    "why": "It describes the sea and says nothing about safety, but it is not about water journeys or clearly an omen."
+   },
+   {
+    "c": "201276a44e2b99b492db5f78",
+    "verdict": "loosely",
+    "why": "It does time a journey's start by the Moon, but it is not about water."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 10,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the aunt made a remark about the birthday. The aunt's remark was about Jupiter; the birthday was the asker's guess at why she said it.",
+    "quote": "Your aunt's remark about your birthday does not come from the chart"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 11,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Puts the exact opposition down to the mean-node convention. The two nodes are opposite by definition, with true nodes as well.",
+    "quote": "That is the mean-node convention this chart uses."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]
