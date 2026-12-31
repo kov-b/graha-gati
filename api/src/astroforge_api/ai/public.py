@@ -48,6 +48,7 @@ from astroforge_api.ai import (
     claims,
     days,
     emblems,
+    grounded,
     guardrails,
     health,
     plain,
@@ -66,6 +67,7 @@ from astroforge_api.ai.ask_tools import AskTools
 from astroforge_api.ai.dates import days_named
 from astroforge_api.ai.gateway import Gateway, GatewayError, Result, cause
 from astroforge_api.ai.provider import Completion, Message
+from astroforge_api.ai.sheet import SheetTools
 from astroforge_api.config import Settings
 from astroforge_api.rag import citations, review
 from astroforge_api.rag.memory import Hit, MemoryIndex
@@ -508,6 +510,22 @@ def beside[T](work: Callable[[], T]) -> Future[T]:
         one.shutdown(wait=False)
 
 
+@dataclass(frozen=True, slots=True)
+class Judged:
+    """A form that Claude handed in, after code has read it."""
+
+    whole: str
+    #: the reply and the points that hold
+    text: str
+    #: what goes back to Claude
+    reasons: list[str]
+    said: list[guardrails.Decision]
+    report: claims.Report
+    #: whether ``text`` may be shown as it is
+    stands: bool
+    left_out: int
+
+
 class PublicAsk:
     def __init__(self, settings: Settings, gateway: Gateway | None, index: MemoryIndex | None,
                  daily: caps.DailyQuestions, monthly: caps.MonthlyTokens, rush: caps.MinuteCounts | None = None,
@@ -538,6 +556,8 @@ class PublicAsk:
         """One checked piece of writing: the model writes, code checks what it states and, with tools, the model puts a
         wrong statement right once (ADR 0130). Every token is counted. ``GatewayError`` when there is no model to ask."""
         assert self.gateway is not None  # noqa: S101 - the callers answer without a model before they come here
+        if isinstance(tools, SheetTools):
+            return self.write_grounded(system, messages, chart, tools, tell, asks)
         try:
             r = self.gateway.complete(system=system, messages=messages, max_tokens=max_tokens,
                                       tools=tools)  # fmt: skip
@@ -605,6 +625,111 @@ class PublicAsk:
             self._proofread(w, system, messages, chart, tools, tell, asks)
             if self.settings.ask_proofread and not said
             else w
+        )
+
+    def write_grounded(self, system: str, messages: list[Message], chart: positions.PublicChart, tools: SheetTools,
+                       tell: Callable[[Literal["checking", "correcting"]], None], asks: premise.Premise = premise.NOTHING) -> Written:  # fmt: skip
+        """An answer in points that name the lines they rest on (ADR 0210). Code checks the points against their lines, and the whole against the engine
+        as ever. What doesn't hold goes back once; what still doesn't is left out. Nobody is asked for a source, and nothing is sent back to be longer."""
+        assert self.gateway is not None  # noqa: S101 - the callers answer without a model before they come here
+        try:
+            r = self.gateway.complete(system=system, messages=messages, max_tokens=grounded.MAX_TOKENS, tools=tools)
+        except GatewayError as exc:
+            self.monthly.add(exc.tokens)
+            raise
+        self.count(r)
+        results = [r]
+        mark, answer = health.marked(r.completion.text), grounded.read(r.completion.text)
+        if answer is not None and mark is None:
+            mark = health.marked(answer.reply.text)
+        if mark:  # no answer to check: ``ask`` puts the fixed reply there
+            return Written(replace(r.completion, text=answer.reply.text if answer else r.completion.text), [], claims.Report(), results)  # fmt: skip
+        asked_again = [*messages, *looked_up(tools)]
+        if answer is None:  # it wrote and didn't hand in
+            r = self._in_the_form(system, asked_again)
+            results.append(r)
+            if health.marked(r.completion.text):
+                return Written(r.completion, [], claims.Report(), results)
+            answer = grounded.read(r.completion.text)
+        if answer is None:
+            raise GatewayError("no answer in the form", [r.provider], 1)
+        tell("checking")
+        now = self._judged(answer, chart, tools, asks)
+        if now.reasons and self.settings.ask_correct and self.monthly.available():
+            tell("correcting")
+            try:
+                r = self._in_the_form(system, [*asked_again, Message("assistant", answer.model_dump_json()),
+                                               Message("user", grounded.to_put_right(now.reasons))])  # fmt: skip
+            except GatewayError as exc:
+                self.monthly.add(exc.tokens)
+                log.warning(
+                    "public ask: no correction",
+                    extra={"tried": exc.tried, "attempts": exc.attempts, "why": cause(exc.why)},
+                )
+            else:
+                results.append(r)
+                if health.marked(r.completion.text) == "crisis":
+                    return Written(r.completion, [], claims.Report(), results)
+                if (second := grounded.read(r.completion.text)) is not None:
+                    then = self._judged(second, chart, tools, asks)
+                    if len(then.reasons) < len(now.reasons) or (then.reasons and not now.stands):
+                        now = then
+        if now.stands:
+            return Written(replace(r.completion, text=now.text), [], now.report, results, now.left_out)
+        said, report, text = now.said, now.report, now.whole
+        if said and said[0].check == "policy" and (left := without_the_word(text)):
+            text = left[0]
+            said, report = check(text, chart, asks=asks)
+        if said and said[0].check == "facts" and (rest := rest_of(text, chart, asks)):
+            return Written(
+                replace(r.completion, text=rest.text), [], rest.report, results, rest.left_out, rest.by_engine
+            )
+        return Written(replace(r.completion, text=text), said, report, results)
+
+    def _in_the_form(self, system: str, messages: list[Message]) -> Result:
+        assert self.gateway is not None  # noqa: S101 - it has just been asked
+        r = self.gateway.complete(
+            system=system, messages=messages, max_tokens=grounded.MAX_TOKENS, schema=grounded.Answer
+        )
+        self.count(r)
+        return r
+
+    @staticmethod
+    def _judged(
+        answer: grounded.Answer, chart: positions.PublicChart, tools: SheetTools, asks: premise.Premise
+    ) -> Judged:
+        """What of it stands: the reply with every point that holds by its lines and by the engine."""
+        points, passages = grounded.points(answer), tools.passages
+        faults = grounded.faults(answer, tools.lines, passages)
+        whole = grounded.composed(points, passages)
+        said, report = check(whole, chart, asks=asks)
+        opening = [w for w in report.wrong if w.kind == "answer"]
+        if opening and not (right := check(corrected := premise.with_the_right_word(whole, asks), chart, asks=asks))[0]:
+            whole, (said, report) = corrected, right  # "No. ... Mars is retrograde": only the first word was wrong
+            points[0] = points[0].model_copy(update={"text": premise.with_the_right_word(points[0].text, asks)})
+        reasons = [f"\u201c{p.text}\u201d: {f}" for p, f in zip(points, faults, strict=True) if f] + [
+            str(w) for w in report.wrong
+        ]
+        if said and said[0].check == "policy" and (without := policy.say_it_without(whole)):
+            reasons.append(without)
+        # what can be shown without another word from Claude: the reply, and the points that hold with it
+        reply = points[0]
+        if grounded.no_quote(faults[0]):
+            reply = reply.model_copy(update={"text": grounded.NOTHING_TO_QUOTE, "quote": ""})
+        kept = [reply]
+        for p, f in zip(points[1:], faults[1:], strict=True):
+            if not f and not check(grounded.composed([*kept, p], passages), chart, asks=asks)[0]:
+                kept.append(p)
+        text = grounded.composed(kept, passages)
+        shown, fine = check(text, chart, asks=asks)
+        return Judged(
+            whole,
+            text,
+            reasons,
+            said,
+            fine if not shown else report,
+            not shown,
+            len(points) - len(kept),
         )
 
     def _proofread(self, w: Written, system: str, messages: list[Message], chart: positions.PublicChart, tools: AskTools,
@@ -803,11 +928,15 @@ class PublicAsk:
             return PublicAnswer(care.DISTRESS_REPLY[asked.lang], "refused", "none", "-")
 
         # with tools (ADR 0128) the model searches the texts itself; without, the best passages come with the question
-        tools = (AskTools(chart, self.passages, chart.ayanamsa_name, lambda step: tell("step", step), self.stanzas)
+        kind = SheetTools if self.settings.ask_grounded else AskTools
+        tools = (kind(chart, self.passages, chart.ayanamsa_name, lambda step: tell("step", step), self.stanzas)
                  if self.settings.ask_tools else None)  # fmt: skip
+        if isinstance(tools, SheetTools):
+            tools.effort = self.settings.ask_grounded_effort
         hits = [] if tools else self.passages(asked.question)
         extra = [Message("user", passages_text(hits))] if hits else []
-        given = chart_message(chart) if tools else Message("user", chart.text)
+        given = (Message("user", "THE SHEET\n" + tools.sheet.text()) if isinstance(tools, SheetTools)
+                 else chart_message(chart) if tools else Message("user", chart.text))  # fmt: skip
         asks = premise.decide(asked.question, chart) if tools else premise.NOTHING
         read: list[Result] = []
         if tools and self.settings.ask_read and asks.undecided:
@@ -827,7 +956,9 @@ class PublicAsk:
         messages = [given, *extra, *guardrails.without_those(earlier), Message("user", asked.question)]
 
         def written(messages: list[Message]) -> Written:
-            return self.write(rules.rules_for(chart.ayanamsa_name, brief=tools is not None), messages, chart, tools,
+            system = (grounded.rules_for(chart.ayanamsa_name) if isinstance(tools, SheetTools)
+                      else rules.rules_for(chart.ayanamsa_name, brief=tools is not None))  # fmt: skip
+            return self.write(system, messages, chart, tools,
                               self.settings.llm_max_output_tokens, lambda stage: tell(stage, ""), asks)  # fmt: skip
 
         try:
@@ -870,7 +1001,15 @@ class PublicAsk:
         if not said:
             outcome: Outcome = "answered"
             text, _invalid = citations.validate(c.text, {h.id for h in hits})
-            if tools:
+            if isinstance(
+                tools, SheetTools
+            ):  # its sources were checked by their words, and the degrees it may name are the engine's
+                text = wording.tidied(text)
+                counted = positions_in(text, chart)
+                unsaid = premise.silent(text, asks)
+                text = ahead.complete(premise.complete(text, asks), chart, changes)
+                text = "\n\n".join(x for x in (text, wording.western(asked.question, chart)) if x)
+            elif tools:
                 text = wording.fitting(text, {h.id: (h.title, h.text) for h in hits})
                 text = wording.tidied(wording.without_hearsay(text, bool(hits)))
                 if (

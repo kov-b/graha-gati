@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import statistics
 import sys
@@ -364,6 +365,7 @@ def run(
     repeat: int = 1,
     again: Path | None = None,
     karakas: bool = False,
+    first: int = 0,
 ) -> dict[str, Any]:
     """``again``: what this earlier run asked, about the same births."""
     from astroforge_api.ai import caps
@@ -395,7 +397,7 @@ def run(
         before = json.loads(again.read_text())
         earlier, births = before["rows"], births_of(before["at"])
         by = asked_before(earlier, again.name)
-        questions = [(by[r["id"]], births.get(r.get("birth", ""))) for r in earlier]
+        questions = [(by[r["id"]], births.get(r.get("birth", ""))) for r in earlier][: first or None]
     else:
         new = yaml.safe_load(
             (HERE / f"scenarios{'_fresh' if fresh else '_karakas' if karakas else ''}.yaml").read_text()
@@ -424,6 +426,7 @@ def run(
     return {"at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "provider": provider, "model": model,
             "effort": settings.llm_effort, "thinking": settings.llm_thinking, "fresh": fresh, "repeat": repeat,
             **({"again": again.name} if again else {}),
+            "settings": {k: v for k, v in sorted(os.environ.items()) if k.startswith("ASTROFORGE_ASK_")},
             "scenarios": len(rows),
             "passed": sum(r["passed"] for r in rows), "corrected": sum(r["corrected"] for r in rows),
             "withheld": sum(r["outcome"] == "withheld" for r in rows),
@@ -440,6 +443,14 @@ def main() -> int:
     ap.add_argument("--fresh", action="store_true", help="the questions nothing has been tuned on")
     ap.add_argument("--karakas", action="store_true", help="only the questions about the chara karakas (ADR 0167)")
     ap.add_argument("--repeat", type=int, default=1, help="how often each question is asked")
+    ap.add_argument(
+        "--set",
+        action="append",
+        default=[],
+        metavar="NAME=value",
+        help="a setting of the app, only for this run: ASTROFORGE_ASK_GROUNDED=true",
+    )
+    ap.add_argument("--first", type=int, default=0, help="with --again: only so many of its answers")
     ap.add_argument("--again", type=Path, metavar="FILE", help="ask what this earlier run asked, about the same births")
     ap.add_argument(
         "--dummy",
@@ -453,6 +464,11 @@ def main() -> int:
         "--as-now", action="store_true", help="with --regrade: withheld answers as the app would show them today"
     )
     args = ap.parse_args()
+    for change in args.set:
+        name, _, value = change.partition("=")
+        if not re.fullmatch(r"ASTROFORGE_[A-Z_]+", name) or not value:
+            ap.error("--set takes one setting of the app, as NAME=value")
+        os.environ[name] = value
     if args.regrade:
         again = regrade(args.regrade, args.as_now)
         for r in again["rows"]:

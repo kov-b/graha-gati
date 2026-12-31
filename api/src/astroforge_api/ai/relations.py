@@ -31,7 +31,7 @@ _N: Final = r"\d{1,2}(?:st|nd|rd|th)"
 #: a graha with one of these behind it begins the next clause: "aspects the 12th house, and Rahu aspects ..."
 _ACTS: Final = r"\s+(?:also\s+|then\s+|here\s+|itself\s+)*(?:aspects|aspecting|sees|is|are|was|were|has|have|sits?|stands?|rules?|falls?|lies|casts|gives|brings|holds|joins|owns|adds|makes|shows|does|will|can)\b"
 #: one thing that is looked at: a graha, a house, a sign
-_ONE: Final = rf"(?:(?:the|your|its|natal|birth|retrograde|exalted|debilitated)\s+)*(?:(?:{_G})\b(?!['’]s?\b)(?!{_ACTS})|{_N}(?:\s+houses?)?\b(?!\s+(?:sign|lord|aspect))|house\s+\d{{1,2}}\b|(?:{_S})\b)"
+_ONE: Final = rf"(?:(?:the|your|its|natal|birth|retrograde|exalted|debilitated)\s+)*(?:(?:{_G})\b(?!['’]s?\b)(?!{_ACTS})|{_N}(?:\s+houses?)?\b(?!\s+(?:sign|lord|aspect|(?:is|are)\s+not\b|isn|aren))|house\s+\d{{1,2}}\b|(?:{_S})\b)"
 _SOME: Final = rf"{_ONE}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+|\s+as\s+well\s+as\s+){_ONE})*"
 _LOOKS: Final = r"(?:aspects|is\s+aspecting|aspecting|sees|casts\s+(?:its|a|an|his|her)\s+(?:full\s+|direct\s+|own\s+)?(?:(?:\w+|\d+\w+)\s+)?(?:aspect|glance|drishti)\s+(?:on|onto|at))"
 #: "Saturn aspects the Moon and your 4th house"
@@ -45,6 +45,12 @@ _FALLS: Final = re.compile(
 _FROM_A_SIGN: Final = re.compile(
     rf"\b(?:from|in)\s+(?:the\s+sign\s+(?:of\s+)?)?(?P<s>{_S})\b(?:\s*,)?\s+(?:it|he|she|(?:the\s+)?(?:{_G}))\s+(?:also\s+|then\s+|will\s+)*$",
     re.IGNORECASE,
+)
+#: "From Leo, Jupiter's aspects fall on the 10th"
+_FROM_IT_THE: Final = re.compile(rf"\bfrom\s+(?P<s>{_S})\b\s*,?\s*$", re.IGNORECASE)
+#: "Your Moon is in the 11th house, and Jupiter is aspected by Saturn": Jupiter, and no house named before
+_THIS_ONE_IS: Final = re.compile(
+    rf"\b(?P<g>{_G})\s+(?:is|was|are|were|stands|sits)\s+(?:also\s+|itself\s+|there\s+|here\s+)*$", re.IGNORECASE
 )
 #: "aspects the 3rd and 10th", "the 3rd and 10th from itself": counted from its own sign, and no house of the chart
 _A_COUNT: Final = re.compile(r"^(?:the\s+|its\s+)*(\d{1,2})(?:st|nd|rd|th)$", re.IGNORECASE)
@@ -359,7 +365,8 @@ def _aspects(sentence: str, reader: _Reader) -> Iterable[Found]:
         if _NOT.search(sentence[: m.start()]) or _OF_LORDS.match(after):
             continue
         who = _grahas(m["who"])
-        at = SIGNS_EN.index(m["from"].capitalize()) if m["from"] else None
+        from_ = m["from"] or ((ahead := _FROM_IT_THE.search(sentence[: m.start()])) and ahead["s"])
+        at = SIGNS_EN.index(from_.capitalize()) if from_ else None
         # "Saturn, Rahu and Ketu's aspects reach the 10th": each of them has to; onto several places, somebody
         for some in [[g] for g in who] if len(_things(m["at"])) == 1 else [who]:
             if (missed := reader.missed(some, _things(m["at"]), after, at)) and _FROM_THERE.match(after):
@@ -372,6 +379,8 @@ def _aspects(sentence: str, reader: _Reader) -> Iterable[Found]:
         ):  # "its lord Saturn in the 3rd house, aspected by Rahu": Saturn, and not the house it rules
             before = next((x for x in reversed(re.split(r",\s+", before)) if _things(x)), before)
         things = _things(before) + [f"house {n}" for n in re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)\b", before)]
+        if m["by"] and (this := _THIS_ONE_IS.search(before)):
+            things = [this["g"].capitalize()]
         things = things or _whose(before)[:1]
         if not things or _NOT.search(before):
             continue
@@ -385,7 +394,8 @@ def _aspects(sentence: str, reader: _Reader) -> Iterable[Found]:
         if not who or _NOT.search(sentence[: m.start()]) or (m["g"] and m["g"].capitalize() not in who):
             continue
         g, ns = who[0], [int(n) for n in re.findall(r"\d+", m["ns"])]
-        right = any(all(n in LOOKS_AT[w] for n in ns) for w in who)
+        # "aspects your 6th, 8th and 10th houses from there" names the chart's houses, and "the 5th and 9th from itself" doesn't
+        right = any(all(n in LOOKS_AT[w] for n in ns) or all(reader.looks(w, f"{n} house") for n in ns) for w in who)
         yield Found(
             g,
             f"aspects the {' and '.join(map(_nth, ns))} sign from itself",

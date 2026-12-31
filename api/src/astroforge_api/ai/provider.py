@@ -11,6 +11,7 @@ returns text and its token counts; the gateway computes the cost from configured
 
 from __future__ import annotations
 
+import json
 import math
 import re
 import time
@@ -214,6 +215,11 @@ class AnthropicProvider:
         sees one fills it in at once and looks nothing up, 12 times out of 12 (ADR 0134)."""
         tools.reset()
         request = self._request(system + tools.rules, messages, max_tokens) | {"tools": tools.specs}
+        final = getattr(tools, "final", "")
+        if getattr(tools, "think", False):
+            request["thinking"] = {"type": "adaptive"}
+        if effort := getattr(tools, "effort", None):
+            request["output_config"] = {"effort": effort}
         form = None if schema is None else self._form(request, schema)
         if form is not None:  # room for the calls; what it writes instead of them is thrown away
             request["max_tokens"] = min(max_tokens, self.CALLS_TOKENS)
@@ -222,6 +228,8 @@ class AnthropicProvider:
         for round_ in range(tools.max_rounds + 1):
             if round_ == tools.max_rounds or self._clock() - began > self.LOOP_SECONDS:
                 request["tool_choice"] = {"type": "none"}
+                if final:  # it can't call for the answer any more, so it writes into the form
+                    request["output_config"] = self._form(request, tools.form)  # type: ignore[attr-defined]
             held = form is not None and (round_ > 0 or "tool_choice" in request)
             if held:
                 request["output_config"], request["max_tokens"] = form, max_tokens
@@ -234,6 +242,11 @@ class AnthropicProvider:
             tokens_in, tokens_out = tokens_in + c.input_tokens, tokens_out + c.output_tokens
             read, written = read + c.cache_read_tokens, written + c.cache_written_tokens
             calls = [b for b in r.content if b.type == "tool_use"]
+            if done := next(
+                (b for b in calls if b.name == final), None
+            ):  # the answer itself comes as a call (ADR 0210)
+                c = replace(c, text=json.dumps(done.input, ensure_ascii=False))
+                break
             if r.stop_reason != "tool_use" or not calls:
                 if form is None or held:
                     break

@@ -88,6 +88,10 @@ class Settings(BaseSettings):
     ask_watch: bool = True
     #: with tools, a second Claude reads the finished answer beside the chart, and what it can prove wrong is put right (``ai/proof.py``)
     ask_proofread: bool = False
+    #: with tools, the answer rests on numbered lines and is checked against them (``ai/grounded.py``, ADR 0210)
+    ask_grounded: bool = False
+    #: how hard Claude thinks before such an answer; unset: as hard as for everything else
+    ask_grounded_effort: Literal["low", "medium", "high"] | None = None
     #: the year ahead (ADR 0134): two to five requests to the model for one reading
     year_ahead: bool = False
 

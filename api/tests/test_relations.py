@@ -239,3 +239,24 @@ def test_what_is_right_of_two_together_and_of_a_lord_passes(text):
 ])  # fmt: skip
 def test_two_that_are_never_together_and_a_lord_elsewhere_are_wrong(text):
     assert len(wrong(text)) == 1
+
+
+@pytest.mark.parametrize("text", [
+    # each of these stood in an exam of 31 December, was right, and went back to Claude for it (ADR 0210)
+    "Jupiter also aspects your 4th, 6th and 8th houses from there, which brings the work of advising toward your career.",
+    "At birth, Jupiter aspects the 4th, the 6th and the 8th from its own place.",
+    "From Cancer, Jupiter's aspects fall on the 4th, 6th and 8th houses from the ascendant, and the Moon is not among them.",
+    "Jupiter's aspects from Cancer fall on the 4th, 6th and 8th houses, and the 5th is not among them.",
+    "Your Mercury is in the 1st house from the ascendant, the house of the self, and Jupiter is aspected by Mars, which is worth noting.",
+])  # fmt: skip
+def test_houses_counted_from_the_ascendant_are_no_count_from_the_planet(text):
+    assert not wrong(text)
+
+
+@pytest.mark.parametrize("text", [
+    "Jupiter also aspects your 3rd, 6th and 8th houses from there.",
+    "From Cancer, Jupiter's aspects fall on the 5th, 6th and 8th houses from the ascendant.",
+    "Your Mercury is in the 1st house, and Jupiter is aspected by Saturn.",
+])  # fmt: skip
+def test_and_a_wrong_one_among_them_is_still_seen(text):
+    assert wrong(text)

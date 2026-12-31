@@ -176,7 +176,7 @@ class AskTools:
             self.run("sky_on_date", {"date": day.isoformat()})
         if changes := [{"graha": t.graha, **self._change(t)} for t in turns]:
             self._step(step)
-            self.found.append(json.dumps({"what": step, "changes": changes}, ensure_ascii=False))
+            self.found.append(self._told({"what": step, "changes": changes}))
         self._given, self._days_given = (list(self.steps), list(self.found)), list(self.days)
         return "LOOKED UP FOR THIS QUESTION:\n" + "\n".join(self.found) if self.found else ""
 
@@ -205,8 +205,12 @@ class AskTools:
             out = self._changes(asked)
         else:
             out = self._texts(cast("SearchClassicalTexts", asked).query)
-        self.found.append(json.dumps(out, ensure_ascii=False))
+        self.found.append(self._told(out))
         return self.found[-1]
+
+    def _told(self, out: dict[str, Any]) -> str:
+        """What the model reads of a look-up."""
+        return json.dumps(out, ensure_ascii=False)
 
     def _sky(self, day: dt.date) -> dict[str, Any]:
         _covered(day)
@@ -316,7 +320,7 @@ class AskTools:
     def open_texts(self, query: str, step: str = "The classical texts, for what the answer said of them") -> None:
         """By code, for an answer that speaks of the texts and has opened none (ADR 0137). What it said is not repeated in the
         step: it is not proven yet."""
-        self.found.append(json.dumps(self._texts(query, step), ensure_ascii=False))
+        self.found.append(self._told(self._texts(query, step)))
 
     def _texts(self, query: str, step: str = "") -> dict[str, Any]:
         hits = [self._fitting(h, query) for h in self._search(query)]
