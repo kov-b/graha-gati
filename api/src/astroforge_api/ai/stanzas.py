@@ -9,10 +9,13 @@ engine knows. So code picks the stanza, and says beside every passage about one 
 
 from __future__ import annotations
 
+import json
 import re
 from collections.abc import Iterable, Mapping
+from dataclasses import dataclass
 from functools import lru_cache
-from typing import TYPE_CHECKING, Final
+from pathlib import Path
+from typing import TYPE_CHECKING, Any, Final
 
 if TYPE_CHECKING:
     from astroforge_api.rag.memory import Hit
@@ -77,6 +80,8 @@ class Passages:
 
     def __init__(self, hits: Iterable[Hit]) -> None:
         self._table: dict[tuple[str, int], Hit] = {}
+        hits = list(hits)
+        self._by_id = {h.id: h for h in hits}
         size: dict[tuple[str, int], tuple[int, int]] = {}
         for hit in hits:
             told = told_in(hit)
@@ -89,3 +94,61 @@ class Passages:
 
     def for_passage(self, graha: str, house: int) -> Hit | None:
         return self._table.get((graha, house))
+
+    def hit(self, key: str) -> Hit | None:
+        return self._by_id.get(key)
+
+
+# ---------- a birth ----------
+@dataclass(frozen=True, slots=True)
+class OfThisReader:
+    """What the Brihat Jataka says of one placement at birth: the passage's id, and its words with the scan's misreadings put right."""
+
+    id: str
+    #: "Saturn in the 5th house at birth"
+    about: str
+    words: str
+
+
+@lru_cache(maxsize=1)
+def _births() -> dict[str, Any]:
+    """``births.json``: every planet in every house and sign, and the Moon in every star, read out of chapters 16 to 18 and 20 once and compared with
+    the scan by hand (ADR 0210). Asked for "Saturn in the tenth house", the search gave Saturn's transits and a story, and not this stanza."""
+    return dict(json.loads(Path(__file__).with_name("births.json").read_text(encoding="utf-8")))
+
+
+def _nth(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def of_a_house(graha: str, house: int) -> list[OfThisReader]:
+    """Two where the book sends its reader on: "in the remaining houses the same as the Sun"."""
+    found = _births()["house"].get(graha, {}).get(str(house))
+    if found is None:  # Rahu and Ketu: the book has no such stanza on them
+        return []
+    said = [OfThisReader(found["id"], f"{graha} in the {_nth(house)} house at birth", found["words"])]
+    if other := found.get("as"):
+        said += [
+            OfThisReader(o.id, f"the {other} in the {_nth(house)}, and so {graha} there too", o.words)
+            for o in of_a_house(other, house)
+        ]
+    return said
+
+
+def of_a_sign(graha: str, sign: str) -> list[OfThisReader]:
+    found = _births()["sign"].get(graha, {}).get(sign)
+    return [OfThisReader(found["id"], f"{graha} in {sign} at birth", found["words"])] if found else []
+
+
+def of_the_star(star: str) -> list[OfThisReader]:
+    found = _births()["star"].get(star)
+    return [OfThisReader(found["id"], f"a birth with the Moon in the star {star}", found["words"])] if found else []
+
+
+def of_the_ascendant(sign: str) -> list[OfThisReader]:
+    """The book has no stanza of its own for a rising sign; it says that the Moon's hold for it as well."""
+    rule, moon = _births()["rising"], of_a_sign("Moon", sign)
+    return [
+        OfThisReader(rule["id"], "the rising sign", rule["words"]),
+        *(OfThisReader(m.id, f"the Moon in {sign}, and so {sign} rising too", m.words) for m in moon),
+    ]

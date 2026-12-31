@@ -91,6 +91,11 @@ def _honest(sentence: str) -> bool:
     return bool(of_texts) and all(_DENIES.search(p) for p in of_texts)
 
 
+def denies_texts(sentence: str) -> bool:
+    """ "The passages I found don't speak of gamblers"."""
+    return bool(_DENIES.search(sentence) or _honest(sentence))
+
+
 def hearsay(text: str, opened: bool = False) -> list[str]:
     """The sentences that say what the texts say, in an answer that cites none of them. ``opened``: it has read some, so that it may say what
     they do not say."""

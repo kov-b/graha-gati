@@ -1,0 +1,850 @@
+{
+ "about": "The words of the Brihat Jataka (N. Chidambaram Iyer's translation of 1885) on each planet at a birth: by house (ch. 20), by sign (ch. 17, 18) and the Moon by star (ch. 16). id: the passage in the search index. words: as printed, with the scan's misreadings put right. as: this planet has the results of that one there.",
+ "house": {
+  "Sun": {
+   "1": {
+    "id": "b0c93dc71bf15265b57aa18c",
+    "words": "if at the time of birth of a person the Sun occupy the ascendant, the person will be fond of fight, slow at work, without sight and without mercy"
+   },
+   "2": {
+    "id": "b0c93dc71bf15265b57aa18c",
+    "words": "If the Sun occupy the 2nd house from the ascendant, the person will be greatly rich, will have his wealth carried away by the king and will suffer from diseases in the face"
+   },
+   "3": {
+    "id": "965142b61803a59bb8d3dff1",
+    "words": "If at the time of birth, the Sun occupy the 3rd house from the ascendant, the person will be intelligent and powerful"
+   },
+   "4": {
+    "id": "965142b61803a59bb8d3dff1",
+    "words": "if he occupy the 4th house, the person will be afflicted with grief and mental sufferings"
+   },
+   "5": {
+    "id": "965142b61803a59bb8d3dff1",
+    "words": "if he occupy the 5th house, he will have no sons and will be poor"
+   },
+   "6": {
+    "id": "965142b61803a59bb8d3dff1",
+    "words": "if he occupy the 6th house, the person will be powerful and be subjugated by his enemy"
+   },
+   "7": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "If at the time of birth of a person the Sun occupy the 7th house from the ascendant, the person will suffer disgrace at the hands of women"
+   },
+   "8": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "if he occupy the 8th house, the person will have very few sons and will become blind"
+   },
+   "9": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "if he occupy the 9th house, the person will have sons wealth and comfort"
+   },
+   "10": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "if he occupy the 10th house, the person will live in comfort and will be powerful"
+   },
+   "11": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "if he occupy the 11th house the person will be very rich"
+   },
+   "12": {
+    "id": "ca343187eb33daa83e6daef1",
+    "words": "if he occupy the 12th house he will become an apostate"
+   }
+  },
+  "Moon": {
+   "1": {
+    "id": "f46988c95f626052aff740cd",
+    "words": "If at the time of birth of a person the Moon occupy the ascendant such person will become dumb or mad or an idiot or blind or deaf; he will do mean deeds or will become a slave; if the rising sign occupied by the Moon be Cancer, Aries or Taurus the person will be rich, will have many sons and will be wealthy respectively"
+   },
+   "2": {
+    "id": "f46988c95f626052aff740cd",
+    "words": "If the Moon occupy the 2nd house from the ascendant, the person will be a man of a large family"
+   },
+   "3": {
+    "id": "f46988c95f626052aff740cd",
+    "words": "If she occupy the 3rd house, he will delight in torturing animals"
+   },
+   "4": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "if the Moon occupy the 4th house from the ascendant, the person will be happy, will have kinsmen and houses, and will be learned"
+   },
+   "5": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "if she occupy the 5th house, the person will possess intelligence, sons and the like"
+   },
+   "6": {
+    "id": "f46988c95f626052aff740cd",
+    "words": "If she occupy the 6th house, the person will be of soft body, will have a dull appetite, will be sparing in sexual union, will be cruel and will be slow at work"
+   },
+   "7": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "If at the time of birth the Moon occupy the 7th house from the ascendant, the person will be jealous of the prosperity of other men and will be lustful"
+   },
+   "8": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "If she occupy the 8th house, the person will be fickleminded and will be afflicted with diseases"
+   },
+   "9": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "If she occupy the 9th house the person will be liked by all and will have sons, kinsmen and wealth"
+   },
+   "10": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "If she occupy the 10th house, he will be successful in all places, will be virtuous, wealthy, intelligent and valorous"
+   },
+   "11": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "If she occupy the 11th house, the person will be famous and will gain wealth and the like"
+   },
+   "12": {
+    "id": "c0d4cd6f0eedf8997154f72d",
+    "words": "if she occupy the 12th house from the ascendant, the person will be wicked and of defective limbs"
+   }
+  },
+  "Mars": {
+   "1": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If at the time of birth of a person Mars occupy the ascendant, such person will possess a wounded body"
+   },
+   "2": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the 2nd house, the person will eat low meals"
+   },
+   "3": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "4": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "5": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "6": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "7": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "8": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "9": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the 9th house, the person will be a sinner"
+   },
+   "10": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "11": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "12": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the remaining houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   }
+  },
+  "Mercury": {
+   "1": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if at the time of birth of a person Mercury occupy the ascendant such person will be learned"
+   },
+   "2": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If he occupy the 2nd house, the person will be wealthy"
+   },
+   "3": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If he occupy the 3rd house the person will be wicked"
+   },
+   "4": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If he occupy the 4th house, the person will be learned"
+   },
+   "5": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If he occupy the 5th house, he will be a minister under a king"
+   },
+   "6": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "if he occupy the 6th house, he will have no enemies"
+   },
+   "7": {
+    "id": "444255ff1fa48795f012cdd6",
+    "words": "If he occupy the 7th house, he will possess a knowledge of law"
+   },
+   "8": {
+    "id": "9e46a74b92b72e55e4873159",
+    "words": "If he occupy the 8th house, the person will be renowned for his virtues"
+   },
+   "9": {
+    "id": "9e46a74b92b72e55e4873159",
+    "words": "If he occupy the 9th, 10th, 11th and 12th houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "10": {
+    "id": "9e46a74b92b72e55e4873159",
+    "words": "If he occupy the 9th, 10th, 11th and 12th houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "11": {
+    "id": "9e46a74b92b72e55e4873159",
+    "words": "If he occupy the 9th, 10th, 11th and 12th houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   },
+   "12": {
+    "id": "9e46a74b92b72e55e4873159",
+    "words": "If he occupy the 9th, 10th, 11th and 12th houses he will produce the same effects as the Sun in those places",
+    "as": "Sun"
+   }
+  },
+  "Jupiter": {
+   "1": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "learned",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "2": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "of good speech",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "3": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "a niggard",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "4": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will live in comfort",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "5": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will be intelligent",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "6": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will have no enemies",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "7": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will possess qualities superior to those of his father",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "8": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will do deeds unsuited to his rank in life",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "9": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will be a devotee",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "10": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will be possessed of wealth",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "11": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will be full of gain",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   },
+   "12": {
+    "id": "84e5b567d34cded0f11e018c",
+    "words": "will do fearful deeds",
+    "of": "If at the time of birth of a person Jupiter occupy the 12 signs from the ascendant, such person will respectively be learned, of good speech, a niggard, will live in comfort, will be intelligent, will have no enemies, will possess qualities superior to those of his father, will do deeds unsuited to his rank in life, will be a devotee, will be possessed of wealth, will be full of gain and will do fearful deeds"
+   }
+  },
+  "Venus": {
+   "1": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "If at the time of birth of a person Venus occupy the ascendant, such person will be skilled in acts of love and will live in great comfort"
+   },
+   "2": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "3": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "4": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "5": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if Venus occupy the 5th house the person will live in comfort"
+   },
+   "6": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "7": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if Venus occupy the 7th house, the person will be fond of quarrels and of sexual union"
+   },
+   "8": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "9": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "10": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "11": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   },
+   "12": {
+    "id": "118d6a7406e357369a8c81cf",
+    "words": "if he occupy the remaining houses the effects will be the same as those of Jupiter in those places",
+    "as": "Jupiter"
+   }
+  },
+  "Saturn": {
+   "1": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "If at the time of birth of a person Saturn occupy the ascendant, such person will be poor, will be afflicted with diseases and sexual passion, will be dirty will suffer much from diseases while young, and will be of indistinct speech. But if the ascendant, occupied by Saturn, be Libra, Sagittarius, Capricorn, Aquarius or Pisces, the person will be as happy as a king, will rule over a village or a town, will be learned and will possess fine limbs"
+   },
+   "2": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "3": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "4": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "5": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "6": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "7": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "8": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "9": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "10": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "11": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   },
+   "12": {
+    "id": "d3e0300e2812650cd704c8c4",
+    "words": "if Saturn occupy any of the other houses (from the 2nd to the 12th) the effects will be the same as those of the Sun in the same places",
+    "as": "Sun"
+   }
+  }
+ },
+ "sign": {
+  "Sun": {
+   "Aries": {
+    "id": "628972652a85ca1540746225",
+    "words": "A person born with the Sun in Aries but not in its exaltation degree will be of wide-spread fame, able, of wandering habits, possessed of small wealth and will carry weapons"
+   },
+   "Taurus": {
+    "id": "628972652a85ca1540746225",
+    "words": "A person born with the Sun in sign Taurus will deal in cloths, perfumes and other articles, will hate women and will be skilled in music"
+   },
+   "Gemini": {
+    "id": "da1e321b134f6970d76076cf",
+    "words": "A person born with the Sun, in sign Gemini will be learned in grammar, will be an Astrologer and will be rich"
+   },
+   "Cancer": {
+    "id": "da1e321b134f6970d76076cf",
+    "words": "A person born with the Sun in Cancer will be independent, fierce, poor, will do the work of other people and will suffer from the fatigue of foot-journey"
+   },
+   "Leo": {
+    "id": "da1e321b134f6970d76076cf",
+    "words": "A person born with the Sun in sign Leo will be fond of living in forests, mountains and cow-sheds, will be powerful and will be a fool"
+   },
+   "Virgo": {
+    "id": "da1e321b134f6970d76076cf",
+    "words": "A person born with the Sun in sign Virgo will be skilled in writing, painting, in literary productions and in mathematics, and will possess a body resembling that of a woman"
+   },
+   "Libra": {
+    "id": "da1e321b134f6970d76076cf",
+    "words": "A person born with the Sun in sign Libra will be fond of liquor or will manufacture it, will be of a wandering nature, will be an alchemist and will do wicked deeds"
+   },
+   "Scorpio": {
+    "id": "5ac20329c242019218511a47",
+    "words": "A person born with the Sun in sign Scorpio will be of a fierce nature, will thoughtlessly engage in work, will earn money by acts connected with poison and will be vastly learned in the use of arms"
+   },
+   "Sagittarius": {
+    "id": "5ac20329c242019218511a47",
+    "words": "A person born with the Sun in Sagittarius will be respected by sages, will be rich and independent and will be learned in medicine and sculpture"
+   },
+   "Capricorn": {
+    "id": "5ac20329c242019218511a47",
+    "words": "A person born with the Sun in sign Capricorn will engage in deeds unsuited to his rank in life, will be ignorant, will deal in mean articles, will possess small wealth, will be avaricious and will enjoy the property of other men"
+   },
+   "Aquarius": {
+    "id": "5ac20329c242019218511a47",
+    "words": "A person born with the Sun in sign Aquarius will engage in deeds unsuited to his rank in life, will be poor and will have no sons"
+   },
+   "Pisces": {
+    "id": "b60fb36fbd15bdc6bcce00fc",
+    "words": "A person born with the Sun in sign Pisces will become rich by dealing in the produce of water, will be respected by women, will possess a mole or other marks in the part of body corresponding to the sign occupied by the Sun and Moon together"
+   }
+  },
+  "Mars": {
+   "Aries": {
+    "id": "eb395c8c3c3862b000029a67",
+    "words": "A person born with Mars in sign Aries or Scorpio will be respected by the king, will be of a wandering nature, will be a commander of armies or a trader, will be rich, will have a body marked with wounds, will be a thief and will be in the enjoyment of the pleasures of the senses"
+   },
+   "Scorpio": {
+    "id": "eb395c8c3c3862b000029a67",
+    "words": "A person born with Mars in sign Aries or Scorpio will be respected by the king, will be of a wandering nature, will be a commander of armies or a trader, will be rich, will have a body marked with wounds, will be a thief and will be in the enjoyment of the pleasures of the senses"
+   },
+   "Taurus": {
+    "id": "eb395c8c3c3862b000029a67",
+    "words": "A person born with Mars in sign Taurus or Libra will be subject to the influence of women, will not be open to the advice of friends, will be fond of the wives of other men, will be learned in the games of magic, will adorn his person, will be of a timid nature and will have a rough body"
+   },
+   "Libra": {
+    "id": "eb395c8c3c3862b000029a67",
+    "words": "A person born with Mars in sign Taurus or Libra will be subject to the influence of women, will not be open to the advice of friends, will be fond of the wives of other men, will be learned in the games of magic, will adorn his person, will be of a timid nature and will have a rough body"
+   },
+   "Gemini": {
+    "id": "5f660752dd48d23c595da74e",
+    "words": "A person born with Mars in sign Gemini or Virgo will be of bright appearance, will have sons and no friends, will help others, will be skilled in music and fight, will be a niggard, and will be fearless and of a begging nature"
+   },
+   "Virgo": {
+    "id": "5f660752dd48d23c595da74e",
+    "words": "A person born with Mars in sign Gemini or Virgo will be of bright appearance, will have sons and no friends, will help others, will be skilled in music and fight, will be a niggard, and will be fearless and of a begging nature"
+   },
+   "Cancer": {
+    "id": "5f660752dd48d23c595da74e",
+    "words": "A person born with Mars in sign Cancer will be rich, will cross seas and earn wealth, will be of defective limbs and will be wicked"
+   },
+   "Leo": {
+    "id": "bba15d064a3238ce376f01df",
+    "words": "A person born with Mars in sign Leo will be poor, will patiently bear afflictions, will wander in the forests, will be fearless and will have few wives and children"
+   },
+   "Sagittarius": {
+    "id": "bba15d064a3238ce376f01df",
+    "words": "A person born with Mars in sign Sagittarius or Pisces will have many enemies, will be the king’s minister, will be of wide-spread fame, will be fearless and will have very few children"
+   },
+   "Pisces": {
+    "id": "bba15d064a3238ce376f01df",
+    "words": "A person born with Mars in sign Sagittarius or Pisces will have many enemies, will be the king’s minister, will be of wide-spread fame, will be fearless and will have very few children"
+   },
+   "Aquarius": {
+    "id": "bba15d064a3238ce376f01df",
+    "words": "A person born with Mars in sign Aquarius will ever suffer grief, will be poor, will wander from place to place, will be a liar, will be independent and wicked"
+   },
+   "Capricorn": {
+    "id": "bba15d064a3238ce376f01df",
+    "words": "A person born with Mars in sign Capricorn will be very rich, will have many sons and will be a king or will resemble a king"
+   }
+  },
+  "Mercury": {
+   "Aries": {
+    "id": "29d2f1120fb4088f88cbec49",
+    "words": "A person born with Mercury in sign Aries or Scorpio will be fond of gambling, of running into debt and of liquor; will be an atheist, will argue against the spirit of the Sastras, will be a thief, will be poor, will have a mean wife, will be deceitful, will be a liar and will swerve from the path of rectitude"
+   },
+   "Scorpio": {
+    "id": "29d2f1120fb4088f88cbec49",
+    "words": "A person born with Mercury in sign Aries or Scorpio will be fond of gambling, of running into debt and of liquor; will be an atheist, will argue against the spirit of the Sastras, will be a thief, will be poor, will have a mean wife, will be deceitful, will be a liar and will swerve from the path of rectitude"
+   },
+   "Taurus": {
+    "id": "29d2f1120fb4088f88cbec49",
+    "words": "A person born with Mercury in sign Taurus or Libra will be a preacher, will have many sons and wives, will ever be engaged in earning money, will be liberal in gift and will respect his preceptor"
+   },
+   "Libra": {
+    "id": "29d2f1120fb4088f88cbec49",
+    "words": "A person born with Mercury in sign Taurus or Libra will be a preacher, will have many sons and wives, will ever be engaged in earning money, will be liberal in gift and will respect his preceptor"
+   },
+   "Gemini": {
+    "id": "c7e4854df1d37866fc15bf4d",
+    "words": "A person born with Mercury in sign Gemini will be talkative, will be a liar, will be learned in the sciences, in music, in dance and in painting; will be of sweet speech and will live in comfort"
+   },
+   "Cancer": {
+    "id": "c7e4854df1d37866fc15bf4d",
+    "words": "A person born with Mercury in sign Cancer will earn money by works connected with water and will be disliked by his kinsmen"
+   },
+   "Leo": {
+    "id": "fbae216a69546da4ef5dd83b",
+    "words": "A person born with Mercury in sign Leo will be disliked by women, will be poor, will have neither comfort nor sons, will wander from place to place, will be ignorant, will be fond of women and will suffer disgrace"
+   },
+   "Virgo": {
+    "id": "fbae216a69546da4ef5dd83b",
+    "words": "A person born with Mercury in sign Virgo will be liberal in gift, will be learned, will possess many virtues, will live in comfort, will be of a patient nature, will be ingenious and fearless"
+   },
+   "Capricorn": {
+    "id": "63bb86e3f1235c62106b69cf",
+    "words": "A person born with Mercury in sign Capricorn or Aquarius will work for other men, will be poor, will be a sculptor, will run into debts and will work for no fees"
+   },
+   "Aquarius": {
+    "id": "63bb86e3f1235c62106b69cf",
+    "words": "A person born with Mercury in sign Capricorn or Aquarius will work for other men, will be poor, will be a sculptor, will run into debts and will work for no fees"
+   },
+   "Sagittarius": {
+    "id": "63bb86e3f1235c62106b69cf",
+    "words": "A person born with Mercury in sign Sagittarius will be respected by kings, will be learned in sciences and in laws"
+   },
+   "Pisces": {
+    "id": "63bb86e3f1235c62106b69cf",
+    "words": "A person born with Mercury in sign Pisces will be skilled in befriending other men, will readily discover the views of other people, and will be learned in the handicraft of men of low castes"
+   }
+  },
+  "Jupiter": {
+   "Aries": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Aries or Scorpio will be a commander of armies, will be very rich, will have many wives and children, will be liberal in gift, will have good servants, will be of a patient nature, and of bright appearance, will be happy with his wife and will be of great fame"
+   },
+   "Scorpio": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Aries or Scorpio will be a commander of armies, will be very rich, will have many wives and children, will be liberal in gift, will have good servants, will be of a patient nature, and of bright appearance, will be happy with his wife and will be of great fame"
+   },
+   "Taurus": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Taurus or Libra will be free from diseases, will live in comfort, will be rich, will have friends and sons, will be liberal in gift and will be liked by all"
+   },
+   "Libra": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Taurus or Libra will be free from diseases, will live in comfort, will be rich, will have friends and sons, will be liberal in gift and will be liked by all"
+   },
+   "Gemini": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Gemini or Virgo will have many clothes, houses, servants, sons and friends, will be a minister and will live in comfort"
+   },
+   "Virgo": {
+    "id": "17b6fe5bf5435177af1b8c5c",
+    "words": "A person born with Jupiter in sign Gemini or Virgo will have many clothes, houses, servants, sons and friends, will be a minister and will live in comfort"
+   },
+   "Cancer": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Cancer will be possessed of gems, sons, wealth, wives, influence, intelligence and comfort"
+   },
+   "Leo": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Leo will be all that has been said in the case of a person born with Jupiter in Cancer and will besides be a commander of armies"
+   },
+   "Sagittarius": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Sagittarius or Pisces will be the ruler of a province or a minister under a king or the commander of armies or will be very rich"
+   },
+   "Pisces": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Sagittarius or Pisces will be the ruler of a province or a minister under a king or the commander of armies or will be very rich"
+   },
+   "Aquarius": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Aquarius will be all that has been said in the case of a person born with the Moon in sign Cancer"
+   },
+   "Capricorn": {
+    "id": "ed2baed429d22906ab5560a3",
+    "words": "A person born with Jupiter in sign Capricorn will do deeds disgraceful to his rank in life, will possess very little wealth and will be afflicted with grief"
+   }
+  },
+  "Venus": {
+   "Aries": {
+    "id": "81e514e53047fa8e61c15e4d",
+    "words": "A person born with Venus in sign Aries or Scorpio will be fond of the wives of other men, will lose his property through their influence and will bring disgrace on his family"
+   },
+   "Scorpio": {
+    "id": "81e514e53047fa8e61c15e4d",
+    "words": "A person born with Venus in sign Aries or Scorpio will be fond of the wives of other men, will lose his property through their influence and will bring disgrace on his family"
+   },
+   "Taurus": {
+    "id": "81e514e53047fa8e61c15e4d",
+    "words": "A person born with Venus in sign Taurus or Libra will acquire wealth by his own powers, will be liked by the king, will be an important person among his kinsmen, will be a man of fame and will be fearless"
+   },
+   "Libra": {
+    "id": "81e514e53047fa8e61c15e4d",
+    "words": "A person born with Venus in sign Taurus or Libra will acquire wealth by his own powers, will be liked by the king, will be an important person among his kinsmen, will be a man of fame and will be fearless"
+   },
+   "Gemini": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Gemini will do the work of a king, will be rich and learned in music"
+   },
+   "Virgo": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Virgo, will engage in hard work"
+   },
+   "Capricorn": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Capricorn or Aquarius will be liked by all, will be subject to the influence of women and will be fond of bad women"
+   },
+   "Aquarius": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Capricorn or Aquarius will be liked by all, will be subject to the influence of women and will be fond of bad women"
+   },
+   "Cancer": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Cancer will have two wives, will be a beggar, will be timid and haughty and will suffer grief"
+   },
+   "Leo": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Leo will acquire money through women, will have an excellent wife and very few sons"
+   },
+   "Sagittarius": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Sagittarius will be possessed of excellent qualities and will be rich"
+   },
+   "Pisces": {
+    "id": "9bd1a77be2c93b5fb9785ac9",
+    "words": "A person born with Venus in sign Pisces will be learned, will be a man of authority, will be rich, will be respected by the king and will be liked by all"
+   }
+  },
+  "Saturn": {
+   "Aries": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Aries will be a fool, will wander from place to place, will be a fop and will be separated from his friends"
+   },
+   "Scorpio": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Scorpio will suffer imprisonment, will receive blows, will be indifferent to work and will be merciless"
+   },
+   "Gemini": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Gemini or Virgo will be shameless, will suffer grief, will be poor, will have no sons, will be a bad painter, will be a constable and will be a chief officer"
+   },
+   "Virgo": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Gemini or Virgo will be shameless, will suffer grief, will be poor, will have no sons, will be a bad painter, will be a constable and will be a chief officer"
+   },
+   "Taurus": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Taurus will be fond of women of low caste, will possess small wealth and will have several wives"
+   },
+   "Libra": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Libra, will be the chief of a party of men in a town or in an army or in a village and will be rich"
+   },
+   "Cancer": {
+    "id": "f3f82a1a30af55cd62b2fb2b",
+    "words": "A person born with Saturn in sign Cancer will be poor, will have very few teeth, will be separated from his mother and will have no sons"
+   },
+   "Leo": {
+    "id": "cbf27db8238d68573547f128",
+    "words": "A person born with Saturn in sign Leo will not be deserving of respect, will suffer grief, will have no sons and will carry burdens"
+   }
+  },
+  "Moon": {
+   "Aries": {
+    "id": "e4b4b092e44c6dc93b070741",
+    "words": "A person born with the Moon in sign Aries will have round red-eyes, will be fond of vegetable food and will eat hot meals but in a moderate degree; will be of a quickly relenting nature, will be fond of travels and of sexual union; will be of strong knees; will possess no permanent wealth; will be fond of fight and of women; will be skilled in befriending other men; will have disfigured nails and a wounded head; will be haughty, will be the eldest of his brothers; will have lines in his hand of the shape of the weapon known as Sakti; will be fickle-minded and will be afraid of water"
+   },
+   "Taurus": {
+    "id": "275c3a5eb50a2defb55efae5",
+    "words": "A person born with the Moon in sign Taurus will be of fine appearance and of beautiful gait; will possess large thighs and face; will possess marks on his back, face and sides, will be liberal in his gifts; will bear misfortunes; will possess great influence and authority; will have a large hump on the neck; will have daughters; will suffer from phlegmatic affections, will be separated from his kinsmen, wealth and sons; will be of agreeable manners and of patient nature; will be a great eater; will be fond of women; will be attached to his friends and will be happy both when young and old"
+   },
+   "Gemini": {
+    "id": "83f8b88e17cc5bb4eb0520de",
+    "words": "A person born with the Moon in sign Gemini will be fond of women, will be skilled in sexual union; will possess red eyes; will be learned in the Sastras; will carry messages; will possess curling hairs and a sharp intellect; will be skilled in wit, in discovering the thoughts of other men and in game; will possess beautiful features; will be of sweet speech; will be a great eater; will be fond of music, and skilled in the rules of dance; will join in sexual union with hermaphrodites; and will possess an elevated nose"
+   },
+   "Cancer": {
+    "id": "c727bd4cfb0e807003980345",
+    "words": "A person born with the Moon in sign Cancer will possess a bent body; will walk fast; will have a high hip; will be subject to the influence of women; will have an excellent friend; will be learned in Astrology; will have numerous houses, will have a wealth which will increase and decrease as the Moon; will be short; will possess a thick neck; will be capable of being won over by kind words, will be attached to his friends and will be fond of water and forests"
+   },
+   "Leo": {
+    "id": "10375280e9362b7caee57940",
+    "words": "A person born with the Moon in sign Leo will be of irascible temper, of large cheeks, broad face and brown eyes; will have very few sons; will hate women; will be fond of animal food, forests and hills; will continue angry at trifles for a long time; will be afflicted with pains caused by hunger, thirst, belly-ache, tooth-ache as well as purely mental anxieties; will be liberal in his gifts; will be bold in fight; will be of fixed principles; will be haughty and attached to his mother"
+   },
+   "Virgo": {
+    "id": "8ff36ffdad5d6f691dc8304d",
+    "words": "A person born with the Moon in sign Virgo will, out of modesty, be of mild and beautiful eyes and gait; will have his shoulders and arms sunk or depressed; will live in comfort, will be of soft body; will be truthful, will be skilled in dance, music and painting; will be learned in the Sastras; will be virtuous and intelligent, will be fond of sexual union; will enjoy the house and property of other men; will live in foreign lands; will be of sweet speech; and will have daughters and very few sons"
+   },
+   "Libra": {
+    "id": "e8bfa94cfcc29f3c6acd18ee",
+    "words": "A person born with the Moon in sign Libra will respect the Devas, Brahmins, and holy men; will be intelligent, will never covet the property of other men; will lead a religious life; will be subject to the influence of women; will be tall; will have a raised nose; will be of thin and defective limbs and fond of travels; will be rich; will be a trader; will bear the name of a Deva coupled with an excellent surname granted by a body of learned men; will be sickly; will protect his family and will be disgraced and rejected by his kinsmen"
+   },
+   "Scorpio": {
+    "id": "3059dd5280d3fc4a6f383e41",
+    "words": "A person born with the Moon in sign Scorpio will have broad eyes, a broad breast and round shanks, thighs and knees; will be separated from his parents and preceptors; will be afflicted with diseases when young; will be respected by kings, will be of brown color; will not be of a straightforward nature; will have lines in his hand and feet of the shape of the fish, the Vajrayudha or a bird; and will endeavor to conceal his sins"
+   },
+   "Sagittarius": {
+    "id": "b449cd11cf57c0f0b5db2d8f",
+    "words": "A person born with the Moon in sign Sagittarius will have a long face and neck; will inherit his father’s property; will be liberal in his gift; will be a literary author; will be powerful and skilled in speech; will have large teeth, ears, lips and nose, will engage in numerous works; will be skilled in sculpture; will have indistinct shoulders, disfigured nails and large hands; will be of a deep and inventive intellect, will be a man of right understanding; will hate his kinsmen; will never yield to compulsion but only to kind treatment"
+   },
+   "Capricorn": {
+    "id": "3219d5fbd68569331699b394",
+    "words": "A person born with the Moon in sign Capricorn will be ever attached to his wife and children; will do deeds of virtue; will have thin lower limbs, good eyes and a thin waist; will be open to advice; will be of amiable manners and slow at work; will not bear cold; will be of a wandering nature, powerful and a literary author; will be a niggard and will be attached to old women of low caste; will be shameless and merciless"
+   },
+   "Aquarius": {
+    "id": "3219d5fbd68569331699b394",
+    "words": "A person born with the Moon in sign Aquarius will have a neck like that of the Camel, a body covered with muscles, rough and covered with hair; will be tall; will have large legs, thighs, back, buttocks, face, and lower belly; will be deaf; will be attached to the wives of other men and interested in the wicked deeds of other people; will rise and fall by turns; will be fond of flowers and perfumes; and will be attached to friends and will walk without feeling tired"
+   },
+   "Pisces": {
+    "id": "37d96ad77a48fbd0fcb0db19",
+    "words": "A person born with the Moon in sign Pisces will be a dealer in the produce of the sea and a trader in general; will be fond of his wife and clothes; will have perfect limbs, a bright body, long nose and large head, will put his enemies into disgrace, will be subject to the influence of women, will have beautiful eyes, and will be fair, rich, happy and learned"
+   }
+  }
+ },
+ "star": {
+  "Ashwini": {
+   "id": "b7adee72a717805a38109b0d",
+   "words": "A person born when the Moon passes through the asterism of Aswini will be fond of ornaments, will be of fine appearance, will be popular, skilled in work and intelligent"
+  },
+  "Bharani": {
+   "id": "b7adee72a717805a38109b0d",
+   "words": "A person born when the Moon passes through the asterism of Bharani will be successful at work, truthful, free from diseases, able and free from grief"
+  },
+  "Krittika": {
+   "id": "b7adee72a717805a38109b0d",
+   "words": "A person born when the Moon passes through the asterism of Krittika will be a glutton, fond of the wives of other men, of bright appearance and of wide-spread fame"
+  },
+  "Rohini": {
+   "id": "b7adee72a717805a38109b0d",
+   "words": "A person born when the Moon passes through the asterism of Rohini will be truthful, will not covet the property of other men, will be of cleanly habits, of sweet speech, of firm views, and of fine appearance"
+  },
+  "Mrigashira": {
+   "id": "28dde0b455dbe4f0a8fa2de9",
+   "words": "A person born when the Moon passes through the asterism of Mrigasirsha will be of no firm principles, will be able, timid, of good speech, of active habits, rich and will indulge in sexual pleasures"
+  },
+  "Ardra": {
+   "id": "28dde0b455dbe4f0a8fa2de9",
+   "words": "A person born when the Moon passes through the asterism of Ardra will be insincere, of irascible temper, ungrateful, troublesome and addicted to wicked deeds"
+  },
+  "Punarvasu": {
+   "id": "417451abe176cbb1b6f850df",
+   "words": "A person born when the Moon passes through the asterism of Panarvasu will be devout and of patient habits, will live in comfort, will be good-natured, quiet, of wrong views, sickly, thirsty and pleased with trifles"
+  },
+  "Pushya": {
+   "id": "9b8840ba0b8c0ce46ab3c3bc",
+   "words": "A person born when the Moon passes through the asterism of Pushya will have a control over his desires, will be generally liked, learned in the Sastras, rich and will be fond of acts of charity"
+  },
+  "Ashlesha": {
+   "id": "9b8840ba0b8c0ce46ab3c3bc",
+   "words": "A person born when the Moon passes through the asterism of Aslesha will not be attentive to the work of other men, will be a promiscuous eater, will be sinful, ungrateful and skilled in cheating other men"
+  },
+  "Magha": {
+   "id": "ebe2cf2cc144f3833bd35f54",
+   "words": "A person born when the Moon passes through the asterism of Magha will have numerous servants, will worship the Devas and Pitris and will be engaged in important works"
+  },
+  "Purva Phalguni": {
+   "id": "ebe2cf2cc144f3833bd35f54",
+   "words": "A person born when the Moon passes through the asterism of P. Phalguni will be of sweet speech, will be liberal in his gifts, of wandering habits and will serve under kings"
+  },
+  "Uttara Phalguni": {
+   "id": "ca1d64a3169341235c886ca2",
+   "words": "A person born when the Moon passes through the asterism of U. Phalguni will be generally liked, will earn money by his learning and will live in comfort"
+  },
+  "Hasta": {
+   "id": "ca1d64a3169341235c886ca2",
+   "words": "A person born when the Moon passes through the asterism of Hasta will be of active habits, full of resources, shameless, merciless and a thief and a drunkard"
+  },
+  "Chitra": {
+   "id": "c4d56f873f3409c2c356e0cb",
+   "words": "A person born when the Moon passes through the asterism of Chittra will wear cloths and flowers of various colors and will have beautiful eyes and limbs"
+  },
+  "Swati": {
+   "id": "c4d56f873f3409c2c356e0cb",
+   "words": "A person born when the Moon passes through the asterism of Swati will be of a mild and quiet nature, will control his passion, will be skilled in trade, will be merciful, unable to bear thirst, of sweet speech and disposed to do acts of charity"
+  },
+  "Vishakha": {
+   "id": "a5b09ef28a7eae438c799b9a",
+   "words": "A person born when the Moon passes through the asterism of Visakha will be jealous of another’s prosperity, will be a niggard, of bright appearance, of distinct speech, skilled in earning money and disposed to bring about quarrels among men"
+  },
+  "Anuradha": {
+   "id": "a5b09ef28a7eae438c799b9a",
+   "words": "A person born when the Moon passes through the asterism of Anuradha will be rich, will live in foreign lands, will be unable to bear hunger and disposed to wander from place to place"
+  },
+  "Jyeshtha": {
+   "id": "5038da02bfde46f810d90168",
+   "words": "A person born when the Moon passes through the asterism of Jyeshta will have few friends, will be very cheerful, virtuous, and of irascible temper"
+  },
+  "Mula": {
+   "id": "5038da02bfde46f810d90168",
+   "words": "A person born when the Moon passes through the asterism of Moola will be haughty, rich, happy, not disposed to injure other men, of firm views and will live in luxury"
+  },
+  "Purva Ashadha": {
+   "id": "0275b6b664bc2d665f1c3360",
+   "words": "A person born when the Moon passes through the asterism of P. Ashadha will have an agreeable wife, will be proud and attached to friends"
+  },
+  "Uttara Ashadha": {
+   "id": "0275b6b664bc2d665f1c3360",
+   "words": "A person born when the Moon passes through the asterism of U. Ashadha will be obedient, will be learned in the rules of virtue, will possess many friends, will be grateful and return favors received and will be generally liked"
+  },
+  "Shravana": {
+   "id": "fb0de8a779f6d1c5ad92c3ef",
+   "words": "A person born when the Moon passes through the asterism of Sravana will be prosperous and learned, will have a liberal-minded wife, will be rich and of widespread fame"
+  },
+  "Dhanishta": {
+   "id": "fb0de8a779f6d1c5ad92c3ef",
+   "words": "A person born when the Moon passes through the asterism of Dhanishta will be liberal in gifts, rich, valiant, fond of music and will be a niggard"
+  },
+  "Shatabhisha": {
+   "id": "9b443385906a15362b0a26a5",
+   "words": "A person born when the Moon passes through the asterism of Satabhishak will be harsh in his speech, will be truthful, will suffer grief will conquer his enemies, will thoughtlessly engage in work and will be of independent ways"
+  },
+  "Purva Bhadrapada": {
+   "id": "9b443385906a15362b0a26a5",
+   "words": "A person born when the Moon passes through the asterism of P. Bhadrapada will suffer from grief, will place his wealth at the disposal of his wife, will be of distinct speech, will be skilled in earning money and will be a niggard"
+  },
+  "Uttara Bhadrapada": {
+   "id": "063f9cbd05447924daec7bbc",
+   "words": "A person born when the Moon passes through the asterism of U. Bhadrapada will be an able speaker, will be happy, will possess children and grandchildren, will conquer his enemies and will be virtuous"
+  },
+  "Revati": {
+   "id": "063f9cbd05447924daec7bbc",
+   "words": "A person born when the Moon passes through the asterism of Revati will possess perfect limbs, will be liked by all the people, will be deeply learned, will never covet the property of other men and will be rich"
+  }
+ },
+ "rising": {
+  "id": "2fd4c765e891dcec7ea48269",
+  "words": "The effects described for the several signs of the zodiac when the Moon occupies them or when they are aspected by planets also apply to the rising sign"
+ }
+}
