@@ -1,63 +1,49 @@
-// One saved answer on Astro AI: it is held against the made-up person's chart every time, and only what agrees gets its tick.
+// One saved answer on Astro AI, as the app gave it. Whether it is right is held in api/tests/test_example_answer.py.
 import { readFileSync } from 'node:fs';
-import '../src/engine/index';
-import { init } from '../src/engine/ephemeris';
-import { initTzHist } from '../src/engine/timezones';
-import type { Engine } from '../src/engine';
-import { bindEngine } from '../src/ui/core-state';
-import { ANSWER, exampleChart, exampleHTML, QUESTION } from '../src/ui/example-answer';
-import type { Chart } from '../src/ui/launch-end';
+import EXAMPLE from '../src/ui/example-answer.json';
+import { exampleHTML, type Example } from '../src/ui/example-answer';
 
-const CHART: Chart = { rising: 4, signs: { Moon: 1, Venus: 3 } };
-const read = (chart: Chart | null) => {
+const SAID: Example = {
+  try: 2,
+  at: '2027-01-01T09:30:00+00:00',
+  question: 'My Sun is in Leo, isn’t it?',
+  answer: 'No, it is in <b>Cancer</b>.\n\nThat is the 12th house.',
+  facts: [{ id: 'P-Sun', says: 'Sun at birth: Cancer & the 12th house.' }],
+  checked: 2,
+  positions: 3,
+};
+const read = (open: boolean, one?: Example) => {
   const box = document.createElement('div');
-  box.innerHTML = exampleHTML(chart);
+  box.innerHTML = exampleHTML(open, one);
   return box;
 };
-const ticks = (chart: Chart | null) => [...read(chart).querySelectorAll('.k-true')].map((m) => m.textContent);
 
-it('gives the words exactly as Claude wrote them on 26 December 2026', () => {
-  expect(read(CHART).querySelector('blockquote')!.textContent).toBe(
-    'The Moon sits in your 10th house, the part of the chart about work and public standing, and it is strong there. Your 10th house is Taurus, and its ruler Venus sits in your 12th house, which points to work that is steady and behind the scenes rather than loud.',
+it('shows the whole answer and nothing else than the app gave', () => {
+  const box = read(true);
+  expect([...box.querySelectorAll('blockquote p')].map((p) => p.textContent).join('\n\n')).toBe(EXAMPLE.answer);
+  expect([...box.querySelectorAll('.k-facts li')].map((li) => li.textContent)).toEqual(
+    EXAMPLE.facts.map((f) => f.says),
   );
+  expect(box.textContent).toContain(EXAMPLE.question);
+  expect(box.textContent).toContain(`Positions checked: ${EXAMPLE.checked} of ${EXAMPLE.positions}`);
 });
 
-it('ticks the three places that the chart agrees with, and none that it does not', () => {
-  const places = [
-    'Moon sits in your 10th house',
-    'Your 10th house is Taurus',
-    'its ruler Venus sits in your 12th house',
-  ];
-  expect(ANSWER.filter((part) => part.says)).toHaveLength(3);
-  expect(ticks(CHART)).toEqual(places);
-  expect(ticks({ rising: 4, signs: { Moon: 1, Venus: 5 } })).toEqual(places.slice(0, 2));
-  expect(ticks(null)).toEqual([]); // the engine isn't there: nothing is claimed
+it('says when, about whom and which try it was, and takes no word for a tag', () => {
+  const box = read(true, SAID);
+  expect(box.textContent).toContain('Asked on 1 January 2027 about a made-up person');
+  expect(box.textContent).toContain('the second answer it gave, because something in the first was wrong');
+  expect(box.querySelector('blockquote')!.textContent).toBe('No, it is in <b>Cancer</b>.That is the 12th house.');
+  expect(box.querySelector('blockquote b')).toBeNull();
+  expect(read(true, { ...SAID, try: 1 }).textContent).toContain('This is the first answer it gave, and it is whole');
 });
 
-it('works the made-up chart out with the engine, whatever ayanamsa is set', () => {
-  const data = (name: string) =>
-    JSON.parse(readFileSync(`../engine/src/astrology_core/data/${name}.json`, 'utf8')).data;
-  init(data('ephemeris'));
-  initTzHist(data('tzhist'));
-  const GG = (window as unknown as { GG: Engine }).GG;
-  bindEngine(GG, { ascendant: () => 4 * 30 + 4.6 } as unknown as Parameters<typeof bindEngine>[1]);
-  const demo = readFileSync('page/demo.js', 'utf8');
-  window.GG_EXAMPLE = new Function(`return ${/var birth = (\{.*\});/.exec(demo)![1]}`)();
-  expect(exampleChart()).toEqual(CHART);
-  GG.setAyanamsa(Object.keys(GG.AYANAMSAS).at(-1)!);
-  expect(exampleChart()).toEqual(CHART);
-});
-
-it('says whose chart it is and from when, stays closed until somebody opens it, and stands under the box', () => {
-  const box = read(CHART);
-  const fold = box.querySelector('details')!;
-  expect(fold.open).toBe(false);
-  expect(fold.querySelector('summary')!.textContent).toBe('An answer, as an example');
-  expect(box.textContent).toContain('on 26 December 2026, about a made-up person');
-  expect(box.textContent).toContain('5 of 6 such places, and all 5 were right');
+it('is open until somebody asks something of their own, and stands under the box', () => {
+  expect(read(true).querySelector('details')!.open).toBe(true);
+  expect(read(false).querySelector('details')!.open).toBe(false);
+  expect(read(true).querySelector<HTMLDetailsElement>('.k-facts')!.open).toBe(false);
   const page = readFileSync('src/ui/split/kundali.js', 'utf8');
-  expect(page).toContain(QUESTION); // it can be asked there as well
+  expect(page).toContain('exampleHTML(!V.kAskLog.length)');
   expect(page.indexOf('exampleHTML(')).toBeGreaterThan(page.indexOf('id="kAskIn"'));
   // nothing of it on the first page (ADR 0198)
-  expect(readFileSync('page/index.html', 'utf8')).not.toContain('behind the scenes');
+  expect(readFileSync('page/index.html', 'utf8')).not.toContain(EXAMPLE.answer.slice(0, 40));
 });

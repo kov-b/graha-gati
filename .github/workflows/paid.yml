@@ -8,7 +8,7 @@ on:
       module:
         description: "Which script. Each has a limit of its own in dollars and says at its top what it costs"
         type: choice
-        options: [evals.proofread, evals.exam, evals.reading, evals.compare_versions, evals.second_look, exam-auditor/benchmark/run.py]
+        options: [evals.example_answer, evals.proofread, evals.exam, evals.reading, evals.compare_versions, evals.second_look, exam-auditor/benchmark/run.py]
       args:
         description: "Its options, such as --part practice --effort medium"
         default: ""
@@ -65,6 +65,7 @@ jobs:
           BRANCH: results/paid-${{ github.run_id }}
         run: |
           git add evals/data exam-auditor/benchmark
+          if [[ -f web/src/ui/example-answer.json ]]; then git add web/src/ui/example-answer.json; fi # the example that Astro AI shows
           if git diff --cached --quiet; then echo "No results were written."; exit 0; fi
           # Money was spent on them. So they are in the log as well, should the push fail.
           echo "::group::The results, packed: base64 -d | tar xz"

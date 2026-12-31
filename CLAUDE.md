@@ -10,7 +10,7 @@ Read `docs/how-it-works.md` first. It takes five minutes.
 - `make check`: everything the automatic checks run. Free. Run it before you say something works
 - `make gate`: after any change of a prompt, a rule, the model or the search
 - `make run`: the service at http://localhost:8080. Without a key a stand-in answers
-- `make exam`: calls Claude and costs money. Ask first
+- `make exam` and `make example`: call Claude and cost money. Ask first
 - `uv run pytest api/tests/test_claims.py -q`: one file. `cd web && npx vitest run tests/first.test.ts`: the same for the page
 
 ## Layout
