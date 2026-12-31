@@ -1,0 +1,125 @@
+[
+ {
+  "row": 0,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The 2027 dates are not on the page. They agree with the known sidereal positions: Jupiter goes back to Cancer and returns to Leo in late June, and the Sun is in Leo from mid-August to mid-September."
+ },
+ {
+  "row": 1,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Kannada, answered in English. The Western sign Aquarius follows from the Sun's place in Shravana."
+ },
+ {
+  "row": 2,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The positions are right, but none is related to the person's houses or Moon, although the question said 'for me'."
+ },
+ {
+  "row": 3,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says the Moon is in the 10th house today. It is in Virgo, the 9th, until 23:17 UTC and only then moves to Libra, the 10th. Only Venus is in the 10th for nearly all of the day.",
+    "quote": "Today the Moon and Venus are in that house."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 4,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "8c5bb9878549609d49098241",
+    "verdict": "loosely",
+    "why": "The passage does list painting among occupations in the chapter on avocations. It says nothing about Venus or this chart, so it does not support the conclusion that art is close to the person's public work."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Asked in Dutch, answered in English. The answer on what the old books say about artists is very thin, and the claim that a shift from a disciplined career is 'fitting' has little shown behind it."
+ },
+ {
+  "row": 5,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "644d57e44a9e5335a8d3c242",
+    "verdict": "does not bear it out",
+    "why": "It stands behind 'Your chart has them far apart', which the passage says nothing about. It does support the earlier sentence that Venus and Saturn are each listed as the other's friend."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The citation is in the wrong place."
+ },
+ {
+  "row": 6,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Saturn in Gemini and direct on 18 September 2032 is not on the page. It agrees with what can be derived of Saturn's motion."
+ },
+ {
+  "row": 7,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says no special Mars yoga is formed. The Moon in the 11th and Mars in the 5th aspect each other, which is the usual Chandra-Mangala yoga by mutual aspect.",
+    "quote": "No special Mars yoga is formed in your chart."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Punjabi, answered in English."
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Jupiter in Scorpio and Saturn in Cancer are too far apart to have shared a sign within that month."
+ },
+ {
+  "row": 9,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The station date is not on the page. 9 February 2027 in sidereal Aquarius agrees with what can be derived; the exact minute can't be checked."
+ },
+ {
+  "row": 10,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "States the effect of the periods as a sure outcome rather than as a reading.",
+    "quote": "so this period brings career and standing forward. Ketu sits in your 4th house at birth, so it brings home and peace of mind forward."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "A range is rightly given instead of an exact month. The second half is weak: the chart does show Rahu and Ketu opposite each other and aspecting each other, which the answer leaves out."
+ },
+ {
+  "row": 11,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Sun is in sidereal Leo from about 17 August to 17 September, and Leo is the 11th from Libra."
+ }
+]
