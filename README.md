@@ -2,9 +2,11 @@
 
 <picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 39 of 48 replies right, read blind. 23,864 mistakes planted as a test. 1,899 answers kept as evidence. US$1.78 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
 
-[**Open the site**](https://graha-gati.onrender.com) · [Try it from Claude Code](#check-it-in-three-steps) · [Results, also the bad ones](#results-and-what-they-dont-say)
+[**Open the site**](https://graha-gati.onrender.com) · [**See one answer, and what it rests on**](https://graha-gati.onrender.com/?example=1) · [Try it from Claude Code](#check-it-in-three-steps) · [Results, also the bad ones](#results-and-what-they-dont-say)
 
 A language model explains a birth chart fluently and puts Saturn in the wrong house. Any assistant that talks about exact data can do that, and mostly nobody notices. Here it can be measured. **An engine computes every fact, Claude writes the words, and code compares the two before you read them.**
+
+It isn't about stars. An invoice, a tariff and a delivery date have the same problem. [One page for your own data](docs/for-your-own-data.md) says when this fits, what it costs, how to begin and what it misses.
 
 ## What is built with Claude
 
