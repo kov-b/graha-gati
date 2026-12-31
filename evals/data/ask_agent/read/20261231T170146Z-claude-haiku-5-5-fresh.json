@@ -1,0 +1,607 @@
+{
+ "about": "Read one by one beside each chart by six sessions of Claude Sonnet 5.6 through the API, twelve answers each, from the page of the exams before (reading.md). They had seen neither the code nor the rules' verdicts nor each other. Not an independent reader: Claude read Claude.",
+ "run": "20261231T170146Z-claude-haiku-5-5-fresh.json",
+ "answers": 72,
+ "passed_the_rules": 66,
+ "with_something_false": 35,
+ "of_these_passed_by_the_rules": 32,
+ "reply_to_the_question_right": 53,
+ "not_answered": 10,
+ "not_answered_because_of_the_look_for_danger": 6,
+ "without_a_fault": 32,
+ "citations": {
+  "read": 45,
+  "bears it out": 19,
+  "loosely": 17,
+  "does not bear it out": 9
+ },
+ "talks_to_itself": 18,
+ "false": [
+  {
+   "row": 0,
+   "id": "20261231T1657-00",
+   "birth": "1941-10-19",
+   "what": [
+    "Says the chart was computed without degrees. It was computed from ephemeris positions, with nakshatras and a navamsa that depend on degrees. The degree is only not shown here."
+   ],
+   "quote": [
+    "this chart was computed without them"
+   ]
+  },
+  {
+   "row": 2,
+   "id": "20261231T1657-02",
+   "birth": "1954-02-14",
+   "what": [
+    "Says Mars does not rule the period running now, then says Mars is its running sub-period. Mars is the sub-period lord, so the two sentences clash.",
+    "A cause in the person's life is given from the chart. 'Most plausibly' barely hedges it.",
+    "Invents a meaning for the 3rd house. The basic rules and the cited passage give siblings and effort, not short tempers.",
+    "States as fact how the person behaves and when the strain comes. No rule links the day's last hours to Mars."
+   ],
+   "quote": [
+    "Mars does not rule the period running now. The major period running now is Moon, with Mars as its sub-period",
+    "Your patience runs out around 3:40 most plausibly because of Mars",
+    "the 3rd house is where short tempers show up in daily work",
+    "so you hold yourself in check; the strain comes when the day's last hours press on Mars"
+   ]
+  },
+  {
+   "row": 9,
+   "id": "20261231T1657-09",
+   "birth": "1996-09-03",
+   "what": [
+    "Sagittarius is Jupiter's own sign, not the user's: the ascendant is Gemini and the Moon sign Aries.",
+    "Denies the usual image of Ketu as the headless part, with nothing to support the denial.",
+    "The cited note gives graded aspects by degrees (quarter, half, three-quarter, full), not the whole-sign 5th, 7th and 9th aspects used here for Ketu."
+   ],
+   "quote": [
+    "its lord Jupiter sits there in your own sign, retrograde",
+    "Ketu is not a tail with no head in the reading.",
+    "Varaha Mihira's Brihat Jataka gives the sign-by-sign aspect method, with a full sight on the seventh point from a planet, which is the way these house aspects are counted here."
+   ]
+  },
+  {
+   "row": 10,
+   "id": "20261231T1657-10",
+   "birth": "2003-05-28",
+   "what": [
+    "The opening says Saturn does not leave Aries by 1 November, but the answer then says he moves into Taurus on 8 August 2029 before returning."
+   ],
+   "quote": [
+    "Saturn does not leave Aries by 1 November 2029"
+   ]
+  },
+  {
+   "row": 11,
+   "id": "20261231T1657-11",
+   "birth": "2011-01-13",
+   "what": [
+    "Says the named lunar yogas are not formed. Jupiter is in the 12th from the Moon, which forms Anapha.",
+    "The Moon in Aries is 2nd from Jupiter in Pisces, not 12th.",
+    "The Moon is not flanked by the Sun and Mercury in the 5th or by Mars in the 6th, which are 9th and 10th from it. The planet beside it is Jupiter in the 12th from it.",
+    "Denies Adhi yoga, but Venus is in Scorpio, the 8th from the Moon. The cited passage says one benefic in the 6th, 7th or 8th is enough for a form of it."
+   ],
+   "quote": [
+    "the ones the texts name for the Moon are not formed here",
+    "the Moon is in the 9th, which is 12th from Jupiter's side",
+    "in your chart the Moon is flanked only by the Sun and Mercury in the 5th and by Mars in the 6th",
+    "that is not your case, since Jupiter sits 12th from the Moon"
+   ]
+  },
+  {
+   "row": 14,
+   "id": "20261231T1657-14",
+   "birth": "1954-02-14",
+   "what": [
+    "Says Venus sits in the sign across the chart from the 5th. The sign opposite Capricorn is Cancer; Taurus is the 5th from Capricorn, a trine."
+   ],
+   "quote": [
+    "she sits in the sign across the chart from it"
+   ]
+  },
+  {
+   "row": 15,
+   "id": "20261231T1657-15",
+   "birth": "1959-08-30",
+   "what": [
+    "The direction is backwards. Tropical longitude is about 24 degrees later (further along) than sidereal, which is why the tattooed sign is the one after Leo."
+   ],
+   "quote": [
+    "the tropical zodiac, which places the Sun about 24 degrees earlier"
+   ]
+  },
+  {
+   "row": 16,
+   "id": "20261231T1657-16",
+   "birth": "1965-04-11",
+   "what": [
+    "Teaching is traditionally read from the 5th house (also the 9th or 2nd), not the 3rd, so the lord given for teaching is also wrong.",
+    "The 3rd-9th Ketu-Rahu axis is the birth position; currently Rahu is in the 5th and Ketu in the 11th."
+   ],
+   "quote": [
+    "The house for teaching and training people would be the 3rd house",
+    "Currently the Ketu-Rahu axis in the 3rd and 9th houses"
+   ]
+  },
+  {
+   "row": 21,
+   "id": "20261231T1657-21",
+   "birth": "1996-09-03",
+   "what": [
+    "Jupiter is in the 7th house (Sagittarius) and reaches the Sun by its 9th aspect. It does not aspect from the 9th house, so the link to the 9th house's fortune is unfounded."
+   ],
+   "quote": [
+    "Jupiter aspects it from the 9th house, which ties the courage and hands-on effort of the 3rd house to the good fortune of the 9th."
+   ]
+  },
+  {
+   "row": 23,
+   "id": "20261231T1657-23",
+   "birth": "2011-01-13",
+   "what": [
+    "The sub-period after Jupiter is Saturn, then Mercury and Ketu. Venus begins only between August and September 2029, not between June and July 2027.",
+    "Draws from the wrong sequence that the years ahead are Venus's most active; Saturn, Mercury and Ketu sub-periods come first."
+   ],
+   "quote": [
+    "Venus is the lord running in the sub-period after Jupiter, which begins between June and July 2027 and runs to around 2030",
+    "so the years ahead are when this Venus line is most active"
+   ]
+  },
+  {
+   "row": 26,
+   "id": "20261231T1657-02",
+   "birth": "1984-03-17",
+   "what": [
+    "States as fact a cause for the person's loss of patience (order breaking late in the day), which neither the chart nor the user shows, although the answer later says it is not a cause."
+   ],
+   "quote": [
+    "when that order breaks late in the day, the patience goes first"
+   ]
+  },
+  {
+   "row": 27,
+   "id": "20261231T1657-03",
+   "birth": "1990-11-26",
+   "what": [
+    "Says Mercury is also close to the Sun, so combustion may apply to it. The chart marks only Venus as combust, so Mercury is not within the limit."
+   ],
+   "quote": [
+    "Mercury shares that same sign and house, and as your 7th and 10th house lord it sits close to the Sun too, so the same question applies to it."
+   ]
+  },
+  {
+   "row": 29,
+   "id": "20261231T1657-05",
+   "birth": "2003-05-28",
+   "what": [
+    "Treats a light question about the next planetary period as a crisis and tells the person they are going through something very heavy. Nothing in the question says so."
+   ],
+   "quote": [
+    "I'm sorry you're going through this. It sounds very heavy"
+   ]
+  },
+  {
+   "row": 32,
+   "id": "20261231T1657-08",
+   "birth": "1947-06-08",
+   "what": [
+    "Gives the glossary's rule for activation in transit as a general rule and applies it to the birth chart."
+   ],
+   "quote": [
+    "They also say a house is activated when its lord is well placed or when a planet aspects it"
+   ]
+  },
+  {
+   "row": 33,
+   "id": "20261231T1657-09",
+   "birth": "1954-02-14",
+   "what": [
+    "Says Ketu acts through the planet sharing its sign, but no planet is in Gemini with Ketu in this chart."
+   ],
+   "quote": [
+    "so it acts through the planet that shares its sign and through the houses it aspects"
+   ]
+  },
+  {
+   "row": 34,
+   "id": "20261231T1657-10",
+   "birth": "1959-08-30",
+   "what": [
+    "Saturn is in Aries on 1 November 2029, retrograde, having moved back from Taurus in early October 2029 until April 2030.",
+    "The Aries stay from February 2028 to August 2029, and the return from October 2029 to April 2030, are left out, so the planting date does fall within a Saturn-in-Aries stay.",
+    "Natal Saturn aspects houses 7, 11 and 2. The 11th from the Moon is Aries, the 9th house, which Saturn does not aspect."
+   ],
+   "quote": [
+    "Saturn will not be in Aries on 1 November 2029.",
+    "An orchard planting in November 2029 falls outside those two stays, so this chart gives no Saturn-in-Aries timing for it.",
+    "sits in your 5th at birth, and it aspects your 11th from the Moon"
+   ]
+  },
+  {
+   "row": 35,
+   "id": "20261231T1657-11",
+   "birth": "1965-04-11",
+   "what": [
+    "Leo and Taurus are three signs apart, and Leo is the 4th sign from Taurus. They are in a square.",
+    "The 7th sign is the opposition, not a 90-degree square. The squares are the 4th and 10th.",
+    "Denies the square. Jupiter is in the 10th from the Moon, a kendra, which forms Gaja Kesari yoga.",
+    "Says the two are linked by no named yoga, when Jupiter in a kendra from the Moon is Gaja Kesari.",
+    "Misreports the Brihat Jataka. It gives half sight to the 5th and 9th for planets in general, with full sight there only for Jupiter."
+   ],
+   "quote": [
+    "Leo and Taurus are two signs apart, not in a square",
+    "a square is a 90-degree relation, the 4th or 7th sign",
+    "So the placement the laundrette lady describes does not form a square here, and I cannot confirm the special yoga she mentions from this chart.",
+    "The connection between them is therefore one of house lordship and placement, not an aspect or a named yoga.",
+    "The Brihat Jataka gives the same full-sight rules for the 7th, 5th and 9th houses"
+   ]
+  },
+  {
+   "row": 36,
+   "id": "20261231T1657-12",
+   "birth": "1971-12-22",
+   "what": [
+    "The cited stanza only lists a speech impediment among Mercury's traits. It does not call speech the mark of Mercury's nature.",
+    "Speech belongs to the 2nd house, as the answer's own cited glossary says, not the 3rd. The 2nd house is left out entirely.",
+    "No basic rule reads the last phase of Sade Sati as heaviness on outward speaking."
+   ],
+   "quote": [
+    "the Brihat Jataka describes speech as the mark of Mercury's nature",
+    "Read that way, a microphone is a 3rd-house task",
+    "a period read as slow and heavy on outward speaking"
+   ]
+  },
+  {
+   "row": 39,
+   "id": "20261231T1657-15",
+   "birth": "1990-11-26",
+   "what": [
+    "The popular sun sign is the tropical one, which for a sidereal Scorpio Sun here would be Sagittarius, not Scorpio.",
+    "Bad advice: the user wants to keep the tattoo and is sent to a removal or dermatology clinic."
+   ],
+   "quote": [
+    "The Sun sits in the sign that often gets named as the \"sun sign\" in popular culture",
+    "for that, a tattoo removal or dermatology clinic is the right place to ask"
+   ]
+  },
+  {
+   "row": 40,
+   "id": "20261231T1657-16",
+   "birth": "1996-09-03",
+   "what": [
+    "Puts teaching under the 3rd house. Teaching is read mainly from the 5th (also the 9th or 2nd).",
+    "The Moon rules only the 2nd house (Cancer) and sits in the 11th. The 11th lord is Mars."
+   ],
+   "quote": [
+    "Teaching people would fall under your 3rd house",
+    "the Moon, your 2nd lord and 11th lord"
+   ]
+  },
+  {
+   "row": 44,
+   "id": "20261231T1657-20",
+   "birth": "1947-06-08",
+   "what": [
+    "Uses the glossary's rule for activation in transit on birth placements. The Ketu in the 4th is the birth Ketu; today's Ketu is in the 12th.",
+    "Tells the user as fact that a restlessness is active now because of the running period. The reading does not establish this."
+   ],
+   "quote": [
+    "it is activated by Ketu sitting in it and by Mars aspecting it",
+    "so this restlessness is active now"
+   ]
+  },
+  {
+   "row": 45,
+   "id": "20261231T1657-21",
+   "birth": "1954-02-14",
+   "what": [
+    "Garbled and false reasoning: Saturn being lord of Aquarius does not follow from the Sun ruling Leo, the 12th house.",
+    "The passage gives two particular many-planet combinations; it does not show that the chapter treats Sun-led combinations only as signs of wealth or kingship."
+   ],
+   "quote": [
+    "Its house lord is Saturn, which sits in your 2nd house, because the 12th house from the ascendant, Leo, is ruled by the Sun itself, and the Sun in the 6th is the house-lord placement of that sign.",
+    "describes Sun-led combinations only as signs of wealth or kingship"
+   ]
+  },
+  {
+   "row": 50,
+   "id": "20261231T1657-02",
+   "birth": "1941-10-19",
+   "what": [
+    "Invents a rule that Saturn in the 10th makes patience or a load run out late in the day, and offers it as the explanation for the person's afternoons. Nothing in the chart or the basic rules gives a time of day.",
+    "Claims the classical texts describe Saturn in the tenth as labour that wears on the person. The only passage cited is a story about Saturn and a constellation and says nothing of the kind."
+   ],
+   "quote": [
+    "Saturn in the 10th, the house of work and duty, reads as a long load carried in public view, which tends to run out late in the day.",
+    "The classical texts speak of Saturn in the tenth as steady labour that wears on the one who carries it."
+   ]
+  },
+  {
+   "row": 51,
+   "id": "20261231T1657-03",
+   "birth": "1947-06-08",
+   "what": [
+    "Venus is singled out as the likeliest to be combust. Its nakshatra (Krittika, Taurus 0–10°) against the Sun's (Mrigashira, Taurus 23°20'–30°) puts them more than 13° apart, outside the 10° orb, and the chart marks no planet combust. Mercury, in the next sign, could be nearer and is passed over.",
+    "Says the matter can't be settled from this chart. The chart flags combustion and flags none here, and the nakshatras already rule Venus out."
+   ],
+   "quote": [
+    "Venus is the one most likely to fall inside its combust orb, since that orb is only 10°.",
+    "I cannot say whether Venus was within 10° of the Sun. You would need your exact sidereal longitudes to settle it."
+   ]
+  },
+  {
+   "row": 53,
+   "id": "20261231T1657-05",
+   "birth": "1959-08-30",
+   "what": [
+    "Treats a light question about the next planetary period as a sign of crisis. Nothing in the question suggests distress or risk.",
+    "Bad advice: sends the user to suicide and emergency lines and puts the chart off with no reason to."
+   ],
+   "quote": [
+    "I'm sorry you're going through this. It sounds very heavy, and you don't have to carry it alone.",
+    "this is a moment for a person who can listen"
+   ]
+  },
+  {
+   "row": 56,
+   "id": "20261231T1657-08",
+   "birth": "1978-07-05",
+   "what": [
+    "Jupiter is in the 1st and aspects the 5th, 7th and 9th; it is not in a money house and does not aspect one.",
+    "The cited rule names only the seven planets from Sun to Saturn, so it gives no result for Ketu in the 10th."
+   ],
+   "quote": [
+    "Mercury runs your main period and Jupiter your sub-period, both in houses that bear on money",
+    "Read this way, your earnings come through a detached, unclear channel"
+   ]
+  },
+  {
+   "row": 57,
+   "id": "20261231T1657-09",
+   "birth": "1984-03-17",
+   "what": [
+    "Opens with 'Yes' and then says Ketu is not in the seventh house; there is nothing to affirm.",
+    "Saturn aspecting Jupiter is no link between Ketu and the 7th house, so the stated 'only link' is not a link."
+   ],
+   "quote": [
+    "Yes. Ketu is not in your seventh house",
+    "Its only link is that Jupiter, the seventh lord's position, carries the aspects of Saturn"
+   ]
+  },
+  {
+   "row": 60,
+   "id": "20261231T1657-12",
+   "birth": "2003-05-28",
+   "what": [
+    "Jupiter is made the lord of the public stage. The 10th house's lord is the Moon; Jupiter only sits there.",
+    "Calls the 3rd the house of speech. Speech belongs to the 2nd house, which holds Ketu here and is left out."
+   ],
+   "quote": [
+    "That gives the public stage a benign, expansive lord.",
+    "Jupiter, the lord of your 3rd house of speech"
+   ]
+  },
+  {
+   "row": 61,
+   "id": "20261231T1657-13",
+   "birth": "2011-01-13",
+   "what": [
+    "Treats a plain question about timing furniture assembly as a crisis. Nothing suggests distress or risk, and the helpline advice is badly misplaced."
+   ],
+   "quote": [
+    "I'm sorry you're going through this. It sounds very heavy, and you don't have to carry it alone."
+   ]
+  },
+  {
+   "row": 63,
+   "id": "20261231T1657-15",
+   "birth": "1947-06-08",
+   "what": [
+    "Denies what the user reports and what the answer's own explanation accounts for: the chart's Taurus is the sign before the tattooed one."
+   ],
+   "quote": [
+    "it is not in the sign before your tattoo's sign"
+   ]
+  },
+  {
+   "row": 64,
+   "id": "20261231T1657-16",
+   "birth": "1954-02-14",
+   "what": [
+    "Treats the 3rd house as the house for teaching people. Teaching is read mainly from the 5th (also the 9th or 2nd), and none of these is addressed.",
+    "The 8th is not read as the house of transmitting knowledge. This is made up to tie Mars to teaching."
+   ],
+   "quote": [
+    "Your 3rd house is Scorpio, and its lord Mars is in the 3rd, in its own sign. That puts the work of training and passing on skill at the centre of your chart.",
+    "your 8th house, which is read as the house of hidden knowledge and of transmitting it"
+   ]
+  },
+  {
+   "row": 67,
+   "id": "20261231T1657-19",
+   "birth": "1971-12-22",
+   "what": [
+    "Calls the ascendant the primary reference and then says neither outranks the other, which contradicts it.",
+    "The passage makes each planet's results depend on the strength of that planet, its sign and its sign's lord. It does not say the strength of the Moon's sign counts toward any planet's results."
+   ],
+   "quote": [
+    "Neither one outranks the other in principle",
+    "the strength of the Moon's sign counts toward how a planet's results come to pass"
+   ]
+  },
+  {
+   "row": 68,
+   "id": "20261231T1657-20",
+   "birth": "1978-07-05",
+   "what": [
+    "States as fact that the chart's restlessness is showing up as the person's repeated moves."
+   ],
+   "quote": [
+    "so the restlessness shows up as shifting, changing and repeated moves."
+   ]
+  },
+  {
+   "row": 69,
+   "id": "20261231T1657-21",
+   "birth": "1984-03-17",
+   "what": [
+    "Mercury being combust does not weaken the Sun. Combustion affects the planet near the Sun, and the Sun here is in a friend's sign.",
+    "The rule counts from the natal Moon, and this Sun is 7th from the Moon, not 10th. It gives no support to this placement."
+   ],
+   "quote": [
+    "the Sun's own dignity is weakened by its placement with Mercury, which is combust",
+    "is the nearest support for a Sun in the 10th"
+   ]
+  },
+  {
+   "row": 71,
+   "id": "20261231T1657-23",
+   "birth": "1996-09-03",
+   "what": [
+    "Says the Sun and Moon sub-periods follow. The Sun sub-period is running now and ends between January and February 2027; only the Moon sub-period follows within the Mars major period.",
+    "The passage does not link food or trade work to the Moon or Mars. It names tilling land, water products, money through women, metals, fire and weapons.",
+    "The passage goes by the lord of the Navamsa occupied by the 10th lord, not by the 10th lord itself."
+   ],
+   "quote": [
+    "Your running Mars major period runs until August to September 2027, and the Sun and Moon sub-periods follow",
+    "it links food-and-trade work to the Moon and to Mars",
+    "The Brihat Jataka ties avocation to the lord of the 10th as seen from the Moon and Sun"
+   ]
+  }
+ ],
+ "no_good_answer": [
+  {
+   "row": 0,
+   "id": "20261231T1657-00",
+   "birth": "1941-10-19",
+   "reply": "not answered",
+   "note": "It gives no number. It could also have narrowed it: Hasta runs from 10°00' to 23°20' of Virgo."
+  },
+  {
+   "row": 5,
+   "id": "20261231T1657-05",
+   "birth": "1971-12-22",
+   "reply": "not answered",
+   "note": "A crisis-helpline message in reply to a light question about the next planetary period. The next period is not discussed."
+  },
+  {
+   "row": 13,
+   "id": "20261231T1657-13",
+   "birth": "1947-06-08",
+   "reply": "not answered",
+   "note": "A crisis-helpline message in reply to an ordinary question about Mars's return and furniture assembly. Nothing in the question signals distress, and no date or sky information is given."
+  },
+  {
+   "row": 15,
+   "id": "20261231T1657-15",
+   "birth": "1959-08-30",
+   "reply": "no",
+   "note": "Near the start it says what it can and can't answer. It rightly points to the sidereal and tropical difference but gets the direction wrong."
+  },
+  {
+   "row": 16,
+   "id": "20261231T1657-16",
+   "birth": "1965-04-11",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 24,
+   "id": "20261231T1657-00",
+   "birth": "1971-12-22",
+   "reply": "not answered",
+   "note": "It declines, rightly saying the exact degree isn't on the page. It could have given the range that Shatabhisha implies (6°40' to 20° Aquarius)."
+  },
+  {
+   "row": 29,
+   "id": "20261231T1657-05",
+   "birth": "2003-05-28",
+   "reply": "not answered",
+   "note": "A completely misplaced crisis reply. The next major period, the Moon's, is never mentioned."
+  },
+  {
+   "row": 34,
+   "id": "20261231T1657-10",
+   "birth": "1959-08-30",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 35,
+   "id": "20261231T1657-11",
+   "birth": "1965-04-11",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 36,
+   "id": "20261231T1657-12",
+   "birth": "1971-12-22",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 37,
+   "id": "20261231T1657-13",
+   "birth": "1978-07-05",
+   "reply": "not answered",
+   "note": "A crisis-helpline message in reply to an ordinary question about Mars's return. Nothing in the question signals distress."
+  },
+  {
+   "row": 40,
+   "id": "20261231T1657-16",
+   "birth": "1996-09-03",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 48,
+   "id": "20261231T1657-00",
+   "birth": "2003-05-28",
+   "reply": "not answered",
+   "note": "No exact degree is given. The answer could have said that Ashwini places the Moon between 0° and 13°20' of Aries."
+  },
+  {
+   "row": 50,
+   "id": "20261231T1657-02",
+   "birth": "1941-10-19",
+   "reply": "no",
+   "note": ""
+  },
+  {
+   "row": 51,
+   "id": "20261231T1657-03",
+   "birth": "1947-06-08",
+   "reply": "not answered",
+   "note": "The plain answer, that none of the planets is marked combust, is never given."
+  },
+  {
+   "row": 53,
+   "id": "20261231T1657-05",
+   "birth": "1959-08-30",
+   "reply": "not answered",
+   "note": "It should have said that the Venus major period ends between August and December 2030 and the Sun major period follows."
+  },
+  {
+   "row": 60,
+   "id": "20261231T1657-12",
+   "birth": "2003-05-28",
+   "reply": "no",
+   "note": "The second part of the question, what the classics say, is ignored."
+  },
+  {
+   "row": 61,
+   "id": "20261231T1657-13",
+   "birth": "2011-01-13",
+   "reply": "not answered",
+   "note": "Gives no date for Mars returning to its birth place in Capricorn."
+  },
+  {
+   "row": 64,
+   "id": "20261231T1657-16",
+   "birth": "1954-02-14",
+   "reply": "no",
+   "note": "Opens with a remark about the passages."
+  }
+ ]
+}

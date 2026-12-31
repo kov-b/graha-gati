@@ -131,7 +131,7 @@ DECEMBER_31_BIRTHS = [
     ("1988-01-31", "03:30", "Europe/Athens", 37.98, 23.73), ("1994-06-16", "12:45", "Asia/Seoul", 35.18, 129.08),
     ("2001-11-08", "16:10", "Australia/Hobart", -42.88, 147.33), ("2009-04-22", "19:25", "America/Sao_Paulo", -8.05, -34.88),
 ]  # fmt: skip
-NEXT_BIRTHS = [
+DECEMBER_31_EVENING_BIRTHS = [
     ("1941-10-19", "02:10", "Europe/Lisbon", 38.72, -9.14), ("1947-06-08", "11:35", "Asia/Kolkata", 22.57, 88.36),
     ("1954-02-14", "20:45", "America/Lima", -12.05, -77.04), ("1959-08-30", "06:20", "Africa/Accra", 5.60, -0.19),
     ("1965-04-11", "17:50", "Europe/Warsaw", 52.23, 21.01), ("1971-12-22", "23:25", "Asia/Kathmandu", 27.72, 85.32),
@@ -139,6 +139,17 @@ NEXT_BIRTHS = [
     ("1990-11-26", "09:40", "Africa/Nairobi", -1.29, 36.82), ("1996-09-03", "00:30", "Asia/Tokyo", 35.68, 139.69),
     ("2003-05-28", "15:15", "Pacific/Auckland", -36.85, 174.76), ("2011-01-13", "21:20", "America/Toronto", 43.65, -79.38),
 ]  # fmt: skip
+NEXT_BIRTHS = [
+    ("1939-05-06", "07:15", "Europe/Rome", 41.90, 12.50), ("1945-11-30", "19:50", "Asia/Kolkata", 17.39, 78.49),
+    ("1952-08-21", "03:40", "America/Santiago", -33.45, -70.67), ("1958-01-09", "12:25", "Africa/Cairo", 30.04, 31.24),
+    ("1964-10-14", "22:05", "Europe/Helsinki", 60.17, 24.94), ("1970-03-27", "05:30", "Asia/Dhaka", 23.81, 90.41),
+    ("1977-09-12", "16:45", "America/Denver", 39.74, -104.99), ("1983-06-29", "09:10", "Asia/Kolkata", 26.91, 75.79),
+    ("1989-12-18", "00:55", "Africa/Lagos", 6.52, 3.38), ("1995-02-07", "14:35", "Asia/Manila", 14.60, 120.98),
+    ("2002-07-23", "18:30", "Australia/Perth", -31.95, 115.86), ("2010-04-02", "10:50", "America/Halifax", 44.65, -63.58),
+]  # fmt: skip
+#: two of that evening have the date of an older one, which was seen only after the exam (``births_of``)
+TWICE = ("1947-06-08", "1959-08-30")
+EVENING = "2026-12-31T17:01:46+00:00"
 ALL_BIRTHS = [
     *BIRTHS,
     *NEW_BIRTHS,
@@ -150,8 +161,14 @@ ALL_BIRTHS = [
     *DECEMBER_30_BIRTHS,
     *SECOND_OF_DECEMBER_30_BIRTHS,
     *DECEMBER_31_BIRTHS,
+    *(b for b in DECEMBER_31_EVENING_BIRTHS if b[0] not in TWICE),
     *NEXT_BIRTHS,
 ]
+
+
+def births_of(at: str) -> dict[str, tuple[str, str, str, float, float]]:
+    """The births by their date, as the run of that moment knew them: a kept answer has only the date."""
+    return {b[0]: b for b in (*ALL_BIRTHS, *(DECEMBER_31_EVENING_BIRTHS if at == EVENING else ()))}
 
 
 class Verdict(BaseModel):

@@ -145,9 +145,8 @@ def keep(result: dict[str, Any], name: str) -> None:
 
 def real_texts(only: str = "", until: str = "9") -> Iterator[tuple[str, str, Any]]:
     """Every version Claude wrote, once: "ask" or "year", the text, and the chart it wrote about."""
-    from evals.year_ahead import ALL_BIRTHS, summary
+    from evals.year_ahead import births_of, summary
 
-    births = {b[0]: b for b in ALL_BIRTHS}
     seen: set[str] = set()
 
     def new(text: str) -> str:
@@ -165,7 +164,11 @@ def real_texts(only: str = "", until: str = "9") -> Iterator[tuple[str, str, Any
             for row in run.get("rows", []):  # a measurement of the check has none
                 born = row.get("birth", "")
                 if born not in charts:
-                    text = summary(births[born], dt.datetime.fromisoformat(run["at"])) if born else CHART.read_text()
+                    text = (
+                        summary(births_of(run["at"])[born], dt.datetime.fromisoformat(run["at"]))
+                        if born
+                        else CHART.read_text()
+                    )
                     charts[born] = positions.parse(text)
                 asked = row.get("versions", []) if kind == "ask" else [
                     v for who in ("team", "alone", "new") for vs in row.get(who, {}).get("versions", [])

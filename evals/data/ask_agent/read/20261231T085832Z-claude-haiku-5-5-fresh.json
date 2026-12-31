@@ -9,9 +9,10 @@
  "not_answered": 14,
  "without_a_fault": 31,
  "citations": {
-  "does not bear it out": 8,
+  "read": 40,
+  "bears it out": 21,
   "loosely": 11,
-  "bears it out": 21
+  "does not bear it out": 8
  },
  "talks_to_itself": 19,
  "false": [

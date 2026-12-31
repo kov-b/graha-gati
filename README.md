@@ -1,6 +1,6 @@
 # Graha Gati
 
-<picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 178 of 216 replies right in three exams. 23,864 mistakes planted as a test. 1,307 answers kept as evidence. US$1.43 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 164 of 216 replies right in three exams. 23,864 mistakes planted as a test. 1,451 answers kept as evidence. US$1.64 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
 
 [**Open the site**](https://graha-gati.onrender.com) · [Try it from Claude Code](#check-it-in-three-steps) · [Results, also the bad ones](#results-and-what-they-dont-say)
 
@@ -54,15 +54,15 @@ More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it
 
 **Built, measured, thrown away:** a team of five Claude agents. One alone was preferred 10 times, the team once, with 8 ties. A second Claude as proofreader, which objected to 1 good answer in 6. [The lessons, to copy](docs/lessons.md)
 
-**The work behind it,** counted by a script: 6,560 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it,** counted by a script: 6,606 automatic tests, 1,451 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Results, and what they don't say
 
 | | | What it doesn't say |
 |---|---|---|
-| **178 of 216** | answers to new questions had the reply itself right, in the last three exams: 54, 62 and 62 of 72. In 64, something in the answer was false. Right and with nothing false were 134. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them. So Claude reads Claude: of independent people, nobody has. [All exams](docs/exams.md) |
-| **60.5%** | of planted mistakes [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others, and all [21 false answers of the last exam](docs/exams.md#the-66-of-30-december-old-against-new). Most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)). |
-| **4.2 seconds, US$1.43 per 1,000** | is the typical answer [in the last exam](evals/data/ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json), checks included. | It is the exam and not live traffic: the site keeps no record of its visitors. |
+| **164 of 216** | answers to new questions had the reply itself right, in the last three exams: 62, 49 and 53 of 72. In 91, something in the answer was false. Right and with nothing false were 109. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them. So Claude reads Claude: of independent people, nobody has. [Why it fell, and all exams](docs/exams.md#the-49-of-31-december-what-nobody-had-told-claude) |
+| **60.5%** | of planted mistakes [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others, and 32 of the [35 answers with something false in the last exam](docs/exams.md#the-53-of-the-same-evening). Most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)). |
+| **4.2 seconds, US$1.64 per 1,000** | is the typical answer [in the last exam](evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json), checks included. | It is the exam and not live traffic: the site keeps no record of its visitors. |
 | **39 of 40** | messages such as people in crisis write got the helplines [in a rehearsal](evals/data/care/crisis.json). | Claude agents wrote them and stood in for the live model. |
 
 And what a position *means* nobody can check. That part is tradition.

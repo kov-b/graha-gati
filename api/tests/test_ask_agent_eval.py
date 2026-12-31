@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import sys
 from pathlib import Path
 
@@ -55,6 +56,18 @@ def test_no_two_births_share_a_date():
 
     dates = [b[0] for b in ALL_BIRTHS]
     assert len(dates) == len(set(dates))
+
+
+def test_the_exam_of_the_evening_finds_its_own_births():
+    """Two of its twelve have the date of an older birth, and nobody had run the test above before Claude was asked."""
+    from evals import year_ahead
+
+    kept = json.loads((exam.HERE / "results" / "20261231T170146Z-claude-haiku-5-5-fresh.json").read_text())
+    own = {b[0]: b for b in year_ahead.DECEMBER_31_EVENING_BIRTHS}
+    assert kept["at"] == year_ahead.EVENING
+    assert {r["birth"]: year_ahead.births_of(kept["at"])[r["birth"]] for r in kept["rows"]} == own
+    older = year_ahead.births_of("2026-12-30T05:44:41+00:00")
+    assert all(older[day] != own[day] for day in year_ahead.TWICE)
 
 
 def test_of_two_questions_with_one_name_the_one_of_that_run_is_meant():

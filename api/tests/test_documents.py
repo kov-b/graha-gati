@@ -125,7 +125,7 @@ def test_the_picture_at_the_top_has_the_numbers_of_the_results(picture):
     big = re.findall(r'font-size="3[78]"[^>]*>([^<]+)</text>', (ROOT / f"docs/pictures/{picture}.svg").read_text())
     exams = [last_reading(p) for p in sorted((DATA / "ask_agent" / "read").iterdir())[-3:]]
     counted = json.loads(sorted((DATA / "work").iterdir())[-1].read_text())["counted"]
-    cost = load("ask_agent/results/20261230T063942Z-claude-haiku-5-5-fresh.json")["usd_per_answer"]
+    cost = json.loads(sorted((DATA / "ask_agent" / "results").glob("*-fresh.json"))[-1].read_text())["usd_per_answer"]
     right, asked = (sum(e[k] for e in exams) for k in ("reply_to_the_question_right", "answers"))
     assert big == [
         f"{right} of {asked}",

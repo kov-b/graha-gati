@@ -38,9 +38,10 @@ def replay(path: Path) -> list[dict[str, Any]]:
     from astroforge_api.ai.public import PublicAsk
     from astroforge_api.config import Settings
     from astroforge_api.rag.memory import MemoryIndex
-    from evals.year_ahead import ALL_BIRTHS, summary
+    from evals.year_ahead import births_of, summary
 
-    run, births = json.loads(path.read_text()), {b[0]: b for b in ALL_BIRTHS}
+    run = json.loads(path.read_text())
+    births = births_of(run["at"])
     by, at = exam.asked_before(run["rows"], path.name), dt.datetime.fromisoformat(run["at"])
     gateway = exam.stand_in()
     given: dict[str, Any] = {"texts": [NOTHING_KEPT], "steps": [], "asked": 0}

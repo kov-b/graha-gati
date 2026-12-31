@@ -18,7 +18,7 @@ from astroforge_api.ai import positions, stanzas
 from astroforge_api.ai.ask_tools import AskTools
 from astroforge_api.rag.memory import MemoryIndex
 from evals import CHART
-from evals.year_ahead import ALL_BIRTHS, summary
+from evals.year_ahead import births_of, summary
 
 HERE = Path(__file__).parent
 RESULTS = HERE / "data" / "ask_agent" / "results"
@@ -34,7 +34,7 @@ def count(until: str) -> dict[str, Any]:
     index = MemoryIndex.load(INDEX)
     table = stanzas.Passages(index.hits)
     of = {h.id: stanzas.told_in(h) for h in index.hits}
-    births, n, runs = {b[0]: b for b in ALL_BIRTHS}, Counter[str](), []
+    n, runs = Counter[str](), []
     for path in sorted(RESULTS.glob("*.json")):
         if path.name >= until:
             continue
@@ -46,7 +46,11 @@ def count(until: str) -> dict[str, Any]:
                 continue
             born = row.get("birth") or ""
             if born not in charts:
-                text = summary(births[born], dt.datetime.fromisoformat(run["at"])) if born else CHART.read_text()
+                text = (
+                    summary(births_of(run["at"])[born], dt.datetime.fromisoformat(run["at"]))
+                    if born
+                    else CHART.read_text()
+                )
                 charts[born] = positions.parse(text)
             tools = AskTools(charts[born], lambda _: [], passing=table)
             named = [
