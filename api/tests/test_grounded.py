@@ -133,11 +133,6 @@ def test_where_the_book_sends_its_reader_on_both_places_are_given():
 
 
 # ---------- the check ----------
-LINES = {
-    "S1-Saturn": "Saturn on 20 February 2027: Pisces, 8th house",
-    "H5": "5th house: Sagittarius. Stands for teaching. In it at birth: Saturn.",
-    "P-Saturn": "Saturn at birth: Sagittarius, 5th house.",
-}
 PASSAGES = {
     "ab12cd34": "9. If at the time of birth of a person Saturn occupy the ascendant, such person will be poor, will be\nafflicted with dis- eases (Scan pages 226.)"
 }
@@ -152,18 +147,14 @@ def point(text: str, *on: str, quote: str = "") -> grounded.Point:
     (point("Your fifth house holds Saturn at birth.", "[H5]"), ""),
     (point("The old book calls such a person poor.", "ab12cd34", quote="such person will be poor, will be afflicted"), ""),
     (point("None of the old passages I found speaks of it."), ""),
-    (point("Saturn stands in your 3rd house.", "P-Saturn"), "3rd house"),
-    # what is only a missing or mistyped number is no reason to ask again: where Venus is, the engine checks anyway
-    (point("Venus helps Saturn there.", "P-Saturn"), ""),
+    # a mistyped number is no reason to ask again: where Saturn is, the engine checks anyway
     (point("Saturn is slow.", "P-Saturne"), ""),
-    (point("Saturn is in your 8th house on that day.", "S1"), ""),
-    (point("Saturn is in your 7th house on that day.", "S1"), "7th house"),
     (point("The old texts read it as steady labour.", "P-Saturn"), "quotes nothing"),
     (point("The old book calls it steady.", "ab12cd34", quote="steady labour of the wise"), "don't stand in any passage"),
     (point("The old book calls it so.", "ab12cd34", quote="be poor"), "don't stand in any passage"),  # two words prove nothing
 ])  # fmt: skip
 def test_a_point_stands_on_its_lines_or_the_reason_is_given(p, why):
-    found = grounded.fault(p, LINES, PASSAGES)
+    found = grounded.fault(p, PASSAGES)
     assert (why in found) if why else not found
 
 
@@ -239,7 +230,7 @@ def test_what_is_wrong_goes_back_once_with_the_reason():
     wrong = point("Teaching belongs to your 3rd house, and Saturn stands in it at birth.", "H5", "P-Saturn")
     a, sent = ask(Q, _calls("answer", _answer(wrong)), _text(json.dumps(_answer(RIGHT))))
     assert a.text == RIGHT.text and a.receipt.corrected and len(sent) == 2
-    assert "none of its lines has the 3rd house" in sent[1]["messages"][-1]["content"]
+    assert "you gave Saturn the house 3rd; the engine has 5th" in sent[1]["messages"][-1]["content"]
 
 
 def test_a_point_that_stays_wrong_is_left_out_and_the_reply_stands():
@@ -330,3 +321,32 @@ def test_a_look_up_says_that_a_planet_goes_back():
     said = SheetTools(CHART, lambda q: []).run("next_sign_changes", {"graha": "Saturn", "from_date": "2026-12-31"})
     assert "(Taurus) on 8 August 2029, but it is in Aries again from 2029-10-05 to 2030-04-17" in said
     assert "(Gemini) on 30 May 2032, but" in said or "(Gemini) on 30 May 2032," in said
+
+
+def test_the_reply_may_sum_up_what_its_points_quote():
+    quoted = point("It calls such a person poor.", "ab12cd34", quote="such person will be poor, will be afflicted")
+    summed = point("The old book is harsh about Saturn rising.", "P-Saturn")
+    assert grounded.faults(grounded.Answer(reply=summed, why=[quoted]), PASSAGES) == ["", ""]
+    invented = quoted.model_copy(update={"quote": "steady labour of the wise"})
+    assert all(grounded.faults(grounded.Answer(reply=summed, why=[invented]), PASSAGES))
+
+
+def test_a_point_that_repeats_the_reply_goes_and_its_source_stays():
+    reply = point(
+        "The Brihat Jataka says a journey may succeed when it is started at the right moment of the Moon.", "S1"
+    )
+    again = point(
+        "The Brihat Jataka says a journey may succeed if started at the right moment.",
+        "S1",
+        quote="the journey may be a successful one",
+    )
+    new = point("Your Mars stands in the 9th house of long journeys at birth.", "P-Mars")
+    kept = grounded.without_repeats([reply, again, new])
+    assert [p.text for p in kept] == [reply.text, new.text] and kept[0].quote == again.quote
+
+
+def test_a_day_that_stands_in_the_question_need_not_stand_in_the_answer():
+    """Right, and sent back for it on 31 December: the birth Moon is in another sign."""
+    a, sent = ask("Will the Moon be waxing or waning on 20 February 2027, and in which sign?",
+                  _calls("answer", _answer(point("It is waxing. The Moon is in Cancer until 10:38 UTC, then in Leo.", "S1-Moon"))))  # fmt: skip
+    assert a.outcome == "answered" and len(sent) == 1
