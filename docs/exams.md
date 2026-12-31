@@ -145,6 +145,10 @@ The same night it got 24 other new questions about twelve new births, each once:
 - **One can't be given:** the quarter of the birth star. The browser doesn't send it, because it would tell more of the birth. The answer now says where the page shows it.
 - **A reader handed in 1 answer of 12, and our program took it.** The first result was made from [13 answers](../evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with.json) and stays as it is. Now whatever is left out goes to another reader ([test](../api/tests/test_compare_versions.py)).
 
+## 24 more, for the version since 0211
+
+*Written down on 31 December 2026, before anybody was asked.* 24 new questions, each once, about twelve births that no exam has had, read by fresh sessions. Whatever comes out goes on the front page, together with the 48 before. If 7 or more of the 24 have something false in them, the front page says that this version did worse, and the cause comes before anything new.
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
