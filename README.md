@@ -1,14 +1,8 @@
 # Graha Gati
 
-**A workbench for Vedic astrology, with an AI whose answers are compared with the computed sky before you read them.**
+**An agent on the Claude API that explains a Vedic birth chart. An engine computes the sky, and code compares what Claude says with it before you read the answer.**
 
 [**Open the site**](https://graha-gati.onrender.com) · [Try it from Claude Code](#check-it-in-three-steps) · [Architecture](#how-it-works) · [Evaluation, also the bad results](#results-and-what-they-dont-say) · [Decisions and their price](docs/decisions.md)
-
-[![The front page: the nine planets at this second, with degree, sign and star, and the ways to a birth chart and to today's sky](docs/pictures/front.webp)](https://graha-gati.onrender.com)
-
-| A birth chart | Its raw data | Three ways in |
-|---|---|---|
-| [![The overview of a birth chart: the sky at the birth, the rising sign, the Moon sign, the birth star and the running period](docs/pictures/birth-chart.webp)](https://graha-gati.onrender.com/?example=chart) | [![Raw data: the planets of a birth chart with longitude, star, lords, house and speed, to copy or to download](docs/pictures/raw-data.webp)](https://graha-gati.onrender.com/?example=chart) | [![Three panes of glass over the paths of the planets: the sky, your birth chart, Astro AI](docs/pictures/doors.webp)](https://graha-gati.onrender.com/?sky=1) |
 
 ## The problem
 
@@ -18,7 +12,7 @@ A language model explains a birth chart fluently and puts Saturn in the wrong ho
 
 | | | Where |
 |---|---|---|
-| **An agent** | On the Messages API with the Anthropic Python SDK (Claude Haiku 5.5): at most three rounds, parallel tool calls, an answer forced at the end, prompt caching, fallback and time limits | [`provider.py`](api/src/astroforge_api/ai/provider.py) |
+| **An agent** | On the Messages API with the Anthropic Python SDK (Claude Haiku 5.5): at most three rounds, parallel tool calls, an answer forced at the end, prompt caching, limits on time and tokens | [`provider.py`](api/src/astroforge_api/ai/provider.py) |
 | **Tools** | Three, and they only read: the sky on a date, the next changes of sign, a semantic search in two classical texts. None has a field for a birth | [`ask_tools.py`](api/src/astroforge_api/ai/ask_tools.py) |
 | **Structured output** | An unusual question becomes a small form, which code holds against the question. A year ahead is one form, verified part by part | [`premise.py`](api/src/astroforge_api/ai/premise.py) |
 | **Verification and self-correction** | Code reads each claim about a sign, house, date or motion out of the text. Claude gets one second try, with the right values. What is still wrong is cut | [`claims.py`](api/src/astroforge_api/ai/claims.py) |
@@ -27,6 +21,12 @@ A language model explains a birth chart fluently and puts Saturn in the wrong ho
 | **A release gate** | No change of a prompt, a rule, the model or the search ships if a measure gets worse | [`gate.py`](evals/gate.py) |
 
 **Stack:** Python with FastAPI, TypeScript, Claude through the Anthropic SDK, the Model Context Protocol, a small embedding model that runs inside the service, pytest and Vitest, Docker, GitHub Actions. No database: nothing is kept.
+
+[![The front page: the nine planets at this second, with degree, sign and star, and the ways to a birth chart and to today's sky](docs/pictures/front.webp)](https://graha-gati.onrender.com)
+
+| A birth chart | Its raw data | Three ways in |
+|---|---|---|
+| [![The overview of a birth chart: the sky at the birth, the rising sign, the Moon sign, the birth star and the running period](docs/pictures/birth-chart.webp)](https://graha-gati.onrender.com/?example=chart) | [![Raw data: the planets of a birth chart with longitude, star, lords, house and speed, to copy or to download](docs/pictures/raw-data.webp)](https://graha-gati.onrender.com/?example=chart) | [![Three panes of glass over the paths of the planets: the sky, your birth chart, Astro AI](docs/pictures/doors.webp)](https://graha-gati.onrender.com/?sky=1) |
 
 ## How it works
 
@@ -37,7 +37,7 @@ flowchart LR
   S --> E["The engine decides what<br/>the question itself states"]
   E --> C["Claude looks things up<br/>and writes"]
   C <--> T["Three read-only tools"]
-  C --> K["Code checks every sign,<br/>house, date and motion"]
+  C --> K["Code compares each sign, house,<br/>date and motion it can read"]
   K -->|"wrong: once back,<br/>with the right value"| C
   K --> P
 ```
@@ -62,7 +62,7 @@ And what a position *means* nobody can check. That part is tradition.
 
 **Built, measured, thrown away:** a team of five Claude agents, which a blind comparison preferred once in 19 times, and our own published 63 of 72, of which 40 were right. [What else, and what replaced it](docs/lessons.md#built-measured-thrown-away)
 
-**The work behind it** is counted by a script: 6,491 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it** is counted by a script: 6,556 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Check it in three steps
 
