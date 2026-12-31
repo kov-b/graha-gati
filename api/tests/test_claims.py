@@ -1176,3 +1176,27 @@ def test_a_birth_star_that_is_denied_or_somebody_elses_is_left_alone(said):
 def test_a_sign_named_for_one_day_is_held_against_that_day(text, flagged):
     wrong = [w for w in claims.examine(text, CHART, CHART.ayanamsa_name, CHART.today).wrong if w.kind == "sign"]
     assert bool(wrong) is flagged
+
+
+@pytest.mark.parametrize(("text", "flagged"), [
+    ("The Rahu major period was running when you were born, because Rahu rules your birth star, Ardra.", True),  # the birth star is Rohini here
+    ("Rahu rules Ardra, Swati and Shatabhisha.", False),
+    ("The Moon major period ran at birth, because the Moon rules your birth star, Rohini.", False),
+    ("The period of Mars comes from the star: Mars rules Chitra.", False),
+    ("Mars rules the star Rohini.", True),
+    ("Saturn is the lord of the star Pushya, and Jupiter stood in Pushya when you were born.", False),
+    ("Saturn stood in Pushya when you were born.", True),
+])  # fmt: skip
+def test_who_rules_a_star_does_not_stand_in_it(text, flagged):
+    wrong = claims.examine(text, CHART, CHART.ayanamsa_name, CHART.today).wrong
+    assert bool(wrong) is flagged, [str(w) for w in wrong]
+
+
+@pytest.mark.parametrize(("text", "foreign"), [
+    ("Mars's major period ran at birth, since Mars rules Chitra, your Moon's birth star. Mars itself sits in Pushya. Its sub-period isn't known here.", False),
+    ("Aapki kundli mein Jupiter direct hai, retrograde nahi. Isliye woh Leo mein, 11th house mein, 3rd from the Moon, direct position mein hai.", True),
+    ("Rumah ke-10 Anda (Taurus) dikuasai Venus. Saat ini Venus berada di Libra, rumah ke-3, dan pindah ke Scorpio pada 1 Januari.", True),
+    ("Il Sole nel tuo tema sta nella 3a casa, nel Leone, con la sua stella Purva Phalguni: questa posizione riguarda la nascita.", True),
+])  # fmt: skip
+def test_a_short_answer_in_english_is_english(text, foreign):
+    assert claims.unreadable(text) is foreign

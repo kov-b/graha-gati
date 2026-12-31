@@ -64,7 +64,7 @@ from astroforge_api.ai import (
     wording,
 )
 from astroforge_api.ai.ask_tools import AskTools
-from astroforge_api.ai.dates import days_named
+from astroforge_api.ai.dates import days_named, placed
 from astroforge_api.ai.gateway import Gateway, GatewayError, Result, cause
 from astroforge_api.ai.provider import Completion, Message
 from astroforge_api.ai.sheet import SheetTools
@@ -704,11 +704,16 @@ class PublicAsk:
     ) -> Judged:
         """What of it stands: the reply with every point that holds by its lines and by the engine."""
         points, passages = grounded.points(answer), tools.passages
-        faults = grounded.faults(answer, tools.lines, passages)
+        faults = grounded.faults(answer, passages)
         whole = grounded.composed(points, passages)
-        said, report = check(whole, chart, asks=asks)
+        # "Will it be waxing on 6 April 2029, and in which sign?" "Waning, in Sagittarius until 10:46 UTC": the day stands in the question
+        about = () if any(m["year"] or m["iso"] for m, _ in placed(whole)) else tuple(tools.days)
+        said, report = check(whole, chart, about, asks)
         opening = [w for w in report.wrong if w.kind == "answer"]
-        if opening and not (right := check(corrected := premise.with_the_right_word(whole, asks), chart, asks=asks))[0]:
+        if (
+            opening
+            and not (right := check(corrected := premise.with_the_right_word(whole, asks), chart, about, asks))[0]
+        ):
             whole, (said, report) = corrected, right  # "No. ... Mars is retrograde": only the first word was wrong
             points[0] = points[0].model_copy(update={"text": premise.with_the_right_word(points[0].text, asks)})
         reasons = [f"\u201c{p.text}\u201d: {f}" for p, f in zip(points, faults, strict=True) if f] + [
@@ -724,10 +729,11 @@ class PublicAsk:
             reply = reply.model_copy(update={"text": grounded.NOTHING_TO_QUOTE, "quote": ""})
         kept = [reply]
         for p, f in zip(points[1:], faults[1:], strict=True):
-            if not f and not check(grounded.composed([*kept, p], passages), chart, asks=asks)[0]:
+            if not f and not check(grounded.composed([*kept, p], passages), chart, about, asks)[0]:
                 kept.append(p)
-        text = grounded.composed(kept, passages)
-        shown, fine = check(text, chart, asks=asks)
+        left_out = len(points) - len(kept)
+        text = grounded.composed(grounded.without_repeats(kept), passages)
+        shown, fine = check(text, chart, about, asks)
         return Judged(
             whole,
             text,
@@ -735,7 +741,7 @@ class PublicAsk:
             said,
             fine if not shown else report,
             not shown,
-            len(points) - len(kept),
+            left_out,
         )
 
     def _proofread(self, w: Written, system: str, messages: list[Message], chart: positions.PublicChart, tools: AskTools,

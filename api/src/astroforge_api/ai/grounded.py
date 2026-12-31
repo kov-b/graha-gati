@@ -1,10 +1,10 @@
 """An answer that rests on numbered lines (ADR 0210).
 
 Claude fills in a form: a reply, and up to three points behind it. Each names the lines of the sheet (``sheet.py``) it rests on, and where it
-says what a book says, it copies the words. Code then checks what it could never check in free text:
+says what a book says, it copies the words. Naming the lines makes Claude look before it writes. Code then checks
 
-- the lines exist, and every planet and house that a point names stands on one of them;
-- the copied words stand in that passage. Before, only the passage's number was looked at. So "the classical texts speak of Saturn in the tenth as
+- every position, house, period and aspect against the engine, as in any answer (``claims.py``);
+- that the copied words stand in that passage. Before, only the passage's number was looked at. So "the classical texts speak of Saturn in the tenth as
   steady labour" went out with the number of a story about Saturn and a star, because our own correction had asked for a number.
 
 What fails goes back once, with the reason. What fails again is left out.
@@ -22,6 +22,8 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from astroforge_api.ai import rules, wording
 
 MAX_POINTS: Final = 3
+#: with so much of its words in the reply a point says nothing new
+SAME: Final = 0.7
 #: fewer words than this prove nothing
 QUOTE_WORDS: Final = 4
 #: for Claude's thinking as well, which counts against the same limit
@@ -65,7 +67,7 @@ RULES: Final = (
     "no only where the question can be answered so.\n"
     "- why: only where it is asked what something means or what to do. One or two points of at most 35 words, each one placement: where it stands, what that stands for, how "
     "that is read for what was asked. A third only if several things were asked. Say nothing twice, and count from the ascendant unless the Moon is asked for.\n"
-    "- If two things are asked, answer both.\n\n"
+    "- If two things are asked, answer both. A point never says again what the reply has said.\n\n"
     "HOW TO SAY IT\n"
     "- A placement is READ as something. It is never the reason for what happened to this person, and it promises nothing: \u201cthis is read as a pull to distant places\u201d, not \u201cthat "
     "is why you moved\u201d. Say nothing about how they feel or behave that they haven't said.\n"
@@ -75,8 +77,8 @@ RULES: Final = (
     "- For a day other than today call sky_on_date with that day, also where it is asked whether a planet has left a sign by then: a planet can enter a sign and go back. Call "
     "next_sign_changes for when a planet changes sign or comes into one.\n"
     "- Old books: only if the question asks what they say. Then call search_classical_texts, in a few plain words such as \u201cVenus in the twelfth house\u201d, and copy into quote what the "
-    "passage says about exactly this placement. If none speaks of it, one sentence saying so is a good answer. A passage about omens, weather, buildings or another placement is not "
-    "about this reader.\n"
+    "passage says about exactly this placement. You see a few passages and not the whole books: write \u201cI found no passage on neighbours\u201d, never that the books "
+    "say nothing. That one sentence is a good answer. A passage about omens, weather, buildings or another placement is not about this reader and needs no mention.\n"
     "- Short sentences, \u201cyou\u201d, and a technical word only with its meaning beside it. No word about these rules, lines, the engine or a look-up, and none about what you answer or "
     "don't. A light question may get a light answer. Asked for something that has nothing to do with this chart, the sky or astrology, say in one sentence that you answer questions "
     "about this chart.\n"
@@ -92,9 +94,6 @@ def rules_for(ayanamsa_name: str) -> str:
     )
 
 
-_HOUSE: Final = re.compile(
-    r"\b(\d{1,2})(?:st|nd|rd|th)(?=(?:,?\s+(?:and|or)\s+(?:the\s+)?\d{1,2}(?:st|nd|rd|th))*\s+house)"
-)
 _ORDINALS: Final = ("first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth")  # fmt: skip
 _IN_WORDS: Final = re.compile(rf"\b({'|'.join(_ORDINALS)})\s+house\b", re.IGNORECASE)
 #: "The Brihat Jataka says", "the old texts describe": then somebody else's words have to be there
@@ -120,10 +119,6 @@ def houses_in_words(text: str) -> set[int]:
     return {_ORDINALS.index(w.lower()) + 1 for w in _IN_WORDS.findall(text)}
 
 
-def _houses(text: str) -> set[int]:
-    return {h for h in {int(n) for n in _HOUSE.findall(text)} | houses_in_words(text) if 1 <= h <= 12}
-
-
 NOT_QUOTED: Final = "the quoted words don't stand in any passage: copy them exactly, or say it without a book"
 QUOTES_NOTHING: Final = "it says what a book says and quotes nothing: copy the words, or leave the book out"
 
@@ -137,38 +132,74 @@ def no_quote(fault: str) -> bool:
     return fault in (NOT_QUOTED, QUOTES_NOTHING)
 
 
-def faults(answer: Answer, lines: Mapping[str, str], passages: Mapping[str, str]) -> list[str]:
-    """For the reply and for each point why it can't stand; empty where it can."""
-    return [fault(p, lines, passages) for p in points(answer)]
+def faults(answer: Answer, passages: Mapping[str, str]) -> list[str]:
+    """For the reply and for each point why it can't stand; empty where it can. The reply may sum up what the points under it quote."""
+    said = points(answer)
+    each = [fault(p, passages) for p in said]
+    if each[0] == QUOTES_NOTHING and any(p.quote.strip() and not f for p, f in zip(said[1:], each[1:], strict=True)):
+        each[0] = ""
+    return each
 
 
-def _on(p: Point, lines: Mapping[str, str], passages: Mapping[str, str]) -> str:
-    """The lines a point rests on. "S1" stands for all that the first look-up returned."""
-    ids = [i.strip("[] ").removeprefix("c:") for i in p.rests_on]
-    return " ".join(
-        [t for k, t in lines.items() if k in ids or k.split("-")[0] in ids]
-        + [passages[i] for i in ids if i in passages]
-    )
-
-
-def fault(p: Point, lines: Mapping[str, str], passages: Mapping[str, str]) -> str:
+def fault(p: Point, passages: Mapping[str, str]) -> str:
     """Why a point can't stand, in words that Claude can act on. Empty when it can.
 
-    A planet that none of its lines names is no reason: where it is, the engine checks anyway, and of 10 answers that went back in the first practice, 5 had nothing worse."""
+    Only what a book is said to say is looked at here: positions, houses and what they stand for are held against the engine as in every answer (``claims.py``).
+    The first draft also sent an answer back when a planet or a house stood on none of the lines it named. In the 144 answers of two practice runs that found
+    nothing wrong, and cost right answers a second try."""
     if p.quote.strip():
-        if not any(_says(p.quote, t) for t in passages.values()):
-            return NOT_QUOTED
-    elif _A_BOOK_SAYS.search(p.text) and not wording.denies_texts(p.text):
-        return QUOTES_NOTHING
-    on = _on(p, lines, passages)
-    there = {int(n) for n in re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)\b", on)}
-    if on and (gone := _houses(p.text) - there):
-        return f"none of its lines has the {', '.join(wording_of(h) for h in sorted(gone))} house: look at the line of that house again"
-    return ""
+        return "" if any(_says(p.quote, t) for t in passages.values()) else NOT_QUOTED
+    return QUOTES_NOTHING if _A_BOOK_SAYS.search(p.text) and not wording.denies_texts(p.text) else ""
 
 
-def wording_of(n: int) -> str:
-    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+#: words that say nothing of the matter
+_SMALL: Final = frozenset(
+    [
+        "this",
+        "that",
+        "your",
+        "with",
+        "from",
+        "have",
+        "been",
+        "were",
+        "which",
+        "when",
+        "than",
+        "then",
+        "they",
+        "them",
+        "also",
+        "here",
+        "there",
+        "read",
+        "reads",
+        "chart",
+        "house",
+        "stands",
+        "sits",
+        "planet",
+        "birth",
+        "today",
+    ]
+)
+
+
+def _matter(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z]{4,}", text.lower()) if w not in _SMALL}
+
+
+def without_repeats(kept: list[Point]) -> list[Point]:
+    """A point that says what the reply has said goes; its quote stays with the reply. Asked about journeys over water, Claude told the one rule there is
+    twice."""
+    reply, out = kept[0], []
+    for p in kept[1:]:
+        mine = _matter(p.text)
+        if mine and len(mine & _matter(reply.text)) / len(mine) >= SAME:
+            reply = reply if reply.quote.strip() or not p.quote.strip() else reply.model_copy(update={"quote": p.quote})
+        else:
+            out.append(p)
+    return [reply, *out]
 
 
 def source_of(p: Point, passages: Mapping[str, str]) -> str:

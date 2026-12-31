@@ -966,7 +966,14 @@ _BORN_UNDER: Final = re.compile(
 _MY_STAR: Final = re.compile(rf"\byour\s+nakshatra\s+(?:is|was)\s+(?P<star>{_STAR})\b", re.IGNORECASE)
 #: "with Mula as the birth star" of the ascendant's, "your birth star Rohini"
 _AS_BIRTH_STAR: Final = re.compile(
-    rf"\b(?:(?P<a>{_STAR})\s+(?:as|is)\s+(?:the|your)\s+birth\s+(?:star|nakshatra)(?!\s+of\b)|(?:the|your)\s+birth\s+(?:star|nakshatra)\s+(?P<b>{_STAR}))\b",
+    rf"\b(?:(?P<a>{_STAR})\s+(?:as|is)\s+(?:the|your)\s+birth\s+(?:star|nakshatra)(?!\s+of\b)|(?:the|your)\s+birth\s+(?:star|nakshatra)\s*,?\s+(?P<b>{_STAR}))\b",
+    re.IGNORECASE,
+)
+#: "because Rahu rules your birth star, Ardra": Rahu is its lord, and stands somewhere else. Six right answers went back for it on 31 December, and
+#: two of them were lost (ADR 0210)
+_RULES_A_STAR: Final = re.compile(
+    rf"\b(?P<g>{_G})\s+(?:also\s+|itself\s+)?(?:rules|ruled|governs|governed|owns|is\s+(?:the\s+)?(?:lord|ruler)\s+of)\s+"
+    rf"(?:(?:the|your|its)\s+)*(?:(?:Moon['\u2019]s\s+)?(?:birth\s+|Moon\s+)?(?:star|nakshatra)\s*,?\s+)?(?P<star>{_STAR})\b(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)(?:{_STAR})\b)*",
     re.IGNORECASE,
 )
 #: "as strong as the Sun's in Aries" says nothing of this Sun, and "its degree is the 10th of Aries" nothing of a house
@@ -1219,6 +1226,11 @@ _COMMONEST: Final = frozenset(
 )
 
 
+#: no other language has these, and a short answer about a chart may hardly have any others: "Mars's major period ran at birth, since Mars rules Chitra, your
+#: Moon's birth star" was held back as foreign (ADR 0210)
+_ENGLISH_OF_CHARTS: Final = frozenset(["birth", "house", "houses", "period", "sub-period", "major", "planet", "star", "sign", "rules", "ruled", "sits", "stands", "stood", "ran", "runs", "today", "known", "here", "itself", "since"])  # fmt: skip
+
+
 def unreadable(answer: str) -> bool:
     """Whether it is written, wholly or in good part, in a script or a language this check does not read. A name or a word in brackets
     is no reason. Asked in Hindi, Claude once answered in Hindi, and the check had nothing to say about it (ADR 0135). Asked in
@@ -1226,8 +1238,9 @@ def unreadable(answer: str) -> bool:
     letters = [c for c in answer if c.isalpha()]
     foreign = sum(not c.isascii() and not "\u00c0" <= c <= "\u024f" and not "\u1e00" <= c <= "\u1eff" for c in letters)
     names = re.compile(rf"\[c:\w+\]|\b(?:{_G}|{_S}|{'|'.join(NAKSHATRAS)})\b", re.IGNORECASE)
-    words = re.findall(r"[a-z\u00df-\u00ff]+", names.sub(" ", answer).lower())
-    of_english = sum(w in _COMMONEST for w in words) / max(1, len(words))
+    # the "s" of "Mars's" and the "t" of "isn't" are no words
+    words = re.findall(r"(?<!['\u2019])[a-z\u00df-\u00ff]+", names.sub(" ", answer).lower())
+    of_english = sum(w in _COMMONEST or w in _ENGLISH_OF_CHARTS for w in words) / max(1, len(words))
     # a short text may happen to have few of them
     return foreign > 0.1 * len(letters) or (
         of_english < 0.22 if len(words) >= 20 else len(words) >= 8 and of_english < 0.1
@@ -1704,6 +1717,12 @@ class _Checker:
                 continue
             self.report.checked += 1
             self._add(Wrong("Moon", "star", star, birth_star), star != birth_star)
+        for m in _RULES_A_STAR.finditer(sentence):
+            star, lord = _star_named(m["star"]), m["g"].capitalize()
+            has = DASHA_SEQ[NAKSHATRAS.index(star) % 9]
+            if not re.search(r"\b(?:if|were|would|not)\b|n['\u2019]t\b", sentence, re.IGNORECASE):
+                self.report.checked += 1
+                self._add(Wrong(lord, "lord", f"star {star}", has), lord != has)
         for m in _BIRTH_SIGN.finditer(_FROM_MOON.sub(" ", sentence)):
             planet = self.planets.get(m[2].capitalize())
             if planet is not None:
@@ -1970,7 +1989,7 @@ class _Checker:
             return []
         return [
             self._star(p.graha, _star_named(m[1]), p.undated(m.start()))
-            for m in _A_STAR.finditer(part)
+            for m in _A_STAR.finditer(_RULES_A_STAR.sub(lambda r: " " * len(r[0]), f"{p.graha}{part}")[len(p.graha) :])
             if _AT_A_STAR.search(part[: m.start()]) and not _OR_ANOTHER.search(part)
         ]
 
