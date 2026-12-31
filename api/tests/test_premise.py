@@ -143,14 +143,15 @@ def test_naming_sade_sati_gives_the_fact_but_the_answer_to_another_question_is_n
 
 def test_the_first_views_questions():
     """The page's first button asks what people ask, and so do the ready questions beside the box. They go to Claude: nothing in them is
-    refused, answered without a model or taken for a statement (ADR 0146). Beside the box stand one question that is so and two that take something false for granted, for whoever wants to
-    see the check at work. The engine has to be able to decide those (ADR 0138)."""
+    refused, answered without a model or taken for a statement (ADR 0146). The engine has to be able to decide the questions that the README names (ADR 0138, 0198)."""
     web = Path(__file__).parents[2] / "web"
     page = (web / "page" / "first.js").read_text()
     [question] = re.findall(r"var QUESTION = '(.+?)';", page)
     ready = re.findall(r"'([^']+, in plain words\?)'\]", (web / "src" / "ui" / "split" / "kundali.js").read_text())
-    [known] = re.findall(r"var KNOWN = '(.+?)';", page)
-    traps = re.findall(r"'(.+?)'", re.search(r"var TRAPS = \[(.+?)\];", page).group(1))
+    # what the README tells people to ask who want to see the check at work: one question that is so, and two that take something false for granted
+    steps = (web.parent / "README.md").read_text().split("## Check it in three steps")[1].split("##")[0]
+    [known] = re.findall(r'"(Is [^"]+\?)" gets a yes', steps)
+    traps = re.findall(r'"([^"]+(?:isn\'t it|right)\?)"', steps)
     assert question in ready and len(ready) == 5
     for one in ready:
         asked = guardrails.check_question(one)
