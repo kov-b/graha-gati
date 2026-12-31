@@ -173,7 +173,7 @@ for (const page of ['about', 'terms', 'privacy', 'credits']) {
   write(`${page}/index.html`, html);
 }
 // no search engine; whoever draws the picture for a link that somebody shares may look (they ask this file first)
-const PREVIEWS = [
+const MAY_LOOK = [
   'LinkedInBot',
   'Twitterbot',
   'facebookexternalhit',
@@ -181,10 +181,14 @@ const PREVIEWS = [
   'WhatsApp',
   'Discordbot',
   'TelegramBot',
+  // An assistant that a person asks to open this link. These index nothing; ClaudeBot, GPTBot and the search engines stay out
+  'Claude-User',
+  'ChatGPT-User',
+  'Perplexity-User',
 ];
 write(
   'robots.txt',
-  `${PREVIEWS.map((bot) => `User-agent: ${bot}\n`).join('')}Allow: /\n\nUser-agent: *\nDisallow: /\n`,
+  `${MAY_LOOK.map((bot) => `User-agent: ${bot}\n`).join('')}Allow: /\n\nUser-agent: *\nDisallow: /\n`,
 );
 
 // ---------- a gzip copy beside each text, so that none is compressed twice ----------

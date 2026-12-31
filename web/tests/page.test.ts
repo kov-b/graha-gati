@@ -141,6 +141,11 @@ describe('the page', () => {
     expect(page).toContain(`property="og:image:height" content="${high}"`);
     const robots = read('dist/robots.txt');
     expect(robots).toMatch(/User-agent: LinkedInBot\n[\s\S]*Allow: \/\n\nUser-agent: \*\nDisallow: \/\n$/);
+    // whoever asks Claude about a link: it obeys this file, and could not open the site. What collects text stays out
+    const open = robots.split('Allow: /')[0]!;
+    for (const reader of ['Claude-User', 'ChatGPT-User', 'Perplexity-User'])
+      expect(open).toContain(`User-agent: ${reader}\n`);
+    expect(open).not.toMatch(/ClaudeBot|GPTBot|Googlebot|SearchBot|Google-Extended|CCBot/);
   });
 
   it('says that a question about danger stays in the tab', () => {
