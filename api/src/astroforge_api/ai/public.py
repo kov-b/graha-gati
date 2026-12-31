@@ -151,6 +151,8 @@ class Written:
     by_engine: bool = False
     #: how many of the requests only read: a proofreader who finds nothing has corrected nothing
     only_read: int = 0
+    #: the engine's lines that Claude named under it, by their numbers
+    facts: tuple[tuple[str, str], ...] = ()
 
 
 @dataclass(frozen=True, slots=True)
@@ -166,6 +168,8 @@ class PublicAnswer:
     #: what the model looked up before it answered, in plain words (``ask_tools``, ADR 0128)
     steps: tuple[str, ...] = ()
     receipt: Receipt | None = None
+    #: the engine's lines that it rests on, as Claude named them (ADR 0212)
+    facts: tuple[tuple[str, str], ...] = ()
 
 
 CITE: Final = (
@@ -528,6 +532,8 @@ class Judged:
     #: whether ``text`` may be shown as it is
     stands: bool
     left_out: int
+    #: the engine's lines that Claude named under ``text``
+    facts: tuple[tuple[str, str], ...] = ()
 
 
 class PublicAsk:
@@ -679,7 +685,7 @@ class PublicAsk:
                     if len(then.reasons) < len(now.reasons) or (then.reasons and not now.stands):
                         now = then
         if now.stands:
-            return Written(replace(r.completion, text=now.text), [], now.report, results, now.left_out)
+            return Written(replace(r.completion, text=now.text), [], now.report, results, now.left_out, facts=now.facts)
         said, report, text = now.said, now.report, now.whole
         if said and said[0].check == "policy" and (left := without_the_word(text)):
             text = left[0]
@@ -726,7 +732,7 @@ class PublicAsk:
         # what can be shown without another word from Claude: the reply, and the points that hold with it
         reply = points[0]
         if grounded.no_quote(faults[0]):
-            reply = reply.model_copy(update={"text": grounded.NOTHING_TO_QUOTE, "quote": ""})
+            reply = reply.model_copy(update={"text": grounded.NOTHING_TO_QUOTE, "quote": "", "rests_on": []})
         kept = [reply]
         for p, f in zip(points[1:], faults[1:], strict=True):
             if not f and not check(grounded.composed([*kept, p], passages), chart, about, asks)[0]:
@@ -744,6 +750,7 @@ class PublicAsk:
             fine if not shown else report,
             not shown,
             left_out,
+            grounded.facts(kept, tools.lines),
         )
 
     def _proofread(self, w: Written, system: str, messages: list[Message], chart: positions.PublicChart, tools: AskTools,
@@ -1056,4 +1063,5 @@ class PublicAsk:
         )
         used = set(citations.cited(text)) if outcome == "answered" else set()
         return PublicAnswer(text, outcome, provider, c.model, c.truncated, tuple(h for h in hits if h.id in used),
-                            steps=tuple(tools.steps) if tools else (), receipt=receipt if tools else None)  # fmt: skip
+                            steps=tuple(tools.steps) if tools else (), receipt=receipt if tools else None,
+                            facts=w.facts if outcome == "answered" else ())  # fmt: skip

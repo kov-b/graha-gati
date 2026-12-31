@@ -151,14 +151,15 @@
     questions = now;
   }
 
-  /** what ask.js puts around an answer, taken apart: "Looked up: ..." before it, then the sources, "How this was made: 8 of 10 positions
-   *  checked by the engine · 1 request to Claude · ..." and what an AI's answer is. Only the last lines count, not words in the answer */
+  /** what ask.js puts around an answer, taken apart: "Looked up: ..." before it, then the sources, the facts it rests on, "How this was made: 8 of 10
+   *  positions checked by the engine · 1 request to Claude · ..." and what an AI's answer is. Only the last lines count, not words in the answer */
   function parts(answer) {
     var rows = [].slice.call(answer.children);
     var last = rows[rows.length - 1];
     if (!last || !/^AI-generated/.test(last.textContent)) return null; // still being written, or a fixed reply: that stays as it is
     var out = { is: rows.pop() };
     if (rows.length && /^How this was made: /.test(rows[rows.length - 1].textContent)) out.made = rows.pop();
+    if (rows.length && /^The facts it rests on\S/.test(rows[rows.length - 1].textContent)) out.facts = rows.pop();
     if (rows.length && /^Sources: /.test(rows[rows.length - 1].textContent)) out.sources = rows.pop();
     if (rows.length > 1 && /^Looked up: /.test(rows[0].textContent)) out.looked = rows.shift();
     out.said = rows;
@@ -226,6 +227,23 @@
     box.append(p.is, make('p', '', link('/about/', 'How the check works')));
     return box;
   }
+  /** what the engine had worked out before Claude wrote, and Claude names under its answer (ADR 0212) */
+  function facts(row) {
+    var lines = [].slice
+      .call(row.childNodes)
+      .filter((node) => node.nodeType === 3 && node.textContent.trim())
+      .map((node) => make('li', '', node.textContent.trim()));
+    var box = make('details', 'an-facts', [
+      make('summary', '', make('span', '', 'The facts it rests on: ' + lines.length)),
+      make('ul', 'an-list', lines),
+      make(
+        'p',
+        '',
+        'The engine computed these before Claude wrote a word, and Claude named them itself. Whether its words follow from them, only a reader can say.',
+      ),
+    ]);
+    return box;
+  }
   /** and what its words mean, when it can't do without them */
   function glossary(said) {
     var text = said.map((p) => p.textContent).join(' ');
@@ -248,10 +266,11 @@
       if (answer.querySelector('.an-foot')) return;
       var p = parts(answer);
       if (!p || !p.said.length) return;
-      [p.looked, p.sources, p.made, p.is].forEach((row) => row && row.remove());
+      [p.looked, p.sources, p.facts, p.made, p.is].forEach((row) => row && row.remove());
       var foot = details(p);
       var words = glossary(p.said);
       answer.append(foot);
+      if (p.facts) answer.append(facts(p.facts));
       if (words) answer.append(words);
       if (answer !== [].slice.call(log.querySelectorAll('.k-msg .bd')).pop()) return;
       // a screen reader hears the answer and that it was checked, and not all that is folded away

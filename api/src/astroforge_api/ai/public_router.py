@@ -87,6 +87,13 @@ class ReceiptOut(BaseModel):
     )
 
 
+class FactOut(BaseModel):
+    """A line that the engine had written before Claude began, and that Claude named under its answer."""
+
+    id: str = Field(description="The number of the line, such as H10 or P-Saturn")
+    says: str
+
+
 class PublicAskOut(BaseModel):
     answer: str
     ai_generated: bool = Field(True, description="True unless the answer is the chart's facts, from the engine")
@@ -98,6 +105,10 @@ class PublicAskOut(BaseModel):
     limited: Reason | None = Field(None, description="Why the answer is the chart's facts instead of the model's")
     steps: list[str] = Field(default_factory=list, description="What the model looked up before it answered")
     receipt: ReceiptOut | None = Field(None, description="How the answer was made, when a model wrote it with tools")
+    facts: list[FactOut] = Field(
+        default_factory=list,
+        description="The engine's lines that the answer rests on, as Claude named them. That it follows from them is not checked",
+    )
     seal: str = Field(description="Send it back with this answer, as it is here, when the conversation goes on")
     keep_question: bool = Field(
         False,
@@ -122,7 +133,7 @@ def _out(a: PublicAnswer, ask: PublicAsk) -> PublicAskOut:
         seal=ask.seals.seal(a.text), keep_question=a.text in care.DISTRESS_REPLY.values(),
         answer=a.text, ai_generated=a.provider not in ("facts", "none"), outcome=a.outcome, provider=a.provider,
         model=a.model, truncated=a.truncated, limited=a.limited, steps=list(a.steps), receipt=_receipt(a.receipt),
-        sources=[_source(h) for h in a.sources],
+        sources=[_source(h) for h in a.sources], facts=[FactOut(id=n, says=line) for n, line in a.facts],
     )  # fmt: skip
 
 

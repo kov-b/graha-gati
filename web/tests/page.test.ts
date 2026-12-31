@@ -230,9 +230,11 @@ describe('the page', () => {
   it('calls its own list of terms by its name, and no classical text', () => {
     const ask = read('page/ask.js');
     const part = (name: string) => new RegExp(`function ${name}\\(\\w+\\) \\{[\\s\\S]*?\\n {2}\\}`).exec(ask)![0];
-    const marks = ask.match(/ {2}var (?:LOOKED|SOURCES|MADE|GO_ON) = .+;/g)!.join('\n');
-    const make = new Function(`${marks}\n${part('withSources')}\n${part('bare')}\nreturn { withSources, bare };`);
-    const { withSources, bare } = make() as Record<'withSources' | 'bare', (x: unknown) => string>;
+    const marks = ask.match(/ {2}var (?:LOOKED|SOURCES|FACTS|MADE|GO_ON) = .+;/g)!.join('\n');
+    const make = new Function(
+      `${marks}\n${part('withSources')}\n${part('facts')}\n${part('bare')}\nreturn { withSources, facts, bare };`,
+    );
+    const { withSources, facts, bare } = make() as Record<'withSources' | 'facts' | 'bare', (x: unknown) => string>;
     const own = {
       id: 'aaaaaa',
       title: 'Graha Gati glossary',
@@ -254,6 +256,11 @@ describe('the page', () => {
     );
     expect(with_([old, own])).toContain('**Sources: the classical texts and this app’s own glossary**');
     expect(bare(with_([old, own]))).toBe('So it is. [2] [1]'); // Claude is not sent the list back as its own words
+    // nor the engine's lines under it (ADR 0212)
+    const lines = facts({ facts: [{ id: 'H10', says: '10th house: Taurus.' }] });
+    expect(lines).toBe('\n\n**The facts it rests on**\n10th house: Taurus.');
+    expect(bare(`So it is.${lines}`)).toBe('So it is.');
+    expect(facts({})).toBe(''); // the reply of the chart itself, or of a service from before
   });
 
   it('says that a sentence was left out, and then not that everything was put right', () => {

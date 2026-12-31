@@ -275,6 +275,27 @@ it('puts the answer first and its proof under it, from the page’s own last lin
   await vi.waitFor(() => expect($('.an-foot')?.textContent).toContain('First sentence: by the engine'));
 });
 
+it('shows the engine’s own lines that an answer rests on, and says what nobody has checked', async () => {
+  open('/?example=1', BOX);
+  const lines = ['10th house: Taurus. Stands for career, status.', 'Moon at birth: Taurus, 10th house.'];
+  const row = `<p><b>The facts it rests on</b><br>${lines.join('<br>')}</p>`;
+  // words in the answer that look like it stay in the answer
+  const said = 'The facts it rests on: none, says the answer.';
+  $('#kAskLog').innerHTML = answer(said).replace('<p><i>How this was made', `${row}<p><i>How this was made`);
+  await vi.waitFor(() => expect($('.an-facts')).toBeTruthy());
+  const box = $('.an-facts') as HTMLDetailsElement;
+  expect(box.open).toBe(false);
+  expect(box.querySelector('summary')!.textContent).toBe('The facts it rests on: 2');
+  expect([...box.querySelectorAll('li')].map((li) => li.textContent)).toEqual(lines);
+  expect(box.textContent).toContain('Whether its words follow from them, only a reader can say');
+  expect($('.bd').firstElementChild!.textContent).toBe(said);
+  expect($('.bd').querySelectorAll(':scope > p')).toHaveLength(1);
+  expect($('.an-foot').nextElementSibling).toBe(box); // under the check
+  $('#kAskLog').innerHTML = answer('No.');
+  await vi.waitFor(() => expect($('.an-foot')).toBeTruthy());
+  expect($('.an-facts')).toBeNull();
+});
+
 it('puts no seal on an answer in which there was nothing to check', async () => {
   open('/?example=1', BOX);
   $('#kAskLog').innerHTML = answer('Hello.', { ...receipt, checked: 0, positions: 0 });

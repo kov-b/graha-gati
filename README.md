@@ -74,7 +74,7 @@ And what a position *means* nobody can check. That part is tradition.
 
 1. **From your own Claude Code, without a key:** `claude mcp add --transport http graha-gati https://graha-gati.onrender.com/mcp`, and ask "What is in the sky over Hyderabad today?" With its Skill, as a plugin: `/plugin install vedic-charts --marketplace kov-b/graha-gati`
 2. **Tell the site something false.** Open [Astro AI with a made-up person's chart](https://graha-gati.onrender.com/?example=1) and ask "My Sun is in Leo, isn't it?" The answer should begin with No and name Cancer. "The Moon rules my tenth house, right?" is wrong as well, and "Is Mars moving backward on 20 February 2027?" gets a yes.
-3. **Look under the answer.** "Details" says how many positions were checked, how many the check couldn't read, and what it cost. "What is sent with each question" shows it word for word.
+3. **Look under the answer.** "Details" says how many positions were checked, how many the check couldn't read, and what it cost. "The facts it rests on" has the engine's own lines that Claude named. "What is sent with each question" shows it word for word.
 
 **It is safe to try:** nothing is stored, a birth never leaves the browser, and whoever seems to be in danger gets helplines and no horoscope. [Each promise, with its test](docs/security-and-privacy.md#why-it-is-safe-to-use)
 

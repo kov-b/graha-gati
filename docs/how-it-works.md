@@ -40,7 +40,7 @@ flowchart TD
 5. Claude gets the chart as numbered lines, each with what that house or planet stands for. It thinks, and looks things up, several at once if it likes, for up to three rounds. A day that the question names is looked up by code before.
 6. It hands the answer in as the last tool call: a short reply, and up to three points that name the lines they rest on. Where a point says what a book says, it copies the words.
 7. The answer is checked ([how](how-it-is-checked.md)), the copied words too. What is wrong goes back to Claude once, and a point that is still wrong is left out.
-8. The page shows the answer, "Positions checked: 6 of 8", and behind a tap what was looked up, the sources, tokens, cost and time.
+8. The page shows the answer, "Positions checked: 6 of 8", and behind a tap what was looked up, the sources, tokens, cost and time. Under it stand the facts that Claude named in step 6, in the engine's own words.
 
 When Claude can't be reached, or a limit is used up, the reply is the chart's own facts. It is never an error page and never made up.
 
