@@ -583,7 +583,7 @@ _RULES: Final = (
     # "your 10th house, Taurus, has Venus as its lord"
     rf"\b(?P<h>{_ONE})(?:\s+house)?(?:\s*(?:,|\(|is)?\s*(?:{_S})\b\)?)?,?\s+(?:has|with)\s+(?:the\s+)?(?P<g>{_G})\s+as\s+(?:its|the|a)\s+(?:lord|ruler)\b",
     # "Saturn, your 6th and 7th lord", "Mercury in your chart is the 2nd and 11th lord"
-    rf"(?<!from the )(?<!from your )\b(?P<g>{_G}),?\s+{_IS_ALSO}(?:(?:the|your)\s+)?(?P<h>{_NTHS})(?:[\s-]+house)?[\s-]+(?:lord|ruler)\b(?!['’]s){_GOES_ON}",
+    rf"(?<!from the )(?<!from your )\b(?P<g>{_G}),?\s+{_IS_ALSO}(?:(?:the|your|an?)\s+)?(?P<h>{_NTHS})(?:[\s-]+house)?[\s-]+(?:lord|ruler)\b(?!['’]s){_GOES_ON}",
     # "Jupiter is the lord of your 5th and 8th houses"
     rf"(?<!from the )(?<!from your )\b(?P<g>{_G}),?\s+{_IS_ALSO}(?:the\s+)?(?:lord|ruler) of (?:the|your)\s+(?P<h>{_OWN_HOUSES})(?!\s+from|\s+houses?['’])(?!['’-]){_GOES_ON}",
     # "Mercury, which rules your 2nd and 5th houses", "Venus, ruling your 1st"
