@@ -100,3 +100,19 @@ Counted by [a script](../evals/count_work.py) from this repository's own files o
 | **333,917 values** | of 24 births held against the original program: [306,740 the same or within two thousandths, and a reason for each kind of the rest](first-version.md) |
 | **45 festivals** | held against India's official calendar, with page and printed name |
 | **88 decisions** | written down, each with what it cost and what was not chosen |
+
+## What was tried, and what became of it
+
+What would decide was written down before each of the blind comparisons. What lost isn't in the app, and its numbers are kept all the same.
+
+| Tried | What came out | Today |
+|---|---|---|
+| Five Claude agents for the year ahead, or one | a blind judge preferred the one 10 times and the team 6 times, with 8 ties. The one costs a third less | [one agent](decisions.md) (0134) |
+| A form for the answer that Claude sees from the start | it was filled in at once, and nothing was looked up, 12 times of 12 | as the last tool call it works (0210) |
+| The old text picked by code and not by the search, and no reasons for what happened in a life | 21 instead of 25 of 72 answers with something false, which can be chance | in (0191) |
+| A second Claude that proofreads each answer | 29 instead of 35 of 72 with something false, which can be chance, and it objected to 1 good answer in 6 | [off](exams.md#the-49-of-31-december-what-nobody-had-told-claude) (0205) |
+| A second look before somebody gets the helplines alone | 9 of 21 harmless questions got their answer. At least half was the bar | left out (0208) |
+| One more rule in code after each exam | the check notices more of the old mistakes, and the next exam finds others | [stopped](exams.md#why-every-second-answer-had-something-false-in-it). The cause was elsewhere |
+| Numbered facts, time to think, a book only word for word | 4 instead of 12 of 24 answers with something false (p = 0.008) | in (0210) |
+| For that: an answer goes back when a planet stands on none of the lines it names | in 144 answers it found nothing, and cost right ones a second try | taken out again (0210) |
+| Five plain pages for beginners | liked best by fresh sessions, and not what people who read charts need | [the whole site first](decisions.md) (0198), a beginner's level in the settings |

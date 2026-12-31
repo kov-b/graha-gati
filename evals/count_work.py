@@ -45,6 +45,41 @@ def page_tests() -> int:
         return int(load(out)["numPassedTests"])
 
 
+def trials() -> dict[str, int]:
+    """Answers that were asked for to try one change out. An exam that was one side of a comparison is counted with the exams."""
+    exams = {p.name for p in (ASK / "results").glob("*.json")}
+    files = [*(ASK / "tried").glob("*.json"), *(ASK / "karakas").glob("*-karakas.json"), *(ASK / "compared").glob("before/*.json"),
+             *(ASK / "compared").glob("*/with*/*.json")]  # fmt: skip
+    kept = [len(load(p)["rows"]) for p in files if p.name not in exams]
+    both = [d for d in (ASK / "compared").iterdir() if (d / "with").is_dir() and (d / "without").is_dir()]
+    return {
+        "answers kept from trials of one change": sum(kept),
+        "trials of one change": len(kept),
+        "changes held against the version without them, read blind": len(both)
+        + len(list((ASK / "compared").glob("*-adr-*.json"))),
+    }
+
+
+def history() -> dict[str, int]:
+    """What git and GitHub know. ``gh`` has to be signed in."""
+
+    def said(*command: str) -> str:
+        return subprocess.run(command, cwd=ROOT, capture_output=True, text=True, check=True).stdout
+
+    subjects = said("git", "log", "--format=%s", "origin/main").splitlines()
+    merged = said(
+        "gh", "api", "repos/kov-b/graha-gati/pulls?state=closed&per_page=100", "--jq", "[.[]|select(.merged_at)]|length"
+    )
+    gate = [p.stem.rsplit("-", 1)[-1] for p in (DATA / "decisions").glob("*.json")]
+    return {
+        "changes": len(subjects),
+        "repairs": sum(1 for s in subjects if re.match(r"fix(\(.*\))?:", s)),
+        "pull requests that went in": int(merged),
+        "decisions of the release gate": len(gate),
+        "releases that it refused": gate.count("rejected"),
+    }
+
+
 def count() -> dict[str, int]:
     runs = [load(p) for p in sorted((ASK / "results").glob("*.json"))]
     asked = [r for r in runs if r.get("rows")]
@@ -59,6 +94,8 @@ def count() -> dict[str, int]:
         "screens looked at in a browser": int(in_web("node", "scripts/screens.mjs", "--count")),
         "runs with Claude": len(asked),
         "answers kept from them": sum(len(r["rows"]) for r in asked),
+        **trials(),
+        **history(),
         "answers read one by one": sum(r["answers"] for r in read),
         "mistakes planted": sum(k["planted"] for k in planted.values()),
         "festivals held against the official calendar": len(
