@@ -14,7 +14,7 @@ import re
 import unicodedata
 from typing import Final, Literal
 
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 MAX_TOKENS: Final = 1500
 
@@ -51,6 +51,8 @@ Kind = Literal["chart", "source", "contradiction", "rule", "cause", "promise"]
 
 
 class Objection(BaseModel):
+    model_config = ConfigDict(extra="forbid")  # the API takes no form that is open
+
     kind: Kind
     quote: str = Field(description="Copied from the answer, word for word")
     proof: str = Field(description="Copied word for word from what shows that it is false")
@@ -58,6 +60,8 @@ class Objection(BaseModel):
 
 
 class Proof(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     objections: list[Objection]
 
 

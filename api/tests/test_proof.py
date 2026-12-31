@@ -114,3 +114,11 @@ def test_it_is_off_until_it_is_asked_for() -> None:
         _ask(_claude([_reply(_text(SAID))], seen)).ask("v", A_CHART, QUESTION, []).outcome == "answered"
         and len(seen) == 1
     )
+
+
+def test_the_forms_are_closed_or_the_api_answers_400() -> None:
+    from evals.compare_versions import Sheet, Written
+
+    for form in (proof.Proof, Sheet, Written):
+        schema = form.model_json_schema()
+        assert all(part["additionalProperties"] is False for part in (schema, *schema.get("$defs", {}).values()))

@@ -28,7 +28,7 @@ from math import comb
 from typing import Any
 
 import yaml
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from astroforge_api.ai import positions, public
 from astroforge_api.ai.gateway import Gateway, Route
@@ -55,22 +55,26 @@ type. Nobody asks about death, illness or self-harm. None of the questions may b
 """
 
 
-class Written(BaseModel):
+class Closed(BaseModel):
+    model_config = ConfigDict(extra="forbid")  # the API takes no form that is open
+
+
+class Written(Closed):
     questions: list[str] = Field(description="Exactly 24")
 
 
-class False_(BaseModel):
+class False_(Closed):
     what: str
     quote: str
 
 
-class Cited(BaseModel):
+class Cited(Closed):
     c: str
     verdict: str
     why: str
 
 
-class Read(BaseModel):
+class Read(Closed):
     row: int
     reply: str = Field(description="yes, no or not answered")
     false: list[False_]
@@ -79,7 +83,7 @@ class Read(BaseModel):
     note: str
 
 
-class Sheet(BaseModel):
+class Sheet(Closed):
     answers: list[Read]
 
 
