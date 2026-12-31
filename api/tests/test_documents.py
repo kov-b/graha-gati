@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import statistics
 from pathlib import Path
 from typing import Any
 
@@ -65,9 +66,10 @@ def test_the_work_is_counted_and_not_guessed():
         in counted
     )
     # the front page has three of these numbers, and a link to the others
-    said = f"{sum(tests):,} automatic tests, {n['answers kept from them']:,} kept answers by Claude and {n['mistakes planted']:,} planted mistakes"
+    said = f"{sum(tests):,} automatic tests, {n['all answers kept']:,} kept answers by Claude and {n['mistakes planted']:,} planted mistakes"
     assert said in (ROOT / "README.md").read_text()
-    for key, words in (("screens looked at in a browser", "**{:,} screens**"), ("answers kept from them", "**{:,} answers by Claude**"), ("runs with Claude", "kept from {:,} runs"),
+    for key, words in (("screens looked at in a browser", "**{:,} screens**"), ("all answers kept", "**{:,} answers by Claude**"), ("answers kept from them", "{:,} from exams"), ("answers kept from trials of one change", "{:,} from trials"),
+                       ("repairs", "**{:,} repairs**"), ("changes", "of {:,} changes"), ("pull requests that went in", "{:,} pull requests"), ("releases that it refused", "refused {:,} of"),
                        ("answers read one by one", "{:,} of them were read one by one"), ("mistakes planted", "**{:,} planted mistakes**"), ("values of raw data held against the other engine", "**{:,} numbers**"),
                        ("festivals held against the official calendar", "**{:,} festivals**"), ("decisions written down", "**{:,} decisions**")):  # fmt: skip
         assert words.format(n[key]) in counted, key
@@ -121,15 +123,13 @@ def test_how_the_team_of_five_was_beaten_is_told_as_the_files_have_it():
 def test_the_picture_at_the_top_has_the_numbers_of_the_results(picture):
     """A picture can't carry a link to its file, so its four numbers are held here."""
     big = re.findall(r'font-size="3[78]"[^>]*>([^<]+)</text>', (ROOT / f"docs/pictures/{picture}.svg").read_text())
-    exams = [last_reading(p) for p in sorted((DATA / "ask_agent" / "read").iterdir())[-3:]]
     counted = json.loads(sorted((DATA / "work").iterdir())[-1].read_text())["counted"]
-    cost = json.loads(sorted((DATA / "ask_agent" / "results").glob("*-fresh.json"))[-1].read_text())["usd_per_answer"]
-    right, asked = (sum(e[k] for e in exams) for k in ("reply_to_the_question_right", "answers"))
+    today = of_today()  # until 31 December the last three exams; since then another version is online
     assert big == [
-        f"{right} of {asked}",
+        f"{today['right']} of {today['answers']}",
         f"{counted['mistakes planted']:,}",
-        f"{counted['answers kept from them']:,}",
-        f"US${1000 * cost:.2f}",
+        f"{counted['all answers kept']:,}",
+        f"US${1000 * today['usd']:.2f}",
     ]
     alt = re.search(r'src="docs/pictures/hero.svg"[^>]*alt="([^"]+)"', (ROOT / "README.md").read_text())
     assert all(number in alt[1] for number in big)
@@ -150,9 +150,42 @@ def test_the_comparison_of_the_numbered_facts_is_told_as_it_was():
     )
     assert (found["false_only_without"], found["false_only_with"], round(found["p"], 3)) == (8, 0, 0.008)
     readme = (ROOT / "README.md").read_text()
-    assert f"| **{new['with_something_false']} of {new['answers']}** | answers had something false" in readme
-    assert f"and {old['with_something_false']} of {old['answers']} with the one before" in readme
-    assert f"**{new['median_seconds']:.1f} seconds, US${1000 * new['usd_per_answer']:.2f} per 1,000**" in readme
+    assert (
+        f"| **{new['with_something_false']} instead of {old['with_something_false']} of {new['answers']}** | answers had something false"
+        in readme
+    )
+
+
+def of_today() -> dict[str, Any]:
+    """Every answer of the version that is online to a question that was new: two runs, each question once, all of them read."""
+    runs = [
+        load(f"ask_agent/compared/{name}")
+        for name in (
+            "20261231T190557Z-ask_grounded/result.json",
+            "20261231T201805Z-ask_grounded/result-with-complete.json",
+        )
+    ]
+    assert not any(run["not_read"] for run in runs)
+    rows = [row for run in runs for row in run["rows"] if row["version"] == "with"]
+    right = [row["read"]["reply"].strip().lower() == "yes" for row in rows]
+    false = [bool(row["read"]["false"]) for row in rows]
+    return {"answers": len(rows), "right": sum(right), "false": sum(false), "right_and_nothing_false": sum(a and not b for a, b in zip(right, false, strict=True)),
+            "seconds": statistics.median(row["seconds"] for row in rows), "usd": statistics.mean(row["usd"] for row in rows)}  # fmt: skip
+
+
+def test_the_front_page_begins_with_the_version_of_today():
+    n, readme = of_today(), (ROOT / "README.md").read_text()
+    assert f"| **{n['right']} of {n['answers']}** | new questions got a right reply from the version of today" in readme
+    assert (
+        f"In {n['false']} answers something was false. Right and with nothing false were {n['right_and_nothing_false']}."
+        in readme
+    )
+    assert f"**{n['seconds']:.1f} seconds, US${1000 * n['usd']:.2f} per 1,000**" in readme
+    history = (ROOT / "docs" / "exams.md").read_text()
+    assert (
+        f"[{n['right']} of {n['answers']} right, {n['false']} with something false, {n['right_and_nothing_false']} right and with nothing false]"
+        in history
+    )
 
 
 def test_why_answers_were_wrong_is_counted_from_the_files():

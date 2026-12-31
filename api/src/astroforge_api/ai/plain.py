@@ -134,6 +134,27 @@ def in_time(summary: str, today: dt.date) -> str:
     )
 
 
+def in_the_next(summary: str, today: dt.date) -> str:
+    """The sub-periods of the major period that comes next. "My lease runs until 2033: which periods until then?" got the big ones and "the small ones are not
+    sent" (ADR 0210)."""
+    running = running_periods(summary)
+    if running is None:
+        return ""
+    major, sub, subsub = running
+    subs = _subs(major, DASHA_YEARS[major] * _YEAR)
+    at = [name for name, _ in subs].index(sub)
+    thirds = _subs(sub, subs[at][1])
+    third = [name for name, _ in thirds].index(subsub)
+    high = sum(length for _, length in thirds[third:]) + sum(length for _, length in subs[at + 1 :])
+    low = high - thirds[third][1]
+    coming = DASHA_SEQ[(DASHA_SEQ.index(major) + 1) % 9]
+    said = []
+    for name, length in _subs(coming, DASHA_YEARS[coming] * _YEAR):
+        low, high = low + length, high + length
+        said.append(f"{name} until {_between(low, high, today).removeprefix('in ')}")
+    return f"Sub-periods of the {coming} major period, which comes next, in their order: {'; then '.join(said)}."
+
+
 def at_birth(star: str, time_known: bool) -> str:
     lord = DASHA_SEQ[NAKSHATRAS.index(star) % 9]
     unsure = (

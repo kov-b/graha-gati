@@ -147,14 +147,22 @@ DECEMBER_31_NIGHT_BIRTHS = [
     ("1989-12-18", "00:55", "Africa/Lagos", 6.52, 3.38), ("1995-02-07", "14:35", "Asia/Manila", 14.60, 120.98),
     ("2002-07-23", "18:30", "Australia/Perth", -31.95, 115.86), ("2010-04-02", "10:50", "America/Halifax", 44.65, -63.58),
 ]  # fmt: skip
-#: for the exam after that; nobody has asked about them
-NEXT_BIRTHS = [
+DECEMBER_31_LAST_BIRTHS = [
     ("1937-07-14", "06:05", "Europe/Athens", 37.98, 23.73), ("1943-02-03", "21:20", "Asia/Kolkata", 11.02, 76.96),
     ("1949-10-28", "13:45", "America/Mexico_City", 20.67, -103.35), ("1956-05-17", "02:55", "Africa/Lagos", 7.38, 3.95),
     ("1962-12-09", "17:10", "Europe/Vienna", 47.07, 15.44), ("1968-08-25", "10:35", "Asia/Karachi", 31.55, 74.34),
     ("1975-04-06", "23:50", "America/Vancouver", 49.28, -123.12), ("1981-11-19", "04:25", "Asia/Jakarta", -7.80, 110.37),
     ("1986-06-02", "15:40", "Australia/Perth", -31.95, 115.86), ("1992-09-30", "08:15", "Asia/Kolkata", 23.26, 77.41),
     ("1999-01-22", "19:05", "Africa/Tunis", 36.81, 10.18), ("2008-03-11", "11:30", "America/Bogota", 6.25, -75.56),
+]  # fmt: skip
+#: for the exam after that; nobody has asked about them
+NEXT_BIRTHS = [
+    ("1936-04-18", "03:50", "Europe/Madrid", 37.39, -5.99), ("1942-09-06", "12:15", "Asia/Kolkata", 15.36, 75.12),
+    ("1948-06-23", "20:35", "America/Lima", -16.41, -71.54), ("1955-12-02", "07:05", "Africa/Nairobi", 0.51, 35.27),
+    ("1961-02-14", "15:55", "Europe/Copenhagen", 56.16, 10.20), ("1967-10-09", "01:25", "Asia/Yangon", 21.97, 96.08),
+    ("1973-08-31", "18:20", "America/Winnipeg", 49.90, -97.14), ("1980-01-27", "09:30", "Asia/Seoul", 35.18, 129.08),
+    ("1987-05-13", "22:10", "Australia/Adelaide", -34.93, 138.60), ("1994-11-22", "05:45", "Asia/Kolkata", 30.32, 78.03),
+    ("2000-07-07", "13:00", "Africa/Casablanca", 31.63, -8.00), ("2009-09-16", "00:40", "America/Montevideo", -34.90, -56.16),
 ]  # fmt: skip
 #: two of that evening have the date of an older one, which was seen only after the exam (``births_of``)
 TWICE = ("1947-06-08", "1959-08-30")
@@ -172,6 +180,7 @@ ALL_BIRTHS = [
     *DECEMBER_31_BIRTHS,
     *(b for b in DECEMBER_31_EVENING_BIRTHS if b[0] not in TWICE),
     *DECEMBER_31_NIGHT_BIRTHS,
+    *DECEMBER_31_LAST_BIRTHS,
     *NEXT_BIRTHS,
 ]
 

@@ -137,13 +137,21 @@ took the wrong ones for right, and the right one for wrong. That is why somebody
 **What the four still had:** "it next enters Cancer in 2037", counted from 2028 without saying so; Mars in Aries, his own sign, called no strong place; a full moon two hours after midnight; and the helplines under a harmless question. One right answer on the year 2034 was withheld by our own check. Code now gives the first three and no longer does the last, and that repair hasn't been
 through an exam. The helplines stay as they are (0208).
 
+## 24 more for the version of today
+
+The same night it got 24 other new questions about twelve new births, each once: 18 replies were right, and 3 answers had something false in them. With the 24 of the comparison that makes [39 of 48 right, 7 with something false, 35 right and with nothing false](../evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with-complete.json).
+
+- **Four of the six replies that weren't right lacked a fact that the engine has.** When Venus next turns backward, the small periods inside the next big one, who stood above the horizon at birth, and that the other zodiac explains one sign and not five. Now code gives these (0211). No exam has seen that yet.
+- **One can't be given:** the quarter of the birth star. The browser doesn't send it, because it would tell more of the birth. The answer now says where the page shows it.
+- **A reader handed in 1 answer of 12, and our program took it.** The first result was made from [13 answers](../evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with.json) and stays as it is. Now whatever is left out goes to another reader ([test](../api/tests/test_compare_versions.py)).
+
 ## The number that flattered the check
 
 ["The check finds 73% of planted mistakes"](../evals/data/ask_agent/claims/results/real-20261223T031430Z.json) was wrong too. Sentences that the check could not read had been left out of the count. Counted fairly it was [53%](../evals/data/ask_agent/claims/results/live-real-20261223T044417Z.json). Today it is [60.5%](../evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json).
 
 ## What these numbers don't say
 
-- **The exams in the table above were taken with the version before 0210.** The new one has been in a comparison of 24 questions and in no full exam.
+- **The exams in the table above were taken with the version before 0210.** The new one has answered 48 new questions, each once.
 - **Something is false in nearly every second answer** of the last two exams, and the check behind Claude doesn't see most of it. In the two exams of 31 December 67 of the 70 such answers had passed our rules.
 - Questions, readers and much of the code come from Claude agents. No independent person has read the answers. The project's owner read 24 of those of 27 December, one for each question, without
   knowing what the agent had said: [20 right, 20 by the agent, the same verdict on 22](../evals/data/ask_agent/read_by_a_person/20261227T024939Z.json). No planet, sign or house was wrong in any of them. The three false remarks that the agent had found there are about what a text says, and that

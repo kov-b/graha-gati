@@ -166,3 +166,28 @@ def test_the_check_lets_the_new_facts_pass_and_finds_the_old_mistake(said, wrong
     _, report = public.check(said, positions.parse(CHART.read_text()))
     assert len(report.wrong) == wrong, [str(w) for w in report.wrong]
     assert all("ran at birth; it is Moon" in str(w) or "running now; it is Jupiter" in str(w) for w in report.wrong)
+
+
+def test_every_sub_period_of_the_next_major_period_ends_in_the_time_that_is_said_for_it():
+    """The same for the small periods inside the big one that comes next, for 1,000 made-up births (ADR 0210)."""
+    rng, now = random.Random(11), datetime_to_jd(days.midnight(TODAY))
+    held = 0
+    for _ in range(1000):
+        majors = extended(vimshottari(rng.uniform(0, 360), now - rng.uniform(1, 95 * 365.25)))
+        run = dasha_at(majors, now)
+        assert run is not None
+        names = (run.mahadasha.lord, run.antardasha.lord, run.pratyantardasha.lord)
+        said = plain.in_the_next(
+            "VIMSHOTTARI: running now {} major / {} sub / {} sub-sub (dates withheld).".format(*names), TODAY
+        )
+        coming = next((p for p in majors if p.start >= run.mahadasha.end - 1e-6), None)
+        if coming is None:
+            continue
+        assert f"Sub-periods of the {coming.lord} major period" in said
+        for part, period in zip(said.split("order: ")[1].rstrip(".").split("; "), sub_periods(coming), strict=True):
+            assert period.lord in part
+            first, last = month(part, TODAY)
+            end = TODAY + dt.timedelta(days=period.end - now)
+            assert first - dt.timedelta(days=1) <= end <= last, (part, end)
+            held += 1
+    assert held > 7_000

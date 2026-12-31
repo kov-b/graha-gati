@@ -1,6 +1,6 @@
 # Graha Gati
 
-<picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 164 of 216 replies right in three exams. 23,864 mistakes planted as a test. 1,451 answers kept as evidence. US$1.64 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/pictures/hero-phone.svg"><img src="docs/pictures/hero.svg" width="100%" alt="An engine knows. Claude explains. Code checks. 39 of 48 replies right, read blind. 23,864 mistakes planted as a test. 1,899 answers kept as evidence. US$1.78 for 1,000 answers. The way of a question: it arrives without a name or a birth, the engine computes the facts, Claude looks things up and explains, code compares the answer with the sky, and the reader gets it with a receipt."></picture>
 
 [**Open the site**](https://graha-gati.onrender.com) · [Try it from Claude Code](#check-it-in-three-steps) · [Results, also the bad ones](#results-and-what-they-dont-say)
 
@@ -55,16 +55,17 @@ More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it
 
 **Built, measured, thrown away:** a team of five Claude agents. One alone was preferred 10 times, the team once, with 8 ties. A second Claude as proofreader, which objected to 1 good answer in 6. [The lessons, to copy](docs/lessons.md)
 
-**The work behind it,** counted by a script: 6,676 automatic tests, 1,451 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it,** counted by a script: 6,684 automatic tests, 1,899 kept answers by Claude and 23,864 planted mistakes, and 48 repairs, each in a commit of its own. [The count](docs/how-it-is-checked.md#the-work-behind-it), and [what was tried and didn't make it](docs/how-it-is-checked.md#what-was-tried-and-what-became-of-it)
 
 ## Results, and what they don't say
 
 | | | What it doesn't say |
 |---|---|---|
-| **164 of 216** | answers to new questions had the reply itself right, in the last three exams: 62, 49 and 53 of 72. In 91, something in the answer was false. Right and with nothing false were 109. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them. So Claude reads Claude: of independent people, nobody has. [Why it fell, and all exams](docs/exams.md#the-49-of-31-december-what-nobody-had-told-claude) |
-| **4 of 24** | answers had something false [with the version of today](evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json), and 12 of 24 with the one before, on the same new questions. The readers didn't know that there were two. 21 replies were right instead of 19. | The three exams above were taken with the version before. This one has been in no full exam, and 24 questions don't show rare faults. |
-| **60.5%** | of planted mistakes [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others, and 32 of the [35 answers with something false in the last exam](docs/exams.md#the-53-of-the-same-evening). Most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)). |
-| **5.4 seconds, US$1.73 per 1,000** | is the typical answer of today's version [in that comparison](evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json), checks included. The one before took 4.2 seconds [in its last exam](evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json), at US$1.64. | It is a test and not live traffic: the site keeps no record of its visitors. |
+| **39 of 48** | new questions got a right reply from the version of today, each asked once ([24](evals/data/ask_agent/compared/20261231T190557Z-ask_grounded/result.json) and [24](evals/data/ask_agent/compared/20261231T201805Z-ask_grounded/result-with-complete.json)). In 7 answers something was false. Right and with nothing false were 35. | [Fresh Claude sessions](evals/data/ask_agent/reading.md) that had seen no code read them. So Claude reads Claude: of independent people, nobody has. 48 questions don't show rare faults. |
+| **4 instead of 12 of 24** | answers had something false, today's version against the one before, on the same new questions. The readers didn't know that there were two ([p = 0.008](docs/exams.md#why-every-second-answer-had-something-false-in-it)). | On the 24 after that it had 3. Small repairs came in between and after. |
+| **164 of 216** | is the version before, in its last three exams: 62, 49 and 53 of 72. In 91, something in the answer was false. Right and with nothing false were 109. | It is why the new one was built. [Why it fell, and all exams](docs/exams.md#the-49-of-31-december-what-nobody-had-told-claude) |
+| **60.5%** | of planted mistakes [the check found](evals/data/ask_agent/results/20261227T063159Z-planted-by-kind.json). | It misses the others, and 32 of the [35 answers with something false in the last exam of the version before](docs/exams.md#the-53-of-the-same-evening). Most of its alarms on new texts were false ([11 of 59 were real](evals/data/ask_agent/claims/judged-alarms-last-exam.json)). |
+| **5.6 seconds, US$1.78 per 1,000** | is the typical answer of today's version to those 48 questions, checks included. The one before took 4.2 seconds [in its last exam](evals/data/ask_agent/results/20261231T170146Z-claude-haiku-5-5-fresh.json), at US$1.64. | It is a test and not live traffic: the site keeps no record of its visitors. |
 | **302 of 304** | messages such as people in crisis write end with whom to call, [tried with the live model](evals/data/care/second_look/20261231T173924Z-claude-haiku-5-5.json). | Claude agents wrote them. And 21 of 602 harmless ones got the helplines in place of an answer. |
 
 And what a position *means* nobody can check. That part is tradition.
