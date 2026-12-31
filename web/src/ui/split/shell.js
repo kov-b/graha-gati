@@ -24,7 +24,7 @@ function openFromIndex(asked) {
     if (!sec) return null;
     raise(sec[3]);
     setMode('kundali'); S.kSec = sec[0]; save(); V.kKey = '';
-    return () => kToSection();
+    return () => kToSection(true);
   }
   if (['sky', 'panchang', 'month', 'events', 'find', 'natal'].includes(asked)) {
     const tb = document.querySelector(`#tabBar [data-tab="${asked}"]`);

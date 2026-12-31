@@ -357,7 +357,18 @@ const look = () => {
     if (size < 12.95)
       small.set(`${node.tagName.toLowerCase()}.${node.className || node.parentElement.className} ${size}px`, 1);
   }
-  return { headings, code, small: [...small.keys()], wide: document.documentElement.scrollWidth - window.innerWidth };
+  // the three pages stand in the big bar, or in the small one once that is out of sight, and never in both
+  const twice = ['modeSeg', 'modeMini'].every((id) => {
+    const at = document.getElementById(id)?.getBoundingClientRect();
+    return at && at.height > 0 && at.bottom > 0;
+  });
+  return {
+    headings,
+    code,
+    twice,
+    small: [...small.keys()],
+    wide: document.documentElement.scrollWidth - window.innerWidth,
+  };
 };
 
 let failed = 0;
@@ -407,7 +418,12 @@ await Promise.all(
                 .map((n) => n.target.join(' '))
                 .join(' | ')}`,
             );
-          const { headings, code, small, wide } = await page.evaluate(look);
+          const { headings, code, twice, small, wide } = await page.evaluate(look);
+          if (twice) say(where, 'the three pages stand there twice');
+          // a chart or Astro AI that a link opens begins at its top: on a phone the names of the three pages were gone already
+          const down = await page.evaluate(() => Math.round(window.scrollY));
+          if (down > 4 && !SCREENS[name].go && /^\/\?(example|open=k)/.test(SCREENS[name].at))
+            say(where, `opens ${down} px below its top`);
           if (headings.length !== 1) say(where, `${headings.length} h1: ${headings.join(' | ')}`);
           if (code.length) say(where, `program code to read: ${code.slice(0, 3).join(' | ')}`);
           if (small.length) say(where, `text under 13 px: ${small.slice(0, 12).join(', ')}`);
