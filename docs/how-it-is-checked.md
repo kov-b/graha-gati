@@ -58,6 +58,7 @@ Being the same as yesterday is no proof of being right. So each calculation is h
 | Concept | Held against |
 |---|---|
 | Places, retrogrades, sign changes, eclipses | JPL Horizons, and a table from Swiss Ephemeris |
+| Raw data, as somebody downloads it | [The Python engine, for six births](../evals/data/concepts/20261231-raw-data.json): 2,327 values, and one dignity that differs, in which the page is right |
 | Festivals | The Rashtriya Panchang, day by day |
 | Yogas of chapters 12 and 13, ashtakavarga | The Brihat Jataka |
 | Transits by house and their obstructions | The Brihat Samhita |

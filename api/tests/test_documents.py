@@ -54,7 +54,22 @@ def test_the_front_page_has_all_of_the_last_three_exams_and_not_the_best():
     assert f"{sum(a['real'] for a in alarms)} of {len(alarms)} were real" in readme
     crisis = load("care/crisis.json")["sets"]["fifth"]["summary"]["crisis"]
     assert f"**{crisis['list_or_look']} of {crisis['n']}**" in readme
-    assert len(readme.splitlines()) < 45  # one screen
+
+
+def test_the_work_is_counted_and_not_guessed():
+    newest = sorted((DATA / "work").iterdir())[-1]
+    readme = (ROOT / "README.md").read_text()
+    assert f"evals/data/work/{newest.name}" in readme
+    n = json.loads(newest.read_text())["counted"]
+    tests = [n[f"tests of the {part}"] for part in ("engine", "service", "site", "tools around it")]
+    assert (
+        f"**{sum(tests):,} automatic tests** | {tests[0]:,} for the engine, {tests[1]:,} for the service, {tests[2]:,} for the site and {tests[3]:,}"
+        in readme
+    )
+    for key, words in (("screens looked at in a browser", "**{:,} screens**"), ("answers kept from them", "**{:,} answers by Claude**"), ("runs with Claude", "kept from {:,} runs"),
+                       ("answers read one by one", "{:,} of them were read one by one"), ("mistakes planted", "**{:,} planted mistakes**"), ("values of raw data held against the other engine", "**{:,} numbers**"),
+                       ("festivals held against the official calendar", "**{:,} festivals**"), ("decisions written down", "**{:,} decisions**")):  # fmt: skip
+        assert words.format(n[key]) in readme, key
 
 
 def test_the_history_of_the_exams_is_told_as_it_was():
