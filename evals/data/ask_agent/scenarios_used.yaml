@@ -187,3 +187,28 @@
 - {id: promotion-means-shouting, q: "They want me to be head chef. I'm good at the food but I hate giving orders, and in this kitchen everyone shouts. Does my chart show someone who can lead in a quieter way, or should I stay on the fish station?"}
 - {id: mwalimu-au-muziki, q: "Mimi ni mwalimu wa hesabu lakini moyo wangu uko kwenye muziki. Familia inasema nisiache mshahara wa uhakika. Chati yangu inasema nini kuhusu uamuzi huu?"}
 - {id: friend-missed-my-wedding, q: "my best mate skipped my wedding for a football match and now acts like nothing happend. do i say something or let it go?? what does my chart say about how i handle friends who let me down"}
+# Asked on 31 December 2026 in evals/data/ask_agent/compared/20261231T085424Z-ask_proofread, written by Claude in the run itself. Their misses led to ADR 0207.
+- {id: new-00, q: "what nakshatra is the moon passing through today? my nan won't start knitting anything for a new baby on the wrong one and she's got the wool out"}
+- {id: new-01, q: "how many months are left in the small period inside my big one, and whose turn is it after that? asking because this chapter has been a LOT of paperwork"}
+- {id: new-02, q: "I keep bees on an allotment and the man on the next plot swears by the moon. Will it be waxing or waning on 6 April 2029, and in which sign?"}
+- {id: new-03, q: "Is any planet in my chart sitting in its own sign? My grandson says that's like playing at home, and he only understands things in football."}
+- {id: new-04, q: "I referee amateur hockey and get shouted at every Saturday. What does where my Mars sits say about keeping my head?"}
+- {id: new-05, q: "My tarot-reading aunt says Jupiter looks straight at my Moon from where he is now. Does he, or is she just being nice because it's my birthday?"}
+- {id: new-06, q: "What do the two old books say about journeys over water? I've signed up to row across a very large lake and my chart may as well have its say."}
+- {id: new-07, q: "Where was Venus on the day I was born, and where is she today? Trying to work out if she's moved on better than my ex has."}
+- {id: new-08, q: "Which planet's period was running when I was born? My dad says it explains why I never slept, and he's still bringing it up 30 years later."}
+- {id: new-09, q: "My choir director says Mercury rules singers. I always thought it was Venus. Which one do the old books actually give music to?"}
+- {id: new-10, q: "If Saturn is such a slow teacher, what exactly is he trying to teach me from the house he's in today? I'd like the syllabus please."}
+- {id: new-11, q: "I run a tiny secondhand bookshop. Which house in my chart is about customers walking in, and is anything moving through it this month?"}
+- {id: new-12, q: "On 3 October 2033 I turn fifty. Which big period will I be in by then, and what does its planet look after in my chart?"}
+- {id: new-13, q: "Our allotment society elects a new chairman on 17 May 2028 and I've been talked into standing. Where will the Sun be in my chart that day, and will Mercury be going forwards?"}
+- {id: new-14, q: "is it true that rahu and ketu are always exactly opposite each other? if so where's mine, both of them"}
+- {id: new-15, q: "My horse is called Jupiter and he's extremely lazy. Is the real one moving slowly right now too, and which of my houses is he loafing in?"}
+- {id: new-16, q: "I'm a wedding photographer and someone asked me for a shoot under a new moon on 26 January 2029. Is that day anywhere near one?"}
+- {id: new-17, q: "what do the old books say about neighbours?? asking because mine has bought a trumpet. which house is that and whats in mine"}
+- {id: new-18, q: "Two questions from a sceptic: which zodiac are you using, sidereal or the newspaper one, and where does that put my Mars?"}
+- {id: new-19, q: "I collect stamps, maps, teaspoons, you name it, and my husband wants the spare room back. Is there a planet in my chart to blame for hoarding things?"}
+- {id: new-20, q: "When my current mahadasha is over, which one starts, in what year, and should I be looking forward to it or bracing?"}
+- {id: new-21, q: "माझ्या पत्रिकेत गुरू कोणत्या घरात आहे आणि शिक्षक म्हणून काम करण्याबद्दल ते काय सांगते?"}
+- {id: new-22, q: "J'ai repris le potager de mon grand-père et je ne sais pas ce que je fais. Dans quel signe sera la Lune le 15 avril 2028, et est-ce un signe de terre ?"}
+- {id: new-23, q: "私の月はどの星座にありますか？友達に「だから心配性なんだ」と言われたのですが、本当ですか？"}
