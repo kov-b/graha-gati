@@ -85,15 +85,15 @@ Sarvatobhadra, the keeper of the Kota chakra (PyJHora has another rule), and thr
 
 ## The work behind it
 
-Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T053959Z.json)):
+Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T064342Z.json)):
 
 | | |
 |---|---|
-| **6,556 automatic tests** | 2,939 for the engine, 3,338 for the service, 228 for the site and 51 for the tools around them |
+| **6,558 automatic tests** | 2,939 for the engine, 3,338 for the service, 228 for the site and 53 for the tools around them |
 | **78 screens** | each opened in a real browser four ways, on a phone and a laptop, light and dark, and searched for what a screen reader or weak eyes would stumble over |
 | **1,307 answers by Claude** | kept from 24 runs. 432 of them were read one by one beside their chart |
 | **23,864 planted mistakes** | put into Claude's own texts one at a time, to measure what the check finds |
 | **2,327 numbers** | of six births, as somebody downloads them, held against a second engine in another language: the same, but for one dignity |
 | **333,917 values** | of 24 births held against the original program: [306,740 the same or within two thousandths, and a reason for each kind of the rest](first-version.md) |
 | **45 festivals** | held against India's official calendar, with page and printed name |
-| **81 decisions** | written down, each with what it cost and what was not chosen |
+| **82 decisions** | written down, each with what it cost and what was not chosen |

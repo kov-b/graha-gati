@@ -62,7 +62,7 @@ And what a position *means* nobody can check. That part is tradition.
 
 **Built, measured, thrown away:** a team of five Claude agents, which a blind comparison preferred once in 19 times, and our own published 63 of 72, of which 40 were right. [What else, and what replaced it](docs/lessons.md#built-measured-thrown-away)
 
-**The work behind it** is counted by a script: 6,556 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it** is counted by a script: 6,558 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Check it in three steps
 
