@@ -23,6 +23,7 @@ import random
 import re
 import subprocess
 import sys
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from math import comb
 from pathlib import Path
@@ -113,6 +114,28 @@ def sheet(rows: list[dict[str, Any]], hits: dict[str, Any]) -> str:
             f"=== ROW {r['row']} ===\n{chart}\n\nQUESTION: {r['question']}\n\nANSWER:\n{r['answer']}\n\n{public.passages_text(cited) if cited else ''}"
         )
     return "\n\n".join(parts)
+
+
+def read_all(
+    folder: Path,
+    n: int,
+    part: list[dict[str, Any]],
+    asked: Callable[[list[dict[str, Any]]], list[dict[str, Any]] | None],
+) -> dict[int, dict[str, Any]]:
+    """One sheet, read by a session of its own, and what that one left out by the next. Each reading is written down at once: a run ended here when the credit was used
+    up, and nothing that is paid for may be paid twice. On 31 December a reader handed in 1 answer of 12, and nobody would have noticed but for the count."""
+    said: dict[int, dict[str, Any]] = {}
+    for turn in ("", "-more", "-the-rest"):
+        left = [r for r in part if r["row"] not in said]
+        kept = folder / f"{n:02}{turn}.json"
+        if not left:
+            break
+        if not kept.exists():
+            if (answers := asked(left)) is None:
+                break
+            kept.write_text(json.dumps(answers, indent=1, ensure_ascii=False) + "\n")
+        said = {a["row"]: a for a in json.loads(kept.read_text())} | said
+    return said
 
 
 def summed(rows: list[dict[str, Any]]) -> dict[str, Any]:
@@ -259,15 +282,12 @@ def main() -> int:
     sheets.mkdir(exist_ok=True)
 
     def read(n: int, part: list[dict[str, Any]]) -> None:
-        """One sheet, read by a session of its own. It is written down at once: a run ended here when the credit was used up, and nothing
-        that is paid for may be paid twice."""
-        kept = sheets / f"{n:02}.json"
-        if not kept.exists():
+        def asked(some: list[dict[str, Any]]) -> list[dict[str, Any]] | None:
             if spent >= args.max_usd:
-                return
-            answers = ask(page, sheet(part, hits), Sheet, 16_000).answers
-            kept.write_text(json.dumps([a.model_dump() for a in answers], indent=1, ensure_ascii=False) + "\n")
-        said = {a["row"]: a for a in json.loads(kept.read_text())}
+                return None
+            return [a.model_dump() for a in ask(page, sheet(some, hits), Sheet, 16_000).answers]
+
+        said = read_all(sheets, n, part, asked)
         for row in part:
             if row["row"] in said:
                 row["read"] = said[row["row"]]
@@ -283,9 +303,10 @@ def main() -> int:
         **({} if args.only else side_by_side(done)),
         "rows": sorted(done, key=lambda r: (r["n"], r["version"])),
     }  # fmt: skip
-    (out / f"{'-'.join(['result', *filter(None, [args.only])])}.json").write_text(
-        json.dumps(result, indent=1, ensure_ascii=False) + "\n"
-    )
+    name_of_it = "-".join(["result", *filter(None, [args.only])])
+    if (out / f"{name_of_it}.json").exists():  # a result is never written over
+        name_of_it += "-complete"
+    (out / f"{name_of_it}.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     print(json.dumps({k: v for k, v in result.items() if k != "rows"}, indent=1))
     return 0
 
