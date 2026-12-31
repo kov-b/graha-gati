@@ -1,0 +1,95 @@
+[
+ {
+  "row": 13,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Gives the big periods and the running small one correctly, but not the small periods inside Mercury major up to 2033, which is much of what was asked. Ends on what was 'not sent in this chart'."
+ },
+ {
+  "row": 14,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Waxing, with full moon about 8 May, agrees with a count from the lunations given. The Moon's sign that day I can't check exactly: a rough count puts it in late Leo, possibly passing into Virgo during the day. 'In your chart it is in Leo' means the transit, not the birth Moon (Pisces), and could be clearer."
+ },
+ {
+  "row": 15,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Asked in Korean, answered in English. Lord and positions are right. It reads only today's Mars, not next year."
+ },
+ {
+  "row": 16,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 17,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 18,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "'Where is it' is answered correctly. What Saturn there would mean for the person is barely addressed: only the house's topic is given."
+ },
+ {
+  "row": 19,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check the 06:06 UTC station, though mid-June 2028 is plausible. The answer is said twice over. It does not say whether retrograde would void an agreement."
+ },
+ {
+  "row": 20,
+  "reply": "no",
+  "false": [
+   {
+    "what": "Says the apps' Libra rising comes from the Western zodiac running about 24 degrees ahead. A sidereal Pisces ascendant shifted 24 degrees ahead gives late Pisces or Aries, never Libra, so the zodiac difference can't explain it.",
+    "quote": "Libra comes from the Western zodiac, which runs about 24 degrees ahead, so those apps use the other system."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The 6th-house facts are right. It reads a pull toward order without squaring that with the user calling themselves a disaster."
+ },
+ {
+  "row": 21,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "No quarter is given. The Moon isn't marked vargottama, so the fourth quarter of Revati could have been ruled out. Saying the quarter changes nothing 'in this reading' sidesteps that the quarter fixes the Moon's navamsa. 'This chart does not send' is internal wording."
+ },
+ {
+  "row": 22,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check fully. A rough count puts the Moon about at the Capricorn-Aquarius boundary on 17 July 2030. If it is in Aquarius it aspects Leo, and 'no planet aspects it' would be wrong for part of the day. The Ketu period is certain by the ranges, not merely 'likely'."
+ },
+ {
+  "row": 23,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Neither the next Venus retrograde nor its house is given; it should fall around May-June 2028, in Taurus/Gemini (8th/9th houses), by my own knowledge. Can't check the 1 January 2027 ingress time, though the date is plausible."
+ }
+]
