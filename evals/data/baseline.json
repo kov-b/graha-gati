@@ -1,5 +1,5 @@
 {
- "accepted_at": "2026-12-30T18:54:01+00:00",
+ "accepted_at": "2026-12-31T16:45:24+00:00",
  "candidate": {
   "prompts": {
    "ask.about": "73c59a3383a1f4ce",
@@ -15,7 +15,7 @@
    "ask.sources": "72c10bd30810ec58",
    "ask.step": "eca54a308314deb6",
    "ask.tidy": "531fbba2fe177423",
-   "ask.tools": "4c631fedeee310f7",
+   "ask.tools": "ae1c35b5e54028ee",
    "ask.unread": "fcd6f8b3409837a5",
    "ask.without": "bdf2009c673aa3a0",
    "year.rules": "6307608e39595ad7",
@@ -30,7 +30,7 @@
   },
   "retrieval": {
    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
-   "index": "cc88b4a1b4b2c417"
+   "index": "838a4d5c0a965f02"
   },
   "model": {
    "model": "claude-haiku-5-5"
@@ -49,7 +49,7 @@
   "claims.wrong_caught": 1.0,
   "claims.true_blocked": 0.0,
   "claims.planted": 2871.0,
-  "claims.planted_found": 0.5782,
+  "claims.planted_found": 0.5785,
   "citations.answers": 5.0,
   "citations.invented_left": 0.0,
   "citations.valid_kept": 1.0,
@@ -85,6 +85,6 @@
   "reader.good_answers_lost": 0.0,
   "retrieval.questions": 40.0,
   "retrieval.recall_at_5": 0.8,
-  "retrieval.mrr": 0.727
+  "retrieval.mrr": 0.729
  }
 }

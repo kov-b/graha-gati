@@ -38,7 +38,7 @@ from astroforge_api.ai.dates import DATE, When, is_date
 from astroforge_api.ai.facts import ChartFacts
 from astroforge_api.ai.guardrails import NINE
 from astrology_core.ayanamsa import AYANAMSA_NAMES, Ayanamsa
-from astrology_core.constants import NAKSHATRAS, SIGN_LORD, SIGNS_EN
+from astrology_core.constants import DASHA_SEQ, NAKSHATRAS, SIGN_LORD, SIGNS_EN
 from astrology_core.dignity import EXALTATION, OWN_SIGNS
 
 #: in four years these are in a few signs only, and the others in all of them
@@ -96,7 +96,7 @@ class Wrong:
         if self.kind == "answer":
             return f"Your answer begins with {self.said}; the right answer to the question is {self.engine}."
         if self.kind == "period":
-            when = "that comes" if self.when == "next" else "running now"
+            when = {"next": "that comes", "at birth": "that ran at birth"}.get(self.when, "running now")
             return f"You wrote that {self.graha} rules the {self.said} period {when}; it is {self.engine}."
         if self.kind == "relation":
             return f"You wrote that {days.called(self.graha)} {self.said}; {self.engine}."
@@ -171,6 +171,21 @@ _NOT_YET: Final = re.compile(
 )
 
 
+#: said of the moment of birth, and so not to be held against the period of today (ADR 0207)
+_WHEN_BORN: Final = re.compile(
+    r"\bwhen\s+you\s+were\s+born\b|\byou\s+were\s+born\s+(?:in|into|under|during)\b"
+    r"|\b(?:was\s+(?:running|in\s+progress|under\s+way|on)|ran|began|started)\b[^.!?]*\bat\s+(?:your\s+|the\s+)?(?:birth|time\s+of\s+(?:your\s+)?birth)\b"
+    r"|\bat\s+(?:your\s+)?birth\b[^.!?]*\b(?:was\s+(?:running|in\s+progress|under\s+way|on)|ran|began|started)\b",
+    re.IGNORECASE,
+)
+_RAN_AT_BIRTH: Final = re.compile(
+    rf"\b(?P<a>{_RULERS})(?:['\u2019]s)?\s+major[ -]?period\b[^.,;!?]{{0,50}}?\b(?:was\s+(?:running|in\s+progress|under\s+way|on)|ran|had\s+begun)\b[^.,;!?]{{0,30}}?\b(?:when\s+you\s+were\s+born|at\s+(?:your\s+)?birth)"
+    rf"|\b[Yy]ou\s+were\s+born\s+(?:in|into|under|during)\s+(?:the|a|your)\s+(?P<b>{_RULERS})(?:['\u2019]s)?\s+major\b"
+    rf"|\b[Aa]t\s+(?:your\s+)?birth,?\s+(?:the|your)\s+(?P<c>{_RULERS})(?:['\u2019]s)?\s+major[ -]?period\s+(?:was\s+running|ran)\b"
+)
+_STAR_AT_BIRTH: Final = re.compile(r"^ASCENDANT: .*, birth star ([^.\n]+)\.$", re.MULTILINE)
+
+
 def _combust(chart: ChartFacts) -> frozenset[str] | None:
     """Which are combust at birth, by the summary's own word; None for a chart that comes without one."""
     text = getattr(chart, "text", None)
@@ -227,6 +242,12 @@ def _not_the_next_one(m: re.Match[str], answer: str, follows: str, major: str) -
     )
 
 
+def running_periods(summary: str) -> tuple[str, str, str] | None:
+    """The lords of the major, the sub- and the sub-sub-period that run today."""
+    found = _RUNNING.search(summary)
+    return (found[1], found[2], found[3]) if found else None
+
+
 def periods(answer: str, summary: str) -> Report:
     """What an answer says of the planetary periods running now, against the chart summary (ADR 0134). Only a sentence that
     says now is read: what follows, and what a text says of a period in general, is left alone."""
@@ -255,9 +276,18 @@ def periods(answer: str, summary: str) -> Report:
             report.wrong.append(Wrong(said, "period", "sub", follows, "next"))
     for sentence in re.split(r"(?<=[.!?;])\s+|\n+", answer):
         surely = [m[0] for m in _THIS_ONE_RUNS.finditer(sentence)]
+        if _WHEN_BORN.search(sentence):
+            star = _STAR_AT_BIRTH.search(summary)
+            for m in _RAN_AT_BIRTH.finditer(sentence) if star else ():
+                lord, right = m["a"] or m["b"] or m["c"], DASHA_SEQ[NAKSHATRAS.index(star[1]) % 9] if star else ""
+                report.checked += 1
+                if lord != right:
+                    report.wrong.append(Wrong(lord, "period", "major", right, "at birth"))
+            if not surely:
+                continue
         if not _NOW_RUNNING.search(sentence) or (_NOT_YET.search(sentence) and not surely):
             continue
-        read = " . ".join(surely) if _NOT_YET.search(sentence) else sentence
+        read = " . ".join(surely) if _NOT_YET.search(sentence) or _WHEN_BORN.search(sentence) else sentence
         for m in _PERIOD.finditer(read):
             if _NOT_THIS_ONE.search(read[: m.start()]) or _AND_IS_NOT.search(read[m.end() :]):
                 continue
