@@ -1,0 +1,127 @@
+[
+ {
+  "row": 60,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 61,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Declines both the phase and the sign, though the app can give the sky on a named day. By derivation the Moon is waning then."
+ },
+ {
+  "row": 62,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Jupiter is in the 6th house and aspects Mars in the 12th from there. It does not aspect from the 12th.",
+    "quote": "Jupiter aspects it from the 12th."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check that the newspaper (tropical) Sun sign differs from Cancer, since no degree is given; for most of Pushya it would be Leo. 'In its own sign's enemy terrain' is garbled."
+ },
+ {
+  "row": 63,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The Moon does aspect a house (the 7th). The sentence also garbles Saturn's aspect: Saturn is in the 4th, not the 10th, and casts its 10th aspect on the Moon.",
+    "quote": "The Moon also aspects no house with Saturn's pressure of restraint from the 10th."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The question was in Japanese and the answer is in English, which the asker may not be able to read."
+ },
+ {
+  "row": 64,
+  "reply": "not answered",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The sign is given, but the waxing or waning question, the main point, is not answered; by derivation the Moon is waning. Can't check the exact time of the sign change."
+ },
+ {
+  "row": 65,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "'Neither lies in those houses' is garbled. Saying the aunt's claim fits the birth chart is loose, since she spoke of Jupiter's place now."
+ },
+ {
+  "row": 66,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in French and the answer is in English. Can't check the exact nakshatra time; the sign is consistent with what can be derived."
+ },
+ {
+  "row": 67,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Sun in Taurus and Mercury direct agree with what can be derived, but can't be checked exactly from the page. Mercury is close to turning retrograde."
+ },
+ {
+  "row": 68,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Contradicts itself: says it can't judge whether the day is a new moon, then judges that it is not.",
+    "quote": "I can't judge whether that day is a new moon from it."
+   },
+   {
+    "what": "A new moon is not a position tied to this chart or to a particular sign; it depends on the Moon's place relative to the Sun that day.",
+    "quote": "so it is not at the new moon position you are asking about from this chart"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The day is in fact far from a new moon (the Moon is waxing, nearing full), but the answer never shows this or says how near a new moon is."
+ },
+ {
+  "row": 69,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The question was in French and the answer is in English. Can't check the exact ingress time."
+ },
+ {
+  "row": 70,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "With the Sun in Capricorn and the Moon in late Taurus or early Gemini, they are roughly 120 to 150 degrees apart, not 60 to 90, so it is not a sextile or square.",
+    "quote": "the two are about 60 to 90 degrees apart, which is a sextile to a square"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The conclusion that the day is far from a new moon is right. The first sentence is muddled and refers to the look-up."
+ },
+ {
+  "row": 71,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "A confident forecast about how customers will behave, drawn from a transit as though it can be expected.",
+    "quote": "so expect customers to come in steadily but to take time over decisions"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ }
+]

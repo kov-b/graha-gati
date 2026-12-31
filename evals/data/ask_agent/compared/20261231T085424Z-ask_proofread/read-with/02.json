@@ -1,0 +1,174 @@
+[
+ {
+  "row": 24,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "668d62b014e1073a9d1719b3",
+    "verdict": "loosely",
+    "why": "The stanza ties Jupiter's benefic period to learning, ingenuity, mantras and the Vedas, but says nothing about teaching."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The question is in Marathi and the answer is in English."
+ },
+ {
+  "row": 25,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c7e4854df1d37866fc15bf4d",
+    "verdict": "bears it out",
+    "why": "Stanza 9 says a person born with Mercury in Gemini is learned in music, dancing and painting."
+   },
+   {
+    "c": "a3014ec2ed958c28d8d4e0c1",
+    "verdict": "bears it out",
+    "why": "Stanza 17 says that in Venus's benefic period the person enjoys sweet music and various pleasures."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The split between Venus as lord of the art and Mercury as lord of the skill is the answer's own gloss on the two passages."
+ },
+ {
+  "row": 26,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "The cited stanza does not say that a period's planet delivers the matters of the house it occupies and the houses it rules. It speaks of the kind of sign the lord occupies and when in the period its effects come.",
+    "quote": "The passages on period lords say the running period's planet delivers the matters of the house it occupies and the houses it rules"
+   },
+   {
+    "what": "Offers Saturn's period as what applies. The running Jupiter sub-period is the last of Saturn's period and lasts under three years, so by October 2033 Mercury's major period is running.",
+    "quote": "so Saturn's period concerns the 10th house it sits in, and the 7th and 8th houses it rules"
+   },
+   {
+    "what": "The passage says nothing about dignity, not even that it is one factor.",
+    "quote": "The passages do not say how dignity colours a period's effects, beyond that dignity is one factor."
+   }
+  ],
+  "citations": [
+   {
+    "c": "e91001635fe1e44925a8e19c",
+    "verdict": "does not bear it out",
+    "why": "The stanza is about happiness in manhood and about how Sirodaya and Prishtodaya signs time a period's effects, not about the houses a period lord occupies or rules."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "The big period could be derived as Mercury from the order given and the lengths of the sub-periods. The Saturn transit in Gemini on that date is consistent with its usual pace."
+ },
+ {
+  "row": 27,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "It ends on a stock line about what the user is asking. The birthday remark is not addressed, although the natal Sun in Pisces does not fit a birthday on 31 December."
+ },
+ {
+  "row": 28,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check the exact 10:44 UTC change, but it is consistent with the Moon entering Libra at 23:17 UTC. The time is not converted to any local time."
+ },
+ {
+  "row": 29,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Mars cannot be aspected from its own placement. At birth only Jupiter aspects Mars, and the sentence's conclusion about the 10th does not follow from it.",
+    "quote": "Since the 7th lord Mars is aspected from Jupiter's and Mars's placements at birth"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "It never says outright that no planet other than the passing Moon is in the 7th this month."
+ },
+ {
+  "row": 30,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "It says it will leave the matter there and then repeats both Venus positions."
+ },
+ {
+  "row": 31,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Venus does not rule the 11th; Mars does. A major period also does not rule houses' lords.",
+    "quote": "Your Venus major period is the one that rules the 5th, 10th and 11th houses' lords"
+   },
+   {
+    "what": "Venus is in Leo, the 4th from the Moon. The 8th house is not the one from which the Moon's sign is counted.",
+    "quote": "it sits in the 8th, on the house from which your Moon's sign is counted"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "The next sub-period, Sun, is right, and the months left can't be known with the dates withheld. It opens by restating the question and repeats the order."
+ },
+ {
+  "row": 32,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "The glossary does not give neighbours under the 3rd house; it lists only siblings and effort. It is also not one of the old books.",
+    "quote": "Neighbours fall under your 3rd house, the house of siblings and effort, as the Graha Gati glossary gives it"
+   }
+  ],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "does not bear it out",
+    "why": "The passage says '3 siblings and effort' and never mentions neighbours."
+   }
+  ],
+  "talks_to_itself": true,
+  "note": "It ends on a remark about the texts it opened."
+ },
+ {
+  "row": 33,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "6fbcd0a8e5992b35dc1f3853",
+    "verdict": "bears it out",
+    "why": "The stanza lists Jupiter's sub-periods in that order, with Mars and Rahu following the Moon."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The order is right. The months left can't be known with the dates withheld."
+ },
+ {
+  "row": 34,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 35,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "The birth period can be derived from what is given: the birth star is Mrigashira, whose lord is Mars, so the Mars major period was running at birth.",
+    "quote": "To answer I would need the birth date and the dasha at that moment, which I cannot derive from what is given"
+   },
+   {
+    "what": "The birth date is not needed to name the period running at birth, since the chart already gives the Moon's birth star and its lord.",
+    "quote": "I can't tell you from this chart which period was running at your birth, because your birth date is withheld and only the current Venus period is given."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "It opens on what the chart and the sky tool give instead of the matter. The user's '30 years' sits oddly with a current Venus period after a Mars birth period."
+ }
+]

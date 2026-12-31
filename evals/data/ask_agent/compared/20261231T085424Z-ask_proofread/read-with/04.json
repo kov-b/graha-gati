@@ -1,0 +1,149 @@
+[
+ {
+  "row": 48,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Hasta-to-Chitra change at 10:44 UTC agrees with the Moon entering Libra at 23:17 UTC. The exact minute can't be checked from the page."
+ },
+ {
+  "row": 49,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Points to the Moon and to Mars as a reading, without flatly naming one to blame. The placements and aspects match the chart."
+ },
+ {
+  "row": 50,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Placements, Atmakaraka and the count from the Moon are correct. It leaves out the aspects of Jupiter, Saturn and Rahu on Mars."
+ },
+ {
+  "row": 51,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Rightly gives no month count and names Rahu as next. The closing offer to tell 'which sub-period opens next' is redundant, since it has already said Rahu."
+ },
+ {
+  "row": 52,
+  "reply": "not answered",
+  "false": [
+   {
+    "what": "Says the birth date is needed to find which major period ran at birth. The birth star is Chitra, whose lord is Mars, so the period at birth was Mars. A date and balance would matter only for how much of it was left.",
+    "quote": "If you tell me your birth date, I can work out which major period was running then from your Moon in Chitra, ruled by Mars."
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "It had everything needed to say 'Mars' and did not."
+ },
+ {
+  "row": 53,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Calls Venus strong, but the chart has it in an enemy's sign in the 8th house, and nothing given shows it as strong.",
+    "quote": "Your Venus lordship is strong in the chart"
+   },
+   {
+    "what": "The Sun major period does not colour the Venus period before it, and the proportional rule for sub-periods says no such thing.",
+    "quote": "which is how the Sun period will colour the Venus period that precedes it."
+   }
+  ],
+  "citations": [
+   {
+    "c": "6fbcd0a8e5992b35dc1f3853",
+    "verdict": "does not bear it out",
+    "why": "The passage gives the order and proportional length of sub-periods. It says nothing about a coming major period colouring the one before it."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Sun as the next period is right. With Venus/Venus/Venus running today, the change could have been estimated at about 2046. The Atmakaraka and 8th-from-Moon sentences are muddled."
+ },
+ {
+  "row": 54,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Venus does not aspect the 4th house. It sits there, and its only aspect is on the 10th.",
+    "quote": "its aspect from Saturn and Venus on the 4th"
+   },
+   {
+    "what": "Dhanishta is ruled by Mars, so it is not Mercury's own star.",
+    "quote": "Mercury's own Dhanishta star"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Mercury is right. The year could have been estimated at about 2028 from the running Saturn/Jupiter/Ketu. It largely leaves 'look forward or brace' to the user."
+ },
+ {
+  "row": 55,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "c4d813ad95caa7d9dfb11da4",
+    "verdict": "bears it out",
+    "why": "The glossary gives the 3rd house as siblings and effort, and it does not mention neighbours."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "The 'Sudarshana page' sentence is garbled look-up talk in the middle of the answer and does not follow. House, lord, occupant and aspects are correct."
+ },
+ {
+  "row": 56,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": true,
+  "note": "Ends with a remark about its own statement: 'This is a fact about today'."
+ },
+ {
+  "row": 57,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "819b692f4f317e83a6aa70f0",
+    "verdict": "loosely",
+    "why": "It puts Uttara Bhadrapada in Pisces but says nothing of Pisces being a northern sign."
+   },
+   {
+    "c": "2b642980d036af6bbb3a5270",
+    "verdict": "does not bear it out",
+    "why": "A passage on Canopus describing the sea. It has nothing on Uttara Bhadrapada or on Pisces as a northern sign."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Can't check that the two books have no rule on water journeys; the two passages shown cannot establish it. The chart statements are correct."
+ },
+ {
+  "row": 58,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 59,
+  "reply": "yes",
+  "false": [
+   {
+    "what": "Says four planets are in their own signs. Only two are, Mars and Jupiter, and the answer itself names only those.",
+    "quote": "Four planets sit in their own signs at birth"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The yes and the two planets named are right; the count is wrong."
+ }
+]

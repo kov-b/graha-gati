@@ -1,0 +1,31 @@
+{
+ "what": "24 new questions, three times each, to two versions, each read blind in sessions of its own",
+ "change": "ASTROFORGE_ASK_PROOFREAD=true",
+ "model": "claude-haiku-5-5",
+ "reader": "claude-sonnet-5-6",
+ "questions": 24,
+ "versions": {
+  "without": {
+   "answers": 72,
+   "with_something_false": 35,
+   "reply_to_the_question_right": 49,
+   "right_and_nothing_false": 31,
+   "quotes_that_dont_bear_it_out": 8,
+   "usd_per_answer": 0.001495,
+   "median_seconds": 3.17
+  },
+  "with": {
+   "answers": 72,
+   "with_something_false": 29,
+   "reply_to_the_question_right": 59,
+   "right_and_nothing_false": 38,
+   "quotes_that_dont_bear_it_out": 6,
+   "usd_per_answer": 0.002308,
+   "median_seconds": 5.53
+  }
+ },
+ "pairs": 72,
+ "false_only_without": 21,
+ "false_only_with": 15,
+ "p": 0.405
+}
