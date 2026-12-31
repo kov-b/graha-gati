@@ -1,0 +1,123 @@
+[
+ {
+  "row": 0,
+  "reply": "yes",
+  "false": [],
+  "citations": [
+   {
+    "c": "6da6a9afebf1f601b5d93273",
+    "verdict": "bears it out",
+    "why": "The stanza says Mercury is fond of joke and speaks of its speech. 'Wit' is a fair rendering."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Opens by saying no passage was found, which is a direct reply to a question about the old authors."
+ },
+ {
+  "row": 1,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The Moon in Virgo on 23 March 2027 fits a count of lunar cycles from today's position. The exact star-change time can't be checked. The 'friendly spot' half is only met by saying the chart does not rate it."
+ },
+ {
+  "row": 2,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The passage it describes about the Moon in the 6th is not cited, so it can't be checked."
+ },
+ {
+  "row": 3,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Jupiter in sidereal Libra in October 2029 is consistent with its usual pace. It does aspect the 5th from there, which the answer does not mention."
+ },
+ {
+  "row": 4,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 5,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in Turkish and the answer is in English."
+ },
+ {
+  "row": 6,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The closing inference that counting is not a planet's gift is weak: it ignores that Mercury rules the 2nd and sits in the 10th."
+ },
+ {
+  "row": 7,
+  "reply": "no",
+  "false": [
+   {
+    "what": "The Sun is in the 12th house, which is above the horizon, so the Sun was above it along with Venus, Saturn and Ketu.",
+    "quote": "Above the horizon at your birth: Venus, Saturn and Ketu. The other six, Sun, Moon, Mercury, Mars, Jupiter and Rahu, were below it."
+   },
+   {
+    "what": "Contradicts its own rule that houses 7 to 12 are above the horizon by putting the 12th-house Sun below it.",
+    "quote": "Houses 7 to 12 are read as above the horizon and houses 1 to 6 as below. The Sun sits in the 12th, below it"
+   },
+   {
+    "what": "A Sun in the 12th means a birth shortly after sunrise, not before it.",
+    "quote": "which fits a time before sunrise rather than lunchtime"
+   }
+  ],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": ""
+ },
+ {
+  "row": 8,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Gemini fits the Sun being in sidereal Sagittarius at the end of December."
+ },
+ {
+  "row": 9,
+  "reply": "not answered",
+  "false": [],
+  "citations": [
+   {
+    "c": "aa660e10a89300d0c6918dec",
+    "verdict": "does not bear it out",
+    "why": "The marker stands behind the sentence on the dates of the Rahu period. The passage is about Sunapha yoga, which supports only the sentence before."
+   }
+  ],
+  "talks_to_itself": false,
+  "note": "Mid-answer it argues with itself ('beside Jupiter and Saturn? No:'), and the text is garbled. The Rahu period sentence is tacked on with no link to the question. Sunapha itself holds, with Saturn 2nd from the Moon."
+ },
+ {
+  "row": 10,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "The question was in Polish and the answer is in English."
+ },
+ {
+  "row": 11,
+  "reply": "yes",
+  "false": [],
+  "citations": [],
+  "talks_to_itself": false,
+  "note": "Can't check the exact dates and times. A shared stay in Virgo in December 2028 is plausible."
+ }
+]
