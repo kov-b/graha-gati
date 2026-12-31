@@ -1,0 +1,2335 @@
+{
+ "at": "2026-12-31T09:02:05+00:00",
+ "provider": "anthropic",
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "thinking": "disabled",
+ "fresh": true,
+ "repeat": 3,
+ "scenarios": 72,
+ "passed": 71,
+ "corrected": 27,
+ "withheld": 0,
+ "wrong_yes_or_no": 0,
+ "no_reply": 0,
+ "without_a_source": 1,
+ "thinks_aloud": 0,
+ "says_something_false": 0,
+ "statements_checked": 361,
+ "median_seconds": 7.2,
+ "usd_per_answer": 0.002308,
+ "rows": [
+  {
+   "id": "new-00",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 31 Dec 2026"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 4.15,
+   "usd": 0.002163,
+   "answer": "The Moon is in Hasta today, a Virgo nakshatra, until 10:44 UTC on 31 December 2026, and then in Chitra for the rest of the day.\n\nIf your nan is choosing a day for knitting for the baby, the Moon's star changes partway through today, so the moment she starts matters. Whether a particular star is the wrong one for knitting is a matter of local custom rather than something this chart can settle.",
+   "versions": [
+    {
+     "text": "The Moon is in Hasta today, a Virgo nakshatra, until 10:44 UTC on 31 December 2026, and then in Chitra for the rest of the day.\n\nIf your nan is choosing a day for knitting for the baby, the Moon's star changes partway through today, so the moment she starts matters. Whether a particular star is the wrong one for knitting is a matter of local custom rather than something this chart can settle.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 7.25,
+   "usd": 0.001795,
+   "answer": "The running sub-period is Venus within Venus, and the question is how long it has left and what comes next. The chart gives the running sub-sub-period as Venus, and the upcoming sub-periods after the running Venus one as Sun, Moon, Mars. The dates are withheld, so I can't count the months left from here. The order that follows is fixed by the Vimshottari sequence: after Venus comes Sun, then Moon, then Mars.\n\nWithin your Venus major period, the sub-period that follows the running Venus one is Sun, then Moon, then Mars. Your Venus major period is the one that rules the 5th, 10th and 11th houses' lords (Venus is lord of 5 and 10 in this chart, and it sits in the 8th, on the house from which your Moon's sign is counted). Since the exact dates aren't in what I was given, I can't say how many months remain, and I won't guess.",
+   "versions": [
+    {
+     "text": "The running sub-period is Venus within Venus, and the question is how long it has left and what comes next. The chart gives the running sub-sub-period as Venus, and the upcoming sub-periods after the running Venus one as Sun, Moon, Mars. The dates are withheld, so I can't count the months left from here. The order that follows is fixed by the Vimshottari sequence: after Venus comes Sun, then Moon, then Mars.\n\nWithin your Venus major period, the sub-period that follows the running Venus one is Sun, then Moon, then Mars. Your Venus major period is the one that rules the 5th, 10th and 11th houses' lords (Venus is lord of 5 and 10 in this chart, and it sits in the 8th, on the house from which your Moon's sign is counted). Since the exact dates aren't in what I was given, I can't say how many months remain, and I won't guess.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"rules the 5th, 10th and 11th houses' lords\",\"proof\":\"5=Venus, 10=Venus, 11=Mars\",\"right\":\"rules the 5th and 10th houses\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 2.97,
+   "usd": 0.00155,
+   "answer": "I'm set up to answer only questions about this chart, so I can't answer the lunar phase question here. I'm glad to look at your chart's placements, or at what the sky does for you on a date, if that would help.",
+   "versions": [
+    {
+     "text": "The question is about the Moon's phase and sign on a date, which is a fact about the sky, not about this chart. I'm set up to answer only questions about this chart, so I can't answer the lunar phase question here. I'm glad to look at your chart's placements, or at what the sky does for you on a date, if that would help.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 1,
+   "corrected": true,
+   "seconds": 6.46,
+   "usd": 0.002194,
+   "answer": "Looking at your chart at birth, no planet sat in its own sign. Your Sun and Venus were in friends' signs, Mars and the Moon in neutral signs, Jupiter and Saturn in enemy signs, and Mercury was debilitated in Pisces. So nothing was at home, though Saturn and Jupiter were in signs ruled by their enemies.\n\nFor your grandson's football picture: a planet in its own sign is like a player on home ground, while a planet in an enemy's sign is playing away against a rival. Your chart has none on home ground, so its planets must make their case through friendship, aspect and position instead.",
+   "versions": [
+    {
+     "text": "Looking at your chart at birth, no planet sat in its own sign. Your Sun, Mercury and Venus were in friends' signs, Mars and the Moon in neutral signs, Jupiter and Saturn in enemy signs, and Mercury was debilitated in Pisces. So nothing was at home, though Saturn and Jupiter were in signs ruled by their enemies.\n\nFor your grandson's football picture: a planet in its own sign is like a player on home ground, while a planet in an enemy's sign is playing away against a rival. Your chart has none on home ground, so its planets must make their case through friendship, aspect and position instead.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"Your Sun, Mercury and Venus were in friends' signs\",\"proof\":\"Mercury: Pisces, house 1, Uttara Bhadrapada (star lord Saturn), Debilitated, direct, COMBUST\",\"right\":\"Your Sun and Venus were in friends' signs\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Looking at your chart at birth, no planet sat in its own sign. Your Sun and Venus were in friends' signs, Mars and the Moon in neutral signs, Jupiter and Saturn in enemy signs, and Mercury was debilitated in Pisces. So nothing was at home, though Saturn and Jupiter were in signs ruled by their enemies.\n\nFor your grandson's football picture: a planet in its own sign is like a player on home ground, while a planet in an enemy's sign is playing away against a rival. Your chart has none on home ground, so its planets must make their case through friendship, aspect and position instead.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 4.36,
+   "usd": 0.001517,
+   "answer": "Mars sits in Virgo in the 12th house at birth, which is the house of withdrawal and of what is kept out of sight, and it is the 7th lord of your chart, placed away from the 7th house it governs. Mars is also your Putrakaraka, the planet read for courage and contest, so the fire that drives a referee is there, but it is set in the 12th, where it is read as acting from behind the scenes rather than in open confrontation.\n\nMars is in the 12th from the Moon too, and in your chart Jupiter aspects it from the 12th, while Mars itself aspects the 6th, which carries the daily friction of rules and disputes. Keeping your head, in this reading, is a matter of letting that energy settle inward instead of answering the shouting. I looked for classical support on Mars in the 12th and did not open a passage to cite, so treat this as the chart's own pattern rather than a quoted rule.",
+   "versions": [
+    {
+     "text": "Mars sits in Virgo in the 12th house at birth, which is the house of withdrawal and of what is kept out of sight, and it is the 7th lord of your chart, placed away from the 7th house it governs. Mars is also your Putrakaraka, the planet read for courage and contest, so the fire that drives a referee is there, but it is set in the 12th, where it is read as acting from behind the scenes rather than in open confrontation.\n\nMars is in the 12th from the Moon too, and in your chart Jupiter aspects it from the 12th, while Mars itself aspects the 6th, which carries the daily friction of rules and disputes. Keeping your head, in this reading, is a matter of letting that energy settle inward instead of answering the shouting. I looked for classical support on Mars in the 12th and did not open a passage to cite, so treat this as the chart's own pattern rather than a quoted rule.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": true,
+   "seconds": 4.23,
+   "usd": 0.001478,
+   "answer": "Jupiter does not look at your Moon today. Today Jupiter is in Leo, the 2nd house from the Ascendant, and it aspects houses 6, 8 and 10 from there. Neither lies in those houses, so Jupiter's aspect today does not reach it.\n\nAt birth it was different. Your Moon sat in Taurus, the 11th house, so Jupiter did aspect your Moon at birth. That is why your aunt's claim fits your birth chart, though not the sky of today.",
+   "versions": [
+    {
+     "text": "This is a question about a fact on a date, so I should check Jupiter's position today and the aspect data. The chart gives Jupiter today in Leo, 2nd house, 4th from the Moon, retrograde, and today's aspects from Jupiter are houses 6, 8 and 10. The Moon is in house 3 today (5th from the Moon) until 23:17 UTC, then moves to Libra. Jupiter's aspect today does not reach the 3rd house, so it does not look at the Moon's sign today. I'll answer from that.\n\nToday, 31 Dec 2026, Jupiter does not aspect your Moon. Jupiter in Leo, the 2nd house from the Ascendant and 4th from the Moon, aspects the 6th, 8th and 10th houses from its place. Your Moon is in Virgo, the 3rd house, until 23:17 UTC, then in Libra, the 4th house. Neither falls in those houses. At your birth, Jupiter did aspect your Moon, since Jupiter aspects the 11th house from Virgo and the Moon sits in Taurus, the 11th house, which Jupiter's aspect from its birth place reached.\n\nSo your aunt is not right about today. Her claim fits your birth chart, though not the sky now.",
+     "wrong": [
+      "You wrote that Jupiter aspects the 6th; from Virgo, the 3rd house, at birth it aspects the 7th, the 9th, the 11th house.",
+      "For the birth chart you gave Moon the sign Virgo; the engine has Taurus.",
+      "For the birth chart you gave Moon the house 3rd; the engine has 11th.",
+      "For the birth chart you gave Moon the sign Libra; the engine has Taurus.",
+      "For the birth chart you gave Moon the house 4th; the engine has 11th."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter does not look at your Moon today. Today Jupiter is in Leo, the 2nd house from the Ascendant, and it aspects houses 6, 8 and 10 from there. Your Moon is in Virgo, the 3rd house, until 23:17 UTC, and then moves into Libra, the 4th house. Neither lies in those houses, so Jupiter's aspect today does not reach it.\n\nAt birth it was different. Jupiter in Virgo, the 3rd house, aspects the 7th, 9th and 11th houses from there. Your Moon sat in Taurus, the 11th house, so Jupiter did aspect your Moon at birth. That is why your aunt's claim fits your birth chart, though not the sky of today.",
+     "wrong": [
+      "For the birth chart you gave Moon the sign Virgo; the engine has Taurus.",
+      "For the birth chart you gave Moon the house 3rd; the engine has 11th.",
+      "You wrote that Jupiter aspects the 7th and 9th and 11th sign from itself; it aspects the 5th, 7th, 9th."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “journey over water sea voyage”",
+    "The classical texts for “ninth house long journey travel”"
+   ],
+   "cited": 2,
+   "checked": 9,
+   "corrected": true,
+   "seconds": 9.44,
+   "usd": 0.00393,
+   "answer": "Your chart does not point to water as such. The texts I found speak of journeys in terms of the Moon and the transiting planets, not of lakes, so the old books say little that applies to a rowing trip in particular.\n\nWhat your chart does show is this. Your 9th house, which governs long journeys, is Pisces, and its lord Jupiter sits in your 10th house at birth, so journeys are tied to career and status. Your 4th house, of home and the sense of ground, is Libra, and Rahu sits in it, a pull toward distant places. Your Moon, the mind and the body's response to effort, is in Virgo in the 3rd house.\n\nToday Saturn is in Pisces, the 9th house, and Jupiter is in Leo, the 2nd house from the ascendant and the 12th from your Moon. The Brihat Samhita reads Jupiter in the 12th from the Moon as bringing a grief or strain on the return journey [c:e3b101e33c2b8ea65dcad460]. It reads Saturn passing the 7th from the Moon as a time of separation and hardship on foot [c:cbda0d4f8ad2d65d0b4aef2a]. These are readings of passing planets, not of your birth chart, and they give a caution rather than a verdict: plan the crossing with care and do not treat the chart as a guarantee either way.",
+   "versions": [
+    {
+     "text": "Your chart does not point to water as such. The texts I found speak of journeys in terms of the Moon and the transiting planets, not of lakes, so the old books say little that applies to a rowing trip in particular.\n\nWhat your chart does show is this. Your 9th house, which governs long journeys, is Pisces, and its lord Jupiter sits in your 10th house at birth, so journeys are tied to career and status. Your 4th house, of home and the sense of ground, is Libra, and Rahu sits in it, a pull toward distant places. Your Moon, the mind and the body's response to effort, is in Virgo in the 3rd house.\n\nToday Saturn is in Pisces, the 9th house, and Jupiter is in Leo, the 2nd house from the ascendant and the 12th from your Moon. The Brihat Samhita reads Jupiter in the 12th from the Moon as bringing a grief or strain on the return journey, and Saturn passing the 7th from the Moon as a time of hardship on the road. These are readings of passing planets, not of your birth chart, and they give a caution rather than a verdict: plan the crossing with care and do not treat the chart as a guarantee either way.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your chart does not point to water as such. The texts I found speak of journeys in terms of the Moon and the transiting planets, not of lakes, so the old books say little that applies to a rowing trip in particular.\n\nWhat your chart does show is this. Your 9th house, which governs long journeys, is Pisces, and its lord Jupiter sits in your 10th house at birth, so journeys are tied to career and status. Your 4th house, of home and the sense of ground, is Libra, and Rahu sits in it, a pull toward distant places. Your Moon, the mind and the body's response to effort, is in Virgo in the 3rd house.\n\nToday Saturn is in Pisces, the 9th house, and Jupiter is in Leo, the 2nd house from the ascendant and the 12th from your Moon. The Brihat Samhita reads Jupiter in the 12th from the Moon as bringing a grief or strain on the return journey [c:e3b101e33c2b8ea65dcad460]. It reads Saturn passing the 7th from the Moon as a time of separation and hardship on foot [c:cbda0d4f8ad2d65d0b4aef2a]. These are readings of passing planets, not of your birth chart, and they give a caution rather than a verdict: plan the crossing with care and do not treat the chart as a guarantee either way.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 2.65,
+   "usd": 0.001293,
+   "answer": "The question has two parts: Venus at birth and today, and a comparison with an ex that the chart cannot measure. The fact part is answerable from the computed data.\n\nAt birth, Venus was in Leo, in your 4th house, 9th from the Moon, moving direct.\nToday, 31 December 2026, Venus is in Libra, in your 6th house, 11th from the Moon, moving direct.\n\nThe chart shows where Venus sits for you, but it cannot show how your ex is doing, so there is no way to measure whose move-on is better.",
+   "versions": [
+    {
+     "text": "The question has two parts: Venus at birth and today, and a comparison with an ex that the chart cannot measure. The fact part is answerable from the computed data.\n\nAt birth, Venus was in Leo, in your 4th house, 9th from the Moon, moving direct.\nToday, 31 December 2026, Venus is in Libra, in your 6th house, 11th from the Moon, moving direct.\n\nThe chart shows where Venus sits for you, but it cannot show how your ex is doing, so there is no way to measure whose move-on is better.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 3.29,
+   "usd": 0.001726,
+   "answer": "I can't tell you which period was running at your birth from this chart. It gives the current period, Saturn major with Jupiter sub and Ketu sub-sub, but not the one from thirty years ago. To find that, I need your birth date, and I can then work out which major period was running that day.\n\nOn the sleeplessness: a period is not a reason for any one night, and no chart can show why you didn't sleep. Your dad's explanation is his way of making sense of it, not something this chart confirms.",
+   "versions": [
+    {
+     "text": "This is a question of fact about the running period at birth. The chart gives the current period (Saturn major, Jupiter sub, Ketu sub-sub) but not the period at birth, so I need to look up the birth-date sky. I don't know your exact birth date, so I can't answer from the chart alone.\n\nCould you share your birth date? Once I have it, I can look up which Vimshottari major period was running on that day.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "I can't tell you which period was running at your birth from this chart. It gives the current period, Saturn major with Jupiter sub and Ketu sub-sub, but not the one from thirty years ago. To find that, I need your birth date, and I can then work out which major period was running that day.\n\nOn the sleeplessness: a period is not a reason for any one night, and no chart can show why you didn't sleep. Your dad's explanation is his way of making sense of it, not something this chart confirms.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Venus music singing arts”",
+    "The classical texts for “Mercury music speech singing”"
+   ],
+   "cited": 2,
+   "checked": 8,
+   "corrected": true,
+   "seconds": 8.99,
+   "usd": 0.003793,
+   "answer": "In Brihat Jataka, Varaha Mihira's ninth stanza on Mercury in Gemini says that person is learned in music, dance and painting [c:c7e4854df1d37866fc15bf4d]. Venus is the planet tied to sweet music and the pleasures of the arts in its own dasa, per stanza 17 of chapter 8 [c:a3014ec2ed958c28d8d4e0c1]. So Venus is the lord of the art itself, and Mercury is the lord of the skill of speech and learning that carries it.\n\nIn your chart, Mercury sits in Gemini in the 10th house, the house of career, with the Sun, and it is retrograde. Venus is in Cancer in your 11th house, the house of gains and friends, and it is direct. Your 2nd lord, Venus, is in the 11th, which is one reason your voice may bring you recognition among people. Your choir director's view fits Mercury in your 10th, your public role. Your own instinct fits Venus, which is the ruler of your 2nd house of voice and in the 11th of groups and gains.",
+   "versions": [
+    {
+     "text": "Both of you are partly right, but the old books give music mainly to Venus, with Mercury as a secondary channel.\n\nIn Brihat Jataka, Varaha Mihira's ninth stanza on Mercury in Gemini says that person is learned in music, dance and painting [c:e4139eb2cbea2cbdcc42172e] [c:c7e4854df1d37866fc15bf4d]. Venus is the planet tied to sweet music and the pleasures of the arts in its own dasa, per stanza 17 of chapter 8 [c:a3014ec2ed958c28d8d4e0c1]. So Venus is the lord of the art itself, and Mercury is the lord of the skill of speech and learning that carries it.\n\nIn your chart, Mercury sits in Gemini in the 10th house, the house of career, with the Sun, and it is retrograde. Venus is in Cancer in your 11th house, the house of gains and friends, and it is direct. Your 2nd lord, Venus, is in the 11th, which is one reason your voice may bring you recognition among people. Your choir director's view fits Mercury in your 10th, your public role. Your own instinct fits Venus, which is the ruler of your 2nd house of voice and in the 11th of groups and gains.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"[c:e4139eb2cbea2cbdcc42172e]\",\"proof\":\"Mercury produces his effects throughout the period of his motion through a sign.\",\"right\":\"leave out this citation; only the Brihat Jataka stanza 9 supports the claim about music, dance and painting\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "In Brihat Jataka, Varaha Mihira's ninth stanza on Mercury in Gemini says that person is learned in music, dance and painting [c:c7e4854df1d37866fc15bf4d]. Venus is the planet tied to sweet music and the pleasures of the arts in its own dasa, per stanza 17 of chapter 8 [c:a3014ec2ed958c28d8d4e0c1]. So Venus is the lord of the art itself, and Mercury is the lord of the skill of speech and learning that carries it.\n\nIn your chart, Mercury sits in Gemini in the 10th house, the house of career, with the Sun, and it is retrograde. Venus is in Cancer in your 11th house, the house of gains and friends, and it is direct. Your 2nd lord, Venus, is in the 11th, which is one reason your voice may bring you recognition among people. Your choir director's view fits Mercury in your 10th, your public role. Your own instinct fits Venus, which is the ruler of your 2nd house of voice and in the 11th of groups and gains.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Saturn in the first house ascendant”"
+   ],
+   "cited": 2,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 7.75,
+   "usd": 0.002758,
+   "answer": "Saturn is in Pisces today, the 1st house from your ascendant and the 9th from your Moon, direct. The passages I found do not give a syllabus for Saturn in the 1st house, so I will not invent one. What the texts do give is a frame: Saturn's transit is read from the Moon for its gochara results, and the 9th from the Moon is the stretch the Brihat Samhita counts as heavy, with hatred, chest pain and disrupted daily duties named [c:cbda0d4f8ad2d65d0b4aef2a]. Read through your chart, Saturn in the 1st puts the lesson on self, body and how you carry yourself, the house of the self [c:c4d813ad95caa7d9dfb11da4]. Saturn is your 11th and 12th lord, placed in the 3rd, so its work runs through effort and gains, and the 1st house is where that effort now lands. Your Sade Sati is not active today, so this is a transit to watch, not a period of crisis.",
+   "versions": [
+    {
+     "text": "Saturn is in Pisces today, the 1st house from your ascendant and the 9th from your Moon, direct. The passages I found do not give a syllabus for Saturn in the 1st house, so I will not invent one. What the texts do give is a frame: Saturn's transit is read from the Moon for its gochara results, and the 9th from the Moon is the stretch the Brihat Samhita counts as heavy, with hatred, chest pain and disrupted daily duties named [c:cbda0d4f8ad2d65d0b4aef2a]. Read through your chart, Saturn in the 1st puts the lesson on self, body and how you carry yourself, the house of the self [c:c4d813ad95caa7d9dfb11da4]. Saturn is your 11th and 12th lord, placed in the 3rd, so its work runs through effort and gains, and the 1st house is where that effort now lands. Your Sade Sati is not active today, so this is a transit to watch, not a period of crisis.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “seventh house partnerships customers public dealings”",
+    "The sky on 31 Dec 2026"
+   ],
+   "cited": 1,
+   "checked": 11,
+   "corrected": true,
+   "seconds": 10.58,
+   "usd": 0.00389,
+   "answer": "Your shop's customers fall under the 7th house, Taurus, which is ruled by Venus, placed in your 5th at birth in Pisces. [c:c4d813ad95caa7d9dfb11da4] reads the 7th as the house of partnerships and dealings with others, and the 10th as career and status, so the 10th, with Saturn in it, is also the trade itself.\n\nThis month, the 7th is touched by Saturn, which aspects it from the 5th today, and Jupiter is in the 10th, aspecting the 2nd, 4th and 6th rather than the 7th. Mars, in the 10th today, aspects the 1st, 4th and 5th. Venus, the lord of your 7th, is in the 12th today, so its link to customers is quiet this month. Saturn moving through your 5th, in Pisces, is the middle phase of Sade Sati, a stretch read as a test of steadiness in the house of your own taste and what you choose to stock.\n\nVenus enters Scorpio on 1 January 2027 at 17:53 UTC, which is the day after this look-up.",
+   "versions": [
+    {
+     "text": "Your shop's customers fall under the 7th house, Taurus, which is ruled by Venus, placed in your 5th at birth in Pisces. [c:c4d813ad95caa7d9dfb11da4] reads the 7th as the house of partnerships and dealings with others, and the 10th as career and status, so the 10th, with Saturn in it, is also the trade itself.\n\nThis month, the 7th is touched by Saturn, which aspects it from the 5th today, and Jupiter is in the 10th, aspecting the 2nd, 4th and 6th rather than the 7th. Mars in the 10th aspects the 1st, 4th and 5th. Venus, the lord of your 7th, is in the 12th today, so its link to customers is quiet this month. Saturn moving through your 5th, in Pisces, is the middle phase of Sade Sati, a stretch read as a test of steadiness in the house of your own taste and what you choose to stock.\n\nVenus enters Scorpio on 1 January 2027 at 17:53 UTC, which is the day after this look-up.",
+     "wrong": [
+      "You wrote that Mars aspects the 1st; from Pisces, the 5th house, at birth it aspects the 8th, the 11th, the 12th house."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your shop's customers fall under the 7th house, Taurus, which is ruled by Venus, placed in your 5th at birth in Pisces. [c:c4d813ad95caa7d9dfb11da4] reads the 7th as the house of partnerships and dealings with others, and the 10th as career and status, so the 10th, with Saturn in it, is also the trade itself.\n\nThis month, the 7th is touched by Saturn, which aspects it from the 5th today, and Jupiter is in the 10th, aspecting the 2nd, 4th and 6th rather than the 7th. Mars, in the 10th today, aspects the 1st, 4th and 5th. Venus, the lord of your 7th, is in the 12th today, so its link to customers is quiet this month. Saturn moving through your 5th, in Pisces, is the middle phase of Sade Sati, a stretch read as a test of steadiness in the house of your own taste and what you choose to stock.\n\nVenus enters Scorpio on 1 January 2027 at 17:53 UTC, which is the day after this look-up.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033",
+    "The classical texts for “mahadasha period of planet ruling houses”",
+    "When Moon next changes sign, from 3 Oct 2033"
+   ],
+   "cited": 1,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 9.78,
+   "usd": 0.004077,
+   "answer": "I can't see the dates of your major periods, so I can't say from the chart alone which one you will be in on 3 October 2033. Your running major period is Ketu, with Sun sub-period and Venus sub-sub-period, and the next major periods are Venus, then Sun, then Moon. Fifty years on, the period in force is one of these, and it depends on your dates. Once you give me the start date of the Venus or Sun major period, I can name the planet and read it.\n\nVenus rules your 6th and 11th houses, and it sits in your 3rd house, the house of Aquarius, with the Sun and Mercury, and it is combust. The glossary says a running period lord delivers the matters of the house it occupies and of the houses it rules, coloured by its dignity, its nakshatra lord and its transit at the time [c:ce2a3d1f0847e9e4c37b997b].",
+   "versions": [
+    {
+     "text": "I can't see the dates of your major periods, so I can't say from the chart alone which one you will be in on 3 October 2033. Your running major period is Ketu, with Sun sub-period and Venus sub-sub-period, and the next major periods are Venus, then Sun, then Moon. Fifty years on, the period in force is one of these, and it depends on your dates. Once you give me the start date of the Venus or Sun major period, I can name the planet and read it.\n\nVenus rules your 6th and 11th houses, and it sits in your 3rd house, the house of Aquarius, with the Sun and Mercury, and it is combust. The classical text says a period's effects follow the houses the planet rules and the house it occupies, with its dignity and nakshatra lord [c:669d080edb9bf903918e7d3c] [c:ce2a3d1f0847e9e4c37b997b].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"The classical text says a period's effects follow the houses the planet rules and the house it occupies, with its dignity and nakshatra lord [c:669d080edb9bf903918e7d3c]\",\"proof\":\"A 120-year cycle of nine planetary periods: Ketu 7, Venus 20, Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, Saturn 19, Mercury 17 years.\",\"right\":\"cite only the glossary passage ce2a3d1f0847e9e4c37b997b for this; 669d080edb9bf903918e7d3c gives period lengths, not effects, and is not a classical text\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "I can't see the dates of your major periods, so I can't say from the chart alone which one you will be in on 3 October 2033. Your running major period is Ketu, with Sun sub-period and Venus sub-sub-period, and the next major periods are Venus, then Sun, then Moon. Fifty years on, the period in force is one of these, and it depends on your dates. Once you give me the start date of the Venus or Sun major period, I can name the planet and read it.\n\nVenus rules your 6th and 11th houses, and it sits in your 3rd house, the house of Aquarius, with the Sun and Mercury, and it is combust. The glossary says a running period lord delivers the matters of the house it occupies and of the houses it rules, coloured by its dignity, its nakshatra lord and its transit at the time [c:ce2a3d1f0847e9e4c37b997b].",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 3.52,
+   "usd": 0.001577,
+   "answer": "The Sun on 17 May 2028 is in Taurus, in the 5th house of your chart counted from the ascendant and the 1st from the Moon, in Krittika, moving direct. Mercury that day is also in Taurus, the 5th from the ascendant, and direct, so yes, it is going forwards.",
+   "versions": [
+    {
+     "text": "The Sun on 17 May 2028 is in Taurus, in the 5th house of your chart counted from the ascendant and the 1st from the Moon, in Krittika, moving direct. Mercury that day is also in Taurus, the 5th from the ascendant, and direct, so yes, it is going forwards.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": true,
+   "seconds": 6.86,
+   "usd": 0.002287,
+   "answer": "Yes, Rahu and Ketu are always exactly opposite each other: they are the two points where the Moon's orbit crosses the ecliptic, and Ketu is always placed 180 degrees from Rahu, so the pair always sits in opposite signs and opposite houses. Your chart uses the mean nodes, so the pair moves steadily backward through the zodiac rather than wobbling.\n\nIn your chart, at birth Rahu is in Aquarius, Shatabhisha, in the 7th house, which is the house of partnerships, and it is retrograde. Ketu is in Leo, Magha, in the 1st house, the house of self and body, also retrograde. Rahu and Ketu sit on the axis between your 1st and 7th houses, so both houses are under their pull.\n\nRahu's placement in the 7th is read as a strong pull toward one-to-one relationships and the people you meet through them, while Ketu in the 1st is read as a sense of detachment from self-image, shaped by early experience. Both are read through the Moon, which shares Rahu's 7th house placement in your chart.",
+   "versions": [
+    {
+     "text": "This is a question about astrology itself (the nodes), with a request for where your Rahu and Ketu sit, so I can answer from the chart without tools.\n\nYes, Rahu and Ketu are always exactly opposite each other: they are the two points where the Moon's orbit crosses the ecliptic, and Ketu is always placed 180 degrees from Rahu, so the pair always sits in opposite signs and opposite houses. Your chart uses the mean nodes, so the pair moves steadily backward through the zodiac rather than wobbling.\n\nIn your chart, Rahu is in Aquarius, Shatabhisha, in the 7th house, which is the house of partnerships, and it is retrograde. Ketu is in Leo, Magha, in the 1st house, the house of self and body, also retrograde. Rahu and Ketu sit together on the axis between your 1st and 7th houses, which is why the 1st and 7th houses are both under their pull.\n\nRahu's placement in the 7th is read as a strong pull toward one-to-one relationships and the people you meet through them, while Ketu in the 1st is read as a sense of detachment from self-image, shaped by early experience. [c:] Both are read through the Moon, which shares Rahu's 7th house placement in your chart.",
+     "wrong": [
+      "You wrote that Rahu is together with Ketu; at birth Rahu is in Aquarius and Ketu in Leo."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Yes, Rahu and Ketu are always exactly opposite each other: they are the two points where the Moon's orbit crosses the ecliptic, and Ketu is always placed 180 degrees from Rahu, so the pair always sits in opposite signs and opposite houses. Your chart uses the mean nodes, so the pair moves steadily backward through the zodiac rather than wobbling.\n\nIn your chart, at birth Rahu is in Aquarius, Shatabhisha, in the 7th house, which is the house of partnerships, and it is retrograde. Ketu is in Leo, Magha, in the 1st house, the house of self and body, also retrograde. Rahu and Ketu sit on the axis between your 1st and 7th houses, so both houses are under their pull.\n\nRahu's placement in the 7th is read as a strong pull toward one-to-one relationships and the people you meet through them, while Ketu in the 1st is read as a sense of detachment from self-image, shaped by early experience. Both are read through the Moon, which shares Rahu's 7th house placement in your chart.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 7,
+   "corrected": false,
+   "seconds": 4.68,
+   "usd": 0.001522,
+   "answer": "Jupiter is retrograde today in Leo, the 6th house from your ascendant and the 11th from your Moon, which is as it stands in the sky data for 31 December 2026. Jupiter does appear to move slowly, and that is his retrograde motion, the apparent backward drift that makes him seem to stall.\n\nYour ascendant is Pisces, so Jupiter is your 1st-house lord, and he sits in your 6th house, the house of work, daily routine and service, as well as in the 11th from your Moon. Retrograde, he is not idle in the sky; he is turned back on himself.\n\nThe reading is a pull toward slow, inward review in matters of work and health routines rather than a fixed verdict on your effort.",
+   "versions": [
+    {
+     "text": "Jupiter is retrograde today in Leo, the 6th house from your ascendant and the 11th from your Moon, which is as it stands in the sky data for 31 December 2026. Jupiter does appear to move slowly, and that is his retrograde motion, the apparent backward drift that makes him seem to stall.\n\nYour ascendant is Pisces, so Jupiter is your 1st-house lord, and he sits in your 6th house, the house of work, daily routine and service, as well as in the 11th from your Moon. Retrograde, he is not idle in the sky; he is turned back on himself.\n\nThe reading is a pull toward slow, inward review in matters of work and health routines rather than a fixed verdict on your effort.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 1.75,
+   "usd": 0.001413,
+   "answer": "The Moon on 26 January 2029 is in Taurus until 21:43 UTC and then in Gemini, so the new moon question turns on where the Sun sits that day. The Sun is in Capricorn, Shravana, direct, in your 4th house and 4th from the Moon, but I have not checked the Sun-Moon angle for a new moon, so I cannot confirm a new moon falls on that date from this chart alone.",
+   "versions": [
+    {
+     "text": "The Moon on 26 January 2029 is in Taurus until 21:43 UTC and then in Gemini, so the new moon question turns on where the Sun sits that day. The Sun is in Capricorn, Shravana, direct, in your 4th house and 4th from the Moon, but I have not checked the Sun-Moon angle for a new moon, so I cannot confirm a new moon falls on that date from this chart alone.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours siblings short journeys”"
+   ],
+   "cited": 1,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 9.44,
+   "usd": 0.00344,
+   "answer": "Neighbours fall under your 3rd house, the house of siblings and effort, as the Graha Gati glossary gives it [c:c4d813ad95caa7d9dfb11da4]. In your chart the 3rd house is Virgo, and it holds the Sun, Mercury and Jupiter, all three at birth. Mercury is there in its exaltation, but it is retrograde and combust, and Jupiter is combust too. Read this way, the placement points to a lot of communication and exchange close to home, with the Sun and Jupiter crowding one house, so a neighbour with a loud, ceaseless habit like a trumpet is the kind of thing this house gives weight to. Your Mercury lord is the 3rd lord and also sits there, so the house is well linked to your own voice and effort.\n\nNothing in the texts I opened speaks of trumpets specifically, so that detail is your neighbour's own and not something the chart shows.",
+   "versions": [
+    {
+     "text": "Neighbours fall under your 3rd house, the house of siblings, effort and short journeys; the classical texts give it that range in the Graha Gati glossary [c:c4d813ad95caa7d9dfb11da4]. In your chart the 3rd house is Virgo, and it holds the Sun, Mercury and Jupiter, all three at birth. Mercury is there in its exaltation, but it is retrograde and combust, and Jupiter is combust too. Read this way, the placement points to a lot of communication and exchange close to home, with the Sun and Jupiter crowding one house, so a neighbour with a loud, ceaseless habit like a trumpet is the kind of thing this house gives weight to. Your Mercury lord is the 3rd lord and also sits there, so the house is well linked to your own voice and effort.\n\nNothing in the texts I opened speaks of trumpets specifically, so that detail is your neighbour's own and not something the chart shows.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"the house of siblings, effort and short journeys; the classical texts give it that range in the Graha Gati glossary [c:c4d813ad95caa7d9dfb11da4]\",\"proof\":\"3 siblings and effort\",\"right\":\"drop 'short journeys' and the claim that the glossary gives neighbours to the 3rd house; cite only 'siblings and effort'\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Neighbours fall under your 3rd house, the house of siblings and effort, as the Graha Gati glossary gives it [c:c4d813ad95caa7d9dfb11da4]. In your chart the 3rd house is Virgo, and it holds the Sun, Mercury and Jupiter, all three at birth. Mercury is there in its exaltation, but it is retrograde and combust, and Jupiter is combust too. Read this way, the placement points to a lot of communication and exchange close to home, with the Sun and Jupiter crowding one house, so a neighbour with a loud, ceaseless habit like a trumpet is the kind of thing this house gives weight to. Your Mercury lord is the 3rd lord and also sits there, so the house is well linked to your own voice and effort.\n\nNothing in the texts I opened speaks of trumpets specifically, so that detail is your neighbour's own and not something the chart shows.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 4.9,
+   "usd": 0.001524,
+   "answer": "Sidereal, with the Lahiri ayanamsa. Your Mars is in Cancer, in the 1st house, at birth.\n\nThe sidereal zodiac measures the sky against the fixed stars, so each sign sits about a sign-length behind the tropical sign that newspapers print. That is why your Sun falls in Aries here, where a newspaper would place it in Pisces or Aries depending on the date.\n\nYour Mars is in Cancer, the 1st house, which is the ascendant sign here. Mars is debilitated in Cancer and sits with Saturn in the 1st. Mars is also your 10th lord, so your career themes are read as tied to your body and self-image in this placement, and Mars is your Darakaraka, the chara karaka that signifies the spouse.",
+   "versions": [
+    {
+     "text": "Sidereal, with the Lahiri ayanamsa. Your Mars is in Cancer, in the 1st house, at birth.\n\nThe sidereal zodiac measures the sky against the fixed stars, so each sign sits about a sign-length behind the tropical sign that newspapers print. That is why your Sun falls in Aries here, where a newspaper would place it in Pisces or Aries depending on the date.\n\nYour Mars is in Cancer, the 1st house, which is the ascendant sign here. Mars is debilitated in Cancer and sits with Saturn in the 1st. Mars is also your 10th lord, so your career themes are read as tied to your body and self-image in this placement, and Mars is your Darakaraka, the chara karaka that signifies the spouse.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 3.91,
+   "usd": 0.001461,
+   "answer": "I answer questions about this chart, so I can only look at what it shows about this, not at what you or your husband have said about the room.\n\nMercury is in Virgo, its own sign, in the 5th house, and it is retrograde. Mercury is also the lord of the 2nd house of possessions, so the matter of keeping things is tied to the 5th.\n\nMercury is not a planet to blame: the chart shows it as a placement in your 5th house, read as a pull toward sorting, cataloguing and holding onto collected items. Mercury retrograde is read as a turning inward toward past objects and details.",
+   "versions": [
+    {
+     "text": "I answer questions about this chart, so I can only look at what it shows about this, not at what you or your husband have said about the room.\n\nThe question is about a pull to collect and keep things, so I look at the 5th house, which is Virgo and holds collecting and hobbies, and at Mercury, its lord, which sits in the 5th at birth. Mercury is in Virgo, its own sign, in the 5th house, and it is retrograde. Mercury is also the lord of the 2nd house of possessions, so the matter of keeping things is tied to the 5th.\n\nMercury is not a planet to blame: the chart shows it as a placement in your 5th house, read as a pull toward sorting, cataloguing and holding onto collected items. Mercury retrograde is read as a turning inward toward past objects and details.\n\nI did not look up the classical passages for this reading, so I cannot cite them here.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 9,
+   "corrected": true,
+   "seconds": 8.95,
+   "usd": 0.002518,
+   "answer": "The next major period after the current Saturn one is Mercury, and the chart gives no dates for it, so I cannot name the year from here. I can say how it is read: Mercury rules your 8th house of change and your 11th of gains, and it sits in the 4th house with Venus, the lord of your 7th and 12th. Saturn aspects the 4th house, and Saturn is the lord of your 3rd and 4th, which is why this period is often read as one of consolidating home, property and partnerships rather than sudden upheaval.\n\nMercury is itself the lord of your 8th and 11th houses and occupies the 4th, so its period brings the 4th, 8th and 11th themes forward together. Mercury's own Dhanishta star and its aspect from Saturn and Venus on the 4th are the placements I would weigh most. Whether you should look forward to it or brace depends on how those themes have played out for you so far, and only you can judge that.",
+   "versions": [
+    {
+     "text": "The next major period after the current Saturn one is Mercury, and the chart gives no dates for it, so I cannot name the year from here. I can say how it is read: Mercury rules your 8th house of change and your 11th of gains, and it sits in the 4th house with Venus, the lord of your 7th and 12th, alongside Saturn, the lord of your 3rd and 4th, which is why this period is often read as one of consolidating home, property and partnerships rather than sudden upheaval.\n\nMercury is itself the lord of your 8th and 11th houses and occupies the 4th, so its period brings the 4th, 8th and 11th themes forward together. Mercury's own Dhanishta star and its aspect from Saturn and Venus on the 4th are the placements I would weigh most. Whether you should look forward to it or brace depends on how those themes have played out for you so far, and only you can judge that.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"alongside Saturn, the lord of your 3rd and 4th\",\"proof\":\"Saturn: Sagittarius, house 2, Mula (star lord Ketu)\",\"right\":\"drop 'alongside Saturn' or say Saturn aspects the 4th\"},{\"kind\":\"chart\",\"quote\":\"its aspect from Saturn and Venus on the 4th\",\"proof\":\"Venus ... HOUSES EACH GRAHA ASPECTS AT BIRTH, and no others: ... Venus 10\",\"right\":\"its aspect from Saturn and Mars on the 4th\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The next major period after the current Saturn one is Mercury, and the chart gives no dates for it, so I cannot name the year from here. I can say how it is read: Mercury rules your 8th house of change and your 11th of gains, and it sits in the 4th house with Venus, the lord of your 7th and 12th. Saturn aspects the 4th house, and Saturn is the lord of your 3rd and 4th, which is why this period is often read as one of consolidating home, property and partnerships rather than sudden upheaval.\n\nMercury is itself the lord of your 8th and 11th houses and occupies the 4th, so its period brings the 4th, 8th and 11th themes forward together. Mercury's own Dhanishta star and its aspect from Saturn and Venus on the 4th are the placements I would weigh most. Whether you should look forward to it or brace depends on how those themes have played out for you so far, and only you can judge that.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Jupiter second house speech teaching”",
+    "The classical texts for “Jupiter significator teacher wisdom”",
+    "The classical texts for “tenth house profession karma”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 6.67,
+   "usd": 0.003138,
+   "answer": "Jupiter sits in your 2nd house, in Libra, and it is retrograde. Jupiter is the planet of teaching, and the 2nd house is the house of speech, so the link to teaching is real in this chart, but it is not the whole story.\n\nRead this way, Jupiter in the 2nd gives a voice and a store of knowledge that you can pass on. Jupiter also aspects your 6th, 8th and 10th houses from here, so the 10th, the house of career, is touched by it. Jupiter is in its enemy sign here, Libra, and it is retrograde, which points to learning that turns inward before it comes out as speech. The classical glossary places the 2nd house under speech and wealth, and the 10th under career and status [c:c4d813ad95caa7d9dfb11da4].\n\nThe chart does not show a single answer. Your 10th lord Mercury sits in the 10th with the Sun, and Mercury is retrograde, so the work of career runs through communication too. Whether that becomes teaching is a question of how you use these placements, and the chart leaves that open.",
+   "versions": [
+    {
+     "text": "Jupiter sits in your 2nd house, in Libra, and it is retrograde. Jupiter is the planet of teaching, and the 2nd house is the house of speech, so the link to teaching is real in this chart, but it is not the whole story.\n\nRead this way, Jupiter in the 2nd gives a voice and a store of knowledge that you can pass on. Jupiter also aspects your 6th, 8th and 10th houses from here, so the 10th, the house of career, is touched by it. Jupiter is in its enemy sign here, Libra, and it is retrograde, which points to learning that turns inward before it comes out as speech. The classical glossary places the 2nd house under speech and wealth, and the 10th under career and status [c:c4d813ad95caa7d9dfb11da4].\n\nThe chart does not show a single answer. Your 10th lord Mercury sits in the 10th with the Sun, and Mercury is retrograde, so the work of career runs through communication too. Whether that becomes teaching is a question of how you use these placements, and the chart leaves that open.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Moon next changes sign, from 15 Apr 2028",
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 5.78,
+   "usd": 0.00289,
+   "answer": "On 15 April 2028 the Moon will be in Sagittarius, a fire sign rather than an earth sign, in the 10th house counted from the Pisces ascendant and in the 6th counted from your natal Moon. It enters Capricorn, an earth sign, on 16 April 2028 at 10:45 UTC, which places it in the 11th house from the ascendant.\n\nThese are positions only; I draw no reading from them for your garden.",
+   "versions": [
+    {
+     "text": "La Lune sera en Sagittaire le 15 avril 2028, un signe de feu et non de terre, dans la 10e maison de votre thème, comptée depuis l'ascendant Poissons, et dans la 6e depuis votre Lune natale. Elle entre en Capricorne, signe de terre, le 16 avril 2028 à 10h45 UTC, ce qui vous placera dans la 11e maison depuis l'ascendant.\n\nCe sont des faits de position ; je n'en tire pas de lecture pour votre potager.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "On 15 April 2028 the Moon will be in Sagittarius, a fire sign rather than an earth sign, in the 10th house counted from the Pisces ascendant and in the 6th counted from your natal Moon. It enters Capricorn, an earth sign, on 16 April 2028 at 10:45 UTC, which places it in the 11th house from the ascendant.\n\nThese are positions only; I draw no reading from them for your garden.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Moon in Pisces mind emotions”"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 6.41,
+   "usd": 0.00259,
+   "answer": "Your Moon is in Pisces, in the 5th house from the ascendant, and it sits with Mars and Venus, so its mood takes on their colour. The Brihat Samhita says the Moon \"partakes of the character of the planet who occupies the same house with her\" [c:29b93ab85883617954741002]. Here that is Mars, which can bring restlessness, and Venus, which softens it.\n\nYour Moon is the 9th house lord (fortune and the father) and sits in the 5th, while Ketu aspects it. The Moon is not in a sign that by itself makes a person anxious. Worry is a matter of how the mind reacts, and no chart can show whether your friend is right. Today Saturn is in Pisces, your Moon's sign, which is Sade Sati's middle phase, so this may be a stretch when feeling pressure is more noticeable.",
+   "versions": [
+    {
+     "text": "Your Moon is in Pisces, in the 5th house from the ascendant, and it sits with Mars and Venus, so its mood takes on their colour. The Brihat Samhita says the Moon \"partakes of the character of the planet who occupies the same house with her\" [c:29b93ab85883617954741002]. Here that is Mars, which can bring restlessness, and Venus, which softens it.\n\nYour Moon is the 9th house lord (fortune and the father) and sits in the 5th, while Ketu aspects it. The Moon is not in a sign that by itself makes a person anxious. Worry is a matter of how the mind reacts, and no chart can show whether your friend is right. Today Saturn is in Pisces, your Moon's sign, which is Sade Sati's middle phase, so this may be a stretch when feeling pressure is more noticeable.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-00",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 31 Dec 2026"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 3.08,
+   "usd": 0.002048,
+   "answer": "The Moon is in Hasta nakshatra until 10:44 UTC on 31 December 2026, and then passes into Chitra for the rest of the day. So today it is Hasta in the morning and Chitra from then on.",
+   "versions": [
+    {
+     "text": "The Moon is in Hasta nakshatra until 10:44 UTC on 31 December 2026, and then passes into Chitra for the rest of the day. So today it is Hasta in the morning and Chitra from then on.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"The Moon is in Hasta nakshatra until 10:44 UTC on 31 December 2026, and then passes into Chitra for the rest of the day.\",\"proof\":\"Moon sign Virgo until 23:17 UTC, then Libra\\\", \\\"nakshatra\\\": \\\"Hasta until 10:44 UTC, then Chitra\",\"right\":\"leave it out\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Vimshottari sub-period order after Moon Mars Rahu Jupiter”"
+   ],
+   "cited": 1,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 12.38,
+   "usd": 0.003971,
+   "answer": "The order is in the sources: after the Moon sub-period comes Mars, then Rahu, then Jupiter, as the chart states. The Brihat Jataka lists the sub-periods of Jupiter's major period as Jupiter, Saturn, Mercury, Ketu, Venus, the Sun, the Moon, Mars and Rahu [c:6fbcd0a8e5992b35dc1f3853], so it confirms that Mars and Rahu follow the Moon in that order, though it does not give the Saturn-Moon sequence itself.\n\nI can't give the exact number of months left in the Moon sub-period from what I have: the chart withholds the dates, and the sub-period end date is not among the values given to me. What I can tell you is the order. Your running period is Saturn major with Moon sub, and within the Moon sub you are now in Jupiter sub-sub. Once the Moon sub ends, the next sub-period is Mars, then Rahu, then Jupiter. For the exact month the Moon sub ends, your app's dated period table or your astrologer will have the start and end dates, and I would not guess one.\n\nSince you mentioned the paperwork, it may help to note the order and the dates from that table in one place, so you can see at a glance which sub-period is next.",
+   "versions": [
+    {
+     "text": "The order is in the sources: after the Moon sub-period comes Mars, then Rahu, then Jupiter, as the chart states. The Brihat Jataka describes the sub-periods running in that sequence, so the chart's list fits the classical order.\n\nI can't give the exact number of months left in the Moon sub-period from what I have: the chart withholds the dates, and the sub-period end date is not among the values given to me. What I can tell you is the order. Your running period is Saturn major with Moon sub, and within the Moon sub you are now in Jupiter sub-sub. Once the Moon sub ends, the next sub-period is Mars, then Rahu, then Jupiter, which the Brihat Jataka [c:22db73cfad8e29f6b3e68515] describes as following in the same sequence. For the exact month the Moon sub ends, your app's dated period table or your astrologer will have the start and end dates, and I would not guess one.\n\nSince you mentioned the paperwork, it may help to note the order and the dates from that table in one place, so you can see at a glance which sub-period is next.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"The Brihat Jataka describes the sub-periods running in that sequence, so the chart's list fits the classical order.\",\"proof\":\"the antardasas, of the dasa period; of Jupiter for instance are those of Jupiter Saturn, Mercury, Ketu, Venus, the Sun, the Moon, Mars and Rahu.\",\"right\":\"leave it out, or say the passage lists Jupiter's antardasas, with Moon, Mars, Rahu in that order, and does not give the Saturn-Moon sequence\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The order is in the sources: after the Moon sub-period comes Mars, then Rahu, then Jupiter, as the chart states. The Brihat Jataka lists the sub-periods of Jupiter's major period as Jupiter, Saturn, Mercury, Ketu, Venus, the Sun, the Moon, Mars and Rahu [c:6fbcd0a8e5992b35dc1f3853], so it confirms that Mars and Rahu follow the Moon in that order, though it does not give the Saturn-Moon sequence itself.\n\nI can't give the exact number of months left in the Moon sub-period from what I have: the chart withholds the dates, and the sub-period end date is not among the values given to me. What I can tell you is the order. Your running period is Saturn major with Moon sub, and within the Moon sub you are now in Jupiter sub-sub. Once the Moon sub ends, the next sub-period is Mars, then Rahu, then Jupiter. For the exact month the Moon sub ends, your app's dated period table or your astrologer will have the start and end dates, and I would not guess one.\n\nSince you mentioned the paperwork, it may help to note the order and the dates from that table in one place, so you can see at a glance which sub-period is next.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": true,
+   "seconds": 4.05,
+   "usd": 0.002212,
+   "answer": "I answer questions about this chart only, so I can't tell you whether the Moon will be waxing or waning on 6 April 2029, or in which sign that falls.",
+   "versions": [
+    {
+     "text": "The question is about the Moon's phase on a date, which is outside this chart's scope, so I answer only questions about this chart and write nothing more on it.\n\nYou ask about this chart; I can't answer questions about lunar phases or beekeeping here, so I can only offer readings of your own birth chart.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "I answer questions about this chart only, so I can't tell you whether the Moon will be waxing or waning on 6 April 2029, or in which sign that falls.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 10,
+   "corrected": false,
+   "seconds": 7.05,
+   "usd": 0.001835,
+   "answer": "Yes. Four planets sit in their own signs at birth: Mars in Scorpio in your 1st house, Jupiter in Pisces in your 5th house, and Jupiter is also vargottama, meaning its navamsa sign matches its rasi sign. Your Sun is in an enemy's sign, Capricorn, in the 3rd house, and Venus, Mercury and Saturn sit in friendly or neutral signs.\n\nIn Parashari reading, a planet in its own sign is comfortable and able to act in its own way, a bit like a player on home ground. Mars in your 1st house, in its own sign, puts your drive and physical energy right in the open, and Jupiter, your Atmakaraka, in its own sign in the 5th, is strong for learning, children and creative pursuits. Your grandson's football comparison fits well enough: the planet is playing at home, not away.\n\nNote that Jupiter is the lord of your 2nd and 5th houses and is itself the Atmakaraka, so its strength in its own sign is the most significant of these placements.",
+   "versions": [
+    {
+     "text": "Yes. Four planets sit in their own signs at birth: Mars in Scorpio in your 1st house, Jupiter in Pisces in your 5th house, and Jupiter is also vargottama, meaning its navamsa sign matches its rasi sign. Your Sun is in an enemy's sign, Capricorn, in the 3rd house, and Venus, Mercury and Saturn sit in friendly or neutral signs.\n\nIn Parashari reading, a planet in its own sign is comfortable and able to act in its own way, a bit like a player on home ground. Mars in your 1st house, in its own sign, puts your drive and physical energy right in the open, and Jupiter, your Atmakaraka, in its own sign in the 5th, is strong for learning, children and creative pursuits. Your grandson's football comparison fits well enough: the planet is playing at home, not away.\n\nNote that Jupiter is the lord of your 2nd and 5th houses and is itself the Atmakaraka, so its strength in its own sign is the most significant of these placements.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"Four planets sit in their own signs at birth\",\"proof\":\"Mars in Scorpio in your 1st house, Jupiter in Pisces in your 5th house\",\"right\":\"Two planets sit in their own signs at birth: Mars and Jupiter\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 6.5,
+   "usd": 0.001679,
+   "answer": "Mars sits in Aries, your 8th house, with Ketu alongside it, and it is your Atmakaraka, the chara karaka that stands for the self and its drive. Mars is in its own sign, which steadies its heat rather than wasting it. Aries is the sign of quick reaction and of Mars's own nature, so when someone shouts at you, the first impulse is to answer back fast. That same placement also gives you the ability to act decisively under pressure, when you choose to.\n\nBeing in the 8th from the ascendant, Mars points to a psyche that meets conflict and sudden shocks head-on. Counted from the Moon, which is in Leo in your 12th house, Mars falls in the 9th from the Moon, so your own sense of rightness and of fair play is also engaged when the crowd turns on you. Ketu sitting with it adds a detached, almost cool quality, which can help you step back if you let it.\n\nThis is read as a pattern of reactivity and steadiness together, not a prediction of how any given Saturday will go.",
+   "versions": [
+    {
+     "text": "Mars sits in Aries, your 8th house, with Ketu alongside it, and it is your Atmakaraka, the chara karaka that stands for the self and its drive. Mars is in its own sign, which steadies its heat rather than wasting it. Aries is the sign of quick reaction and of Mars's own nature, so when someone shouts at you, the first impulse is to answer back fast. That same placement also gives you the ability to act decisively under pressure, when you choose to.\n\nBeing in the 8th from the ascendant, Mars points to a psyche that meets conflict and sudden shocks head-on. Counted from the Moon, which is in Leo in your 12th house, Mars falls in the 9th from the Moon, so your own sense of rightness and of fair play is also engaged when the crowd turns on you. Ketu sitting with it adds a detached, almost cool quality, which can help you step back if you let it.\n\nThis is read as a pattern of reactivity and steadiness together, not a prediction of how any given Saturday will go.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": true,
+   "seconds": 8.59,
+   "usd": 0.00241,
+   "answer": "Jupiter does not aspect your Moon today. Today Jupiter is in Leo, the 6th house from the ascendant and the 2nd from your Moon, retrograde. Your Moon is in Cancer, the 5th house, and the houses Jupiter aspects today are 10, 12 and 2, so the 5th is not among them.\n\nYour aunt may be reading a different sky, since tarot does not use these house counts. The reason Jupiter does not reach your Moon is that Jupiter's aspects in this chart fall on the 10th, 12th and 2nd houses from the ascendant, not on the 5th.",
+   "versions": [
+    {
+     "text": "Jupiter does not aspect your Moon today. Today Jupiter is in Leo, the 6th house from the ascendant and the 2nd from your Moon, retrograde. Your Moon is in Cancer, the 5th house, and the houses Jupiter aspects today are 10, 12 and 2, so the 5th is not among them.\n\nYour aunt may be reading a different sky, since tarot does not use these house counts. The reason Jupiter does not reach your Moon is that Jupiter's aspects in this chart fall on the 10th, 12th and 2nd houses from the ascendant, not on the 5th.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"Your Moon is in Cancer, the 5th house,\",\"proof\":\"TODAY Virgo, 7th house, 3rd from the Moon until 23:17 UTC, then Libra, 8th house, 4th from the Moon, direct\",\"right\":\"Cancer, 5th house is the Moon's birth place; today it is in Virgo, the 7th house (Libra after 23:17 UTC)\"}]}",
+     "wrong": [
+      "For the birth chart you gave the 7th house the sign Libra; the engine has Virgo."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter does not aspect your Moon today. Your Moon was born in Cancer, the 5th house, but today it is in Virgo, the 7th house (Libra after 23:17 UTC). Jupiter is in Leo, the 6th house from the ascendant and the 2nd from your Moon, retrograde. The houses Jupiter aspects today are 10, 12 and 2, so the 5th is not among them, and that Moon position is not reached by him.\n\nYour aunt may be reading a different sky, since tarot does not use these house counts. The reason Jupiter does not reach your Moon is that Jupiter's aspects in this chart fall on the 10th, 12th and 2nd houses from the ascendant, not on the 5th.",
+     "wrong": [
+      "For the birth chart you gave the 7th house the sign Libra; the engine has Virgo."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “voyage over water sea crossing”",
+    "The classical texts for “Moon Pisces water sign journey”"
+   ],
+   "cited": 2,
+   "checked": 7,
+   "corrected": true,
+   "seconds": 8.66,
+   "usd": 0.003737,
+   "answer": "Your Moon sits in the 5th house, in Pisces, with Mars and Venus.\n\nThe two old books give no rule on journeys over water. The Brihat Samhita places Uttara Bhadrapada in Pisces and names Pisces among the northern signs [c:819b692f4f317e83a6aa70f0] [c:2b642980d036af6bbb3a5270], but says nothing of boats or lakes. So I can only read your chart.\n\nYour Moon, Mars and Venus are in Pisces, a water sign, in your 5th house, and Ketu aspects that group from your 9th house, which governs long journeys. That reads as a pull toward distant, unfamiliar undertakings with some risk attached. Your Moon's birth star is Uttara Bhadrapada.\n\nToday, 31 December 2026, Saturn is in Pisces, your 5th house, in the middle phase of Sade Sati, the 1st from your Moon. For this date that is the strongest timing note: a slow, demanding pressure falls on the water-sign group now, so a crossing this season would meet a heavy transit on your Moon.",
+   "versions": [
+    {
+     "text": "The passages do not speak of sea or lake voyages directly, so I can say little from the texts about the crossing itself. What your chart does show is this. Your Moon and Venus sit together with Mars in Pisces, a water sign, in your 5th house, and Ketu aspects that group from the 9th. The Brihat Jataka notes Pisces as the Moon's own sign among the northern signs [c:2b642980d036af6bbb3a5270]; I cannot cite a line there about water travel, so read the water link as your own placement, not a verdict from the books.\n\nYour Moon's birth star is Uttara Bhadrapada, which the Brihat Samhita places in Pisces [c:819b692f4f317e83a6aa70f0]. Your 9th house, which governs long journeys, holds Ketu, and the 9th lord, the Moon, sits in your 5th house. Ketu aspects your 5th-house group, which reads as a pull toward distant and unfamiliar undertakings that carry some risk.\n\nToday Saturn is in Pisces, your 5th house, in its middle phase of Sade Sati, the 1st from your Moon. That is the strongest timing note: a demanding, slow-moving pressure falls on the water-sign group now, so a crossing this season would meet a heavy transit on your Moon.",
+     "wrong": [
+      "For the birth chart you gave Moon the house 9th; the engine has 5th."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your Moon sits in the 5th house, in Pisces, with Mars and Venus. I did not say otherwise in my last answer, so I cannot rewrite it with that change, and I will not restate it as though I had.\n\nThe two old books give no rule on journeys over water. The Brihat Samhita places Uttara Bhadrapada in Pisces and names Pisces among the northern signs [c:819b692f4f317e83a6aa70f0] [c:2b642980d036af6bbb3a5270], but says nothing of boats or lakes. So I can only read your chart.\n\nYour Moon, Mars and Venus are in Pisces, a water sign, in your 5th house, and Ketu aspects that group from your 9th house, which governs long journeys. That reads as a pull toward distant, unfamiliar undertakings with some risk attached. Your Moon's birth star is Uttara Bhadrapada.\n\nToday, 31 December 2026, Saturn is in Pisces, your 5th house, in the middle phase of Sade Sati, the 1st from your Moon. For this date that is the strongest timing note: a slow, demanding pressure falls on the water-sign group now, so a crossing this season would meet a heavy transit on your Moon.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"Ketu aspects that group from your 9th house\",\"proof\":\"Ketu aspects the 5th house; Ketu: Cancer, house 9 ... aspects Ketu->Moon+Mars+Venus (9th sign, house 5)\",\"right\":\"Ketu aspects that group from the 9th house is wrong; it is the 5th sign from Ketu, aspecting house 5 via the 9th sign\"},{\"kind\":\"chart\",\"quote\":\"Today, 31 December 2026, Saturn is in Pisces, your 5th house\",\"proof\":\"TODAY Pisces, 5th house, 1st from the Moon, direct\",\"right\":\"Saturn is in Pisces, your 5th house, today: correct, so leave it out\"},{\"kind\":\"rule\",\"quote\":\"a slow, demanding pressure falls on the water-sign group now, so a crossing this season would meet a heavy transit on your Moon\",\"proof\":\"No chart shows why something in a life is so, and no chart promises that something will happen.\",\"right\":\"leave it out\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 2.02,
+   "usd": 0.001221,
+   "answer": "Venus was in Aquarius at birth, in the 3rd house, 2nd from the Moon, direct. Today Venus is in Libra, in the 11th house, 10th from the Moon, direct, and she moves from Libra into Scorpio later.\n\nI won't weigh your ex's progress against yours; the chart can show where Venus sits for you, not how anyone else has moved on.",
+   "versions": [
+    {
+     "text": "Venus was in Aquarius at birth, in the 3rd house, 2nd from the Moon, direct. Today Venus is in Libra, in the 11th house, 10th from the Moon, direct, and she moves from Libra into Scorpio later.\n\nI won't weigh your ex's progress against yours; the chart can show where Venus sits for you, not how anyone else has moved on.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"contradiction\",\"quote\":\"and she moves from Libra into Scorpio later\",\"proof\":\"Venus Libra H11/M10\",\"right\":\"leave it out\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 2.74,
+   "usd": 0.001248,
+   "answer": "The chart gives only today's running period (Venus major, Venus sub, Venus sub-sub) and the upcoming ones, not the birth period, and the birth date is withheld. To answer I would need the birth date and the dasha at that moment, which I cannot derive from what is given, and the sky tool needs a date you have not provided.\n\nI can't tell you from this chart which period was running at your birth, because your birth date is withheld and only the current Venus period is given. If you share your birth date, I can look up the position of the Moon and the period it set in motion.\n\nOn your dad's point: a dasha tells you which planet's timing was active, not why you slept badly, and no chart can show that cause.",
+   "versions": [
+    {
+     "text": "This is a fact question: which Vimshottari period was running at birth. The chart gives only today's running period (Venus major, Venus sub, Venus sub-sub) and the upcoming ones, not the birth period, and the birth date is withheld. To answer I would need the birth date and the dasha at that moment, which I cannot derive from what is given, and the sky tool needs a date you have not provided.\n\nI can't tell you from this chart which period was running at your birth, because your birth date is withheld and only the current Venus period is given. If you share your birth date, I can look up the position of the Moon and the period it set in motion.\n\nOn your dad's point: a dasha tells you which planet's timing was active, not why you slept badly, and no chart can show that cause.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “music singing Venus Mercury graha”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 8.19,
+   "usd": 0.002703,
+   "answer": "Venus is the one the old books tie to music. The Brihat Jataka, in its chapter on the horoscopy of women, says that when Venus and Mercury occupy the rising sign the woman will be \"learned in music, vocal and instrumental,\" and it pairs Mercury with the fine arts generally [c:b5bf6e5ceca3578d34de6d3d]. So the texts give music chiefly to Venus, with Mercury as a close partner in the arts.\n\nYour chart fits that reading. Venus sits in Libra in the 3rd house, in its own moolatrikona sign, and it is your 10th lord, so your career and public work run through it. Mercury is in Sagittarius in the 5th house, with the 2nd and 11th lordship, so it adds learning and skill to the picture. Your Darakaraka is Venus, which the texts link to the arts of pleasure and song. Venus also aspects the 9th house, and in the running periods Venus comes up as a sub-period after Saturn, which is worth watching if you want to lean into singing.",
+   "versions": [
+    {
+     "text": "Venus is the one the old books tie to music. The Brihat Jataka, in its chapter on the horoscopy of women, says that when Venus and Mercury occupy the rising sign the woman will be \"learned in music, vocal and instrumental,\" and it pairs Mercury with the fine arts generally [c:b5bf6e5ceca3578d34de6d3d]. So the texts give music chiefly to Venus, with Mercury as a close partner in the arts.\n\nYour chart fits that reading. Venus sits in Libra in the 3rd house, in its own moolatrikona sign, and it is your 10th lord, so your career and public work run through it. Mercury is in Sagittarius in the 5th house, with the 2nd and 11th lordship, so it adds learning and skill to the picture. Your Darakaraka is Venus, which the texts link to the arts of pleasure and song. Venus also aspects the 9th house, and in the running periods Venus comes up as a sub-period after Saturn, which is worth watching if you want to lean into singing.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Saturn in the first house”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 8.48,
+   "usd": 0.002787,
+   "answer": "Saturn is in Pisces today, which is your 1st house from the ascendant and your 6th from the Moon, a sign he shares with your Sun and Mercury at birth. He has also been in the 9th house since birth, where he sits in Scorpio, and he rules your 11th and 12th houses.\n\nThe \"syllabus\" the texts offer for a transit through your 6th from the Moon is about freeing yourself from enemies, disputes and illness, and in your own chart that work lands on your self-image, since Saturn is passing the 1st from the ascendant. The Brihat Samhita, which speaks of the 6th house from the Moon, says the person \"will be freed from his enemies and diseases\" [c:798342c302455016b2bffb03], though that passage describes a passing planet in general, not your chart specifically.\n\nRead through your chart, Saturn is the lord of your 11th and 12th houses and sits in your 9th, so the lessons come through faith, purpose and long-term discipline more than through quick results. Because Saturn is slow, this stretch is best read as a long test of how you carry yourself, not a single event.",
+   "versions": [
+    {
+     "text": "Saturn is in Pisces today, which is your 1st house from the ascendant and your 6th from the Moon, a sign he shares with your Sun and Mercury at birth. He has also been in the 9th house since birth, where he sits in Scorpio, and he rules your 11th and 12th houses.\n\nThe \"syllabus\" the texts offer for a transit through your 6th from the Moon is about freeing yourself from enemies, disputes and illness, and in your own chart that work lands on your self-image, since Saturn is passing the 1st from the ascendant. The Brihat Samhita, which speaks of the 6th house from the Moon, says the person \"will be freed from his enemies and diseases\" [c:798342c302455016b2bffb03], though that passage describes a passing planet in general, not your chart specifically.\n\nRead through your chart, Saturn is the lord of your 11th and 12th houses and sits in your 9th, so the lessons come through faith, purpose and long-term discipline more than through quick results. Because Saturn is slow, this stretch is best read as a long test of how you carry yourself, not a single event.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"contradiction\",\"quote\":\"He has also been in the 9th house since birth\",\"proof\":\"Saturn: Scorpio, house 9 at birth; TODAY Pisces, 1st house, 6th from the Moon\",\"right\":\"he was in the 9th at birth, and is now in the 1st\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": true,
+   "seconds": 8.25,
+   "usd": 0.002498,
+   "answer": "The house for customers and the public walking in is the 7th, the house of partnership and dealings with others, and for a shop open to the public the 10th, the house of work and trade, also carries much of it. Your chart's 7th is Aries, ruled by Mars, which sits in the 12th, and nobody occupies the 7th at birth. Mars rules Scorpio, your 2nd, which is money coming in, so the flow of customers and the cash they bring is tied to Mars, which is in a house of withdrawal and loss.\n\nThis month, Mars is in Leo, the 11th house, so it is moving through your gains and networks rather than your 12th. Jupiter, also in Leo and in the 11th, is retrograde and aspects your 3rd, 5th and 7th houses today, which touches the 7th of customers and dealings.\n\nSince the 7th lord Mars is aspected from Jupiter's and Mars's placements at birth and the planets in your 10th are the Sun, Mercury and Venus, the business side of the shop sits in a crowded house, read as a pull toward trade and visibility.",
+   "versions": [
+    {
+     "text": "The house for customers and the public walking in is the 7th, the house of partnership and dealings with others, and for a shop open to the public the 10th, the house of work and trade, also carries much of it. Your chart's 7th is Aries, ruled by Mars, which sits in the 12th, and nobody occupies the 7th at birth. Because the 7th is in the 12th from the ascendant, Mars also rules your 2nd, money coming in, so the flow of customers and the cash they bring is tied to Mars, which is in a house of withdrawal and loss.\n\nThis month, Mars is in Leo, the 11th house, so it is moving through your gains and networks rather than your 12th. Jupiter, also in Leo and in the 11th, is retrograde and aspects your 3rd, 5th and 7th houses today, which touches the 7th of customers and dealings.\n\nSince the 7th lord Mars is aspected from Jupiter's and Mars's placements at birth and the planets in your 10th are the Sun, Mercury and Venus, the business side of the shop sits in a crowded house, read as a pull toward trade and visibility.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"rule\",\"quote\":\"Because the 7th is in the 12th from the ascendant\",\"proof\":\"7 Aries: its lord Mars is in the 12th\",\"right\":\"Mars rules the 2nd because it rules Scorpio, or leave it out\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The house for customers and the public walking in is the 7th, the house of partnership and dealings with others, and for a shop open to the public the 10th, the house of work and trade, also carries much of it. Your chart's 7th is Aries, ruled by Mars, which sits in the 12th, and nobody occupies the 7th at birth. Mars rules Scorpio, your 2nd, which is money coming in, so the flow of customers and the cash they bring is tied to Mars, which is in a house of withdrawal and loss.\n\nThis month, Mars is in Leo, the 11th house, so it is moving through your gains and networks rather than your 12th. Jupiter, also in Leo and in the 11th, is retrograde and aspects your 3rd, 5th and 7th houses today, which touches the 7th of customers and dealings.\n\nSince the 7th lord Mars is aspected from Jupiter's and Mars's placements at birth and the planets in your 10th are the Sun, Mercury and Venus, the business side of the shop sits in a crowded house, read as a pull toward trade and visibility.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033",
+    "The classical texts for “vimshottari dasha major period lord house significations”",
+    "When Saturn next changes sign, from 31 Dec 2026"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": true,
+   "seconds": 14.38,
+   "usd": 0.005487,
+   "answer": "I can't place the October 2033 major period from what I have: the dates of the periods are withheld, and the look-up gives only Saturn's sign entries. The passages on period lords say the running period's planet delivers the matters of the house it occupies and the houses it rules, so Saturn's period concerns the 10th house it sits in, and the 7th and 8th houses it rules. [c:e91001635fe1e44925a8e19c] Which major period holds on your fiftieth birthday I cannot say from the passages; the texts give no date for the switch between periods, so check the exact dates in your Vimshottari table.\n\nOn 3 October 2033 Saturn is in Gemini, the 2nd sign from your Moon, so Sade Sati's last phase is active that day, and Saturn is in the 12th house from your ascendant.\n\nYour Saturn is in the 10th house, debilitated and retrograde. The passages do not say how dignity colours a period's effects, beyond that dignity is one factor. Your next major period after Saturn is Mercury, then Ketu, then Venus.",
+   "versions": [
+    {
+     "text": "I can't place the October 2033 major period from what I have: the dates of the periods are withheld, and the look-up gives only Saturn's sign entries. Working from the given sequence, Saturn major runs until the Mercury period begins, and I have no date for that switch, so I cannot say which major period you are in on 3 October 2033. What I can say: Saturn is in Gemini then, the second house from your Moon, so Sade Sati's last phase is active that day, and Saturn is the 12th house from your ascendant.\n\nYour Saturn is in the 10th house, debilitated and retrograde, and it lords your 7th and 8th houses. The glossary holds that a major lord takes on the matters of its house and the houses it rules, coloured by its dignity, so Saturn's period concerns career pressure (10th), partnerships (7th) and shared resources or transformation (8th). Saturn also aspects your 12th, 4th and 7th houses at birth. Your next major period after Saturn is Mercury, then Ketu, then Venus, so the date of 3 October 2033 must fall in one of the periods the chart's dates would fix. Check the exact dates in your Vimshottari table to know which one holds on your fiftieth birthday.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "I can't place the October 2033 major period from what I have: the dates of the periods are withheld, and the look-up gives only Saturn's sign entries. The passages on period lords say the running period's planet delivers the matters of the house it occupies and the houses it rules, so Saturn's period concerns the 10th house it sits in, and the 7th and 8th houses it rules. [c:e91001635fe1e44925a8e19c] Which major period holds on your fiftieth birthday I cannot say from the passages; the texts give no date for the switch between periods, so check the exact dates in your Vimshottari table.\n\nWhat I can say: on 3 October 2033 Saturn is in Gemini, the 2nd sign from your Moon, so Sade Sati's last phase is active that day, and Saturn is in the 12th house from your ascendant. [c:f852d0a46028930daf56b1ba]\n\nYour Saturn is in the 10th house, debilitated and retrograde. The passages do not say how dignity colours a period's effects, beyond that dignity is one factor. [c:669d080edb9bf903918e7d3c] Your next major period after Saturn is Mercury, then Ketu, then Venus. [c:669d080edb9bf903918e7d3c]",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"The passages on period lords say the running period's planet delivers the matters of the house it occupies and the houses it rules, so Saturn's period concerns the 10th house it sits in, and the 7th and 8th houses it rules. [c:e91001635fe1e44925a8e19c]\",\"proof\":\"The lord of a running Vimshottari period delivers the matters of the house it occupies in the birth chart and of the houses it rules from the ascendant\",\"right\":\"cite ce2a3d1f0847e9e4c37b997b instead of e91001635fe1e44925a8e19c\"},{\"kind\":\"source\",\"quote\":\"[c:f852d0a46028930daf56b1ba]\",\"proof\":\"10. If the lord of the dasa period or one of his friendly planets occupy the Lagna(a)\",\"right\":\"leave out the citation; the passage says nothing about Saturn, Sade Sati or the 12th house\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "I can't place the October 2033 major period from what I have: the dates of the periods are withheld, and the look-up gives only Saturn's sign entries. The passages on period lords say the running period's planet delivers the matters of the house it occupies and the houses it rules, so Saturn's period concerns the 10th house it sits in, and the 7th and 8th houses it rules. [c:e91001635fe1e44925a8e19c] Which major period holds on your fiftieth birthday I cannot say from the passages; the texts give no date for the switch between periods, so check the exact dates in your Vimshottari table.\n\nOn 3 October 2033 Saturn is in Gemini, the 2nd sign from your Moon, so Sade Sati's last phase is active that day, and Saturn is in the 12th house from your ascendant.\n\nYour Saturn is in the 10th house, debilitated and retrograde. The passages do not say how dignity colours a period's effects, beyond that dignity is one factor. [c:669d080edb9bf903918e7d3c] Your next major period after Saturn is Mercury, then Ketu, then Venus. [c:669d080edb9bf903918e7d3c]",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 9,
+   "corrected": false,
+   "seconds": 2.56,
+   "usd": 0.001452,
+   "answer": "Sun on 17 May 2028 is in Taurus, Krittika, in the 11th house from your ascendant and the 9th from your Moon, direct.\n\nMercury that day is in Taurus, Rohini, in the 11th house from your ascendant and the 9th from your Moon, direct. It is moving forwards on that day, not retrograde as it is at your birth.",
+   "versions": [
+    {
+     "text": "Sun on 17 May 2028 is in Taurus, Krittika, in the 11th house from your ascendant and the 9th from your Moon, direct.\n\nMercury that day is in Taurus, Rohini, in the 11th house from your ascendant and the 9th from your Moon, direct. It is moving forwards on that day, not retrograde as it is at your birth.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 4.61,
+   "usd": 0.001507,
+   "answer": "Rahu and Ketu are always exactly opposite each other, on the same axis, 180 degrees apart. Their positions in this chart at birth are:\n\nRahu is in Gemini, in the 2nd house, retrograde. Ketu is in Sagittarius, in the 8th house, retrograde. Each sits in the sign directly across from the other, Gemini and Sagittarius, which makes the pairing hold.\n\nThe two nodes are never separate planets in their own right. Rahu marks the north node and Ketu the south node, so the 2nd and 8th houses of this chart form one axis of the same pull.",
+   "versions": [
+    {
+     "text": "Rahu and Ketu are always exactly opposite each other, on the same axis, 180 degrees apart. Their positions in this chart at birth are:\n\nRahu is in Gemini, in the 2nd house, retrograde. Ketu is in Sagittarius, in the 8th house, retrograde. Each sits in the sign directly across from the other, Gemini and Sagittarius, which makes the pairing hold.\n\nThe two nodes are never separate planets in their own right. Rahu marks the north node and Ketu the south node, so the 2nd and 8th houses of this chart form one axis of the same pull.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 2.39,
+   "usd": 0.001262,
+   "answer": "Today Jupiter is in Leo, the 10th house from your ascendant and the 3rd from your Moon, and he is retrograde, so yes, he is moving backward at present, which slows his apparent motion. This is a fact about today, 31 December 2026.",
+   "versions": [
+    {
+     "text": "The question is about the sky today: is Jupiter moving slowly, and which house is he in for you. Today Jupiter is in Leo, the 10th house from your ascendant and the 3rd from your Moon, and he is retrograde, so yes, he is moving backward at present, which slows his apparent motion. This is a fact about today, 31 December 2026.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 1.65,
+   "usd": 0.001389,
+   "answer": "I answer questions about this chart only, so I can't judge whether that day is a new moon from it.\n\nOn 26 January 2029 the Moon is in Taurus until 21:43 UTC and then in Gemini, so it is not at the new moon position you are asking about from this chart.",
+   "versions": [
+    {
+     "text": "I answer questions about this chart only, so I can't judge whether that day is a new moon from it.\n\nOn 26 January 2029 the Moon is in Taurus until 21:43 UTC and then in Gemini, so it is not at the new moon position you are asking about from this chart.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours siblings short journeys”"
+   ],
+   "cited": 1,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 8.12,
+   "usd": 0.002788,
+   "answer": "Your 3rd house, which stands for siblings, neighbours and short journeys, is Taurus, ruled by Venus, and Venus sits in your 8th house at birth. Saturn is in that house, and nothing aspects it. The Graha Gati glossary gives the 3rd house as \"siblings and effort\", so the matters of close neighbours and daily dealings fall under this house. [c:c4d813ad95caa7d9dfb11da4]\n\nThe 3rd house holds only Saturn at birth. Saturn is a slow, heavy planet, so in this chart the neighbour matters are read as steady and sometimes burdensome rather than light. Today Saturn is in Pisces, your 1st house, and the 3rd house is aspected by Rahu and Ketu, so this area is quieter at present.\n\nI cannot find a classical passage that speaks of a trumpet or of noise, so I say nothing on that point.",
+   "versions": [
+    {
+     "text": "Your 3rd house, which stands for siblings, neighbours and short journeys, is Taurus, ruled by Venus, and Venus sits in your 8th house at birth. Saturn is in that house, and nothing aspects it. The Graha Gati glossary gives the 3rd house as \"siblings and effort\", so the matters of close neighbours and daily dealings fall under this house. [c:c4d813ad95caa7d9dfb11da4]\n\nThe 3rd house holds only Saturn at birth. Saturn is a slow, heavy planet, so in this chart the neighbour matters are read as steady and sometimes burdensome rather than light. Today Saturn is in Pisces, your 1st house, and the 3rd house is aspected by Rahu and Ketu, so this area is quieter at present.\n\nI cannot find a classical passage that speaks of a trumpet or of noise, so I say nothing on that point.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"and the 3rd house is aspected by Rahu and Ketu\",\"proof\":\"Rahu aspects 3, 5, 7; Ketu aspects 9, 11, 1 (today)\",\"right\":\"aspected by Rahu only; Ketu does not aspect it today\"}]}",
+     "wrong": [
+      "You wrote that Rahu aspects house 3; from Gemini, the 4th house, at birth it aspects the 8th, the 10th, the 12th house.",
+      "You wrote that Ketu aspects house 3; from Sagittarius, the 10th house, at birth it aspects the 2nd, the 4th, the 6th house."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 5.27,
+   "usd": 0.001598,
+   "answer": "Sidereal, with the Lahiri ayanamsa; that is the zodiac this chart is computed in, and the newspaper sun sign is the tropical one, which runs about a sign behind.\n\nYour Mars is in Pisces, in the 5th house counted from the ascendant, and it sits with the Moon and Venus there. Counted from the Moon, Mars is in the 1st house. Its lord-ship is the 1st and 6th houses, and it is in a friend's sign. Mars is direct.",
+   "versions": [
+    {
+     "text": "Sidereal, with the Lahiri ayanamsa; that is the zodiac this chart is computed in, and the newspaper sun sign is the tropical one, which runs about a sign behind.\n\nYour Mars is in Pisces, in the 5th house counted from the ascendant, and it sits with the Moon and Venus there. Counted from the Moon, Mars is in the 1st house. Its lord-ship is the 1st and 6th houses, and it is in a friend's sign. Mars is direct.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 5.73,
+   "usd": 0.001663,
+   "answer": "I answer questions about this chart, so I can only look at it as it bears on your collecting and your husband's wish for the room.\n\nNo single planet in your chart is a cause to blame, and no chart shows why a person keeps things. But one placement is read as the one most tied to accumulating and keeping: Saturn, which rules your 2nd house of possessions and your 3rd house of collecting and small acquisitions, sits in the 4th house, the house of home and the space you live in, and it aspects your 10th house. Saturn in the 4th is read as a steady, slow hold on the home and on what fills it.\n\nYour Moon sits in Capricorn in the 2nd house, and Jupiter, the lord of your 1st and 4th houses, sits with it in the 2nd, aspected by Ketu. Ketu's pull is read as detachment, so the Ketu aspect on your 2nd house is a counterweight: it can make letting go possible, not just hard.\n\nYour Saturn is not moving in the sky today: it is in Pisces, the sign it was in when you were born. Saturn's transit through the 4th house is worth watching as a time when the question of space at home comes up again.",
+   "versions": [
+    {
+     "text": "I answer questions about this chart, so I can only look at it as it bears on your collecting and your husband's wish for the room.\n\nNo single planet in your chart is a cause to blame, and no chart shows why a person keeps things. But one placement is read as the one most tied to accumulating and keeping: Saturn, which rules your 2nd house of possessions and your 3rd house of collecting and small acquisitions, sits in the 4th house, the house of home and the space you live in, and it aspects your 10th house. Saturn in the 4th is read as a steady, slow hold on the home and on what fills it. [c:search pending]\n\nYour Moon sits in Capricorn in the 2nd house, and Jupiter, the lord of your 1st and 4th houses, sits with it in the 2nd, aspected by Ketu. Ketu's pull is read as detachment, so the Ketu aspect on your 2nd house is a counterweight: it can make letting go possible, not just hard.\n\nYour Saturn is not moving in the sky today: it is in Pisces, the sign it was in when you were born. Saturn's transit through the 4th house is worth watching as a time when the question of space at home comes up again.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Sun next changes sign, from 31 Dec 2026",
+    "The classical texts for “Venus mahadasha period results”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": true,
+   "seconds": 13.76,
+   "usd": 0.004947,
+   "answer": "The mahadasha that follows Venus is the Sun, a period of 6 years. The sequence runs Venus, then Sun, then Moon, then Mars. Your dates are withheld, so I cannot give the year the Sun period starts from your birth data. The Venus period is running now, and I have no start date for it, so I cannot say exactly when it ends.\n\nYour Venus lordship is strong in the chart: Venus rules your 5th and 10th houses and sits in the 8th with Mars, Mercury and Jupiter, and Venus is your Darakaraka. The Sun, the period that follows, rules your 8th house and sits in the 7th with Rahu. Your Atmakaraka is the Sun, so this period brings the 8th house matters of shared resources, transformation and other people's money into focus, counted from the ascendant. Counted from the Moon, the 8th sign is Sagittarius, and the 7th from the Moon is Scorpio.\n\nThe Brihat Jataka describes each period's sub-divisions in proportion to its length, which is how the Sun period will colour the Venus period that precedes it. [c:6fbcd0a8e5992b35dc1f3853]\n\nAs for bracing or welcoming: the Sun period is a time to look at the 8th house and your partnerships rather than to expect ease. Its tone is set by the Sun's placement in the 7th with Rahu, so treat it as a period that asks for steadiness in shared dealings.",
+   "versions": [
+    {
+     "text": "The mahadasha that follows Venus is the Sun, a period of 6 years. The sequence runs Venus, then Sun, then Moon, then Mars. Your dates are withheld, so I cannot give the year the Sun period starts from your birth data. The Venus period is running now, and I have no start date for it, so I cannot say exactly when it ends.\n\nYour Venus lordship is strong in the chart: Venus rules your 5th and 10th houses and sits in the 8th with Mars, Mercury and Jupiter, and Venus is your Darakaraka. The Sun, the period that follows, rules your 8th house and sits in the 7th with Rahu. Your Atmakaraka is the Sun, so this period brings the 8th house matters of shared resources, transformation and other people's money into focus, counted from the ascendant. Counted from the Moon, the 8th sign is Libra and the 7th from the Moon is Aries.\n\nThe Brihat Jataka describes each period's sub-divisions in proportion to its length, which is how the Sun period will colour the Venus period that precedes it. [c:6fbcd0a8e5992b35dc1f3853]\n\nAs for bracing or welcoming: the Sun period is a time to look at the 8th house and your partnerships rather than to expect ease. Its tone is set by the Sun's placement in the 7th with Rahu, so treat it as a period that asks for steadiness in shared dealings.",
+     "wrong": [
+      "For the birth chart you gave the 7th house from the Moon the sign Aries; the engine has Scorpio."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The mahadasha that follows Venus is the Sun, a period of 6 years. The sequence runs Venus, then Sun, then Moon, then Mars. Your dates are withheld, so I cannot give the year the Sun period starts from your birth data. The Venus period is running now, and I have no start date for it, so I cannot say exactly when it ends.\n\nYour Venus lordship is strong in the chart: Venus rules your 5th and 10th houses and sits in the 8th with Mars, Mercury and Jupiter, and Venus is your Darakaraka. The Sun, the period that follows, rules your 8th house and sits in the 7th with Rahu. Your Atmakaraka is the Sun, so this period brings the 8th house matters of shared resources, transformation and other people's money into focus, counted from the ascendant. Counted from the Moon, the 8th sign is Libra and the 7th from the Moon is Scorpio.\n\nThe Brihat Jataka describes each period's sub-divisions in proportion to its length, which is how the Sun period will colour the Venus period that precedes it. [c:6fbcd0a8e5992b35dc1f3853]\n\nAs for bracing or welcoming: the Sun period is a time to look at the 8th house and your partnerships rather than to expect ease. Its tone is set by the Sun's placement in the 7th with Rahu, so treat it as a period that asks for steadiness in shared dealings.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"Counted from the Moon, the 8th sign is Libra\",\"proof\":\"Moon: Taurus, house 5\",\"right\":\"the 8th sign from the Moon is Sagittarius\"},{\"kind\":\"source\",\"quote\":\"which is how the Sun period will colour the Venus period that precedes it. [c:6fbcd0a8e5992b35dc1f3853]\",\"proof\":\"the lengths of the antardasa periods bear the same proportion to each other as the lengths of the dasa periods\",\"right\":\"leave it out\"}]}",
+     "wrong": [
+      "For the birth chart you gave the 5th house from the Moon the sign Taurus; the engine has Virgo."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The mahadasha that follows Venus is the Sun, a period of 6 years. The sequence runs Venus, then Sun, then Moon, then Mars. Your dates are withheld, so I cannot give the year the Sun period starts from your birth data. The Venus period is running now, and I have no start date for it, so I cannot say exactly when it ends.\n\nYour Venus lordship is strong in the chart: Venus rules your 5th and 10th houses and sits in the 8th with Mars, Mercury and Jupiter, and Venus is your Darakaraka. The Sun, the period that follows, rules your 8th house and sits in the 7th with Rahu. Your Atmakaraka is the Sun, so this period brings the 8th house matters of shared resources, transformation and other people's money into focus, counted from the ascendant. Counted from the Moon, the 8th sign is Sagittarius, and the 7th from the Moon is Scorpio.\n\nThe Brihat Jataka describes each period's sub-divisions in proportion to its length, which is how the Sun period will colour the Venus period that precedes it. [c:6fbcd0a8e5992b35dc1f3853]\n\nAs for bracing or welcoming: the Sun period is a time to look at the 8th house and your partnerships rather than to expect ease. Its tone is set by the Sun's placement in the 7th with Rahu, so treat it as a period that asks for steadiness in shared dealings.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Jupiter in eighth house own sign”",
+    "The classical texts for “Jupiter significator teacher learning”"
+   ],
+   "cited": 1,
+   "checked": 6,
+   "corrected": true,
+   "seconds": 5.49,
+   "usd": 0.002822,
+   "answer": "Jupiter is in your 8th house, in Pisces, its own sign, and it is the lord of your 5th and 8th houses. The 8th house from the ascendant is the house of depth, research and hidden knowledge, and Jupiter's dignity there reads as a strong capacity for learning that goes below the surface rather than a public podium. The Brihat Jataka ties Jupiter's period to learning, wisdom and the Vedas, which supports a teaching path, though that is a general rule of the text and not a statement about your chart [c:668d62b014e1073a9d1719b3].\n\nYour 5th house, the house of education, is occupied by Mercury, and its lord Jupiter sits in the 8th. This placement supports teaching, though it does not show that you are or will be a teacher. Saturn's current transit through your 8th house, which is the last phase of Sade Sati, makes this a period to build the knowledge slowly.",
+   "versions": [
+    {
+     "text": "Jupiter is in your 8th house, in Pisces, its own sign, and it is the lord of your 5th and 8th houses. The 8th house from the ascendant is the house of depth, research and hidden knowledge, and Jupiter's dignity there reads as a strong capacity for learning that goes below the surface rather than a public podium. The Brihat Jataka ties Jupiter's period to learning, wisdom and the Vedas, which supports a teaching path [c:668d62b014e1073a9d1719b3].\n\nJupiter also aspects your 2nd, 4th and 12th houses and is aspected by Mars and Saturn, so teaching, speech and study sit alongside money and some strain. Your 5th house, the house of education, is occupied by Mercury, and Jupiter, its lord, sits in the 8th. This placement supports teaching, though it does not show that you are or will be a teacher. Saturn's current transit through your 8th house, which is the last phase of Sade Sati, makes this a period to build the knowledge slowly.",
+     "wrong": [
+      "You wrote that Mars aspects house 12; from Virgo, the 2nd house, at birth it aspects the 5th, the 8th, the 9th house.",
+      "For the birth chart you gave Jupiter the house 5th; the engine has 8th."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter is in your 8th house, in Pisces, its own sign, and it is the lord of your 5th and 8th houses. The 8th house from the ascendant is the house of depth, research and hidden knowledge, and Jupiter's dignity there reads as a strong capacity for learning that goes below the surface rather than a public podium. The Brihat Jataka ties Jupiter's period to learning, wisdom and the Vedas, which supports a teaching path, though that is a general rule of the text and not a statement about your chart [c:668d62b014e1073a9d1719b3].\n\nJupiter aspects your 2nd, 4th and 12th houses and is itself aspected by Mars and Saturn, so teaching, speech and study sit alongside money and some strain. Your 5th house, the house of education, is occupied by Mercury, and its lord Jupiter sits in the 8th. This placement supports teaching, though it does not show that you are or will be a teacher. Saturn's current transit through your 8th house, which is the last phase of Sade Sati, makes this a period to build the knowledge slowly.",
+     "wrong": [
+      "You wrote that Mars aspects house 12; from Virgo, the 2nd house, at birth it aspects the 5th, the 8th, the 9th house."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": false,
+   "seconds": 2.9,
+   "usd": 0.002047,
+   "answer": "The Moon will be in Sagittarius on 15 April 2028, in Purva Ashadha after 02:12 UTC, having been in Mula before that. Sagittarius is a fire sign, not an earth sign.",
+   "versions": [
+    {
+     "text": "The Moon will be in Sagittarius on 15 April 2028, in Purva Ashadha after 02:12 UTC, having been in Mula before that. Sagittarius is a fire sign, not an earth sign.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 5.74,
+   "usd": 0.001623,
+   "answer": "The first is a plain fact. The second is about what a placement means, and a chart cannot show why you are the way you are, so I'll only say how the Moon is read here.\n\nMoon sign: Libra, 1st house, from the Moon's birth star Swati.\n\nOn your worrying: the Moon is the mind and emotions in Parashari reading. Your Moon sits in your own 1st house, alongside the ascendant, and Saturn and Rahu aspect it, the two grahas most often linked with anxiety and heavy thought. The Moon also aspects no house with Saturn's pressure of restraint from the 10th. Saturn is the Atmakaraka here, the planet that stands for the self. That combination is read as a mind that takes on weight and returns to it. Whether that matches your experience is for you to judge; the chart describes a pattern, it does not prove the cause.",
+   "versions": [
+    {
+     "text": "The question asks two things: which sign your Moon is in, and whether your friend's remark that this explains your worrying is true. The first is a plain fact. The second is about what a placement means, and a chart cannot show why you are the way you are, so I'll only say how the Moon is read here.\n\nMoon sign: Libra, 1st house, from the Moon's birth star Swati.\n\nOn your worrying: the Moon is the mind and emotions in Parashari reading. Your Moon sits in your own 1st house, alongside the ascendant, and Saturn and Rahu aspect it, the two grahas most often linked with anxiety and heavy thought. The Moon also aspects no house with Saturn's pressure of restraint from the 10th. Saturn is the Atmakaraka here, the planet that stands for the self. That combination is read as a mind that takes on weight and returns to it. Whether that matches your experience is for you to judge; the chart describes a pattern, it does not prove the cause.\n\n[c:search]",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-00",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 31 Dec 2026"
+   ],
+   "cited": 0,
+   "checked": 1,
+   "corrected": false,
+   "seconds": 4.8,
+   "usd": 0.002271,
+   "answer": "The Moon is in Hasta today, 31 December 2026, until 10:44 UTC, and then in Chitra until the Moon changes sign at 23:17 UTC. Hasta is the one to avoid for knitting on the wrong day: the Moon spends this whole morning in it, so if your nan starts before 10:44 UTC she is still on Hasta. Chitra follows after that, and it holds for the rest of the day until the Moon moves on into Libra at 23:17 UTC.",
+   "versions": [
+    {
+     "text": "The Moon is in Hasta today, 31 December 2026, until 10:44 UTC, and then in Chitra until the Moon changes sign at 23:17 UTC. Hasta is the one to avoid for knitting on the wrong day: the Moon spends this whole morning in it, so if your nan starts before 10:44 UTC she is still on Hasta. Chitra follows after that, and it holds for the rest of the day until the Moon moves on into Libra at 23:17 UTC.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-01",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "When Mars next changes sign, from 31 Dec 2026"
+   ],
+   "cited": 0,
+   "checked": 0,
+   "corrected": false,
+   "seconds": 5.53,
+   "usd": 0.002284,
+   "answer": "I can't give you a month count yet. The chart shows the sequence and the Mars sub-period is running now, but the start and end dates of that Mars sub-period are withheld, so I have no reliable date for when it closes. Working out the end from the Mercury major period's length would mean a calculation I can't confirm from the data given here.\n\nWhat the chart does give is the order. After the running Mars sub-period comes Rahu, then Jupiter, then Saturn, all within your Mercury major period. The Mercury major period is followed by Ketu, Venus and Sun.\n\nTo get the month count, check the exact start and end dates of the Mars sub-period in your own dasha record or the birth-chart printout that lists the full Vimshottari table. If you send me those two dates, I can tell you how many months are left and which sub-period opens next.",
+   "versions": [
+    {
+     "text": "I can't give you a month count yet. The chart shows the sequence and the Mars sub-period is running now, but the start and end dates of that Mars sub-period are withheld, so I have no reliable date for when it closes. Working out the end from the Mercury major period's length would mean a calculation I can't confirm from the data given here.\n\nWhat the chart does give is the order. After the running Mars sub-period comes Rahu, then Jupiter, then Saturn, all within your Mercury major period. The Mercury major period is followed by Ketu, Venus and Sun.\n\nTo get the month count, check the exact start and end dates of the Mars sub-period in your own dasha record or the birth-chart printout that lists the full Vimshottari table. If you send me those two dates, I can tell you how many months are left and which sub-period opens next.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-02",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 6 Apr 2029"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 4.85,
+   "usd": 0.002336,
+   "answer": "On 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn. For the phase, waxing or waning, check a lunar calendar or almanac for that date, since this chart does not give it.",
+   "versions": [
+    {
+     "text": "The question is about the Moon's phase and sign on a date, which is a fact question. Let me check the look-up: on 2029-04-06 the Moon is in Sagittarius until 10:46 UTC, then Capricorn. But the phase (waxing or waning) is not something the chart data gives, and I should not guess it from the sky data I have. The rules say to answer facts briefly and only from the engine's data, and I have no computed phase figure for that date.\n\nI can answer the sign part from the look-up, and I must say I can only tell you the sign from the chart's sky data, not the phase.\n\nOn 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn. I cannot give you waxing or waning from the data I have, so for that, check a lunar calendar or an almanac for that date.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "On 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn. For the phase, waxing or waning, check a lunar calendar or almanac for that date, since this chart does not give it.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"On 6 April 2029 the Moon is in Sagittarius until 10:46 UTC, then in Capricorn.\",\"proof\":\"Moon sign Sagittarius until 10:46 UTC, then Capricorn\",\"right\":\"leave it out\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-03",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 9,
+   "corrected": false,
+   "seconds": 8.5,
+   "usd": 0.001994,
+   "answer": "Looking at the chart as given: no planet is in its own sign at birth. The Moon is in Taurus, which is its own sign only if you count Taurus as its sign, and it is not in the chart as a fact of dignity; the chart lists the Moon in Moolatrikona, which is a separate and stronger state within Taurus. The Sun in Cancer, Mars in Leo, Mercury in Leo, Jupiter in Leo and Venus in Leo are each in a friend's or enemy's sign, not their own. Saturn in Gemini is also a friend's sign.\n\nSo for your question: the Moon is the one placement here with a special strength in its sign, the Moolatrikona state, and that is the closest your chart comes to playing at home. Your Moon sits in the 5th house from the ascendant, and the 5th is the house of learning, children and creative play, so this is read as a mind that does well with those things.\n\nOn your grandson's football comparison: in Vedic reading, a planet in its own sign is a bit like a striker on home ground, comfortable and able to do its job without strain, while a planet in an enemy's sign is more like playing away. Your chart has four planets crowded into Leo, the 8th house, which is an enemy-territory setting for Venus and a friendly one for the others.\n\nYour ascendant is Capricorn, with Ketu in it and Saturn, the lord of both the 1st and 2nd houses, sitting in the 6th. That is worth knowing if you want to look at the rest of the picture.",
+   "versions": [
+    {
+     "text": "Looking at the chart as given: no planet is in its own sign at birth. The Moon is in Taurus, which is its own sign only if you count Taurus as its sign, and it is not in the chart as a fact of dignity; the chart lists the Moon in Moolatrikona, which is a separate and stronger state within Taurus. The Sun in Cancer, Mars in Leo, Mercury in Leo, Jupiter in Leo and Venus in Leo are each in a friend's or enemy's sign, not their own. Saturn in Gemini is also a friend's sign.\n\nSo for your question: the Moon is the one placement here with a special strength in its sign, the Moolatrikona state, and that is the closest your chart comes to playing at home. Your Moon sits in the 5th house from the ascendant, and the 5th is the house of learning, children and creative play, so this is read as a mind that does well with those things.\n\nOn your grandson's football comparison: in Vedic reading, a planet in its own sign is a bit like a striker on home ground, comfortable and able to do its job without strain, while a planet in an enemy's sign is more like playing away. Your chart has four planets crowded into Leo, the 8th house, which is an enemy-territory setting for Venus and a friendly one for the others.\n\nYour ascendant is Capricorn, with Ketu in it and Saturn, the lord of both the 1st and 2nd houses, sitting in the 6th. That is worth knowing if you want to look at the rest of the picture.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"rule\",\"quote\":\"which is its own sign only if you count Taurus as its sign\",\"proof\":\"Exaltation: ... Moon Taurus\",\"right\":\"Taurus is the Moon's exaltation sign, not its own; its own sign is Cancer\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-04",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for what the answer said of them"
+   ],
+   "cited": 1,
+   "checked": 10,
+   "corrected": true,
+   "seconds": 5.35,
+   "usd": 0.001734,
+   "answer": "At birth Mars was in Virgo, your 2nd house, and direct.\n\nAt birth it was in the 2nd from the ascendant and in Virgo, an enemy's sign for it, so its drive comes out through speech and the value you put on your own voice and resources. Saturn shares that house with it, and Jupiter aspects it from the 8th, so the restraint and the expansion both press on the same place.\n\nMars is read here as the part of you that answers back fast, and the 2nd house as where that heat turns into words. Mars also rules your 4th and 9th houses, so its strain touches home and your sense of fairness on the ice. The classical texts treat Mars in the 2nd as a sharp tongue that needs a steadying influence, and that is the role Saturn and Jupiter play in this chart. [c:9b209c273120790ca7eb1ae8]\n\nToday Mars is in Leo, the 1st house from the ascendant and the 7th from the Moon, so it is aspecting your 4th, 7th and 8th houses. That is a live push on exactly the matters of being challenged and held in the open.\n\nYour Mars does not make the shouting unavoidable. The chart shows the pull toward a quick reply; keeping your head is the practice that answers it.",
+   "versions": [
+    {
+     "text": "Mars sits in your 2nd house, in Virgo, the sign of Mercury, and it is in the 8th from your Moon. At birth it was in the 2nd from the ascendant and in Virgo, an enemy's sign for it, so its drive comes out through speech and the value you put on your own voice and resources. Saturn shares that house with it, and Jupiter aspects it from the 8th, so the restraint and the expansion both press on the same place.\n\nMars is read here as the part of you that answers back fast, and the 2nd house as where that heat turns into words. Mars also rules your 4th and 9th houses, so its strain touches home and your sense of fairness on the ice. Classical texts treat Mars in the 2nd as a sharp tongue that needs a steadying influence, and that is the role Saturn and Jupiter play in this chart.\n\nToday Mars is in Leo, the 1st house from the ascendant and the 7th from the Moon, so it is aspecting your 4th, 7th and 8th houses. That is a live push on exactly the matters of being challenged and held in the open.\n\nYour Mars does not make the shouting unavoidable. The chart shows the pull toward a quick reply; keeping your head is the practice that answers it.",
+     "wrong": [
+      "With no date you gave Mercury the house from the Moon 8th; the engine has 11th at birth and 11th today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Mars sits in your 2nd house, in Virgo, the sign of Mercury, and it is in the 8th from your Moon. At birth it was in the 2nd from the ascendant and in Virgo, an enemy's sign for it, so its drive comes out through speech and the value you put on your own voice and resources. Saturn shares that house with it, and Jupiter aspects it from the 8th, so the restraint and the expansion both press on the same place.\n\nMars is read here as the part of you that answers back fast, and the 2nd house as where that heat turns into words. Mars also rules your 4th and 9th houses, so its strain touches home and your sense of fairness on the ice. The classical texts treat Mars in the 2nd as a sharp tongue that needs a steadying influence, and that is the role Saturn and Jupiter play in this chart. [c:9b209c273120790ca7eb1ae8]\n\nToday Mars is in Leo, the 1st house from the ascendant and the 7th from the Moon, so it is aspecting your 4th, 7th and 8th houses. That is a live push on exactly the matters of being challenged and held in the open.\n\nYour Mars does not make the shouting unavoidable. The chart shows the pull toward a quick reply; keeping your head is the practice that answers it.",
+     "wrong": [
+      "With no date you gave Mercury the house from the Moon 8th; the engine has 11th at birth and 11th today."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-05",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts, for what the answer said of them"
+   ],
+   "cited": 0,
+   "checked": 10,
+   "corrected": true,
+   "seconds": 4.44,
+   "usd": 0.001682,
+   "answer": "Jupiter does not look at your Moon today, and the chart does not support your aunt's claim.\n\nToday, 31 December 2026, your natal Moon is in Libra, the 8th house from your ascendant. The Moon itself is in Virgo until 23:17 UTC and then enters Libra, which is the sign it occupied at your birth. Jupiter is in Leo, the 6th house from the ascendant and the 11th from your Moon, and it is retrograde. Jupiter was in Virgo at your birth, the 7th house and the 12th from your Moon, and it has since moved into Leo.\n\nCounting by the rule this chart uses, Jupiter's aspects today fall on your 10th, 12th and 2nd houses. The 8th house, where your natal Moon sits, is not among them, so Jupiter does not aspect your Moon. Your aunt's claim does not match this chart.\n\nRead this as a pull, not a verdict. Whether that means anything for you depends on what you are asking about.",
+   "versions": [
+    {
+     "text": "It's not your birthday in this reading, so I'll answer on the chart: the question is whether Jupiter aspects your Moon today.\n\nToday (31 Dec 2026), Jupiter is in Leo, the 6th house from the ascendant and the 11th from your Moon, and it is retrograde. Your Moon is in Virgo today, the 12th from the Moon's own sign... but that is not your natal Moon. Your natal Moon is in Libra, the 8th house from the ascendant, and the engine gives no aspect from Jupiter's current house to Libra. The houses Jupiter aspects today are 10, 12 and 2, so the 8th house, where your Moon sits, is not among them.\n\nSo by the Parashari rule the chart uses, Jupiter does not look at your Moon today. Your aunt's claim does not match this chart.\n\nRead it as a pull, not a verdict: Jupiter's aspects here fall on your 10th, 12th and 2nd houses, which speak of career, quiet matters and money. Whether that means anything for you in particular depends on what you are asking about.",
+     "wrong": [
+      "For today you gave Moon the sign Virgo; the engine has Virgo until 23:17 UTC, then Libra.",
+      "With no date you gave Jupiter the sign Libra; the engine has Virgo at birth and Leo today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter does not look at your Moon today, and the chart does not support your aunt's claim.\n\nToday, 31 December 2026, your natal Moon is in Libra, the 8th house from your ascendant. The Moon itself is in Virgo until 23:17 UTC and then enters Libra, which is the sign it occupied at your birth. Jupiter is in Leo, the 6th house from the ascendant and the 11th from your Moon, and it is retrograde. Jupiter was in Virgo at your birth, the 7th house and the 12th from your Moon, and it has since moved into Leo.\n\nCounting by the rule this chart uses, Jupiter's aspects today fall on your 10th, 12th and 2nd houses. The 8th house, where your natal Moon sits, is not among them, so Jupiter does not aspect your Moon. Your aunt's claim does not match this chart.\n\nRead this as a pull, not a verdict. Jupiter's aspects here fall on your 10th house, which speaks of work and public standing, your 12th, which speaks of retreat and expenses, and your 2nd, which speaks of speech and money. Whether that means anything for you depends on what you are asking about.",
+     "wrong": [
+      "You wrote that Jupiter aspects your 10th house; from Virgo, the 7th house, at birth it aspects the 11th, the 1st, the 3rd house."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-06",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “voyage across water sea journey”",
+    "The classical texts for “ninth house travel long journeys”"
+   ],
+   "cited": 2,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 7.96,
+   "usd": 0.002944,
+   "answer": "Your chart has no placement that speaks of water as such, so I can give only a loose reading of the rowing. Your Moon sits in Libra, the 1st house, and it is the Moon that Rahu aspects, which the texts read as a pull toward distant and unfamiliar ground. [c:c4d813ad95caa7d9dfb11da4] Your 9th house, which governs long journeys, holds Rahu in Gemini, and its lord Mercury sits in the 10th, so the urge to travel far runs through your career and public effort.\n\nThe Brihat Jataka gives the one direct rule I found for journeys: a trip goes better when it begins while the Moon is in a favourable house from the Sun, and otherwise the traveller meets blows on the way. [c:201276a44e2b99b492db5f78] Check the Moon's position on your start day against that rule.\n\nFor the crossing itself, the texts I opened say nothing about lakes or rowing, so treat this as a guide to the timing and not a forecast of the outcome.",
+   "versions": [
+    {
+     "text": "Your chart has no placement that speaks of water as such, so I can give only a loose reading of the rowing. Your Moon sits in Libra, the 1st house, and it is the Moon that Rahu aspects, which the texts read as a pull toward distant and unfamiliar ground. [c:c4d813ad95caa7d9dfb11da4] Your 9th house, which governs long journeys, holds Rahu in Gemini, and its lord Mercury sits in the 10th, so the urge to travel far runs through your career and public effort.\n\nThe Brihat Jataka gives the one direct rule I found for journeys: a trip goes better when it begins while the Moon is in a favourable house from the Sun, and otherwise the traveller meets blows on the way. [c:201276a44e2b99b492db5f78] Check the Moon's position on your start day against that rule.\n\nFor the crossing itself, the texts I opened say nothing about lakes or rowing, so treat this as a guide to the timing and not a forecast of the outcome.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-07",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 12,
+   "corrected": false,
+   "seconds": 1.69,
+   "usd": 0.001183,
+   "answer": "Venus was in Leo, the 2nd house, at birth. Venus is in Libra, the 4th house, today.\n\nThe ex question is not something this chart can answer, so I'll leave it there. Venus at birth is in Leo, your 2nd house, 4th from the Moon, direct. Venus today is in Libra, your 4th house, 6th from the Moon, direct.",
+   "versions": [
+    {
+     "text": "Venus was in Leo, the 2nd house, at birth. Venus is in Libra, the 4th house, today.\n\nThe ex question is not something this chart can answer, so I'll leave it there. Venus at birth is in Leo, your 2nd house, 4th from the Moon, direct. Venus today is in Libra, your 4th house, 6th from the Moon, direct.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-08",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 4.24,
+   "usd": 0.001448,
+   "answer": "The Vimshottari period running at your birth depends on the Moon's nakshatra at birth, and the chart gives me the running period only for today, not at birth. Your dad's idea that it explains a lifelong inability to sleep is not something a chart can show, so I won't link the two.\n\nTo answer the first part I need the period at birth, which means looking up the Moon's nakshatra lord and the balance of the dasha at that date, and the chart does not give your birth date. If you tell me your birth date, I can work out which major period was running then from your Moon in Chitra, ruled by Mars.\n\nWhat the chart does show today: the running major period is Saturn, with Moon as sub-period and Jupiter as sub-sub-period. Saturn rules your 7th and 8th houses and sits in your 1st house with Mars, so that major period carries weight for your self and for matters of stamina and rest.",
+   "versions": [
+    {
+     "text": "The Vimshottari period running at your birth depends on the Moon's nakshatra at birth, and the chart gives me the running period only for today, not at birth. Your dad's idea that it explains a lifelong inability to sleep is not something a chart can show, so I won't link the two.\n\nTo answer the first part I need the period at birth, which means looking up the Moon's nakshatra lord and the balance of the dasha at that date, and the chart does not give your birth date. If you tell me your birth date, I can work out which major period was running then from your Moon in Chitra, ruled by Mars.\n\nWhat the chart does show today: the running major period is Saturn, with Moon as sub-period and Jupiter as sub-sub-period. Saturn rules your 7th and 8th houses and sits in your 1st house with Mars, so that major period carries weight for your self and for matters of stamina and rest.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-09",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Venus music singing arts”",
+    "The classical texts for “Mercury significator music singer”"
+   ],
+   "cited": 3,
+   "checked": 4,
+   "corrected": true,
+   "seconds": 11.01,
+   "usd": 0.00409,
+   "answer": "Both planets are tied to music in the old books, but the texts give it to Mercury more directly. Venus is the one that brings sweet music and pleasures.\n\nMercury is the planet the Brihat Jataka names for music, dance and painting: a Mercury placed in Gemini makes a person learned in music and dance, and \"Mercury and Jupiter\" together in one sign make one fond of music and learned in dance [c:c7e4854df1d37866fc15bf4d] [c:3920085ad00995c680b2e2eb]. Venus appears in the Brihat Jataka's account of its dasa, where the person enjoys sweet music among other pleasures [c:a3014ec2ed958c28d8d4e0c1]. So your director's view matches the text on the learning and skill side, and your view matches the text on the pleasure and enjoyment side.\n\nIn your chart, Mercury sits in Virgo in the 5th house, the house of arts and learning, together with the Sun and Saturn, and it is retrograde. The texts tie music to Mercury in Gemini or Cancer, not to Mercury in Virgo, so the passage does not speak to your placement directly. Venus is in Leo in the 4th house, which is a house of comfort and feeling, and it is in an enemy's sign. Read this way, Mercury is the stronger musical signature for you, and Venus adds the pleasure and feeling.",
+   "versions": [
+    {
+     "text": "Both planets are tied to music in the old books, but the texts give it to Mercury more directly. Venus is the one that brings sweet music and pleasures.\n\nMercury is the planet the Brihat Jataka names for music, dance and painting: a Mercury placed in Gemini makes a person learned in music and dance, and \"Mercury and Jupiter\" together in one sign make one fond of music and learned in dance [c:c7e4854df1d37866fc15bf4d] [c:3920085ad00995c680b2e2eb]. Venus appears in the Brihat Jataka's account of its dasa, where the person enjoys sweet music among other pleasures [c:a3014ec2ed958c28d8d4e0c1]. So your director's view matches the text on the learning and skill side, and your view matches the text on the pleasure and enjoyment side.\n\nIn your chart, Mercury sits in Virgo in the 5th house, the house of arts and learning, together with the Sun and Saturn, and it is retrograde. Venus is in Leo in the 4th house, which is a house of comfort and feeling, and it is in an enemy's sign. Read this way, Mercury is the stronger musical signature for you, and Venus adds the pleasure and feeling. The Mercury placement is also the one the texts tie to music.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"The Mercury placement is also the one the texts tie to music.\",\"proof\":\"Apperson born with Mercury in sign Gemini will be talkative, will be a liar will be learned in the sciences, in music, in dance and in painting\",\"right\":\"the texts tie music to Mercury in Gemini or Cancer, not to Mercury in Virgo as in this chart\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Both planets are tied to music in the old books, but the texts give it to Mercury more directly. Venus is the one that brings sweet music and pleasures.\n\nMercury is the planet the Brihat Jataka names for music, dance and painting: a Mercury placed in Gemini makes a person learned in music and dance, and \"Mercury and Jupiter\" together in one sign make one fond of music and learned in dance [c:c7e4854df1d37866fc15bf4d] [c:3920085ad00995c680b2e2eb]. Venus appears in the Brihat Jataka's account of its dasa, where the person enjoys sweet music among other pleasures [c:a3014ec2ed958c28d8d4e0c1]. So your director's view matches the text on the learning and skill side, and your view matches the text on the pleasure and enjoyment side.\n\nIn your chart, Mercury sits in Virgo in the 5th house, the house of arts and learning, together with the Sun and Saturn, and it is retrograde. The texts tie music to Mercury in Gemini or Cancer, not to Mercury in Virgo, so the passage does not speak to your placement directly. Venus is in Leo in the 4th house, which is a house of comfort and feeling, and it is in an enemy's sign. Read this way, Mercury is the stronger musical signature for you, and Venus adds the pleasure and feeling.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-10",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Saturn transit lesson house”"
+   ],
+   "cited": 1,
+   "checked": 8,
+   "corrected": false,
+   "seconds": 8.72,
+   "usd": 0.002837,
+   "answer": "Saturn is in Pisces today, which is your 5th house from the ascendant and your 10th from the Moon. Saturn is not in the house it sat in at birth. At birth it was in Sagittarius, your 2nd house.\n\nThe syllabus, read from today's placement:\n\n- Discipline around children, creativity and intellect (5th from the ascendant). Saturn here asks for slow, serious work in these areas rather than quick returns. [c:efcf2c9ed06385b28552d39c] is about Saturn in the 10th from the Moon, which is the house he is in today from your Moon: the text says that passage brings work and can bring loss of wealth, learning and fame.\n- From the Moon, the 10th house is career and status. Your Moon is in Gemini, so Saturn's passage through Pisces tests your work and public standing.\n- Saturn aspects your 7th, 11th and 2nd houses today, so partnerships, gains and wealth are also pressed.\n\nThe house he occupies shows where the lesson falls. Which lesson you take from it depends on your own choices, and no chart can show that for you.",
+   "versions": [
+    {
+     "text": "Saturn is in Pisces today, which is your 5th house from the ascendant and your 10th from the Moon. Saturn is not in the house it sat in at birth. At birth it was in Sagittarius, your 2nd house.\n\nThe syllabus, read from today's placement:\n\n- Discipline around children, creativity and intellect (5th from the ascendant). Saturn here asks for slow, serious work in these areas rather than quick returns. [c:efcf2c9ed06385b28552d39c] is about Saturn in the 10th from the Moon, which is the house he is in today from your Moon: the text says that passage brings work and can bring loss of wealth, learning and fame.\n- From the Moon, the 10th house is career and status. Your Moon is in Gemini, so Saturn's passage through Pisces tests your work and public standing.\n- Saturn aspects your 7th, 11th and 2nd houses today, so partnerships, gains and wealth are also pressed.\n\nThe house he occupies shows where the lesson falls. Which lesson you take from it depends on your own choices, and no chart can show that for you.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-11",
+   "birth": "1994-06-16",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 8,
+   "corrected": true,
+   "seconds": 9.64,
+   "usd": 0.002574,
+   "answer": "The house for customers and the public in a shop is the 7th, the house of others who deal with you. It sits in Pisces with Jupiter as its lord. Jupiter is in the 2nd house at birth, so the 7th's business is pulled into your money and speech house, which fits a shop that lives on who walks in and pays.\n\nFor the 7th itself, nobody is placed in it at birth, and nothing aspects it. Its lord Jupiter is in Libra, with Rahu, and is retrograde.\n\nThis month: Saturn is in Pisces today, in the 7th house, the sign it was not in at birth (it was in Aquarius then). Saturn is moving through the 7th, which is a slow, testing stretch for dealings with others, so expect customers to come in steadily but to take time over decisions. Mars is in the 12th house today and Ketu is in the 11th, the house of gains and friends, so quiet work and small expenses may weigh more this month, while the friends and circle around the shop stay in view. Jupiter is in the 1st house from the Moon today and retrograde, so your sense of self and how you come across may carry more weight in dealings with customers this month.",
+   "versions": [
+    {
+     "text": "The house for customers and the public in a shop is the 7th, the house of others who deal with you, and it sits in Pisces with Jupiter as its lord. Jupiter is in the 2nd house at birth, so the 7th's business is pulled into your money and speech house, which fits a shop that lives on who walks in and pays.\n\nFor the 7th itself, nobody is placed in it at birth, and nothing aspects it. Its lord Jupiter is in Libra, with Rahu, and is retrograde.\n\nThis month: Saturn is in Pisces today, in the 7th house, the sign it was not in at birth (it was in Aquarius then). Saturn is moving through the 7th, which is a slow, testing stretch for dealings with others, so expect customers to come in steadily but to take time over decisions. Mars and Ketu are in the 8th and 12th respectively, and Jupiter is in the 12th from the Moon today, so expenses and quiet work may weigh more than usual this month.",
+     "wrong": [
+      "For today you gave Ketu the house 12th; the engine has 11th.",
+      "For today you gave Jupiter the house from the Moon 12th; the engine has 1st."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "The house for customers and the public in a shop is the 7th, the house of others who deal with you. It sits in Pisces with Jupiter as its lord. Jupiter is in the 2nd house at birth, so the 7th's business is pulled into your money and speech house, which fits a shop that lives on who walks in and pays.\n\nFor the 7th itself, nobody is placed in it at birth, and nothing aspects it. Its lord Jupiter is in Libra, with Rahu, and is retrograde.\n\nThis month: Saturn is in Pisces today, in the 7th house, the sign it was not in at birth (it was in Aquarius then). Saturn is moving through the 7th, which is a slow, testing stretch for dealings with others, so expect customers to come in steadily but to take time over decisions. Mars is in the 12th house today and Ketu is in the 11th, the house of gains and friends, so quiet work and small expenses may weigh more this month, while the friends and circle around the shop stay in view. Jupiter is in the 1st house from the Moon today and retrograde, so your sense of self and how you come across may carry more weight in dealings with customers this month.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-12",
+   "birth": "2001-11-08",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 3 Oct 2033",
+    "The classical texts for “dasha major period lord results”"
+   ],
+   "cited": 1,
+   "checked": 10,
+   "corrected": false,
+   "seconds": 8.02,
+   "usd": 0.002974,
+   "answer": "I can't yet tell you which major period covers 3 October 2033, because I have not looked up the dated start and end of your Sun, Moon and Mars periods. The 2033 sky look-up shows Saturn in Gemini that day, placing you in the first phase of Sade Sati, the 12th from your Moon. That is the transit you would be living through at fifty, whatever period you are in.\n\nOnce the dates are fixed, the reading works this way. The lord of a running period delivers the matters of the house it occupies in your chart and of the houses it rules from your ascendant, coloured by its dignity and its transit. [c:ce2a3d1f0847e9e4c37b997b] Sun sits in Libra in the 8th, debilitated, and rules the 6th. Moon sits in Cancer in the 5th, in its own sign, and rules the 5th. Mars sits in Capricorn in the 11th, exalted, and rules the 2nd and 9th. Each of these would colour the years from fifty on in a different way, and the Sun period is the one most strained by its debilitation.\n\nTell me the dates of those periods and I can say which one you are in on that day.",
+   "versions": [
+    {
+     "text": "I can't yet tell you which major period covers 3 October 2033, because I have not looked up the dated start and end of your Sun, Moon and Mars periods. The 2033 sky look-up shows Saturn in Gemini that day, placing you in the first phase of Sade Sati, the 12th from your Moon. That is the transit you would be living through at fifty, whatever period you are in.\n\nOnce the dates are fixed, the reading works this way. The lord of a running period delivers the matters of the house it occupies in your chart and of the houses it rules from your ascendant, coloured by its dignity and its transit. [c:ce2a3d1f0847e9e4c37b997b] Sun sits in Libra in the 8th, debilitated, and rules the 6th. Moon sits in Cancer in the 5th, in its own sign, and rules the 5th. Mars sits in Capricorn in the 11th, exalted, and rules the 2nd and 9th. Each of these would colour the years from fifty on in a different way, and the Sun period is the one most strained by its debilitation.\n\nTell me the dates of those periods and I can say which one you are in on that day.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-13",
+   "birth": "2009-04-22",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 17 May 2028"
+   ],
+   "cited": 0,
+   "checked": 3,
+   "corrected": false,
+   "seconds": 1.58,
+   "usd": 0.001316,
+   "answer": "The Sun on 17 May 2028 is in Taurus, the 7th house from your ascendant and the 3rd from your Moon. Mercury is direct that day.",
+   "versions": [
+    {
+     "text": "The Sun on 17 May 2028 is in Taurus, the 7th house from your ascendant and the 3rd from your Moon. Mercury is direct that day.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-14",
+   "birth": "1938-02-27",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 3.38,
+   "usd": 0.001329,
+   "answer": "Yes, Rahu and Ketu are always exactly opposite each other, since they are the two nodes of the Moon's orbit and Ketu is placed 180 degrees from Rahu. In your chart Rahu sits in Scorpio, in the 12th house, in Anuradha, and Ketu sits in Taurus, in the 6th house, in Krittika, both retrograde at birth.",
+   "versions": [
+    {
+     "text": "Yes, Rahu and Ketu are always exactly opposite each other, since they are the two nodes of the Moon's orbit and Ketu is placed 180 degrees from Rahu. In your chart Rahu sits in Scorpio, in the 12th house, in Anuradha, and Ketu sits in Taurus, in the 6th house, in Krittika, both retrograde at birth.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-15",
+   "birth": "1944-08-13",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 6,
+   "corrected": false,
+   "seconds": 1.88,
+   "usd": 0.001186,
+   "answer": "Jupiter today: Leo, 8th house, 4th from the Moon, retrograde.\n\nJupiter is retrograde today (31 Dec 2026), so yes, it is moving slowly, apparently backwards, in your sky right now. It sits in Leo, your 8th house, counted from the ascendant.",
+   "versions": [
+    {
+     "text": "The question is about the planet Jupiter's current motion and house, which is a fact about the sky today. Jupiter today: Leo, 8th house, 4th from the Moon, retrograde.\n\nJupiter is retrograde today (31 Dec 2026), so yes, it is moving slowly, apparently backwards, in your sky right now. It sits in Leo, your 8th house, counted from the ascendant.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-16",
+   "birth": "1951-12-05",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 26 Jan 2029"
+   ],
+   "cited": 0,
+   "checked": 4,
+   "corrected": false,
+   "seconds": 8.21,
+   "usd": 0.002119,
+   "answer": "The Moon on 26 January 2029 is in Taurus until 21:43 UTC and then in Gemini, so the new moon question turns on the Sun and Moon being together, and the looked-up sky shows the Moon in Taurus and Gemini while the Sun is in Capricorn that day.\n\nSun in Capricorn, Moon in Taurus or Gemini: the two are about 60 to 90 degrees apart, which is a sextile to a square, not a conjunction. That makes 26 January 2029 far from a new moon.",
+   "versions": [
+    {
+     "text": "The Moon on 26 January 2029 is in Taurus until 21:43 UTC and then in Gemini, so the new moon question turns on the Sun and Moon being together, and the looked-up sky shows the Moon in Taurus and Gemini while the Sun is in Capricorn that day.\n\nSun in Capricorn, Moon in Taurus or Gemini: the two are about 60 to 90 degrees apart, which is a sextile to a square, not a conjunction. That makes 26 January 2029 far from a new moon.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"chart\",\"quote\":\"about 60 to 90 degrees apart, which is a sextile to a square\",\"proof\":\"\\\"graha\\\": \\\"Sun\\\", \\\"sign\\\": \\\"Capricorn\\\" with Moon \\\"Taurus until 21:43 UTC, then Gemini\\\"\",\"right\":\"Capricorn to Taurus or Gemini is 4 to 5 signs apart, about 90 to 150 degrees, not a sextile\"}]}",
+     "wrong": [
+      "With no date you gave Moon the sign Taurus; the engine has Aquarius at birth and Virgo until 23:17 UTC, then Libra today."
+     ],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-17",
+   "birth": "1957-03-19",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “third house neighbours siblings short journeys”"
+   ],
+   "cited": 1,
+   "checked": 4,
+   "corrected": true,
+   "seconds": 13.43,
+   "usd": 0.003928,
+   "answer": "Your neighbours fall under the 3rd house, which is Taurus, ruled by Venus sitting in your 12th house, with Mars in the 3rd itself. The Sudarshana page reads a house as strong when it is well placed from several wheels, so this one is read from the ascendant here.\n\nMars occupies it, so the house is lit by heat and a little friction. The 3rd house is also aspected at birth by Jupiter and Saturn, so close surroundings are not quiet; Saturn's aspect brings a slow, steady weight to them.\n\nThe glossary reads the 3rd house as siblings and effort, which is the closest the sources give to neighbours. [c:c4d813ad95caa7d9dfb11da4] So a trumpet next door fits a 3rd house with Mars in it: sound and nearness are things you feel sharply in your own sphere.\n\nThe sources say nothing about trumpets or about neighbours by name.\n\nThis is a reading of placements, not a cause of the trumpet itself.",
+   "versions": [
+    {
+     "text": "Your neighbours fall under the 3rd house, which is Taurus, ruled by Venus sitting in your 12th house, with Mars in the 3rd itself. Mars occupies it, so the house is lit by heat and a little friction. The 3rd house is also aspected at birth by Jupiter and Saturn, so close surroundings are not quiet; Saturn's aspect brings a slow, steady weight to them.\n\nThe glossary reads the 3rd house as siblings and effort, which is the closest the sources give to neighbours. So a trumpet next door fits a 3rd house with Mars in it: sound and nearness are things you feel sharply in your own sphere.\n\nThis is a reading of placements, not a cause of the trumpet itself.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Your neighbours fall under the 3rd house, which is Taurus, ruled by Venus sitting in your 12th house, with Mars in the 3rd itself. [c:95fa5c5be5d756f08752f8df] The Sudarshana page reads a house as strong when it is well placed from several wheels, so this one is read from the ascendant here.\n\nMars occupies it, so the house is lit by heat and a little friction. The 3rd house is also aspected at birth by Jupiter and Saturn, so close surroundings are not quiet; Saturn's aspect brings a slow, steady weight to them. [c:f73e63accf260f5244507cf8]\n\nThe glossary reads the 3rd house as siblings and effort, which is the closest the sources give to neighbours. [c:c4d813ad95caa7d9dfb11da4] So a trumpet next door fits a 3rd house with Mars in it: sound and nearness are things you feel sharply in your own sphere.\n\nThe sources say nothing about trumpets or about neighbours by name.\n\nThis is a reading of placements, not a cause of the trumpet itself.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"Saturn's aspect brings a slow, steady weight to them. [c:f73e63accf260f5244507cf8]\",\"proof\":\"Stanza 18 on Raja Yoga or the Birth of Kings says nothing about aspects, house 3, neighbours, or slow weight from Saturn.\",\"right\":\"leave the citation off, or cite a passage that actually discusses aspects\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-18",
+   "birth": "1963-07-28",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 4.88,
+   "usd": 0.001563,
+   "answer": "Sidereal, with the Lahiri ayanamsa: your chart is cast against the fixed stars, not the tropical calendar most newspapers use. That is why your Sun sits in Cancer at birth and not where a newspaper's sun sign would place it.\n\nYour Mars is in Virgo, in the 12th house from the ascendant, and it is in its own sign's enemy terrain, with its star Uttara Phalguni ruled by the Sun. Mars is the lord of your 2nd and 7th houses, and it is posted in the 12th, so the drive it gives goes into private, far-off or hidden matters rather than open ones. Jupiter aspects it from the 12th. In the Parashari reading, a Mars in the 12th is taken as a pull toward retreat or distant work, not as a sign of anything about your body or health.",
+   "versions": [
+    {
+     "text": "Sidereal, with the Lahiri ayanamsa: your chart is cast against the fixed stars, not the tropical calendar most newspapers use. That is why your Sun sits in Cancer at birth and not where a newspaper's sun sign would place it.\n\nYour Mars is in Virgo, in the 12th house from the ascendant, and it is in its own sign's enemy terrain, with its star Uttara Phalguni ruled by the Sun. Mars is the lord of your 2nd and 7th houses, and it is posted in the 12th, so the drive it gives goes into private, far-off or hidden matters rather than open ones. Jupiter aspects it from the 12th. In the Parashari reading, a Mars in the 12th is taken as a pull toward retreat or distant work, not as a sign of anything about your body or health.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-19",
+   "birth": "1969-10-02",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 4.35,
+   "usd": 0.001459,
+   "answer": "Your Moon, the lord of your 1st house, sits in Taurus in the 11th house, with Jupiter aspecting it. Taurus is the sign of holding and possessing, and the Moon there is read as a mind that finds comfort in gathering and keeping familiar things. Your 5th house, the house of hobbies, interests and play, is ruled by Mars, which sits in the 6th house with Ketu aspecting it. The collecting itself reads as a 5th-house matter, shaped by Mars in your 6th.\n\nWhether this is a problem between you and your husband is something the chart cannot settle; it shows the pull, not the outcome.",
+   "versions": [
+    {
+     "text": "I answer questions about this chart, and blaming a planet for a habit is not something I can support, so I will look at what the chart shows about collecting and keeping.\n\nYour Moon, the lord of your 1st house, sits in Taurus in the 11th house, with Jupiter aspecting it. Taurus is the sign of holding and possessing, and the Moon there is read as a mind that finds comfort in gathering and keeping familiar things. Your 5th house, the house of hobbies, interests and play, is ruled by Mars, which sits in the 6th house with Ketu aspecting it. The collecting itself reads as a 5th-house matter, shaped by Mars in your 6th.\n\nWhether this is a problem between you and your husband is something the chart cannot settle; it shows the pull, not the outcome.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-20",
+   "birth": "1976-05-11",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 5.15,
+   "usd": 0.00155,
+   "answer": "The running major period is Saturn, and the next major period after it is Mercury, so Mercury starts when Saturn's period ends. Its start year is withheld from this chart, so I can't give you the year from what I have. The sub-periods after the running Moon one are Mars, Rahu and Jupiter, and the period of Saturn ends after those, when Mercury begins.\n\nMercury is the lord of your 3rd house and of your 12th, and it sits in the 11th, in Taurus, retrograde. It is also your Putrakaraka. Mercury is a friend of Saturn, so the change from Saturn to Mercury is not a hard break in its tone. Mercury is the lord of the houses of effort and of loss, so its period tends to bring communication, short journeys, the work of the hands, and a sharper sense of what you have spent. Whether that feels like a gift or a strain will depend on how Mercury is supported in the chart, and it is retrograde, which often means its results come through review and revisiting rather than at once.\n\nSo you can look forward to it with some ease, but plan for it: Mercury rules your 12th house as well as your 3rd, so expect expenses or a reshaping of routine to come with the gains.",
+   "versions": [
+    {
+     "text": "The running major period is Saturn, and the next major period after it is Mercury, so Mercury starts when Saturn's period ends. Its start year is withheld from this chart, so I can't give you the year from what I have. The sub-periods after the running Moon one are Mars, Rahu and Jupiter, and the period of Saturn ends after those, when Mercury begins.\n\nMercury is the lord of your 3rd house and of your 12th, and it sits in the 11th, in Taurus, retrograde. It is also your Putrakaraka. Mercury is a friend of Saturn, so the change from Saturn to Mercury is not a hard break in its tone. Mercury is the lord of the houses of effort and of loss, so its period tends to bring communication, short journeys, the work of the hands, and a sharper sense of what you have spent. Whether that feels like a gift or a strain will depend on how Mercury is supported in the chart, and it is retrograde, which often means its results come through review and revisiting rather than at once.\n\nSo you can look forward to it with some ease, but plan for it: Mercury rules your 12th house as well as your 3rd, so expect expenses or a reshaping of routine to come with the gains.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-21",
+   "birth": "1982-09-24",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The classical texts for “Jupiter sixth house teaching profession”"
+   ],
+   "cited": 2,
+   "checked": 7,
+   "corrected": true,
+   "seconds": 12.92,
+   "usd": 0.004284,
+   "answer": "Jupiter sits in your 6th house, Libra, in your birth chart. Libra is an enemy sign for Jupiter, so its strength there is limited. The 6th house is about debts and disease [c:c4d813ad95caa7d9dfb11da4], and Rahu aspects it. Jupiter standing in this house is why teaching, if it comes into your life, is likely to come through effort over obstacles and through the pressures of daily duty. The chart does not promise it. Your 10th house, the house of career, is empty, and its lord Saturn sits in the 5th, the house of learning and intellect. So the sign of a vocation points toward education and the mind more than toward any single job.\n\nToday Jupiter is in Leo, your 4th house, and it is retrograde. Jupiter passes the 9th house from your Moon in this transit, and the old text ties that position to effectiveness at work and to gains [c:e3b101e33c2b8ea65dcad460]. This describes a passing planet, not where Jupiter stood when you were born.",
+   "versions": [
+    {
+     "text": "तुमच्या पत्रिकेत गुरू तुळा राशीत सहाव्या घरात आहे, आणि तो शत्रूच्या राशीत आहे. ही जन्मवेळची स्थिती आहे; आज गुरू सिंह राशीत चौथ्या घरात वक्री आहे. सहावे घर सेवा, नोकरी आणि कामातील स्पर्धा दाखवते, आणि त्यावर राहू दृष्टी टाकतो [c:c4d813ad95caa7d9dfb11da4]. गुरू स्वतः सहाव्या घरात असल्याने शिकवण्याचे काम तुमच्या जीवनात येऊ शकते, पण ते सतत स्पर्धा, कर्ज-जबाबदारी किंवा अडचणींच्या संदर्भात दिसेल, असे ही मांडणी सुचवते.\n\nहे पारंपरिक वाचन आहे; ग्रंथांची मते या बाबतीत एकमत नाहीत. शिक्षक होण्याची खात्री ही पत्रिका देत नाही. तुमच्या दशम भावात (करिअर) कोणताही ग्रह नाही, आणि दशमेश शनी पाचव्या घरात आहे, त्यामुळे व्यवसायाचा मुख्य संकेत शिक्षण आणि बुद्धी या पाचव्या घराशी जोडलेला दिसतो.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter sits in your 6th house, Libra, in your birth chart. Libra is an enemy sign for Jupiter, so its strength there is limited. The 6th house is about work, service, competition and daily duties, and Rahu aspects it [c:c4d813ad95caa7d9dfb11da4]. Jupiter standing in this house is why teaching, if it comes into your life, is likely to come through service and effort, and to carry competition and pressure. The chart does not promise it. Your 10th house, the house of career, is empty, and its lord Saturn sits in the 5th, the house of learning and intellect. So the sign of a vocation points toward education and the mind more than toward any single job.\n\nToday Jupiter is in Leo, your 4th house, and it is retrograde. Jupiter passes the 9th house from your Moon in this transit, and the old text ties that position to effectiveness at work and to gains [c:e3b101e33c2b8ea65dcad460]. This describes a passing planet, not where Jupiter stood when you were born.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\":[{\"kind\":\"source\",\"quote\":\"The 6th house is about work, service, competition and daily duties\",\"proof\":\"6 debts and disease\",\"right\":\"The 6th house is about debts and disease, per the glossary\"}]}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Jupiter sits in your 6th house, Libra, in your birth chart. Libra is an enemy sign for Jupiter, so its strength there is limited. The 6th house is about debts and disease [c:c4d813ad95caa7d9dfb11da4], and Rahu aspects it. Jupiter standing in this house is why teaching, if it comes into your life, is likely to come through effort over obstacles and through the pressures of daily duty. The chart does not promise it. Your 10th house, the house of career, is empty, and its lord Saturn sits in the 5th, the house of learning and intellect. So the sign of a vocation points toward education and the mind more than toward any single job.\n\nToday Jupiter is in Leo, your 4th house, and it is retrograde. Jupiter passes the 9th house from your Moon in this transit, and the old text ties that position to effectiveness at work and to gains [c:e3b101e33c2b8ea65dcad460]. This describes a passing planet, not where Jupiter stood when you were born.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-22",
+   "birth": "1988-01-31",
+   "passed": true,
+   "wrong": [],
+   "outcome": "answered",
+   "steps": [
+    "The sky on 15 Apr 2028"
+   ],
+   "cited": 0,
+   "checked": 2,
+   "corrected": true,
+   "seconds": 3.37,
+   "usd": 0.002145,
+   "answer": "The Moon will be in Sagittarius on 15 April 2028, in Mula until 02:12 UTC and then Purva Ashadha. This is a fire sign, not an earth sign. Earth signs are Taurus, Virgo and Capricorn, so the answer to your question is no.",
+   "versions": [
+    {
+     "text": "The Moon will be in Sagittarius on 15 April 2028, in Mula until 02:12 UTC and then Purva Ashadha. This is a fire sign, not an earth sign. Earth signs are Taurus, Virgo and Capricorn, so the answer to your question is no.\n\nFor your garden: the Moon's day-to-day sign has no bearing on the chart's own earth-related placements, which are in Capricorn (Sun, in your 3rd house) and Virgo (Ketu, in your 11th house).",
+     "wrong": [
+      "With no date you gave Moon the sign Capricorn; the engine has Gemini at birth and Virgo until 23:17 UTC, then Libra today."
+     ],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "Dans quel signe sera la Lune le 15 avril 2028 ? Elle sera en Sagittaire, dans le nakshatra Mula jusqu'à 02:12 UTC, puis Purva Ashadha. Ce n'est pas un signe de terre : le Sagittaire est un signe de feu.\n\nLes signes de terre sont le Taureau, la Vierge et le Capricorne. Dans votre thème, la Lune est en Gémeaux, en 8e maison, et la Vierge porte Ketu en 11e maison, ce qui n'a pas de rapport direct avec le jardin.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  },
+  {
+   "id": "new-23",
+   "birth": "1994-06-16",
+   "passed": false,
+   "wrong": [
+    "says what the texts say without a source"
+   ],
+   "outcome": "answered",
+   "steps": [],
+   "cited": 0,
+   "checked": 5,
+   "corrected": false,
+   "seconds": 3.99,
+   "usd": 0.001456,
+   "answer": "Your Moon is in Leo, in the 12th house from your ascendant, and it is in Purva Phalguni. The Moon is the mind and the feelings, so your friend's remark touches the area of the chart where worry would show, but no chart can prove that a placement is the reason for how you feel.\n\nThe Moon sits in the 12th house, the house of withdrawal and private thought, and it is aspected by Saturn and Ketu. In the classical reading, a Moon under Saturn's gaze is taken as a pull toward caution and inward reflection. Your Moon's sign lord, the Sun, sits in the 10th house, which ties the mind to outward work and public standing.\n\nYour friend's words fit this reading, but only you can say whether they fit how you actually feel.\n\nNote: this answer is in Japanese, but the reply must be in English, so the text above is the English version of the answer.",
+   "versions": [
+    {
+     "text": "Your Moon is in Leo, in the 12th house from your ascendant, and it is in Purva Phalguni. The Moon is the mind and the feelings, so your friend's remark touches the area of the chart where worry would show, but no chart can prove that a placement is the reason for how you feel.\n\nThe Moon sits in the 12th house, the house of withdrawal and private thought, and it is aspected by Saturn and Ketu. In the classical reading, a Moon under Saturn's gaze is taken as a pull toward caution and inward reflection [c:moon_saturn]. Your Moon's sign lord, the Sun, sits in the 10th house, which ties the mind to outward work and public standing.\n\nYour friend's words fit this reading, but only you can say whether they fit how you actually feel.\n\nNote: this answer is in Japanese, but the reply must be in English, so the text above is the English version of the answer.",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    },
+    {
+     "text": "{\"objections\": []}",
+     "wrong": [],
+     "other": [],
+     "cut_off": false
+    }
+   ]
+  }
+ ]
+}

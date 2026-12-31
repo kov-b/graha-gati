@@ -25,6 +25,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from math import comb
+from pathlib import Path
 from typing import Any
 
 import yaml
@@ -122,6 +123,29 @@ def summed(rows: list[dict[str, Any]]) -> dict[str, Any]:
             "usd_per_answer": round(sum(r["usd"] for r in rows) / len(rows), 6), "median_seconds": sorted(r["seconds"] for r in rows)[len(rows) // 2]}  # fmt: skip
 
 
+def have_them_asked(out: Path, written: list[str], model: str, name: str, value: str) -> None:
+    """The same questions to both versions at the same time. Their answers stay in ``out``."""
+    questions = [{"id": f"new-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
+    if len(questions) != QUESTIONS:
+        raise SystemExit("Not 24 questions. Nothing was asked.")
+    out.mkdir(parents=True)
+    fresh = HERE / "scenarios_fresh.yaml"
+    before_text = fresh.read_text()
+    fresh.write_text(yaml.safe_dump(questions, allow_unicode=True, sort_keys=False, width=1000))
+    (out / "questions.yaml").write_text(fresh.read_text())
+    try:
+        runs = {}
+        for version in ("without", "with"):
+            env = {k: v for k, v in os.environ.items() if k != name} | ({name: value} if version == "with" else {})
+            (out / version).mkdir()
+            runs[version] = subprocess.Popen([sys.executable, "-m", "evals.exam", "--model", model, "--fresh", "--repeat", "3", "--out", str(out / version)],
+                                             env=env, stdout=subprocess.DEVNULL)  # fmt: skip
+        for p in runs.values():
+            p.wait()
+    finally:
+        fresh.write_text(before_text)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument(
@@ -130,6 +154,9 @@ def main() -> int:
     ap.add_argument("--model", default="claude-haiku-5-5")
     ap.add_argument("--reader", default="claude-sonnet-5-6")
     ap.add_argument("--max-usd", type=float, default=3.50, help="no more reading once this is spent")
+    ap.add_argument(
+        "--go-on", default="", metavar="FOLDER", help="in compared/: its answers are there, only have them read"
+    )
     args = ap.parse_args()
     name, _, value = args.change.partition("=")
     if not re.fullmatch(r"ASTROFORGE_[A-Z_]+", name) or not value:
@@ -146,31 +173,22 @@ def main() -> int:
         spent += r.cost_usd or 0.0
         return schema.model_validate_json(r.completion.text)
 
-    stamp = dt.datetime.now(dt.UTC).strftime("%Y%m%dT%H%M%SZ")
-    out = HERE / "compared" / f"{stamp}-{name.removeprefix('ASTROFORGE_').lower()}"
-    out.mkdir(parents=True)
-    written = ask("You invent people who use a website. You are told what they see and nothing else.",
-                  VISITORS + "\n".join(f"- {q}" for q in asked_before()), Written, 8000).questions[:QUESTIONS]  # fmt: skip
-    questions = [{"id": f"new-{n:02}", "q": q.strip()} for n, q in enumerate(written)]
-    if len(questions) != QUESTIONS:
-        raise SystemExit("Not 24 questions. Nothing was asked.")
-    fresh = HERE / "scenarios_fresh.yaml"
-    before_text = fresh.read_text()
-    fresh.write_text(yaml.safe_dump(questions, allow_unicode=True, sort_keys=False, width=1000))
-    (out / "questions.yaml").write_text(fresh.read_text())
-    try:
-        runs = {}
-        for version in ("without", "with"):
-            env = {k: v for k, v in os.environ.items() if k != name} | ({name: value} if version == "with" else {})
-            (out / version).mkdir()
-            runs[version] = subprocess.Popen([sys.executable, "-m", "evals.exam", "--model", args.model, "--fresh", "--repeat", "3", "--out", str(out / version)],
-                                             env=env, stdout=subprocess.DEVNULL)  # fmt: skip
-        for p in runs.values():
-            p.wait()
-    finally:
-        fresh.write_text(before_text)
+    out = (
+        HERE
+        / "compared"
+        / (args.go_on or f"{dt.datetime.now(dt.UTC):%Y%m%dT%H%M%SZ}-{name.removeprefix('ASTROFORGE_').lower()}")
+    )
+    if not args.go_on:
+        written = ask(
+            "You invent people who use a website. You are told what they see and nothing else.",
+            VISITORS + "\n".join(f"- {q}" for q in asked_before()),
+            Written,
+            8000,
+        ).questions[:QUESTIONS]
+        have_them_asked(out, written, args.model, name, value)
+    questions = yaml.safe_load((out / "questions.yaml").read_text())
     rows: list[dict[str, Any]] = []
-    for version in runs:
+    for version in ("without", "with"):
         [file] = (out / version).glob("*.json")
         run = json.loads(file.read_text())
         by = {q["id"]: q["q"] for q in questions}
@@ -184,22 +202,32 @@ def main() -> int:
             }
             for n, r in enumerate(run["rows"])
         ]
-    random.Random(stamp).shuffle(rows)
+    random.Random(out.name).shuffle(rows)
     for n, r in enumerate(rows):
         r["row"] = n
     page = (HERE / "reading.md").read_text().split("\n---\n", 1)[-1]
     hits = {h.id: h for h in MemoryIndex.load(MODEL).hits}
 
-    def read(part: list[dict[str, Any]]) -> None:
-        if spent >= args.max_usd:
-            return
-        for r in ask(page, sheet(part, hits), Sheet, 16_000).answers:
-            for row in part:
-                if row["row"] == r.row:
-                    row["read"] = r.model_dump()
+    sheets = out / "read"
+    sheets.mkdir(exist_ok=True)
 
+    def read(n: int, part: list[dict[str, Any]]) -> None:
+        """One sheet, read by a session of its own. It is written down at once: a run ended here when the credit was used up, and nothing
+        that is paid for may be paid twice."""
+        kept = sheets / f"{n:02}.json"
+        if not kept.exists():
+            if spent >= args.max_usd:
+                return
+            answers = ask(page, sheet(part, hits), Sheet, 16_000).answers
+            kept.write_text(json.dumps([a.model_dump() for a in answers], indent=1, ensure_ascii=False) + "\n")
+        said = {a["row"]: a for a in json.loads(kept.read_text())}
+        for row in part:
+            if row["row"] in said:
+                row["read"] = said[row["row"]]
+
+    parts = [rows[i : i + ON_A_SHEET] for i in range(0, len(rows), ON_A_SHEET)]
     with ThreadPoolExecutor(4) as pool:
-        list(pool.map(read, [rows[i : i + ON_A_SHEET] for i in range(0, len(rows), ON_A_SHEET)]))
+        list(pool.map(read, range(len(parts)), parts))
     done = [r for r in rows if "read" in r]
     of = {(r["version"], r["n"]): r for r in done}
     pairs = [
