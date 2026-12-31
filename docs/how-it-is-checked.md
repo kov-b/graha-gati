@@ -31,6 +31,10 @@ Code may make an answer less sure, never surer. A doubt that Claude wrote stays.
 
 The last row flatters it: the new rules were written from these same answers. What they do on new ones, only a new exam can say. Many of the other 31 misread a source or tell an opinion as a fact, and no rule finds that.
 
+Somebody who hadn't seen the code also wrote 70 sentences about one chart, half of them false. [It notices 14 of the 35 false ones and objects to 2 of the 35 true ones](../evals/data/ask_agent/noticed/20261231T050542Z-sentences.json),
+the same before these rules and after them. The two are read crosswise ("Rahu and Ketu sit in Capricorn and Cancer") and to the wrong planet ("The Sun sits one house before Mercury, in Cancer"). No
+rule was written for them: Claude never wrote either way in any kept answer, and a rule made for one sentence says nothing about the next.
+
 So it misses four mistakes of ten, and most of its alarms are its own misreading. That is why an alarm costs one sentence and not the answer, and why the page says how many
 positions were checked. A position counts only when the check would also have noticed another sign, another house and another planet in its place
 ([`coverage`](../api/src/astroforge_api/ai/claims.py)). Until 27 December nobody asked about the planet, so "Your 10th house, Taurus, holds Saturn" had a full seal, whoever really stood there. What a position means nobody can check. It reads English only, so an answer in another language isn't shown.
