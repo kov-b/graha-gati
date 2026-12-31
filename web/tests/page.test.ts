@@ -191,6 +191,17 @@ describe('the page', () => {
     expect(choices('houseSys')).toBe(3);
   });
 
+  it('says on that page how often the AI was right, from the last exam that was read, and where to look it up', () => {
+    const about = read('dist/about/index.html').replace(/\s+/g, ' ');
+    const kept = '../evals/data/ask_agent/read';
+    const last = JSON.parse(read(join(kept, readdirSync(kept).sort().at(-1)!))) as Record<string, number>;
+    expect(about).toContain(
+      `right in ${last.reply_to_the_question_right} of ${last.answers} answers, and in ${last.with_something_false} something was wrong`,
+    );
+    expect(about).toContain('Claude read them, not a person');
+    expect(about).toContain('<a href="https://github.com/kov-b/graha-gati">');
+  });
+
   it('gives the check its fair number, and says that the first one was not', () => {
     const lessons = doc('docs/lessons.md');
     const n = numbers() as Record<string, number>;

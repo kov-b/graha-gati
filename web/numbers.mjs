@@ -187,6 +187,7 @@ export function numbers() {
     by: owner.name ? `By ${owner.name}. ` : '',
     run: owner.name ? `, run by ${owner.name}` : '',
     contact: owner.email ? `write to ${owner.email}` : `open an issue at ${owner.code.replace('https://', '')}`,
+    code: owner.code,
     ...auditor(),
     'exam.believed': `${believed.passed} of ${believed.scenarios}`,
     'exam.really': really.passed,
