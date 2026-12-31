@@ -1,0 +1,101 @@
+{
+ "at": "2026-12-31T05:05:37+00:00",
+ "code": "7971120",
+ "called_false_by_readers": 44,
+ "of_these_noticed": 13,
+ "kept_answers": 1320,
+ "with_an_alarm": 165,
+ "noticed": [
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 4,
+   "says": [
+    "You wrote that Mercury is in the 3rd house at birth and today; at birth it is in the 3rd and today in the 12th."
+   ]
+  },
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 16,
+   "says": [
+    "You wrote that Saturn is the lord of the sign that the Moon is in; that sign is Pisces, and Jupiter rules it."
+   ]
+  },
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 23,
+   "says": [
+    "You wrote that the Sun rules Aries; Mars rules it."
+   ]
+  },
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "says": [
+    "For the birth chart you gave Moon the star Dhanishta; the engine has Uttara Bhadrapada."
+   ]
+  },
+  {
+   "run": "20261230T054441Z-claude-haiku-5-5-fresh.json",
+   "row": 69,
+   "says": [
+    "You wrote that the 5th house stands for gains; that is the 11th."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 6,
+   "says": [
+    "For the birth chart you gave Moon the star Mrigashira; the engine has Pushya."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 17,
+   "says": [
+    "You wrote that Venus does not aspect Saturn; at birth it does."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 20,
+   "says": [
+    "You wrote that the 9th house stands for home; that is the 4th."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 23,
+   "says": [
+    "You wrote that the 5th house stands for friendship; that is the 4th or the 11th."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 24,
+   "says": [
+    "You wrote that Mars rules the 6th house; its ruler is Sun."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 38,
+   "says": [
+    "You wrote that Jupiter is in the 9th house at birth and today; at birth it is in the 9th and today in the 4th."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 54,
+   "says": [
+    "For the birth chart you gave Moon the star Mula; the engine has Magha."
+   ]
+  },
+  {
+   "run": "20261230T063942Z-claude-haiku-5-5-fresh.json",
+   "row": 64,
+   "says": [
+    "You wrote that the Sun and Mars are the lords of the periods running now; they are the Sun, Saturn and Mercury."
+   ]
+  }
+ ]
+}
