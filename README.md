@@ -63,7 +63,7 @@ More: [the way of a question](docs/how-it-works.md) · [every check](docs/how-it
 
 **And what we threw away:** a team of five Claude agents. In a blind comparison one agent was preferred 10 times, the team once, for two thirds of the cost. [The lessons, to copy](docs/lessons.md)
 
-**The work behind it,** counted by a script: 6,558 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
+**The work behind it,** counted by a script: 6,560 automatic tests, 1,307 kept answers by Claude and 23,864 planted mistakes. [The count](docs/how-it-is-checked.md#the-work-behind-it)
 
 ## Results, and what they don't say
 

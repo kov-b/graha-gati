@@ -85,11 +85,11 @@ Sarvatobhadra, the keeper of the Kota chakra (PyJHora has another rule), and thr
 
 ## The work behind it
 
-Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T064342Z.json)):
+Counted by [a script](../evals/count_work.py) from this repository's own files on 31 December 2026 ([the count](../evals/data/work/20261231T074321Z.json)):
 
 | | |
 |---|---|
-| **6,558 automatic tests** | 2,939 for the engine, 3,338 for the service, 228 for the site and 53 for the tools around them |
+| **6,560 automatic tests** | 2,939 for the engine, 3,340 for the service, 228 for the site and 53 for the tools around them |
 | **78 screens** | each opened in a real browser four ways, on a phone and a laptop, light and dark, and searched for what a screen reader or weak eyes would stumble over |
 | **1,307 answers by Claude** | kept from 24 runs. 432 of them were read one by one beside their chart |
 | **23,864 planted mistakes** | put into Claude's own texts one at a time, to measure what the check finds |
